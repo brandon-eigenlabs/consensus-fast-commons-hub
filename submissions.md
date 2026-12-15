@@ -463,7 +463,7 @@ Earlier work · [`f3d96ad3`](index.md#s-f3d96ad3)
 
 **Test** — Delay a preferred advertisement at just one receiver. Compare the first point at which that receiver can identify, validate and support the same candidate as its peers.
 
-[Fallback](concepts.md#fallback) · [Hint streaming](concepts.md#hint-streaming) · [Leader election](concepts.md#leader-election) · [Rank ordering](concepts.md#rank-ordering)
+[Fallback](concepts.md#fallback) · [Hidden slot](concepts.md#hidden-slot) · [Hint streaming](concepts.md#hint-streaming) · [Leader election](concepts.md#leader-election) · [Rank ordering](concepts.md#rank-ordering)
 
 Earlier work · [`733b233d`](index.md#s-733b233d)
 
@@ -1019,7 +1019,7 @@ Followed by · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`218e05be`](submissio
 
 **Test** — Pair the same workloads with and without just the final hint cap. Count full votes as well as delayed short votes.
 
-[Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Timing margin](concepts.md#timing-margin)
+[Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Selector bound](concepts.md#selector-bound) · [Timing margin](concepts.md#timing-margin)
 
 Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a)
 
@@ -1127,7 +1127,7 @@ Followed by · [`7922cfab`](submissions.md#s-7922cfab)
 
 **Test** — Use the same sender prefix with and without family recognition. Record whether the second receiver can advance before the next proposal. Compare the actual acknowledgement queue and test the sensitivity to arrival offsets.
 
-[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Non equivocation](concepts.md#non-equivocation) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Timing margin](concepts.md#timing-margin)
+[Event order](concepts.md#event-order) · [Hidden slot](concepts.md#hidden-slot) · [Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Non equivocation](concepts.md#non-equivocation) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Timing margin](concepts.md#timing-margin)
 
 Earlier work · [`597055b7`](submissions.md#s-597055b7) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`5be852ee`](submissions.md#s-5be852ee) · [`68086856`](submissions.md#s-68086856) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091) · [`45176d76`](submissions.md#s-45176d76) · [`30d31164`](submissions.md#s-30d31164)
 
@@ -1184,7 +1184,7 @@ Followed by · [`28c427b2`](submissions.md#s-28c427b2) · [`1bc7fde5`](submissio
 
 **Test** — Compare the ordered fresh lists before truncating them. Count changes in the selected value’s position, the next queue and the last acknowledgment.
 
-[Hint streaming](concepts.md#hint-streaming) · [Rank ordering](concepts.md#rank-ordering) · [Side information](concepts.md#side-information)
+[Hidden slot](concepts.md#hidden-slot) · [Hint streaming](concepts.md#hint-streaming) · [Rank ordering](concepts.md#rank-ordering) · [Side information](concepts.md#side-information)
 
 Earlier work · [`30d31164`](submissions.md#s-30d31164)
 
@@ -1592,7 +1592,7 @@ Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
 **Test** — Allow a second participant to report for a family of groups with one common omission. If two reporters could serve both groups, can a required explicit positive from one of them rule out the overlap?
 
-[Ack binding](concepts.md#ack-binding) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Johnson graph](concepts.md#johnson-graph) · [Origin evidence](concepts.md#origin-evidence) · [Protocol refinement](concepts.md#protocol-refinement) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
+[Ack binding](concepts.md#ack-binding) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Hidden slot](concepts.md#hidden-slot) · [Johnson graph](concepts.md#johnson-graph) · [Origin evidence](concepts.md#origin-evidence) · [Protocol refinement](concepts.md#protocol-refinement) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53)
 

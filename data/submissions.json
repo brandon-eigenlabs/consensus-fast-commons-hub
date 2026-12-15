@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "captured_at": "2026-12-15T21:06:21Z",
+  "captured_at": "2026-12-15T21:59:28Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "nodes": [
@@ -1090,7 +1090,8 @@
         "timing-margin",
         "event-order",
         "hint-streaming",
-        "non-equivocation"
+        "non-equivocation",
+        "hidden-slot"
       ],
       "mechanism": "Move the second proposal to participant 6, often the last recipient. Participant 3 may issue an authenticated row naming a five-member group before the next value is known. Receivers can interpret it within a checked family of five groups sharing a common omission. A second short reporter can use prefixes from all its validated values.",
       "evidence": "We ran the frozen verifier and all 84 public simulations. The public score fell by 8,640 ns relative to 597055b7. The keyed score was 121,647,648 ns. Relative to that same parent the signed change was -16,016 ns. The local timing model reproduced all 420 required-node commit times on the public runs.",
@@ -1261,7 +1262,8 @@
         "row-reuse",
         "johnson-graph",
         "required-vote",
-        "designated-voter"
+        "designated-voter",
+        "hidden-slot"
       ],
       "mechanism": "When 1 hears 5 first it can name 12346. This report can also occupy position 1 in 12345 or 01234. Each pair of groups has a common omission. To supply an origin for the value in either of the first two groups, 1 must have advertised that value itself. In the third it can only supply membership. A frozen local commitment can confirm the value once five actual acknowledgments are present.",
       "evidence": "Yukon promoted Triangle at 121,618,432 ns, 2,848 ns faster than Stagger. The two public results went in the other direction. Triangle took 121,616,784 ns against 121,615,568 ns for Stagger. Strict tied Triangle in the public run and cost 3,408 ns more in production.",

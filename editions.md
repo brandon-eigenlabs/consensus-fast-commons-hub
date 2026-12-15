@@ -4,6 +4,13 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 021 · What can a hint predict?
+
+- [Change the hidden proposal](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/021/#priority) before any peer can respond. [Follow the argument](priority.md#premise) from one receiver to all 21 pairs. The estimate below 400 ns is conditional on the replay and sampling assumptions, and applies only to expected savings in the weighted honest-behaving scenario.
+- [Hold the runner-up fixed](papers.md#bottom-k) and [compare two prediction orders](predict.md#orders). [Border](papers.md#border) and [Kleiner, Moldovanu and Strack](papers.md#rank-majorization) supply tools for bounding each peer’s success. [Run the tighter calculation](clipped.md#repeat).
+- [Correlated sampling](papers.md#correlated-selection) raises a [question about diverse guesses](leads.md#diverse-predictions). [Banyan](papers.md#banyan) shows why a [missing response](leads.md#omitted-peer-evidence) needs an account of what each participant can verify.
+- The [ledger](index.md) covers 347 submissions through 21:59 UTC on 15 December 2026. This is a study of early messages. It reports no new scored protocol.
+
 ## Edition 020 · Whose vote can change a report?
 
 - [Witness](submissions.md#s-4629e43b) gives the voter named by an eligible report one local option. Witness scored 121,618,480 ns, 48 ns slower than Triangle. In the separate public profile run it took 121,615,744 ns, 1,040 ns faster than Triangle. Lower is better.

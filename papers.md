@@ -155,6 +155,11 @@ Each entry has a key that also works in [BibTeX](bibliography.bib), [CSL JSON](b
 | [Compositional Verification of Composite Byzantine Protocols](papers.md#bythos) | 2024 | [Causal paths](concepts.md#causal-paths) · [Verification](concepts.md#verification) |
 | [Frugal Byzantine Computing](papers.md#frugal) | 2021 | [Fast path](concepts.md#fast-path) · [Reliable broadcast](concepts.md#reliable-broadcast) |
 | [Asphalion: Trustworthy Shielding against Byzantine Faults](papers.md#asphalion) | 2019 | [Non equivocation](concepts.md#non-equivocation) · [Verification](concepts.md#verification) |
+| [Tighter Estimation using Bottom-k Sketches](papers.md#bottom-k) | 2008 | [Rank ordering](concepts.md#rank-ordering) · [Sampling risk](concepts.md#sampling-risk) |
+| [Implementation of Reduced Form Auctions: A Geometric Approach](papers.md#border) | 1991 | [Sampling risk](concepts.md#sampling-risk) · [Side information](concepts.md#side-information) |
+| [Extreme Points and Majorization: Economic Applications](papers.md#rank-majorization) | 2021 | [Rank ordering](concepts.md#rank-ordering) · [Sampling risk](concepts.md#sampling-risk) |
+| [Optimality of Correlated Sampling Strategies](papers.md#correlated-selection) | 2020 | [Sampling risk](concepts.md#sampling-risk) · [Side information](concepts.md#side-information) |
+| [Banyan: Fast Rotating Leader BFT](papers.md#banyan) | 2024 | [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) |
 
 <a name="das-setup-free"></a>
 ## Asynchronous Consensus without Trusted Setup or Public-Key Cryptography
@@ -2397,9 +2402,9 @@ Michael J. Fischer, Nancy A. Lynch, Michael Merritt. Distributed Computing 1(1),
 
 **Where to check** — Locality and Fault axioms on printed p. 28 (PDF p. 3). Theorem 1 and §3.1 on pp. 29–30 (PDF pp. 4–5). The discussion before §4 on p. 32 covers nondeterminism. Checked 2026-12-15. Cite as `easy-proofs`.
 
-[Causal paths](concepts.md#causal-paths) · [Execution merging](concepts.md#execution-merging) · [Fault sets](concepts.md#fault-sets) · [Indistinguishability](concepts.md#indistinguishability) · [Lower bounds](concepts.md#lower-bounds) · [Network assumptions](concepts.md#network-assumptions)
+[Causal paths](concepts.md#causal-paths) · [Execution merging](concepts.md#execution-merging) · [Fault sets](concepts.md#fault-sets) · [Hidden slot](concepts.md#hidden-slot) · [Indistinguishability](concepts.md#indistinguishability) · [Lower bounds](concepts.md#lower-bounds) · [Network assumptions](concepts.md#network-assumptions)
 
-Studies sharing a concept · [`fd274d59`](submissions.md#s-fd274d59) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`45176d76`](submissions.md#s-45176d76) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`1bc7fde5`](submissions.md#s-1bc7fde5) · [`214b77e5`](submissions.md#s-214b77e5) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
+Studies sharing a concept · [`fd274d59`](submissions.md#s-fd274d59) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`e4fae483`](submissions.md#s-e4fae483) · [`45176d76`](submissions.md#s-45176d76) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`2b99c208`](submissions.md#s-2b99c208) · [`1bc7fde5`](submissions.md#s-1bc7fde5) · [`214b77e5`](submissions.md#s-214b77e5) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd) · [`3cefc635`](submissions.md#s-3cefc635)
 
 <a name="mergeable-executions"></a>
 ## All Byzantine Agreement Problems Are Expensive
@@ -2414,9 +2419,9 @@ Pierre Civit, Seth Gilbert, Rachid Guerraoui, Jovan Komatovic, Anton Paramonov, 
 
 **Where to check** — PODC 2024, pp. 157–169. In the linked extended version, Theorem 1 is on PDF p. 2. See Definition 2 and Lemma 3 on pp. 7–8, §4.2 on p. 10, and Algorithm 5 and Lemma 16 on p. 28. Checked 2026-12-15. Cite as `mergeable-executions`.
 
-[Causal paths](concepts.md#causal-paths) · [Execution merging](concepts.md#execution-merging) · [Fault sets](concepts.md#fault-sets) · [Indistinguishability](concepts.md#indistinguishability) · [Lower bounds](concepts.md#lower-bounds) · [Message adversary](concepts.md#message-adversary)
+[Causal paths](concepts.md#causal-paths) · [Execution merging](concepts.md#execution-merging) · [Fault sets](concepts.md#fault-sets) · [Hidden slot](concepts.md#hidden-slot) · [Indistinguishability](concepts.md#indistinguishability) · [Lower bounds](concepts.md#lower-bounds) · [Message adversary](concepts.md#message-adversary)
 
-Studies sharing a concept · [`fd274d59`](submissions.md#s-fd274d59) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`45176d76`](submissions.md#s-45176d76) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
+Studies sharing a concept · [`fd274d59`](submissions.md#s-fd274d59) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`e4fae483`](submissions.md#s-e4fae483) · [`45176d76`](submissions.md#s-45176d76) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`2b99c208`](submissions.md#s-2b99c208) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd) · [`3cefc635`](submissions.md#s-3cefc635)
 
 <a name="fast-paxos"></a>
 ## Fast Paxos
@@ -2655,6 +2660,91 @@ Ivana Vukotic, Vincent Rahli, Paulo Esteves-Veríssimo. Proceedings of the ACM o
 [Ack binding](concepts.md#ack-binding) · [Designated voter](concepts.md#designated-voter) · [Local knowledge](concepts.md#local-knowledge) · [Non equivocation](concepts.md#non-equivocation) · [Origin evidence](concepts.md#origin-evidence) · [Verification](concepts.md#verification)
 
 Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`20d24458`](submissions.md#s-20d24458) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`45176d76`](submissions.md#s-45176d76) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`663430bd`](submissions.md#s-663430bd) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`d63ef864`](submissions.md#s-d63ef864) · [`6e19a967`](submissions.md#s-6e19a967) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`36d15460`](submissions.md#s-36d15460) · [`3cefc635`](submissions.md#s-3cefc635) · [`4629e43b`](submissions.md#s-4629e43b)
+
+<a name="bottom-k"></a>
+## Tighter Estimation using Bottom-k Sketches
+
+Edith Cohen, Haim Kaplan. Proceedings of the VLDB Endowment 1(1), 2008. [Source](https://www.vldb.org/pvldb/vol1/1453884.pdf#page=5) · [DOI 10.14778/1453856.1453884](https://doi.org/10.14778/1453856.1453884)
+
+**Result** — Condition on the kth smallest rank among all items except the item being tested. That item enters the bottom k exactly when its own rank is below the threshold. When it enters, the threshold is the next rank after the retained sample.
+
+**Application** — Take k = 1. Hold the other eligible proposals fixed and call their minimum priority m. An independent uniform priority wins with probability m. Given that it wins, its priority is uniform below m. With seven leaders the competing minimum for the actual winner is the runner-up.
+
+**Boundary** — The paper uses rank conditioning to estimate weights. In the reply calculation, an eligibility set chosen using private validations could change the conditional distribution. An ordering of seven fixed proposals alone supplies no distribution for the private values.
+
+**Where to check** — §3 on p. 215 (PDF p. 3) and §5 on p. 217 (PDF p. 5), under Rank Conditioning. The appendix in the linked file starts on p. 225. Checked 2026-12-15. Cite as `bottom-k`.
+
+[Rank conditioning](concepts.md#rank-conditioning) · [Rank ordering](concepts.md#rank-ordering) · [Sampling risk](concepts.md#sampling-risk) · [Side information](concepts.md#side-information)
+
+Studies sharing a concept · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`e4fae483`](submissions.md#s-e4fae483) · [`0c7db132`](submissions.md#s-0c7db132) · [`30d31164`](submissions.md#s-30d31164) · [`28c427b2`](submissions.md#s-28c427b2) · [`d197dff8`](submissions.md#s-d197dff8) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`597055b7`](submissions.md#s-597055b7) · [`d63ef864`](submissions.md#s-d63ef864) · [`2b99c208`](submissions.md#s-2b99c208) · [`b8016cc3`](submissions.md#s-b8016cc3) · [`5acab2a0`](submissions.md#s-5acab2a0) · [`b77fe264`](submissions.md#s-b77fe264) · [`6e19a967`](submissions.md#s-6e19a967) · [`418b1908`](submissions.md#s-418b1908) · [`d956fac3`](submissions.md#s-d956fac3)
+
+<a name="border"></a>
+## Implementation of Reduced Form Auctions: A Geometric Approach
+
+Kim C. Border. Econometrica 59(4), 1991. [Source](https://kylewoodward.com/blog-data/pdfs/references/border-econometrica-journal-of-the-econometric-society-1991A.pdf#page=4) · [DOI 10.2307/2938181](https://doi.org/10.2307/2938181)
+
+**Result** — One indivisible item can go to a bidder whose type belongs to a set A only when at least one bidder lies in A. With independent identical types and symmetric selection this gives a bound on the conditional winning probability integrated over A. Border proves that the family of such inequalities also suffices.
+
+**Application** — A shuffled list with one hidden proposal and 25 private alternatives supplies 26 possible slots. Treat a single permitted prediction as the item. Average over a random relabeling to handle a rule that favors early slots. For an interval or measurable set of length a, the integral of the hit probability is at most [1−(1−a)²⁶]/26.
+
+**Boundary** — The model needs the same-leader replay argument to justify at most one prediction for each fixed private list. The auction result supplies neither that argument nor the independence of private lists across peers. These assumptions enter at separate steps.
+
+**Where to check** — §2 on p. 1176. Propositions 3.1–3.2 on p. 1178 (PDF p. 4). Lemma 5.1 and equations (5.4)–(5.5) on pp. 1179–1180 (PDF pp. 5–6). Checked 2026-12-15. Cite as `border`.
+
+[Hidden slot](concepts.md#hidden-slot) · [Lower bounds](concepts.md#lower-bounds) · [Rank ordering](concepts.md#rank-ordering) · [Sampling risk](concepts.md#sampling-risk) · [Selector bound](concepts.md#selector-bound) · [Side information](concepts.md#side-information)
+
+Studies sharing a concept · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`e4fae483`](submissions.md#s-e4fae483) · [`0c7db132`](submissions.md#s-0c7db132) · [`30d31164`](submissions.md#s-30d31164) · [`28c427b2`](submissions.md#s-28c427b2) · [`d197dff8`](submissions.md#s-d197dff8) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`621a7454`](submissions.md#s-621a7454) · [`597055b7`](submissions.md#s-597055b7) · [`28602efb`](submissions.md#s-28602efb) · [`d63ef864`](submissions.md#s-d63ef864) · [`2b99c208`](submissions.md#s-2b99c208) · [`b8016cc3`](submissions.md#s-b8016cc3) · [`5acab2a0`](submissions.md#s-5acab2a0) · [`b77fe264`](submissions.md#s-b77fe264) · [`6e19a967`](submissions.md#s-6e19a967) · [`418b1908`](submissions.md#s-418b1908) · [`d956fac3`](submissions.md#s-d956fac3) · [`3cefc635`](submissions.md#s-3cefc635)
+
+<a name="rank-majorization"></a>
+## Extreme Points and Majorization: Economic Applications
+
+Andreas Kleiner, Benny Moldovanu, Philipp Strack. Econometrica 89(4), 2021. [Source](https://www.econometricsociety.org/publications/econometrica/2021/07/01/extreme-points-and-majorization-economic-applications/file/ecta200309.pdf#page=9) · [DOI 10.3982/ECTA18312](https://doi.org/10.3982/ECTA18312)
+
+**Result** — The paper compares functions by the integrals of their largest values. For a symmetric monotone allocation of ranked items, the feasible interim rules are exactly those weakly majorized by matching higher types to higher qualities. With one valuable item and n bidders the comparison curve at quantile s is s to the power n−1.
+
+**Application** — Reverse priorities by setting s = 1−x. For 26 slots the curve becomes (1−x)²⁵. After sorting the hit probabilities, their largest values together cannot exceed the corresponding integral of this curve. This controls increasing convex costs such as the sixth power when all six predictions must hit.
+
+**Boundary** — A peer may favor a middle priority or use the validation order. Establish the set inequalities for that rule first. Sorting preserves the one-peer integrals, but sorting six functions separately can change where they are simultaneously large.
+
+**Where to check** — Equation (1) and the discussion of rearrangements on p. 1559 (PDF p. 3). §2.1 on pp. 1564–1565 (PDF pp. 8–9), especially Theorem 3, part 1. Checked 2026-12-15. Cite as `rank-majorization`.
+
+[Lower bounds](concepts.md#lower-bounds) · [Rank conditioning](concepts.md#rank-conditioning) · [Rank ordering](concepts.md#rank-ordering) · [Sampling risk](concepts.md#sampling-risk) · [Selector bound](concepts.md#selector-bound) · [Side information](concepts.md#side-information)
+
+Studies sharing a concept · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`e4fae483`](submissions.md#s-e4fae483) · [`0c7db132`](submissions.md#s-0c7db132) · [`30d31164`](submissions.md#s-30d31164) · [`28c427b2`](submissions.md#s-28c427b2) · [`d197dff8`](submissions.md#s-d197dff8) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`621a7454`](submissions.md#s-621a7454) · [`597055b7`](submissions.md#s-597055b7) · [`d63ef864`](submissions.md#s-d63ef864) · [`2b99c208`](submissions.md#s-2b99c208) · [`b8016cc3`](submissions.md#s-b8016cc3) · [`5acab2a0`](submissions.md#s-5acab2a0) · [`b77fe264`](submissions.md#s-b77fe264) · [`6e19a967`](submissions.md#s-6e19a967) · [`418b1908`](submissions.md#s-418b1908) · [`d956fac3`](submissions.md#s-d956fac3)
+
+<a name="correlated-selection"></a>
+## Optimality of Correlated Sampling Strategies
+
+Mohammad Bavarian, Badih Ghazi, Elad Haramaty, Pritish Kamath, Ronald L. Rivest, Madhu Sudan. Theory of Computing 16, article 12, 2020. [Source](https://people.csail.mit.edu/rivest/pubs/BGHKX20.pdf#page=4) · [DOI 10.4086/toc.2020.v016a012](https://doi.org/10.4086/toc.2020.v016a012)
+
+**Result** — Two players choose elements from their own sets without communication. For sets obtained by independent inclusion with the same probability per element, the proof orders elements by the other player’s chance of selecting them. A shared order gives a best response for each side. MinHash uses a shared random permutation.
+
+**Application** — Condition on the true proposal and common setup. If the goal is that at least one peer chooses the proposal, try giving different peers different priority orders. A peer gains more from choosing a slot that all other peers are likely to miss. Compare a shared ordering with two opposite orderings on fresh lists.
+
+**Boundary** — The paper optimizes agreement between players. The prediction problem has a planted common target, a fixed number of private alternatives and a different objective. The error formula for independent random sets cannot be used as a probability of skipping a reply.
+
+**Where to check** — Definition 2.1 and Lemma 2.2 on pp. 4–5. The MinHash rule in Algorithm 2 on p. 11. Checked 2026-12-15. Cite as `correlated-selection`.
+
+[Hidden slot](concepts.md#hidden-slot) · [Local knowledge](concepts.md#local-knowledge) · [Rank ordering](concepts.md#rank-ordering) · [Sampling risk](concepts.md#sampling-risk) · [Side information](concepts.md#side-information)
+
+Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`e4fae483`](submissions.md#s-e4fae483) · [`45176d76`](submissions.md#s-45176d76) · [`0c7db132`](submissions.md#s-0c7db132) · [`30d31164`](submissions.md#s-30d31164) · [`28c427b2`](submissions.md#s-28c427b2) · [`d197dff8`](submissions.md#s-d197dff8) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`597055b7`](submissions.md#s-597055b7) · [`28602efb`](submissions.md#s-28602efb) · [`d63ef864`](submissions.md#s-d63ef864) · [`2b99c208`](submissions.md#s-2b99c208) · [`b8016cc3`](submissions.md#s-b8016cc3) · [`5acab2a0`](submissions.md#s-5acab2a0) · [`b77fe264`](submissions.md#s-b77fe264) · [`6e19a967`](submissions.md#s-6e19a967) · [`418b1908`](submissions.md#s-418b1908) · [`d956fac3`](submissions.md#s-d956fac3) · [`3cefc635`](submissions.md#s-3cefc635) · [`4629e43b`](submissions.md#s-4629e43b)
+
+<a name="banyan"></a>
+## Banyan: Fast Rotating Leader BFT
+
+Yann Vonlanthen, Jakub Sliwinski, Massimo Albarello, Roger Wattenhofer. Middleware 2024, 2024. [Source](https://tik-old.ee.ethz.ch/file/2630cf3a7b5f0eafb2d7f4b36c3cb0e7/banyan.pdf#page=7) · [DOI 10.1145/3652892.3700788](https://doi.org/10.1145/3652892.3700788)
+
+**Result** — The rank-zero proposer includes its own fast vote. Fast finalization requires n−p votes. When progress continues without fast finalization, the protocol uses evidence from fast votes to establish which blocks remain eligible. The stated replica requirement is n ≥ 3f + 2p − 1 for 1 ≤ p ≤ f.
+
+**Application** — For n = 7, f = 2 and p = 1, the threshold is six votes including the proposer’s vote. This is a concrete way a proposer can reach a threshold with five peer votes. Trace what a lagging replica can verify about the rank-zero proposal and about competing votes before reusing that count.
+
+**Boundary** — Banyan uses a shared beacon, signed blocks, transferable evidence and partial synchrony. Its rank is assigned to a proposer. The priority model ranks proposals partly hidden among private validations. Six votes in Banyan do not establish that the same reply can be omitted in a signature-free replay.
+
+**Where to check** — Parameters on PDF p. 2. Definitions 7.6–7.7 and Additions 2–4 on PDF p. 7. Algorithms 1–2, lines 28, 38–40, 56 and 63 on PDF pp. 8–9. Theorem 8.6 on PDF p. 10. Checked 2026-12-15. Cite as `banyan`.
+
+[Fast path](concepts.md#fast-path) · [Leader election](concepts.md#leader-election) · [Quorum certificates](concepts.md#quorum-certificates) · [Rank conditioning](concepts.md#rank-conditioning) · [Rank ordering](concepts.md#rank-ordering) · [Recovery evidence](concepts.md#recovery-evidence)
+
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`6b369eea`](submissions.md#s-6b369eea) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`bbbde05c`](submissions.md#s-bbbde05c) · [`e4fae483`](submissions.md#s-e4fae483) · [`48487466`](submissions.md#s-48487466) · [`113c5b72`](submissions.md#s-113c5b72) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`eebb8312`](submissions.md#s-eebb8312) · [`d22f3555`](submissions.md#s-d22f3555) · [`30d31164`](submissions.md#s-30d31164) · [`28c427b2`](submissions.md#s-28c427b2) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`2b99c208`](submissions.md#s-2b99c208) · [`6e19a967`](submissions.md#s-6e19a967) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
 
 ---
 

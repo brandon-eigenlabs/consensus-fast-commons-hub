@@ -4,7 +4,7 @@ title: "Local knowledge"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["flp", "dgv-best-case", "relaxed-paxos", "eventual-knowledge", "reliable-cone", "disjoint-belief", "action-preconditions", "silence", "null-messages", "unbeatable", "it-hotstuff", "paxos-epr", "byz-generals", "small-bqs", "velisarios", "fire", "bythos", "frugal", "asphalion"]
+cites: ["flp", "dgv-best-case", "relaxed-paxos", "eventual-knowledge", "reliable-cone", "disjoint-belief", "action-preconditions", "silence", "null-messages", "unbeatable", "it-hotstuff", "paxos-epr", "byz-generals", "small-bqs", "velisarios", "fire", "bythos", "frugal", "asphalion", "correlated-selection"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -28,6 +28,7 @@ relations:
   - { rel: related, target: concepts/deferred-vote.md }
   - { rel: related, target: concepts/excluded-fault.md }
   - { rel: related, target: concepts/designated-voter.md }
+  - { rel: related, target: concepts/hidden-slot.md }
   - { rel: motivates, target: leads/frozen-cut.md }
   - { rel: motivates, target: leads/backup-missing.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
@@ -99,4 +100,4 @@ What could a receiver infer from its first two arrivals if either sender could e
 
 ## Nearby concepts
 
-[Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Speculative replies](../concepts/speculative-replies.md) · [Lean certificate and replay](../concepts/verification.md) · [Side information](../concepts/side-information.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Equivocation](../concepts/equivocation.md) · [Silence and null messages](../concepts/silence.md) · [Causal paths](../concepts/causal-paths.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Deferred votes](../concepts/deferred-vote.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Designated local voter](../concepts/designated-voter.md)
+[Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Speculative replies](../concepts/speculative-replies.md) · [Lean certificate and replay](../concepts/verification.md) · [Side information](../concepts/side-information.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Equivocation](../concepts/equivocation.md) · [Silence and null messages](../concepts/silence.md) · [Causal paths](../concepts/causal-paths.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Deferred votes](../concepts/deferred-vote.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Designated local voter](../concepts/designated-voter.md) · [Hidden proposal slot](../concepts/hidden-slot.md)

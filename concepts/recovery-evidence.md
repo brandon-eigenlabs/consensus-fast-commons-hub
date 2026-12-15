@@ -4,7 +4,7 @@ title: "Evidence carried into recovery"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["fast-byzantine-consensus", "binding-crusader", "connected-consensus", "revisiting-recovery", "thelma", "ditto", "byzantine-quorums", "balanced-brb", "modular-brb", "ocioracool", "dgv-best-case", "fab-paxos", "hydrangea", "hydrozoan", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "pbft-recovery", "zyzzyva", "proof-of-execution", "hotstuff-one", "reliable-cone", "disjoint-belief", "minicast", "pullcast", "finwhale", "kudzu", "basic-hotstuff", "bft-forensics", "scalable-accountability", "silence", "common-case", "it-hotstuff", "minimmit", "fast-tendermint-repairs", "accountable-monadbft", "bolt-dumbo", "paxos-epr", "verified-stellar", "reconfigurable-quorums", "elastic-quorums", "fast-paxos", "two-step-bounds", "abstract-bft", "aspen", "cheap-paxos"]
+cites: ["fast-byzantine-consensus", "binding-crusader", "connected-consensus", "revisiting-recovery", "thelma", "ditto", "byzantine-quorums", "balanced-brb", "modular-brb", "ocioracool", "dgv-best-case", "fab-paxos", "hydrangea", "hydrozoan", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "pbft-recovery", "zyzzyva", "proof-of-execution", "hotstuff-one", "reliable-cone", "disjoint-belief", "minicast", "pullcast", "finwhale", "kudzu", "basic-hotstuff", "bft-forensics", "scalable-accountability", "silence", "common-case", "it-hotstuff", "minimmit", "fast-tendermint-repairs", "accountable-monadbft", "bolt-dumbo", "paxos-epr", "verified-stellar", "reconfigurable-quorums", "elastic-quorums", "fast-paxos", "two-step-bounds", "abstract-bft", "aspen", "cheap-paxos", "banyan"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -63,6 +63,8 @@ relations:
   - { rel: motivates, target: leads/missing-voter.md }
   - { rel: motivates, target: leads/exact-ack-group.md }
   - { rel: motivates, target: leads/vote-before-receipt.md }
+  - { rel: motivates, target: leads/omitted-peer-evidence.md }
+  - { rel: related, target: negatives/predict-sixth.md }
   - { rel: related, target: negatives/late-check.md }
   - { rel: related, target: negatives/cancel-overlap.md }
   - { rel: related, target: negatives/erased-support.md }
@@ -99,11 +101,11 @@ Can a delayed observer exclude a hidden earlier return from the reports it actua
 
 ## Counterexamples and limits
 
+- [One favorable prediction rarely covers all 21 runs](../negatives/predict-sixth.md)
 - [Checking a deferred voter at the receiver can miss a disagreement at the sender](../negatives/late-check.md)
 - [Four cancellation requests can coexist with five endorsements](../negatives/cancel-overlap.md)
 - [A single erased vote can hide an entire earlier stage](../negatives/erased-support.md)
 - [Reports of silence do not make the missing voter an objector](../negatives/delayed-vote.md)
-- [Three compatible followers can include a neutral pledger](../negatives/early-pledge.md)
 
 [All related entries in the concept index](../concepts.md#recovery-evidence)
 

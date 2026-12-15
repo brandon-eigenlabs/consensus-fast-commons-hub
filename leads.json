@@ -1804,5 +1804,58 @@
       "event-order",
       "recovery-evidence"
     ]
+  },
+  {
+    "id": "diverse-predictions",
+    "title": "Can different priority orders cover more possible winners?",
+    "state": "Proof obligation",
+    "why": "If six peers all favor the lowest visible priority, their successful predictions may concentrate on the same few winning values. A shortcut needs at least one useful peer.",
+    "test": "After removing the five known remote proposals, keep the planted target and resample each peer’s private values. Compare a shared ordering with one in which half the peers use the reverse order below the same cutoff. Measure the chance of any hit and the number of simultaneous hits for each competing minimum.",
+    "obligation": "Separate an optimistic selector that knows the other proposals from a rule a peer can implement. Exhibit the information available before the first remote opening and show that any actual omitted response is safe under recovery.",
+    "stop": "the candidate rule needs the true label of the hidden target or depends on another peer’s private stream before it can choose.",
+    "papers": [
+      "correlated-selection",
+      "border",
+      "bottom-k",
+      "rank-majorization"
+    ],
+    "subs": [
+      "e4fae483-5649-4028-913b-7bca201eb7c5",
+      "2b99c208-78c8-4e05-9499-573f692ceee0",
+      "621a7454-7876-466d-a251-bad1b9112f95"
+    ],
+    "concepts": [
+      "hidden-slot",
+      "selector-bound",
+      "rank-conditioning",
+      "side-information"
+    ]
+  },
+  {
+    "id": "omitted-peer-evidence",
+    "title": "What evidence replaces the sixth peer’s response?",
+    "state": "Proof obligation",
+    "why": "A proposer and five peers supply six votes. Some fast paths succeed at that threshold because another observer can later verify a conflicting vote. A neutral report that precedes the proposal may carry less information.",
+    "test": "Fix the peer to be skipped and one prospective leader. Swap the leader’s proposal with one private validation in the peer’s otherwise unchanged list. Try to replay both own-value returns through one finite return by that peer. Identify the first packet, signature, oracle reply or order dependency that prevents either replay.",
+    "obligation": "If an earlier packet blocks the replay, derive its binding property in the actual model. If the peer’s independent behavior is unchanged, account for every causal path through the other responders and provide a supported continuation for each fault assignment.",
+    "stop": "the proposed replacement assumes a publicly verifiable vote that is unavailable to the observer, or a relay through another participant still depends on the skipped peer’s reception of an opening.",
+    "papers": [
+      "banyan",
+      "easy-proofs",
+      "mergeable-executions",
+      "velisarios"
+    ],
+    "subs": [
+      "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+      "5acab2a0-2cad-4bf6-a136-4f20b17ef478"
+    ],
+    "concepts": [
+      "hidden-slot",
+      "receipt-evidence",
+      "execution-merging",
+      "fast-path",
+      "recovery-evidence"
+    ]
   }
 ]

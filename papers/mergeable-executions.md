@@ -14,7 +14,9 @@ relations:
   - { rel: related, target: concepts/causal-paths.md }
   - { rel: related, target: concepts/message-adversary.md }
   - { rel: related, target: concepts/execution-merging.md }
+  - { rel: related, target: concepts/hidden-slot.md }
   - { rel: motivates, target: leads/observer-replay.md }
+  - { rel: motivates, target: leads/omitted-peer-evidence.md }
 ---
 
 # All Byzantine Agreement Problems Are Expensive
@@ -44,9 +46,10 @@ The merge in the weak-consensus argument uses synchronous rounds and omission fa
 ## Questions using this paper
 
 - [Which event could let 6 distinguish the two histories?](../leads/observer-replay.md)
+- [What evidence replaces the sixth peer’s response?](../leads/omitted-peer-evidence.md)
 
 ## Concepts
 
-[Indistinguishable histories](../concepts/indistinguishability.md) · [Lower bounds](../concepts/lower-bounds.md) · [Possible fault sets](../concepts/fault-sets.md) · [Causal paths](../concepts/causal-paths.md) · [Message adversaries](../concepts/message-adversary.md) · [Merging executions](../concepts/execution-merging.md)
+[Indistinguishable histories](../concepts/indistinguishability.md) · [Lower bounds](../concepts/lower-bounds.md) · [Possible fault sets](../concepts/fault-sets.md) · [Causal paths](../concepts/causal-paths.md) · [Message adversaries](../concepts/message-adversary.md) · [Merging executions](../concepts/execution-merging.md) · [Hidden proposal slot](../concepts/hidden-slot.md)
 
 [Bibliography](../data/bibliography.json) · [BibTeX](../data/bibliography.bib) · [CSL JSON](../data/bibliography.csl.json)

@@ -21,6 +21,7 @@ relations:
   - { rel: related, target: concepts/fault-sets.md }
   - { rel: related, target: concepts/hidden-paths.md }
   - { rel: related, target: concepts/execution-merging.md }
+  - { rel: related, target: concepts/hidden-slot.md }
   - { rel: motivates, target: leads/two-waves.md }
   - { rel: motivates, target: leads/last-sender.md }
   - { rel: motivates, target: leads/triple-view.md }
@@ -88,4 +89,4 @@ Can the same observer return the same value while two other observers see incomp
 
 ## Nearby concepts
 
-[Evidence carried into recovery](../concepts/recovery-evidence.md) · [Order of local events](../concepts/event-order.md) · [Lower bounds](../concepts/lower-bounds.md) · [Local knowledge](../concepts/local-knowledge.md) · [Confusability](../concepts/confusability.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Possible fault sets](../concepts/fault-sets.md) · [Hidden paths](../concepts/hidden-paths.md) · [Merging executions](../concepts/execution-merging.md)
+[Evidence carried into recovery](../concepts/recovery-evidence.md) · [Order of local events](../concepts/event-order.md) · [Lower bounds](../concepts/lower-bounds.md) · [Local knowledge](../concepts/local-knowledge.md) · [Confusability](../concepts/confusability.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Possible fault sets](../concepts/fault-sets.md) · [Hidden paths](../concepts/hidden-paths.md) · [Merging executions](../concepts/execution-merging.md) · [Hidden proposal slot](../concepts/hidden-slot.md)

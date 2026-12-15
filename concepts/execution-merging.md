@@ -14,7 +14,10 @@ relations:
   - { rel: related, target: concepts/fault-sets.md }
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/probabilistic-liveness.md }
+  - { rel: related, target: concepts/hidden-slot.md }
   - { rel: motivates, target: leads/observer-replay.md }
+  - { rel: motivates, target: leads/omitted-peer-evidence.md }
+  - { rel: related, target: negatives/predict-sixth.md }
 ---
 
 # Merging executions
@@ -32,6 +35,11 @@ Which messages into the group must be replayed before the observer can return?
 ## Questions to investigate
 
 - [Which event could let 6 distinguish the two histories?](../leads/observer-replay.md)
+- [What evidence replaces the sixth peer’s response?](../leads/omitted-peer-evidence.md)
+
+## Counterexamples and limits
+
+- [One favorable prediction rarely covers all 21 runs](../negatives/predict-sixth.md)
 
 ## Papers
 
@@ -42,4 +50,4 @@ Which messages into the group must be replayed before the observer can return?
 
 ## Nearby concepts
 
-[Indistinguishable histories](../concepts/indistinguishability.md) · [Causal paths](../concepts/causal-paths.md) · [Possible fault sets](../concepts/fault-sets.md) · [Order of local events](../concepts/event-order.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md)
+[Indistinguishable histories](../concepts/indistinguishability.md) · [Causal paths](../concepts/causal-paths.md) · [Possible fault sets](../concepts/fault-sets.md) · [Order of local events](../concepts/event-order.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Hidden proposal slot](../concepts/hidden-slot.md)

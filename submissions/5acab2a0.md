@@ -17,6 +17,7 @@ relations:
   - { rel: cites, target: submissions/214b77e5.md }
   - { rel: cites, target: submissions/30d31164.md }
   - { rel: motivates, target: leads/paired-tail.md }
+  - { rel: motivates, target: leads/omitted-peer-evidence.md }
   - { rel: related, target: submissions/d63ef864.md }
   - { rel: related, target: submissions/28c427b2.md }
   - { rel: related, target: submissions/1bc7fde5.md }
@@ -71,6 +72,7 @@ These links trace the editorial comparison or influence identified in the study.
 ## Questions drawing on this study
 
 - [When does a lower mean hide more slow cases?](../leads/paired-tail.md)
+- [What evidence replaces the sixth peer’s response?](../leads/omitted-peer-evidence.md)
 
 ## Earlier IDs in the public note
 

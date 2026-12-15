@@ -4722,5 +4722,167 @@
     "page": "1-32",
     "volume": "3",
     "issue": "OOPSLA"
+  },
+  {
+    "id": "bottom-k",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Cohen",
+        "given": "Edith"
+      },
+      {
+        "family": "Kaplan",
+        "given": "Haim"
+      }
+    ],
+    "title": "Tighter Estimation using Bottom-k Sketches",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the VLDB Endowment",
+    "URL": "https://www.vldb.org/pvldb/vol1/1453884.pdf#page=5",
+    "DOI": "10.14778/1453856.1453884",
+    "page": "213-224",
+    "volume": "1",
+    "issue": "1"
+  },
+  {
+    "id": "border",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Border",
+        "given": "Kim C."
+      }
+    ],
+    "title": "Implementation of Reduced Form Auctions: A Geometric Approach",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "container-title": "Econometrica",
+    "URL": "https://kylewoodward.com/blog-data/pdfs/references/border-econometrica-journal-of-the-econometric-society-1991A.pdf#page=4",
+    "DOI": "10.2307/2938181",
+    "page": "1175-1187",
+    "volume": "59",
+    "issue": "4"
+  },
+  {
+    "id": "rank-majorization",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Kleiner",
+        "given": "Andreas"
+      },
+      {
+        "family": "Moldovanu",
+        "given": "Benny"
+      },
+      {
+        "family": "Strack",
+        "given": "Philipp"
+      }
+    ],
+    "title": "Extreme Points and Majorization: Economic Applications",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Econometrica",
+    "URL": "https://www.econometricsociety.org/publications/econometrica/2021/07/01/extreme-points-and-majorization-economic-applications/file/ecta200309.pdf#page=9",
+    "DOI": "10.3982/ECTA18312",
+    "page": "1557-1593",
+    "volume": "89",
+    "issue": "4"
+  },
+  {
+    "id": "correlated-selection",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Bavarian",
+        "given": "Mohammad"
+      },
+      {
+        "family": "Ghazi",
+        "given": "Badih"
+      },
+      {
+        "family": "Haramaty",
+        "given": "Elad"
+      },
+      {
+        "family": "Kamath",
+        "given": "Pritish"
+      },
+      {
+        "family": "Rivest",
+        "given": "Ronald L."
+      },
+      {
+        "family": "Sudan",
+        "given": "Madhu"
+      }
+    ],
+    "title": "Optimality of Correlated Sampling Strategies",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Theory of Computing",
+    "URL": "https://people.csail.mit.edu/rivest/pubs/BGHKX20.pdf#page=4",
+    "DOI": "10.4086/toc.2020.v016a012",
+    "page": "1-18",
+    "volume": "16",
+    "issue": "12"
+  },
+  {
+    "id": "banyan",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Vonlanthen",
+        "given": "Yann"
+      },
+      {
+        "family": "Sliwinski",
+        "given": "Jakub"
+      },
+      {
+        "family": "Albarello",
+        "given": "Massimo"
+      },
+      {
+        "family": "Wattenhofer",
+        "given": "Roger"
+      }
+    ],
+    "title": "Banyan: Fast Rotating Leader BFT",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 25th International Middleware Conference",
+    "URL": "https://tik-old.ee.ethz.ch/file/2630cf3a7b5f0eafb2d7f4b36c3cb0e7/banyan.pdf#page=7",
+    "DOI": "10.1145/3652892.3700788",
+    "page": "494-507"
   }
 ]

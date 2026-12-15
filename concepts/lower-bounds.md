@@ -4,7 +4,7 @@ title: "Lower bounds"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["flp", "abraham-ren-xiang", "validity-of-consensus", "fast-byzantine-consensus", "opt-rbc", "paired-witness-broadcast", "crusader-rounds", "dgv-best-case", "fab-paxos", "authenticated-good-case", "network-agnostic-validity", "hydrangea", "masking-load", "eventual-knowledge", "cost-deciding", "mbrb-steps", "strong-efficiency", "weak-strong", "promise-equality", "covering-bound", "finite-lossless", "pullcast", "randomized-round-bound", "refined-quorums", "lamport-bounds", "oblivious-adversaries", "byz-generals", "easy-proofs", "mergeable-executions", "two-step-bounds"]
+cites: ["flp", "abraham-ren-xiang", "validity-of-consensus", "fast-byzantine-consensus", "opt-rbc", "paired-witness-broadcast", "crusader-rounds", "dgv-best-case", "fab-paxos", "authenticated-good-case", "network-agnostic-validity", "hydrangea", "masking-load", "eventual-knowledge", "cost-deciding", "mbrb-steps", "strong-efficiency", "weak-strong", "promise-equality", "covering-bound", "finite-lossless", "pullcast", "randomized-round-bound", "refined-quorums", "lamport-bounds", "oblivious-adversaries", "byz-generals", "easy-proofs", "mergeable-executions", "two-step-bounds", "border", "rank-majorization"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -15,6 +15,7 @@ relations:
   - { rel: related, target: concepts/early-stopping.md }
   - { rel: related, target: concepts/network-assumptions.md }
   - { rel: related, target: concepts/covering-design.md }
+  - { rel: related, target: concepts/selector-bound.md }
   - { rel: motivates, target: leads/broadcast-transfer.md }
   - { rel: motivates, target: leads/fast-rbc.md }
   - { rel: motivates, target: leads/two-waves.md }
@@ -59,4 +60,4 @@ Which assumption about the available messages would a faster protocol have to br
 
 ## Nearby concepts
 
-[Reliable broadcast](../concepts/reliable-broadcast.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Network assumptions](../concepts/network-assumptions.md) · [Covering design](../concepts/covering-design.md)
+[Reliable broadcast](../concepts/reliable-broadcast.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Network assumptions](../concepts/network-assumptions.md) · [Covering design](../concepts/covering-design.md) · [Selection probability bound](../concepts/selector-bound.md)

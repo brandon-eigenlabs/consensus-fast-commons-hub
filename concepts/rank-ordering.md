@@ -4,7 +4,7 @@ title: "Proposal ranking"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["das-setup-free", "reducer"]
+cites: ["das-setup-free", "reducer", "bottom-k", "border", "rank-majorization", "correlated-selection", "banyan"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -21,6 +21,7 @@ relations:
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: related, target: concepts/leader-election.md }
   - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/rank-conditioning.md }
   - { rel: motivates, target: leads/collision.md }
   - { rel: motivates, target: leads/row-distance.md }
   - { rel: motivates, target: leads/row-combination.md }
@@ -58,7 +59,12 @@ If two values have equal short keys, how do two receivers break the tie consiste
 
 - [Asynchronous Consensus without Trusted Setup or Public-Key Cryptography](../papers/das-setup-free.md) (2024)
 - [Hash-Based Asynchronous MVBA with Optimal Complexity and Near-Optimal Resilience](../papers/reducer.md) (2026)
+- [Tighter Estimation using Bottom-k Sketches](../papers/bottom-k.md) (2008)
+- [Implementation of Reduced Form Auctions: A Geometric Approach](../papers/border.md) (1991)
+- [Extreme Points and Majorization: Economic Applications](../papers/rank-majorization.md) (2021)
+
+[All related entries in the concept index](../concepts.md#rank-ordering)
 
 ## Nearby concepts
 
-[Wire encoding](../concepts/wire-encoding.md) · [Leader election](../concepts/leader-election.md) · [Input pacing](../concepts/input-pacing.md)
+[Wire encoding](../concepts/wire-encoding.md) · [Leader election](../concepts/leader-election.md) · [Input pacing](../concepts/input-pacing.md) · [Conditioning on the competing rank](../concepts/rank-conditioning.md)

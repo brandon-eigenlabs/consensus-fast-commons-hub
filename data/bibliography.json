@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-15T21:06:21Z",
+  "as_of": "2026-12-15T21:59:28Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "entries": [
@@ -4221,7 +4221,8 @@
         "fault-sets",
         "lower-bounds",
         "network-assumptions",
-        "execution-merging"
+        "execution-merging",
+        "hidden-slot"
       ],
       "relevance": "For each replay at observer 6, list the inputs to the honest group and the messages crossing into it. For every outgoing edge assigned to a faulty sender, identify the execution supplying that behavior. Check both directions for each participant that changes role.",
       "limitations": "The first argument assumes deterministic behavior. In ConsensusFast a finite replay also needs compatible ideal functionality replies, supported random choices and a legal continuation. Local equality of packet counts alone establishes none of these.",
@@ -4258,7 +4259,8 @@
         "fault-sets",
         "causal-paths",
         "message-adversary",
-        "execution-merging"
+        "execution-merging",
+        "hidden-slot"
       ],
       "relevance": "Write down exactly which observations each group must retain when one execution becomes two. Check that every delivery in the replay has a matching send. List the messages suppressed by faults separately from messages delayed until after 6 returns.",
       "limitations": "The merge in the weak-consensus argument uses synchronous rounds and omission faults. Which groups may be isolated, and when, is part of its definition. The message bound gives no nanosecond lower bound for a randomized asynchronous run.",
@@ -4739,6 +4741,169 @@
       ],
       "relevance": "Suppose two receivers use the same honest report locally. What forces the same voter to act in both cases? Fix that choice from the reporter and its original label, then use the uniqueness of the honest voter’s explicit vote. An ordinary use must still retain the designated voter in its group.",
       "limitations": "The paper relies on trusted components that enforce identifier discipline even at a faulty host. ConsensusFast has no such counter. A fixed label identifies a voter, while the proof separately needs an honest local action and a binding vote before it can conclude equality.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "bottom-k",
+      "title": "Tighter Estimation using Bottom-k Sketches",
+      "authors": [
+        "Edith Cohen",
+        "Haim Kaplan"
+      ],
+      "year": 2008,
+      "venue": "Proceedings of the VLDB Endowment 1(1)",
+      "identifiers": {
+        "url": "https://www.vldb.org/pvldb/vol1/1453884.pdf#page=5",
+        "doi": "10.14778/1453856.1453884"
+      },
+      "locators": [
+        {
+          "location": "§3 on p. 215 (PDF p. 3) and §5 on p. 217 (PDF p. 5), under Rank Conditioning. The appendix in the linked file starts on p. 225.",
+          "claim": "Condition on the kth smallest rank among all items except the item being tested. That item enters the bottom k exactly when its own rank is below the threshold. When it enters, the threshold is the next rank after the retained sample."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "rank-ordering",
+        "sampling-risk",
+        "side-information",
+        "rank-conditioning"
+      ],
+      "relevance": "Take k = 1. Hold the other eligible proposals fixed and call their minimum priority m. An independent uniform priority wins with probability m. Given that it wins, its priority is uniform below m. With seven leaders the competing minimum for the actual winner is the runner-up.",
+      "limitations": "The paper uses rank conditioning to estimate weights. In the reply calculation, an eligibility set chosen using private validations could change the conditional distribution. An ordering of seven fixed proposals alone supplies no distribution for the private values.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "border",
+      "title": "Implementation of Reduced Form Auctions: A Geometric Approach",
+      "authors": [
+        "Kim C. Border"
+      ],
+      "year": 1991,
+      "venue": "Econometrica 59(4)",
+      "identifiers": {
+        "url": "https://kylewoodward.com/blog-data/pdfs/references/border-econometrica-journal-of-the-econometric-society-1991A.pdf#page=4",
+        "doi": "10.2307/2938181"
+      },
+      "locators": [
+        {
+          "location": "§2 on p. 1176. Propositions 3.1–3.2 on p. 1178 (PDF p. 4). Lemma 5.1 and equations (5.4)–(5.5) on pp. 1179–1180 (PDF pp. 5–6).",
+          "claim": "One indivisible item can go to a bidder whose type belongs to a set A only when at least one bidder lies in A. With independent identical types and symmetric selection this gives a bound on the conditional winning probability integrated over A. Border proves that the family of such inequalities also suffices."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "side-information",
+        "sampling-risk",
+        "lower-bounds",
+        "rank-ordering",
+        "hidden-slot",
+        "selector-bound"
+      ],
+      "relevance": "A shuffled list with one hidden proposal and 25 private alternatives supplies 26 possible slots. Treat a single permitted prediction as the item. Average over a random relabeling to handle a rule that favors early slots. For an interval or measurable set of length a, the integral of the hit probability is at most [1−(1−a)²⁶]/26.",
+      "limitations": "The model needs the same-leader replay argument to justify at most one prediction for each fixed private list. The auction result supplies neither that argument nor the independence of private lists across peers. These assumptions enter at separate steps.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "rank-majorization",
+      "title": "Extreme Points and Majorization: Economic Applications",
+      "authors": [
+        "Andreas Kleiner",
+        "Benny Moldovanu",
+        "Philipp Strack"
+      ],
+      "year": 2021,
+      "venue": "Econometrica 89(4)",
+      "identifiers": {
+        "url": "https://www.econometricsociety.org/publications/econometrica/2021/07/01/extreme-points-and-majorization-economic-applications/file/ecta200309.pdf#page=9",
+        "doi": "10.3982/ECTA18312"
+      },
+      "locators": [
+        {
+          "location": "Equation (1) and the discussion of rearrangements on p. 1559 (PDF p. 3). §2.1 on pp. 1564–1565 (PDF pp. 8–9), especially Theorem 3, part 1.",
+          "claim": "The paper compares functions by the integrals of their largest values. For a symmetric monotone allocation of ranked items, the feasible interim rules are exactly those weakly majorized by matching higher types to higher qualities. With one valuable item and n bidders the comparison curve at quantile s is s to the power n−1."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "rank-ordering",
+        "sampling-risk",
+        "side-information",
+        "lower-bounds",
+        "rank-conditioning",
+        "selector-bound"
+      ],
+      "relevance": "Reverse priorities by setting s = 1−x. For 26 slots the curve becomes (1−x)²⁵. After sorting the hit probabilities, their largest values together cannot exceed the corresponding integral of this curve. This controls increasing convex costs such as the sixth power when all six predictions must hit.",
+      "limitations": "A peer may favor a middle priority or use the validation order. Establish the set inequalities for that rule first. Sorting preserves the one-peer integrals, but sorting six functions separately can change where they are simultaneously large.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "correlated-selection",
+      "title": "Optimality of Correlated Sampling Strategies",
+      "authors": [
+        "Mohammad Bavarian",
+        "Badih Ghazi",
+        "Elad Haramaty",
+        "Pritish Kamath",
+        "Ronald L. Rivest",
+        "Madhu Sudan"
+      ],
+      "year": 2020,
+      "venue": "Theory of Computing 16, article 12",
+      "identifiers": {
+        "url": "https://people.csail.mit.edu/rivest/pubs/BGHKX20.pdf#page=4",
+        "doi": "10.4086/toc.2020.v016a012"
+      },
+      "locators": [
+        {
+          "location": "Definition 2.1 and Lemma 2.2 on pp. 4–5. The MinHash rule in Algorithm 2 on p. 11.",
+          "claim": "Two players choose elements from their own sets without communication. For sets obtained by independent inclusion with the same probability per element, the proof orders elements by the other player’s chance of selecting them. A shared order gives a best response for each side. MinHash uses a shared random permutation."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "side-information",
+        "sampling-risk",
+        "rank-ordering",
+        "local-knowledge",
+        "hidden-slot"
+      ],
+      "relevance": "Condition on the true proposal and common setup. If the goal is that at least one peer chooses the proposal, try giving different peers different priority orders. A peer gains more from choosing a slot that all other peers are likely to miss. Compare a shared ordering with two opposite orderings on fresh lists.",
+      "limitations": "The paper optimizes agreement between players. The prediction problem has a planted common target, a fixed number of private alternatives and a different objective. The error formula for independent random sets cannot be used as a probability of skipping a reply.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "banyan",
+      "title": "Banyan: Fast Rotating Leader BFT",
+      "authors": [
+        "Yann Vonlanthen",
+        "Jakub Sliwinski",
+        "Massimo Albarello",
+        "Roger Wattenhofer"
+      ],
+      "year": 2024,
+      "venue": "Middleware 2024",
+      "identifiers": {
+        "url": "https://tik-old.ee.ethz.ch/file/2630cf3a7b5f0eafb2d7f4b36c3cb0e7/banyan.pdf#page=7",
+        "doi": "10.1145/3652892.3700788"
+      },
+      "locators": [
+        {
+          "location": "Parameters on PDF p. 2. Definitions 7.6–7.7 and Additions 2–4 on PDF p. 7. Algorithms 1–2, lines 28, 38–40, 56 and 63 on PDF pp. 8–9. Theorem 8.6 on PDF p. 10.",
+          "claim": "The rank-zero proposer includes its own fast vote. Fast finalization requires n−p votes. When progress continues without fast finalization, the protocol uses evidence from fast votes to establish which blocks remain eligible. The stated replica requirement is n ≥ 3f + 2p − 1 for 1 ≤ p ≤ f."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "fast-path",
+        "quorum-certificates",
+        "recovery-evidence",
+        "rank-ordering",
+        "leader-election",
+        "rank-conditioning"
+      ],
+      "relevance": "For n = 7, f = 2 and p = 1, the threshold is six votes including the proposer’s vote. This is a concrete way a proposer can reach a threshold with five peer votes. Trace what a lagging replica can verify about the rank-zero proposal and about competing votes before reusing that count.",
+      "limitations": "Banyan uses a shared beacon, signed blocks, transferable evidence and partial synchrony. Its rank is assigned to a proposer. The priority model ranks proposals partly hidden among private validations. Six votes in Banyan do not establish that the same reply can be omitted in a signature-free replay.",
       "verified_at": "2026-12-15"
     }
   ]

@@ -19,6 +19,8 @@ relations:
   - { rel: related, target: concepts/origin-evidence.md }
   - { rel: motivates, target: leads/local-signer.md }
   - { rel: motivates, target: leads/vote-before-receipt.md }
+  - { rel: motivates, target: leads/omitted-peer-evidence.md }
+  - { rel: related, target: negatives/predict-sixth.md }
   - { rel: related, target: negatives/omit-voter.md }
   - { rel: related, target: negatives/trust-voter.md }
 ---
@@ -39,9 +41,11 @@ If the same vote and acknowledgment arrive at 6 either way, how can 6 tell which
 
 - [Which participant can rely on its own vote?](../leads/local-signer.md)
 - [Which packet arrived before the acknowledgment?](../leads/vote-before-receipt.md)
+- [What evidence replaces the sixth peer’s response?](../leads/omitted-peer-evidence.md)
 
 ## Counterexamples and limits
 
+- [One favorable prediction rarely covers all 21 runs](../negatives/predict-sixth.md)
 - [Ordinary use must retain the designated voter](../negatives/omit-voter.md)
 - [Another receiver cannot assume the voter is honest](../negatives/trust-voter.md)
 

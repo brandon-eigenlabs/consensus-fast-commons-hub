@@ -4,7 +4,7 @@ title: "Leader election"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["das-setup-free", "oblivious-coin", "vaba", "ditto", "prioritized"]
+cites: ["das-setup-free", "oblivious-coin", "vaba", "ditto", "prioritized", "banyan"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -13,6 +13,7 @@ relations:
   - { rel: related, target: concepts/common-coin.md }
   - { rel: related, target: concepts/rank-ordering.md }
   - { rel: related, target: concepts/cover-gather.md }
+  - { rel: related, target: concepts/rank-conditioning.md }
   - { rel: motivates, target: leads/priority-coverage.md }
 ---
 
@@ -44,6 +45,8 @@ Could knowing a rank earlier let an adversary change which contenders qualify?
 - [Jolteon and Ditto: Network-Adaptive Efficient Consensus with Asynchronous Fallback](../papers/ditto.md) (2022)
 - [Prioritized-MVBA: A New Approach to Design an Optimal Asynchronous Byzantine Agreement Protocol](../papers/prioritized.md) (2024)
 
+[All related entries in the concept index](../concepts.md#leader-election)
+
 ## Nearby concepts
 
-[Common randomness](../concepts/common-coin.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Cover gather](../concepts/cover-gather.md)
+[Common randomness](../concepts/common-coin.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Cover gather](../concepts/cover-gather.md) · [Conditioning on the competing rank](../concepts/rank-conditioning.md)

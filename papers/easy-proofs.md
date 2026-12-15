@@ -14,7 +14,9 @@ relations:
   - { rel: related, target: concepts/lower-bounds.md }
   - { rel: related, target: concepts/network-assumptions.md }
   - { rel: related, target: concepts/execution-merging.md }
+  - { rel: related, target: concepts/hidden-slot.md }
   - { rel: motivates, target: leads/observer-replay.md }
+  - { rel: motivates, target: leads/omitted-peer-evidence.md }
 ---
 
 # Easy impossibility proofs for distributed consensus problems
@@ -44,9 +46,10 @@ The first argument assumes deterministic behavior. In ConsensusFast a finite rep
 ## Questions using this paper
 
 - [Which event could let 6 distinguish the two histories?](../leads/observer-replay.md)
+- [What evidence replaces the sixth peer’s response?](../leads/omitted-peer-evidence.md)
 
 ## Concepts
 
-[Indistinguishable histories](../concepts/indistinguishability.md) · [Causal paths](../concepts/causal-paths.md) · [Possible fault sets](../concepts/fault-sets.md) · [Lower bounds](../concepts/lower-bounds.md) · [Network assumptions](../concepts/network-assumptions.md) · [Merging executions](../concepts/execution-merging.md)
+[Indistinguishable histories](../concepts/indistinguishability.md) · [Causal paths](../concepts/causal-paths.md) · [Possible fault sets](../concepts/fault-sets.md) · [Lower bounds](../concepts/lower-bounds.md) · [Network assumptions](../concepts/network-assumptions.md) · [Merging executions](../concepts/execution-merging.md) · [Hidden proposal slot](../concepts/hidden-slot.md)
 
 [Bibliography](../data/bibliography.json) · [BibTeX](../data/bibliography.bib) · [CSL JSON](../data/bibliography.csl.json)

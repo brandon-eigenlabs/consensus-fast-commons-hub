@@ -433,7 +433,8 @@
       "leader-election",
       "rank-ordering",
       "hint-streaming",
-      "fallback"
+      "fallback",
+      "hidden-slot"
     ],
     "mechanism": "Form a preferred roster from a quorum at the start of the committee order. Choose a minimum among validated advertisements from that roster. Others can still send evidence and vote. Their later hint batches cover more low-ranked candidates to help reconstruct a row.",
     "evidence": "The author reports 121,770,048 ns on the public profile. The official result was 549,545,536 ns and Yukon rejected the entry.",
@@ -1111,7 +1112,8 @@
     "concepts": [
       "hint-streaming",
       "timing-margin",
-      "input-pacing"
+      "input-pacing",
+      "selector-bound"
     ],
     "parents": [
       "6dcbb17a-6a17-4aef-a532-6782a6b458e7"
@@ -1251,7 +1253,8 @@
       "timing-margin",
       "event-order",
       "hint-streaming",
-      "non-equivocation"
+      "non-equivocation",
+      "hidden-slot"
     ],
     "parents": [
       "597055b7-72f8-431a-ae4d-2a0b818723b5",
@@ -1332,7 +1335,8 @@
     "concepts": [
       "hint-streaming",
       "rank-ordering",
-      "side-information"
+      "side-information",
+      "hidden-slot"
     ],
     "parents": [
       "30d31164-2636-4644-8a1f-0498e138d754"
@@ -1860,7 +1864,8 @@
       "row-reuse",
       "johnson-graph",
       "required-vote",
-      "designated-voter"
+      "designated-voter",
+      "hidden-slot"
     ],
     "parents": [
       "36d15460-c822-41a4-a07a-3b23262b03d1",

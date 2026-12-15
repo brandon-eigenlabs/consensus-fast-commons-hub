@@ -16,6 +16,7 @@ relations:
   - { rel: related, target: concepts/designated-voter.md }
   - { rel: motivates, target: leads/local-signer.md }
   - { rel: motivates, target: leads/ordered-local-voters.md }
+  - { rel: motivates, target: leads/omitted-peer-evidence.md }
 ---
 
 # Velisarios: Byzantine Fault-Tolerant Protocols Powered by Coq
@@ -46,6 +47,7 @@ The certificate argument requires evidence from distinct sources for the certifi
 
 - [Which participant can rely on its own vote?](../leads/local-signer.md)
 - [Which earlier voters must a second local voter retain?](../leads/ordered-local-voters.md)
+- [What evidence replaces the sixth peer’s response?](../leads/omitted-peer-evidence.md)
 
 ## Concepts
 

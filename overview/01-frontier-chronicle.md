@@ -47,3 +47,7 @@ A [two-receiver exercise](https://brandon-eigenlabs.github.io/consensus-fast-com
 The same report from 5 and the same five votes can lead 3 and 6 to [different conclusions about one group](../voter.md#example). See [why a competing group has to include 3](../voter.md#ordinary). Use [Velisarios](../papers/velisarios.md) to ask where the vote originated and [Bythos](../papers/bythos.md) to track which messages had already arrived. Then try a second local voter in [two competing groups](../voter.md#ordered).
 
 [Recompute the paired comparison](../comparison.md#repeat) of the two approaches. The model produced 72 instances where a saving on withholding still cost time after accounting for the other behaviors.
+
+## Can a peer predict which reply will matter?
+
+[Switch the proposal](../priority.md#try) while keeping the peer’s list unchanged. [Which two histories must be replayable?](../priority.md#premise) With a single eligible leader, the [order comparison](../predict.md#orders) shows how the same success rate for each peer can give a different chance that anyone succeeds at all. The [calculation with seven leaders](../clipped.md) gives an upper estimate under stronger sampling assumptions.

@@ -4,7 +4,7 @@ title: "Sampling risk"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["probabilistic-quorums", "scalable-brb", "dynamic-brb", "scalable-accountability"]
+cites: ["probabilistic-quorums", "scalable-brb", "dynamic-brb", "scalable-accountability", "bottom-k", "border", "rank-majorization", "correlated-selection"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -15,6 +15,8 @@ relations:
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/quorum-load.md }
   - { rel: related, target: concepts/verification.md }
+  - { rel: related, target: concepts/rank-conditioning.md }
+  - { rel: related, target: concepts/selector-bound.md }
   - { rel: motivates, target: leads/sampling-guard.md }
   - { rel: motivates, target: leads/launch-margin.md }
   - { rel: related, target: negatives/timing-reversal.md }
@@ -52,7 +54,10 @@ When one identity is the last possible witness, what happens on a sample that mi
 - [Scalable Byzantine Reliable Broadcast](../papers/scalable-brb.md) (2019)
 - [Dynamic Probabilistic Reliable Broadcast](../papers/dynamic-brb.md) (2025)
 - [Scalable Accountable Byzantine Agreement and Beyond](../papers/scalable-accountability.md) (2026)
+- [Tighter Estimation using Bottom-k Sketches](../papers/bottom-k.md) (2008)
+
+[All related entries in the concept index](../concepts.md#sampling-risk)
 
 ## Nearby concepts
 
-[Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Quorum load](../concepts/quorum-load.md) · [Lean certificate and replay](../concepts/verification.md)
+[Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Quorum load](../concepts/quorum-load.md) · [Lean certificate and replay](../concepts/verification.md) · [Conditioning on the competing rank](../concepts/rank-conditioning.md) · [Selection probability bound](../concepts/selector-bound.md)

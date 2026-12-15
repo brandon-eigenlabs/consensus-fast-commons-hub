@@ -4,7 +4,7 @@ title: "Side information"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["zero-error-side", "index-coding", "coded-index", "optimal-exchange", "early-exchange", "promise-equality", "finite-lossless"]
+cites: ["zero-error-side", "index-coding", "coded-index", "optimal-exchange", "early-exchange", "promise-equality", "finite-lossless", "bottom-k", "border", "rank-majorization", "correlated-selection"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -28,10 +28,14 @@ relations:
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/covering-design.md }
+  - { rel: related, target: concepts/rank-conditioning.md }
+  - { rel: related, target: concepts/hidden-slot.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
   - { rel: motivates, target: leads/row-distance.md }
   - { rel: motivates, target: leads/last-hint.md }
   - { rel: motivates, target: leads/final-code.md }
+  - { rel: motivates, target: leads/diverse-predictions.md }
+  - { rel: related, target: negatives/overlapping-predictions.md }
   - { rel: related, target: negatives/binding.md }
 ---
 
@@ -54,8 +58,11 @@ Could the primary resolve a promise that another receiver still cannot interpret
 - [Can another batch speed up the last vote?](../leads/last-hint.md)
 - [When can one byte bind a vote?](../leads/final-code.md)
 
+[All related entries in the concept index](../concepts.md#side-information)
+
 ## Counterexamples and limits
 
+- [The number of correct predictions does not determine coverage](../negatives/overlapping-predictions.md)
 - [One final byte cannot identify every fresh value](../negatives/binding.md)
 
 ## Submission studies
@@ -80,4 +87,4 @@ Could the primary resolve a promise that another receiver still cannot interpret
 
 ## Nearby concepts
 
-[Confusability](../concepts/confusability.md) · [Document exchange](../concepts/document-exchange.md) · [Hint streams](../concepts/hint-streaming.md) · [Local knowledge](../concepts/local-knowledge.md) · [Wire encoding](../concepts/wire-encoding.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md)
+[Confusability](../concepts/confusability.md) · [Document exchange](../concepts/document-exchange.md) · [Hint streams](../concepts/hint-streaming.md) · [Local knowledge](../concepts/local-knowledge.md) · [Wire encoding](../concepts/wire-encoding.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [Conditioning on the competing rank](../concepts/rank-conditioning.md) · [Hidden proposal slot](../concepts/hidden-slot.md)
