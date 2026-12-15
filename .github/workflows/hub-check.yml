@@ -17,9 +17,9 @@ name: hub-check
 #
 on:
   pull_request_target:
-    branches: [next]
+    branches: [main, next]
   push:
-    branches: [next]
+    branches: [main, next]
 permissions:
   contents: read
 concurrency:
@@ -78,22 +78,34 @@ jobs:
         env:
           EVENT: ${{ github.event_name }}
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
-        # Exit codes (https://github.com/research-common/research-commons-hub-template/blob/9b0b4ef/docs/CLI-CONTRACT.md 2.3): 0 admitted · 1 an object refused ·
-        # 2 the check could not start · 3 admission of some object could not be decided.
-        # Every non-zero code fails the job.
-        #
-        # Without --base the policy is read at HEAD (H-12). On a push to next that is next's own
-        # policy, so a full check of the pushed tree is correct when the previous commit is
-        # unknown (first push, force push). On a pull request HEAD is the PR head: running
-        # without the base would judge the PR under its own hub-policy.json. That case fails
-        # closed with exit 2 (could not start) instead.
+          CREATED: ${{ github.event.created }}
+        shell: bash
         run: |
-          if [ -n "$BASE" ] && [ "$BASE" != "0000000000000000000000000000000000000000" ] \
-             && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
-            exec "$RUNNER_TEMP/commons" hub check --base "$BASE"
+          set -euo pipefail
+          args=(--json)
+          if [[ "$EVENT" == push && "$CREATED" == true && "$BASE" == 0000000000000000000000000000000000000000 ]]; then
+            echo "Checking the whole tree on a new branch"
+          elif [[ "$EVENT" =~ ^(push|pull_request_target)$ && "$BASE" =~ ^[0-9a-f]{40}$ ]] && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            args=(--json --base "$BASE")
+          else
+            echo "::error::Cannot verify the previous tree for this change"
+            exit 2
           fi
-          if [ "$EVENT" = "push" ]; then
-            exec "$RUNNER_TEMP/commons" hub check
-          fi
-          echo "::error::base commit '$BASE' is not available for this $EVENT run; refusing to check the change under its own policy (CLI-CONTRACT H-12)."
-          exit 2
+          report="$RUNNER_TEMP/check.json"
+          result=0
+          "$RUNNER_TEMP/commons" hub check "${args[@]}" >"$report" || result=$?
+          jq -c '.counts, .objects[]?' "$report"
+          if (( result != 0 )); then exit "$result"; fi
+          jq -e '
+            (.objects | type == "array") and
+            (.counts.refused == 0 and .counts.could_not_check == 0) and
+            (.counts.not_applied == 0 or
+              (.counts.not_applied == (.objects|length) and
+               (all(.objects[]; .labels == ["control-plane change: needs maintainer review"])))) and
+            (all(.objects[];
+              (.actor.state != "denied" and .actor.state != "unknown") and
+              (all(.labels[]?; . != "unreferenced" and . != "FORK" and . != "detached"))))
+          ' "$report" >/dev/null || {
+            echo "::error::Review the object labels and admission report"
+            exit 1
+          }
