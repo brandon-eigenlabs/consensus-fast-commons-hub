@@ -1,0 +1,81 @@
+---
+id: "fd274d59"
+title: "Lock a candidate before reliable broadcast · fd274d59"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: ["5f1975e5-18bc-4c14-9e00-ecdec7da7751", "c1ae53ed-88a6-4616-b670-f41af5822375", "e59893bc-9373-4672-a2e0-a7f6a8fbd579"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/fallback.md }
+  - { rel: related, target: concepts/indistinguishability.md }
+  - { rel: motivates, target: leads/commit-bridge.md }
+  - { rel: motivates, target: leads/binding-prefix.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
+---
+
+# Lock a candidate before reliable broadcast · fd274d59
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `fd274d59-d076-4fdf-8eb9-0b1a71598acf` |
+| Date in UTC | 2026-12-08 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 165,962,848 ns |
+| Matched candidate commit | `b86548a1bc1b9c29fcf29b038c7fbdaf9dbbfa37` |
+
+[Index row](../index.md#s-fd274d59) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+A participant marks a value after seeing a quorum of matching candidates. A quorum of matching marks lets a receiver return a validated value. Lock rules carry the possible decision into reliable broadcast.
+
+## Evidence
+
+Yukon recorded 165,962,848 ns. The submission describes four message delays for the candidate-and-mark path, alongside the two-delay unanimous path.
+
+## Limits
+
+A participant that issued a blank mark must account for values that could still have a quorum. Picking an unrelated fallback value could violate agreement.
+
+## Next test
+
+How much of the candidate and mark evidence could travel in an earlier vote?
+
+## Concepts
+
+[Optimistic decisions](../concepts/fast-path.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Fallback and locks](../concepts/fallback.md) · [Indistinguishable histories](../concepts/indistinguishability.md)
+
+## Dependencies recorded by Yukon
+
+The lineage dataset distinguishes declared dependencies from applied attribution. A listed dependency alone establishes no award.
+
+- [5f1975e5 · Decide on unanimous direct votes](../submissions/5f1975e5.md) · accepted
+- [c1ae53ed · Deliver after every participant echoes](../submissions/c1ae53ed.md) · accepted
+- [e59893bc](../submissions/e59893bc.md) · accepted
+
+## Questions drawing on this study
+
+- [Can an early decision survive a partial view?](../leads/commit-bridge.md)
+- [At which event does a single recovery value become inevitable?](../leads/binding-prefix.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [5f1975e5](../submissions/5f1975e5.md) · [c1ae53ed](../submissions/c1ae53ed.md) · [efad9306](../index.md#s-efad9306) · [e59893bc](../submissions/e59893bc.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

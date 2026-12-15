@@ -1,0 +1,68 @@
+---
+id: "protocol-refinement"
+title: "Protocol refinement"
+role: concept
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: ["paxos-epr", "verified-stellar", "holistic-verification", "quorum-trees", "reconfigurable-quorums", "abstract-bft", "velisarios", "bythos", "ckps", "dumbo-mvba"]
+submissions: []
+relations:
+  - { rel: derives-from, target: concepts.md }
+  - { rel: related, target: deferred.md }
+  - { rel: related, target: submissions/66b5ac53.md }
+  - { rel: related, target: submissions/36d15460.md }
+  - { rel: related, target: submissions/3cefc635.md }
+  - { rel: related, target: submissions/4629e43b.md }
+  - { rel: related, target: concepts/verification.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/retained-evidence.md }
+  - { rel: related, target: concepts/binding.md }
+  - { rel: related, target: concepts/probabilistic-liveness.md }
+  - { rel: related, target: concepts/decision-conditions.md }
+  - { rel: related, target: concepts/validation-spread.md }
+  - { rel: motivates, target: leads/binding-symbol.md }
+  - { rel: motivates, target: leads/local-commit.md }
+  - { rel: related, target: negatives/unbound-symbol.md }
+---
+
+# Protocol refinement
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+Prove that concrete actions implement permitted abstract steps. When one message can serve several purposes, the proof must explain its effect on the abstract state under each interpretation. A property of abstract commitments alone may leave the progress of the concrete handlers open.
+
+## Check the assumption
+
+What permanent abstract fact follows from the receiver’s last acknowledgment?
+
+[When does a vote with no value count?](../deferred.md)
+
+## Questions to investigate
+
+- [Can a short vote count without the receiver checking the advertised value?](../leads/binding-symbol.md)
+- [What can a local commitment establish when the last five acknowledgments arrive?](../leads/local-commit.md)
+
+## Counterexamples and limits
+
+- [A symbol without an advertisement check can support the wrong value](../negatives/unbound-symbol.md)
+
+## Submission studies
+
+- [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
+- [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
+- [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
+- [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
+
+## Papers
+
+- [Paxos Made EPR: Decidable Reasoning about Distributed Protocols](../papers/paxos-epr.md) (2017)
+- [On the Formal Verification of the Stellar Consensus Protocol](../papers/verified-stellar.md) (2020)
+- [Holistic Verification of Blockchain Consensus](../papers/holistic-verification.md) (2022)
+- [Quorum Tree Abstractions of Consensus Protocols](../papers/quorum-trees.md) (2023)
+- [Reconfigurable Heterogeneous Quorum Systems](../papers/reconfigurable-quorums.md) (2023)
+
+[All related entries in the concept index](../concepts.md#protocol-refinement)
+
+## Nearby concepts
+
+[Lean certificate and replay](../concepts/verification.md) · [Order of local events](../concepts/event-order.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Binding a vote](../concepts/binding.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Eventual spread of validation](../concepts/validation-spread.md)

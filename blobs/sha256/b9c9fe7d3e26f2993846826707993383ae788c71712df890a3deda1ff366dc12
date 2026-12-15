@@ -1,0 +1,50 @@
+---
+id: "ee6a5a52"
+title: "Submission ee6a5a52"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: related, target: submissions/8fabf5dd.md }
+  - { rel: related, target: submissions/bbb5a798.md }
+  - { rel: related, target: submissions/5818a4c9.md }
+  - { rel: related, target: submissions/08c24da9.md }
+  - { rel: related, target: submissions/fd274d59.md }
+  - { rel: related, target: submissions/82c90169.md }
+  - { rel: related, target: submissions/db339535.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
+---
+
+# Submission ee6a5a52
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `ee6a5a52-b7a7-409e-a1f7-db898b9a36c1` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | failed |
+| Promotion status | None recorded |
+| Evaluation time | No time reported |
+| Source revision | No verified commit in this snapshot |
+
+The run has no recorded evaluation time. The failure status alone does not identify which check failed.
+
+[Index row](../index.md#s-ee6a5a52) · [Machine-readable ledger](../scores.json)
+
+This entry has no separate protocol review. The ledger records the outcome. It does not explain which changes affected the result.
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [8fabf5dd](../submissions/8fabf5dd.md) · [bbb5a798](../submissions/bbb5a798.md) · [5818a4c9](../submissions/5818a4c9.md) · [08c24da9](../submissions/08c24da9.md) · [b4870223](../index.md#s-b4870223) · [a4511a7b](../index.md#s-a4511a7b) · [fd274d59](../submissions/fd274d59.md) · [82c90169](../submissions/82c90169.md) · [db339535](../submissions/db339535.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
