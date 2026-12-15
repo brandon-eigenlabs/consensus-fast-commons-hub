@@ -694,5 +694,246 @@
     "container-title": "CONCUR 2019, LIPIcs 140",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CONCUR.2019.33",
     "DOI": "10.4230/LIPIcs.CONCUR.2019.33"
+  },
+  {
+    "id": "binding-crusader",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Ben-David",
+        "given": "Naama"
+      },
+      {
+        "family": "Yandamuri",
+        "given": "Sravya"
+      }
+    ],
+    "title": "Efficient and Adaptively Secure Asynchronous Binary Agreement via Binding Crusader Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "ACM PODC 2022",
+    "URL": "https://opencryptology.org/2022/711",
+    "DOI": "10.1145/3519270.3538426",
+    "page": "381-391"
+  },
+  {
+    "id": "crusader-rounds",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Ben-David",
+        "given": "Naama"
+      },
+      {
+        "family": "Stern",
+        "given": "Gilad"
+      },
+      {
+        "family": "Yandamuri",
+        "given": "Sravya"
+      }
+    ],
+    "title": "On the Round Complexity of Asynchronous Crusader Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "OPODIS 2023, LIPIcs 286",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2023.29",
+    "DOI": "10.4230/LIPIcs.OPODIS.2023.29"
+  },
+  {
+    "id": "connected-consensus",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Attiya",
+        "given": "Hagit"
+      },
+      {
+        "family": "Welch",
+        "given": "Jennifer L."
+      }
+    ],
+    "title": "Multi-Valued Connected Consensus: A New Perspective on Crusader Agreement and Adopt-Commit",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "OPODIS 2023, LIPIcs 286",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2023.6",
+    "DOI": "10.4230/LIPIcs.OPODIS.2023.6"
+  },
+  {
+    "id": "graded-dispersal",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Asharov",
+        "given": "Gilad"
+      },
+      {
+        "family": "Chandramouli",
+        "given": "Anirudh"
+      }
+    ],
+    "title": "Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "ITCS 2025, LIPIcs 325",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ITCS.2025.1",
+    "DOI": "10.4230/LIPIcs.ITCS.2025.1"
+  },
+  {
+    "id": "abel",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Asharov",
+        "given": "Gilad"
+      }
+    ],
+    "title": "ABEL: Perfect Asynchronous Byzantine Extension from List-Decoding",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "DISC 2025, LIPIcs 356",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.1",
+    "DOI": "10.4230/LIPIcs.DISC.2025.1"
+  },
+  {
+    "id": "random-asynchrony",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Danezis",
+        "given": "George"
+      },
+      {
+        "family": "Komatovic",
+        "given": "Jovan"
+      },
+      {
+        "family": "Kokoris-Kogias",
+        "given": "Lefteris"
+      },
+      {
+        "family": "Sonnino",
+        "given": "Alberto"
+      },
+      {
+        "family": "Zablotchi",
+        "given": "Igor"
+      }
+    ],
+    "title": "Byzantine Consensus in the Random Asynchronous Model",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "DISC 2025, LIPIcs 356",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.28",
+    "DOI": "10.4230/LIPIcs.DISC.2025.28"
+  },
+  {
+    "id": "finite-counter-verification",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Bertrand",
+        "given": "Nathalie"
+      },
+      {
+        "family": "Ghorpade",
+        "given": "Pranav"
+      },
+      {
+        "family": "Rubin",
+        "given": "Sasha"
+      }
+    ],
+    "title": "Parameterized Verification of Asynchronous Round-Based Distributed Algorithms via Reduction to Finite-Counter Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "CONCUR 2026, LIPIcs 391",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CONCUR.2026.20",
+    "DOI": "10.4230/LIPIcs.CONCUR.2026.20"
+  },
+  {
+    "id": "supported-broadcast",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Attiya",
+        "given": "Hagit"
+      },
+      {
+        "family": "Kolegain",
+        "given": "Yao David"
+      },
+      {
+        "family": "Labourel",
+        "given": "Arnaud"
+      },
+      {
+        "family": "Milani",
+        "given": "Alessia"
+      }
+    ],
+    "title": "Asynchronous Byzantine Lattice Agreement with Logarithmic Response Time and Optimal Resilience",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2611.27663",
+    "URL": "https://arxiv.org/abs/2611.27663",
+    "DOI": "10.48550/arXiv.2611.27663"
   }
 ]

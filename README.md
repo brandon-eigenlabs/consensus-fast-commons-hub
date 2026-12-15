@@ -1,10 +1,12 @@
 # ConsensusFast research library
 
-**Edition 002** · 23 papers · 28 case studies · 20 concepts · 8 research questions
+**Edition 003** · 31 papers · 35 case studies · 21 concepts · 13 research questions
 
-One message delay on a 20% maximum can move the score by 10 ms. Several later optimizations compete over a few microseconds. Use this notebook to distinguish the gains from changing a decision rule, moving a message earlier, or fitting a reference into fewer bytes.
+An early vote can save one delivery and still lead to a slower agreement. Follow a pair of public experiments in which 25 bytes changed the order of two local events. Then check which of the underlying arguments survive arbitrary delivery orders.
 
 [How the frontier moved](history.md) · [Comparing theorems](reading.md) · [Proof obligations](evidence.md) · [When to close a hint stream](hint-experiment.md)
+
+[How 25 bytes can change a vote](timing-margin.md) · [When can a receiver use a shorter message?](proof-experiments.md) · [Edition notes](editions.md)
 
 ## Choose a starting point
 
@@ -18,10 +20,13 @@ One message delay on a 20% maximum can move the score by 10 ms. Several later op
 
 ### Field notes
 
+- [What changed in the library](editions.md)
 - [Where a faster ConsensusFast decision can safely come from](evidence.md)
 - [When should an empty hint stream close?](hint-experiment.md)
 - [How the ConsensusFast protocols got faster](history.md)
+- [When can a receiver use a shorter message?](proof-experiments.md)
 - [Reading the fast path against the agreement contract](reading.md)
+- [How 25 bytes can change a vote](timing-margin.md)
 
 ## What changed the critical path?
 
@@ -44,9 +49,9 @@ The diagram summarizes the roles of these paths. The [proof guide](model.md) exp
 
 ## Follow the evidence
 
-Captured 2026-12-15 at 08:21 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **319** records. Of these, **276** have scores. The lowest published value in this selection is **121,765,568 ns** ([`6dcbb17a`](submissions.md#s-6dcbb17a)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
+Captured 2026-12-15 at 09:20 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **322** records. Of these, **279** have scores. The lowest published value in this selection is **121,666,448 ns** ([`5be852ee`](submissions.md#s-5be852ee)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
 
 - **Read** the [papers](papers.md), [submission studies](submissions.md), [concept guide](concepts.md) and [research questions](leads.md).
 - **Import** [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) or the [annotated bibliography](bibliography.json).
-- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 370 nodes and 344 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
-- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-002) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-002). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.
+- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 387 nodes and 483 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
+- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-003) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-003). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.

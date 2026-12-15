@@ -119,6 +119,27 @@
     "public_commit": "2ac01af8dac58647ee640d9a6ae292c90c458730"
   },
   {
+    "id": "7f439355-10ef-4568-aae3-4942a3b2fe3b",
+    "title": "Combine the first input with its sender’s early vote",
+    "date": "2026-12-08",
+    "status": "accepted",
+    "score": 141872240,
+    "concepts": [
+      "fast-path",
+      "wire-encoding",
+      "external-validity",
+      "probabilistic-liveness"
+    ],
+    "mechanism": "When the first committee member has validated its proposal and has no earlier commitment, it sends the input and its early vote together. It records both locally at send time and delays a separate support announcement until it has a quorum of inputs.",
+    "evidence": "The author reports that the last honest receiver handled one fewer message in the public honest-behaving case. Yukon recorded 141,872,240 ns, a 16,000 ns improvement over the promoted parent.",
+    "caveat": "The combined message commits the sender to an early choice. Recording the choice only when the message returns to its sender would leave a window for a conflicting local action.",
+    "lead": "Compare combining the vote with the opening packet against sending it separately. Does removing a receiver event also remove an ordering signal that another participant needs?",
+    "parents": [
+      "054999c1-9674-4b8d-be5d-5f6d7933747d"
+    ],
+    "public_commit": "c28479109981fd7ed57298b63e7e68612740690c"
+  },
+  {
     "id": "8fabf5dd-4969-4fad-8b46-0c06666e72c8",
     "title": "Find the minimum shared by candidate rows",
     "date": "2026-12-09",
@@ -284,6 +305,48 @@
     "public_commit": "0e14307c58c60ffb2a5412f8017521f4ff5ce150"
   },
   {
+    "id": "6bf452f6-4395-43ff-9184-cc17bda9fd44",
+    "title": "Limit padding to separate successive transmissions",
+    "date": "2026-12-09",
+    "status": "accepted",
+    "score": 121799952,
+    "concepts": [
+      "input-pacing",
+      "wire-encoding",
+      "progress-estimation",
+      "split-brain",
+      "timing-margin"
+    ],
+    "mechanism": "Map the first encoded byte into 23 padding lengths. For a 64-byte input, the resulting frames occupy 138 to 160 bytes. Six of the longest copies use 960 bytes, below the 966 bytes needed for seven of the shortest. The early-vote logic uses this separation to narrow possible arrival orders.",
+    "evidence": "The author reports a 6,768 ns saving on public inputs. The official 121,799,952 ns improved on the promoted parent by 16 ns.",
+    "caveat": "The six-byte gap compares serialization from a common starting point. Release delays, a busy downlink and a different payload width can change the receive order.",
+    "lead": "Check the smallest gap between adjacent transmissions for every receiver. Repeat after adding one queued frame and delaying the sender’s release.",
+    "parents": [
+      "452a832d-bff6-4f6b-a32c-c8221c0564dc"
+    ],
+    "public_commit": "6a1204132a82cc25967dcea372015b2d78110e0f"
+  },
+  {
+    "id": "e4fae483-5649-4028-913b-7bca201eb7c5",
+    "title": "Restrict preferred nominations while retaining every voter",
+    "date": "2026-12-10",
+    "status": "rejected",
+    "score": 549545536,
+    "concepts": [
+      "leader-election",
+      "rank-ordering",
+      "hint-streaming",
+      "fallback"
+    ],
+    "mechanism": "Form a preferred roster from a quorum at the start of the committee order. Choose a minimum among validated advertisements from that roster. Others can still send evidence and vote. Their later hint batches cover more low-ranked candidates to help reconstruct a row.",
+    "evidence": "The author reports 121,770,048 ns on the public profile. The official result was 549,545,536 ns and Yukon rejected the entry.",
+    "caveat": "A receiver can know which senders are preferred while still lacking a value or its supporting hints. The aggregate score cannot identify which event caused the slowdown.",
+    "lead": "Delay a preferred advertisement at just one receiver. Compare the first point at which that receiver can identify, validate and support the same candidate as its peers.",
+    "parents": [
+      "733b233d-7ec7-4847-8547-8d3e0e3a8143"
+    ]
+  },
+  {
     "id": "6c890c93-917a-4e73-a84e-17a1591b184b",
     "title": "Separate the release time from the cost per recipient",
     "date": "2026-12-11",
@@ -324,6 +387,28 @@
       "69f7f6d4-dc81-4cb6-87b0-86cb0c4649fd"
     ],
     "public_commit": "e90cc7da49acb98c2baeea70f04051a0d51539bb"
+  },
+  {
+    "id": "28c427b2-b9e1-4545-a24c-172cd2b4edff",
+    "title": "Move priority from frame length to bounded release work",
+    "date": "2026-12-14",
+    "status": "rejected",
+    "score": 121816368,
+    "concepts": [
+      "input-pacing",
+      "progress-estimation",
+      "rank-ordering",
+      "fast-path",
+      "timing-margin"
+    ],
+    "mechanism": "Send unpadded advertisements. Use a bounded number of hash requests to stagger their release by a leading value word and a sender-specific cap. Compare the possible release slots of unseen smaller values with later received announcements before attempting an early vote.",
+    "evidence": "Yukon recorded 121,816,368 ns. This improved on the related variable-padding attempt at 297,520,332 ns but remained 46,576 ns above the promoted base.",
+    "caveat": "The estimate can account for serialization yet still miss a delayed peer. The cap limits the local scheduling work. It places no bound on network delay.",
+    "lead": "Hold the value order fixed and compare one delay at release with an equal delay spread over several transmissions. Which receivers change their vote?",
+    "parents": [
+      "30d31164-2636-4644-8a1f-0498e138d754",
+      "d63ef864-ff84-42b4-9b3b-29e03878c037"
+    ]
   },
   {
     "id": "63a94a20-68a8-4fac-abdd-84d3865f2bd7",
@@ -586,5 +671,78 @@
       "6a1f3ca7-b064-47ed-b023-92e7c18abe93",
       "45519729-9095-44c3-9d2e-ddff8a6cb338"
     ]
+  },
+  {
+    "id": "ee64fa09-300e-4fbc-ae5b-acf12fe4ac65",
+    "title": "Use a trailing vote or ping to time a preferred advertisement",
+    "date": "2026-12-15",
+    "status": "rejected",
+    "score": 505190888,
+    "concepts": [
+      "input-pacing",
+      "progress-estimation",
+      "hint-streaming",
+      "fast-path",
+      "timing-margin"
+    ],
+    "mechanism": "Two preferred senders transmit long opening frames followed by a short vote or ping. A third sender supplies a reserve value. Followers compare the order of locally delivered hints and trailing messages to choose among validated advertisements. The usual vote and group rules still govern decisions.",
+    "evidence": "The author reports a public improvement from 121,759,536 to 121,693,408 ns. The official result was 505,190,888 ns and Yukon rejected the entry.",
+    "caveat": "An early trailing message can suggest that fewer copies were sent. Queueing can reverse the comparison at one receiver. Conflicting early choices can cost much more than the saved processing step.",
+    "lead": "Record the gap between each trailing message and the local hint. Which small shifts let two honest receivers make different early choices?",
+    "parents": [
+      "6dcbb17a-6a17-4aef-a532-6782a6b458e7",
+      "8fabf5dd-4969-4fad-8b46-0c06666e72c8",
+      "19dc647e-c1fa-41ad-aaec-07ba37a96291"
+    ]
+  },
+  {
+    "id": "68086856-ebaf-4beb-9b9d-329c88ee8e4e",
+    "title": "Widen the timing margin before choosing a backup",
+    "date": "2026-12-15",
+    "status": "accepted",
+    "score": 121694528,
+    "concepts": [
+      "input-pacing",
+      "progress-estimation",
+      "external-validity",
+      "fallback",
+      "timing-margin"
+    ],
+    "mechanism": "Shorten the primary opening frame from 635 to 610 bytes for a 64-byte value. An early primary vote lets the second sender prefer its own validated advertisement. A reserve advertisement can let other followers resolve the backup choice before their next hint. The selection function filters the locally validated advertisements.",
+    "evidence": "The author reports 121,679,216 ns on the public profile. Yukon promoted the implementation at 121,694,528 ns, 71,040 ns below the official score of its source parent.",
+    "caveat": "Several changes moved together, including reserve release work and hint timing. The score cannot isolate any one change. A trailing vote can affect preference but supplies no evidence that other receivers saw the advertisement.",
+    "lead": "Test how much relative delay each receiver can absorb before its preferred candidate changes. Include a missing primary, a late backup and different validation orders.",
+    "parents": [
+      "6dcbb17a-6a17-4aef-a532-6782a6b458e7",
+      "ee64fa09-300e-4fbc-ae5b-acf12fe4ac65",
+      "8fabf5dd-4969-4fad-8b46-0c06666e72c8",
+      "19dc647e-c1fa-41ad-aaec-07ba37a96291"
+    ],
+    "public_commit": "9a8f6225d54811420a7ef0eebb32b63eba57ab21"
+  },
+  {
+    "id": "5be852ee-99df-4593-803e-662ae791aff5",
+    "date": "2026-12-15",
+    "score": 121666448,
+    "status": "accepted",
+    "title": "Let the backup advertisement mark the voting window",
+    "concepts": [
+      "input-pacing",
+      "timing-margin",
+      "fast-path",
+      "hint-streaming",
+      "external-validity"
+    ],
+    "parents": [
+      "6dcbb17a-6a17-4aef-a532-6782a6b458e7",
+      "ee64fa09-300e-4fbc-ae5b-acf12fe4ac65",
+      "8fabf5dd-4969-4fad-8b46-0c06666e72c8",
+      "19dc647e-c1fa-41ad-aaec-07ba37a96291"
+    ],
+    "mechanism": "The reserve already knows its own input. It can compare the opening advertisements from two priority senders with their trailing vote and ping. In other roles a local hint still marks a checkpoint. Shorter frames and staggered releases let this comparison happen earlier. The fast vote remains restricted to locally validated advertisements.",
+    "evidence": "Yukon promoted this entry at 121,666,448 ns. Its direct Git parent was 68086856, a difference of 28,080 ns. The author also reports a public 121,653,776 ns and compares with the older record 6dcbb17a.",
+    "caveat": "The comparison with 6dcbb17a includes several changes to the selection rule, timing and chunk contents. A receiver has only local observations. A peer can send a different value elsewhere or remain silent.",
+    "lead": "Analyze the reserve separately from the other receivers. Compare the early release with the original checkpoint while holding message contents and the validated set fixed.",
+    "public_commit": "ebac57528f985cf61fa3c89c4e6b1075e8d0e5fd"
   }
 ]

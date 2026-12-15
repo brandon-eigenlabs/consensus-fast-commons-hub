@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-28 curated case studies from [the 319-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+35 curated case studies from [the 322-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -12,6 +12,7 @@
 | [`5f1975e5`](submissions.md#s-5f1975e5) | Decide on unanimous direct votes | 187,385,040 | accepted |
 | [`fd274d59`](submissions.md#s-fd274d59) | Lock a candidate before reliable broadcast | 165,962,848 | accepted |
 | [`82c90169`](submissions.md#s-82c90169) | Decide inside a group when peers are silent | 144,232,512 | accepted |
+| [`7f439355`](submissions.md#s-7f439355) | Combine the first input with its sender’s early vote | 141,872,240 | accepted |
 | [`8fabf5dd`](submissions.md#s-8fabf5dd) | Find the minimum shared by candidate rows | 132,386,032 | accepted |
 | [`bbb5a798`](submissions.md#s-bbb5a798) | Keep two honest lists and send shorter rows | 132,093,040 | accepted |
 | [`5818a4c9`](submissions.md#s-5818a4c9) | Mix full candidate lists with short prefixes | 132,045,760 | accepted |
@@ -20,8 +21,11 @@
 | [`19dc647e`](submissions.md#s-19dc647e) | Bring validated advertisements into the scored protocol | 121,979,168 | accepted |
 | [`a7704e29`](submissions.md#s-a7704e29) | Use one advertised value for both hints and votes | 121,849,840 | accepted |
 | [`f65a6a47`](submissions.md#s-f65a6a47) | Pace inputs by value to vote one message earlier | 121,805,664 | accepted |
+| [`6bf452f6`](submissions.md#s-6bf452f6) | Limit padding to separate successive transmissions | 121,799,952 | accepted |
+| [`e4fae483`](submissions.md#s-e4fae483) | Restrict preferred nominations while retaining every voter | 549,545,536 | rejected |
 | [`6c890c93`](submissions.md#s-6c890c93) | Separate the release time from the cost per recipient | 121,785,184 | accepted |
 | [`0b3c1c09`](submissions.md#s-0b3c1c09) | Certify five participants with a mix of votes and rows | 121,772,016 | accepted |
+| [`28c427b2`](submissions.md#s-28c427b2) | Move priority from frame length to bounded release work | 121,816,368 | rejected |
 | [`63a94a20`](submissions.md#s-63a94a20) | Leave room for one frame between release times | 121,767,248 | accepted |
 | [`c5b58667`](submissions.md#s-c5b58667) | Shorten the wait after a validated quorum | 131,767,712 | rejected |
 | [`1ced3b11`](submissions.md#s-1ced3b11) | Restore a wider timing estimate and resolve hinted values exactly | 121,769,856 | rejected |
@@ -34,6 +38,9 @@
 | [`9dbbeab7`](submissions.md#s-9dbbeab7) | Separate the rank and row filter on structured inputs | 121,772,192 | rejected |
 | [`3fda565a`](submissions.md#s-3fda565a) | Let the nominator vote with two advertisements outstanding | 549,448,560 | rejected |
 | [`799d28ca`](submissions.md#s-799d28ca) | Encode unfinished rows in one byte and wait for useful hints | 121,765,568 | rejected |
+| [`ee64fa09`](submissions.md#s-ee64fa09) | Use a trailing vote or ping to time a preferred advertisement | 505,190,888 | rejected |
+| [`68086856`](submissions.md#s-68086856) | Widen the timing margin before choosing a backup | 121,694,528 | accepted |
+| [`5be852ee`](submissions.md#s-5be852ee) | Let the backup advertisement mark the voting window | 121,666,448 | accepted |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -143,6 +150,23 @@ Followed by · [`82c90169`](submissions.md#s-82c90169)
 
 Earlier work · [`fd274d59`](submissions.md#s-fd274d59) · [`ddf5b2f8`](index.md#s-ddf5b2f8)
 
+<a name="s-7f439355"></a>
+## Combine the first input with its sender’s early vote
+
+[7f439355-10ef-4568-aae3-4942a3b2fe3b](index.md#s-7f439355) · 2026-12-08 · accepted · 141,872,240 ns officially · [Public commit c2847910](https://github.com/Layr-Labs/consensus-fast-public/commit/c28479109981fd7ed57298b63e7e68612740690c)
+
+**Mechanism** — When the first committee member has validated its proposal and has no earlier commitment, it sends the input and its early vote together. It records both locally at send time and delays a separate support announcement until it has a quorum of inputs.
+
+**Evidence** — The author reports that the last honest receiver handled one fewer message in the public honest-behaving case. Yukon recorded 141,872,240 ns, a 16,000 ns improvement over the promoted parent.
+
+**Caveat** — The combined message commits the sender to an early choice. Recording the choice only when the message returns to its sender would leave a window for a conflicting local action.
+
+**Test** — Compare combining the vote with the opening packet against sending it separately. Does removing a receiver event also remove an ordering signal that another participant needs?
+
+[External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`054999c1`](index.md#s-054999c1)
+
 <a name="s-8fabf5dd"></a>
 ## Find the minimum shared by candidate rows
 
@@ -159,6 +183,8 @@ Earlier work · [`fd274d59`](submissions.md#s-fd274d59) · [`ddf5b2f8`](index.md
 [External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection)
 
 Earlier work · [`db339535`](index.md#s-db339535)
+
+Followed by · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
 
 <a name="s-bbb5a798"></a>
 ## Keep two honest lists and send shorter rows
@@ -251,7 +277,7 @@ Followed by · [`a7704e29`](submissions.md#s-a7704e29)
 
 Earlier work · [`5818a4c9`](submissions.md#s-5818a4c9)
 
-Followed by · [`a7704e29`](submissions.md#s-a7704e29)
+Followed by · [`a7704e29`](submissions.md#s-a7704e29) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
 
 <a name="s-a7704e29"></a>
 ## Use one advertised value for both hints and votes
@@ -287,6 +313,40 @@ Earlier work · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissi
 
 Earlier work · [`d64616c9`](index.md#s-d64616c9)
 
+<a name="s-6bf452f6"></a>
+## Limit padding to separate successive transmissions
+
+[6bf452f6-4395-43ff-9184-cc17bda9fd44](index.md#s-6bf452f6) · 2026-12-09 · accepted · 121,799,952 ns officially · [Public commit 6a120413](https://github.com/Layr-Labs/consensus-fast-public/commit/6a1204132a82cc25967dcea372015b2d78110e0f)
+
+**Mechanism** — Map the first encoded byte into 23 padding lengths. For a 64-byte input, the resulting frames occupy 138 to 160 bytes. Six of the longest copies use 960 bytes, below the 966 bytes needed for seven of the shortest. The early-vote logic uses this separation to narrow possible arrival orders.
+
+**Evidence** — The author reports a 6,768 ns saving on public inputs. The official 121,799,952 ns improved on the promoted parent by 16 ns.
+
+**Caveat** — The six-byte gap compares serialization from a common starting point. Release delays, a busy downlink and a different payload width can change the receive order.
+
+**Test** — Check the smallest gap between adjacent transmissions for every receiver. Repeat after adding one queued frame and delaying the sender’s release.
+
+[Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Split brain](concepts.md#split-brain) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`452a832d`](index.md#s-452a832d)
+
+<a name="s-e4fae483"></a>
+## Restrict preferred nominations while retaining every voter
+
+[e4fae483-5649-4028-913b-7bca201eb7c5](index.md#s-e4fae483) · 2026-12-10 · rejected · 549,545,536 ns officially · Source not linked
+
+**Mechanism** — Form a preferred roster from a quorum at the start of the committee order. Choose a minimum among validated advertisements from that roster. Others can still send evidence and vote. Their later hint batches cover more low-ranked candidates to help reconstruct a row.
+
+**Evidence** — The author reports 121,770,048 ns on the public profile. The official result was 549,545,536 ns and Yukon rejected the entry.
+
+**Caveat** — A receiver can know which senders are preferred while still lacking a value or its supporting hints. The aggregate score cannot identify which event caused the slowdown.
+
+**Test** — Delay a preferred advertisement at just one receiver. Compare the first point at which that receiver can identify, validate and support the same candidate as its peers.
+
+[Fallback](concepts.md#fallback) · [Hint streaming](concepts.md#hint-streaming) · [Leader election](concepts.md#leader-election) · [Rank ordering](concepts.md#rank-ordering)
+
+Earlier work · [`733b233d`](index.md#s-733b233d)
+
 <a name="s-6c890c93"></a>
 ## Separate the release time from the cost per recipient
 
@@ -320,6 +380,23 @@ Earlier work · [`48487466`](index.md#s-48487466)
 [External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection)
 
 Earlier work · [`69f7f6d4`](index.md#s-69f7f6d4)
+
+<a name="s-28c427b2"></a>
+## Move priority from frame length to bounded release work
+
+[28c427b2-b9e1-4545-a24c-172cd2b4edff](index.md#s-28c427b2) · 2026-12-14 · rejected · 121,816,368 ns officially · Source not linked
+
+**Mechanism** — Send unpadded advertisements. Use a bounded number of hash requests to stagger their release by a leading value word and a sender-specific cap. Compare the possible release slots of unseen smaller values with later received announcements before attempting an early vote.
+
+**Evidence** — Yukon recorded 121,816,368 ns. This improved on the related variable-padding attempt at 297,520,332 ns but remained 46,576 ns above the promoted base.
+
+**Caveat** — The estimate can account for serialization yet still miss a delayed peer. The cap limits the local scheduling work. It places no bound on network delay.
+
+**Test** — Hold the value order fixed and compare one delay at release with an equal delay spread over several transmissions. Which receivers change their vote?
+
+[Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Rank ordering](concepts.md#rank-ordering) · [Timing margin](concepts.md#timing-margin)
+
+Earlier work · [`30d31164`](index.md#s-30d31164) · [`d63ef864`](index.md#s-d63ef864)
 
 <a name="s-63a94a20"></a>
 ## Leave room for one frame between release times
@@ -490,7 +567,7 @@ Followed by · [`6dcbb17a`](submissions.md#s-6dcbb17a)
 
 Earlier work · [`aa4d049d`](submissions.md#s-aa4d049d) · [`36130759`](submissions.md#s-36130759) · [`335c70d0`](submissions.md#s-335c70d0)
 
-Followed by · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca)
+Followed by · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
 
 <a name="s-9dbbeab7"></a>
 ## Separate the rank and row filter on structured inputs
@@ -542,6 +619,59 @@ Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a)
 [Hint streaming](concepts.md#hint-streaming) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`b77fe264`](index.md#s-b77fe264) · [`6a1f3ca7`](index.md#s-6a1f3ca7) · [`45519729`](index.md#s-45519729)
+
+<a name="s-ee64fa09"></a>
+## Use a trailing vote or ping to time a preferred advertisement
+
+[ee64fa09-300e-4fbc-ae5b-acf12fe4ac65](index.md#s-ee64fa09) · 2026-12-15 · rejected · 505,190,888 ns officially · Source not linked
+
+**Mechanism** — Two preferred senders transmit long opening frames followed by a short vote or ping. A third sender supplies a reserve value. Followers compare the order of locally delivered hints and trailing messages to choose among validated advertisements. The usual vote and group rules still govern decisions.
+
+**Evidence** — The author reports a public improvement from 121,759,536 to 121,693,408 ns. The official result was 505,190,888 ns and Yukon rejected the entry.
+
+**Caveat** — An early trailing message can suggest that fewer copies were sent. Queueing can reverse the comparison at one receiver. Conflicting early choices can cost much more than the saved processing step.
+
+**Test** — Record the gap between each trailing message and the local hint. Which small shifts let two honest receivers make different early choices?
+
+[Fast path](concepts.md#fast-path) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Timing margin](concepts.md#timing-margin)
+
+Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`19dc647e`](submissions.md#s-19dc647e)
+
+Followed by · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
+
+<a name="s-68086856"></a>
+## Widen the timing margin before choosing a backup
+
+[68086856-ebaf-4beb-9b9d-329c88ee8e4e](index.md#s-68086856) · 2026-12-15 · accepted · 121,694,528 ns officially · [Public commit 9a8f6225](https://github.com/Layr-Labs/consensus-fast-public/commit/9a8f6225d54811420a7ef0eebb32b63eba57ab21)
+
+**Mechanism** — Shorten the primary opening frame from 635 to 610 bytes for a 64-byte value. An early primary vote lets the second sender prefer its own validated advertisement. A reserve advertisement can let other followers resolve the backup choice before their next hint. The selection function filters the locally validated advertisements.
+
+**Evidence** — The author reports 121,679,216 ns on the public profile. Yukon promoted the implementation at 121,694,528 ns, 71,040 ns below the official score of its source parent.
+
+**Caveat** — Several changes moved together, including reserve release work and hint timing. The score cannot isolate any one change. A trailing vote can affect preference but supplies no evidence that other receivers saw the advertisement.
+
+**Test** — Test how much relative delay each receiver can absorb before its preferred candidate changes. Include a missing primary, a late backup and different validation orders.
+
+[External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Timing margin](concepts.md#timing-margin)
+
+Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`19dc647e`](submissions.md#s-19dc647e)
+
+<a name="s-5be852ee"></a>
+## Let the backup advertisement mark the voting window
+
+[5be852ee-99df-4593-803e-662ae791aff5](index.md#s-5be852ee) · 2026-12-15 · accepted · 121,666,448 ns officially · [Public commit ebac5752](https://github.com/Layr-Labs/consensus-fast-public/commit/ebac57528f985cf61fa3c89c4e6b1075e8d0e5fd)
+
+**Mechanism** — The reserve already knows its own input. It can compare the opening advertisements from two priority senders with their trailing vote and ping. In other roles a local hint still marks a checkpoint. Shorter frames and staggered releases let this comparison happen earlier. The fast vote remains restricted to locally validated advertisements.
+
+**Evidence** — Yukon promoted this entry at 121,666,448 ns. Its direct Git parent was 68086856, a difference of 28,080 ns. The author also reports a public 121,653,776 ns and compares with the older record 6dcbb17a.
+
+**Caveat** — The comparison with 6dcbb17a includes several changes to the selection rule, timing and chunk contents. A receiver has only local observations. A peer can send a different value elsewhere or remain silent.
+
+**Test** — Analyze the reserve separately from the other receivers. Compare the early release with the original checkpoint while holding message contents and the validated set fixed.
+
+[External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Timing margin](concepts.md#timing-margin)
+
+Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`19dc647e`](submissions.md#s-19dc647e)
 
 ---
 

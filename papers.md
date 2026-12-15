@@ -29,6 +29,14 @@ Each entry has a key that also works in [BibTeX](bibliography.bib), [CSL JSON](b
 | [Subcubic Coin Tossing in Asynchrony Without PKI](papers.md#subcubic-coin) | 2026 | [Common coin](concepts.md#common-coin) · [Probabilistic liveness](concepts.md#probabilistic-liveness) |
 | [Hash-Based Asynchronous MVBA with Optimal Complexity and Near-Optimal Resilience](papers.md#reducer) | 2026 | [Dispersal](concepts.md#dispersal) · [External validity](concepts.md#external-validity) |
 | [Verification of Randomized Consensus Algorithms Under Round-Rigid Adversaries](papers.md#round-rigid-verification) | 2019 | [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Verification](concepts.md#verification) |
+| [Efficient and Adaptively Secure Asynchronous Binary Agreement via Binding Crusader Agreement](papers.md#binding-crusader) | 2022 | [Common coin](concepts.md#common-coin) · [Probabilistic liveness](concepts.md#probabilistic-liveness) |
+| [On the Round Complexity of Asynchronous Crusader Agreement](papers.md#crusader-rounds) | 2024 | [Fast path](concepts.md#fast-path) · [Lower bounds](concepts.md#lower-bounds) |
+| [Multi-Valued Connected Consensus: A New Perspective on Crusader Agreement and Adopt-Commit](papers.md#connected-consensus) | 2024 | [External validity](concepts.md#external-validity) · [Quorum certificates](concepts.md#quorum-certificates) |
+| [Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance](papers.md#graded-dispersal) | 2025 | [Dispersal](concepts.md#dispersal) · [Reliable broadcast](concepts.md#reliable-broadcast) |
+| [ABEL: Perfect Asynchronous Byzantine Extension from List-Decoding](papers.md#abel) | 2025 | [Dispersal](concepts.md#dispersal) · [External validity](concepts.md#external-validity) |
+| [Byzantine Consensus in the Random Asynchronous Model](papers.md#random-asynchrony) | 2025 | [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) |
+| [Parameterized Verification of Asynchronous Round-Based Distributed Algorithms via Reduction to Finite-Counter Systems](papers.md#finite-counter-verification) | 2026 | [Quorum intersection](concepts.md#quorum-intersection) · [Verification](concepts.md#verification) |
+| [Asynchronous Byzantine Lattice Agreement with Logarithmic Response Time and Optimal Resilience](papers.md#supported-broadcast) | 2026 | [Hint streaming](concepts.md#hint-streaming) · [Reliable broadcast](concepts.md#reliable-broadcast) |
 
 <a name="das-setup-free"></a>
 ## Asynchronous Consensus without Trusted Setup or Public-Key Cryptography
@@ -45,7 +53,7 @@ Sourav Das, Sisi Duan, Shengqi Liu, Atsuki Momose, Ling Ren, Victor Shoup. ACM C
 
 [Cover gather](concepts.md#cover-gather) · [Fallback](concepts.md#fallback) · [Leader election](concepts.md#leader-election) · [Rank ordering](concepts.md#rank-ordering) · [Secret sharing](concepts.md#secret-sharing)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`3fda565a`](submissions.md#s-3fda565a)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`e4fae483`](submissions.md#s-e4fae483) · [`28c427b2`](submissions.md#s-28c427b2) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`3fda565a`](submissions.md#s-3fda565a) · [`68086856`](submissions.md#s-68086856)
 
 <a name="canetti-rabin"></a>
 ## Fast Asynchronous Byzantine Agreement with Optimal Resilience
@@ -62,7 +70,7 @@ Ran Canetti, Tal Rabin. ACM STOC 1993, 1993. [Source](https://cris.tau.ac.il/en/
 
 [Common coin](concepts.md#common-coin) · [Fallback](concepts.md#fallback) · [Secret sharing](concepts.md#secret-sharing)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`3fda565a`](submissions.md#s-3fda565a)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`e4fae483`](submissions.md#s-e4fae483) · [`3fda565a`](submissions.md#s-3fda565a) · [`68086856`](submissions.md#s-68086856)
 
 <a name="flp"></a>
 ## Impossibility of Distributed Consensus with One Faulty Process
@@ -79,7 +87,7 @@ Michael J. Fischer, Nancy A. Lynch, Michael S. Paterson. Journal of the ACM 32(2
 
 [Fallback](concepts.md#fallback) · [Lower bounds](concepts.md#lower-bounds) · [Probabilistic liveness](concepts.md#probabilistic-liveness)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`53cca95d`](submissions.md#s-53cca95d) · [`3fda565a`](submissions.md#s-3fda565a)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`53cca95d`](submissions.md#s-53cca95d) · [`e4fae483`](submissions.md#s-e4fae483) · [`3fda565a`](submissions.md#s-3fda565a) · [`68086856`](submissions.md#s-68086856)
 
 <a name="bracha"></a>
 ## Asynchronous Byzantine Agreement Protocols
@@ -113,7 +121,7 @@ Christian Cachin, Stefano Tessaro. IEEE SRDS 2005, 2005. [Source](https://homes.
 
 [Dispersal](concepts.md#dispersal) · [Hint streaming](concepts.md#hint-streaming) · [Reliable broadcast](concepts.md#reliable-broadcast)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`6c890c93`](submissions.md#s-6c890c93) · [`63a94a20`](submissions.md#s-63a94a20) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`799d28ca`](submissions.md#s-799d28ca)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`e4fae483`](submissions.md#s-e4fae483) · [`6c890c93`](submissions.md#s-6c890c93) · [`63a94a20`](submissions.md#s-63a94a20) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`799d28ca`](submissions.md#s-799d28ca) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee)
 
 <a name="abraham-ren-xiang"></a>
 ## Good-Case and Bad-Case Latency of Unauthenticated Byzantine Broadcast: A Complete Categorization
@@ -130,7 +138,7 @@ Ittai Abraham, Ling Ren, Zhuolun Xiang. OPODIS 2021, LIPIcs 217, 2022. [Source](
 
 [Fast path](concepts.md#fast-path) · [Lower bounds](concepts.md#lower-bounds) · [Reliable broadcast](concepts.md#reliable-broadcast)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`28c427b2`](submissions.md#s-28c427b2) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee)
 
 <a name="hash-ext"></a>
 ## Efficient Signature-Free Validated Agreement
@@ -147,7 +155,7 @@ Pierre Civit, Muhammad Ayaz Dzulfikar, Seth Gilbert, Rachid Guerraoui, Jovan Kom
 
 [Dispersal](concepts.md#dispersal) · [External validity](concepts.md#external-validity) · [Wire encoding](concepts.md#wire-encoding)
 
-Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`6c890c93`](submissions.md#s-6c890c93) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`63a94a20`](submissions.md#s-63a94a20) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`799d28ca`](submissions.md#s-799d28ca)
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`6c890c93`](submissions.md#s-6c890c93) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`63a94a20`](submissions.md#s-63a94a20) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`799d28ca`](submissions.md#s-799d28ca) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
 
 <a name="approximate-coin"></a>
 ## Distributed Randomness from Approximate Agreement
@@ -164,7 +172,7 @@ Luciano Freitas, Petr Kuznetsov, Andrei Tonkikh. DISC 2022, LIPIcs 246, 2022. [S
 
 [Common coin](concepts.md#common-coin) · [Probabilistic liveness](concepts.md#probabilistic-liveness)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`53cca95d`](submissions.md#s-53cca95d)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`7f439355`](submissions.md#s-7f439355) · [`53cca95d`](submissions.md#s-53cca95d)
 
 <a name="shoup-smart-avss"></a>
 ## Lightweight Asynchronous Verifiable Secret Sharing with Optimal Resilience
@@ -181,7 +189,7 @@ Victor Shoup, Nigel P. Smart. Journal of Cryptology 37, article 27, 2024. [Sourc
 
 [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Secret sharing](concepts.md#secret-sharing)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`53cca95d`](submissions.md#s-53cca95d)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`7f439355`](submissions.md#s-7f439355) · [`53cca95d`](submissions.md#s-53cca95d)
 
 <a name="oblivious-coin"></a>
 ## Concurrent Asynchronous Byzantine Agreement in Expected-Constant Rounds, Revisited
@@ -198,7 +206,7 @@ Ran Cohen, Pouyan Forghani, Juan Garay, Rutvik Patel, Vassilis Zikas. TCC 2023, 
 
 [Common coin](concepts.md#common-coin) · [Leader election](concepts.md#leader-election) · [Probabilistic liveness](concepts.md#probabilistic-liveness)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`53cca95d`](submissions.md#s-53cca95d)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`7f439355`](submissions.md#s-7f439355) · [`53cca95d`](submissions.md#s-53cca95d) · [`e4fae483`](submissions.md#s-e4fae483)
 
 <a name="revisiting-binary-consensus"></a>
 ## Brief Announcement: Revisiting Signature-Free Asynchronous Byzantine Consensus
@@ -215,7 +223,7 @@ Christian Cachin, Luca Zanolini. DISC 2021, LIPIcs 209, 2021. [Source](https://d
 
 [Common coin](concepts.md#common-coin) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Verification](concepts.md#verification)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`663430bd`](submissions.md#s-663430bd) · [`6dcbb17a`](submissions.md#s-6dcbb17a)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`7f439355`](submissions.md#s-7f439355) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`663430bd`](submissions.md#s-663430bd) · [`6dcbb17a`](submissions.md#s-6dcbb17a)
 
 <a name="vaba"></a>
 ## Asymptotically Optimal Validated Asynchronous Byzantine Agreement
@@ -232,7 +240,7 @@ Ittai Abraham, Dahlia Malkhi, Alexander Spiegelman. ACM PODC 2019, 2019. [Source
 
 [External validity](concepts.md#external-validity) · [Leader election](concepts.md#leader-election) · [Quorum certificates](concepts.md#quorum-certificates)
 
-Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca)
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`e4fae483`](submissions.md#s-e4fae483) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
 
 <a name="fin"></a>
 ## FIN: Practical Signature-Free Asynchronous Common Subset in Constant Time
@@ -249,7 +257,7 @@ Sisi Duan, Xin Wang, Haibin Zhang. ACM CCS 2023, 2023. [Source](https://eprint.i
 
 [Common coin](concepts.md#common-coin) · [External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Reliable broadcast](concepts.md#reliable-broadcast)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`20d24458`](submissions.md#s-20d24458) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`3fda565a`](submissions.md#s-3fda565a)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`20d24458`](submissions.md#s-20d24458) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`e4fae483`](submissions.md#s-e4fae483) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`3fda565a`](submissions.md#s-3fda565a) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
 
 <a name="asynchronous-core-set"></a>
 ## Asynchronous Agreement on a Core Set in Constant Expected Time and More Efficient Asynchronous VSS and MPC
@@ -266,7 +274,7 @@ Ittai Abraham, Gilad Asharov, Arpita Patra, Gilad Stern. TCC 2024, LNCS 15367, 2
 
 [Cover gather](concepts.md#cover-gather) · [External validity](concepts.md#external-validity) · [Secret sharing](concepts.md#secret-sharing)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`20d24458`](submissions.md#s-20d24458) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`0b3c1c09`](submissions.md#s-0b3c1c09)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`20d24458`](submissions.md#s-20d24458) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
 
 <a name="validity-of-consensus"></a>
 ## On the Validity of Consensus
@@ -283,7 +291,7 @@ Pierre Civit, Seth Gilbert, Rachid Guerraoui, Jovan Komatovic, Manuel Vidigueira
 
 [External validity](concepts.md#external-validity) · [Lower bounds](concepts.md#lower-bounds)
 
-Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`20d24458`](submissions.md#s-20d24458) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`0b3c1c09`](submissions.md#s-0b3c1c09)
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`20d24458`](submissions.md#s-20d24458) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
 
 <a name="fast-byzantine-consensus"></a>
 ## Revisiting Optimal Resilience of Fast Byzantine Consensus
@@ -300,7 +308,7 @@ Petr Kuznetsov, Andrei Tonkikh, Yan X. Zhang. ACM PODC 2021, 2021. [Source](http
 
 [Fast path](concepts.md#fast-path) · [Lower bounds](concepts.md#lower-bounds) · [Quorum intersection](concepts.md#quorum-intersection)
 
-Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca)
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`28c427b2`](submissions.md#s-28c427b2) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee)
 
 <a name="locher-broadcast"></a>
 ## Byzantine Reliable Broadcast with Low Communication and Time Complexity
@@ -317,7 +325,7 @@ Thomas Locher. OPODIS 2024, LIPIcs 324, 2025. [Source](https://drops.dagstuhl.de
 
 [Dispersal](concepts.md#dispersal) · [Reliable broadcast](concepts.md#reliable-broadcast) · [Wire encoding](concepts.md#wire-encoding)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`6c890c93`](submissions.md#s-6c890c93) · [`63a94a20`](submissions.md#s-63a94a20) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`799d28ca`](submissions.md#s-799d28ca)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`7f439355`](submissions.md#s-7f439355) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`6c890c93`](submissions.md#s-6c890c93) · [`63a94a20`](submissions.md#s-63a94a20) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`799d28ca`](submissions.md#s-799d28ca)
 
 <a name="locher-failure"></a>
 ## Efficient Byzantine Reliable Broadcast in the Failure Case
@@ -334,7 +342,7 @@ Thomas Locher. OPODIS 2025, LIPIcs 361, 2026. [Source](https://drops.dagstuhl.de
 
 [Hint streaming](concepts.md#hint-streaming) · [Progress estimation](concepts.md#progress-estimation) · [Reliable broadcast](concepts.md#reliable-broadcast)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`6c890c93`](submissions.md#s-6c890c93) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`e4fae483`](submissions.md#s-e4fae483) · [`6c890c93`](submissions.md#s-6c890c93) · [`28c427b2`](submissions.md#s-28c427b2) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
 
 <a name="opt-rbc"></a>
 ## Optimistic, Signature-Free Reliable Broadcast and Its Applications
@@ -351,7 +359,7 @@ Nibesh Shrestha, Qianyu Yu, Aniket Kate, Giuliano Losa, Kartik Nayak, Xuechao Wa
 
 [Dispersal](concepts.md#dispersal) · [Fast path](concepts.md#fast-path) · [Lower bounds](concepts.md#lower-bounds) · [Reliable broadcast](concepts.md#reliable-broadcast) · [Secret sharing](concepts.md#secret-sharing)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`28c427b2`](submissions.md#s-28c427b2) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee)
 
 <a name="paired-witness-broadcast"></a>
 ## Optimistic Reliable Broadcast in Three Steps
@@ -368,7 +376,7 @@ Nikita Polyanskii. arXiv preprint 2610.05445, 2026. [Source](https://arxiv.org/a
 
 [Fast path](concepts.md#fast-path) · [Lower bounds](concepts.md#lower-bounds) · [Quorum intersection](concepts.md#quorum-intersection) · [Reliable broadcast](concepts.md#reliable-broadcast)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`28c427b2`](submissions.md#s-28c427b2) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee)
 
 <a name="subcubic-coin"></a>
 ## Subcubic Coin Tossing in Asynchrony Without PKI
@@ -385,7 +393,7 @@ Mose Mizrahi, Roger Wattenhofer. DISC 2026, LIPIcs 397, 2026. [Source](https://d
 
 [Common coin](concepts.md#common-coin) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Secret sharing](concepts.md#secret-sharing)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`53cca95d`](submissions.md#s-53cca95d)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`7f439355`](submissions.md#s-7f439355) · [`53cca95d`](submissions.md#s-53cca95d)
 
 <a name="reducer"></a>
 ## Hash-Based Asynchronous MVBA with Optimal Complexity and Near-Optimal Resilience
@@ -402,7 +410,7 @@ Jovan Komatovic, Joachim Neu, Tim Roughgarden. IEEE ICDCS 2026, 2026. [Source](h
 
 [Common coin](concepts.md#common-coin) · [Dispersal](concepts.md#dispersal) · [External validity](concepts.md#external-validity) · [Rank ordering](concepts.md#rank-ordering)
 
-Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`20d24458`](submissions.md#s-20d24458) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7)
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`20d24458`](submissions.md#s-20d24458) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`e4fae483`](submissions.md#s-e4fae483) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`28c427b2`](submissions.md#s-28c427b2) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
 
 <a name="round-rigid-verification"></a>
 ## Verification of Randomized Consensus Algorithms Under Round-Rigid Adversaries
@@ -419,7 +427,143 @@ Nathalie Bertrand, Igor Konnov, Marijana Lazić, Josef Widder. CONCUR 2019, LIPI
 
 [Fallback](concepts.md#fallback) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Verification](concepts.md#verification)
 
-Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`663430bd`](submissions.md#s-663430bd) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`3fda565a`](submissions.md#s-3fda565a)
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`e4fae483`](submissions.md#s-e4fae483) · [`663430bd`](submissions.md#s-663430bd) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`3fda565a`](submissions.md#s-3fda565a) · [`68086856`](submissions.md#s-68086856)
+
+<a name="binding-crusader"></a>
+## Efficient and Adaptively Secure Asynchronous Binary Agreement via Binding Crusader Agreement
+
+Ittai Abraham, Naama Ben-David, Sravya Yandamuri. ACM PODC 2022, 2022. [Source](https://opencryptology.org/2022/711) · [DOI 10.1145/3519270.3538426](https://doi.org/10.1145/3519270.3538426)
+
+**Result** — When the first honest participant finishes binding crusader agreement, at most one bit remains possible as a nonempty output across all continuations. The strong-coin construction uses that restriction before revealing the coin. A participant with an empty output carries the coin into the next round.
+
+**Application** — At the first point when an adversary can learn a random rank, record which alternatives a delayed participant can still enable. A useful progress lemma gives a uniform chance of success against all such continuations.
+
+**Boundary** — The construction composes binary agreement with a coin satisfying an explicit unpredictability condition. ConsensusFast provides secret sharing and requires a separate argument for the distribution of ranks over validated proposals.
+
+**Where to check** — Author manuscript 2022/711, Definitions 2.1 and 3.1, Algorithm 1 and the termination proof of Theorem 3.3. Checked 2026-12-15. Cite as `binding-crusader`.
+
+[Common coin](concepts.md#common-coin) · [Fallback](concepts.md#fallback) · [Probabilistic liveness](concepts.md#probabilistic-liveness)
+
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`53cca95d`](submissions.md#s-53cca95d) · [`e4fae483`](submissions.md#s-e4fae483) · [`3fda565a`](submissions.md#s-3fda565a) · [`68086856`](submissions.md#s-68086856)
+
+<a name="crusader-rounds"></a>
+## On the Round Complexity of Asynchronous Crusader Agreement
+
+Ittai Abraham, Naama Ben-David, Gilad Stern, Sravya Yandamuri. OPODIS 2023, LIPIcs 286, 2024. [Source](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2023.29) · [DOI 10.4230/LIPIcs.OPODIS.2023.29](https://doi.org/10.4230/LIPIcs.OPODIS.2023.29)
+
+**Result** — In the range 3f + 1 ≤ n ≤ 4f, Byzantine binary crusader agreement without public-key infrastructure cannot finish in two rounds in all executions. The authors also give a three-round binding construction for seven parties and two faults, using reports about who forwarded which input.
+
+**Application** — Test how far two mutually consistent local reports constrain a third participant’s history. In a mixed vote and row certificate, trace each report back to what its sender actually observed, including the possibility of different first messages from a faulty peer.
+
+**Boundary** — Crusader agreement permits an empty result but requires a unanimous honest bit to prevail. The paper defines its own rounds and FIFO channels. The bound leaves room for faster conditional decisions with a slower recovery path.
+
+**Where to check** — Definitions 5, 6 and 8, Theorem 3 and Section 4, Algorithm 2. The binding proof for the small configurations is deferred to the full version. Checked 2026-12-15. Cite as `crusader-rounds`.
+
+[Fast path](concepts.md#fast-path) · [Lower bounds](concepts.md#lower-bounds) · [Quorum intersection](concepts.md#quorum-intersection) · [Split brain](concepts.md#split-brain)
+
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`28c427b2`](submissions.md#s-28c427b2) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee)
+
+<a name="connected-consensus"></a>
+## Multi-Valued Connected Consensus: A New Perspective on Crusader Agreement and Adopt-Commit
+
+Hagit Attiya, Jennifer L. Welch. OPODIS 2023, LIPIcs 286, 2024. [Source](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2023.6) · [DOI 10.4230/LIPIcs.OPODIS.2023.6](https://doi.org/10.4230/LIPIcs.OPODIS.2023.6)
+
+**Result** — Picture a central undecided state and a path for each value. Correct outputs must lie at distance at most one from one another. Binding fixes a single possible path across all continuations of the first correct decision. Algorithm 3 handles paths of length one or two with n > 3f against malicious processes.
+
+**Application** — Try a proof interface with three outcomes for one stage of recovery. A strong outcome for v should force every honest outcome to be at least a tentative v. Then ask which evidence moves a tentative v to a locally validated return.
+
+**Boundary** — A connected set of intermediate outcomes can still include distinct grades. The paper’s validity condition depends on correct inputs. ConsensusFast requires exact final agreement and permits validated values from a faulty proposer.
+
+**Where to check** — Section 3, pages 6:6–6:7, defines validity, agreement and binding. Theorem 5 and Algorithm 3 cover the n > 3f case. Checked 2026-12-15. Cite as `connected-consensus`.
+
+[External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Quorum certificates](concepts.md#quorum-certificates) · [Verification](concepts.md#verification)
+
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`e4fae483`](submissions.md#s-e4fae483) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`663430bd`](submissions.md#s-663430bd) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
+
+<a name="graded-dispersal"></a>
+## Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance
+
+Ittai Abraham, Gilad Asharov, Anirudh Chandramouli. ITCS 2025, LIPIcs 325, 2025. [Source](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ITCS.2025.1) · [DOI 10.4230/LIPIcs.ITCS.2025.1](https://doi.org/10.4230/LIPIcs.ITCS.2025.1)
+
+**Result** — The asynchronous construction separates agreement among nonempty dispersal outputs from dissemination of the agreed data. Its dissemination protocol takes two rounds when at least f + 1 honest participants hold the same polynomial and every other honest participant starts empty. The composed reliable broadcast takes six rounds.
+
+**Application** — For a short row reference, count the honest peers who could actually supply the referenced bytes. Prove that any recovery request can reach enough of them, including when the original sender stops responding.
+
+**Boundary** — The two-round cost starts with a specific distribution of matching data. A quorum of acknowledgments may include faulty senders or peers that only saw a prefix. Reliable broadcast also has a distinguished source.
+
+**Where to check** — Section 4, Definition 4.1, Protocols 4.2, 4.5 and 4.8, and Theorems 4.3, 4.6 and 4.9. Checked 2026-12-15. Cite as `graded-dispersal`.
+
+[Dispersal](concepts.md#dispersal) · [Hint streaming](concepts.md#hint-streaming) · [Reliable broadcast](concepts.md#reliable-broadcast) · [Wire encoding](concepts.md#wire-encoding)
+
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`7f439355`](submissions.md#s-7f439355) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`e4fae483`](submissions.md#s-e4fae483) · [`6c890c93`](submissions.md#s-6c890c93) · [`63a94a20`](submissions.md#s-63a94a20) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`799d28ca`](submissions.md#s-799d28ca) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee)
+
+<a name="abel"></a>
+## ABEL: Perfect Asynchronous Byzantine Extension from List-Decoding
+
+Ittai Abraham, Gilad Asharov. DISC 2025, LIPIcs 356, 2025. [Source](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.1) · [DOI 10.4230/LIPIcs.DISC.2025.1](https://doi.org/10.4230/LIPIcs.DISC.2025.1)
+
+**Result** — ABEL uses list decoding and a detection signal to extend one binary asynchronous agreement instance to long inputs. The authors obtain perfect security at f < n/3 with O(nL + n² log n) additional bits for L-bit inputs. A participant can receive both a detection signal and an output from the intermediate protocol.
+
+**Application** — Treat an ambiguous compact message as a set of possible values. A receiver can initiate repair as soon as ambiguity matters while a separate path gathers evidence that identifies one full value. Exercise both orders of those events.
+
+**Boundary** — The multivalued problem here uses weak validity. The reduction can output an empty result and assumes a binary agreement instance. Both outcomes still need a mapping to the benchmark’s one locally validated return.
+
+**Where to check** — Theorem 1.1, Definition 3.1 and Protocol 3.1, especially its choice of the binary input. Section 5 gives the perfectly secure construction. Checked 2026-12-15. Cite as `abel`.
+
+[Dispersal](concepts.md#dispersal) · [External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Wire encoding](concepts.md#wire-encoding)
+
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`e4fae483`](submissions.md#s-e4fae483) · [`6c890c93`](submissions.md#s-6c890c93) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`63a94a20`](submissions.md#s-63a94a20) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
+
+<a name="random-asynchrony"></a>
+## Byzantine Consensus in the Random Asynchronous Model
+
+George Danezis, Jovan Komatovic, Lefteris Kokoris-Kogias, Alberto Sonnino, Igor Zablotchi. DISC 2025, LIPIcs 356, 2025. [Source](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.28) · [DOI 10.4230/LIPIcs.DISC.2025.28](https://doi.org/10.4230/LIPIcs.DISC.2025.28)
+
+**Result** — The scheduler samples a pending directed link and delivers its oldest message. Each eligible link has a positive probability floor, independent of message contents. At n = 3f + 1 the binary algorithm has deterministic agreement and strong validity, with almost-sure termination under that scheduler.
+
+**Application** — For a pacing rule, hold the values fixed and replay one favorable arrival order and one unfavorable fair order. Attribute any speedup to the observed ordering. Check separately how the protocol recovers when useful orders never occur.
+
+**Boundary** — The n = 3f + 1 construction uses signatures and reliable broadcast. ConsensusFast has no such scheduling distribution in its termination statement. Its proof must obtain progress from permitted randomness even under unfavorable fair scheduling.
+
+**Where to check** — Random scheduler on page 28:5, Algorithms 1 and 2, Theorems 18–20 and the absorbing-state argument in the proof of Theorem 20. Checked 2026-12-15. Cite as `random-asynchrony`.
+
+[Fallback](concepts.md#fallback) · [Input pacing](concepts.md#input-pacing) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Progress estimation](concepts.md#progress-estimation) · [Timing margin](concepts.md#timing-margin)
+
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`53cca95d`](submissions.md#s-53cca95d) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`e4fae483`](submissions.md#s-e4fae483) · [`6c890c93`](submissions.md#s-6c890c93) · [`28c427b2`](submissions.md#s-28c427b2) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`3fda565a`](submissions.md#s-3fda565a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
+
+<a name="finite-counter-verification"></a>
+## Parameterized Verification of Asynchronous Round-Based Distributed Algorithms via Reduction to Finite-Counter Systems
+
+Nathalie Bertrand, Pranav Ghorpade, Sasha Rubin. CONCUR 2026, LIPIcs 391, 2026. [Source](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CONCUR.2026.20) · [DOI 10.4230/LIPIcs.CONCUR.2026.20](https://doi.org/10.4230/LIPIcs.CONCUR.2026.20)
+
+**Result** — For the paper’s process templates and history-count specifications, the authors give a sound and complete reduction to temporal model checking with finitely many counters. A guard restriction keeps successive abstract receive choices consistent with a realizable delivery history.
+
+**Application** — Compare two states with identical vote and row counts but different sender overlap. Before merging the states, check that each next delivery preserves the same certificate choices. Keep sender roles and earlier messages in the model wherever this test fails.
+
+**Boundary** — Finitely many counters can still be unbounded. The case studies model random choices nondeterministically. A counting model needs a separate refinement argument for identity-sensitive code and cannot establish the required probability bound on its own.
+
+**Where to check** — Section 3.1, discussion before Proposition 4, Proposition 5 and Theorem 10. Section 3.2, Theorem 14. Section 4 describes the case studies. Checked 2026-12-15. Cite as `finite-counter-verification`.
+
+[Probabilistic liveness](concepts.md#probabilistic-liveness) · [Progress estimation](concepts.md#progress-estimation) · [Quorum intersection](concepts.md#quorum-intersection) · [Verification](concepts.md#verification)
+
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`6c890c93`](submissions.md#s-6c890c93) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`28c427b2`](submissions.md#s-28c427b2) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856)
+
+<a name="supported-broadcast"></a>
+## Asynchronous Byzantine Lattice Agreement with Logarithmic Response Time and Optimal Resilience
+
+Hagit Attiya, Yao David Kolegain, Arnaud Labourel, Alessia Milani. arXiv preprint 2611.27663, 2026. [Source](https://arxiv.org/abs/2611.27663) · [DOI 10.48550/arXiv.2611.27663](https://doi.org/10.48550/arXiv.2611.27663)
+
+**Result** — A supported reliable broadcast carries a record of earlier messages needed to justify a later one. A recipient waits for enough local evidence to check that record. The authors use this mechanism for signature-free Byzantine lattice agreement with n > 3f and logarithmic response time in f.
+
+**Application** — Give each row reference a precise list of prerequisite hints. Separate receipt, successful decoding and eligibility to count as evidence. Then establish which prerequisites will eventually reach other honest recipients when one recipient acts.
+
+**Boundary** — Lattice agreement permits comparable, unequal outputs. Two nested candidate sets can have different minima. The paper’s relay argument uses supported reliable broadcast, while a short direct advertisement may reach only one recipient.
+
+**Where to check** — Version 1, pages 5–6 on supported reliable broadcast, Algorithm 1, Lemmas 7–9 on admissibility and Theorem 18. Checked 2026-12-15. Cite as `supported-broadcast`.
+
+[Hint streaming](concepts.md#hint-streaming) · [Quorum certificates](concepts.md#quorum-certificates) · [Reliable broadcast](concepts.md#reliable-broadcast) · [Verification](concepts.md#verification)
+
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`e4fae483`](submissions.md#s-e4fae483) · [`6c890c93`](submissions.md#s-6c890c93) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`663430bd`](submissions.md#s-663430bd) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee)
 
 ---
 

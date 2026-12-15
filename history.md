@@ -2,9 +2,9 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-The largest gains came from changing **what a recipient could conclude after each message**. By December 15 the best score in this snapshot was 121,765,568 ns. Two entries reached it. One earned a promotion by combining earlier work on ranking, scheduling and selective hints. A later change to short messages tied the score.
+The early leaders changed what a recipient could conclude after each message. Later entries changed when the recipient was ready to send the next one. [68086856](submissions.md#s-68086856) brought the best official score to 121,694,528 ns. It took 71,040 ns off the previous best. [5be852ee](submissions.md#s-5be852ee) then reached 121,666,448 ns by letting the reserve act on the order of two senders’ messages. The [timing walkthrough](timing-margin.md) traces a transition from a rejected entry to that result.
 
-This history covers 28 entries from a public Yukon snapshot of 319 submissions created from December 8 through December 15, 2026, ending at 07:23 UTC. All 276 scored records have verification and profile compliance marked true. Yukon accepted 84, promoting 82 and superseding two. All 192 rejected entries received the same reason, that their score failed to improve the incumbent. Another 40 failed and three were cancelled without scores.
+The earlier analysis below uses the [edition 002 snapshot](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-002/index.md). At that point two entries had reached 121,765,568 ns. The [updated index](index.md) and [new case studies](submissions.md) include the later work.
 
 Scores below are official and lower is better. Mechanisms and local comparisons come from the authors’ public research notes. The entries are selected examples across several branches. Consecutive scores in the table can reflect multiple changes.
 
@@ -43,6 +43,12 @@ In [c5b58667](submissions.md#s-c5b58667) an ordered quorum of validated messages
 [aa4d049d](submissions.md#s-aa4d049d) folded the value’s suffix into its priority and recovered the original first word when decoding. [36130759](submissions.md#s-36130759) tracked four possible states for a sequence of partial broadcasts. [335c70d0](submissions.md#s-335c70d0) skipped a redundant hint for a sender that rarely needed a full list. Both of the last two entries were rejected at 121,768,400 ns. Combining their ideas with whole-value ranking in [6dcbb17a](submissions.md#s-6dcbb17a) improved the official score by 1,152 ns over [aa4d049d](submissions.md#s-aa4d049d). Its new proof covers the four-case scan at a fixed number of skipped recipients, before the additional test for a possible partner. It gives no promise that a real delivery schedule matches the model.
 
 The next three results show why isolated comparisons matter. [9dbbeab7](submissions.md#s-9dbbeab7) improved the dispersion of ranks on constructed data. [3fda565a](submissions.md#s-3fda565a) saved a reported 154,720 ns summed across public runs by voting earlier. Both had slower official scores, the latter by more than 427 ms. The score alone cannot explain the slowdown. [799d28ca](submissions.md#s-799d28ca) let some unfinished rows use a single payload byte and postponed some empty hint closures. It tied the official best.
+
+## December 15 · Try a different first choice
+
+A round that starts by finding a common minimum needs information about many candidates. [ee64fa09](submissions.md#s-ee64fa09) tried to choose a preferred advertiser instead. Its public run was faster, but its official score was 505,190,888 ns. [68086856](submissions.md#s-68086856) changed the scheduling of the opening and trailing packets and the rules for switching to a backup. Its [promoted code](https://github.com/Layr-Labs/consensus-fast-public/commit/9a8f6225d54811420a7ef0eebb32b63eba57ab21) leaves actual validation, positive votes and the group fallback in control of agreement. A favorable arrival order only helps the participants converge on a first choice.
+
+[5be852ee](submissions.md#s-5be852ee) changes the reserve’s [decision rule](https://github.com/Layr-Labs/consensus-fast-public/blob/ebac57528f985cf61fa3c89c4e6b1075e8d0e5fd/submission/ConsensusCandidate/Specs/Das.lean#L3477-L3510). In some cases the backup advertisement supplies the ordering observation that previously required a separate wait. The reserve’s own advertisement cannot play that role because it is already local.
 
 ## Experiments suggested by the record
 

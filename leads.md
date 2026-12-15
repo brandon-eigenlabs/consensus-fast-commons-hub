@@ -4,7 +4,7 @@
 
 These are experiments, with explicit ways to disprove their usefulness. A score from a model, a public run and an official result answer different questions. Every executable change still needs the full certificate, a frozen public evaluation and a review against the [rules](https://github.com/Layr-Labs/consensus-fast-public/blob/7a4601688c8bc3511b0196e2d10d45011b8b2362/RULES.md).
 
-[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc)
+[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window)
 
 <a name="commit-bridge"></a>
 ## Can an early decision survive a partial view?
@@ -125,6 +125,81 @@ These are experiments, with explicit ways to disprove their usefulness. A score 
 [Shrestha et al. 2025](papers.md#opt-rbc) · [Polyanskii 2026](papers.md#paired-witness-broadcast) · [Kuznetsov et al. 2021](papers.md#fast-byzantine-consensus) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`3fda565a`](submissions.md#s-3fda565a)
 
 [Fast path](concepts.md#fast-path) · [Lower bounds](concepts.md#lower-bounds) · [Quorum intersection](concepts.md#quorum-intersection) · [Reliable broadcast](concepts.md#reliable-broadcast)
+
+<a name="sender-mask"></a>
+## Can an incremental sender mask preserve every certificate choice?
+
+**Equivalence test** — A receiver may already have a positive vote when it records a row from the same faulty source. A count of three votes and two rows covers anywhere from three to five senders.
+
+**Experiment** — For a fixed roster of five, pair every three-voter set with every two-row set. Compare a mask of distinct senders with the list implementation after each arrival. Then vary the roster, prefix role, local sender and candidate. Compare the selected ballot as well as the Boolean guard.
+
+**Keep fixed** — Preserve the roster-specific checks, one contribution per sender to coverage, eligible row content and the original order when more than one target qualifies. A mask indexes evidence. The receiver still checks the evidence itself.
+
+**Stop if** two histories that share a cache entry admit different ballots, or maintaining the cache costs more than the saved scans.
+
+[Bertrand et al. 2026](papers.md#finite-counter-verification) · [Abraham et al. 2024](papers.md#crusader-rounds) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`663430bd`](submissions.md#s-663430bd) · [`6dcbb17a`](submissions.md#s-6dcbb17a)
+
+[Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Verification](concepts.md#verification)
+
+<a name="pending-nomination"></a>
+## Would retaining an unresolved nomination save a full vote?
+
+**Receiver experiment** — An indexed nomination needs an earlier hint. A later empty vote needs that nomination. If either dependency arrives late, a receiver can miss a compact vote and wait for the full resend.
+
+**Experiment** — Compare four receiver policies that keep neither, either or both pending references for one eligible sender. Exercise all orders of a hint, an indexed nomination and an empty vote. Add a full resend, a repeated index, conflicting values and an absent hint. Count votes resolved before repair, memory held and the last honest commit.
+
+**Keep fixed** — Anchor each pending reference to the original sender and exact index. Preserve the first recorded vote, keep the full resend available and check that a late resolution preserves the sender’s nomination and vote invariants. Bound pending state even when a sender never completes.
+
+**Stop if** an ambiguous dependency supplies a vote, pending work can block recovery, or no reordered dependency occurs before a measured bottleneck.
+
+[Attiya et al. 2026](papers.md#supported-broadcast) · [Abraham et al. 2025](papers.md#graded-dispersal) · [Abraham et al. 2025](papers.md#abel) · [`53cca95d`](submissions.md#s-53cca95d) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`3fda565a`](submissions.md#s-3fda565a)
+
+[Fallback](concepts.md#fallback) · [Hint streaming](concepts.md#hint-streaming) · [Verification](concepts.md#verification) · [Wire encoding](concepts.md#wire-encoding)
+
+<a name="binding-prefix"></a>
+## At which event does a single recovery value become inevitable?
+
+**Proof question** — Two complete histories can each satisfy agreement yet choose different values after exactly the same early events. An optimization that treats that earlier state as binding must rule out the second continuation.
+
+**Experiment** — Save a global execution prefix at the first local ballot, the first group decision and the first validated return. At each cut, keep all hidden sender state fixed. Branch only on legal later deliveries, faulty actions and still-unrevealed choices. Search for two continuations yielding different honest returns.
+
+**Keep fixed** — State precisely which proposed action needs binding. For that action, prove one candidate survives every continuation or retain the slower recovery rule. Prove progress separately under each fair continuation.
+
+**Stop if** two continuations of the same prefix lead to different return values at a point the change treats as binding.
+
+[Abraham et al. 2022](papers.md#binding-crusader) · [Attiya et al. 2024](papers.md#connected-consensus) · [Abraham et al. 2024](papers.md#crusader-rounds) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`0b3c1c09`](submissions.md#s-0b3c1c09)
+
+[Fallback](concepts.md#fallback) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Quorum certificates](concepts.md#quorum-certificates) · [Split brain](concepts.md#split-brain)
+
+<a name="pace-counterfactual"></a>
+## Does a pacing rule still recover if useful arrival orders disappear?
+
+**Scheduling test** — A progress estimate can often identify when the minimum has probably arrived. A proof that relies on the next helpful order recurring needs a probability law for delivery.
+
+**Experiment** — Fix proposal bytes and the permitted random choices for paired finite prefixes. Keep the earliest low-ranked advertisement just outside the observer’s decision window in one prefix. Deliver it first in the other. Complete both fairly and compare nominations, local locks, delayed validations and time to recovery. Repeat across receiver positions.
+
+**Keep fixed** — Keep the scheduling estimate out of the evidence for agreement and the probability source for liveness. Derive a fresh progress bound for every allowed schedule if the optimization changes recovery.
+
+**Stop if** the proof assumes that an enabled link will win a delivery lottery, or a permitted arrival order leaves the recovery path permanently disabled.
+
+[Danezis et al. 2025](papers.md#random-asynchrony) · [Bertrand et al. 2019](papers.md#round-rigid-verification) · [Abraham et al. 2022](papers.md#binding-crusader) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`36130759`](submissions.md#s-36130759) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`3fda565a`](submissions.md#s-3fda565a)
+
+[Fallback](concepts.md#fallback) · [Input pacing](concepts.md#input-pacing) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Progress estimation](concepts.md#progress-estimation)
+
+<a name="trailer-window"></a>
+## How much queue variation can a priority vote tolerate?
+
+**Timing experiment** — A shorter opening frame can move a trailing vote ahead of a local checkpoint after five copies. Shortening it further can put the vote ahead even after six copies. Either crossover can change which proposal an honest receiver prefers.
+
+**Experiment** — Hold other protocol choices fixed. For each receiver, measure when the validated opening, the trailing message and the local hint are processed. Vary frame length, independent release delays and one competing frame. Record both signed margins, divergent early votes, recovery frequency and the maximum last honest commit by behavior.
+
+**Keep fixed** — Use local events only for scheduling. Prove every selected sender belongs to the locally validated input set. Keep the quorum, lock and recovery arguments valid when the intended event order never occurs.
+
+**Stop if** a faster median hides a slower behavior maximum, or a proposal is treated as widely delivered solely from a local ordering observation.
+
+[Danezis et al. 2025](papers.md#random-asynchrony) · [Attiya et al. 2024](papers.md#connected-consensus) · [`7f439355`](submissions.md#s-7f439355) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`28c427b2`](submissions.md#s-28c427b2) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856)
+
+[Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Timing margin](concepts.md#timing-margin)
 
 ---
 
