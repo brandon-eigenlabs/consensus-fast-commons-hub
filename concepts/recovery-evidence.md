@@ -1,0 +1,107 @@
+---
+id: "recovery-evidence"
+title: "Evidence carried into recovery"
+role: concept
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: ["fast-byzantine-consensus", "binding-crusader", "connected-consensus", "revisiting-recovery", "thelma", "ditto", "byzantine-quorums", "balanced-brb", "modular-brb", "ocioracool", "dgv-best-case", "fab-paxos", "hydrangea", "hydrozoan", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "pbft-recovery", "zyzzyva", "proof-of-execution", "hotstuff-one", "reliable-cone", "disjoint-belief", "minicast", "pullcast", "finwhale", "kudzu"]
+submissions: []
+relations:
+  - { rel: derives-from, target: concepts.md }
+  - { rel: related, target: recovery-sets.md }
+  - { rel: related, target: submissions/5f1975e5.md }
+  - { rel: related, target: submissions/82c90169.md }
+  - { rel: related, target: submissions/8fabf5dd.md }
+  - { rel: related, target: submissions/6b369eea.md }
+  - { rel: related, target: submissions/45176d76.md }
+  - { rel: related, target: submissions/a9f60be6.md }
+  - { rel: related, target: submissions/0b3c1c09.md }
+  - { rel: related, target: submissions/30d31164.md }
+  - { rel: related, target: submissions/dd0de7e3.md }
+  - { rel: related, target: submissions/6e19a967.md }
+  - { rel: related, target: submissions/b5dd9db7.md }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: related, target: concepts/fallback.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/indistinguishability.md }
+  - { rel: related, target: concepts/quorum-families.md }
+  - { rel: related, target: concepts/local-knowledge.md }
+  - { rel: related, target: concepts/speculative-replies.md }
+  - { rel: related, target: concepts/decision-conditions.md }
+  - { rel: related, target: concepts/backup-switch.md }
+  - { rel: related, target: concepts/fault-sets.md }
+  - { rel: related, target: concepts/equivocation.md }
+  - { rel: related, target: concepts/adoption.md }
+  - { rel: motivates, target: leads/provisional-recovery.md }
+  - { rel: motivates, target: leads/roster-release.md }
+  - { rel: motivates, target: leads/two-waves.md }
+  - { rel: motivates, target: leads/last-sender.md }
+  - { rel: motivates, target: leads/triple-view.md }
+  - { rel: motivates, target: leads/frozen-cut.md }
+  - { rel: motivates, target: leads/four-replies.md }
+  - { rel: motivates, target: leads/relay-target.md }
+  - { rel: motivates, target: leads/row-combination.md }
+  - { rel: motivates, target: leads/switch-witness.md }
+  - { rel: motivates, target: leads/after-output.md }
+  - { rel: motivates, target: leads/two-histories.md }
+  - { rel: motivates, target: leads/symbolic-vote.md }
+  - { rel: related, target: negatives/four-acks.md }
+  - { rel: related, target: negatives/switches.md }
+  - { rel: related, target: negatives/two-waves.md }
+  - { rel: related, target: negatives/relay-floor.md }
+  - { rel: related, target: negatives/recovery-sets.md }
+---
+
+# Evidence carried into recovery
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+Information an honest node can still rely on when an optimistic step ends without a local decision. Check who sent each report, whether a receiver can reconstruct its value, and what another node might have decided from messages that are still delayed.
+
+## Check the assumption
+
+Can a delayed observer exclude a hidden earlier return from the reports it actually receives?
+
+[Six explicit endorsements and a seventh sender](../recovery-sets.md)
+
+## Questions to investigate
+
+- [Can a revocable preference speed up a binding vote?](../leads/provisional-recovery.md)
+- [When does sending a flexible report early pay for its extra byte?](../leads/roster-release.md)
+- [How much of a two-wave decision is fixed by three initial histories?](../leads/two-waves.md)
+- [Can a receiver finish without a third message from one active sender?](../leads/last-sender.md)
+
+[All related entries in the concept index](../concepts.md#recovery-evidence)
+
+## Counterexamples and limits
+
+- [A fixed missing acknowledgment leaves no universally safe roster](../negatives/four-acks.md)
+- [Two unrestricted switches admit conflicting supports](../negatives/switches.md)
+- [A fixed active five cannot always finish in two replayable waves](../negatives/two-waves.md)
+- [An earlier relay can shift the slowest receiver](../negatives/relay-floor.md)
+- [Six explicit voters can leave a four-person overlap](../negatives/recovery-sets.md)
+
+## Submission studies
+
+- [5f1975e5 · Decide on unanimous direct votes](../submissions/5f1975e5.md) · accepted
+- [82c90169 · Decide inside a group when peers are silent](../submissions/82c90169.md) · accepted
+- [8fabf5dd · Find the minimum shared by candidate rows](../submissions/8fabf5dd.md) · accepted
+- [6b369eea · Join two coded halves before choosing the value](../submissions/6b369eea.md) · failed
+- [45176d76 · Combine four equal votes with an explicit report](../submissions/45176d76.md) · accepted
+
+[All related entries in the concept index](../concepts.md#recovery-evidence)
+
+## Papers
+
+- [Revisiting Optimal Resilience of Fast Byzantine Consensus](../papers/fast-byzantine-consensus.md) (2021)
+- [Efficient and Adaptively Secure Asynchronous Binary Agreement via Binding Crusader Agreement](../papers/binding-crusader.md) (2022)
+- [Multi-Valued Connected Consensus: A New Perspective on Crusader Agreement and Adopt-Commit](../papers/connected-consensus.md) (2024)
+- [Revisiting Fast Practical Byzantine Fault Tolerance](../papers/revisiting-recovery.md) (2017)
+- [Revisiting Fast Practical Byzantine Fault Tolerance: Thelma, Velma, and Zelma](../papers/thelma.md) (2018)
+
+[All related entries in the concept index](../concepts.md#recovery-evidence)
+
+## Nearby concepts
+
+[Decision evidence](../concepts/quorum-certificates.md) · [Optimistic decisions](../concepts/fast-path.md) · [Fallback and locks](../concepts/fallback.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum families](../concepts/quorum-families.md) · [Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Equivocation](../concepts/equivocation.md) · [Adopting a preference](../concepts/adoption.md)

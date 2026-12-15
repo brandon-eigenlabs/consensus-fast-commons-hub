@@ -307,7 +307,8 @@
       "wire-encoding",
       "split-brain",
       "side-information",
-      "binding"
+      "binding",
+      "equivocation"
     ],
     "mechanism": "Combine the validated-advertisement branch with the early-hint branch. Filter hints relative to the advertised value and omit the value in an own-vote reference only when the two possible origins agree.",
     "evidence": "The author reports 62 faster, four slower and 18 tied public executions against the advertisement branch. The official result was 121,849,840 ns.",
@@ -1276,7 +1277,8 @@
       "verification",
       "paired-comparison",
       "early-stopping",
-      "backup-switch"
+      "backup-switch",
+      "fault-sets"
     ],
     "parents": [
       "597055b7-72f8-431a-ae4d-2a0b818723b5",
@@ -1492,7 +1494,8 @@
       "paired-comparison",
       "recovery-evidence",
       "backup-switch",
-      "binding"
+      "binding",
+      "adoption"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -1610,5 +1613,79 @@
     "evidence": "The author reports a public gain of 64 ns. On 12 additional suites, nine improved, two slowed down and the mean gain was 44 ns. The production result was 32 ns slower than Multi.",
     "caveat": "This version and ac2d77a2 obtained the same official aggregate. The submissions change different sets of rules. An aggregate cannot identify which path determined the outcome.",
     "lead": "Compare the same sender in a run where it votes for itself and one where it acknowledges another proposal. Count packet copies and follow the final receiver, including any queue it inherited."
+  },
+  {
+    "id": "3f2d46fd-41f6-42ed-98fc-6ac88bb94727",
+    "date": "2026-12-15",
+    "score": 121621344,
+    "status": "rejected",
+    "title": "Let the last two participants report early",
+    "concepts": [
+      "quorum-families",
+      "timing-margin",
+      "paired-comparison",
+      "event-order"
+    ],
+    "parents": [
+      "531e11b1-bad0-41b4-888e-9cf5fbbe8d31",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
+    ],
+    "mechanism": "When a participant has two advertisements but cannot yet choose a value, only the last two committee members take the early compact report option. Other participants can wait for a vote or for the ordinary report conditions.",
+    "evidence": "The author reports an average gain of 990 ns over 531e11b1 in 2,400 paired suites. There were 850 gains, 167 regressions and 1,383 ties. Withholding accounted for the entire modeled difference. The production score tied Multi at 121,621,344 ns.",
+    "caveat": "In a design that gives an early participant a flexible role, the same restriction can also remove a report that would serve several groups. A timing result on one design cannot be transferred unchanged.",
+    "lead": "Distinguish reports obtained from one advertisement plus a flexible exclusion from reports tied to two actual advertisements. Count which become ordinary votes when the send is skipped."
+  },
+  {
+    "id": "fb797c53-a5ef-4f91-bfda-315629822e56",
+    "date": "2026-12-15",
+    "score": 121621376,
+    "status": "rejected",
+    "title": "Give one empty message to a vote and another to a stub",
+    "concepts": [
+      "wire-encoding",
+      "paired-comparison",
+      "event-order",
+      "binding"
+    ],
+    "parents": [
+      "3f2d46fd-41f6-42ed-98fc-6ac88bb94727",
+      "531e11b1-bad0-41b4-888e-9cf5fbbe8d31"
+    ],
+    "mechanism": "Participant 2 uses an empty message to vote for its proposal. Participant 6 uses the same length for a stub on the last five members. Both send explicit acknowledgments. Repeated delivery of the same payload from one sender retains one meaning.",
+    "evidence": "The note reports a 320 ns gain on the public crash maximum and a public score of 121,623,328 ns. The production score was 121,621,376 ns, 32 ns slower than Multi. This matches the aggregate of ac2d77a2 and 6cdb044e.",
+    "caveat": "The 2,400-suite comparison in the note includes the last-two change since 531e11b1. Treating the combined gain as an effect of two bytes would overstate the measurement.",
+    "lead": "For a single sender, cost the shorter vote and longer acknowledgment in the same scenario. Identify each packet’s position on the path to the final return."
+  },
+  {
+    "id": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+    "date": "2026-12-15",
+    "score": 121621280,
+    "status": "accepted",
+    "title": "Stagger the sharing and shorten two different reports",
+    "concepts": [
+      "wire-encoding",
+      "paired-comparison",
+      "recovery-evidence",
+      "timing-margin",
+      "event-order",
+      "input-pacing",
+      "hint-streaming",
+      "quorum-families"
+    ],
+    "parents": [
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "3f2d46fd-41f6-42ed-98fc-6ac88bb94727",
+      "222424fb-7f20-4ccd-bf33-64762d0ab476",
+      "531e11b1-bad0-41b4-888e-9cf5fbbe8d31",
+      "0dc2c432-e6cc-4e7b-8587-ff916a1bfc26",
+      "ac2d77a2-0fab-4b84-bb54-f58ea5843c3e",
+      "6cdb044e-09db-4de5-8e22-16aa087311c4"
+    ],
+    "mechanism": "Start a value-independent sharing before an ordinary input is ready. Reserve empty messages for different compact reports at 5 and 6. Use four prefix batches at 5, suppress a two-advertisement report at 1, and charge a short pause on a contested pair. Preserve cross-roster support from Bridge.",
+    "evidence": "The extracted protocol finished all 84 public executions at a weighted 121,615,568 ns. Against Multi, 18 executions finished earlier, 63 tied and three regressed. The estimated mean gain was 2,129.7 ns on 8,800 synthetic suites. The service reported 121,621,280 ns.",
+    "caveat": "The controls change multiple settings. The public score favors extra packing by 64 ns. That design lost more than three times as often on paired synthetic workloads against their common parent.",
+    "lead": "Track which member first acquires enough evidence for each acknowledgment. Separate link savings, cheaper decoding and a changed certificate. Keep rank order and payload lengths paired.",
+    "public_commit": "c18b5c923528d35897b2b046ac40ceb61af9a4e8"
   }
 ]

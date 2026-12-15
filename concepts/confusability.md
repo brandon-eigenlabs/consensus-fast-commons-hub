@@ -1,0 +1,57 @@
+---
+id: "confusability"
+title: "Confusability"
+role: concept
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: ["zero-error-side", "coded-index", "promise-equality"]
+submissions: []
+relations:
+  - { rel: derives-from, target: concepts.md }
+  - { rel: related, target: side-information.md }
+  - { rel: related, target: submissions/fe1de47f.md }
+  - { rel: related, target: submissions/9dbbeab7.md }
+  - { rel: related, target: concepts/side-information.md }
+  - { rel: related, target: concepts/indistinguishability.md }
+  - { rel: related, target: concepts/external-validity.md }
+  - { rel: related, target: concepts/binding.md }
+  - { rel: motivates, target: leads/hint-ambiguity.md }
+  - { rel: motivates, target: leads/final-code.md }
+  - { rel: related, target: negatives/binding.md }
+---
+
+# Confusability
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+Two distinct source symbols can be consistent with the same information at a decoder. A zero-error code must give them distinguishable representations if that decoder needs to recover the source immediately. A receiver can also defer its choice.
+
+## Check the assumption
+
+If two possible votes share a prefix, what earlier observation lets this receiver tell them apart?
+
+[When does a short reference identify a vote?](../side-information.md)
+
+## Questions to investigate
+
+- [Can two full votes share a short representation?](../leads/hint-ambiguity.md)
+- [When can one byte bind a vote?](../leads/final-code.md)
+
+## Counterexamples and limits
+
+- [One final byte cannot identify every fresh value](../negatives/binding.md)
+
+## Submission studies
+
+- [fe1de47f · Look up a proposal by four bytes and vote for the full value](../submissions/fe1de47f.md) · rejected
+- [9dbbeab7 · Separate the rank and row filter on structured inputs](../submissions/9dbbeab7.md) · rejected
+
+## Papers
+
+- [On Zero-Error Source Coding With Decoder Side Information](../papers/zero-error-side.md) (2003)
+- [Index Coding With Coded Side-Information](../papers/coded-index.md) (2015)
+- [Round Elimination in Exact Communication Complexity](../papers/promise-equality.md) (2015)
+
+## Nearby concepts
+
+[Side information](../concepts/side-information.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [External validity](../concepts/external-validity.md) · [Binding a vote](../concepts/binding.md)

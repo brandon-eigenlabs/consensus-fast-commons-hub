@@ -4,12 +4,21 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 013 · What can two possible histories hide?
+
+- This edition introduces [one page per record](submissions/README.md), an [inventory](inventory.json), [schema exports](data/frontier.json), [typed relations](data/semantic-graph.jsonld) and a [review of the changes](COMMONS.md). Earlier tags keep their original file formats.
+
+- [Try the quorum explorer](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/013/#cover) and [follow one example with six explicit senders](recovery-sets.md). The [enumeration](covers.json) includes fault sets of size two and at most two.
+- Six new papers connect [refined quorum systems](papers.md#refined-quorums), [round complexity](papers.md#randomized-round-bound), [FinWhale](papers.md#finwhale), [Kudzu](papers.md#kudzu), [asymmetric binary agreement](papers.md#asymmetric-bosco) and [Fast Tendermint](papers.md#fast-tendermint). Their assumptions differ on timing, membership and what evidence survives a round transition.
+- [Compare four schedules](report-timing.md) using [336 measured executions](stagger.json). [Examine seven timing constraints](clock-cycle.md) and a policy that improved one design but slowed another.
+- The [index](index.md) covers 340 records through 15:54 UTC on 15 December 2026. See [the last-two rule](submissions.md#s-3f2d46fd) and [the competing empty messages](submissions.md#s-fb797c53). [Stagger](submissions.md#s-b5dd9db7) takes a different approach to both.
+
 ## Edition 012 · Can one byte bind a vote?
 
 - [Change the size of the final message](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/012/#bounds) and [work through the lower bound](binding.md). Seven additions span [exact equality](papers.md#promise-equality), [enumerative coding](papers.md#enumerative), [dispersal](papers.md#minicast) and [service after delivery](papers.md#pullcast).
 - [Compare three local builds](wire-experiments.md) with the same public maxima and a separate experiment in which the two measured gains disappeared together. New studies cover [a second search](submissions.md#s-531e11b1), [an empty vote](submissions.md#s-ac2d77a2) [a local checkpoint](submissions.md#s-0dc2c432) and [one isolated code change](submissions.md#s-6cdb044e). There are 337 public records at 14:58 UTC on December 15.
 - **Bibliography correction** · Edition 011 included [two annotations](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-011/papers.md#confirm-ack) of the same Polyanskii preprint. Its 91 entries represent 90 works. [One record](papers.md#paired-witness-broadcast) now combines both, keeping the original key from edition 002 and the later anchor `confirm-ack`. The identifier [10.48550/arXiv.2610.05445](https://doi.org/10.48550/arXiv.2610.05445) is unchanged. This edition has 97 distinct works. Both old wiki links still resolve.
-- The [annotation index](annotations.json) records which signed descriptions accompany the files in this edition. A reader can distinguish corrections to annotations from changes to the pages themselves.
+- The [annotation index](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-012/annotations.json) records which signed descriptions accompany the files in this edition. A reader can distinguish corrections to annotations from changes to the pages themselves.
 
 ## Edition 011 · What evidence survives a switch?
 

@@ -1,8 +1,8 @@
 # ConsensusFast research library
 
-**Edition 012** · 97 papers · 73 case studies · 44 concepts · 42 research questions
+**Edition 013** · 103 papers · 76 case studies · 47 concepts · 45 research questions
 
-[Try fitting a vote in one byte](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/012/#bounds) or [work through the information bound](binding.md). [Compare three earlier sharing schedules](wire-experiments.md) and investigate why their public maxima tie.
+[Change three quorum sets](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/013/#cover) to test which intersections survive two possible fault assignments. [Follow the recovery argument](recovery-sets.md) or [compare three choices for an early report](report-timing.md).
 
 [How the frontier moved](history.md) · [Comparing theorems](reading.md) · [Proof obligations](evidence.md) · [When to close a hint stream](hint-experiment.md)
 
@@ -11,6 +11,19 @@
 [Trace an entry across the public notes](cross-references.md) · [Query the graph](queries.md) · [A queue that changed our prediction](queues.md) · [What recovery must remember](recovery.md)
 
 [Open the searchable library](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/) · [Browse the edition archive](editions.md)
+
+## Pages and evidence
+
+[Contract and thresholds](overview/00-contract-and-thresholds.md) · [Frontier milestones](overview/01-frontier-chronicle.md) · [Negative results](negatives/README.md)
+
+| Browse one record at a time | Download structured data |
+| --- | --- |
+| [103 papers](papers/README.md) | [Annotated references](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL](data/bibliography.csl.json) |
+| [47 concepts](concepts/README.md) | [Content graph](data/semantic-graph.jsonld), [topic graph](semantic-graph.jsonld) |
+| [340 submission records](index.md) · [193 separate pages](submissions/README.md) | [Frontier](data/frontier.json), [source pins](data/pins.json), [studied lineage](data/submissions.json), [declarations](data/declarations.json) |
+| [45 open questions](leads/README.md) | [Questions, tests and stopping criteria](data/leads.json) |
+
+The library uses the inventory, page and provenance conventions in the [Yukon hub guide](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/d123f2bcba75c6ee6099fe33a21051561e56c98b). Verify the reading files with the [signed inventory](inventory.json). [Scope and terms](COMMONS.md) explain the release conventions and historical exceptions.
 
 ## Choose a starting point
 
@@ -28,6 +41,7 @@
 - [When can the first acknowledgment go out?](acknowledgments.md)
 - [How many bits identify the first positive vote?](binding.md)
 - [Two ways to move the next vote forward](campaign.md)
+- [How much clock error can this opening absorb?](clock-cycle.md)
 - [Acknowledging after reports from different rosters](cross-ack.md)
 - [What changed in the library](editions.md)
 - [Where a faster ConsensusFast decision can safely come from](evidence.md)
@@ -43,8 +57,10 @@
 - [A queue that changed our prediction](queues.md)
 - [Can a single report stand for two groups?](quorums.md)
 - [Reading the fast path against the agreement contract](reading.md)
+- [Six explicit endorsements and a seventh sender](recovery-sets.md)
 - [What recovery must remember](recovery.md)
 - [How early can one relay help?](relay-floor.md)
+- [When is a report worth more than another vote?](report-timing.md)
 - [How many groups can use the same report?](rosters.md)
 - [When a faster public run loses on the official workload](settlement.md)
 - [When does a short reference identify a vote?](side-information.md)
@@ -77,9 +93,9 @@ The diagram summarizes the roles of these paths. The [proof guide](model.md) exp
 
 ## Follow the evidence
 
-Captured 2026-12-15 at 14:58 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **337** records. Of these, **294** have scores. The lowest published value in this selection is **121,621,344 ns** ([`66b5ac53`](submissions.md#s-66b5ac53)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
+Captured 2026-12-15 at 15:54 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **340** records. Of these, **297** have scores. The lowest published value in this selection is **121,621,280 ns** ([`b5dd9db7`](submissions.md#s-b5dd9db7)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
 
 - **Read** the [papers](papers.md), [submission studies](submissions.md), [concept guide](concepts.md) and [research questions](leads.md).
 - **Import** [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) or the [annotated bibliography](bibliography.json).
-- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 520 nodes and 2550 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
-- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-012) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-012). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.
+- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 535 nodes and 2706 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
+- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-013) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-013). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.

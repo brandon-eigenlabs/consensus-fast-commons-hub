@@ -1,0 +1,103 @@
+{
+  "meaning": "For a fixed intersection of two fast sets and one recovery set, count ordered pairs of possible fault sets by the number of common participants missed by their union. Two sets belong to separate possible histories. A zero in the inner key means a cover. The identities are symmetric.",
+  "committee": 7,
+  "keys": [
+    "intersection cardinality",
+    "number outside the union"
+  ],
+  "at_most_two_by_uncovered": {
+    "0": {
+      "0": 841
+    },
+    "1": {
+      "1": 484,
+      "0": 357
+    },
+    "2": {
+      "2": 256,
+      "1": 456,
+      "0": 129
+    },
+    "3": {
+      "3": 121,
+      "2": 405,
+      "1": 279,
+      "0": 36
+    },
+    "4": {
+      "4": 49,
+      "3": 288,
+      "2": 378,
+      "1": 120,
+      "0": 6
+    },
+    "5": {
+      "5": 16,
+      "4": 165,
+      "3": 390,
+      "2": 240,
+      "1": 30
+    },
+    "6": {
+      "6": 4,
+      "5": 72,
+      "4": 315,
+      "3": 360,
+      "2": 90
+    },
+    "7": {
+      "7": 1,
+      "6": 21,
+      "5": 189,
+      "4": 420,
+      "3": 210
+    }
+  },
+  "exactly_two_by_uncovered": {
+    "0": {
+      "0": 441
+    },
+    "1": {
+      "0": 216,
+      "1": 225
+    },
+    "2": {
+      "0": 91,
+      "1": 250,
+      "2": 100
+    },
+    "3": {
+      "0": 30,
+      "1": 183,
+      "2": 192,
+      "3": 36
+    },
+    "4": {
+      "0": 6,
+      "1": 96,
+      "2": 222,
+      "3": 108,
+      "4": 9
+    },
+    "5": {
+      "1": 30,
+      "2": 180,
+      "3": 190,
+      "4": 40,
+      "5": 1
+    },
+    "6": {
+      "2": 90,
+      "3": 240,
+      "4": 105,
+      "5": 6
+    },
+    "7": {
+      "3": 210,
+      "4": 210,
+      "5": 21
+    }
+  },
+  "assumptions": "Set calculation only. No information about messages, receiver roles, causality, validity or decision predicates. The benchmark has exactly two designated faults in seven.",
+  "checked": 107648
+}

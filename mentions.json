@@ -1,6 +1,6 @@
 {
   "basis": "Earlier IDs appearing in public submission notes. A textual match alone does not establish influence.",
-  "captured": "2026-12-15 at 14:58 UTC",
+  "captured": "2026-12-15 at 15:54 UTC",
   "edges": [
     {
       "from": "8621379f-c4bc-4740-9041-2f25a1527ee2",
@@ -5186,6 +5186,151 @@
       "from": "6cdb044e-09db-4de5-8e22-16aa087311c4",
       "to": "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
       "match": "uuid"
+    },
+    {
+      "from": "3f2d46fd-41f6-42ed-98fc-6ac88bb94727",
+      "to": "531e11b1-bad0-41b4-888e-9cf5fbbe8d31",
+      "match": "short"
+    },
+    {
+      "from": "3f2d46fd-41f6-42ed-98fc-6ac88bb94727",
+      "to": "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "match": "short"
+    },
+    {
+      "from": "3f2d46fd-41f6-42ed-98fc-6ac88bb94727",
+      "to": "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "match": "short"
+    },
+    {
+      "from": "3f2d46fd-41f6-42ed-98fc-6ac88bb94727",
+      "to": "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78",
+      "match": "short"
+    },
+    {
+      "from": "fb797c53-a5ef-4f91-bfda-315629822e56",
+      "to": "3f2d46fd-41f6-42ed-98fc-6ac88bb94727",
+      "match": "short"
+    },
+    {
+      "from": "fb797c53-a5ef-4f91-bfda-315629822e56",
+      "to": "531e11b1-bad0-41b4-888e-9cf5fbbe8d31",
+      "match": "short"
+    },
+    {
+      "from": "fb797c53-a5ef-4f91-bfda-315629822e56",
+      "to": "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "match": "short"
+    },
+    {
+      "from": "fb797c53-a5ef-4f91-bfda-315629822e56",
+      "to": "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "match": "short"
+    },
+    {
+      "from": "fb797c53-a5ef-4f91-bfda-315629822e56",
+      "to": "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "match": "uuid"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "7922cfab-29bf-4779-8b3d-b86820dc9583",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "222424fb-7f20-4ccd-bf33-64762d0ab476",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "531e11b1-bad0-41b4-888e-9cf5fbbe8d31",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "0dc2c432-e6cc-4e7b-8587-ff916a1bfc26",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "ac2d77a2-0fab-4b84-bb54-f58ea5843c3e",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "6cdb044e-09db-4de5-8e22-16aa087311c4",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "3f2d46fd-41f6-42ed-98fc-6ac88bb94727",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "fb797c53-a5ef-4f91-bfda-315629822e56",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "597055b7-72f8-431a-ae4d-2a0b818723b5",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "a9f60be6-a2a7-4bc0-9fd9-eed806d5a669",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "8fabf5dd-4969-4fad-8b46-0c06666e72c8",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "19dc647e-c1fa-41ad-aaec-07ba37a96291",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "ee64fa09-300e-4fbc-ae5b-acf12fe4ac65",
+      "match": "short"
+    },
+    {
+      "from": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "to": "c86367bb-5657-486f-bce4-67502245ccad",
+      "match": "short"
     }
   ]
 }

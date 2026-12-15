@@ -2335,5 +2335,154 @@
     "limitation": "The lower bound uses non-threshold fault families and a termination requirement stronger than merely returning a value. The constructive theorem covers omissions. The full version only sketches an extension to Byzantine behavior.",
     "locator": "Full version, Theorem 3, pp. 15–16, Section 6.1 and Theorem 8, pp. 19–21. Section 7, p. 26, discusses crash faults separately.",
     "checked": "2026-12-15"
+  },
+  {
+    "id": "finwhale",
+    "title": "FinWhale: An Optimally Resilient 2 Rounds Terminating DAG Protocol",
+    "authors": [
+      "Razya Ladelsky",
+      "Roy Friedman"
+    ],
+    "year": 2026,
+    "venue": "DISC 2026, 2:1–2:22",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.2",
+    "doi": "10.4230/LIPIcs.DISC.2026.2",
+    "concepts": [
+      "fast-path",
+      "recovery-evidence",
+      "non-equivocation",
+      "quorum-intersection",
+      "equivocation",
+      "fault-sets"
+    ],
+    "result": "With n = 3f + 2p − 1, a leader block can be committed directly on references from n − p distinct validators in the next round. Later blocks preserve evidence of possible fast commits. Once conflicting leader blocks are exposed, a validator can collect n − f parents excluding that leader, leaving at most f − 1 faulty parents.",
+    "relevance": "For seven validators, f = 2 and p = 1, six references suffice in this protocol. Which recovery observations would establish that the primary must be faulty if a symbolic voter actually endorsed a different value?",
+    "limitation": "FinWhale orders blocks under partial synchrony and verifiable block histories. The two-delay guarantee assumes an honest leader, suitable network timing and enough responsive validators. A report that names no value supplies weaker evidence than a reference to a specific block.",
+    "locator": "Definition 1 and the fast commit and equivocation rules, pp. 2:7–2:8. Lemma 16 and Theorem 17, p. 2:22.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "kudzu",
+    "title": "Kudzu: Fast and Simple High-Throughput BFT",
+    "authors": [
+      "Victor Shoup",
+      "Jakub Sliwinski",
+      "Yann Vonlanthen"
+    ],
+    "year": 2025,
+    "venue": "DISC 2025, 42:1–42:19",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.42",
+    "doi": "10.4230/LIPIcs.DISC.2025.42",
+    "concepts": [
+      "fast-path",
+      "quorum-certificates",
+      "decision-conditions",
+      "recovery-evidence",
+      "adoption"
+    ],
+    "result": "A fast certificate leaves at most p honest first voters for other blocks. Therefore f + p + 1 first votes for a block exclude any competing fast finalization. If the observed total minus the largest count for any one block reaches that threshold, no block can have fast finality.",
+    "relevance": "If a single honest dissenter implies that the primary is faulty, how many explicit contrary reports from the other followers exclude a particular fast result? Count distinct identities and exclude the primary before applying the reduced fault budget.",
+    "limitation": "The signed atomic broadcast protocol assumes n ≥ 3f + 2p + 1 and uses synchrony intervals for progress. With seven replicas and f = 2 this parameterization allows p = 0 only. Using p = 1 here would require a different argument.",
+    "locator": "Section 3 and Eq. (1), pp. 42:4–42:5. Section 5.1, Lemmas 6–8, pp. 42:12–42:13.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "asymmetric-bosco",
+    "title": "Introduction to Consensus in Weakly Byzantine Asynchronous Environments",
+    "authors": [
+      "Aleksander Kampa"
+    ],
+    "year": 2023,
+    "venue": "5th Distributed Ledger Technology Workshop, CEUR Workshop Proceedings 3460",
+    "url": "https://ceur-ws.org/Vol-3460/papers/DLT_2023_paper_18.pdf",
+    "doi": null,
+    "concepts": [
+      "fast-path",
+      "decision-conditions",
+      "fallback",
+      "external-validity",
+      "adoption"
+    ],
+    "result": "W-Bosco-0 favors one binary outcome. With t total faults and up to t′ Byzantine faults, its first stage waits for n − t votes, decides zero above t + 2t′ votes for zero and adopts zero for the underlying consensus above t′ votes for zero.",
+    "relevance": "Can a preferred primary value have a strict early-return condition and a weaker adoption condition that every honest fallback must pass, even when the primary presents different values to different recipients?",
+    "limitation": "Preference for a fixed bit differs from preference for an equivocating sender’s proposal. With n = 7 and t = t′ = 2 the fast threshold is seven, beyond the initial wait for five. The paper also requires the output bit to originate at a correct participant.",
+    "locator": "Section 3.1, PDF p. 2, and Section 6, Table 7 and conditions T2–T3, PDF p. 7.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "randomized-round-bound",
+    "title": "On the Round Complexity of Randomized Byzantine Agreement",
+    "authors": [
+      "Ran Cohen",
+      "Iftach Haitner",
+      "Nikolaos Makriyannis",
+      "Matan Orland",
+      "Alex Samorodnitsky"
+    ],
+    "year": 2019,
+    "venue": "DISC 2019, 12:1–12:17",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2019.12",
+    "doi": "10.4230/LIPIcs.DISC.2019.12",
+    "concepts": [
+      "indistinguishability",
+      "lower-bounds",
+      "probabilistic-liveness",
+      "early-stopping",
+      "fault-sets"
+    ],
+    "result": "The first-round argument compares nearby input vectors. The adversary controls the coordinates that differ and sends each recipient group the messages of one execution. Under perfect agreement and validity, the worst-case probability of all honest parties halting in one round is at most 1/2 + o(1) at the n/4 corruption threshold.",
+    "relevance": "In a proposed two-symbol shortcut, which senders must change their behavior between the two executions, and can every honest observer in the shared prefix see exactly the same messages and private randomness?",
+    "limitation": "The bound concerns synchronous binary agreement, static locally consistent attacks and joint halting across inputs. It gives no finite seven-node bound on a particular participant’s best-case latency. The first-round argument does not require the conjecture used for one of the paper’s second-round results.",
+    "locator": "Sections 1.1–1.2, especially informal Theorem 2, p. 12:5. Section 2.1, neighboring executions (N1), pp. 12:9–12:10.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "refined-quorums",
+    "title": "Refined Quorum Systems",
+    "authors": [
+      "Rachid Guerraoui",
+      "Marko Vukolić"
+    ],
+    "year": 2010,
+    "venue": "Distributed Computing 23(1), 1–42",
+    "url": "https://vukolic.com/RQS-DC.pdf#page=33",
+    "doi": "10.1007/s00446-010-0103-7",
+    "concepts": [
+      "quorum-families",
+      "fast-path",
+      "quorum-intersection",
+      "lower-bounds",
+      "fault-sets"
+    ],
+    "result": "Theorem 5 gives a necessary condition for the authors’ fastest consensus guarantee. The intersection of any two class 1 quorums with any class 3 quorum must contain an acceptor outside the union of any two admissible sets of faulty acceptors.",
+    "relevance": "If a primary can resolve a short vote locally and a follower must wait for its value, which intersections between the two decision rules and the slow recovery rule preserve evidence of a unique result?",
+    "limitation": "This bound assumes at least two proposers and three learners, with termination under eventual synchrony given an all-correct class 3 quorum. ConsensusFast receivers can learn different facts from the same sender set, so an application must first justify the mapping from messages to quorum members.",
+    "locator": "Author manuscript, Property 2 (P2) and Section 4.3, Theorem 5, printed p. 32 (PDF p. 33). The journal version has different pagination.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "fast-tendermint",
+    "title": "Fast Tendermint: Speeding Up a Foundational Consensus Protocol",
+    "authors": [
+      "Preston Vander Vos",
+      "Daniel Cason"
+    ],
+    "year": 2026,
+    "venue": "arXiv preprint, version 2",
+    "url": "https://arxiv.org/abs/2608.13434",
+    "doi": "10.48550/arXiv.2608.13434",
+    "concepts": [
+      "fast-path",
+      "fallback",
+      "binding",
+      "external-validity",
+      "adoption",
+      "equivocation"
+    ],
+    "result": "With n > 5f, a decision supported by n − f precommits forces every correct entrant to the next round to observe at least n − 3f > 2f votes for that identifier. The round transition records a value supported by 2f + 1 precommits before proceeding.",
+    "relevance": "Which fact about a possible early return must be recorded before the first public lock candidate is sent, and can that fact still be established if the full vote arrives after the recovery reports?",
+    "limitation": "The protocol assumes partial synchrony, enough replicas for n > 5f and collision-resistant identifiers. At seven replicas and f = 2 its n − 3f lower bound is only one. A symbol that omits the identifier also loses the equality test used in the proof.",
+    "locator": "Version 2, Algorithm 1, especially lines 32–34 and 48–49. Section 4, Lemmas 1–2 and the second base case of Lemma 2, PDF pp. 4–5.",
+    "checked": "2026-12-15"
   }
 ]

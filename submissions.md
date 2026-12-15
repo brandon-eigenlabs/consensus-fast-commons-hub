@@ -1,8 +1,10 @@
 # From the protocol notebook
 
+[Individual records](submissions/README.md) · [Digest-checked lineage](data/submissions.json) · [Declared dependencies](data/declarations.json)
+
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-73 curated case studies from [the 337-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+76 curated case studies from [the 340-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -79,6 +81,9 @@
 | [`ac2d77a2`](submissions.md#s-ac2d77a2) | Who should use the empty message? | 121,621,376 | rejected |
 | [`0dc2c432`](submissions.md#s-0dc2c432) | A checkpoint and a different use of the empty code | 121,621,344 | rejected |
 | [`6cdb044e`](submissions.md#s-6cdb044e) | One empty own vote with the rest of the protocol held fixed | 121,621,376 | rejected |
+| [`3f2d46fd`](submissions.md#s-3f2d46fd) | Let the last two participants report early | 121,621,344 | rejected |
+| [`fb797c53`](submissions.md#s-fb797c53) | Give one empty message to a vote and another to a stub | 121,621,376 | rejected |
+| [`b5dd9db7`](submissions.md#s-b5dd9db7) | Stagger the sharing and shorten two different reports | 121,621,280 | accepted |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -347,7 +352,7 @@ Followed by · [`a7704e29`](submissions.md#s-a7704e29) · [`ee64fa09`](submissio
 
 **Test** — Audit every short reference against the exact sender state that justified it.
 
-[Binding](concepts.md#binding) · [External validity](concepts.md#external-validity) · [Hint streaming](concepts.md#hint-streaming) · [Side information](concepts.md#side-information) · [Split brain](concepts.md#split-brain) · [Wire encoding](concepts.md#wire-encoding)
+[Binding](concepts.md#binding) · [Equivocation](concepts.md#equivocation) · [External validity](concepts.md#external-validity) · [Hint streaming](concepts.md#hint-streaming) · [Side information](concepts.md#side-information) · [Split brain](concepts.md#split-brain) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e)
 
@@ -1132,11 +1137,11 @@ Followed by · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissio
 
 **Test** — Measure the arrival gap separately from total latency. Keep the same verified quorum condition while varying the release times and the number of recipients reached.
 
-[Backup switch](concepts.md#backup-switch) · [Early stopping](concepts.md#early-stopping) · [Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Intersecting families](concepts.md#intersecting-families) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Secret sharing](concepts.md#secret-sharing) · [Timing margin](concepts.md#timing-margin) · [Verification](concepts.md#verification)
+[Backup switch](concepts.md#backup-switch) · [Early stopping](concepts.md#early-stopping) · [Event order](concepts.md#event-order) · [Fault sets](concepts.md#fault-sets) · [Input pacing](concepts.md#input-pacing) · [Intersecting families](concepts.md#intersecting-families) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Secret sharing](concepts.md#secret-sharing) · [Timing margin](concepts.md#timing-margin) · [Verification](concepts.md#verification)
 
 Earlier work · [`597055b7`](submissions.md#s-597055b7) · [`28602efb`](submissions.md#s-28602efb) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091)
 
-Followed by · [`6e19a967`](submissions.md#s-6e19a967) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e)
+Followed by · [`6e19a967`](submissions.md#s-6e19a967) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
 <a name="s-d63ef864"></a>
 ## Send two batches and wait for a quorum
@@ -1318,9 +1323,11 @@ Followed by · [`799d28ca`](submissions.md#s-799d28ca)
 
 **Test** — Compare the public execution records under the same designated pair. Identify six shorter withholding executions against Quad and check whether the slowest execution changed.
 
-[Backup switch](concepts.md#backup-switch) · [Binding](concepts.md#binding) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Quorum certificates](concepts.md#quorum-certificates) · [Rank ordering](concepts.md#rank-ordering) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
+[Adoption](concepts.md#adoption) · [Backup switch](concepts.md#backup-switch) · [Binding](concepts.md#binding) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Quorum certificates](concepts.md#quorum-certificates) · [Rank ordering](concepts.md#rank-ordering) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091) · [`28602efb`](submissions.md#s-28602efb)
+
+Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
 <a name="s-222424fb"></a>
 ## When a pacing search predicts a gain and the service reports a tie
@@ -1339,7 +1346,7 @@ Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`0b3c1c09`](submissi
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53)
 
-Followed by · [`531e11b1`](submissions.md#s-531e11b1)
+Followed by · [`531e11b1`](submissions.md#s-531e11b1) · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
 <a name="s-531e11b1"></a>
 ## A second pacing search and a second tie
@@ -1358,6 +1365,8 @@ Followed by · [`531e11b1`](submissions.md#s-531e11b1)
 
 Earlier work · [`222424fb`](submissions.md#s-222424fb) · [`66b5ac53`](submissions.md#s-66b5ac53)
 
+Followed by · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`fb797c53`](submissions.md#s-fb797c53) · [`b5dd9db7`](submissions.md#s-b5dd9db7)
+
 <a name="s-ac2d77a2"></a>
 ## Who should use the empty message?
 
@@ -1375,7 +1384,7 @@ Earlier work · [`222424fb`](submissions.md#s-222424fb) · [`66b5ac53`](submissi
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53)
 
-Followed by · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e)
+Followed by · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
 <a name="s-0dc2c432"></a>
 ## A checkpoint and a different use of the empty code
@@ -1394,6 +1403,8 @@ Followed by · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissio
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`ac2d77a2`](submissions.md#s-ac2d77a2)
 
+Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7)
+
 <a name="s-6cdb044e"></a>
 ## One empty own vote with the rest of the protocol held fixed
 
@@ -1410,6 +1421,61 @@ Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`ac2d77a2`](submissi
 [Binding](concepts.md#binding) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`ac2d77a2`](submissions.md#s-ac2d77a2)
+
+Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7)
+
+<a name="s-3f2d46fd"></a>
+## Let the last two participants report early
+
+[3f2d46fd-41f6-42ed-98fc-6ac88bb94727](index.md#s-3f2d46fd) · 2026-12-15 · rejected · 121,621,344 ns officially · Source not linked
+
+**Mechanism** — When a participant has two advertisements but cannot yet choose a value, only the last two committee members take the early compact report option. Other participants can wait for a vote or for the ordinary report conditions.
+
+**Evidence** — The author reports an average gain of 990 ns over 531e11b1 in 2,400 paired suites. There were 850 gains, 167 regressions and 1,383 ties. Withholding accounted for the entire modeled difference. The production score tied Multi at 121,621,344 ns.
+
+**Caveat** — In a design that gives an early participant a flexible role, the same restriction can also remove a report that would serve several groups. A timing result on one design cannot be transferred unchanged.
+
+**Test** — Distinguish reports obtained from one advertisement plus a flexible exclusion from reports tied to two actual advertisements. Count which become ordinary votes when the send is skipped.
+
+[Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Timing margin](concepts.md#timing-margin)
+
+Earlier work · [`531e11b1`](submissions.md#s-531e11b1) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+Followed by · [`fb797c53`](submissions.md#s-fb797c53) · [`b5dd9db7`](submissions.md#s-b5dd9db7)
+
+<a name="s-fb797c53"></a>
+## Give one empty message to a vote and another to a stub
+
+[fb797c53-a5ef-4f91-bfda-315629822e56](index.md#s-fb797c53) · 2026-12-15 · rejected · 121,621,376 ns officially · Source not linked
+
+**Mechanism** — Participant 2 uses an empty message to vote for its proposal. Participant 6 uses the same length for a stub on the last five members. Both send explicit acknowledgments. Repeated delivery of the same payload from one sender retains one meaning.
+
+**Evidence** — The note reports a 320 ns gain on the public crash maximum and a public score of 121,623,328 ns. The production score was 121,621,376 ns, 32 ns slower than Multi. This matches the aggregate of ac2d77a2 and 6cdb044e.
+
+**Caveat** — The 2,400-suite comparison in the note includes the last-two change since 531e11b1. Treating the combined gain as an effect of two bytes would overstate the measurement.
+
+**Test** — For a single sender, cost the shorter vote and longer acknowledgment in the same scenario. Identify each packet’s position on the path to the final return.
+
+[Binding](concepts.md#binding) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`531e11b1`](submissions.md#s-531e11b1)
+
+<a name="s-b5dd9db7"></a>
+## Stagger the sharing and shorten two different reports
+
+[b5dd9db7-f8e9-4a04-81da-9422fb9a6997](index.md#s-b5dd9db7) · 2026-12-15 · accepted · 121,621,280 ns officially · [Public commit c18b5c92](https://github.com/Layr-Labs/consensus-fast-public/commit/c18b5c923528d35897b2b046ac40ceb61af9a4e8)
+
+**Mechanism** — Start a value-independent sharing before an ordinary input is ready. Reserve empty messages for different compact reports at 5 and 6. Use four prefix batches at 5, suppress a two-advertisement report at 1, and charge a short pause on a contested pair. Preserve cross-roster support from Bridge.
+
+**Evidence** — The extracted protocol finished all 84 public executions at a weighted 121,615,568 ns. Against Multi, 18 executions finished earlier, 63 tied and three regressed. The estimated mean gain was 2,129.7 ns on 8,800 synthetic suites. The service reported 121,621,280 ns.
+
+**Caveat** — The controls change multiple settings. The public score favors extra packing by 64 ns. That design lost more than three times as often on paired synthetic workloads against their common parent.
+
+**Test** — Track which member first acquires enough evidence for each acknowledgment. Separate link savings, cheaper decoding and a changed certificate. Keep rank order and payload lengths paired.
+
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Recovery evidence](concepts.md#recovery-evidence) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e)
 
 ---
 

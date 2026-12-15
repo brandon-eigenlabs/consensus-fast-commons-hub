@@ -1,0 +1,98 @@
+---
+id: "event-order"
+title: "Order of local events"
+role: concept
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: ["random-asynchrony", "chitu", "suredistrib"]
+submissions: []
+relations:
+  - { rel: derives-from, target: concepts.md }
+  - { rel: related, target: timing-margin.md }
+  - { rel: related, target: submissions/ee5b274f.md }
+  - { rel: related, target: submissions/bbbde05c.md }
+  - { rel: related, target: submissions/28c427b2.md }
+  - { rel: related, target: submissions/7a2ce48d.md }
+  - { rel: related, target: submissions/d197dff8.md }
+  - { rel: related, target: submissions/68086856.md }
+  - { rel: related, target: submissions/5be852ee.md }
+  - { rel: related, target: submissions/dd0de7e3.md }
+  - { rel: related, target: submissions/c5810572.md }
+  - { rel: related, target: submissions/14cb3cd2.md }
+  - { rel: related, target: submissions/28602efb.md }
+  - { rel: related, target: submissions/66b5ac53.md }
+  - { rel: related, target: submissions/b8016cc3.md }
+  - { rel: related, target: submissions/7922cfab.md }
+  - { rel: related, target: submissions/1bc7fde5.md }
+  - { rel: related, target: submissions/6a1f3ca7.md }
+  - { rel: related, target: submissions/222424fb.md }
+  - { rel: related, target: submissions/531e11b1.md }
+  - { rel: related, target: submissions/0dc2c432.md }
+  - { rel: related, target: submissions/6cdb044e.md }
+  - { rel: related, target: submissions/3f2d46fd.md }
+  - { rel: related, target: submissions/fb797c53.md }
+  - { rel: related, target: submissions/b5dd9db7.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/progress-estimation.md }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/communication-depth.md }
+  - { rel: related, target: concepts/quorum-load.md }
+  - { rel: related, target: concepts/network-assumptions.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: motivates, target: leads/callback-order.md }
+  - { rel: motivates, target: leads/queue-depth.md }
+  - { rel: motivates, target: leads/concentration.md }
+  - { rel: motivates, target: leads/first-offset.md }
+  - { rel: motivates, target: leads/last-hint.md }
+  - { rel: motivates, target: leads/paired-tail.md }
+  - { rel: motivates, target: leads/useful-traffic.md }
+  - { rel: motivates, target: leads/hint-coupling.md }
+  - { rel: motivates, target: leads/two-early-rows.md }
+  - { rel: related, target: negatives/wire-experiments.md }
+---
+
+# Order of local events
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+Upload completion, arrival, queuing and handling are different events. A receiver can act only on what has been processed. Two local queues can make the next event depend on its type as well as its arrival time.
+
+## Check the assumption
+
+Does a shorter upload move a message ahead of another handler, or does it only spend longer in the queue?
+
+[How 25 bytes can change a vote](../timing-margin.md)
+
+## Questions to investigate
+
+- [Which events can a local checkpoint order?](../leads/callback-order.md)
+- [Which earlier receipt changes the slowest receiver?](../leads/queue-depth.md)
+- [When does concentrating the short role help?](../leads/concentration.md)
+- [Can two advertisements stay in the same order under a larger shift?](../leads/first-offset.md)
+
+[All related entries in the concept index](../concepts.md#event-order)
+
+## Counterexamples and limits
+
+- [Two shorter hint schedules can slow each other down](../negatives/wire-experiments.md)
+
+## Submission studies
+
+- [ee5b274f · Let a pending vote go ahead of a short row](../submissions/ee5b274f.md) · rejected
+- [bbbde05c · Check row length and roster before waiting](../submissions/bbbde05c.md) · rejected
+- [28c427b2 · Move priority from frame length to bounded release work](../submissions/28c427b2.md) · rejected
+- [7a2ce48d · Name a provisional roster before all five inputs arrive](../submissions/7a2ce48d.md) · rejected
+- [d197dff8 · Keep exact hints while staggering the last batch](../submissions/d197dff8.md) · rejected
+
+[All related entries in the concept index](../concepts.md#event-order)
+
+## Papers
+
+- [Byzantine Consensus in the Random Asynchronous Model](../papers/random-asynchrony.md) (2025)
+- [Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus](../papers/chitu.md) (2025)
+- [SureDistrib: Verifying Almost-Sure Termination of Composite Asynchronous Byzantine Protocols](../papers/suredistrib.md) (2026)
+
+## Nearby concepts
+
+[Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Message delays](../concepts/communication-depth.md) · [Quorum load](../concepts/quorum-load.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md)

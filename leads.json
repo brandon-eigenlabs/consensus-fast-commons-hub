@@ -1070,5 +1070,86 @@
       "timing-margin",
       "wire-encoding"
     ]
+  },
+  {
+    "id": "two-histories",
+    "title": "Can two possible fault sets cover the common witnesses?",
+    "state": "Interactive set calculation",
+    "why": "A fast decision and its recovery may use different sets. A witness common to all sets can be faulty in one of two alternative histories. A set-only test is useful even before the content of a vote is known.",
+    "test": "Intersect two fast sets and one recovery set. Count all ordered pairs of possible fault sets that cover this intersection. Edit one fast set, then change the recovery membership.",
+    "obligation": "Explain how the set-based hypotheses of the literature apply to the actual roles. For a claim about an impossibility, construct a pair of admissible histories with identical observations at an honest learner.",
+    "stop": "the diagnostic relies on a common role, timing assumption or message interpretation that the protocol does not have.",
+    "papers": [
+      "refined-quorums",
+      "randomized-round-bound",
+      "fast-flexible",
+      "relaxed-paxos"
+    ],
+    "subs": [
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "6e19a967-1e75-42f9-b3dc-4400a8814054"
+    ],
+    "concepts": [
+      "fault-sets",
+      "recovery-evidence",
+      "indistinguishability",
+      "quorum-intersection",
+      "quorum-families"
+    ]
+  },
+  {
+    "id": "symbolic-vote",
+    "title": "What makes an omitted vote recoverable?",
+    "state": "Candidate rule and proof obligations",
+    "why": "An honest primary can interpret a symbolic reference to its own advertisement. A follower that received a different value from a faulty primary cannot infer the original bytes from the symbol.",
+    "test": "Require an explicit positive vote with an advertisement mark from each remaining follower. Let 1 use the symbol. In a run where 1 honestly disagrees with an apparent fast result, count how many honest followers must have marked that result.",
+    "obligation": "Prove compatibility of the fast result with every certificate before recovery. Show that late neutral or positive reports enable an honest voter to form a candidate even without any disclosure by the faulty participants.",
+    "stop": "two honest voters can justify incompatible results, or progress needs a missing faulty report.",
+    "papers": [
+      "finwhale",
+      "kudzu",
+      "asymmetric-bosco",
+      "fast-tendermint",
+      "refined-quorums"
+    ],
+    "subs": [
+      "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "a7704e29-d183-46ae-b539-839828315704"
+    ],
+    "concepts": [
+      "adoption",
+      "binding",
+      "recovery-evidence",
+      "equivocation",
+      "fast-path",
+      "external-validity"
+    ]
+  },
+  {
+    "id": "two-early-rows",
+    "title": "Is one early report more useful than two?",
+    "state": "Paired controls",
+    "why": "A compact report after one advertisement may serve several rosters. A later report after two advertisements may attach to only one. A sender-position cutoff can suppress both.",
+    "test": "Hold the advertisement releases fixed. Disable one of the two report options at a time. Track which replacement vote is received before the last required acknowledgment.",
+    "obligation": "Preserve the ordinary evidence rules and the ability to progress if the preferred replacement vote never becomes available.",
+    "stop": "a supposed gain assumes that omitted reports can still serve as evidence or depends on predicting a private workload.",
+    "papers": [
+      "kudzu",
+      "fast-tendermint"
+    ],
+    "subs": [
+      "3f2d46fd-41f6-42ed-98fc-6ac88bb94727",
+      "fb797c53-a5ef-4f91-bfda-315629822e56",
+      "531e11b1-bad0-41b4-888e-9cf5fbbe8d31",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "b5dd9db7-f8e9-4a04-81da-9422fb9a6997"
+    ],
+    "concepts": [
+      "quorum-families",
+      "timing-margin",
+      "paired-comparison",
+      "event-order"
+    ]
   }
 ]

@@ -1,0 +1,64 @@
+---
+id: "decision-conditions"
+title: "Decision preconditions"
+role: concept
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: ["action-preconditions", "sync-early-rbc", "kudzu", "asymmetric-bosco"]
+submissions: []
+relations:
+  - { rel: derives-from, target: concepts.md }
+  - { rel: related, target: four-acks.md }
+  - { rel: related, target: submissions/5f1975e5.md }
+  - { rel: related, target: submissions/0b3c1c09.md }
+  - { rel: related, target: submissions/214b77e5.md }
+  - { rel: related, target: concepts/local-knowledge.md }
+  - { rel: related, target: concepts/indistinguishability.md }
+  - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/early-stopping.md }
+  - { rel: related, target: concepts/non-equivocation.md }
+  - { rel: related, target: concepts/backup-switch.md }
+  - { rel: related, target: concepts/binding.md }
+  - { rel: related, target: concepts/adoption.md }
+  - { rel: motivates, target: leads/relay-target.md }
+  - { rel: motivates, target: leads/row-combination.md }
+  - { rel: related, target: negatives/relay-floor.md }
+---
+
+# Decision preconditions
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+A fact that must hold before a particular action can preserve the specification. To test a proposed decision at an honest node, look for another legal history giving that node the same local view but requiring a different answer.
+
+## Check the assumption
+
+Which message justifies returning now to a voter who has yet to see the other recipients’ acknowledgments?
+
+[Can a five-vote committee skip one acknowledgment?](../four-acks.md)
+
+## Questions to investigate
+
+- [Which receiver can use a relay that is one report short?](../leads/relay-target.md)
+- [Can one positive voter combine reports from two different groups?](../leads/row-combination.md)
+
+## Counterexamples and limits
+
+- [An earlier relay can shift the slowest receiver](../negatives/relay-floor.md)
+
+## Submission studies
+
+- [5f1975e5 · Decide on unanimous direct votes](../submissions/5f1975e5.md) · accepted
+- [0b3c1c09 · Certify five participants with a mix of votes and rows](../submissions/0b3c1c09.md) · accepted
+- [214b77e5 · Vote and row thresholds ask different questions](../submissions/214b77e5.md) · rejected
+
+## Papers
+
+- [Relating Knowledge and Coordinated Action: The Knowledge of Preconditions Principle](../papers/action-preconditions.md) (2016)
+- [Good-case Early-Stopping Latency of Synchronous Byzantine Reliable Broadcast: The Deterministic Case (Extended Version)](../papers/sync-early-rbc.md) (2023)
+- [Kudzu: Fast and Simple High-Throughput BFT](../papers/kudzu.md) (2025)
+- [Introduction to Consensus in Weakly Byzantine Asynchronous Environments](../papers/asymmetric-bosco.md) (2023)
+
+## Nearby concepts
+
+[Local knowledge](../concepts/local-knowledge.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Binding a vote](../concepts/binding.md) · [Adopting a preference](../concepts/adoption.md)

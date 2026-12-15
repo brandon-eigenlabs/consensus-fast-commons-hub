@@ -1,0 +1,71 @@
+---
+id: "binding"
+title: "Binding a vote"
+role: concept
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: ["promise-equality", "finite-lossless", "minicast", "fast-tendermint"]
+submissions: []
+relations:
+  - { rel: derives-from, target: concepts.md }
+  - { rel: related, target: binding.md }
+  - { rel: related, target: submissions/a7704e29.md }
+  - { rel: related, target: submissions/fe1de47f.md }
+  - { rel: related, target: submissions/6e19a967.md }
+  - { rel: related, target: submissions/ac2d77a2.md }
+  - { rel: related, target: submissions/6cdb044e.md }
+  - { rel: related, target: submissions/fb797c53.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/side-information.md }
+  - { rel: related, target: concepts/confusability.md }
+  - { rel: related, target: concepts/non-equivocation.md }
+  - { rel: related, target: concepts/decision-conditions.md }
+  - { rel: related, target: concepts/equivocation.md }
+  - { rel: motivates, target: leads/final-code.md }
+  - { rel: motivates, target: leads/after-output.md }
+  - { rel: motivates, target: leads/symbolic-vote.md }
+  - { rel: related, target: negatives/binding.md }
+---
+
+# Binding a vote
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+Evidence binds a vote to x when the same evidence from an honest sender could not have signaled another value to that receiver. Naming a primary can be enough for the primary to interpret its own proposal. A different receiver needs to consider conflicting proposals from a faulty primary.
+
+## Check the assumption
+
+Fix the receiver’s earlier messages. Could the same final byte name two different choices?
+
+[How many bits identify the first positive vote?](../binding.md)
+
+## Questions to investigate
+
+- [When can one byte bind a vote?](../leads/final-code.md)
+- [Who supplies the missing bytes after a return?](../leads/after-output.md)
+- [What makes an omitted vote recoverable?](../leads/symbolic-vote.md)
+
+## Counterexamples and limits
+
+- [One final byte cannot identify every fresh value](../negatives/binding.md)
+
+## Submission studies
+
+- [a7704e29 · Use one advertised value for both hints and votes](../submissions/a7704e29.md) · accepted
+- [fe1de47f · Look up a proposal by four bytes and vote for the full value](../submissions/fe1de47f.md) · rejected
+- [6e19a967 · Four prefixes and a vote across two rosters](../submissions/6e19a967.md) · rejected
+- [ac2d77a2 · Who should use the empty message?](../submissions/ac2d77a2.md) · rejected
+- [6cdb044e · One empty own vote with the rest of the protocol held fixed](../submissions/6cdb044e.md) · rejected
+
+[All related entries in the concept index](../concepts.md#binding)
+
+## Papers
+
+- [Round Elimination in Exact Communication Complexity](../papers/promise-equality.md) (2015)
+- [Optimal Lossless Data Compression: Non-Asymptotics and Asymptotics](../papers/finite-lossless.md) (2014)
+- [MiniCast: Minimizing the Communication Complexity of Reliable Broadcast](../papers/minicast.md) (2025)
+- [Fast Tendermint: Speeding Up a Foundational Consensus Protocol](../papers/fast-tendermint.md) (2026)
+
+## Nearby concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Side information](../concepts/side-information.md) · [Confusability](../concepts/confusability.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Equivocation](../concepts/equivocation.md)

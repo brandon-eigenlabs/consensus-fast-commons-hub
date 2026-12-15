@@ -6,7 +6,7 @@ In the [cross-reference table](cross-references.md), look up [dd0de7e3](cross-re
 
 ## Vocabulary
 
-The [JSON-LD graph](semantic-graph.jsonld) is self-contained. An RDF reader can parse it locally without retrieving a remote context. Its node URLs point to the page and named anchor in this edition. For a comparison across editions, join submission records by `schema:identifier` and papers by DOI if available. A DOI and a paper URL both appear under `dcterms:source`.
+The [JSON-LD graph](semantic-graph.jsonld) is self-contained. An RDF reader can parse it locally without retrieving a remote context. Its logical URNs carry stable identifiers. Each logical node links to its page digest or, for ledger-only submissions, to the scores dataset in the [content graph](data/semantic-graph.jsonld). For a comparison across editions, join submission records by `schema:identifier` and papers by DOI if available. A DOI and a paper URL both appear under `dcterms:source`.
 
 | Relationship | Question it answers |
 |---|---|
@@ -19,7 +19,7 @@ The [JSON-LD graph](semantic-graph.jsonld) is self-contained. An RDF reader can 
 Two local properties make it possible to filter the collection.
 
 <a name="officialNs"></a>
-**officialNs** is an integer number of nanoseconds from the competition listing. Records with no score have no such triple. Missing values never contribute a zero.
+**officialNs** is an integer number of nanoseconds from the competition listing. A timing on a rejected record remains a nonqualifying measurement. Records with no score have no such triple. Missing values never contribute a zero.
 
 <a name="outcome"></a>
 **outcome** is the status recorded for the submission when the snapshot was taken. A rejected entry can still have a measured time. A submission’s `schema:dateCreated` records its UTC day.
@@ -29,7 +29,7 @@ Two local properties make it possible to filter the collection.
 Run each SPARQL query on the downloaded graph. The local prefix below refers to this edition’s field definitions.
 
 ```sparql
-PREFIX cf: <https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-012/queries.md#>
+PREFIX cf: <https://w3id.org/research-commons/yukon/consensus-fast#>
 PREFIX schema: <https://schema.org/>
 SELECT ?id ?time WHERE {
   ?s cf:outcome "accepted" ; cf:officialNs ?time ; schema:identifier ?id .
@@ -38,7 +38,7 @@ ORDER BY ASC(?time) ?id
 LIMIT 3
 ```
 
-The first record in this snapshot is [66b5ac53](submissions.md#s-66b5ac53) at 121,621,344 ns. The [score table](scores.json) preserves the distinction between acceptance and promotion.
+The first record in this snapshot is [b5dd9db7](submissions.md#s-b5dd9db7) at 121,621,280 ns. The [score table](scores.json) preserves the distinction between acceptance and promotion.
 
 ## Separate mentions from reviewed influences
 
