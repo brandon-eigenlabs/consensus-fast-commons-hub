@@ -1,0 +1,99 @@
+name: hub-check
+# Gate every change to this hub with `commons hub check` (contract: https://github.com/research-common/research-commons-hub-template/blob/9b0b4ef/docs/CLI-CONTRACT.md).
+# Each object in the change goes through the tool's one validation core: signatures,
+# statement ids, blob hashes, log ownership, the data-surface path rules, and this hub's
+# own admission policy (hub-policy.json) read from the BASE revision, never from the PR.
+# Signer TRUST is deliberately not decided here: each maintainer applies their own at
+# `commons pull`.
+#
+# Hardening, kept from the alpha template:
+# - pull_request_target, not pull_request, so a PR cannot edit this file to neuter its own
+#   check: the workflow always comes from the base branch.
+# - The PR head is checked out as DATA only. Nothing from it is executed, built or sourced;
+#   the tool is built from its own repository at a pinned commit BEFORE the PR is fetched.
+# - The tool and every action are pinned by full commit SHA.
+# - No credentials: read-only token, never persisted, never passed to the check. No cache
+#   (a cache written under pull_request_target is a poisoning route into later runs).
+#
+on:
+  pull_request_target:
+    branches: [next]
+  push:
+    branches: [next]
+permissions:
+  contents: read
+concurrency:
+  group: hub-check-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # The tool release this hub checks with: a full 40-character commit, the branch in the comment.
+      # README.md, "Upgrading the tool pin".
+      TOOL_REF: "60eab7694d0139f4589a48de874fce1e8c75d974"  # next, after v1.0.0-rc.1
+    steps:
+      - name: refuse to run on the placeholder pin
+        run: |
+          if [ "$TOOL_REF" = "0000000000000000000000000000000000000000" ]; then
+            echo "::error::hub-check.yml still pins the placeholder tool commit; set TOOL_REF to a release commit (README.md, 'Upgrading the tool pin')."
+            exit 1
+          fi
+          case "$TOOL_REF" in
+            *[!0-9a-f]*|"") echo "::error::TOOL_REF must be a full lowercase commit SHA"; exit 1 ;;
+          esac
+          [ "${#TOOL_REF}" -eq 40 ] || { echo "::error::TOOL_REF must be 40 hex characters"; exit 1; }
+
+      - name: checkout tool (pinned)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4.4.0
+        with:
+          repository: research-common/research-commons
+          ref: ${{ env.TOOL_REF }}
+          path: tool
+          persist-credentials: false
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16  # v6.5.0
+        with:
+          go-version-file: tool/go.mod
+          cache: false
+      - name: build tool
+        working-directory: tool
+        env:
+          CGO_ENABLED: "0"
+          GOFLAGS: -mod=readonly
+        run: |
+          go build -trimpath -o "$RUNNER_TEMP/commons" ./cmd/commons
+          echo "tool $(git rev-parse HEAD)"
+          "$RUNNER_TEMP/commons" --version
+
+      - name: checkout hub (PR head as DATA only)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4.4.0
+        with:
+          path: hub
+          fetch-depth: 0
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: commons hub check
+        working-directory: hub
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        # Exit codes (https://github.com/research-common/research-commons-hub-template/blob/9b0b4ef/docs/CLI-CONTRACT.md 2.3): 0 admitted · 1 an object refused ·
+        # 2 the check could not start · 3 admission of some object could not be decided.
+        # Every non-zero code fails the job.
+        #
+        # Without --base the policy is read at HEAD (H-12). On a push to next that is next's own
+        # policy, so a full check of the pushed tree is correct when the previous commit is
+        # unknown (first push, force push). On a pull request HEAD is the PR head: running
+        # without the base would judge the PR under its own hub-policy.json. That case fails
+        # closed with exit 2 (could not start) instead.
+        run: |
+          if [ -n "$BASE" ] && [ "$BASE" != "0000000000000000000000000000000000000000" ] \
+             && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            exec "$RUNNER_TEMP/commons" hub check --base "$BASE"
+          fi
+          if [ "$EVENT" = "push" ]; then
+            exec "$RUNNER_TEMP/commons" hub check
+          fi
+          echo "::error::base commit '$BASE' is not available for this $EVENT run; refusing to check the change under its own policy (CLI-CONTRACT H-12)."
+          exit 2
