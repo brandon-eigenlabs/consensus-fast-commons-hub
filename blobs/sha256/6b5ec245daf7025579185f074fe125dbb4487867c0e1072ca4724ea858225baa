@@ -1,0 +1,77 @@
+---
+id: "e4fae483"
+title: "Restrict preferred nominations while retaining every voter · e4fae483"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/leader-election.md }
+  - { rel: related, target: concepts/rank-ordering.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/fallback.md }
+  - { rel: related, target: concepts/hidden-slot.md }
+  - { rel: cites, target: submissions/733b233d.md }
+  - { rel: motivates, target: leads/diverse-predictions.md }
+---
+
+# Restrict preferred nominations while retaining every voter · e4fae483
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `e4fae483-5649-4028-913b-7bca201eb7c5` |
+| Date in UTC | 2026-12-10 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 549,545,536 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-e4fae483) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+Form a preferred roster from a quorum at the start of the committee order. Choose a minimum among validated advertisements from that roster. Others can still send evidence and vote. Their later hint batches cover more low-ranked candidates to help reconstruct a row.
+
+## Evidence
+
+The author reports 121,770,048 ns on the public profile. The evaluation was 549,545,536 ns and Yukon rejected the entry.
+
+## Limits
+
+A receiver can know which senders are preferred while still lacking a value or its supporting hints. The aggregate score cannot identify which event caused the slowdown.
+
+## Next test
+
+Delay a preferred advertisement at just one receiver. Compare the first point at which that receiver can identify, validate and support the same candidate as its peers.
+
+## Concepts
+
+[Leader election](../concepts/leader-election.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Hint streams](../concepts/hint-streaming.md) · [Fallback and locks](../concepts/fallback.md) · [Hidden proposal slot](../concepts/hidden-slot.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [733b233d](../submissions/733b233d.md) · accepted
+
+## Questions drawing on this study
+
+- [Can different priority orders cover more possible winners?](../leads/diverse-predictions.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [733b233d](../submissions/733b233d.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

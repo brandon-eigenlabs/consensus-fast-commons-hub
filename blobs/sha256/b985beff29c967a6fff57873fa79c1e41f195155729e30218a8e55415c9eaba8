@@ -1,0 +1,78 @@
+---
+id: "621a7454"
+title: "Redistribute early hints away from the last vote · 621a7454"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/selector-bound.md }
+  - { rel: cites, target: submissions/6dcbb17a.md }
+  - { rel: motivates, target: leads/last-hint.md }
+  - { rel: motivates, target: leads/diverse-predictions.md }
+---
+
+# Redistribute early hints away from the last vote · 621a7454
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `621a7454-7876-466d-a251-bad1b9112f95` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,765,568 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-621a7454) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+An earlier scheme uses the head of the ranked data to pace the first broadcasts. This experiment adjusted the base delay, moved hint checkpoints and changed the number of candidates in a hint. The aim was to leave the receiving link free when the votes arrived.
+
+## Evidence
+
+The note reports two improvements and six ties across eight additional local workloads. The evaluation of 121,765,568 ns equalled the result of [6dcbb17a](../submissions/6dcbb17a.md). Yukon recorded this entry as rejected.
+
+## Limits
+
+This uses an earlier ranking and announcement scheme. The load at the time of the last hint depends on the rest of that scheme. The unchanged hosted result does not isolate the effect of any one parameter.
+
+## Next test
+
+Pair the same workloads with and without just the final hint cap. Count full votes as well as delayed short votes.
+
+## Concepts
+
+[Hint streams](../concepts/hint-streaming.md) · [Timing margin](../concepts/timing-margin.md) · [Input pacing](../concepts/input-pacing.md) · [Selection probability bound](../concepts/selector-bound.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [6dcbb17a · Prove the four-case scan and combine it with whole-value ranking](../submissions/6dcbb17a.md) · accepted
+
+## Questions drawing on this study
+
+- [Can another batch speed up the last vote?](../leads/last-hint.md)
+- [Can different priority orders cover more possible winners?](../leads/diverse-predictions.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [6dcbb17a](../submissions/6dcbb17a.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
