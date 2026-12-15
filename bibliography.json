@@ -1694,5 +1694,169 @@
     "limitation": "The asynchronous statement assumes PKI and a computationally bounded adversary. Its t² term uses the threshold t. Substituting the realized number of faulty processes from another theorem would change the claim.",
     "locator": "Theorems 1.1–1.4, specifically Theorem 1.3 for asynchrony.",
     "checked": "2026-12-15"
+  },
+  {
+    "id": "zero-error-side",
+    "title": "On Zero-Error Source Coding With Decoder Side Information",
+    "authors": [
+      "Prashant Koulgi",
+      "Ertem Tuncel",
+      "Shankar L. Regunathan",
+      "Kenneth Rose"
+    ],
+    "year": 2003,
+    "venue": "IEEE Transactions on Information Theory 49(1), pages 99–111",
+    "doi": "10.1109/TIT.2002.806154",
+    "url": "https://scl.ece.ucsb.edu/sites/default/files/publications/d03_3_0.pdf",
+    "concepts": [
+      "side-information",
+      "confusability",
+      "wire-encoding"
+    ],
+    "result": "The minimum asymptotic variable-length rate for zero-error recovery is the complementary graph entropy of the associated confusability graph. Edges capture symbol pairs a decoder may need to distinguish given a shared observation.",
+    "relevance": "For one compressed vote fix the receiver’s authenticated hint stream, then list which full values remain possible. Two such values must be distinguishable if the vote can be used immediately.",
+    "limitation": "This is a source-coding problem under a specified distribution. A protocol also has missing messages and arbitrary faulty senders. A small expected length cannot establish agreement.",
+    "locator": "Page 99 and Sections II–III on graph construction and asymptotic rate.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "index-coding",
+    "title": "Index Coding With Side Information",
+    "authors": [
+      "Ziv Bar-Yossef",
+      "Yitzhak Birk",
+      "T. S. Jayram",
+      "Tomer Kol"
+    ],
+    "year": 2011,
+    "venue": "IEEE Transactions on Information Theory 57(3), pages 1479–1494",
+    "doi": "10.1109/TIT.2010.2103753",
+    "url": "https://webee.technion.ac.il/people/zivby/papers/indexing/indexing.full.pdf",
+    "concepts": [
+      "side-information",
+      "wire-encoding",
+      "communication-depth"
+    ],
+    "result": "For a fixed side-information graph, binary minrank gives both a construction and the optimum length among linear index codes. Different receivers can use different known bits to decode a common transmission.",
+    "relevance": "List each recipient’s previously delivered full hints before considering an XOR. Include the sender, recipient and stage. Check how one delayed hint changes the shortest usable message.",
+    "limitation": "The graph represents prior knowledge available to the encoder. An asynchronous sender may have no evidence that the receiver saw a previous broadcast. The minrank statement concerns linear codes.",
+    "locator": "Author copy, Theorem 5 and Section III.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "coded-index",
+    "title": "Index Coding With Coded Side-Information",
+    "authors": [
+      "Namyoon Lee",
+      "Alexandros G. Dimakis",
+      "Robert W. Heath Jr."
+    ],
+    "year": 2015,
+    "venue": "IEEE Communications Letters 19(3), pages 319–322",
+    "doi": "10.1109/LCOMM.2015.2388477",
+    "url": "https://arxiv.org/abs/1501.00077",
+    "concepts": [
+      "side-information",
+      "confusability",
+      "erasure-coding"
+    ],
+    "result": "The receiver can start with combinations of packets. The paper characterizes the optimal linear index-code length through a rank minimization that incorporates both demands and prior linear measurements.",
+    "relevance": "Treat each prior half of an encoding as a coordinate projection. For every legal arrival set, check whether the transmitted row and those projections determine all coordinates of the vote.",
+    "limitation": "The matrices must describe actual knowledge. A claimed projection from another identity may equivocate. The ability to recover a vector says nothing about whether its value is valid.",
+    "locator": "Preprint, Theorem 1, equation (4) and the interpretation preceding the examples.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "optimal-exchange",
+    "title": "Optimal Document Exchange and New Codes for Insertions and Deletions",
+    "authors": [
+      "Bernhard Haeupler"
+    ],
+    "year": 2019,
+    "venue": "IEEE FOCS 2019, pages 334–347",
+    "doi": "10.1109/FOCS.2019.00029",
+    "url": "https://arxiv.org/abs/1804.03604",
+    "concepts": [
+      "document-exchange",
+      "side-information",
+      "wire-encoding"
+    ],
+    "result": "For two strings within edit distance k, a randomized summary of order k log(n/k) bits supports high-probability recovery under the independence hypothesis. A deterministic construction uses order k log²(n/k) bits.",
+    "relevance": "Give each receiver a canonical byte order for an input list. Measure edit distance after a missing entry and after one rank change. Compare against transmitting the changed entries directly.",
+    "limitation": "Independence of the second string from the sketch randomness can be a strong assumption. A receiver with a distant list also falls outside the recovery guarantee. Safety needs an exact check when using a reconstructed value.",
+    "locator": "Preprint, Theorems II.1 and II.2, including the restriction on the second string in II.1.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "deterministic-sketch",
+    "title": "Deterministic Document Exchange Protocols, and Almost Optimal Binary Codes for Edit Errors",
+    "authors": [
+      "Kuan Cheng",
+      "Zhengzhong Jin",
+      "Xin Li",
+      "Ke Wu"
+    ],
+    "year": 2018,
+    "venue": "IEEE FOCS 2018, pages 200–211",
+    "doi": "10.1109/FOCS.2018.00028",
+    "url": "https://arxiv.org/abs/1804.05776",
+    "concepts": [
+      "document-exchange",
+      "wire-encoding",
+      "erasure-coding"
+    ],
+    "result": "The deterministic one-round protocol uses O(k log²(n/k)) sketch bits and polynomial time for strings promised to be within edit distance k. The work also develops binary codes for insertion and deletion errors.",
+    "relevance": "Compare a sketch of a whole ordered row to one exact reference per entry. Count the bytes needed to name the row the receiver should start from.",
+    "limitation": "Even a deterministic decoder needs the distance promise. A malicious participant can send an unrelated row or reveal a different prefix to each observer.",
+    "locator": "Preprint, Theorem 1.1 and the coding consequences in Section 1.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "message-adversary",
+    "title": "Near-Optimal Communication Byzantine Reliable Broadcast Under a Message Adversary",
+    "authors": [
+      "Timothé Albouy",
+      "Davide Frey",
+      "Ran Gelles",
+      "Carmit Hazay",
+      "Michel Raynal",
+      "Elad Michael Schiller",
+      "François Taïani",
+      "Vassilis Zikas"
+    ],
+    "year": 2025,
+    "venue": "LIPIcs 324, OPODIS 2024, article 14",
+    "doi": "10.4230/LIPIcs.OPODIS.2024.14",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2024.14",
+    "concepts": [
+      "reliable-broadcast",
+      "dispersal",
+      "communication-depth"
+    ],
+    "result": "The model permits drops of some correct transmissions. For n > 3t + 2d and sufficiently long messages, the proposed scheme approaches delivery to n − t − d correct processes with O(|m| + nκ) bits sent per correct process.",
+    "relevance": "Evaluate the resilience inequality before transplanting the scheme. At n = 7 and t = 2 it allows no positive integer d. Separately count traffic to a participant that will never help the quorum.",
+    "limitation": "This delivery guarantee differs from consensus termination. The challenge’s selective withholding by a faulty sender does not create a global drop budget over correct senders.",
+    "locator": "Theorem 1.1 and its discussion on page 14:3. In particular, the delivery expression contains an extra εd loss.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "early-exchange",
+    "title": "Efficient Deterministic Single Round Document Exchange for Edit Distance",
+    "authors": [
+      "Djamal Belazzougui"
+    ],
+    "year": 2015,
+    "venue": "arXiv preprint 1511.09229v2",
+    "doi": "10.48550/arXiv.1511.09229",
+    "url": "https://arxiv.org/abs/1511.09229",
+    "concepts": [
+      "document-exchange",
+      "side-information"
+    ],
+    "result": "A deterministic single message of O(k² + k log² n) bits allows recovery from a nearby string, with near-linear encoding and decoding time in the regime described by the author.",
+    "relevance": "Use a tiny list of five entries and count the information needed to describe one insertion, including the position and value. Compare this absolute size to a second full hint.",
+    "limitation": "The asymptotic result alone gives no byte savings for a five-entry message. A different item order may make the edit distance much larger than the number of missing values.",
+    "locator": "Preprint, abstract and Section 1, including the time qualification in footnote 1.",
+    "checked": "2026-12-15"
   }
 ]

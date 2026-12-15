@@ -4,6 +4,12 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 009 · What does one short vote mean?
+
+- [Try three encodings of the same value](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/009/#decode). The [worked example](side-information.md) and seven papers cover [side information](concepts.md#side-information), [document exchange](concepts.md#document-exchange), and [broadcast under omissions](papers.md#message-adversary).
+- The [index](index.md) contains 331 entries as of 12:42 UTC on December 15. Four studies compare [two batches](submissions.md#s-d63ef864), [a relaxed final cutoff](submissions.md#s-2b99c208), [waiting for a fresh entry](submissions.md#s-b8016cc3) and [four batches at one sender](submissions.md#s-7922cfab).
+- [Can one observer decide with four confirmations?](four-acks.md) A counting argument rules out a class of shortcuts under explicit assumptions. The [finite checker](four-acks.json) covers 6,300 assignments and 448 families. [Four new questions](leads.md#hint-ambiguity) connect the papers to tests.
+
 ## Edition 008 · What may a sender promise early?
 
 - [Multi](opening.md) reached 121,621,344 ns officially. Use the [timing slider](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/008/#opening) to see how changing two arrival times changes a vote. The [public data](opening.json) cover three protocols.

@@ -5,7 +5,7 @@
   "unit": "ns",
   "direction": "lower",
   "created_through": "2026-12-15",
-  "captured": "2026-12-15 at 12:23 UTC",
+  "captured": "2026-12-15 at 12:42 UTC",
   "rows": [
     {
       "id": "b2902204-06e0-4058-b090-1cb796845d75",
@@ -2721,6 +2721,14 @@
       "promotion": "promoted",
       "source_commit": "5f0021840144520134b22735405a7d0a62d1c3e8",
       "source_url": "https://github.com/Layr-Labs/consensus-fast-public/commit/5f0021840144520134b22735405a7d0a62d1c3e8"
+    },
+    {
+      "id": "7922cfab-29bf-4779-8b3d-b86820dc9583",
+      "date": "2026-12-15",
+      "status": "rejected",
+      "official_ns": 121663760,
+      "promotion": null,
+      "source_commit": null
     }
   ]
 }

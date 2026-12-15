@@ -707,5 +707,107 @@
       "indistinguishability",
       "quorum-intersection"
     ]
+  },
+  {
+    "id": "hint-ambiguity",
+    "title": "Can two full votes share a short representation?",
+    "state": "Worked example",
+    "why": "A receiver can have a different set or order of validated values. A reference can still be unambiguous if it addresses a stable entry in the sender’s own stream.",
+    "test": "Choose two 64-byte values with the same leading bytes. Reverse their order at one receiver and deliver a vote before its referenced hint at another. Record which vote is recoverable and when.",
+    "obligation": "Every successful resolution by an honest sender and an honest receiver must preserve the required meaning. Provide a path to progress when an entry never arrives.",
+    "stop": "the same authenticated prefix and code can stand for two different votes, or the only progress path requires a faulty sender to reveal a withheld hint.",
+    "papers": [
+      "zero-error-side",
+      "index-coding",
+      "coded-index"
+    ],
+    "subs": [
+      "fe1de47f-81c0-4129-987f-11e753afae63",
+      "a7704e29-d183-46ae-b539-839828315704",
+      "1ced3b11-7e43-4eb5-a968-93e9bfc9d9be",
+      "d197dff8-a48d-47c2-94fe-c5e3a65b17c1"
+    ],
+    "concepts": [
+      "side-information",
+      "confusability",
+      "external-validity",
+      "local-knowledge"
+    ]
+  },
+  {
+    "id": "row-distance",
+    "title": "Can a small difference between sets still need a large edit sketch?",
+    "state": "Measurement",
+    "why": "Two reporters can know the same entries in opposite orders. A summary for similar strings needs a defined serialization and a usable bound on distance.",
+    "test": "Start with the same five values in reverse arrival order. Compare the edit distances before and after canonical sorting. Add an entry that changes rank and charge for the base identifier, the sketch and any recovery attempt.",
+    "obligation": "Require exact validation for reconstructed full entries and fallback when the decoder lacks the promised base.",
+    "stop": "the lightest representation that preserves progress is larger or reaches the last voter later than direct transmission.",
+    "papers": [
+      "early-exchange",
+      "deterministic-sketch",
+      "optimal-exchange"
+    ],
+    "subs": [
+      "d63ef864-ff84-42b4-9b3b-29e03878c037",
+      "b8016cc3-08b1-4838-a6dd-ef9936c9274d",
+      "2b99c208-78c8-4e05-9499-573f692ceee0"
+    ],
+    "concepts": [
+      "document-exchange",
+      "side-information",
+      "wire-encoding",
+      "rank-ordering"
+    ]
+  },
+  {
+    "id": "four-replies",
+    "title": "Can one remote observer return with only four confirmations?",
+    "state": "Conditional counterexample",
+    "why": "Dropping one third-wave message can leave two early decisions compatible with the same history at a delayed participant. A single observer needs a recovery argument too.",
+    "test": "Fix a five-member group S and omitted participant d. Enumerate the other groups of size five that exclude d. Vary the inputs outside the common first-wave history and look for incompatible forced decisions.",
+    "obligation": "State the exact dependency of each confirmation and how oracle responses and fair continuations are coupled. Preserve agreement with the unanimous branch.",
+    "stop": "all six ordinary groups have the stated three-wave guarantee on arbitrary fresh inputs and the omitted sender supplies no equivalent evidence.",
+    "papers": [
+      "eventual-knowledge",
+      "reliable-cone",
+      "disjoint-belief"
+    ],
+    "subs": [
+      "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
+      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
+    ],
+    "concepts": [
+      "local-knowledge",
+      "speculative-replies",
+      "indistinguishability",
+      "recovery-evidence"
+    ]
+  },
+  {
+    "id": "last-hint",
+    "title": "Can another batch speed up the last vote?",
+    "state": "Experiment",
+    "why": "A fourth hint batch can lift coverage while adding an event at every recipient. Which effect changes the fifth acknowledgment depends on the reserve’s position and the order of its uploads.",
+    "test": "Change reserve and batch count independently. Replay a pair that is missing the primary and first backup. Log the last reference resolved and the time of the next receive handler at every honest participant.",
+    "obligation": "Use ordinary local inputs for the choice. Model a remote participant that never sends and one that sends only to some recipients.",
+    "stop": "additional coverage always arrives too late to help, or the limiting handler moves later even in the successful cases.",
+    "papers": [
+      "message-adversary",
+      "index-coding",
+      "sbft"
+    ],
+    "subs": [
+      "7922cfab-29bf-4779-8b3d-b86820dc9583",
+      "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "621a7454-7876-466d-a251-bad1b9112f95"
+    ],
+    "concepts": [
+      "input-pacing",
+      "event-order",
+      "hint-streaming",
+      "side-information"
+    ]
   }
 ]

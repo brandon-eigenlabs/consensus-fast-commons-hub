@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-58 curated case studies from [the 330-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+62 curated case studies from [the 331-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -64,6 +64,10 @@
 | [`14cb3cd2`](submissions.md#s-14cb3cd2) | Let two receivers cover the delay before a local checkpoint | 121,660,912 | accepted |
 | [`28602efb`](submissions.md#s-28602efb) | Calm · Name the group before learning its value | 121,647,648 | accepted |
 | [`66b5ac53`](submissions.md#s-66b5ac53) | Multi · Let one original report select several safe rosters | 121,621,344 | accepted |
+| [`d63ef864`](submissions.md#s-d63ef864) | Send two batches and wait for a quorum | 297,520,332 | rejected |
+| [`2b99c208`](submissions.md#s-2b99c208) | Relax the rank limit only in the last hint batch | 121,769,856 | rejected |
+| [`b8016cc3`](submissions.md#s-b8016cc3) | Wait for a useful final hint when a short row still fits | 121,770,016 | rejected |
+| [`7922cfab`](submissions.md#s-7922cfab) | Move the reserve to 4 and let 6 send four hint batches | 121,663,760 | rejected |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -294,7 +298,7 @@ Earlier work · [`bbb5a798`](submissions.md#s-bbb5a798)
 
 **Test** — Measure the last useful hint against the next vote at the busiest recipient.
 
-[Fast path](concepts.md#fast-path) · [Hint streaming](concepts.md#hint-streaming) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Wire encoding](concepts.md#wire-encoding)
+[Fast path](concepts.md#fast-path) · [Hint streaming](concepts.md#hint-streaming) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Side information](concepts.md#side-information) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`5818a4c9`](submissions.md#s-5818a4c9)
 
@@ -332,7 +336,7 @@ Followed by · [`a7704e29`](submissions.md#s-a7704e29) · [`ee64fa09`](submissio
 
 **Test** — Audit every short reference against the exact sender state that justified it.
 
-[External validity](concepts.md#external-validity) · [Hint streaming](concepts.md#hint-streaming) · [Split brain](concepts.md#split-brain) · [Wire encoding](concepts.md#wire-encoding)
+[External validity](concepts.md#external-validity) · [Hint streaming](concepts.md#hint-streaming) · [Side information](concepts.md#side-information) · [Split brain](concepts.md#split-brain) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e)
 
@@ -400,7 +404,7 @@ Earlier work · [`f7899676`](index.md#s-f7899676)
 
 **Test** — Construct a pair with the same first four bytes. Give observers opposite validation orders and check when full-value evidence resolves the ambiguity.
 
-[External validity](concepts.md#external-validity) · [Local knowledge](concepts.md#local-knowledge) · [Rank ordering](concepts.md#rank-ordering) · [Wire encoding](concepts.md#wire-encoding)
+[Confusability](concepts.md#confusability) · [External validity](concepts.md#external-validity) · [Local knowledge](concepts.md#local-knowledge) · [Rank ordering](concepts.md#rank-ordering) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`90900dcc`](index.md#s-90900dcc)
 
@@ -542,7 +546,7 @@ Earlier work · [`45176d76`](submissions.md#s-45176d76)
 
 **Test** — Compare four builds crossing the two prefix widths with the two schedules. At length 62 check the encoded row against the positive-vote decoder.
 
-[Hint streaming](concepts.md#hint-streaming) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Hint streaming](concepts.md#hint-streaming) · [Side information](concepts.md#side-information) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`be231d85`](index.md#s-be231d85) · [`4143e18a`](index.md#s-4143e18a)
 
@@ -582,7 +586,7 @@ Followed by · [`69b6e091`](submissions.md#s-69b6e091)
 
 Earlier work · [`c86367bb`](index.md#s-c86367bb)
 
-Followed by · [`69b6e091`](submissions.md#s-69b6e091) · [`d22f3555`](submissions.md#s-d22f3555) · [`30d31164`](submissions.md#s-30d31164)
+Followed by · [`69b6e091`](submissions.md#s-69b6e091) · [`d22f3555`](submissions.md#s-d22f3555) · [`30d31164`](submissions.md#s-30d31164) · [`b8016cc3`](submissions.md#s-b8016cc3)
 
 <a name="s-69b6e091"></a>
 ## Cover five groups with one common omission
@@ -620,6 +624,8 @@ Followed by · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissio
 
 Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`42da6252`](index.md#s-42da6252) · [`9ea4970a`](index.md#s-9ea4970a)
 
+Followed by · [`b8016cc3`](submissions.md#s-b8016cc3)
+
 <a name="s-30d31164"></a>
 ## Skip a nomination that already has a short reference
 
@@ -633,11 +639,11 @@ Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`42da6252`](index.md
 
 **Test** — Deliver the compact vote before the nomination. Compare a full resend with the reconstructed vote and check that each sender can still contribute only one vote.
 
-[Hint streaming](concepts.md#hint-streaming) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
+[Hint streaming](concepts.md#hint-streaming) · [Recovery evidence](concepts.md#recovery-evidence) · [Side information](concepts.md#side-information) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`114821b9`](index.md#s-114821b9)
 
-Followed by · [`28c427b2`](submissions.md#s-28c427b2) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`d197dff8`](submissions.md#s-d197dff8) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`36130759`](submissions.md#s-36130759) · [`28602efb`](submissions.md#s-28602efb)
+Followed by · [`28c427b2`](submissions.md#s-28c427b2) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`d197dff8`](submissions.md#s-d197dff8) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`36130759`](submissions.md#s-36130759) · [`28602efb`](submissions.md#s-28602efb) · [`d63ef864`](submissions.md#s-d63ef864) · [`2b99c208`](submissions.md#s-2b99c208)
 
 <a name="s-28c427b2"></a>
 ## Move priority from frame length to bounded release work
@@ -654,7 +660,7 @@ Followed by · [`28c427b2`](submissions.md#s-28c427b2) · [`7a2ce48d`](submissio
 
 [Event order](concepts.md#event-order) · [Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Rank ordering](concepts.md#rank-ordering) · [Timing margin](concepts.md#timing-margin)
 
-Earlier work · [`30d31164`](submissions.md#s-30d31164) · [`d63ef864`](index.md#s-d63ef864)
+Earlier work · [`30d31164`](submissions.md#s-30d31164) · [`d63ef864`](submissions.md#s-d63ef864)
 
 Followed by · [`7a2ce48d`](submissions.md#s-7a2ce48d)
 
@@ -690,7 +696,7 @@ Followed by · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissio
 
 **Test** — Compare four schedules crossing exact matching with the changed threshold while freezing the nomination policy. Include deliberate two-byte collisions.
 
-[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Progress estimation](concepts.md#progress-estimation) · [Wire encoding](concepts.md#wire-encoding)
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Progress estimation](concepts.md#progress-estimation) · [Side information](concepts.md#side-information) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`30d31164`](submissions.md#s-30d31164) · [`fba126dc`](index.md#s-fba126dc)
 
@@ -747,7 +753,7 @@ Followed by · [`1ced3b11`](submissions.md#s-1ced3b11)
 
 **Test** — How much state would allow the scan to compare senders that omit the same number of earlier recipients?
 
-[Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Quorum certificates](concepts.md#quorum-certificates)
+[Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Quorum certificates](concepts.md#quorum-certificates) · [Side information](concepts.md#side-information)
 
 Earlier work · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`63a94a20`](submissions.md#s-63a94a20) · [`5acab2a0`](index.md#s-5acab2a0) · [`c5b58667`](submissions.md#s-c5b58667)
 
@@ -880,7 +886,7 @@ Followed by · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`3fda565a`](submissio
 
 **Test** — Evaluate the projections independently of hint timing, with structured and unstructured values and many ties near the minimum.
 
-[Hint streaming](concepts.md#hint-streaming) · [Rank ordering](concepts.md#rank-ordering) · [Wire encoding](concepts.md#wire-encoding)
+[Confusability](concepts.md#confusability) · [Hint streaming](concepts.md#hint-streaming) · [Rank ordering](concepts.md#rank-ordering) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`aa4d049d`](submissions.md#s-aa4d049d)
 
@@ -1024,7 +1030,7 @@ Followed by · [`597055b7`](submissions.md#s-597055b7) · [`28602efb`](submissio
 
 **Test** — Track the vote length and queue delay at the last receiver in each behavior. If another receiver becomes last, retain both traces.
 
-[Hint streaming](concepts.md#hint-streaming) · [Split brain](concepts.md#split-brain) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Hint streaming](concepts.md#hint-streaming) · [Side information](concepts.md#side-information) · [Split brain](concepts.md#split-brain) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`dd0de7e3`](submissions.md#s-dd0de7e3)
 
@@ -1081,6 +1087,8 @@ Earlier work · [`597055b7`](submissions.md#s-597055b7)
 
 Earlier work · [`597055b7`](submissions.md#s-597055b7)
 
+Followed by · [`7922cfab`](submissions.md#s-7922cfab)
+
 <a name="s-28602efb"></a>
 ## Calm · Name the group before learning its value
 
@@ -1116,6 +1124,76 @@ Followed by · [`66b5ac53`](submissions.md#s-66b5ac53)
 [Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Intersecting families](concepts.md#intersecting-families) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Secret sharing](concepts.md#secret-sharing) · [Timing margin](concepts.md#timing-margin) · [Verification](concepts.md#verification)
 
 Earlier work · [`597055b7`](submissions.md#s-597055b7) · [`28602efb`](submissions.md#s-28602efb) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091)
+
+<a name="s-d63ef864"></a>
+## Send two batches and wait for a quorum
+
+[d63ef864-ff84-42b4-9b3b-29e03878c037](index.md#s-d63ef864) · 2026-12-14 · rejected · 297,520,332 ns officially · Source not linked
+
+**Mechanism** — The early vote uses the node’s validated advertisements, its current minimum and a possible priority gap. The author removes hash calls that paced advertisements and computes two opportunities to send hints from committee size and the rank cap.
+
+**Evidence** — The note reports zero functionality requests over the public suite, down from 52,969. Weighted time rose by 34,544 ns to 121,810,016 ns. The official evaluation took 297,520,332 ns, a much larger regression.
+
+**Caveat** — The aggregate scores alone cannot locate the slow execution or establish which change caused it. The fallback still relies on ideal functionalities.
+
+**Test** — Hold the advertisement order fixed while changing the number of batches. Record the first voter to miss a hint, its next action and the time the last honest participant decides.
+
+[Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Local knowledge](concepts.md#local-knowledge) · [Side information](concepts.md#side-information)
+
+Earlier work · [`30d31164`](submissions.md#s-30d31164)
+
+Followed by · [`28c427b2`](submissions.md#s-28c427b2)
+
+<a name="s-2b99c208"></a>
+## Relax the rank limit only in the last hint batch
+
+[2b99c208-78c8-4e05-9499-573f692ceee0](index.md#s-2b99c208) · 2026-12-14 · rejected · 121,769,856 ns officially · Source not linked
+
+**Mechanism** — A sender keeps a tight rank cutoff for the first two batches. At selected senders the final batch considers ranks through 28 before taking a small number of fresh candidates. A late value can enter when many higher priorities were already announced.
+
+**Evidence** — The note reports a public improvement of 10,912 ns over 30d31164. The official result was 64 ns slower than that entry. The author also reports a mean improvement in a separate model.
+
+**Caveat** — The entry changed several timing choices together. Neither the public improvement nor a model mean isolates the effect of the rank cutoff.
+
+**Test** — Compare the ordered fresh lists before truncating them. Count changes in the selected value’s position, the next queue and the last acknowledgment.
+
+[Hint streaming](concepts.md#hint-streaming) · [Rank ordering](concepts.md#rank-ordering) · [Side information](concepts.md#side-information)
+
+Earlier work · [`30d31164`](submissions.md#s-30d31164)
+
+<a name="s-b8016cc3"></a>
+## Wait for a useful final hint when a short row still fits
+
+[b8016cc3-08b1-4838-a6dd-ef9936c9274d](index.md#s-b8016cc3) · 2026-12-14 · rejected · 121,770,016 ns officially · Source not linked
+
+**Mechanism** — When a full reporter could close with no fresh values, it may wait until a later checkpoint for one to arrive. Waiting depends on whether a compact row can still name the stream. The author assigns a range of one-byte encodings to these unfinished rows.
+
+**Evidence** — The note gives a modeled example where the revised closing rule and packing together save 656 ns on the weighted result. The official time tied eebb8312 at 121,770,016 ns.
+
+**Caveat** — Deferral changes which prefix a recipient may use at that instant. The example measures two changes and the submission contains others.
+
+**Test** — Deliver the row before the delayed final hint, then reverse the order. Check both what the receiver can resolve and the uplink occupied by the final packet.
+
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Side information](concepts.md#side-information) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`d22f3555`](submissions.md#s-d22f3555)
+
+<a name="s-7922cfab"></a>
+## Move the reserve to 4 and let 6 send four hint batches
+
+[7922cfab-29bf-4779-8b3d-b86820dc9583](index.md#s-7922cfab) · 2026-12-15 · rejected · 121,663,760 ns officially · Source not linked
+
+**Mechanism** — The reserve after 0 and 1 moves from 2 to 4. Participants 2 and 3 receive later in the opening schedule. The final sender can send four batches at validations 9, 16, 22 and 26. Separate fallback timings account for two copies of a faulty participant sharing one processor.
+
+**Evidence** — The note reports an increase from 131 to 140 covered entries out of 186 in the ordinary schedule and a public score of 121,651,632 ns. At 121,663,760 ns the official result exceeded the cited parent by 2,848 ns.
+
+**Caveat** — This schedule starts from 14cb3cd2. The order of remote advertisements and the available time before a vote changed again in Multi. Moving a single parameter across those openings can alter the decision to wait.
+
+**Test** — Check the arrival of the new reserve at each receiver. Cross each reserve choice with three and four batches while measuring the fifth report and fifth acknowledgment separately.
+
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation)
+
+Earlier work · [`14cb3cd2`](submissions.md#s-14cb3cd2)
 
 ---
 

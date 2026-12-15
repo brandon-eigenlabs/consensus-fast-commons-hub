@@ -2238,5 +2238,239 @@
     "container-title": "arXiv preprint 2608.17552",
     "URL": "https://arxiv.org/abs/2608.17552",
     "DOI": "10.48550/arXiv.2608.17552"
+  },
+  {
+    "id": "zero-error-side",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Koulgi",
+        "given": "Prashant"
+      },
+      {
+        "family": "Tuncel",
+        "given": "Ertem"
+      },
+      {
+        "family": "Regunathan",
+        "given": "Shankar L."
+      },
+      {
+        "family": "Rose",
+        "given": "Kenneth"
+      }
+    ],
+    "title": "On Zero-Error Source Coding With Decoder Side Information",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Information Theory",
+    "URL": "https://scl.ece.ucsb.edu/sites/default/files/publications/d03_3_0.pdf",
+    "DOI": "10.1109/TIT.2002.806154",
+    "page": "99-111",
+    "volume": "49",
+    "issue": "1"
+  },
+  {
+    "id": "index-coding",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Bar-Yossef",
+        "given": "Ziv"
+      },
+      {
+        "family": "Birk",
+        "given": "Yitzhak"
+      },
+      {
+        "family": "Jayram",
+        "given": "T. S."
+      },
+      {
+        "family": "Kol",
+        "given": "Tomer"
+      }
+    ],
+    "title": "Index Coding With Side Information",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Information Theory",
+    "URL": "https://webee.technion.ac.il/people/zivby/papers/indexing/indexing.full.pdf",
+    "DOI": "10.1109/TIT.2010.2103753",
+    "page": "1479-1494",
+    "volume": "57",
+    "issue": "3"
+  },
+  {
+    "id": "coded-index",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "Namyoon"
+      },
+      {
+        "family": "Dimakis",
+        "given": "Alexandros G."
+      },
+      {
+        "family": "Heath",
+        "given": "Robert W.",
+        "suffix": "Jr."
+      }
+    ],
+    "title": "Index Coding With Coded Side-Information",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "IEEE Communications Letters",
+    "URL": "https://arxiv.org/abs/1501.00077",
+    "DOI": "10.1109/LCOMM.2015.2388477",
+    "page": "319-322",
+    "volume": "19",
+    "issue": "3"
+  },
+  {
+    "id": "optimal-exchange",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Haeupler",
+        "given": "Bernhard"
+      }
+    ],
+    "title": "Optimal Document Exchange and New Codes for Insertions and Deletions",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "2019 IEEE 60th Annual Symposium on Foundations of Computer Science (FOCS)",
+    "URL": "https://arxiv.org/abs/1804.03604",
+    "DOI": "10.1109/FOCS.2019.00029",
+    "page": "334-347"
+  },
+  {
+    "id": "deterministic-sketch",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Cheng",
+        "given": "Kuan"
+      },
+      {
+        "family": "Jin",
+        "given": "Zhengzhong"
+      },
+      {
+        "family": "Li",
+        "given": "Xin"
+      },
+      {
+        "family": "Wu",
+        "given": "Ke"
+      }
+    ],
+    "title": "Deterministic Document Exchange Protocols, and Almost Optimal Binary Codes for Edit Errors",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "2018 IEEE 59th Annual Symposium on Foundations of Computer Science (FOCS)",
+    "URL": "https://arxiv.org/abs/1804.05776",
+    "DOI": "10.1109/FOCS.2018.00028",
+    "page": "200-211"
+  },
+  {
+    "id": "message-adversary",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Albouy",
+        "given": "Timothé"
+      },
+      {
+        "family": "Frey",
+        "given": "Davide"
+      },
+      {
+        "family": "Gelles",
+        "given": "Ran"
+      },
+      {
+        "family": "Hazay",
+        "given": "Carmit"
+      },
+      {
+        "family": "Raynal",
+        "given": "Michel"
+      },
+      {
+        "family": "Schiller",
+        "given": "Elad Michael"
+      },
+      {
+        "family": "Taïani",
+        "given": "François"
+      },
+      {
+        "family": "Zikas",
+        "given": "Vassilis"
+      }
+    ],
+    "title": "Near-Optimal Communication Byzantine Reliable Broadcast Under a Message Adversary",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "28th International Conference on Principles of Distributed Systems (OPODIS 2024)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2024.14",
+    "DOI": "10.4230/LIPIcs.OPODIS.2024.14",
+    "page": "14:1-14:29",
+    "volume": "324",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "early-exchange",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Belazzougui",
+        "given": "Djamal"
+      }
+    ],
+    "title": "Efficient Deterministic Single Round Document Exchange for Edit Distance",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 1511.09229v2",
+    "URL": "https://arxiv.org/abs/1511.09229",
+    "DOI": "10.48550/arXiv.1511.09229"
   }
 ]

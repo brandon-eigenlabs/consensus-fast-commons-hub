@@ -261,7 +261,8 @@
       "hint-streaming",
       "wire-encoding",
       "fast-path",
-      "probabilistic-liveness"
+      "probabilistic-liveness",
+      "side-information"
     ],
     "mechanism": "Broadcast batches of candidate values during validation. Later votes can refer to an earlier value by index and rows can reuse a prefix of that sender’s stream. Send complete messages on the recovery path.",
     "evidence": "The author reports 132,004,064 ns for its public base, 131,882,144 ns with hints alone and 131,864,128 ns after additional changes. The official result was 131,875,664 ns.",
@@ -301,7 +302,8 @@
       "external-validity",
       "hint-streaming",
       "wire-encoding",
-      "split-brain"
+      "split-brain",
+      "side-information"
     ],
     "mechanism": "Combine the validated-advertisement branch with the early-hint branch. Filter hints relative to the advertised value and omit the value in an own-vote reference only when the two possible origins agree.",
     "evidence": "The author reports 62 faster, four slower and 18 tied public executions against the advertisement branch. The official result was 121,849,840 ns.",
@@ -385,7 +387,8 @@
       "wire-encoding",
       "external-validity",
       "local-knowledge",
-      "rank-ordering"
+      "rank-ordering",
+      "confusability"
     ],
     "parents": [
       "90900dcc-3c50-4c44-821e-c4fb41fcd7ef"
@@ -553,7 +556,8 @@
     "concepts": [
       "hint-streaming",
       "wire-encoding",
-      "timing-margin"
+      "timing-margin",
+      "side-information"
     ],
     "parents": [
       "be231d85-20b2-488d-9ce2-dc5105b61ef9",
@@ -663,7 +667,8 @@
     "concepts": [
       "wire-encoding",
       "hint-streaming",
-      "recovery-evidence"
+      "recovery-evidence",
+      "side-information"
     ],
     "parents": [
       "eebb8312-3917-4be9-862a-cf7facf13f81",
@@ -730,7 +735,8 @@
       "hint-streaming",
       "wire-encoding",
       "event-order",
-      "progress-estimation"
+      "progress-estimation",
+      "side-information"
     ],
     "parents": [
       "30d31164-2636-4644-8a1f-0498e138d754",
@@ -796,7 +802,8 @@
       "progress-estimation",
       "hint-streaming",
       "input-pacing",
-      "quorum-certificates"
+      "quorum-certificates",
+      "side-information"
     ],
     "mechanism": "Scan advertisements in arrival order, keeping earliest feasible completion estimates for up to zero, one or two shortened broadcasts. Restore the two-shortening estimate for row proposals. Retain exact comparisons for available hints and vary the maximum frame lengths across senders.",
     "evidence": "The author reports a public improvement of 224 ns, all from a 1,120 ns decrease in the withholding maximum. The official result of 121,769,856 ns tied the author’s earlier 7a2ce48d entry.",
@@ -949,7 +956,8 @@
     "concepts": [
       "rank-ordering",
       "wire-encoding",
-      "hint-streaming"
+      "hint-streaming",
+      "confusability"
     ],
     "mechanism": "Mix bytes from the first word and a folded suffix to obtain two projections that together recover those two words. Also keep the hint stream open longer for some senders lacking validation of their original proposal.",
     "evidence": "The author reports 65,536 distinct ranks in a constructed family that previously had one. The combined public score was 121,758,400 ns. The official 121,772,192 ns was 6,624 ns slower than the base.",
@@ -1138,7 +1146,8 @@
       "hint-streaming",
       "split-brain",
       "timing-margin",
-      "wire-encoding"
+      "wire-encoding",
+      "side-information"
     ],
     "parents": [
       "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e"
@@ -1268,5 +1277,85 @@
     "caveat": "The public withholding maximum rose by 22,720 ns. In the first-wave model an offset of 501 ns in opposite directions can invert a pair and cause conflicting initial votes. The Lean argument does not depend on the timing prediction.",
     "lead": "Measure the arrival gap separately from total latency. Keep the same verified quorum condition while varying the release times and the number of recipients reached.",
     "public_commit": "5f0021840144520134b22735405a7d0a62d1c3e8"
+  },
+  {
+    "id": "d63ef864-ff84-42b4-9b3b-29e03878c037",
+    "date": "2026-12-14",
+    "score": 297520332,
+    "status": "rejected",
+    "title": "Send two batches and wait for a quorum",
+    "concepts": [
+      "hint-streaming",
+      "side-information",
+      "input-pacing",
+      "local-knowledge"
+    ],
+    "parents": [
+      "30d31164-2636-4644-8a1f-0498e138d754"
+    ],
+    "mechanism": "The early vote uses the node’s validated advertisements, its current minimum and a possible priority gap. The author removes hash calls that paced advertisements and computes two opportunities to send hints from committee size and the rank cap.",
+    "evidence": "The note reports zero functionality requests over the public suite, down from 52,969. Weighted time rose by 34,544 ns to 121,810,016 ns. The official evaluation took 297,520,332 ns, a much larger regression.",
+    "caveat": "The aggregate scores alone cannot locate the slow execution or establish which change caused it. The fallback still relies on ideal functionalities.",
+    "lead": "Hold the advertisement order fixed while changing the number of batches. Record the first voter to miss a hint, its next action and the time the last honest participant decides."
+  },
+  {
+    "id": "2b99c208-78c8-4e05-9499-573f692ceee0",
+    "date": "2026-12-14",
+    "score": 121769856,
+    "status": "rejected",
+    "title": "Relax the rank limit only in the last hint batch",
+    "concepts": [
+      "hint-streaming",
+      "rank-ordering",
+      "side-information"
+    ],
+    "parents": [
+      "30d31164-2636-4644-8a1f-0498e138d754"
+    ],
+    "mechanism": "A sender keeps a tight rank cutoff for the first two batches. At selected senders the final batch considers ranks through 28 before taking a small number of fresh candidates. A late value can enter when many higher priorities were already announced.",
+    "evidence": "The note reports a public improvement of 10,912 ns over 30d31164. The official result was 64 ns slower than that entry. The author also reports a mean improvement in a separate model.",
+    "caveat": "The entry changed several timing choices together. Neither the public improvement nor a model mean isolates the effect of the rank cutoff.",
+    "lead": "Compare the ordered fresh lists before truncating them. Count changes in the selected value’s position, the next queue and the last acknowledgment."
+  },
+  {
+    "id": "b8016cc3-08b1-4838-a6dd-ef9936c9274d",
+    "date": "2026-12-14",
+    "score": 121770016,
+    "status": "rejected",
+    "title": "Wait for a useful final hint when a short row still fits",
+    "concepts": [
+      "hint-streaming",
+      "side-information",
+      "wire-encoding",
+      "event-order"
+    ],
+    "parents": [
+      "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "d22f3555-027a-45e5-8094-fe3942a92b9a"
+    ],
+    "mechanism": "When a full reporter could close with no fresh values, it may wait until a later checkpoint for one to arrive. Waiting depends on whether a compact row can still name the stream. The author assigns a range of one-byte encodings to these unfinished rows.",
+    "evidence": "The note gives a modeled example where the revised closing rule and packing together save 656 ns on the weighted result. The official time tied eebb8312 at 121,770,016 ns.",
+    "caveat": "Deferral changes which prefix a recipient may use at that instant. The example measures two changes and the submission contains others.",
+    "lead": "Deliver the row before the delayed final hint, then reverse the order. Check both what the receiver can resolve and the uplink occupied by the final packet."
+  },
+  {
+    "id": "7922cfab-29bf-4779-8b3d-b86820dc9583",
+    "date": "2026-12-15",
+    "score": 121663760,
+    "status": "rejected",
+    "title": "Move the reserve to 4 and let 6 send four hint batches",
+    "concepts": [
+      "input-pacing",
+      "hint-streaming",
+      "event-order",
+      "progress-estimation"
+    ],
+    "parents": [
+      "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78"
+    ],
+    "mechanism": "The reserve after 0 and 1 moves from 2 to 4. Participants 2 and 3 receive later in the opening schedule. The final sender can send four batches at validations 9, 16, 22 and 26. Separate fallback timings account for two copies of a faulty participant sharing one processor.",
+    "evidence": "The note reports an increase from 131 to 140 covered entries out of 186 in the ordinary schedule and a public score of 121,651,632 ns. At 121,663,760 ns the official result exceeded the cited parent by 2,848 ns.",
+    "caveat": "This schedule starts from 14cb3cd2. The order of remote advertisements and the available time before a vote changed again in Multi. Moving a single parameter across those openings can alter the decision to wait.",
+    "lead": "Check the arrival of the new reserve at each receiver. Cross each reserve choice with three and four batches while measuring the fifth report and fifth acknowledgment separately."
   }
 ]
