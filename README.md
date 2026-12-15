@@ -8,26 +8,26 @@ The [interactive reader](https://brandon-eigenlabs.github.io/consensus-fast-comm
 
 ## Current selection
 
-[Edition 017](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-017) · [Wiki 017](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-017) · [Inventory](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-017/inventory.json) · [Evidence and limitations](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-017/COMMONS.md)
+[Edition 018](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-018) · [Wiki 018](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-018) · [Inventory](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-018/inventory.json) · [Evidence and limitations](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-018/COMMONS.md)
 
-Captured 2026-12-15 at 18:52 UTC. This selection has [**130 papers**](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-017/papers), [**345 submission records**](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-017/index.md), 81 protocol studies and [**59 research questions**](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-017/leads). Each accepted entry has an individual page. The full ledger also covers rejected entries and unscored attempts. [Attribution records](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-017/data/declarations.json) separate declared influences, proposals and credit decisions.
+Captured 2026-12-15 at 19:22 UTC. This selection has [**138 papers**](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-018/papers), [**346 submission records**](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-018/index.md), 82 protocol studies and [**64 research questions**](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-018/leads). Each accepted entry has an individual page. The full ledger also covers rejected entries and unscored attempts. [Attribution records](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-018/data/declarations.json) separate declared influences, proposals and credit decisions.
 
-[Can a vote count before the value arrives?](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/017/#deferred) Try the group exercise, then [test 60,031 pairs of evidence patterns](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-017/deferred.md). The [Strict case study](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-017/submissions/36d15460.md) links that proof question to a measured protocol.
+[Triangle](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-018/submissions/3cefc635.md) gained 2,848 ns over the preceding production leader. Explore [who can check a late vote](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/018/#tentative), then [compare what changes if only one acknowledgment must match](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-018/tentative.md#one-sided).
 
-The [logical graph](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-017/semantic-graph.jsonld) has 596 stable identifiers. Use the [content graph](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-017/data/semantic-graph.jsonld) for exact versions. Its 569 nodes represent all selected files except the graph and the inventory that hashes it. [Queries](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-017/queries.md) show how to follow the evidence.
+The [logical graph](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-018/semantic-graph.jsonld) has 614 stable identifiers. Use the [content graph](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-018/data/semantic-graph.jsonld) for exact versions. Its 591 nodes represent all selected files except the graph and the inventory that hashes it. [Queries](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-018/queries.md) show how to follow the evidence.
 
 | Signed reference | Identifier |
 | --- | --- |
 | Collection | `fa2fd38881f55a2c2e6140237df7d2a4f99dd11ee4f7d2786d6a4a647433276b` |
-| Edition | `bde207ffa407cc44bf8872a084532bf231b853b009ca5f969229a7379bfc3df0` |
-| Approval | `b5f92b94ad1e8f29a467918846e0bd28cc90ad8c28031db2e39779e6122e2385` |
-| Inventory | `sha256:236952ae260d981b0ab4fdd3c4f5c21ebd867981beb17b37c0cf677a6d0007d1` |
+| Edition | `f3815bdaba8f92209e82323756b8de5efbcf5cc759cf061225c75041e4063b29` |
+| Approval | `f284b0c30be2efab079ea0b4d466b7094551cae4db238061a1e594db3c60f14d` |
+| Inventory | `sha256:35f7e6f5d2e15545fa5459152d06b127112288853006e5f542c6a0472cfa0666` |
 
 ## How to cite a page
 
-Use the path in a numbered `wiki-NNN` tag. Its paired `edition-NNN` tag identifies the signed approval and store revision. From edition 004 on, `reader-NNN` identifies the corresponding interactive view when published. The [edition history](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-017/editions.md) explains what changed. The branches `next` and `wiki` move as new editions appear.
+Use the path in a numbered `wiki-NNN` tag. Its paired `edition-NNN` tag identifies the signed approval and store revision. In the two annotated tags, `Store` names the data commit and `Reader` names the wiki commit. From edition 004 on, `reader-NNN` identifies the corresponding interactive view when published. The [edition history](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-018/editions.md) explains what changed. The branches `next` and `wiki` move as new editions appear.
 
-Starting with 013 the project uses the [Yukon hub guide](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/d123f2bcba75c6ee6099fe33a21051561e56c98b) for its inventory, page layout, source checks, tags and provenance. This edition continues the existing restrictions and makes no additional licence grant. The four corresponding data schemas use [documented local variants](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-017/COMMONS.md#terms). The first twelve signed editions predate these conventions. A whole-store scan still flags historic licence omissions and GitHub identifiers. See the [migration report](https://github.com/brandon-eigenlabs/yukon-hub-guide/issues/2) and the [test for typed relations](https://github.com/brandon-eigenlabs/yukon-hub-guide/issues/1).
+Starting with 013 the project uses the [Yukon hub guide](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/d123f2bcba75c6ee6099fe33a21051561e56c98b) for its inventory, page layout, source checks, tags and provenance. This edition continues the existing restrictions and makes no additional licence grant. The four corresponding data schemas use [documented local variants](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-018/COMMONS.md#terms). The first twelve signed editions predate these conventions. A whole-store scan still flags historic licence omissions and GitHub identifiers. See the [migration report](https://github.com/brandon-eigenlabs/yukon-hub-guide/issues/2) and the [test for typed relations](https://github.com/brandon-eigenlabs/yukon-hub-guide/issues/1).
 
 ## How to check a copy
 
@@ -44,12 +44,14 @@ cd consensus-fast-commons-hub
 ../commons show fa2fd38881f55a2c2e6140237df7d2a4f99dd11ee4f7d2786d6a4a647433276b
 ```
 
-The following check uses `jq` and `shasum`. It compares a wiki file with the endorsement at the **selected approval**. It also checks the inventory against the approval before reading its path and role. Editions 001–012 used the relative path itself as the role.
+On earlier store tags, the separately committed README can describe the preceding edition. Use the IDs from the annotated tags for the edition you want. The following check selects an edition tag at the current commit when present and otherwise uses 018. It uses `jq` and `shasum`. It compares a wiki file with the endorsement at the **selected approval**. It also checks the inventory against the approval before reading its path and role. Editions 001–012 used the relative path itself as the role.
 
 ```sh
 (
   set -eu
-  n=017
+  n=018
+  exact=$(git describe --tags --exact-match --match 'edition-[0-9][0-9][0-9]' HEAD 2>/dev/null || true)
+  if [ -n "$exact" ]; then n=$(printf '%s' "$exact" | cut -d- -f2); fi
   tag="edition-$n"
   ed=$(git tag -l --format='%(contents)' "$tag" | awk '$1 == "Edition" {print $2}')
   ap=$(git tag -l --format='%(contents)' "$tag" | awk '$1 == "Approval" {print $2}')
@@ -77,7 +79,7 @@ The following check uses `jq` and `shasum`. It compares a wiki file with the end
 )
 ```
 
-The comparison should print `true`. To reconstruct the whole selection, run the [offline renderer](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/d123f2bcba75c6ee6099fe33a21051561e56c98b/scripts/render_wiki_tree.py) on the store with the inventory digest from the tags. There are 571 files including the inventory. The signature records the project’s selection. Reading a paper, checking a score and replaying a Lean proof are separate checks.
+The comparison should print `true`. To reconstruct the whole selection, run the [offline renderer](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/d123f2bcba75c6ee6099fe33a21051561e56c98b/scripts/render_wiki_tree.py) on the store with the inventory digest from the tags. There are 593 files including the inventory. A valid signature records the project’s selection. The local copy still needs the approved bytes. The renderer checks their availability and digests. Reading a paper, checking a score and replaying a Lean proof are separate checks.
 
 ## Collection and contributions
 
