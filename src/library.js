@@ -104,8 +104,10 @@ document.addEventListener('click',event=>{
  const a=event.target.closest('a[href^="#"]');
  if(!a || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
  if(a.getAttribute('href')==='#article'){ event.preventDefault();browse(false,true);return; }
- browse(false);
- if(location.hash===a.getAttribute('href')) show();
+ event.preventDefault();
+ const target = a.getAttribute('href');
+ if(location.hash!==target) history.pushState(null,'',target);
+ show();
 });
 let all = false;
 function plot() {
@@ -147,6 +149,49 @@ function plot() {
  el('latest').setAttribute('aria-pressed',String(!all));
  el('all').setAttribute('aria-pressed',String(all));
 }
+function lab() {
+ return '<div class="eyebrow">Interactive example · Seven participants</div><h1>Who can vouch for both groups?</h1>'+
+ '<p class="lede">Each group includes five people. Reporter 5 sends a short report with no candidate list. Choose the two people each group leaves out, then see who else the two groups share.</p>'+
+ '<section class="bench" aria-label="Quorum comparison">'+
+ '<div class="choose"><label>Group A leaves out<select id="omitA" aria-label="Omitted pair in group A"></select></label><label>Group B leaves out<select id="omitB" aria-label="Omitted pair in group B"></select></label></div>'+
+ '<div class="patterns"><button data-ex="same">Same group</button><button data-ex="one">One common omission</button><button data-ex="none">Disjoint omissions</button></div>'+
+ '<div id="overlap"></div><div id="result" role="status"></div></section>'+
+ '<p class="sidenote">The example allows any two participants to be faulty. The lower bound counts only shared honest people other than the reporter.</p>'+
+ '<h2>How many groups can one report cover?</h2>'+
+ '<p>The two omitted pairs must share a person to leave three other people in common. Each family has to pass this test for every pair of groups it contains. There are 15 possible groups for reporter 5. Their '+format(data.lab.families_checked)+' subfamilies include the empty family.</p>'+
+ '<div class="stats">'+[['Passing families',data.lab.families_passing],['Largest size',data.lab.largest[0].group_indices.length],['Families of that size',data.lab.largest.length]].map(([a,n])=>'<div><span>'+a+'</span><b>'+n+'</b></div>').join('')+'</div>'+
+ '<p>All five groups in a largest family omit the same person. If the reporter is silent, every group in its family can stall. A live protocol needs another route. Even a shared honest witness helps only if its two reports constrain the same value.</p>'+
+ actions([link(wiki+'rosters.md','Read the counting argument ↗'),link(base+'intersections.json','Enumeration data ↗'),link(wiki+'fragments.md','Try the coded counterexample ↗')])+
+ section('Related records',['c/intersecting-families','p/erdos-ko-rado','p/byzantine-quorums','s/48487466','s/69b6e091','q/roster-release'].map(k=>index.get(k)));
+}
+function bindLab() {
+ const {reporter,n,f,groups,omitted_pairs:pairs}=data.lab;
+ const both=el('omitA'),other=el('omitB');
+ both.innerHTML=other.innerHTML=pairs.map((p,i)=>option([i,p.join(' and ')])).join('');
+ const position=p=>pairs.findIndex(ids=>ids[0]===p[0]&&ids[1]===p[1]);
+ function draw(){
+  const a=groups[+both.value], b=groups[+other.value];
+  const share=a.filter(i=>b.includes(i)&&i!==reporter);
+  function row(name,ids,shared=false) {
+   const html=Array.from({length:n},(_,i)=>{
+     const has=ids.includes(i),own=i===reporter;
+     const title=own?(shared?'Reporter excluded':'Reporter'):(has?'Member '+i:'Absent '+i);
+     return '<td><span class="disc'+(own?' reporter':share.includes(i)?' shared':!has?' absent':'')+'" title="'+title+'">'+(own&&shared?'R':has?i:'–')+'</span></td>';
+   }).join('');
+   return '<tr><th scope="row">'+name+'</th>'+html+'</tr>';
+  }
+  el('overlap').innerHTML='<table><caption>Reporter 5 is marked R on the last row</caption><tbody>'+row('Group A',a)+row('Group B',b)+row('Shared',share,true)+'</tbody></table>';
+  const min=Math.max(0,share.length-f);
+  el('result').className=min>0?'pass':'problem';
+  el('result').innerHTML='<strong>'+(min?'The overlap test passes':'The overlap test fails')+'</strong><p>Besides reporter 5, the groups share '+share.join(', ').replace(/, ([0-9])$/,' and $1')+'. '+(min?'At least '+min+' of these '+share.length+(min===1?' is':' are')+' honest.':'Both may be faulty.')+'</p>';
+ }
+ both.onchange=other.onchange=draw;
+ const examples={same:[0,1],one:[0,3],none:[2,3]};
+ document.querySelectorAll('[data-ex]').forEach(b=>b.onclick=()=>{
+  both.value=position([0,1]);other.value=position(examples[b.dataset.ex]);draw();
+ });
+ both.value=position([0,1]);other.value=position(examples.one);draw();
+}
 function home() {
  const nav = [['p',data.papers.length+' papers'],['review',data.studies.length+' studies'],['c',Object.keys(data.topics).length+' concepts'],['q',data.questions.length+' questions'],['s',latest.length+' submissions']];
  return '<div class="welcome"><div class="eyebrow">Field notes · Edition '+code+'</div><h1>How fast can seven nodes agree?</h1>'+
@@ -157,6 +202,7 @@ function home() {
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
+ ...(data.lab?[route('#lab','Compare two groups of five','Change who is absent and count the honest people both groups must share.')]:[]),
  route('#s/'+short(best.id),'Trace the best promoted score',bySub(best.id).title+' · '+short(best.id)),
  route('#p/das-setup-free','Start with the underlying protocol','How setup-free asynchronous agreement handles Byzantine faults.'),
  route('#c/recovery-evidence','What must survive a failed fast path?','Follow quorum intersections, conflicting reports and recovery rules.'),
@@ -201,12 +247,14 @@ function submission(r) {
 function show() {
  const key=active(),r=index.get(key);
  browse(false);
- const trail=key==='home'?'':actions([link('#home','← Overview'),'<button id="browseType">Browse this category</button>']);
- const article=!r ? (key==='home'?home():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
+ const article=!r ? (key==='home'?home():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
- el('view').innerHTML=trail+article+foot();
+ const extra=data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
+ el('view').innerHTML=trail+article+extra+foot();
+ if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};

@@ -8,6 +8,8 @@ The HTML file embeds the data, CSS and JavaScript. Download it to read and searc
 
 Use an edition path for a stable reference, for example [edition 004](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/004/#s/597055b7). The home page follows the latest build. The source tags use matching numbers, such as `edition-004`, `wiki-004` and `reader-004`.
 
+From [edition 005](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/005/#lab), try comparing two groups of five. The example uses the signed enumeration in `intersections.json`. The arithmetic checks how many honest identities must be present. Agreement needs an additional protocol argument.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.
@@ -16,7 +18,7 @@ With Git and Python 3.10 or newer, in a complete clone with tags and a clean wor
 
 ```sh
 git switch --detach reader-004
-DEST=build python3 src/build.py 4
+HUB="$PWD" DEST=build python3 src/build.py 4
 cmp build/index.html editions/004/index.html
 ```
 

@@ -2,7 +2,7 @@
 import json,sys,os,re,hashlib,subprocess
 from pathlib import Path
 here=Path(__file__).resolve().parent
-repo=Path(os.environ.get("HUB",here)).resolve()
+repo=Path(os.environ.get("HUB",here.parent)).resolve()
 ed=int(sys.argv[1]);code=f'{ed:03}';wiki=f'wiki-{code}';store='edition-'+code
 def git(*args):return subprocess.check_output(['git','-C',str(repo),*args])
 def at(ref,file):return git('show',ref+':'+file)
@@ -27,6 +27,9 @@ leads=get('leads.json')
 mentions=get('mentions.json')['edges']
 assert len(scores["rows"])+len(leads)+len(research)+len(topics)==len(graph)
 d=dict(edition=code,approval=approval,digest=edition,snapshot=scores['captured'],papers=research,studies=studies,questions=leads,topics=topics,submissions=scores['rows'],mentions=[[r['from'][:8],r['to'][:8],r['match']] for r in mentions])
+if ed>=5:
+ d['lab']=get('intersections.json')
+ assert d['lab']['reporter']==5 and d['lab']['n']==7 and len(d['lab']['groups'])==15
 assert len(set(x['id'][:8] for x in scores['rows']))==len(scores['rows'])
 assert all(x['url'].startswith('https://')for x in research)
 packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u0026').replace('<',r'\u003c').replace('>',r'\u003e')
