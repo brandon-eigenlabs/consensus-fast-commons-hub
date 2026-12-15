@@ -2,11 +2,19 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-Each dated selection has two Git tags. The `edition-NNN` tag names the signed Research Commons store. The `wiki-NNN` tag reproduces every file in that selection under its readable name. A score is the official result recorded at the stated cutoff. New work can change the ranking between editions.
+The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
+
+## Edition 005 · What does one honest witness know?
+
+The [roster calculation](rosters.md) counts the ways one sender’s report can fit multiple groups. In the [fragment example](fragments.md), two honest receivers agree about a shared piece of data and disagree about the value itself. The [enumeration data](intersections.json) covers both calculations.
+
+- Nine [papers](papers.md) connect intersecting families and Byzantine quorums with coding and broadcast. Three [experiments](leads.md#roster-release) test different consequences of the arithmetic.
+- 7 new [studies](submissions.md) include earlier successful and rejected attempts to make a report useful to several groups. The [score index](index.md) includes 326 records as of December 15 at 10:41 UTC.
+- The [searchable reader](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/) opens records from the graph and the bibliography in one view. The [reader source](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/gh-pages) explains offline use.
 
 ## Edition 004 · What does recovery have to remember?
 
-Follow an early endorsement through a [seven-member example](recovery.md), or examine a [timing prediction that broke](queues.md). These are independent tests of the logic and the performance assumptions of an optimization.
+[Open edition 004](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-004) or [check its signed collection](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-004). Follow an early endorsement through a [seven-member example](recovery.md), or examine a [timing prediction that broke](queues.md). These are independent tests of the logic and the performance assumptions of an optimization.
 
 - This edition adds seven [literature notes](papers.md), six [submission studies](submissions.md) and three [research questions](leads.md). The newest two promoted entries change the meaning of an empty message and the size of the last hint. The [index](index.md) covers 325 submissions as of December 15 at 10:06 UTC.
 - The new [cross-reference table](cross-references.md) connects 986 pairs of entries by textual mentions in public notes. [Graph queries](queries.md) distinguish these from reviewed influences and find papers that address the same question.

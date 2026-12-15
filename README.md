@@ -1,14 +1,16 @@
 # ConsensusFast research library
 
-**Edition 004** · 38 papers · 41 case studies · 23 concepts · 16 research questions
+**Edition 005** · 47 papers · 48 case studies · 25 concepts · 19 research questions
 
-A receiver hears an early promise. Can it decide before the final vote? Follow a seven-member example through recovery, then check why a local timer can run ahead of a message that arrived first.
+When can one short message stand for several possible quorums? Follow a count of [32,768 families of groups](rosters.md). Then try a [two-line counterexample](fragments.md) in which both receivers have enough fragments to decode.
 
 [How the frontier moved](history.md) · [Comparing theorems](reading.md) · [Proof obligations](evidence.md) · [When to close a hint stream](hint-experiment.md)
 
 [How 25 bytes can change a vote](timing-margin.md) · [When can a receiver use a shorter message?](proof-experiments.md) · [Edition notes](editions.md)
 
 [Trace an entry across the public notes](cross-references.md) · [Query the graph](queries.md) · [A queue that changed our prediction](queues.md) · [What recovery must remember](recovery.md)
+
+[Open the searchable library](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/) · [Browse the edition archive](editions.md)
 
 ## Choose a starting point
 
@@ -24,6 +26,7 @@ A receiver hears an early promise. Can it decide before the final vote? Follow a
 
 - [What changed in the library](editions.md)
 - [Where a faster ConsensusFast decision can safely come from](evidence.md)
+- [What one shared voter can prove about a coded value](fragments.md)
 - [When should an empty hint stream close?](hint-experiment.md)
 - [How the ConsensusFast protocols got faster](history.md)
 - [When can a receiver use a shorter message?](proof-experiments.md)
@@ -31,6 +34,7 @@ A receiver hears an early promise. Can it decide before the final vote? Follow a
 - [A queue that changed our prediction](queues.md)
 - [Reading the fast path against the agreement contract](reading.md)
 - [What recovery must remember](recovery.md)
+- [How many groups can use the same report?](rosters.md)
 - [How 25 bytes can change a vote](timing-margin.md)
 
 ## What changed the critical path?
@@ -54,9 +58,9 @@ The diagram summarizes the roles of these paths. The [proof guide](model.md) exp
 
 ## Follow the evidence
 
-Captured 2026-12-15 at 10:06 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **325** records. Of these, **282** have scores. The lowest published value in this selection is **121,663,664 ns** ([`597055b7`](submissions.md#s-597055b7)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
+Captured 2026-12-15 at 10:41 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **326** records. Of these, **283** have scores. The lowest published value in this selection is **121,663,664 ns** ([`597055b7`](submissions.md#s-597055b7)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
 
 - **Read** the [papers](papers.md), [submission studies](submissions.md), [concept guide](concepts.md) and [research questions](leads.md).
 - **Import** [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) or the [annotated bibliography](bibliography.json).
-- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 402 nodes and 1595 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
-- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-004) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-004). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.
+- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 417 nodes and 1721 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
+- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-005) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-005). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.

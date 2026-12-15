@@ -389,5 +389,87 @@
       "external-validity",
       "fallback"
     ]
+  },
+  {
+    "id": "roster-release",
+    "title": "When does sending a flexible report early pay for its extra byte?",
+    "state": "Paired protocol experiment",
+    "why": "An explicit group number costs a byte but may let a sender release its report while waiting for a trailing advertisement. A later receiver might use a different eligible group.",
+    "test": "Test a fixed group and a family with identical packet lengths. Then delay the flexible report until the fixed report could have been sent. Repeat with and without the group number. Check every pair of permitted interpretations and every placement of both faults.",
+    "obligation": "Prove that the reporting identity is counted once, that every competing interpretation shares enough other honest evidence and that the full recovery path needs no cooperation from that reporter.",
+    "stop": "either interpretation can leave conflicting values open in recovery, or all timing gains disappear with the same message lengths.",
+    "papers": [
+      "erdos-ko-rado",
+      "byzantine-quorums",
+      "revisiting-recovery"
+    ],
+    "subs": [
+      "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "113c5b72-af90-4301-bdc0-5974434fd38a",
+      "45176d76-6210-4e0d-9e8c-242f98474049",
+      "a9f60be6-a2a7-4bc0-9fd9-eed806d5a669",
+      "69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1",
+      "d22f3555-027a-45e5-8094-fe3942a92b9a",
+      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a"
+    ],
+    "concepts": [
+      "intersecting-families",
+      "quorum-intersection",
+      "quorum-certificates",
+      "recovery-evidence"
+    ]
+  },
+  {
+    "id": "coordinate-binding",
+    "title": "How many correct coordinates must two receivers share?",
+    "state": "Counterexample and proof obligation",
+    "why": "A pair of five-person groups may share only one honest participant. A single symbol from a code of dimension two can agree with two different values.",
+    "test": "Start with degree-one polynomials. Check the two candidate groups against every pair of faults. Then replace one coded report by a whole-value commitment. Repeat against a decision followed by delayed recovery, including an omitted coordinator.",
+    "obligation": "Require consistency of the value under every permitted decoding, local validation at return and a way for all honest participants to obtain the needed data.",
+    "stop": "two receivers can credit the same honest symbol for incompatible values, or recovering the whole value requires a faulty sender.",
+    "papers": [
+      "reed-solomon",
+      "cool",
+      "graded-dispersal",
+      "ociorcool",
+      "ocioracool"
+    ],
+    "subs": [
+      "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
+      "8fabf5dd-4969-4fad-8b46-0c06666e72c8",
+      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a"
+    ],
+    "concepts": [
+      "erasure-coding",
+      "dispersal",
+      "quorum-intersection",
+      "external-validity"
+    ]
+  },
+  {
+    "id": "coded-cost",
+    "title": "When does a coded broadcast reduce the last receiver’s delay?",
+    "state": "Measurement design",
+    "why": "A shorter fragment can cost more than a full proposal if it requires another packet, a recovery request or extra work at the last receiver.",
+    "test": "Measure full proposals, coded transfers and exact references with equal validation orders. Vary the payload in a separate model and retain the published 64-byte profile for the controlled comparison. Record wire bytes and handler counts through recovery, including failed proposals.",
+    "obligation": "Apply the same validity, fault and delivery requirements to every method. Report full agreement and progress separately from single-source broadcast.",
+    "stop": "a broadcast result relies on a weaker delivery guarantee or the additional exchanges erase the gain at the last honest receiver.",
+    "papers": [
+      "balanced-brb",
+      "modular-brb",
+      "coded-brb-benchmark",
+      "locher-failure"
+    ],
+    "subs": [
+      "53cca95d-b832-4816-9b57-3e5bf3804b00",
+      "799d28ca-523e-4387-bf27-e2d12882a8ed",
+      "597055b7-72f8-431a-ae4d-2a0b818723b5"
+    ],
+    "concepts": [
+      "erasure-coding",
+      "reliable-broadcast",
+      "wire-encoding",
+      "timing-margin"
+    ]
   }
 ]

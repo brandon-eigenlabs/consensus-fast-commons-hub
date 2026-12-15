@@ -42,6 +42,10 @@ The benchmark uses fixed operation costs, a delivered-wire-byte ledger, ideal pr
 
 [Proof guide](model.md) · [Sender coverage and message ordering](proof-experiments.md) · [Submission studies](submissions.md)
 
+## Check the omitted identities
+
+When a report intentionally leaves several possible groups open, compare all pairs of interpretations after removing the reporter. The [enumeration](rosters.md) checks a concrete overlap condition. If the participant in common sends only a piece of the value, [one honest witness may not identify the value](fragments.md). These finite tests neither check the transitions that create reports nor establish a Lean certificate.
+
 ---
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)

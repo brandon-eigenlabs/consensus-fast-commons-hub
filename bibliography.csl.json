@@ -1220,5 +1220,278 @@
     "container-title": "arXiv preprint 2406.03739",
     "URL": "https://arxiv.org/abs/2406.03739",
     "DOI": "10.48550/arXiv.2406.03739"
+  },
+  {
+    "id": "erdos-ko-rado",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Erdős",
+        "given": "P."
+      },
+      {
+        "family": "Ko",
+        "given": "Chao"
+      },
+      {
+        "family": "Rado",
+        "given": "R."
+      }
+    ],
+    "title": "Intersection Theorems for Systems of Finite Sets",
+    "issued": {
+      "date-parts": [
+        [
+          1961
+        ]
+      ]
+    },
+    "container-title": "The Quarterly Journal of Mathematics",
+    "URL": "https://www.renyi.hu/~p_erdos/1961-07.pdf",
+    "DOI": "10.1093/qmath/12.1.313",
+    "page": "313-320",
+    "volume": "12",
+    "issue": "1"
+  },
+  {
+    "id": "byzantine-quorums",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Reiter",
+        "given": "Michael"
+      }
+    ],
+    "title": "Byzantine Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing",
+    "URL": "https://users.ece.cmu.edu/~reiter/papers/1998/DC.pdf",
+    "DOI": "10.1007/s004460050050",
+    "page": "203-213",
+    "volume": "11",
+    "issue": "4"
+  },
+  {
+    "id": "reed-solomon",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Reed",
+        "given": "I. S."
+      },
+      {
+        "family": "Solomon",
+        "given": "G."
+      }
+    ],
+    "title": "Polynomial Codes Over Certain Finite Fields",
+    "issued": {
+      "date-parts": [
+        [
+          1960
+        ]
+      ]
+    },
+    "container-title": "Journal of the Society for Industrial and Applied Mathematics",
+    "URL": "https://sites.math.rutgers.edu/~zeilberg/akherim/ReedS1960.pdf",
+    "DOI": "10.1137/0108018",
+    "page": "300-304",
+    "volume": "8",
+    "issue": "2"
+  },
+  {
+    "id": "cool",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Jinyuan"
+      }
+    ],
+    "title": "Optimal Error-Free Multi-Valued Byzantine Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "35th International Symposium on Distributed Computing (DISC 2021)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2021.17",
+    "DOI": "10.4230/LIPIcs.DISC.2021.17",
+    "page": "17:1-17:19",
+    "volume": "209",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "balanced-brb",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Alhaddad",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Das",
+        "given": "Sourav"
+      },
+      {
+        "family": "Duan",
+        "given": "Sisi"
+      },
+      {
+        "family": "Ren",
+        "given": "Ling"
+      },
+      {
+        "family": "Varia",
+        "given": "Mayank"
+      },
+      {
+        "family": "Xiang",
+        "given": "Zhuolun"
+      },
+      {
+        "family": "Zhang",
+        "given": "Haibin"
+      }
+    ],
+    "title": "Balanced Byzantine Reliable Broadcast with Near-Optimal Communication and Improved Computation",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 2022 ACM Symposium on Principles of Distributed Computing",
+    "URL": "https://bchainzhang.github.io/files/podcbrb.pdf",
+    "DOI": "10.1145/3519270.3538475",
+    "page": "399-417"
+  },
+  {
+    "id": "modular-brb",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Albouy",
+        "given": "Timothé"
+      },
+      {
+        "family": "Frey",
+        "given": "Davide"
+      },
+      {
+        "family": "Raynal",
+        "given": "Michel"
+      },
+      {
+        "family": "Taïani",
+        "given": "François"
+      }
+    ],
+    "title": "A Modular Approach to Construct Signature-Free BRB Algorithms Under a Message Adversary",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "26th International Conference on Principles of Distributed Systems (OPODIS 2022)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2022.26",
+    "DOI": "10.4230/LIPIcs.OPODIS.2022.26",
+    "page": "26:1-26:23",
+    "volume": "253",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "ociorcool",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Jinyuan"
+      }
+    ],
+    "title": "OciorCOOL: Faster Byzantine Agreement and Reliable Broadcast",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2409.06008",
+    "URL": "https://arxiv.org/abs/2409.06008",
+    "DOI": "10.48550/arXiv.2409.06008"
+  },
+  {
+    "id": "ocioracool",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Jinyuan"
+      }
+    ],
+    "title": "COOL Is Optimal in Error-Free Asynchronous Byzantine Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2511.00263",
+    "URL": "https://arxiv.org/abs/2511.00263",
+    "DOI": "10.48550/arXiv.2511.00263"
+  },
+  {
+    "id": "coded-brb-benchmark",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Yenan"
+      },
+      {
+        "family": "Kullberg",
+        "given": "Jesper"
+      },
+      {
+        "family": "Persson",
+        "given": "Fabian Paglianno"
+      },
+      {
+        "family": "Schiller",
+        "given": "Elad Michael"
+      },
+      {
+        "family": "Albouy",
+        "given": "Timothé"
+      }
+    ],
+    "title": "From Bracha to Coded MBRB: Benchmarking Byzantine Reliable Broadcast Implementations",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2609.07521",
+    "URL": "https://arxiv.org/abs/2609.07521",
+    "DOI": "10.48550/arXiv.2609.07521"
   }
 ]

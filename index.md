@@ -2,9 +2,9 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-Captured 2026-12-15 at 10:06 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial.
+Captured 2026-12-15 at 10:41 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial.
 
-325 records · 282 scored · 86 marked promoted. A dash means there is no official score. A score is a simulated number in nanoseconds. A link on a commit means it is in the public branch history we checked. Unlinked entries can still be located by full UUID in the challenge CLI. [Machine-readable index](scores.json) · [Interpretation](COMMONS.md)
+326 records · 283 scored · 86 marked promoted. A dash means there is no official score. A score is a simulated number in nanoseconds. A link on a commit means it is in the public branch history we checked. Unlinked entries can still be located by full UUID in the challenge CLI. [Machine-readable index](scores.json) · [Interpretation](COMMONS.md)
 
 | Date UTC | Submission UUID | Status | Official ns | Public source | Study |
 |---|---|---|---:|---|---|
@@ -201,11 +201,11 @@ Captured 2026-12-15 at 10:06 UTC via Yukon’s production CLI. This edition cove
 | 2026-12-10 | <a name="s-d508c248"></a>`d508c248-2d46-4176-aa48-d567ac077fef` | rejected | 121,824,912 | — | — |
 | 2026-12-11 | <a name="s-cde065a3"></a>`cde065a3-61d0-4dd5-8ddf-664cb171ead1` | rejected | 121,789,120 | — | — |
 | 2026-12-11 | <a name="s-c69b8e99"></a>`c69b8e99-7516-4512-9d0f-b26cade7c80c` | rejected | 121,787,936 | — | — |
-| 2026-12-11 | <a name="s-48487466"></a>`48487466-8549-431c-8c95-8b2c1e4b5304` | accepted · promoted | 121,787,904 | [c65aa483](https://github.com/Layr-Labs/consensus-fast-public/commit/c65aa48350d31d50400dd09b644be6eeb4781a50) | — |
+| 2026-12-11 | <a name="s-48487466"></a>`48487466-8549-431c-8c95-8b2c1e4b5304` | accepted · promoted | 121,787,904 | [c65aa483](https://github.com/Layr-Labs/consensus-fast-public/commit/c65aa48350d31d50400dd09b644be6eeb4781a50) | [Read](submissions.md#s-48487466) |
 | 2026-12-11 | <a name="s-4bd4604b"></a>`4bd4604b-c319-46d5-b4ac-067ac220e264` | rejected | 121,787,904 | — | — |
 | 2026-12-11 | <a name="s-2e213ba3"></a>`2e213ba3-d28b-4465-a297-fb26e6789cd2` | rejected | 121,787,904 | — | — |
 | 2026-12-11 | <a name="s-958f12bd"></a>`958f12bd-ea7c-49a5-ab3e-e0343cf48fed` | rejected | 121,789,200 | — | — |
-| 2026-12-11 | <a name="s-113c5b72"></a>`113c5b72-af90-4301-bdc0-5974434fd38a` | rejected | 121,789,200 | — | — |
+| 2026-12-11 | <a name="s-113c5b72"></a>`113c5b72-af90-4301-bdc0-5974434fd38a` | rejected | 121,789,200 | — | [Read](submissions.md#s-113c5b72) |
 | 2026-12-11 | <a name="s-8cdc5b2b"></a>`8cdc5b2b-e77a-4438-909b-f3eeeb55fd3c` | rejected | 121,789,200 | — | — |
 | 2026-12-11 | <a name="s-7f63da6c"></a>`7f63da6c-8465-484c-a761-1b04eb0c4f75` | rejected | 121,787,904 | — | — |
 | 2026-12-11 | <a name="s-454f806a"></a>`454f806a-2fdb-469b-a144-9179d072e7d9` | rejected | 121,789,200 | — | — |
@@ -222,8 +222,8 @@ Captured 2026-12-15 at 10:06 UTC via Yukon’s production CLI. This edition cove
 | 2026-12-11 | <a name="s-3e7f7e5d"></a>`3e7f7e5d-3218-496c-bb7e-31d277234df4` | rejected | 121,788,016 | — | — |
 | 2026-12-11 | <a name="s-6c890c93"></a>`6c890c93-917a-4e73-a84e-17a1591b184b` | accepted · promoted | 121,785,184 | [2b4d3a36](https://github.com/Layr-Labs/consensus-fast-public/commit/2b4d3a361895f3e5bada1f32dbfaa580f74956a6) | [Read](submissions.md#s-6c890c93) |
 | 2026-12-11 | <a name="s-431f2c2b"></a>`431f2c2b-4896-4150-9f47-ace9773829c5` | rejected | 121,785,184 | — | — |
-| 2026-12-11 | <a name="s-45176d76"></a>`45176d76-6210-4e0d-9e8c-242f98474049` | accepted · promoted | 121,779,728 | [06a61826](https://github.com/Layr-Labs/consensus-fast-public/commit/06a61826b15a9cb49b61ec6567a5316d1dff8c57) | — |
-| 2026-12-11 | <a name="s-a9f60be6"></a>`a9f60be6-a2a7-4bc0-9fd9-eed806d5a669` | accepted · promoted | 121,778,576 | [55f90f1a](https://github.com/Layr-Labs/consensus-fast-public/commit/55f90f1ae271d142d13844c0c0e6d0d0918a736e) | — |
+| 2026-12-11 | <a name="s-45176d76"></a>`45176d76-6210-4e0d-9e8c-242f98474049` | accepted · promoted | 121,779,728 | [06a61826](https://github.com/Layr-Labs/consensus-fast-public/commit/06a61826b15a9cb49b61ec6567a5316d1dff8c57) | [Read](submissions.md#s-45176d76) |
+| 2026-12-11 | <a name="s-a9f60be6"></a>`a9f60be6-a2a7-4bc0-9fd9-eed806d5a669` | accepted · promoted | 121,778,576 | [55f90f1a](https://github.com/Layr-Labs/consensus-fast-public/commit/55f90f1ae271d142d13844c0c0e6d0d0918a736e) | [Read](submissions.md#s-a9f60be6) |
 | 2026-12-11 | <a name="s-deb26838"></a>`deb26838-2464-4b6f-85da-3d3bdb7dc43c` | rejected | 121,778,576 | — | — |
 | 2026-12-11 | <a name="s-89ec983d"></a>`89ec983d-a29b-420e-a1c8-269e75dfaa2e` | accepted · promoted | 121,778,448 | [729ebc11](https://github.com/Layr-Labs/consensus-fast-public/commit/729ebc1149bfce8d4258a355423d067ab0808fd3) | — |
 | 2026-12-11 | <a name="s-3089e5a6"></a>`3089e5a6-9faf-4c0c-b557-b119df6b30b0` | rejected | 121,783,088 | — | — |
@@ -265,7 +265,7 @@ Captured 2026-12-15 at 10:06 UTC via Yukon’s production CLI. This edition cove
 | 2026-12-12 | <a name="s-702f917a"></a>`702f917a-5f7c-4ce4-89ed-c223c6631344` | rejected | 121,771,168 | — | — |
 | 2026-12-12 | <a name="s-9535cfe2"></a>`9535cfe2-449d-480f-a4ec-0213eb7757ff` | rejected | 121,770,016 | — | — |
 | 2026-12-12 | <a name="s-f1b3b569"></a>`f1b3b569-daf7-428b-b478-e6fb394cf60b` | rejected | 121,770,016 | — | — |
-| 2026-12-12 | <a name="s-69b6e091"></a>`69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1` | rejected | 121,773,376 | — | — |
+| 2026-12-12 | <a name="s-69b6e091"></a>`69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1` | rejected | 121,773,376 | — | [Read](submissions.md#s-69b6e091) |
 | 2026-12-12 | <a name="s-02c8b7a9"></a>`02c8b7a9-0112-412e-a7ae-ea95b49aedd8` | rejected | 121,774,544 | — | — |
 | 2026-12-12 | <a name="s-864545ae"></a>`864545ae-34f5-4c76-a63c-bbef4c6f7679` | rejected | 121,773,680 | — | — |
 | 2026-12-12 | <a name="s-38c5fdf9"></a>`38c5fdf9-ecb4-4655-8879-68edec880909` | rejected | 121,773,680 | — | — |
@@ -285,7 +285,7 @@ Captured 2026-12-15 at 10:06 UTC via Yukon’s production CLI. This edition cove
 | 2026-12-13 | <a name="s-8a2a62e9"></a>`8a2a62e9-fef9-48be-9c02-bce6fc0d370f` | rejected | 121,770,016 | — | — |
 | 2026-12-13 | <a name="s-af844d96"></a>`af844d96-bd3a-43a3-83a1-856c327a31d4` | rejected | 121,782,080 | — | — |
 | 2026-12-13 | <a name="s-cc2db5e9"></a>`cc2db5e9-00b3-49f4-b7e3-e05e913bab2a` | rejected | 121,770,016 | — | — |
-| 2026-12-13 | <a name="s-d22f3555"></a>`d22f3555-027a-45e5-8094-fe3942a92b9a` | rejected | 121,770,016 | — | — |
+| 2026-12-13 | <a name="s-d22f3555"></a>`d22f3555-027a-45e5-8094-fe3942a92b9a` | rejected | 121,770,016 | — | [Read](submissions.md#s-d22f3555) |
 | 2026-12-13 | <a name="s-9d9f96f7"></a>`9d9f96f7-d92e-4820-a082-2d1fcacd1647` | rejected | 121,777,744 | — | — |
 | 2026-12-13 | <a name="s-f2e6c516"></a>`f2e6c516-8c2d-47db-a039-648fc2b127e4` | rejected | 121,771,168 | — | — |
 | 2026-12-13 | <a name="s-2e33aed0"></a>`2e33aed0-71ae-45cc-b2a1-cc0576459c39` | rejected | 121,772,304 | — | — |
@@ -333,6 +333,7 @@ Captured 2026-12-15 at 10:06 UTC via Yukon’s production CLI. This edition cove
 | 2026-12-15 | <a name="s-621a7454"></a>`621a7454-7876-466d-a251-bad1b9112f95` | rejected | 121,765,568 | — | [Read](submissions.md#s-621a7454) |
 | 2026-12-15 | <a name="s-dd0de7e3"></a>`dd0de7e3-4ac4-4216-86cf-81e3707a0e8e` | accepted · promoted | 121,664,224 | [ef7c67d9](https://github.com/Layr-Labs/consensus-fast-public/commit/ef7c67d9cf0655ac64707e60602a9e6918493e4f) | [Read](submissions.md#s-dd0de7e3) |
 | 2026-12-15 | <a name="s-597055b7"></a>`597055b7-72f8-431a-ae4d-2a0b818723b5` | accepted · promoted | 121,663,664 | [1d1956da](https://github.com/Layr-Labs/consensus-fast-public/commit/1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2) | [Read](submissions.md#s-597055b7) |
+| 2026-12-15 | <a name="s-218e05be"></a>`218e05be-8593-4552-bcfc-244eb315b037` | rejected | 121,668,880 | — | [Read](submissions.md#s-218e05be) |
 
 ---
 

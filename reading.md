@@ -25,6 +25,16 @@ Start with [Das et al. 2024](papers.md#das-setup-free). Identify which proposals
 
 [Compare the assumptions](leads.md#fast-rbc) · [Annotated bibliography](papers.md)
 
+## Can a fragment stand in for a whole vote?
+
+Start with [Reed and Solomon](papers.md#reed-solomon) and the [two-line example](fragments.md). Then compare how [COOL](papers.md#cool), [OciorCOOL](papers.md#ociorcool) and [OciorACOOL](papers.md#ocioracool) establish agreement among successful reports. Track the stages at which a receiver can still discard an apparent match. A reliable broadcast, a synchronous protocol and a reduction to binary agreement each leave different obligations here.
+
+[Balanced broadcast](papers.md#balanced-brb) checks fragment consistency and reconstruction. [Modular broadcast](papers.md#modular-brb) separates delivery thresholds from forwarding thresholds under omissions. The [implementation study](papers.md#coded-brb-benchmark) helps design a timing comparison. Its traffic and hardware measurements answer a different question from a simulated seven-member run.
+
+## Which sets may share evidence?
+
+Read [Erdős, Ko and Rado](papers.md#erdos-ko-rado) for the set bound and [Malkhi and Reiter](papers.md#byzantine-quorums) for the distinction between consistency and availability. The [worked roster calculation](rosters.md) turns that comparison into a testable protocol proposal. A large family can still miss every group of willing senders when its reporter is silent.
+
 ---
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)

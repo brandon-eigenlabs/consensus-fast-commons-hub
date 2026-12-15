@@ -106,7 +106,8 @@
     "concepts": [
       "dispersal",
       "reliable-broadcast",
-      "hint-streaming"
+      "hint-streaming",
+      "erasure-coding"
     ],
     "result": "Combining erasure coding with verifiable dispersal lets clients retrieve consistent data even in the presence of faulty servers and clients. An application reduces the communication needed to broadcast large values.",
     "relevance": "Before sending a reference in place of a proposal, specify which parties can supply sufficient data for reconstruction and when a recipient can verify the reconstructed value.",
@@ -624,7 +625,8 @@
       "dispersal",
       "reliable-broadcast",
       "hint-streaming",
-      "wire-encoding"
+      "wire-encoding",
+      "erasure-coding"
     ],
     "result": "The asynchronous construction separates agreement among nonempty dispersal outputs from dissemination of the agreed data. Its dissemination protocol takes two rounds when at least f + 1 honest participants hold the same polynomial and every other honest participant starts empty. The composed reliable broadcast takes six rounds.",
     "relevance": "For a short row reference, count the honest peers who could actually supply the referenced bytes. Prove that any recovery request can reach enough of them, including when the original sender stops responding.",
@@ -647,7 +649,8 @@
       "dispersal",
       "external-validity",
       "fallback",
-      "wire-encoding"
+      "wire-encoding",
+      "erasure-coding"
     ],
     "result": "ABEL uses list decoding and a detection signal to extend one binary asynchronous agreement instance to long inputs. The authors obtain perfect security at f < n/3 with O(nL + n² log n) additional bits for L-bit inputs. A participant can receive both a detection signal and an output from the intermediate protocol.",
     "relevance": "Treat an ambiguous compact message as a set of possible values. A receiver can initiate repair as soon as ambiguity matters while a separate path gathers evidence that identifies one full value. Exercise both orders of those events.",
@@ -907,6 +910,221 @@
     "relevance": "Separate the value of a short priority list from the value of a random order. On seven participants, list the ways a third sender can supply a usable proposal after the first two are delayed. Test whether receivers still have consistent evidence for the same candidate.",
     "limitation": "Having an honest member does not imply that everyone sees the same first value. This preprint uses a trusted threshold-signature setup for several operations. A local scheduler in ConsensusFast cannot assume that setup or the common ordering it supplies.",
     "locator": "First submitted in 2024. This annotation uses version 2 from November 2025, Sections 3.1, 3.3 and 4.1–4.7, Algorithms 2–5.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "erdos-ko-rado",
+    "title": "Intersection Theorems for Systems of Finite Sets",
+    "authors": [
+      "P. Erdős",
+      "Chao Ko",
+      "R. Rado"
+    ],
+    "year": 1961,
+    "venue": "The Quarterly Journal of Mathematics",
+    "url": "https://www.renyi.hu/~p_erdos/1961-07.pdf",
+    "doi": "10.1093/qmath/12.1.313",
+    "concepts": [
+      "intersecting-families",
+      "quorum-intersection"
+    ],
+    "result": "For an intersecting family of distinct r-element sets on m points with m at least 2r, the size is at most the number of r-element sets containing a fixed point. This is the uniform case of their first theorem.",
+    "relevance": "Fix one reporter in a seven-person committee and take the complements of the five-person groups containing it. Requiring three common identities other than the reporter makes those omitted pairs intersect. The bound is five pairs on the remaining six points. Omitting the same person in every pair attains it.",
+    "limitation": "The combinatorial bound assumes only a condition on sets. A protocol still has to show what the common honest participant actually sent, how a receiver authenticates it and how progress survives a missing sender.",
+    "locator": "Theorem 1 on page 313 and the sharpness example on page 314, applied with r = 2 and m = 6.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "byzantine-quorums",
+    "title": "Byzantine Quorum Systems",
+    "authors": [
+      "Dahlia Malkhi",
+      "Michael Reiter"
+    ],
+    "year": 1998,
+    "venue": "Distributed Computing",
+    "url": "https://users.ece.cmu.edu/~reiter/papers/1998/DC.pdf",
+    "doi": "10.1007/s004460050050",
+    "concepts": [
+      "quorum-intersection",
+      "quorum-certificates",
+      "intersecting-families",
+      "recovery-evidence"
+    ],
+    "result": "A quorum system needs availability in each allowed failure pattern and consistency across the relevant pairs of quorums. Masking faulty replies requires stronger intersection than disseminating information whose correctness can be checked independently.",
+    "relevance": "Separate two tests for a compressed report. Would two compatible interpretations have a common honest witness? If that witness is unavailable, can another set of honest participants still complete an ordinary certificate or recover?",
+    "limitation": "A report on a private authenticated channel is not automatically a statement another receiver can verify. The paper analyzes replicated data and distinguishes two kinds of evidence. Its threshold results alone do not prove agreement or termination for a ConsensusFast protocol.",
+    "locator": "Definitions 4.1 and 5.1, the threshold examples in Sections 4 and 5 and the existence criteria in Theorems 4.3 and 5.4.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "reed-solomon",
+    "title": "Polynomial Codes Over Certain Finite Fields",
+    "authors": [
+      "I. S. Reed",
+      "G. Solomon"
+    ],
+    "year": 1960,
+    "venue": "Journal of the Society for Industrial and Applied Mathematics",
+    "url": "https://sites.math.rutgers.edu/~zeilberg/akherim/ReedS1960.pdf",
+    "doi": "10.1137/0108018",
+    "concepts": [
+      "erasure-coding",
+      "dispersal",
+      "wire-encoding"
+    ],
+    "result": "Encode coefficients as evaluations of a polynomial at distinct field elements. A set of correct evaluations as large as the coefficient vector determines the vector. The argument uses the nonzero determinant of the corresponding Vandermonde matrix.",
+    "relevance": "For two coefficients, two distinct correct coordinates suffice. If two receivers can compare only one shared coordinate, two different lines can still pass their respective local checks. Count independently bound coordinates across the views.",
+    "limitation": "A decoder needs conditions on the number and location of errors or erasures. Decodability from one received vector does not ensure that receivers with different vectors decode the same message.",
+    "locator": "Construction of code E on pages 300–301, especially equation (1) and the linear independence argument on page 301.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "cool",
+    "title": "Optimal Error-Free Multi-Valued Byzantine Agreement",
+    "authors": [
+      "Jinyuan Chen"
+    ],
+    "year": 2021,
+    "venue": "DISC 2021, LIPIcs 209",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2021.17",
+    "doi": "10.4230/LIPIcs.DISC.2021.17",
+    "concepts": [
+      "dispersal",
+      "quorum-intersection",
+      "wire-encoding",
+      "erasure-coding"
+    ],
+    "result": "COOL compares coded symbols at two participant indices. A successful comparison establishes partial agreement. By the end of its third phase, all honest participants that still report success have the same underlying input.",
+    "relevance": "Write down the equality actually implied by a compact vote. For a coded reference, count distinct evaluation points shared by honest reporters in two possible certificates before concluding that the original values coincide.",
+    "limitation": "The paper uses synchronous point-to-point communication and sends receiver-specific symbols. Its filtering proof needs multiple phases. A single shared coordinate in two five-voter certificates cannot establish equality of two arbitrary lines.",
+    "locator": "Section 2 and Theorem 1 on page 17:5. Section 4.1, equations (3)–(5), on pages 17:7–17:8. Section 5.1, Lemma 17, on page 17:13.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "balanced-brb",
+    "title": "Balanced Byzantine Reliable Broadcast with Near-Optimal Communication and Improved Computation",
+    "authors": [
+      "Nicolas Alhaddad",
+      "Sourav Das",
+      "Sisi Duan",
+      "Ling Ren",
+      "Mayank Varia",
+      "Zhuolun Xiang",
+      "Haibin Zhang"
+    ],
+    "year": 2022,
+    "venue": "PODC 2022, pages 399–417",
+    "url": "https://bchainzhang.github.io/files/podcbrb.pdf",
+    "doi": "10.1145/3519270.3538475",
+    "concepts": [
+      "dispersal",
+      "reliable-broadcast",
+      "recovery-evidence",
+      "wire-encoding",
+      "erasure-coding"
+    ],
+    "result": "The hash-based broadcast reconstructs a checksum over fragment hashes, verifies its digest, filters the received fragments and re-encodes the reconstructed message to check the whole checksum. The proof also establishes that other honest receivers can recover enough valid fragments.",
+    "relevance": "For an acknowledgment that refers to a coded value, test two separate obligations. The fragment has to match an agreed commitment, and honest peers need enough matching fragments to reconstruct after the sender goes silent.",
+    "limitation": "This is a designated-sender broadcast with additional exchanges. It permits a failure output on a failed consistency check. A consensus implementation would need its own recovery path and a proof for the finite ideal hash table.",
+    "locator": "Author PDF, Theorem 3 on page 7. Algorithm 3, lines 13–30, and Lemmas 1–3 on pages 8–9.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "modular-brb",
+    "title": "A Modular Approach to Construct Signature-Free BRB Algorithms Under a Message Adversary",
+    "authors": [
+      "Timothé Albouy",
+      "Davide Frey",
+      "Michel Raynal",
+      "François Taïani"
+    ],
+    "year": 2023,
+    "venue": "OPODIS 2022, LIPIcs 253",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2022.26",
+    "doi": "10.4230/LIPIcs.OPODIS.2022.26",
+    "concepts": [
+      "quorum-intersection",
+      "quorum-certificates",
+      "reliable-broadcast",
+      "recovery-evidence"
+    ],
+    "result": "The authors separate a forwarding threshold from a delivery threshold and specify when a correct process may endorse multiple messages for one identifier. They give distinct conditions for safety and for eventual delivery under bounded omissions.",
+    "relevance": "Use a lower threshold to trigger a repair request or a relay, then specify separately which evidence authorizes a vote or decision. Check whether each sender can issue more than one endorsement of the same kind.",
+    "limitation": "The paper permits losses from correct senders and its delivery guarantee depends on the permitted omissions. ConsensusFast requires eventual progress for every honest participant on the contract's fair traces. The paper's inequalities cannot be imported unchanged.",
+    "locator": "Algorithm 1 on page 26:7, the four assumptions and Theorem 1 on page 26:8, and the two broadcast constructions in Algorithms 2–3 on pages 26:13–26:14.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "ociorcool",
+    "title": "OciorCOOL: Faster Byzantine Agreement and Reliable Broadcast",
+    "authors": [
+      "Jinyuan Chen"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint 2409.06008",
+    "url": "https://arxiv.org/abs/2409.06008",
+    "doi": "10.48550/arXiv.2409.06008",
+    "concepts": [
+      "dispersal",
+      "reliable-broadcast",
+      "quorum-certificates",
+      "erasure-coding"
+    ],
+    "result": "The paper shortens the filtering process of COOL. In its separate asynchronous reliable broadcast construction, completing the second symbol-check phase with a positive indicator implies a unique initial message among the successful honest participants.",
+    "relevance": "When trying to remove a confirmation exchange, identify the exact earlier event that would replace the last uniqueness check. Model two groups that have each passed the first comparison and attempt to keep both eligible through the next one.",
+    "limitation": "The agreement construction is synchronous. The asynchronous broadcast variant has a designated source and a possible default output, and it still exchanges several kinds of evidence.",
+    "locator": "Version 1. Table I on page 2 and Lemma 3 on page 6 for agreement. Algorithm 3 on page 11, Theorems 5–6 on pages 14–15 and Lemma 11 on page 16 for broadcast.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "ocioracool",
+    "title": "COOL Is Optimal in Error-Free Asynchronous Byzantine Agreement",
+    "authors": [
+      "Jinyuan Chen"
+    ],
+    "year": 2025,
+    "venue": "arXiv preprint 2511.00263",
+    "url": "https://arxiv.org/abs/2511.00263",
+    "doi": "10.48550/arXiv.2511.00263",
+    "concepts": [
+      "dispersal",
+      "fallback",
+      "probabilistic-liveness",
+      "recovery-evidence",
+      "erasure-coding"
+    ],
+    "result": "OciorACOOL uses intermediate symbol and success reports from one unique-agreement instance to prepare another, even when some participants cannot finish the first instance. The reduction invokes one asynchronous binary agreement protocol.",
+    "relevance": "A receiver may have useful evidence before it has a complete ballot. Record which checks permit that evidence to start recovery, and prove separately that the recovery input is available when the first attempt stalls.",
+    "limitation": "The reduction assumes a binary agreement instance and uses unanimity validity. The paper's code dimension is expressed in terms of t/3. A concrete seven-node, two-fault optimization needs its own integer parameters, local validation guarantee and message schedule.",
+    "locator": "Version 1. Algorithm 1, lines 3–17, and Algorithm 2 on pages 5–6. The discussion of progress from intermediate reports on pages 7–8, Theorem 3 on page 12 and Theorem 4 on page 17.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "coded-brb-benchmark",
+    "title": "From Bracha to Coded MBRB: Benchmarking Byzantine Reliable Broadcast Implementations",
+    "authors": [
+      "Yenan Wang",
+      "Jesper Kullberg",
+      "Fabian Paglianno Persson",
+      "Elad Michael Schiller",
+      "Timothé Albouy"
+    ],
+    "year": 2026,
+    "venue": "arXiv preprint 2609.07521",
+    "url": "https://arxiv.org/abs/2609.07521",
+    "doi": "10.48550/arXiv.2609.07521",
+    "concepts": [
+      "dispersal",
+      "wire-encoding",
+      "timing-margin",
+      "reliable-broadcast",
+      "erasure-coding"
+    ],
+    "result": "In a shared implementation benchmark with a one-megabyte payload, the coded broadcast sent fewer bytes and more individual messages as committee size increased. The paper measures computation separately from the network experiments.",
+    "relevance": "Record how many messages the slowest receiver processes, as well as total bytes. If a shortened vote needs a separate repair message, replay its arrival alongside the last votes and acknowledgments before predicting a latency improvement.",
+    "limitation": "The measurements concern specific Go implementations, much larger messages and different fault models. Their observed crossover points give no numerical prediction for a 64-byte ConsensusFast input or its fixed processing charges.",
+    "locator": "Version 1. Section 3, Table 3 on page 17. Section 4, Experiment 1, Figures 2–3 on pages 19–20 and Figures 5–7 on pages 22–23.",
     "checked": "2026-12-15"
   }
 ]

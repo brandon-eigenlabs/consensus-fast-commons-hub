@@ -4,7 +4,7 @@
 
 These are experiments, with explicit ways to disprove their usefulness. A score from a model, a public run and an official result answer different questions. Every executable change still needs the full certificate, a frozen public evaluation and a review against the [rules](https://github.com/Layr-Labs/consensus-fast-public/blob/7a4601688c8bc3511b0196e2d10d45011b8b2362/RULES.md).
 
-[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window) · [Can a revocable preference speed up a binding vote?](#provisional-recovery) · [Which events can a local checkpoint order?](#callback-order) · [When does a third sender help?](#priority-coverage)
+[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window) · [Can a revocable preference speed up a binding vote?](#provisional-recovery) · [Which events can a local checkpoint order?](#callback-order) · [When does a third sender help?](#priority-coverage) · [When does sending a flexible report early pay for its extra byte?](#roster-release) · [How many correct coordinates must two receivers share?](#coordinate-binding) · [When does a coded broadcast reduce the last receiver’s delay?](#coded-cost)
 
 <a name="commit-bridge"></a>
 ## Can an early decision survive a partial view?
@@ -245,6 +245,51 @@ These are experiments, with explicit ways to disprove their usefulness. A score 
 [Sony et al. 2024](papers.md#prioritized) · [Chen 2024](papers.md#ocior) · [Das et al. 2024](papers.md#das-setup-free) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
 
 [External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Input pacing](concepts.md#input-pacing) · [Leader election](concepts.md#leader-election)
+
+<a name="roster-release"></a>
+## When does sending a flexible report early pay for its extra byte?
+
+**Paired protocol experiment** — An explicit group number costs a byte but may let a sender release its report while waiting for a trailing advertisement. A later receiver might use a different eligible group.
+
+**Experiment** — Test a fixed group and a family with identical packet lengths. Then delay the flexible report until the fixed report could have been sent. Repeat with and without the group number. Check every pair of permitted interpretations and every placement of both faults.
+
+**Keep fixed** — Prove that the reporting identity is counted once, that every competing interpretation shares enough other honest evidence and that the full recovery path needs no cooperation from that reporter.
+
+**Stop if** either interpretation can leave conflicting values open in recovery, or all timing gains disappear with the same message lengths.
+
+[Erdős et al. 1961](papers.md#erdos-ko-rado) · [Malkhi et al. 1998](papers.md#byzantine-quorums) · [Abraham et al. 2017](papers.md#revisiting-recovery) · [`48487466`](submissions.md#s-48487466) · [`113c5b72`](submissions.md#s-113c5b72) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`69b6e091`](submissions.md#s-69b6e091) · [`d22f3555`](submissions.md#s-d22f3555) · [`0b3c1c09`](submissions.md#s-0b3c1c09)
+
+[Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+
+<a name="coordinate-binding"></a>
+## How many correct coordinates must two receivers share?
+
+**Counterexample and proof obligation** — A pair of five-person groups may share only one honest participant. A single symbol from a code of dimension two can agree with two different values.
+
+**Experiment** — Start with degree-one polynomials. Check the two candidate groups against every pair of faults. Then replace one coded report by a whole-value commitment. Repeat against a decision followed by delayed recovery, including an omitted coordinator.
+
+**Keep fixed** — Require consistency of the value under every permitted decoding, local validation at return and a way for all honest participants to obtain the needed data.
+
+**Stop if** two receivers can credit the same honest symbol for incompatible values, or recovering the whole value requires a faulty sender.
+
+[Reed et al. 1960](papers.md#reed-solomon) · [Chen 2021](papers.md#cool) · [Abraham et al. 2025](papers.md#graded-dispersal) · [Chen 2024](papers.md#ociorcool) · [Chen 2025](papers.md#ocioracool) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`0b3c1c09`](submissions.md#s-0b3c1c09)
+
+[Dispersal](concepts.md#dispersal) · [Erasure coding](concepts.md#erasure-coding) · [External validity](concepts.md#external-validity) · [Quorum intersection](concepts.md#quorum-intersection)
+
+<a name="coded-cost"></a>
+## When does a coded broadcast reduce the last receiver’s delay?
+
+**Measurement design** — A shorter fragment can cost more than a full proposal if it requires another packet, a recovery request or extra work at the last receiver.
+
+**Experiment** — Measure full proposals, coded transfers and exact references with equal validation orders. Vary the payload in a separate model and retain the published 64-byte profile for the controlled comparison. Record wire bytes and handler counts through recovery, including failed proposals.
+
+**Keep fixed** — Apply the same validity, fault and delivery requirements to every method. Report full agreement and progress separately from single-source broadcast.
+
+**Stop if** a broadcast result relies on a weaker delivery guarantee or the additional exchanges erase the gain at the last honest receiver.
+
+[Alhaddad et al. 2022](papers.md#balanced-brb) · [Albouy et al. 2023](papers.md#modular-brb) · [Wang et al. 2026](papers.md#coded-brb-benchmark) · [Locher 2026](papers.md#locher-failure) · [`53cca95d`](submissions.md#s-53cca95d) · [`799d28ca`](submissions.md#s-799d28ca) · [`597055b7`](submissions.md#s-597055b7)
+
+[Erasure coding](concepts.md#erasure-coding) · [Reliable broadcast](concepts.md#reliable-broadcast) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 ---
 
