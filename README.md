@@ -22,6 +22,8 @@ From [edition 014](https://brandon-eigenlabs.github.io/consensus-fast-commons-hu
 
 From [edition 015](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/015/#early), vary the response size and the number of handlers. Explore how much an early pledge could save and which assumptions are needed to use it.
 
+From [edition 016](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/016/#refusals), change the votes at one honest receiver and see which five senders could still support the same value at another. The exercise lets up to two senders equivocate.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.

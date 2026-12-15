@@ -51,6 +51,9 @@ if ed>=13:
  d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
  assert all(r['id'][:8]in d['notes'] for r in studies)
  d['inventory']=members['inventory.json']
+if ed>=16:
+ assert {'uniform-adopt-commit','fast-tendermint-repairs'}<={p['id'] for p in research}
+ d['refusals']=True
 if ed>=15:
  def earlydata(asset):
      import hashlib
@@ -147,6 +150,7 @@ assert all(x['url'].startswith('https://')for x in research)
 packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u0026').replace('<',r'\u003c').replace('>',r'\u003e')
 def reader_asset(name):
  text=(here/name).read_text()
+ if ed<16:text=re.sub(r'/[*]refusals-lab[*]/.*?/[*]end-refusals-lab[*]/','',text,flags=re.S)
  if ed>=15:return text
  return re.sub(r'/[*]early-lab[*]/.*?/[*]end-early-lab[*]/','',text,flags=re.S)
 template=(here/'index.tpl').read_text()
