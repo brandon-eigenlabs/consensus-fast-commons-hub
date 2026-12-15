@@ -1,0 +1,97 @@
+---
+id: "b77fe264"
+title: "Keep listening for one last useful hint at sender 3 · b77fe264"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/side-information.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: cites, target: submissions/6a1f3ca7.md }
+  - { rel: cites, target: submissions/b8016cc3.md }
+  - { rel: cites, target: submissions/63a94a20.md }
+  - { rel: motivates, target: leads/paired-tail.md }
+  - { rel: related, target: submissions/45519729.md }
+  - { rel: related, target: submissions/d22f3555.md }
+  - { rel: related, target: submissions/42da6252.md }
+  - { rel: related, target: submissions/9ea4970a.md }
+  - { rel: related, target: submissions/c86367bb.md }
+  - { rel: related, target: submissions/30d31164.md }
+  - { rel: related, target: submissions/eebb8312.md }
+  - { rel: related, target: submissions/c23cf384.md }
+  - { rel: related, target: submissions/0b3c1c09.md }
+  - { rel: related, target: submissions/69f7f6d4.md }
+  - { rel: related, target: submissions/cde12632.md }
+  - { rel: related, target: submissions/074f6bef.md }
+  - { rel: related, target: submissions/0c7db132.md }
+  - { rel: related, target: submissions/be231d85.md }
+  - { rel: related, target: submissions/89ec983d.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
+---
+
+# Keep listening for one last useful hint at sender 3 · b77fe264
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `b77fe264-6798-490c-ae9a-d60149766ac3` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,767,248 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-b77fe264) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The note pairs a role-dependent limit on closing the stream with a longer wait at participant 3 when the usual final batch would be empty. The last opportunity extends from validation 30 to 32.
+
+## Evidence
+
+The author describes gains in a multi-sample experiment. The reported time tied its predecessor [6a1f3ca7](../submissions/6a1f3ca7.md) at 121,767,248 ns.
+
+## Limits
+
+Waiting can help only if a usable hint arrives and completes the trip to a waiting receiver. The specialized role and cutoff matter.
+
+## Next test
+
+Track each last hint through upload and receiver processing. Compare the first resolved reference and the first delayed competing frame on the same trials.
+
+## Concepts
+
+[Hint streams](../concepts/hint-streaming.md) · [Side information](../concepts/side-information.md) · [Paired comparison](../concepts/paired-comparison.md) · [Input pacing](../concepts/input-pacing.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [6a1f3ca7 · Shorten the upper end of the wire-padding curve](../submissions/6a1f3ca7.md) · rejected
+- [b8016cc3 · Wait for a useful final hint when a short row still fits](../submissions/b8016cc3.md) · rejected
+- [63a94a20 · Leave room for one frame between release times](../submissions/63a94a20.md) · accepted
+
+## Questions drawing on this study
+
+- [When does a lower mean hide more slow cases?](../leads/paired-tail.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [6a1f3ca7](../submissions/6a1f3ca7.md) · [63a94a20](../submissions/63a94a20.md) · [45519729](../submissions/45519729.md) · [780caaac](../index.md#s-780caaac) · [b8016cc3](../submissions/b8016cc3.md) · [3d87644d](../index.md#s-3d87644d) · [d22f3555](../submissions/d22f3555.md) · [42da6252](../submissions/42da6252.md) · [9ea4970a](../submissions/9ea4970a.md) · [c86367bb](../submissions/c86367bb.md) · [30d31164](../submissions/30d31164.md) · [eebb8312](../submissions/eebb8312.md) · [c23cf384](../submissions/c23cf384.md) · [0b3c1c09](../submissions/0b3c1c09.md) · [69f7f6d4](../submissions/69f7f6d4.md) · [cde12632](../submissions/cde12632.md) · [074f6bef](../submissions/074f6bef.md) · [0c7db132](../submissions/0c7db132.md) · [be231d85](../submissions/be231d85.md) · [89ec983d](../submissions/89ec983d.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

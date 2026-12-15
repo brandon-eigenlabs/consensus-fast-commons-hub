@@ -1,0 +1,91 @@
+---
+id: "69b6e091"
+title: "Cover five groups with one common omission · 69b6e091"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/intersecting-families.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/quorum-families.md }
+  - { rel: cites, target: submissions/eebb8312.md }
+  - { rel: cites, target: submissions/0b3c1c09.md }
+  - { rel: motivates, target: leads/roster-release.md }
+  - { rel: motivates, target: leads/family-tag.md }
+  - { rel: related, target: submissions/c86367bb.md }
+  - { rel: related, target: submissions/c23cf384.md }
+  - { rel: related, target: submissions/69f7f6d4.md }
+  - { rel: related, target: submissions/cde12632.md }
+  - { rel: related, target: submissions/074f6bef.md }
+  - { rel: related, target: submissions/0c7db132.md }
+  - { rel: related, target: submissions/be231d85.md }
+  - { rel: related, target: submissions/89ec983d.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
+---
+
+# Cover five groups with one common omission · 69b6e091
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1` |
+| Date in UTC | 2026-12-12 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,773,376 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-69b6e091) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The note describes the five groups of size five containing 4 but excluding 0. For any two such groups, removing 4 from their intersection leaves at least three identities. The candidate also changes which early values to announce for shorter reports.
+
+## Evidence
+
+The note reports a 48 ns public gain over [eebb8312](../submissions/eebb8312.md), from 121,782,144 to 121,782,096 ns. The evaluation went the other way. At 121,773,376 ns, it was 3,360 ns slower than [eebb8312](../submissions/eebb8312.md).
+
+## Limits
+
+The five-group construction is maximal for this particular overlap test. That property alone gives no elapsed-time guarantee. We used the public description for this rejected attempt.
+
+## Next test
+
+Try an explicit report for the same family. Distinguish saving a byte from allowing an earlier release before the last advertiser is known.
+
+## Concepts
+
+[Intersecting families](../concepts/intersecting-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Wire encoding](../concepts/wire-encoding.md) · [Hint streams](../concepts/hint-streaming.md) · [Quorum families](../concepts/quorum-families.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [eebb8312 · Make room for the remaining votes](../submissions/eebb8312.md) · accepted
+- [0b3c1c09 · Certify five participants with a mix of votes and rows](../submissions/0b3c1c09.md) · accepted
+
+## Questions drawing on this study
+
+- [When does sending a flexible report early pay for its extra byte?](../leads/roster-release.md)
+- [Can the explicit roster itself select a safe family?](../leads/family-tag.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [eebb8312](../submissions/eebb8312.md) · [c86367bb](../submissions/c86367bb.md) · [4baf2c7d](../index.md#s-4baf2c7d) · [c23cf384](../submissions/c23cf384.md) · [0b3c1c09](../submissions/0b3c1c09.md) · [69f7f6d4](../submissions/69f7f6d4.md) · [d3887286](../index.md#s-d3887286) · [be9edf0e](../index.md#s-be9edf0e) · [cde12632](../submissions/cde12632.md) · [074f6bef](../submissions/074f6bef.md) · [0c7db132](../submissions/0c7db132.md) · [be231d85](../submissions/be231d85.md) · [89ec983d](../submissions/89ec983d.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
