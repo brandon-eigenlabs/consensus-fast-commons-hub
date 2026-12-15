@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-13 curated case studies from [the 140-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+28 curated case studies from [the 319-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -19,6 +19,21 @@
 | [`53cca95d`](submissions.md#s-53cca95d) | Send candidate hints before the row is due | 131,875,664 | accepted |
 | [`19dc647e`](submissions.md#s-19dc647e) | Bring validated advertisements into the scored protocol | 121,979,168 | accepted |
 | [`a7704e29`](submissions.md#s-a7704e29) | Use one advertised value for both hints and votes | 121,849,840 | accepted |
+| [`f65a6a47`](submissions.md#s-f65a6a47) | Pace inputs by value to vote one message earlier | 121,805,664 | accepted |
+| [`6c890c93`](submissions.md#s-6c890c93) | Separate the release time from the cost per recipient | 121,785,184 | accepted |
+| [`0b3c1c09`](submissions.md#s-0b3c1c09) | Certify five participants with a mix of votes and rows | 121,772,016 | accepted |
+| [`63a94a20`](submissions.md#s-63a94a20) | Leave room for one frame between release times | 121,767,248 | accepted |
+| [`c5b58667`](submissions.md#s-c5b58667) | Shorten the wait after a validated quorum | 131,767,712 | rejected |
+| [`1ced3b11`](submissions.md#s-1ced3b11) | Restore a wider timing estimate and resolve hinted values exactly | 121,769,856 | rejected |
+| [`30ffccc4`](submissions.md#s-30ffccc4) | Model a common count of skipped recipients | 121,775,456 | rejected |
+| [`663430bd`](submissions.md#s-663430bd) | Use a repeat as a timing sample without counting another vote | 121,779,152 | rejected |
+| [`36130759`](submissions.md#s-36130759) | Track which side of the receiver a partial sender occupies | 121,768,400 | rejected |
+| [`aa4d049d`](submissions.md#s-aa4d049d) | Rank the whole value and recover its first word | 121,766,720 | accepted |
+| [`335c70d0`](submissions.md#s-335c70d0) | Skip one redundant hint when another candidate ranks lower | 121,768,400 | rejected |
+| [`6dcbb17a`](submissions.md#s-6dcbb17a) | Prove the four-case scan and combine it with whole-value ranking | 121,765,568 | accepted |
+| [`9dbbeab7`](submissions.md#s-9dbbeab7) | Separate the rank and row filter on structured inputs | 121,772,192 | rejected |
+| [`3fda565a`](submissions.md#s-3fda565a) | Let the nominator vote with two advertisements outstanding | 549,448,560 | rejected |
+| [`799d28ca`](submissions.md#s-799d28ca) | Encode unfinished rows in one byte and wait for useful hints | 121,765,568 | rejected |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -254,6 +269,279 @@ Followed by · [`a7704e29`](submissions.md#s-a7704e29)
 [External validity](concepts.md#external-validity) · [Hint streaming](concepts.md#hint-streaming) · [Split brain](concepts.md#split-brain) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e)
+
+<a name="s-f65a6a47"></a>
+## Pace inputs by value to vote one message earlier
+
+[f65a6a47-6c2f-46d3-b3c3-697a0ceb6dad](index.md#s-f65a6a47) · 2026-12-09 · accepted · 121,805,664 ns officially · [Public commit 0e14307c](https://github.com/Layr-Labs/consensus-fast-public/commit/0e14307c58c60ffb2a5412f8017521f4ff5ce150)
+
+**Mechanism** — Add up to 31 bytes of padding based on the leading byte of each value. At a fixed position in the sender’s queue this makes lower priority values take longer to arrive. Some receivers vote with one input outstanding if the observed order suggests that the minimum has arrived.
+
+**Evidence** — The author reports a 40,000 ns reduction in each of 21 public honest-behaving executions, the modeled cost of handling one message. The official score was 121,805,664 ns.
+
+**Caveat** — In a follow-up, 1be45381, the author describes a delivery order that hides the smallest input and costs the fast path. The early vote is a performance prediction.
+
+**Test** — Test ties in padding and reorderings of the last two inputs while varying which participant has the minimum.
+
+[Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Split brain](concepts.md#split-brain)
+
+Earlier work · [`d64616c9`](index.md#s-d64616c9)
+
+<a name="s-6c890c93"></a>
+## Separate the release time from the cost per recipient
+
+[6c890c93-917a-4e73-a84e-17a1591b184b](index.md#s-6c890c93) · 2026-12-11 · accepted · 121,785,184 ns officially · [Public commit 2b4d3a36](https://github.com/Layr-Labs/consensus-fast-public/commit/2b4d3a361895f3e5bada1f32dbfaa580f74956a6)
+
+**Mechanism** — Vary the work done before sending separately from the frame length paid for each recipient. This also changes which hints are sent and which group members can send empty row payloads.
+
+**Evidence** — The author reports 121,782,656 ns on public inputs against 121,789,152 ns for the base. The official score was 121,785,184 ns.
+
+**Caveat** — The author flagged reliance on simulator request handling and timing tied to a specific fault behavior. The recorded promotion alone cannot settle whether those techniques comply with the rules.
+
+**Test** — Can public resource costs and normal protocol work separate release time from transmission time across arbitrary message schedules?
+
+[Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`48487466`](index.md#s-48487466)
+
+<a name="s-0b3c1c09"></a>
+## Certify five participants with a mix of votes and rows
+
+[0b3c1c09-8e67-481f-8ffd-5c1a0893492a](index.md#s-0b3c1c09) · 2026-12-12 · accepted · 121,772,016 ns officially · [Public commit e90cc7da](https://github.com/Layr-Labs/consensus-fast-public/commit/e90cc7da49acb98c2baeea70f04051a0d51539bb)
+
+**Mechanism** — Permit disjoint positive voters and eligible row senders to cover five participants, with at least one qualifying row. Keep the roster overlap checks, remove the four-voter minimum and drop a separate six-member rule that depended on that minimum.
+
+**Evidence** — The official score improved from 121,774,336 to 121,772,016 ns against the stated base. The author attributes a mean gain of 709.2 ns across 800 additional synthetic sets to faster decisions under withholding.
+
+**Caveat** — Five messages alone are insufficient. The proof needs distinct senders, the surviving overlap conditions and a row that supplies the required evidence.
+
+**Test** — What is the least evidence an eligible row can carry while still supporting uniqueness and the origin of a validated value?
+
+[External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection)
+
+Earlier work · [`69f7f6d4`](index.md#s-69f7f6d4)
+
+<a name="s-63a94a20"></a>
+## Leave room for one frame between release times
+
+[63a94a20-68a8-4fac-abdd-84d3865f2bd7](index.md#s-63a94a20) · 2026-12-14 · accepted · 121,767,248 ns officially · [Public commit bbe32bf8](https://github.com/Layr-Labs/consensus-fast-public/commit/bbe32bf85572201de21c447381047cf39700ad11)
+
+**Mechanism** — Increase the gap between two launch limits to 22 modeled evaluations, or 11,000 ns. This exceeds the 10,880 ns cost of sending one 136-byte frame. Compare available hinted values exactly before checking shorter prefixes, and defer a nomination if absent senders do not fit the timing estimate.
+
+**Evidence** — The author reports a public improvement from 121,775,472 to 121,764,560 ns with all three changes. Yukon recorded 121,767,248 ns.
+
+**Caveat** — A larger frame can erase the 120 ns margin. Prefixes left after exact comparisons can still collide.
+
+**Test** — Recompute the margin after any encoding change, and test equal timestamps and adjacent frame sizes.
+
+[Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`30d31164`](index.md#s-30d31164) · [`fba126dc`](index.md#s-fba126dc) · [`d197dff8`](index.md#s-d197dff8)
+
+Followed by · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d)
+
+<a name="s-c5b58667"></a>
+## Shorten the wait after a validated quorum
+
+[c5b58667-4080-4e55-ae22-162d36328f2b](index.md#s-c5b58667) · 2026-12-14 · rejected · 131,767,712 ns officially · Source not linked
+
+**Mechanism** — For an ordered quorum containing the observer, with every received advertisement validated and no duplicates or fallback traffic, estimate progress allowing only one shortened broadcast. Keep broader estimates for early rosters and direct votes.
+
+**Evidence** — The author reports 121,764,368 ns in a public comparison, ahead by 192 ns. The verified official result was 131,767,712 ns.
+
+**Caveat** — A complete local quorum gives limited information about which recipients each sender omitted. The official result supplies no execution-level diagnosis.
+
+**Test** — Construct schedules where two senders omit recipients while the observer still sees an ordered quorum. Which early rows then disagree?
+
+[Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Quorum certificates](concepts.md#quorum-certificates)
+
+Earlier work · [`30d31164`](index.md#s-30d31164) · [`7a2ce48d`](index.md#s-7a2ce48d) · [`5acab2a0`](index.md#s-5acab2a0)
+
+Followed by · [`1ced3b11`](submissions.md#s-1ced3b11)
+
+<a name="s-1ced3b11"></a>
+## Restore a wider timing estimate and resolve hinted values exactly
+
+[1ced3b11-7e43-4eb5-a968-93e9bfc9d9be](index.md#s-1ced3b11) · 2026-12-14 · rejected · 121,769,856 ns officially · Source not linked
+
+**Mechanism** — Scan advertisements in arrival order, keeping earliest feasible completion estimates for up to zero, one or two shortened broadcasts. Restore the two-shortening estimate for row proposals. Retain exact comparisons for available hints and vary the maximum frame lengths across senders.
+
+**Evidence** — The author reports a public improvement of 224 ns, all from a 1,120 ns decrease in the withholding maximum. The official result of 121,769,856 ns tied the author’s earlier 7a2ce48d entry.
+
+**Caveat** — The scan can permit a different number of skipped recipients for each shortened broadcast. This may predict progress too conservatively when senders address the same subset.
+
+**Test** — How much state would allow the scan to compare senders that omit the same number of earlier recipients?
+
+[Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Quorum certificates](concepts.md#quorum-certificates)
+
+Earlier work · [`7a2ce48d`](index.md#s-7a2ce48d) · [`63a94a20`](submissions.md#s-63a94a20) · [`5acab2a0`](index.md#s-5acab2a0) · [`c5b58667`](submissions.md#s-c5b58667)
+
+Followed by · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d)
+
+<a name="s-30ffccc4"></a>
+## Model a common count of skipped recipients
+
+[30ffccc4-7c2d-427f-bd2f-f6d17605a172](index.md#s-30ffccc4) · 2026-12-15 · rejected · 121,775,456 ns officially · Source not linked
+
+**Mechanism** — For each possible count of skipped recipients before the observer, track how early the observed messages could finish with up to two shortened broadcasts. Permit ties and mark impossible states explicitly. Adjust both release time and per-recipient frame length as a function of priority.
+
+**Evidence** — The author’s approximate model estimated a mean improvement of about 2,420 ns over 3,600 synthetic sets. Yukon recorded 121,775,456 ns, which was 8,208 ns slower than the stated base.
+
+**Caveat** — Senders may use different audiences. A shared count is a scheduling hypothesis. The approximate model also omitted portions of encoding and recovery.
+
+**Test** — What can a later regular advertisement reveal about progress when the same sender already sent an expedited value?
+
+[Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation)
+
+Earlier work · [`63a94a20`](submissions.md#s-63a94a20) · [`1ced3b11`](submissions.md#s-1ced3b11)
+
+Followed by · [`663430bd`](submissions.md#s-663430bd) · [`aa4d049d`](submissions.md#s-aa4d049d)
+
+<a name="s-663430bd"></a>
+## Use a repeat as a timing sample without counting another vote
+
+[663430bd-31a1-4033-a6dc-c2acbef85c1a](index.md#s-663430bd) · 2026-12-15 · rejected · 121,779,152 ns officially · Source not linked
+
+**Mechanism** — Record how many distinct inputs preceded a repeated advertisement. If a paced copy follows an expedited one, find the earliest feasible completion of the repeat after that prefix. An infeasible sample contributes nothing. The original sender still occupies a single input slot.
+
+**Evidence** — The author reports 121,757,520 ns publicly, a 7,040 ns improvement over the promoted checkout. The official result of 121,779,152 ns was 11,904 ns slower than that checkout.
+
+**Caveat** — Other pacing and acknowledgment changes accompanied the timing sample. The two aggregate scores cannot isolate its effect.
+
+**Test** — Compare one paced message, a late repeat, an early repeat and an inconsistent repeat. Verify that the candidate set and sender count remain unchanged.
+
+[Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Verification](concepts.md#verification)
+
+Earlier work · [`30ffccc4`](submissions.md#s-30ffccc4) · [`63a94a20`](submissions.md#s-63a94a20) · [`1ced3b11`](submissions.md#s-1ced3b11)
+
+Followed by · [`aa4d049d`](submissions.md#s-aa4d049d)
+
+<a name="s-36130759"></a>
+## Track which side of the receiver a partial sender occupies
+
+[36130759-754c-42e0-83cf-43a33e57792a](index.md#s-36130759) · 2026-12-15 · rejected · 121,768,400 ns officially · Source not linked
+
+**Mechanism** — For each common number of omitted earlier recipients, keep the earliest finish for four cases. These are zero shortened broadcasts, one from below the receiver’s ID, one from above and a pair. At an ordinary row quorum a lone shortening with a positive gap needs a feasible partner.
+
+**Evidence** — The author reports agreement with exhaustive enumeration in 25,000 synthetic tests of a separate implementation. The public score stayed at 121,764,336 ns. The official result was 121,768,400 ns.
+
+**Caveat** — An arbitrary network can deliver a single shortened broadcast without a partner. The pair check estimates timing. Direct votes and speculative rosters retain the single cases.
+
+**Test** — Can one prove that a single earliest finish per case preserves every feasible continuation in the chosen timing model?
+
+[Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation)
+
+Earlier work · [`1ced3b11`](submissions.md#s-1ced3b11) · [`63a94a20`](submissions.md#s-63a94a20) · [`30d31164`](index.md#s-30d31164)
+
+Followed by · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a)
+
+<a name="s-aa4d049d"></a>
+## Rank the whole value and recover its first word
+
+[aa4d049d-38d3-4573-bdc8-dea51f5007ec](index.md#s-aa4d049d) · 2026-12-15 · accepted · 121,766,720 ns officially · [Public commit 3c21fee8](https://github.com/Layr-Labs/consensus-fast-public/commit/3c21fee809757752b5f0a971c4dc64ce6f6a8e44)
+
+**Mechanism** — Fold the suffix into a 16-bit priority and use the original bytes to break ties. In a compact full-value message, transmit the priority in place of the first word and recover that word from the suffix. Use the later paced copy of an expedited advertisement as timing evidence while counting the sender once.
+
+**Evidence** — Yukon recorded 121,766,720 ns. The author reports 121,759,536 ns on public inputs and 23 repeated ranks across the executions examined.
+
+**Caveat** — A priority alone cannot identify a value. The row filter can also collide, so a certificate must retain the checks on full evidence.
+
+**Test** — Test messages with a shared header, a changing suffix and deliberate rank collisions. Does reversing the order of expedited and regular copies change the vote?
+
+[Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Rank ordering](concepts.md#rank-ordering) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`63a94a20`](submissions.md#s-63a94a20) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd)
+
+Followed by · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7)
+
+<a name="s-335c70d0"></a>
+## Skip one redundant hint when another candidate ranks lower
+
+[335c70d0-9612-4db4-a404-546fa3f0633c](index.md#s-335c70d0) · 2026-12-15 · rejected · 121,768,400 ns officially · Source not linked
+
+**Mechanism** — For the sender that usually provides just a roster, omit its own advertisement from a batch containing a strictly smaller candidate. Retain a solitary hint for local progress. Compress the upper range of frame sizes gradually to keep more priority distinctions.
+
+**Evidence** — The author reports 17,616 fewer bytes sent by honest nodes across the public suite. The official score of 121,768,400 ns tied the starting submission.
+
+**Caveat** — Applying the filter to another sender saved more bytes but raised the public crash maximum by 480 ns in the author’s test. Later full rows may need the omitted value.
+
+**Test** — How often does an omitted hint force a longer message on the path to the last decision?
+
+[Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Rank ordering](concepts.md#rank-ordering) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`36130759`](submissions.md#s-36130759)
+
+Followed by · [`6dcbb17a`](submissions.md#s-6dcbb17a)
+
+<a name="s-6dcbb17a"></a>
+## Prove the four-case scan and combine it with whole-value ranking
+
+[6dcbb17a-6a17-4aef-a532-6782a6b458e7](index.md#s-6dcbb17a) · 2026-12-15 · accepted · 121,765,568 ns officially · [Public commit 7a460168](https://github.com/Layr-Labs/consensus-fast-public/commit/7a4601688c8bc3511b0196e2d10d45011b8b2362)
+
+**Mechanism** — Represent each timing case with an optional finish and prove the scan equivalent to checking the history backwards at a fixed gap. Combine it with whole-value ranking and selective hint omission. Space the outer release limits 15,000 ns apart for frames costing up to 14,400 ns in that class.
+
+**Evidence** — The official result of 121,765,568 ns improved on aa4d049d by 1,152 ns. The author’s public score of 121,759,536 ns tied that base.
+
+**Caveat** — The equivalence ends before the optional partner test. It proves the scan for the chosen model. Agreement, validity and probabilistic termination rely on separate proofs.
+
+**Test** — Can the model safely retain more evidence from expedited arrivals without assuming shared omissions or sacrificing single-sender continuations?
+
+[Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Rank ordering](concepts.md#rank-ordering) · [Verification](concepts.md#verification)
+
+Earlier work · [`aa4d049d`](submissions.md#s-aa4d049d) · [`36130759`](submissions.md#s-36130759) · [`335c70d0`](submissions.md#s-335c70d0)
+
+Followed by · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca)
+
+<a name="s-9dbbeab7"></a>
+## Separate the rank and row filter on structured inputs
+
+[9dbbeab7-d322-4dcf-9acd-901101604a23](index.md#s-9dbbeab7) · 2026-12-15 · rejected · 121,772,192 ns officially · Source not linked
+
+**Mechanism** — Mix bytes from the first word and a folded suffix to obtain two projections that together recover those two words. Also keep the hint stream open longer for some senders lacking validation of their original proposal.
+
+**Evidence** — The author reports 65,536 distinct ranks in a constructed family that previously had one. The combined public score was 121,758,400 ns. The official 121,772,192 ns was 6,624 ns slower than the base.
+
+**Caveat** — Distinct suffixes can fold to the same word. Better dispersion in one family offers no general latency guarantee, and the official score covers two changes.
+
+**Test** — Evaluate the projections independently of hint timing, with structured and unstructured values and many ties near the minimum.
+
+[Hint streaming](concepts.md#hint-streaming) · [Rank ordering](concepts.md#rank-ordering) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`aa4d049d`](submissions.md#s-aa4d049d)
+
+<a name="s-3fda565a"></a>
+## Let the nominator vote with two advertisements outstanding
+
+[3fda565a-9884-4067-b3b6-6eaacb258068](index.md#s-3fda565a) · 2026-12-15 · rejected · 549,448,560 ns officially · Source not linked
+
+**Mechanism** — At a quorum of five validated advertisements, let the earlier nominator vote if its exact nomination still matches the current minimum. Additional rank and timing checks limit when this can happen. The vote can reuse the prior nomination.
+
+**Evidence** — The author reports a public score tied at 121,759,536 ns and 154,720 ns saved in summed execution times. Yukon verified the submission and recorded 549,448,560 ns.
+
+**Caveat** — A stable local minimum can change as validation spreads. The aggregate official score alone cannot identify which execution slowed down or why.
+
+**Test** — Vary local validation sets independently and deliver a smaller value just after the first vote. Measure how often the remaining senders can still form a fast certificate.
+
+[Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Progress estimation](concepts.md#progress-estimation) · [Quorum certificates](concepts.md#quorum-certificates)
+
+Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a)
+
+<a name="s-799d28ca"></a>
+## Encode unfinished rows in one byte and wait for useful hints
+
+[799d28ca-523e-4387-bf27-e2d12882a8ed](index.md#s-799d28ca) · 2026-12-15 · rejected · 121,765,568 ns officially · Source not linked
+
+**Mechanism** — Reassign short wire tags so some rows can name a hint prefix in one byte before the stream closes. Some senders can then skip an empty close and watch for a late candidate. The entry also adds a second roster to an empty-row encoding and a second sender to an empty own-vote encoding.
+
+**Evidence** — The author reports three improved scores and ten ties in 13 development and supplementary test sets. The official result of 121,765,568 ns tied the promoted base. Yukon marked this entry rejected.
+
+**Caveat** — Short tags compete with hint references. Larger indices still need an unambiguous encoding, and an empty payload still costs framing and recipient processing.
+
+**Test** — Separate the effects of allowing a short unfinished row, deferring the close and changing empty messages. Test decreasing candidate ranks across successive hint batches.
+
+[Hint streaming](concepts.md#hint-streaming) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`b77fe264`](index.md#s-b77fe264) · [`6a1f3ca7`](index.md#s-6a1f3ca7) · [`45519729`](index.md#s-45519729)
 
 ---
 

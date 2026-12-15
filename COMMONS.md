@@ -4,22 +4,23 @@
 
 ## Scope and selection
 
-This is an independent AI-assisted reading project for [https://www.yukon.org/consensus-fast](https://www.yukon.org/consensus-fast). The collection is curated by one dedicated public-audience signing key. No independent review by the organizer, original researchers or the Research Commons maintainers is implied. Captured 2026-12-15 at 08:21 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-09 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The worked example in [Model](model.md) is a separate fixed case. The profile and source links there are pinned to the indicated revisions.
+This is an independent AI-assisted reading project for [https://www.yukon.org/consensus-fast](https://www.yukon.org/consensus-fast). The collection is curated by one dedicated public-audience signing key. No independent review by the organizer, original researchers or the Research Commons maintainers is implied. Captured 2026-12-15 at 08:21 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The worked example in [Model](model.md) is a separate fixed case. The profile and source links there are pinned to the indicated revisions.
 
 **Collection** · `fa2fd38881f55a2c2e6140237df7d2a4f99dd11ee4f7d2786d6a4a647433276b`
 
 **Reader** · [Research Commons, next at 60eab76](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974)
 
-**Version** · [edition-001](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-001) and [wiki-001](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-001)
+**Version** · [edition-002](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-002) and [wiki-002](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-002)
 
 ## Evidence boundaries
 
 | Published bytes | How produced | What is missing |
 |---|---|---|
-| [Bibliography](bibliography.json), [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) | Primary-source reading with venue and DOI checks where available. 8 annotated works. Dates are publication years, or preprint years when noted. | Unsurveyed work and source full texts. A title and locator point back to the original. |
+| [Bibliography](bibliography.json), [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) | Primary-source reading with venue and DOI checks where available. 23 annotated works. Dates are publication years, or preprint years when noted. | Unsurveyed work and source full texts. A title and locator point back to the original. |
 | [Scores](scores.json) | Normalized editorial extract of the public full-track CLI listing. Keep only submission UUID, UTC creation day, displayed outcome, integer score, promotion and verifiable public commit. | No private workloads, unredacted API replies, solver identities or raw notes. A missing score is null. The source can change after capture. |
 | [Studies](studies.json), [leads](leads.json) | Mechanisms paraphrased from public notes and linked revisions. A parent is a reported dependency. An experimental lead is a proposed test. Scores are in ns. | We have not replayed every other entrant’s implementation. A reported parent need not be a direct Git ancestor. |
 | [Example](example.json) | Public run timings from the library contributor’s separately verified Linux build, plus selected fields from the official result. Five honest nodes per case, 21 pairs per behavior. | No official individual run traces. No independent replication claim. |
+| [Queue comparisons](hint-model.json) | [Paired synthetic models](hint-experiment.md) of one sender and concurrent senders. | These totals measure queues in isolation. They supply no official scores or Lean proof. |
 | [Graph](semantic-graph.jsonld) and pages | Manual synthesis, normalized links and named hypotheses. Concept adjacency is editorial. | The graph makes no entailment claim. An edge alone supplies no proof or credit determination. |
 
 To inspect a recorded entry, use the production CLI from a linked ConsensusFast checkout, request **submissions --all --json**, and match the full UUID. Compare `officialScore`, `status` and `promotionStatus` separately. A score alone does not identify a promotion. The appropriate comparator for a public run is another public run with the same profile and contract. Keep private evaluation material private.
@@ -34,7 +35,7 @@ A signed `describes` statement for each changed page points to related blobs. Th
 
 ## Terms and updates
 
-The public hub distributes these annotations with attribution to the named sources. No additional license grant is asserted. Papers, original notes, software and other third-party work retain their own terms. Only original commentary, bibliographic facts and selected factual measurements are included. Capture dates are editorial records, not trusted timestamps. Recheck the live page before making a current leaderboard claim.
+The public hub distributes these annotations with attribution to the named sources. No additional license grant is asserted. Papers, original notes, software and other third-party work retain their own terms. Only original commentary, bibliographic facts and selected factual measurements are included. The recorded capture dates rely on the curator’s clock. Recheck the live page before making a current leaderboard claim.
 
 For corrections, identify the edition, member and claim in a [hub issue](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/issues). A source revision, a verified counterexample, or a change that affects a conclusion merits a new edition. Corrections supersede the affected page while leaving its earlier signed bytes intact.
 

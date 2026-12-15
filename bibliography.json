@@ -185,5 +185,353 @@
     "limitation": "ConsensusFast requires agreement for every reachable execution. A failed random trial must leave all choices safe and preserve a route to another trial.",
     "locator": "Introduction and Sections 3.2–3.5 and 4 of the DISC paper.",
     "checked": "2026-12-15"
+  },
+  {
+    "id": "shoup-smart-avss",
+    "title": "Lightweight Asynchronous Verifiable Secret Sharing with Optimal Resilience",
+    "authors": [
+      "Victor Shoup",
+      "Nigel P. Smart"
+    ],
+    "year": 2024,
+    "venue": "Journal of Cryptology 37, article 27",
+    "url": "https://link.springer.com/article/10.1007/s00145-024-09505-6",
+    "doi": "10.1007/s00145-024-09505-6",
+    "concepts": [
+      "secret-sharing",
+      "probabilistic-liveness"
+    ],
+    "result": "Once one honest party obtains a share, the protocol ensures that the other honest parties eventually obtain theirs. A dealer can batch secrets to reduce amortized communication when the parties cooperate.",
+    "relevance": "Check how delivery of one share creates an obligation to the remaining participants. Keep that condition separate from the threshold authorizing reconstruction.",
+    "limitation": "The underlying channels provide privacy. ConsensusFast’s network is public, and its ASKS interface reveals evaluations under specified conditions. A batch cost cannot be assumed for one ideal call.",
+    "locator": "Abstract and Section 1, opening discussion of completeness and channels.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "oblivious-coin",
+    "title": "Concurrent Asynchronous Byzantine Agreement in Expected-Constant Rounds, Revisited",
+    "authors": [
+      "Ran Cohen",
+      "Pouyan Forghani",
+      "Juan Garay",
+      "Rutvik Patel",
+      "Vassilis Zikas"
+    ],
+    "year": 2023,
+    "venue": "TCC 2023",
+    "url": "https://arxiv.org/abs/2312.14506",
+    "doi": "10.1007/978-3-031-48624-1_16",
+    "concepts": [
+      "common-coin",
+      "leader-election",
+      "probabilistic-liveness"
+    ],
+    "result": "A multi-valued oblivious common coin can give all parties the same random result with constant probability even though they cannot tell whether the trial succeeded. The authors also analyze concurrent agreement.",
+    "relevance": "Review leader selection by distinguishing a common outcome in the proof from an event that local code can actually detect. Require local evidence before committing.",
+    "limitation": "The protocol uses private authenticated links. A large-domain coin and its guarantees would need a separate implementation or reduction under ASKS.",
+    "locator": "Linked full version, introduction on the communication model and oblivious coins, pages 3–5.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "revisiting-binary-consensus",
+    "title": "Brief Announcement: Revisiting Signature-Free Asynchronous Byzantine Consensus",
+    "authors": [
+      "Christian Cachin",
+      "Luca Zanolini"
+    ],
+    "year": 2021,
+    "venue": "DISC 2021, LIPIcs 209",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2021.51",
+    "doi": "10.4230/LIPIcs.DISC.2021.51",
+    "concepts": [
+      "common-coin",
+      "probabilistic-liveness",
+      "verification"
+    ],
+    "result": "An adversary can delay messages until learning the coin and thereby prevent progress in the original 2014 binary protocol. The repair orders messages on each link and lets the local candidate set evolve while the coin runs.",
+    "relevance": "At a proposed early reveal, list all messages the scheduler can still delay. Check that their later arrival cannot remove every candidate responsible for the claimed probability of progress.",
+    "limitation": "The repair relies on FIFO ordering that includes the coin traffic. Its argument addresses the earlier 2014 protocol, whose 2015 journal successor had already addressed the issue.",
+    "locator": "Page 51:3, discussion immediately before Algorithm 2.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "vaba",
+    "title": "Asymptotically Optimal Validated Asynchronous Byzantine Agreement",
+    "authors": [
+      "Ittai Abraham",
+      "Dahlia Malkhi",
+      "Alexander Spiegelman"
+    ],
+    "year": 2019,
+    "venue": "ACM PODC 2019",
+    "url": "https://malkhi.com/files/VABA-PODC2019.pdf",
+    "doi": "10.1145/3293611.3331612",
+    "concepts": [
+      "external-validity",
+      "leader-election",
+      "quorum-certificates"
+    ],
+    "result": "In an authenticated model, the protocol tolerates fewer than one third adaptive faults with expected quadratic word communication and constant expected running time. Participants advance proposals concurrently before electing a leader.",
+    "relevance": "Identify the information a later leader must preserve if some earlier proposal is already eligible to decide. This gives a test for changes to lock transitions.",
+    "limitation": "Threshold signatures allow a short proof to travel between parties. A forwarded ConsensusFast packet establishes only the identity of its immediate sender.",
+    "locator": "Theorem 1, Definition 2 and the discussion of leader election in the introduction.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "fin",
+    "title": "FIN: Practical Signature-Free Asynchronous Common Subset in Constant Time",
+    "authors": [
+      "Sisi Duan",
+      "Xin Wang",
+      "Haibin Zhang"
+    ],
+    "year": 2023,
+    "venue": "ACM CCS 2023",
+    "url": "https://eprint.iacr.org/2023/154",
+    "doi": "10.1145/3576915.3616633",
+    "concepts": [
+      "external-validity",
+      "reliable-broadcast",
+      "common-coin",
+      "fallback"
+    ],
+    "result": "FIN’s multi-valued agreement component starts parallel reliable broadcasts. It selects among the results using an expected constant number of binary agreements that support a later proposal revision.",
+    "relevance": "Track which late validation events could still enable a better candidate. Separate a revision the algorithm explicitly permits from an irreversible vote used to prove uniqueness.",
+    "limitation": "The analysis supplies common coins and uses a global validity predicate. ConsensusFast supplies local validation events and requires a protocol to obtain its own shared randomness.",
+    "locator": "Introduction, discussion of the multi-valued agreement construction using RBC and reproposable ABA.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "asynchronous-core-set",
+    "title": "Asynchronous Agreement on a Core Set in Constant Expected Time and More Efficient Asynchronous VSS and MPC",
+    "authors": [
+      "Ittai Abraham",
+      "Gilad Asharov",
+      "Arpita Patra",
+      "Gilad Stern"
+    ],
+    "year": 2024,
+    "venue": "TCC 2024, LNCS 15367",
+    "url": "https://eprint.iacr.org/2023/1130",
+    "doi": "10.1007/978-3-031-78023-3_15",
+    "concepts": [
+      "cover-gather",
+      "external-validity",
+      "secret-sharing"
+    ],
+    "result": "An agreement primitive that accepts asynchronous validation helps obtain a common input set in constant expected rounds. The paper separates perfect security below one quarter faults from statistical security below one third.",
+    "relevance": "Identify a common core that remains eligible across different local validation histories. Then test whether the proof can avoid waiting for the slowest of many independent agreements.",
+    "limitation": "At seven parties and two faults, the perfect-security condition fails. The statistical variant and the core-set task have different requirements from the challenge’s unconditional agreement and single return value.",
+    "locator": "Abstract and TCC chapter opening, pages 451–452.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "validity-of-consensus",
+    "title": "On the Validity of Consensus",
+    "authors": [
+      "Pierre Civit",
+      "Seth Gilbert",
+      "Rachid Guerraoui",
+      "Jovan Komatovic",
+      "Manuel Vidigueira"
+    ],
+    "year": 2023,
+    "venue": "ACM PODC 2023",
+    "url": "https://arxiv.org/abs/2301.04920",
+    "doi": "10.1145/3583668.3594567",
+    "concepts": [
+      "external-validity",
+      "lower-bounds"
+    ],
+    "result": "The paper characterizes which validity rules permit consensus in partial synchrony. Input configurations that a process cannot distinguish constrain the decisions it can safely make.",
+    "relevance": "Construct two histories with the same local observations and different honest proposals. Determine whether a proposed rule assumes honest origin or unanimity beyond the local validation required here.",
+    "limitation": "The paper expresses validity through input configurations. ConsensusFast uses a changing set of validation events and makes an explicit exception for the single honest participant at f = 0.",
+    "locator": "Extended version, Sections 3.3–3.4 and 4.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "fast-byzantine-consensus",
+    "title": "Revisiting Optimal Resilience of Fast Byzantine Consensus",
+    "authors": [
+      "Petr Kuznetsov",
+      "Andrei Tonkikh",
+      "Yan X. Zhang"
+    ],
+    "year": 2021,
+    "venue": "ACM PODC 2021",
+    "url": "https://arxiv.org/abs/2102.12825",
+    "doi": "10.1145/3465084.3467924",
+    "concepts": [
+      "fast-path",
+      "lower-bounds",
+      "quorum-intersection"
+    ],
+    "result": "For a protocol tolerating f faults with a two-message-delay path through t faults in the authors’ fast executions, the tight size is 3f + 2t − 1 for 1 ≤ t ≤ f when proposers can also be acceptors.",
+    "relevance": "Substituting f = 2 gives seven participants for t = 1 and nine for t = 2. Examine how a later leader accounts for evidence that only a subset observed on the fast path.",
+    "limitation": "The construction uses signatures and a partially synchronous leader model. Neither the lower bound’s execution class nor the paper’s validity rules coincide with the frozen asynchronous challenge.",
+    "locator": "Extended version, Sections 1.2, 2 and 4, especially the separate-role case in Section 4.4.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "locher-broadcast",
+    "title": "Byzantine Reliable Broadcast with Low Communication and Time Complexity",
+    "authors": [
+      "Thomas Locher"
+    ],
+    "year": 2025,
+    "venue": "OPODIS 2024, LIPIcs 324",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2024.16",
+    "doi": "10.4230/LIPIcs.OPODIS.2024.16",
+    "concepts": [
+      "reliable-broadcast",
+      "dispersal",
+      "wire-encoding"
+    ],
+    "result": "The first protocol delivers in three rounds with an honest sender using hash commitments and coded fragments. A second construction adds signature shares to obtain two rounds when the sender behaves honestly.",
+    "relevance": "Compare forwarding a fragment with sending a reference and retaining enough evidence to check the reconstructed message. Count all witness bytes and extra receive events.",
+    "limitation": "Only the hash-based construction is a starting point under the supplied cryptographic interfaces. The paper’s large-message overhead ratios exclude costs that can dominate a 64-byte input.",
+    "locator": "Page 16:3 and Sections 3–4 of the proceedings paper.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "locher-failure",
+    "title": "Efficient Byzantine Reliable Broadcast in the Failure Case",
+    "authors": [
+      "Thomas Locher"
+    ],
+    "year": 2026,
+    "venue": "OPODIS 2025, LIPIcs 361",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2025.12",
+    "doi": "10.4230/LIPIcs.OPODIS.2025.12",
+    "concepts": [
+      "reliable-broadcast",
+      "hint-streaming",
+      "progress-estimation"
+    ],
+    "result": "Lightweight readiness tests can gate expensive broadcast traffic when a faulty sender might otherwise consume substantial bandwidth without enabling any delivery. Six properties connect the test to the broadcast algorithm.",
+    "relevance": "Measure how much of a speculative hint stream is unused on a slow execution. Try delaying a large batch until there is evidence of demand, then prove that a necessary transfer eventually starts.",
+    "limitation": "These detectors have explicit correctness conditions. A timing estimate alone cannot stand in for readiness, and designs that use digital signatures require a different implementation here.",
+    "locator": "Properties 1–6 and Theorem 2, especially page 12:5.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "opt-rbc",
+    "title": "Optimistic, Signature-Free Reliable Broadcast and Its Applications",
+    "authors": [
+      "Nibesh Shrestha",
+      "Qianyu Yu",
+      "Aniket Kate",
+      "Giuliano Losa",
+      "Kartik Nayak",
+      "Xuechao Wang"
+    ],
+    "year": 2025,
+    "venue": "ACM CCS 2025",
+    "url": "https://arxiv.org/abs/2505.02761",
+    "doi": "10.1145/3719027.3765220",
+    "concepts": [
+      "reliable-broadcast",
+      "fast-path",
+      "lower-bounds",
+      "secret-sharing",
+      "dispersal"
+    ],
+    "result": "With seven parties and a fault budget of two, an honest broadcaster and five honest-behaving peers suffice for two-step delivery. The protocol keeps reliable broadcast correct under the full budget. The paper also studies optimistic dispersal and secret sharing.",
+    "relevance": "Write the extra participation condition for each shortcut next to its unconditional safety invariant. Try withholding just one required response and check that the slower branch can take over.",
+    "limitation": "The two-step promise is conditional on behavior. A general honest-broadcaster guarantee with two arbitrary faulty peers has different bounds, and one broadcast still leaves multi-valued selection open.",
+    "locator": "Theorems 1–2 and Definitions 3–6 of the linked version.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "paired-witness-broadcast",
+    "title": "Optimistic Reliable Broadcast in Three Steps",
+    "authors": [
+      "Nikita Polyanskii"
+    ],
+    "year": 2026,
+    "venue": "arXiv preprint 2610.05445",
+    "url": "https://arxiv.org/abs/2610.05445",
+    "doi": "10.48550/arXiv.2610.05445",
+    "concepts": [
+      "reliable-broadcast",
+      "fast-path",
+      "lower-bounds",
+      "quorum-intersection"
+    ],
+    "result": "The paired-witness construction at n = 7 and f = 2 supports two-step delivery with an honest broadcaster and at most one fault, three-step delivery with an honest broadcaster at the full budget, and at most three steps from first to last honest delivery.",
+    "relevance": "Trace two witnesses through different recipients’ histories. Check whether a receiver missing one witness can still obtain enough information to finish after a peer delivers.",
+    "limitation": "The final three-step metric starts at first delivery. ConsensusFast starts counting at input availability. The paper is a preprint and its deterministic lower bound concerns broadcast.",
+    "locator": "Theorems 1.1–1.2 and Corollary 1.3, page 2.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "subcubic-coin",
+    "title": "Subcubic Coin Tossing in Asynchrony Without PKI",
+    "authors": [
+      "Mose Mizrahi",
+      "Roger Wattenhofer"
+    ],
+    "year": 2026,
+    "venue": "DISC 2026, LIPIcs 397",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.39",
+    "doi": "10.4230/LIPIcs.DISC.2026.39",
+    "concepts": [
+      "common-coin",
+      "probabilistic-liveness",
+      "secret-sharing"
+    ],
+    "result": "Overlapping committees can turn a strong binary coin into a cheaper weak one. The transformation trades some fault tolerance for lower asymptotic communication and allows a constant probability of failure.",
+    "relevance": "For concurrent trials, check the domain separation of tags and data labels. Then ask whether the success probability remains bounded under all prior observations of overlapping committees.",
+    "limitation": "The transformation inherits the assumptions of the underlying coin. Its resilience slack and large-network savings require fresh analysis at n = 3f + 1, especially for seven parties.",
+    "locator": "Section 2, Theorem 2 and the concurrent-composition condition immediately after it.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "reducer",
+    "title": "Hash-Based Asynchronous MVBA with Optimal Complexity and Near-Optimal Resilience",
+    "authors": [
+      "Jovan Komatovic",
+      "Joachim Neu",
+      "Tim Roughgarden"
+    ],
+    "year": 2026,
+    "venue": "IEEE ICDCS 2026",
+    "url": "https://arxiv.org/abs/2410.12755",
+    "doi": "10.1109/2575-8411.2026.00017",
+    "concepts": [
+      "external-validity",
+      "dispersal",
+      "common-coin",
+      "rank-ordering"
+    ],
+    "result": "Reducer and Reducer++ narrow the set of candidate values before reconstruction. Reducer tolerates fewer than n/4 adaptive faults. Reducer++ approaches n/3 with a fixed fractional gap and uses random-oracle hashing for progress.",
+    "relevance": "Separate an identifier’s role in binding data from the randomness used to choose among candidates. For a compact row, prove that a correct participant can recover any value needed after selection.",
+    "limitation": "The comparison excludes the cost of common coins. The ideal CRH interface lets the adversary choose fresh digests, so it cannot generate the unbiased choices used by Reducer++.",
+    "locator": "Linked extended version under the title Toward Optimal-Complexity Hash-Based Asynchronous MVBA with Optimal Resilience, Table 1 and the protocol overview.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "round-rigid-verification",
+    "title": "Verification of Randomized Consensus Algorithms Under Round-Rigid Adversaries",
+    "authors": [
+      "Nathalie Bertrand",
+      "Igor Konnov",
+      "Marijana Lazić",
+      "Josef Widder"
+    ],
+    "year": 2019,
+    "venue": "CONCUR 2019, LIPIcs 140",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CONCUR.2019.33",
+    "doi": "10.4230/LIPIcs.CONCUR.2019.33",
+    "concepts": [
+      "verification",
+      "probabilistic-liveness",
+      "fallback"
+    ],
+    "result": "Threshold automata let the authors reason about unbounded rounds through a single-round analysis. For their liveness argument, the scheduler only advances to the next round after processes finish the previous round.",
+    "relevance": "Factor out a lemma stating exactly which one-round conditions give a positive chance of progress. Track how the argument extends across rounds, including delayed messages.",
+    "limitation": "A restriction to round-rigid schedules needs justification in any new model. The challenge requires a proof for its segmented fair traces, including participants progressing at different rates.",
+    "locator": "Introduction, contribution statements on page 33:3 and the distinction between safety and probabilistic liveness.",
+    "checked": "2026-12-15"
   }
 ]

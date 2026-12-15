@@ -251,5 +251,448 @@
     "container-title": "DISC 2022, LIPIcs 246",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2022.24",
     "DOI": "10.4230/LIPIcs.DISC.2022.24"
+  },
+  {
+    "id": "shoup-smart-avss",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Shoup",
+        "given": "Victor"
+      },
+      {
+        "family": "Smart",
+        "given": "Nigel P."
+      }
+    ],
+    "title": "Lightweight Asynchronous Verifiable Secret Sharing with Optimal Resilience",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Journal of Cryptology 37, article 27",
+    "URL": "https://link.springer.com/article/10.1007/s00145-024-09505-6",
+    "DOI": "10.1007/s00145-024-09505-6"
+  },
+  {
+    "id": "oblivious-coin",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Cohen",
+        "given": "Ran"
+      },
+      {
+        "family": "Forghani",
+        "given": "Pouyan"
+      },
+      {
+        "family": "Garay",
+        "given": "Juan"
+      },
+      {
+        "family": "Patel",
+        "given": "Rutvik"
+      },
+      {
+        "family": "Zikas",
+        "given": "Vassilis"
+      }
+    ],
+    "title": "Concurrent Asynchronous Byzantine Agreement in Expected-Constant Rounds, Revisited",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "TCC 2023",
+    "URL": "https://arxiv.org/abs/2312.14506",
+    "DOI": "10.1007/978-3-031-48624-1_16",
+    "page": "422-451"
+  },
+  {
+    "id": "revisiting-binary-consensus",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Cachin",
+        "given": "Christian"
+      },
+      {
+        "family": "Zanolini",
+        "given": "Luca"
+      }
+    ],
+    "title": "Brief Announcement: Revisiting Signature-Free Asynchronous Byzantine Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "DISC 2021, LIPIcs 209",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2021.51",
+    "DOI": "10.4230/LIPIcs.DISC.2021.51"
+  },
+  {
+    "id": "vaba",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Spiegelman",
+        "given": "Alexander"
+      }
+    ],
+    "title": "Asymptotically Optimal Validated Asynchronous Byzantine Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "ACM PODC 2019",
+    "URL": "https://malkhi.com/files/VABA-PODC2019.pdf",
+    "DOI": "10.1145/3293611.3331612",
+    "page": "337-346"
+  },
+  {
+    "id": "fin",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Duan",
+        "given": "Sisi"
+      },
+      {
+        "family": "Wang",
+        "given": "Xin"
+      },
+      {
+        "family": "Zhang",
+        "given": "Haibin"
+      }
+    ],
+    "title": "FIN: Practical Signature-Free Asynchronous Common Subset in Constant Time",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "ACM CCS 2023",
+    "URL": "https://eprint.iacr.org/2023/154",
+    "DOI": "10.1145/3576915.3616633",
+    "page": "815-829"
+  },
+  {
+    "id": "asynchronous-core-set",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Asharov",
+        "given": "Gilad"
+      },
+      {
+        "family": "Patra",
+        "given": "Arpita"
+      },
+      {
+        "family": "Stern",
+        "given": "Gilad"
+      }
+    ],
+    "title": "Asynchronous Agreement on a Core Set in Constant Expected Time and More Efficient Asynchronous VSS and MPC",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "TCC 2024, LNCS 15367",
+    "URL": "https://eprint.iacr.org/2023/1130",
+    "DOI": "10.1007/978-3-031-78023-3_15",
+    "page": "451-482"
+  },
+  {
+    "id": "validity-of-consensus",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Civit",
+        "given": "Pierre"
+      },
+      {
+        "family": "Gilbert",
+        "given": "Seth"
+      },
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Komatovic",
+        "given": "Jovan"
+      },
+      {
+        "family": "Vidigueira",
+        "given": "Manuel"
+      }
+    ],
+    "title": "On the Validity of Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "ACM PODC 2023",
+    "URL": "https://arxiv.org/abs/2301.04920",
+    "DOI": "10.1145/3583668.3594567",
+    "page": "332-343"
+  },
+  {
+    "id": "fast-byzantine-consensus",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Kuznetsov",
+        "given": "Petr"
+      },
+      {
+        "family": "Tonkikh",
+        "given": "Andrei"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yan X."
+      }
+    ],
+    "title": "Revisiting Optimal Resilience of Fast Byzantine Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "ACM PODC 2021",
+    "URL": "https://arxiv.org/abs/2102.12825",
+    "DOI": "10.1145/3465084.3467924",
+    "page": "343-353"
+  },
+  {
+    "id": "locher-broadcast",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Locher",
+        "given": "Thomas"
+      }
+    ],
+    "title": "Byzantine Reliable Broadcast with Low Communication and Time Complexity",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "OPODIS 2024, LIPIcs 324",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2024.16",
+    "DOI": "10.4230/LIPIcs.OPODIS.2024.16"
+  },
+  {
+    "id": "locher-failure",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Locher",
+        "given": "Thomas"
+      }
+    ],
+    "title": "Efficient Byzantine Reliable Broadcast in the Failure Case",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "OPODIS 2025, LIPIcs 361",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2025.12",
+    "DOI": "10.4230/LIPIcs.OPODIS.2025.12"
+  },
+  {
+    "id": "opt-rbc",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Shrestha",
+        "given": "Nibesh"
+      },
+      {
+        "family": "Yu",
+        "given": "Qianyu"
+      },
+      {
+        "family": "Kate",
+        "given": "Aniket"
+      },
+      {
+        "family": "Losa",
+        "given": "Giuliano"
+      },
+      {
+        "family": "Nayak",
+        "given": "Kartik"
+      },
+      {
+        "family": "Wang",
+        "given": "Xuechao"
+      }
+    ],
+    "title": "Optimistic, Signature-Free Reliable Broadcast and Its Applications",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "ACM CCS 2025",
+    "URL": "https://arxiv.org/abs/2505.02761",
+    "DOI": "10.1145/3719027.3765220",
+    "page": "3780-3794"
+  },
+  {
+    "id": "paired-witness-broadcast",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Polyanskii",
+        "given": "Nikita"
+      }
+    ],
+    "title": "Optimistic Reliable Broadcast in Three Steps",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2610.05445",
+    "URL": "https://arxiv.org/abs/2610.05445",
+    "DOI": "10.48550/arXiv.2610.05445"
+  },
+  {
+    "id": "subcubic-coin",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Mizrahi",
+        "given": "Mose"
+      },
+      {
+        "family": "Wattenhofer",
+        "given": "Roger"
+      }
+    ],
+    "title": "Subcubic Coin Tossing in Asynchrony Without PKI",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "DISC 2026, LIPIcs 397",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.39",
+    "DOI": "10.4230/LIPIcs.DISC.2026.39"
+  },
+  {
+    "id": "reducer",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Komatovic",
+        "given": "Jovan"
+      },
+      {
+        "family": "Neu",
+        "given": "Joachim"
+      },
+      {
+        "family": "Roughgarden",
+        "given": "Tim"
+      }
+    ],
+    "title": "Hash-Based Asynchronous MVBA with Optimal Complexity and Near-Optimal Resilience",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "IEEE ICDCS 2026",
+    "URL": "https://arxiv.org/abs/2410.12755",
+    "DOI": "10.1109/2575-8411.2026.00017",
+    "page": "98-108"
+  },
+  {
+    "id": "round-rigid-verification",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Bertrand",
+        "given": "Nathalie"
+      },
+      {
+        "family": "Konnov",
+        "given": "Igor"
+      },
+      {
+        "family": "Lazić",
+        "given": "Marijana"
+      },
+      {
+        "family": "Widder",
+        "given": "Josef"
+      }
+    ],
+    "title": "Verification of Randomized Consensus Algorithms Under Round-Rigid Adversaries",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "CONCUR 2019, LIPIcs 140",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CONCUR.2019.33",
+    "DOI": "10.4230/LIPIcs.CONCUR.2019.33"
   }
 ]
