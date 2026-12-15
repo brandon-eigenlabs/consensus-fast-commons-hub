@@ -200,7 +200,91 @@ function bindLab() {
  both.value=position([0,1]);other.value=position(examples.one);draw();
 }
 // Bits 0 through 6 name voters. The two fault sets are ordered and may overlap.
-/*deferred-lab*/function deferredLab(){
+/*tentative-lab*/function tentativeLab(){
+ const choose=(name,title,options)=>'<fieldset><legend>'+title+'</legend><div>'+
+  options.map(([value,label],i)=>'<label><input type="radio" name="tn'+name+'" value="'+value+'"'+(i?'':' checked')+'>'+label+'</label>').join('')+'</div></fieldset>';
+ return `<div class="eyebrow">Interactive · Tentative acknowledgments</div>
+ <h1>Can the receiver check later?</h1>
+ <p class="lede">Sender 1’s symbol says “I voted for the first value primary 0 showed me.” Let one follower count both 0 and the symbol before 1 reveals its vote. Can 0 safely accept that early acknowledgment by checking the vote itself?</p>
+ <section class="bench tnlab" aria-label="Compare three executions with the same observer">
+  <div class="tnchoices">
+   ${choose('history','Execution',[['middle','Middle'],['x','X'],['y','Y']])}
+   ${choose('example','Observer',[['example','6 · report'],['ownExample','2 · own vote']])}
+  </div>
+  <label class="tnexact"><input type="checkbox" id="tnexact">Require each signer to use the same five as 0</label>
+  <p id="tnstory"></p>
+  <table aria-label="Messages used by each receiver" aria-describedby="tnlegend">
+   <thead><tr><th scope="col">Sender</th>${[...'0123456'].map(i=>'<th scope="col">'+i+'</th>').join('')}</tr></thead>
+   <tbody id="tnbody"></tbody>
+  </table>
+  <p id="tnlegend" class="sidenote"></p>
+  <div id="tnresult" role="status" aria-atomic="true">
+   <div><strong id="tnview"></strong><p id="tnwhy"></p></div>
+   <div><strong id="tnverdict"></strong><p id="tnlimit"></p></div>
+  </div>
+ </section>
+ <h2>What must stay the same?</h2>
+ <p>Start in the middle. After sending conflicting messages, 0 and 4 stop. Assume a fair continuation in which the observer returns some value <em>v</em>. This can include a late vote from 1, a correction and full recovery.</p>
+ <p>In X and Y the faulty pair change. They copy the middle messages toward the observer and the other honest senders who repeat that history. Delay any extra deliveries until the observer returns. Keep validations, random choices and ideal service replies compatible. If both replays work, that same observer returns the same <em>v</em> in all three executions.</p>
+ <p class="sidenote">The ${link(base+'tentative.json','checker')} covers ${data.tentative.rowCoverage} of ${data.tentative.rosterSignerPairs} placements of the early signer with an observer’s report. The last needs an unmarked vote for the observer’s own value. These counts check possible roles. The ${link(wiki+'tentative.md','replay argument')} also needs reachable histories. The usual rule excludes 0 from a follower’s group relying on the symbol.</p>`+
+ menu([route('#deferred','Why leave out the primary?','Compare two groups when the symbol stands in for one vote.'),
+       route('#s/3cefc635','Triangle','Inspect the submission used for the separate timing comparison.'),
+       route('#p/byz-generals','Who sees the conflicting messages?','Trace which participants could distinguish a faulty sender.'),
+       route('#p/easy-proofs','How does a replay work?','Compare the messages sent between groups of participants.'),
+       route('#p/mergeable-executions','Which histories fit together?','Check that each repeated delivery has a matching send.')]);
+}
+
+function bindTentative(){
+ const root=document.querySelector('.tnlab'),ids=[...'0123456'];
+ const choice=k=>root.querySelector('input[name=tn'+k+']:checked').value;
+ const list=s=>[...s].join(', '),pair=s=>[...s].join(' and ');
+ function draw(){
+  const h=choice('history'),r=data.tentative[choice('example')],exact=el('tnexact').checked;
+  const obs=String(r.observer),early=String(r.tentative),report=r.report.label,middle=h==='middle';
+  const faulty=r[h+'Faults'],group=r[h+'Support'],acks=r[h+'Acks'],signer=h==='x'?early:'1';
+  const kept=ids.filter(i=>!faulty.includes(i)&&!r.middleFaults.includes(i));
+  const labels={F:'faulty',S:'symbol from 1',R:'report without a value',x:'vote for x',y:'vote for y','✓':'acknowledgment for '+h};
+  const row=(key,label,read)=>'<tr data-row="'+key+'"><th scope="row">'+label+'</th>'+ids.map(i=>{
+   const v=read(i)||'–',meaning=v==='–'?(key==='faults'?'honest':'unused'):(v==='y'&&i===obs?'unmarked vote for own y':labels[v]);
+   return '<td data-kind="'+v+'" aria-label="Sender '+i+', '+meaning+'">'+v+'</td>';
+  }).join('')+'</tr>';
+  el('tnbody').innerHTML=row('faults','Faults',i=>faulty.includes(i)&&'F')+
+   (h==='y'?'':row('x','At '+early,i=>r.xSupport.includes(i)&&(i==='1'?'S':'x')))+
+   (h==='x'?'':row('y','At 1',i=>r.ySupport.includes(i)&&(report&&i===obs?'R':'y')))+
+   (middle?'':row('acks','At 0',i=>acks.includes(i)&&'✓'));
+  el('tnlegend').textContent='F marks a fault. '+(middle?'x and y are votes. ':h+' marks a vote. ')+
+   (h==='y'?'':'S is 1’s symbol. ')+(report&&h!=='x'?'R is a report. ':'')+(middle?'':'✓ is an acknowledgment for '+h+'.');
+  el('tnstory').textContent=middle?
+   pair(faulty)+' are faulty. Primary 0 shows x to '+pair(r.yFaults)+', y to '+pair(r.xFaults)+'. Sender 4 backs both. Observer '+obs+' hears neither 0 nor 4.':
+   'Faulty '+pair(faulty)+' back '+h+' at 0 and 4. They repeat their middle messages so that '+list(kept)+' can keep the same observations through '+obs+'’s return.';
+  let view,why,verdict,limit;
+  if(middle){
+   view=early+' counts the symbol for x. Sender 1 voted y.';
+   why=report?'At '+obs+', sender '+r.report.firstAds[0]+'’s ad arrives first. The report labeled '+report+' can support '+r.ySupport+' because both groups omit '+r.report.firstAds[0]+'.':
+    'Observer '+obs+' votes for its own y before hearing 0. This example needs 1 to accept that unmarked vote.';
+   verdict=exact?'Both proposed returns at 0 are blocked.':'Can observer '+obs+' return one value v?';
+   limit=exact?'These early messages can still arrive. Compare X and Y to see which acknowledgment fails the new check.':
+    'Try X and Y. Agreement would force v = x in X and v = y in Y, yet x and y are distinct.';
+  }else{
+   view='Sender '+signer+' uses '+group+'. At 0 the five are '+acks+'.';
+   why=h==='x'?'Faulty 1 gives 0 an explicit x while sending '+early+' the symbol and later y. The early acknowledgment reaches 0 before any correction.':
+    'Honest 1 gives 0 its explicit y. Its ordinary acknowledgment uses '+(report?obs+'’s report.':obs+'’s own vote for y.');
+   if(exact){
+    verdict='The group check blocks '+h.toUpperCase()+'.';
+    limit='Sender '+signer+'’s group differs from '+acks+'. This stops this return. Safety under all schedules remains open.';
+   }else{
+    verdict='0 returns '+h+'. Agreement requires v = '+h+'.';
+    limit='The vote check at 0 passes. If '+obs+' sees the same history as in the middle, it must return the same v there too.';
+   }
+  }
+  el('tnresult').dataset.exact=String(exact);
+  for(const [id,text] of Object.entries({view,why,verdict,limit}))el('tn'+id).textContent=text;
+ }
+ root.addEventListener('change',draw);
+ draw();
+}
+
+/*end-tentative-lab*//*deferred-lab*/function deferredLab(){
  const choose=(name,title,options)=>'<fieldset><legend>'+title+'</legend><div>'+
   options.map(([value,label],i)=>'<label><input type="radio" name="df'+name+'" value="'+value+'"'+(i?'':' checked')+'>'+label+'</label>').join('')+'</div></fieldset>';
  return `<div class="eyebrow">Interactive · Deferred votes</div>
@@ -1176,7 +1260,8 @@ function home() {
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
-/*deferred-lab*/ ...(data.deferred?[route('#deferred','Can a symbol stand in for a vote?','Compare two groups of five and see why leaving out the primary matters.')]:[]),
+/*tentative-lab*/ ...(data.tentative?[route('#tentative','Can the receiver check later?','Follow one observer through three executions and test a stricter acknowledgment rule.')]:[]),
+/*end-tentative-lab*//*deferred-lab*/ ...(data.deferred?[route('#deferred','Can a symbol stand in for a vote?','Compare two groups of five and see why leaving out the primary matters.')]:[]),
 /*end-deferred-lab*//*refusals-lab*/ ...(data.refusals?[route('#refusals','Can another receiver still get five votes?','Change a split vote and see which objections must survive at a second receiver.')]:[]),
 /*end-refusals-lab*//*early-lab*/ ...(data.early?[route('#early','Can the leader skip one reply?','Change the packet size, count the handlers and test what a pledge can tell the leader.')]:[]),
 /*end-early-lab*/ ...(data.rows?[route('#rows','When can one row count twice?','Combine two permissions that passed separately. Test four more counterexamples.')]:[]),
@@ -1244,13 +1329,14 @@ function show() {
  const key=active(),r=index.get(key);
  browse(false);
  const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
- const article=!r ? (key==='home'?home():/*deferred-lab*/key==='deferred'&&data.deferred?deferredLab():/*end-deferred-lab*//*refusals-lab*/key==='refusals'&&data.refusals?refusalsLab():/*end-refusals-lab*//*early-lab*/key==='early'&&data.early?earlyLab():/*end-early-lab*/key==='rows'&&data.rows?rowsLab():key==='cover'&&index.has('p/refined-quorums')?coverLab():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const article=!r ? (key==='home'?home():/*tentative-lab*/key==='tentative'&&data.tentative?tentativeLab():/*end-tentative-lab*//*deferred-lab*/key==='deferred'&&data.deferred?deferredLab():/*end-deferred-lab*//*refusals-lab*/key==='refusals'&&data.refusals?refusalsLab():/*end-refusals-lab*//*early-lab*/key==='early'&&data.early?earlyLab():/*end-early-lab*/key==='rows'&&data.rows?rowsLab():key==='cover'&&index.has('p/refined-quorums')?coverLab():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
  const extra=data.rows&&['shared-row-budget','switch-ack-binding','federated-quorums','quorum-subsumption','quorum-families'].includes(r?.id)?menu([route('#rows','Test a shared row','Try two permissions together and restore four different guards.')]):index.has('p/refined-quorums')&&['refined-quorums','finwhale','quorum-intersection'].includes(r?.id)?menu([route('#cover','Explore Property 2','Try two fast sets, one recovery set and two possible fault histories.')]):data.bounds&&['binding','covering-design'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#bounds','Count the bits a short vote needs','Change the number of candidates and the length of the final code.')]):data.pairs&&(r?.id==='paired-comparison'||r?.concepts?.includes('paired-comparison'))?menu([route('#pairs','Test two designs on the same workload','Which gains survive a stricter threshold?')]):data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
- el('view').innerHTML=trail+article+extra+/*deferred-lab*/(data.deferred&&['p/threshold-decomposition','p/paxos-epr','s/505094bd','s/36d15460','rows'].includes(key)?menu([route('#deferred','Count a deferred vote','Test how omitting a faulty primary changes the overlap.')]):'')+/*end-deferred-lab*//*refusals-lab*/(data.refusals&&['uniform-adopt-commit','fast-tendermint-repairs','simple-it','signature-free-simplex','neutral-report'].includes(r?.id)?menu([route('#refusals','Compare two receivers','See whether a local split excludes five matching votes elsewhere.')]):'')+/*end-refusals-lab*//*early-lab*/(data.early&&['symbolic-vote','speculative-replies','communication-depth'].includes(r?.id)?menu([route('#early','Time six replies at the leader','Compare a smaller packet with one fewer reply.')]):'')+/*end-early-lab*/foot();
+ el('view').innerHTML=trail+article+extra+/*tentative-lab*/(data.tentative&&['p/byz-generals','p/easy-proofs','p/mergeable-executions','s/3cefc635','deferred'].includes(key)?menu([route('#tentative','Can the receiver check later?','Compare the messages at two receivers and follow an observer through three executions.')]):'')+/*end-tentative-lab*//*deferred-lab*/(data.deferred&&['p/threshold-decomposition','p/paxos-epr','s/505094bd','s/36d15460','rows'].includes(key)?menu([route('#deferred','Count a deferred vote','Test how omitting a faulty primary changes the overlap.')]):'')+/*end-deferred-lab*//*refusals-lab*/(data.refusals&&['uniform-adopt-commit','fast-tendermint-repairs','simple-it','signature-free-simplex','neutral-report'].includes(r?.id)?menu([route('#refusals','Compare two receivers','See whether a local split excludes five matching votes elsewhere.')]):'')+/*end-refusals-lab*//*early-lab*/(data.early&&['symbolic-vote','speculative-replies','communication-depth'].includes(r?.id)?menu([route('#early','Time six replies at the leader','Compare a smaller packet with one fewer reply.')]):'')+/*end-early-lab*/foot();
  if(key==='sets' && data.sets) bindSets();
  if(key==='opening' && data.opening) bindOpening();
-/*deferred-lab*/ if(key==='deferred' && data.deferred) bindDeferred();
+/*tentative-lab*/ if(key==='tentative' && data.tentative) bindTentative();
+/*end-tentative-lab*//*deferred-lab*/ if(key==='deferred' && data.deferred) bindDeferred();
 /*end-deferred-lab*//*refusals-lab*/ if(key==='refusals' && data.refusals) bindRefusals();
 /*end-refusals-lab*//*early-lab*/ if(key==='early' && data.early) bindEarly();
 /*end-early-lab*/ if(key==='rows' && data.rows) bindRows();
@@ -1262,7 +1348,7 @@ function show() {
  if(key==='waves' && data.topics.indistinguishability) bindWaves();
  if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':/*deferred-lab*/key==='deferred'?'Deferred votes · ':/*end-deferred-lab*//*refusals-lab*/key==='refusals'?'Votes at two receivers · ':/*end-refusals-lab*//*early-lab*/key==='early'?'An early pledge · ':/*end-early-lab*/key==='rows'?'Reusing a row · ':key==='cover'?'Three quorums · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':/*tentative-lab*/key==='tentative'?'Tentative acknowledgments · ':/*end-tentative-lab*//*deferred-lab*/key==='deferred'?'Deferred votes · ':/*end-deferred-lab*//*refusals-lab*/key==='refusals'?'Votes at two receivers · ':/*end-refusals-lab*//*early-lab*/key==='early'?'An early pledge · ':/*end-early-lab*/key==='rows'?'Reusing a row · ':key==='cover'?'Three quorums · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};

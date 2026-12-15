@@ -51,6 +51,20 @@ if ed>=13:
  d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
  assert all(r['id'][:8]in d['notes'] for r in studies)
  d['inventory']=members['inventory.json']
+if ed>=18:
+ assert {'byz-generals','easy-proofs','mergeable-executions'}<={p['id'] for p in research}
+ assert '3cefc635' in {s['id'][:8] for s in scores['rows']}
+ def tentativedata(asset):
+     import hashlib
+     assert hashlib.sha256(asset['source'].encode()).hexdigest()==asset['sha256']
+     out=asset['output']
+     assert (out['rowCoverage'],out['rosterSignerPairs'],out['coverageIncludingOwn'])==(29,30,30)
+     assert out['example']==dict(tentative=2,observer=6,report=dict(firstAds=[2],label='13456'),
+        middleFaults='04',xFaults='15',yFaults='23',xSupport='01234',ySupport='01456',xAcks='01245',yAcks='01234')
+     assert out['ownExample']==dict(tentative=6,observer=2,report=dict(firstAds=[],own='y'),
+        middleFaults='04',xFaults='13',yFaults='56',xSupport='01456',ySupport='01234',xAcks='01346',yAcks='01456')
+     return {k:out[k] for k in ('example','ownExample','rowCoverage','rosterSignerPairs')}
+ d['tentative']=tentativedata(get('tentative.json'))
 if ed>=17:
  assert {'threshold-decomposition','paxos-epr'}<={p['id'] for p in research}
  assert '505094bd' in {s['id'][:8] for s in scores['rows']}
@@ -154,6 +168,7 @@ assert all(x['url'].startswith('https://')for x in research)
 packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u0026').replace('<',r'\u003c').replace('>',r'\u003e')
 def reader_asset(name):
  text=(here/name).read_text()
+ if ed<18:text=re.sub(r'/[*]tentative-lab[*]/.*?/[*]end-tentative-lab[*]/','',text,flags=re.S)
  if ed<17:text=re.sub(r'/[*]deferred-lab[*]/.*?/[*]end-deferred-lab[*]/','',text,flags=re.S)
  if ed<16:text=re.sub(r'/[*]refusals-lab[*]/.*?/[*]end-refusals-lab[*]/','',text,flags=re.S)
  if ed>=15:return text

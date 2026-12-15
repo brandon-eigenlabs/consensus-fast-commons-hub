@@ -26,6 +26,8 @@ From [edition 016](https://brandon-eigenlabs.github.io/consensus-fast-commons-hu
 
 From [edition 017](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/017/#deferred), move the primary into and out of a group of five. See which positive votes must be genuine when one sender defers its value. Choose a second group to test the overlap argument separately.
 
+From [edition 018](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/018/#tentative), keep one observer’s view fixed across three executions. Change the fault pair and require all acknowledgments to use the same group. Compare the ordinary vote with the early report.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.
