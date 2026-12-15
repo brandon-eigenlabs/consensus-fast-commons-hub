@@ -4,7 +4,7 @@ title: "Evidence of origin"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["threshold-decomposition", "paxos-epr", "elastic-quorums"]
+cites: ["threshold-decomposition", "paxos-epr", "elastic-quorums", "velisarios", "fire", "asphalion"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -13,6 +13,7 @@ relations:
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: submissions/3cefc635.md }
+  - { rel: related, target: submissions/4629e43b.md }
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/row-reuse.md }
   - { rel: related, target: concepts/neutral-report.md }
@@ -21,6 +22,7 @@ relations:
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/supporting-group.md }
   - { rel: related, target: concepts/required-vote.md }
+  - { rel: related, target: concepts/receipt-evidence.md }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/three-groups.md }
   - { rel: motivates, target: leads/guarded-reuse.md }
@@ -59,13 +61,18 @@ Which authentic statement fixes the value of the third origin?
 - [b5dd9db7 · Stagger the sharing and shorten two different reports](../submissions/b5dd9db7.md) · accepted
 - [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
 - [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
+- [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
 
 ## Papers
 
 - [Verification of Threshold-Based Distributed Algorithms by Decomposition to Decidable Logics](../papers/threshold-decomposition.md) (2019)
 - [Paxos Made EPR: Decidable Reasoning about Distributed Protocols](../papers/paxos-epr.md) (2017)
 - [Fast Paxos meets Erasure-Codes and Elastic Quorums](../papers/elastic-quorums.md) (2026)
+- [Velisarios: Byzantine Fault-Tolerant Protocols Powered by Coq](../papers/velisarios.md) (2018)
+- [Fire!](../papers/fire.md) (2021)
+
+[All related entries in the concept index](../concepts.md#origin-evidence)
 
 ## Nearby concepts
 
-[External validity](../concepts/external-validity.md) · [Reusing a group report](../concepts/row-reuse.md) · [Neutral reports](../concepts/neutral-report.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Deferred votes](../concepts/deferred-vote.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Supporting group](../concepts/supporting-group.md) · [Required explicit vote](../concepts/required-vote.md)
+[External validity](../concepts/external-validity.md) · [Reusing a group report](../concepts/row-reuse.md) · [Neutral reports](../concepts/neutral-report.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Deferred votes](../concepts/deferred-vote.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Supporting group](../concepts/supporting-group.md) · [Required explicit vote](../concepts/required-vote.md) · [Evidence of receipt](../concepts/receipt-evidence.md)

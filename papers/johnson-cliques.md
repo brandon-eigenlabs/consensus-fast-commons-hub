@@ -16,6 +16,7 @@ relations:
   - { rel: motivates, target: leads/guarded-reuse.md }
   - { rel: motivates, target: leads/replacement-families.md }
   - { rel: motivates, target: leads/guard-order.md }
+  - { rel: motivates, target: leads/ordered-local-voters.md }
 ---
 
 # The Clique Structure of Johnson Graphs
@@ -47,6 +48,7 @@ This classifies the groups for one reporter. Two reporters can each pass this te
 - [Can a vote rule out a second shared report?](../leads/guarded-reuse.md)
 - [When is it worth replacing a triangle with a star?](../leads/replacement-families.md)
 - [Which missing participant gets priority?](../leads/guard-order.md)
+- [Which earlier voters must a second local voter retain?](../leads/ordered-local-voters.md)
 
 ## Concepts
 

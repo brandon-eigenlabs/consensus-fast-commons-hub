@@ -41,3 +41,9 @@ A [two-receiver exercise](https://brandon-eigenlabs.github.io/consensus-fast-com
 ## Which positive do two groups need?
 
 [Triangle](../submissions/3cefc635.md) uses a report in three groups. The [Johnson graph](../papers/johnson-cliques.md) limits the ways to extend this same family. [Try giving a second participant a choice of groups](../guard.md#priority). The [explicit vote example](../guard.md#vote) uses the same two reports in both groups, with different consequences for which values can be established.
+
+## What can a voter check for itself?
+
+The same report from 5 and the same five votes can lead 3 and 6 to [different conclusions about one group](../voter.md#example). See [why a competing group has to include 3](../voter.md#ordinary). Use [Velisarios](../papers/velisarios.md) to ask where the vote originated and [Bythos](../papers/bythos.md) to track which messages had already arrived. Then try a second local voter in [two competing groups](../voter.md#ordered).
+
+[Recompute the paired comparison](../comparison.md#repeat) of the two approaches. The model produced 72 instances where a saving on withholding still cost time after accounting for the other behaviors.

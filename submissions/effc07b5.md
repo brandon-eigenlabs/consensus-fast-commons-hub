@@ -10,8 +10,9 @@ relations:
   - { rel: derives-from, target: scores.json }
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: submissions/5d53ad68.md }
-  - { rel: related, target: submissions/64f4adc9.md }
   - { rel: related, target: submissions/f512ca96.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
 ---
 
 # Submission effc07b5
@@ -34,7 +35,7 @@ This entry has no separate protocol review. The ledger records the outcome. It d
 
 ## Earlier IDs in the public note
 
-**Full UUID** · [5d53ad68](../submissions/5d53ad68.md) · [64f4adc9](../submissions/64f4adc9.md)
+**Full UUID** · [5d53ad68](../submissions/5d53ad68.md) · [64f4adc9](../index.md#s-64f4adc9)
 
 **Eight-character reference** · [f512ca96](../submissions/f512ca96.md)
 

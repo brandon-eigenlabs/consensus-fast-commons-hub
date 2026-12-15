@@ -1630,6 +1630,7 @@
       "small-bqs"
     ],
     "subs": [
+      "4629e43b-63c0-4669-bf3b-9926b899825b",
       "3cefc635-3d84-4bc0-a678-08a70e1a6983",
       "36d15460-c822-41a4-a07a-3b23262b03d1",
       "0b3c1c09-8e67-481f-8ffd-5c1a0893492a"
@@ -1709,6 +1710,7 @@
       "quoracle"
     ],
     "subs": [
+      "4629e43b-63c0-4669-bf3b-9926b899825b",
       "3cefc635-3d84-4bc0-a678-08a70e1a6983",
       "36d15460-c822-41a4-a07a-3b23262b03d1",
       "e585fa7a-c934-4065-ae1f-75e85d64a493"
@@ -1717,22 +1719,27 @@
       "priority-order",
       "required-vote",
       "supporting-group",
-      "neutral-report"
+      "neutral-report",
+      "designated-voter"
     ]
   },
   {
     "id": "local-signer",
-    "title": "Can the signer’s own vote replace one required remote vote?",
-    "state": "Proof obligation",
+    "title": "Which participant can rely on its own vote?",
+    "state": "Tested in a submission",
     "why": "A genuine signer knows its own vote and cannot also send a neutral report. Another observer cannot assume that a signer who forwarded a statement is honest.",
-    "test": "Choose one signer common to the original and alternate groups for a label. Require that the signer itself supplied a direct vote. Track which facts survive when a different node sees an acknowledgment and starts recovery.",
+    "test": "Compare receivers 3 and 6 using the report by 5 naming 23456. Try group 02456. Give both receivers the votes of 02346. Next remove the vote of 3. Only 3 with its own matching vote can use this report in that group.",
     "obligation": "Derive the identity and honesty of the local signer from the reachable state. Check both uses of an immutable report. A relayed assertion about another sender’s local state cannot discharge the same obligation.",
-    "stop": "the local voter can be outside a competing group, or the proof silently relies on honesty of an arbitrary remote signer.",
+    "stop": "an ordinary competing use of the same honest report can omit the designated voter, or the proof silently assumes honesty of a remote sender.",
     "papers": [
       "cheap-paxos",
-      "small-bqs"
+      "small-bqs",
+      "velisarios",
+      "fire",
+      "asphalion"
     ],
     "subs": [
+      "4629e43b-63c0-4669-bf3b-9926b899825b",
       "3cefc635-3d84-4bc0-a678-08a70e1a6983",
       "36d15460-c822-41a4-a07a-3b23262b03d1"
     ],
@@ -1740,7 +1747,62 @@
       "required-vote",
       "local-knowledge",
       "retained-evidence",
-      "ack-binding"
+      "ack-binding",
+      "designated-voter",
+      "receipt-evidence"
+    ]
+  },
+  {
+    "id": "ordered-local-voters",
+    "title": "Which earlier voters must a second local voter retain?",
+    "state": "Proof obligation",
+    "why": "One designated voter fixes the actor for both local uses of an honest report. A list introduces a new case in which two honest local actors rely on different votes.",
+    "test": "Assign voters 3 then 4 to an eligible report by 5 naming 23456. Require every ordinary use to retain both. Require a local use by 4 to retain 3. Remove only that last check and search for two conflicting supports, including supports that use different receiving groups.",
+    "obligation": "Fix the ordered list from the original label and reporter alone. Prove that the later local actor’s group conflicts with the earlier actor’s opposite vote. Cover equal actors, ordinary uses on either side, faulty reporters, switches and recovery separately.",
+    "stop": "two recipients can derive different orders from the same honest report, or the later voter can omit the earlier honest voter without an independent reason to reject its opposite vote.",
+    "papers": [
+      "velisarios",
+      "asphalion",
+      "johnson-cliques"
+    ],
+    "subs": [
+      "4629e43b-63c0-4669-bf3b-9926b899825b",
+      "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+      "36d15460-c822-41a4-a07a-3b23262b03d1"
+    ],
+    "concepts": [
+      "designated-voter",
+      "required-vote",
+      "row-reuse",
+      "priority-order",
+      "non-equivocation"
+    ]
+  },
+  {
+    "id": "vote-before-receipt",
+    "title": "Which packet arrived before the acknowledgment?",
+    "state": "Proof obligation",
+    "why": "An acknowledgment may concern a group whose first report came from a sender that later equivocates. A receiver collecting the acknowledgment and a matching vote can see both facts after the acknowledgment was produced.",
+    "test": "Hold the final messages visible to 6 fixed. At 3 vary the order of the report from 5, the explicit vote by 3 and the acknowledgment. When 5 is faulty, let it name different groups to the two recipients. Record what 3 had actually checked when it acknowledged.",
+    "obligation": "For each branch in which 6 relies on that earlier check, derive the required ordering and value from an honest transition and the evidence available at 6. If the acknowledgment can travel earlier, identify the additional evidence needed before a return.",
+    "stop": "the proof assumes a particular message was received solely from its having been sent, or uses a vote that was unavailable at the action it purports to justify.",
+    "papers": [
+      "bythos",
+      "fire",
+      "frugal"
+    ],
+    "subs": [
+      "4629e43b-63c0-4669-bf3b-9926b899825b",
+      "505094bd-b3fb-4253-8398-f8b06f015c7c",
+      "36d15460-c822-41a4-a07a-3b23262b03d1",
+      "3cefc635-3d84-4bc0-a678-08a70e1a6983"
+    ],
+    "concepts": [
+      "receipt-evidence",
+      "designated-voter",
+      "ack-binding",
+      "event-order",
+      "recovery-evidence"
     ]
   }
 ]

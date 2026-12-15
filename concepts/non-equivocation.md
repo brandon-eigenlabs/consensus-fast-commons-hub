@@ -4,7 +4,7 @@ title: "Non-equivocation"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["weak-strong", "compile-neq", "finwhale"]
+cites: ["weak-strong", "compile-neq", "finwhale", "asphalion"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -19,7 +19,10 @@ relations:
   - { rel: related, target: concepts/equivocation.md }
   - { rel: related, target: concepts/nullification.md }
   - { rel: related, target: concepts/excluded-fault.md }
+  - { rel: related, target: concepts/designated-voter.md }
   - { rel: motivates, target: leads/switch-witness.md }
+  - { rel: motivates, target: leads/ordered-local-voters.md }
+  - { rel: related, target: negatives/independent-voters.md }
   - { rel: related, target: negatives/switches.md }
 ---
 
@@ -38,9 +41,11 @@ Does the receiver have evidence of a unique proposal, or just the name of the se
 ## Questions to investigate
 
 - [When can a backup voter acknowledge a different proposal?](../leads/switch-witness.md)
+- [Which earlier voters must a second local voter retain?](../leads/ordered-local-voters.md)
 
 ## Counterexamples and limits
 
+- [Two local voters cannot act independently](../negatives/independent-voters.md)
 - [Two unrestricted switches admit conflicting supports](../negatives/switches.md)
 
 ## Submission studies
@@ -53,7 +58,8 @@ Does the receiver have evidence of a unique proposal, or just the name of the se
 - [On the Subject of Non-Equivocation: Defining Non-Equivocation in Synchronous Agreement Systems](../papers/weak-strong.md) (2020)
 - [Revisiting the Power of Non-Equivocation in Distributed Protocols](../papers/compile-neq.md) (2022)
 - [FinWhale: An Optimally Resilient 2 Rounds Terminating DAG Protocol](../papers/finwhale.md) (2026)
+- [Asphalion: Trustworthy Shielding against Byzantine Faults](../papers/asphalion.md) (2019)
 
 ## Nearby concepts
 
-[Split-brain behavior](../concepts/split-brain.md) · [Network assumptions](../concepts/network-assumptions.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Binding a vote](../concepts/binding.md) · [Equivocation](../concepts/equivocation.md) · [Nullification](../concepts/nullification.md) · [Excluding a known fault](../concepts/excluded-fault.md)
+[Split-brain behavior](../concepts/split-brain.md) · [Network assumptions](../concepts/network-assumptions.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Binding a vote](../concepts/binding.md) · [Equivocation](../concepts/equivocation.md) · [Nullification](../concepts/nullification.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Designated local voter](../concepts/designated-voter.md)

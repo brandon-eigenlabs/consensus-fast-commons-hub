@@ -60,10 +60,11 @@
         "urn:rc:yukon:consensus-fast:concept:backup-switch",
         "urn:rc:yukon:consensus-fast:concept:retained-evidence",
         "urn:rc:yukon:consensus-fast:concept:tentative-ack",
-        "urn:rc:yukon:consensus-fast:concept:supporting-group"
+        "urn:rc:yukon:consensus-fast:concept:supporting-group",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:95cf9657a78203f2356368da93fb70864cf3fc532dd561290a98eb2f04c560f1"
+        "@id": "urn:rc:sha256:be4977b34f03fcc43f9a6ca489f0bc4109ff6b08c51eb2d2fec585d25ce91e19"
       }
     },
     {
@@ -137,10 +138,11 @@
         "urn:rc:yukon:consensus-fast:concept:timing-margin",
         "urn:rc:yukon:consensus-fast:concept:silence",
         "urn:rc:yukon:consensus-fast:concept:relay-threshold",
-        "urn:rc:yukon:consensus-fast:concept:execution-merging"
+        "urn:rc:yukon:consensus-fast:concept:execution-merging",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:8bdd82446337797b4c542d88f23d0f31fe4c54e60cfbeb39a038ab2e80e680b0"
+        "@id": "urn:rc:sha256:d2035e62ba36e0bb51111d4600f52c9be05c29ef8dd3ade8a825b55b7c646c9a"
       }
     },
     {
@@ -241,7 +243,7 @@
         "urn:rc:yukon:consensus-fast:concept:priority-order"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:6e1c75c115b6ece30629198556d1b6f66107e6f2e6cdf2cff5bc5735f7a00450"
+        "@id": "urn:rc:sha256:a35447c9fcfd303d9459cd836daf3ec5fce9860584aed3f00574feb12812b022"
       }
     },
     {
@@ -261,7 +263,7 @@
         "urn:rc:yukon:consensus-fast:concept:tentative-ack"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:496f88046aaaddc7df0cefa998057e68fae0bfc78ac1d60e5093b3b0ec04aec6"
+        "@id": "urn:rc:sha256:04d66307b044599b13df60c4390855143fed8d936f80d481b3e712f73edd20c5"
       }
     },
     {
@@ -277,6 +279,22 @@
       ],
       "dcterms:isVersionOf": {
         "@id": "urn:rc:sha256:36ece40d9e64be66685ca50c085565d9bec235ce5887c91d039b22c173109716"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:concept:designated-voter",
+      "@type": "skos:Concept",
+      "label": "Designated local voter",
+      "text": "An eligible report and its original sender determine one voter before any receiver chooses a group. Only that voter can use the report locally on the strength of its own explicit vote. Every ordinary interpretation must retain the voter in the group. A local interpretation may leave it outside.",
+      "related": [
+        "urn:rc:yukon:consensus-fast:concept:required-vote",
+        "urn:rc:yukon:consensus-fast:concept:row-reuse",
+        "urn:rc:yukon:consensus-fast:concept:local-knowledge",
+        "urn:rc:yukon:consensus-fast:concept:supporting-group",
+        "urn:rc:yukon:consensus-fast:concept:non-equivocation"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:18c567cc37908f39cee9b0a63206ac504b6a0bc9719e4efc8e482e8a110a4ae8"
       }
     },
     {
@@ -376,10 +394,11 @@
         "urn:rc:yukon:consensus-fast:concept:causal-paths",
         "urn:rc:yukon:consensus-fast:concept:protocol-refinement",
         "urn:rc:yukon:consensus-fast:concept:execution-merging",
-        "urn:rc:yukon:consensus-fast:concept:delayed-correction"
+        "urn:rc:yukon:consensus-fast:concept:delayed-correction",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:cc7c96de5cdb96b6d65130a814852090788fb21d93eb43a8c687d8a9e14cfa88"
+        "@id": "urn:rc:sha256:03c27457fb559cf43a776e131d06a1e898e79be4ab2a6e83dfbda7dcba36dcf1"
       }
     },
     {
@@ -465,7 +484,7 @@
         "urn:rc:yukon:consensus-fast:concept:nullification"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:713e38adcdd1ad0a3e2c30dede0cdd005886af0c8273055646a86ba093080c8a"
+        "@id": "urn:rc:sha256:bd284e68fe35ee0bfc47e56ed146578f36ce4d06c5225704218127948f21924f"
       }
     },
     {
@@ -619,10 +638,11 @@
         "urn:rc:yukon:consensus-fast:concept:causal-paths",
         "urn:rc:yukon:consensus-fast:concept:refusals",
         "urn:rc:yukon:consensus-fast:concept:deferred-vote",
-        "urn:rc:yukon:consensus-fast:concept:excluded-fault"
+        "urn:rc:yukon:consensus-fast:concept:excluded-fault",
+        "urn:rc:yukon:consensus-fast:concept:designated-voter"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:a11d2332555c4f96a7918ad46353c0f9cb1a78f77cc05de46a20630dccabe9c9"
+        "@id": "urn:rc:sha256:45e10830938a69fa401cfcf98d1c1fd561e7bb07e36f11cb80f84625dd81f08a"
       }
     },
     {
@@ -714,10 +734,11 @@
         "urn:rc:yukon:consensus-fast:concept:binding",
         "urn:rc:yukon:consensus-fast:concept:equivocation",
         "urn:rc:yukon:consensus-fast:concept:nullification",
-        "urn:rc:yukon:consensus-fast:concept:excluded-fault"
+        "urn:rc:yukon:consensus-fast:concept:excluded-fault",
+        "urn:rc:yukon:consensus-fast:concept:designated-voter"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:0b074af244cc9e7bc331deed192a3edce7d9fc5e78e4ebdc00dab1eeff61568c"
+        "@id": "urn:rc:sha256:73010da9aa51e5764ba9c3a9e371857a53fa00489676605bca2bd30db83b80d0"
       }
     },
     {
@@ -750,10 +771,11 @@
         "urn:rc:yukon:consensus-fast:concept:deferred-vote",
         "urn:rc:yukon:consensus-fast:concept:recovery-evidence",
         "urn:rc:yukon:consensus-fast:concept:supporting-group",
-        "urn:rc:yukon:consensus-fast:concept:required-vote"
+        "urn:rc:yukon:consensus-fast:concept:required-vote",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:4aee99d1117ecd6156f418c7a0d543676bb306a90bd65bbec13caff40baaa1f9"
+        "@id": "urn:rc:sha256:7021677374e756ea26ea24b831fc050226d55cb41553251f3b4026e96d3be3f8"
       }
     },
     {
@@ -782,7 +804,7 @@
         "urn:rc:yukon:consensus-fast:concept:supporting-group"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:54fa9d1374e1114f569ee828fb13f9626bf2898f9e8f214db0758f09b0864695"
+        "@id": "urn:rc:sha256:5610d7b1664e6fbdbedbca491fa7e7282dabe8ed411d7fdb5858bee9d92d5232"
       }
     },
     {
@@ -833,7 +855,7 @@
         "urn:rc:yukon:consensus-fast:concept:decision-conditions"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5afbe93f03554a0b01554801dac14e918023583ce01a85ee0f530873fe5eb12b"
+        "@id": "urn:rc:sha256:95fd4990ec7a169b1fb53c64dc84a5fe85190da16d97672db56b2e36112ff6fd"
       }
     },
     {
@@ -850,7 +872,7 @@
         "urn:rc:yukon:consensus-fast:concept:row-reuse"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:ee45962e402b31b49d0cc28e5dfbb716913e10b148606b156af2cabee58c1c21"
+        "@id": "urn:rc:sha256:5a286a64d747f0c582d80f747902c22a9104fb8e9e36f12f2082195d3c073d82"
       }
     },
     {
@@ -894,7 +916,7 @@
         "urn:rc:yukon:consensus-fast:concept:required-vote"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:e588b6366776e23f0d3804faaae8fc563d03c0c49684b782f6a785812e7c745c"
+        "@id": "urn:rc:sha256:a616a9270d5a59edb917c151e7d13255e955c60b7e5f4b97cc2ba00f0b5471d6"
       }
     },
     {
@@ -927,6 +949,22 @@
       }
     },
     {
+      "@id": "urn:rc:yukon:consensus-fast:concept:receipt-evidence",
+      "@type": "skos:Concept",
+      "label": "Evidence of receipt",
+      "text": "A fact about which message an honest participant processed before a particular action. A send establishes that a packet existed. A later response may establish receipt of some packet from that sender. If the sender could equivocate, the proof must link the response to the particular value or label it needs.",
+      "related": [
+        "urn:rc:yukon:consensus-fast:concept:event-order",
+        "urn:rc:yukon:consensus-fast:concept:causal-paths",
+        "urn:rc:yukon:consensus-fast:concept:ack-binding",
+        "urn:rc:yukon:consensus-fast:concept:retained-evidence",
+        "urn:rc:yukon:consensus-fast:concept:origin-evidence"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:79426cd16b700201a3f6ed804f4ac4ea3cab6dd98b372751e3b6605cefc0194b"
+      }
+    },
+    {
       "@id": "urn:rc:yukon:consensus-fast:concept:recovery-evidence",
       "@type": "skos:Concept",
       "label": "Evidence carried into recovery",
@@ -955,7 +993,7 @@
         "urn:rc:yukon:consensus-fast:concept:tentative-ack"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:8204c33c52e8c6956e20c50f21cff3f22270540102c0f8a0738a7c41d82303e3"
+        "@id": "urn:rc:sha256:c035fd219ca40423c34e9946cebb30f3abb828c3172d637d0afc00d5a61e418b"
       }
     },
     {
@@ -1006,7 +1044,7 @@
         "urn:rc:yukon:consensus-fast:concept:relay-threshold"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:735b4d554c3f1e40ecc1efceaaf085a09d5f541c561612d9e9fdcfea74204981"
+        "@id": "urn:rc:sha256:44cd1a95a29a530c505b30d2fd2089b6bcc5899d3c8f9c978204c0129e74411d"
       }
     },
     {
@@ -1019,10 +1057,11 @@
         "urn:rc:yukon:consensus-fast:concept:origin-evidence",
         "urn:rc:yukon:consensus-fast:concept:row-reuse",
         "urn:rc:yukon:consensus-fast:concept:quorum-intersection",
-        "urn:rc:yukon:consensus-fast:concept:priority-order"
+        "urn:rc:yukon:consensus-fast:concept:priority-order",
+        "urn:rc:yukon:consensus-fast:concept:designated-voter"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:8cf4f15d0ef7fb8d4cc8eec6dccd06e31bfaeda365d9b05b260789896713ef09"
+        "@id": "urn:rc:sha256:d009c78e99fe013f8681956e62bb3ac7a2daa4238c4300fef4e053dd96be2c46"
       }
     },
     {
@@ -1037,10 +1076,11 @@
         "urn:rc:yukon:consensus-fast:concept:binding",
         "urn:rc:yukon:consensus-fast:concept:ack-binding",
         "urn:rc:yukon:consensus-fast:concept:protocol-refinement",
-        "urn:rc:yukon:consensus-fast:concept:delayed-correction"
+        "urn:rc:yukon:consensus-fast:concept:delayed-correction",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:117c0cef04cec835570129ba996779613491b02037632fd754773d2e23cf3b2f"
+        "@id": "urn:rc:sha256:90a5e5c90e896a0c64ff0a3a0ec4349a4e365f9a558b395abbc031f03883c58f"
       }
     },
     {
@@ -1057,10 +1097,11 @@
         "urn:rc:yukon:consensus-fast:concept:origin-evidence",
         "urn:rc:yukon:consensus-fast:concept:supporting-group",
         "urn:rc:yukon:consensus-fast:concept:johnson-graph",
-        "urn:rc:yukon:consensus-fast:concept:required-vote"
+        "urn:rc:yukon:consensus-fast:concept:required-vote",
+        "urn:rc:yukon:consensus-fast:concept:designated-voter"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:084aa00b7df188ee9746127d938c9ecc6d2c4b34136f3f13e81af814433ad18e"
+        "@id": "urn:rc:sha256:01d541b17b08919d8254c6c5b9115c114ea05f5007457081f29cead1b8392189"
       }
     },
     {
@@ -1172,10 +1213,11 @@
         "urn:rc:yukon:consensus-fast:concept:row-reuse",
         "urn:rc:yukon:consensus-fast:concept:tentative-ack",
         "urn:rc:yukon:consensus-fast:concept:johnson-graph",
-        "urn:rc:yukon:consensus-fast:concept:priority-order"
+        "urn:rc:yukon:consensus-fast:concept:priority-order",
+        "urn:rc:yukon:consensus-fast:concept:designated-voter"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:3cf877abb3e09a84821d3ed81c2e2ce674f6ea1963373ea5e5f062e7bc3b55e9"
+        "@id": "urn:rc:sha256:891492cee0be4f65b0fc601cbc23ab0d0b3b39d66ec21beb900b0915e7556fc1"
       }
     },
     {
@@ -1241,7 +1283,7 @@
         "urn:rc:yukon:consensus-fast:concept:protocol-refinement"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:4d2e4af28e9bda25bb39e1b65dc90f4b7a1ff142971a32c898d0f7ace5761014"
+        "@id": "urn:rc:sha256:d9d448fb7d1dfb9a8cb505c63b67686853fdb29c902358ce15d7c2d86a0f0719"
       }
     },
     {
@@ -3813,7 +3855,7 @@
         "urn:rc:yukon:consensus-fast:concept:johnson-graph"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:0d7568950553577b59302e79252f6a53eaef889c2b727007cebaa5c61ff24c0b"
+        "@id": "urn:rc:sha256:6edba6a2493fe35d48ccf48f7103deb475ea6e600f64d193bb1d7f95a6a87159"
       }
     },
     {
@@ -3853,7 +3895,7 @@
         "urn:rc:yukon:consensus-fast:concept:required-vote"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:dedc78e699a91e511aa1d8d47b9da277a7b91a9ed56fe21f50913c2d66f1be6c"
+        "@id": "urn:rc:sha256:bdcc7cba0ccbc0db3d07177cb22c7a56061d8ab363cddd9eb1b7f7a09f665a7c"
       }
     },
     {
@@ -3870,10 +3912,111 @@
         "urn:rc:yukon:consensus-fast:concept:ack-binding",
         "urn:rc:yukon:consensus-fast:concept:recovery-evidence",
         "urn:rc:yukon:consensus-fast:concept:causal-paths",
-        "urn:rc:yukon:consensus-fast:concept:required-vote"
+        "urn:rc:yukon:consensus-fast:concept:required-vote",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:3ec99174304237f54b0f146b1ddbd0133a83106c335786e63aa24b219da076e9"
+        "@id": "urn:rc:sha256:765d7aa9dc00c19f48fe617cd6ebcc6c4dfdc915278b8835da253edad64b3b3b"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:paper:velisarios",
+      "@type": "schema:ScholarlyArticle",
+      "label": "Velisarios: Byzantine Fault-Tolerant Protocols Powered by Coq",
+      "source": [
+        "https://pure-oai.bham.ac.uk/ws/files/71149303/Pages_from_2018_Book_ProgrammingLanguagesAndSystems_Chapter.pdf#page=21",
+        "https://doi.org/10.1007/978-3-319-89884-1_22"
+      ],
+      "about": [
+        "urn:rc:yukon:consensus-fast:concept:verification",
+        "urn:rc:yukon:consensus-fast:concept:local-knowledge",
+        "urn:rc:yukon:consensus-fast:concept:origin-evidence",
+        "urn:rc:yukon:consensus-fast:concept:quorum-certificates",
+        "urn:rc:yukon:consensus-fast:concept:protocol-refinement",
+        "urn:rc:yukon:consensus-fast:concept:designated-voter"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:58d28b8555e509f2a3a622191c0c8839210afe5912e8be6f2c96fb76aa462a53"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:paper:fire",
+      "@type": "schema:ScholarlyArticle",
+      "label": "Fire!",
+      "source": [
+        "https://arxiv.org/pdf/2106.11499v1#page=7",
+        "https://doi.org/10.4204/EPTCS.335.13"
+      ],
+      "about": [
+        "urn:rc:yukon:consensus-fast:concept:local-knowledge",
+        "urn:rc:yukon:consensus-fast:concept:decision-conditions",
+        "urn:rc:yukon:consensus-fast:concept:causal-paths",
+        "urn:rc:yukon:consensus-fast:concept:origin-evidence",
+        "urn:rc:yukon:consensus-fast:concept:designated-voter",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:3f9f64d330341d7bb53624438d4b8cc7e807699c66096127f335b2fdebaae53c"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:paper:bythos",
+      "@type": "schema:ScholarlyArticle",
+      "label": "Compositional Verification of Composite Byzantine Protocols",
+      "source": [
+        "https://pirlea.net/papers/bythos-ccs24.pdf#page=5",
+        "https://doi.org/10.1145/3658644.3690355"
+      ],
+      "about": [
+        "urn:rc:yukon:consensus-fast:concept:verification",
+        "urn:rc:yukon:consensus-fast:concept:causal-paths",
+        "urn:rc:yukon:consensus-fast:concept:local-knowledge",
+        "urn:rc:yukon:consensus-fast:concept:event-order",
+        "urn:rc:yukon:consensus-fast:concept:protocol-refinement",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:a401acff595912e0d74df25575b5ac0ef34a88eb52b39537e1ed5a12879e865f"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:paper:frugal",
+      "@type": "schema:ScholarlyArticle",
+      "label": "Frugal Byzantine Computing",
+      "source": [
+        "https://drops.dagstuhl.de/storage/00lipics/lipics-vol209-disc2021/LIPIcs.DISC.2021.3/LIPIcs.DISC.2021.3.pdf#page=11",
+        "https://doi.org/10.4230/LIPIcs.DISC.2021.3"
+      ],
+      "about": [
+        "urn:rc:yukon:consensus-fast:concept:fast-path",
+        "urn:rc:yukon:consensus-fast:concept:reliable-broadcast",
+        "urn:rc:yukon:consensus-fast:concept:quorum-intersection",
+        "urn:rc:yukon:consensus-fast:concept:event-order",
+        "urn:rc:yukon:consensus-fast:concept:local-knowledge",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:c441e4b0e3b23204cab7f4a584d8b6644ae6f12c70b4825cfbfc9b084a514b4e"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:paper:asphalion",
+      "@type": "schema:ScholarlyArticle",
+      "label": "Asphalion: Trustworthy Shielding against Byzantine Faults",
+      "source": [
+        "https://ilyasergey.net/CS6213/_static/papers/asphalion.pdf#page=21",
+        "https://doi.org/10.1145/3360564"
+      ],
+      "about": [
+        "urn:rc:yukon:consensus-fast:concept:verification",
+        "urn:rc:yukon:consensus-fast:concept:non-equivocation",
+        "urn:rc:yukon:consensus-fast:concept:origin-evidence",
+        "urn:rc:yukon:consensus-fast:concept:ack-binding",
+        "urn:rc:yukon:consensus-fast:concept:local-knowledge",
+        "urn:rc:yukon:consensus-fast:concept:designated-voter"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:8d34d15e529c055e974c3bfb39a9b5e2cf98443915710e698f953fe3fbaeb6f2"
       }
     },
     {
@@ -3923,7 +4066,7 @@
       "outcome": "failed",
       "day": "2026-12-08",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:3b2d070ad730fc20c18c28da21683897c44473778dbbfc35f9ceaa4e1951b94c"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -3974,7 +4117,7 @@
       "outcome": "cancelled",
       "day": "2026-12-08",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4050,7 +4193,7 @@
       "day": "2026-12-08",
       "officialNs": 226517600,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4153,7 +4296,7 @@
       "day": "2026-12-08",
       "officialNs": 184952720,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4210,7 +4353,7 @@
       "day": "2026-12-08",
       "officialNs": 153394816,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:870a67ec377b9fdbb2f65f152021b742c141fba43ffffc97622cea19b4641520"
+        "@id": "urn:rc:sha256:b98cd9737ac4e3d71621b683e6e42595ff149b287f83955b4ada4e25868868f5"
       }
     },
     {
@@ -4229,7 +4372,7 @@
       "day": "2026-12-08",
       "officialNs": 156416528,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4300,7 +4443,7 @@
       "day": "2026-12-08",
       "officialNs": 153369008,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4404,7 +4547,7 @@
       "outcome": "cancelled",
       "day": "2026-12-08",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:0a3a0df460df8779382741dfab5e00a8660ea521cfc4582f362f88764a6503e4"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4434,7 +4577,7 @@
       "day": "2026-12-08",
       "officialNs": 142181360,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:9eda73942112ef55f70db5be493e67d7a88a65cc8c40dbd97b158f2b65dca932"
+        "@id": "urn:rc:sha256:755e1b66903ea308a78f94defb97e88875af1d045b64efae0a7fa5536a3f8c1c"
       }
     },
     {
@@ -4539,7 +4682,7 @@
       "day": "2026-12-08",
       "officialNs": 831809980,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4554,7 +4697,7 @@
       "day": "2026-12-08",
       "officialNs": 142188496,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4615,7 +4758,7 @@
       "day": "2026-12-08",
       "officialNs": 141996400,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4671,7 +4814,7 @@
       "day": "2026-12-08",
       "officialNs": 141926576,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4731,7 +4874,7 @@
       "day": "2026-12-08",
       "officialNs": 141851120,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4747,7 +4890,7 @@
       "day": "2026-12-08",
       "officialNs": 141880064,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4762,7 +4905,7 @@
       "day": "2026-12-08",
       "officialNs": 141828208,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:f5a0f632a954c348bbeaf12170bb748e501cc33787b1ee7328d054092146c7c6"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4775,7 +4918,7 @@
       "day": "2026-12-08",
       "officialNs": 151890560,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4842,7 +4985,7 @@
       "day": "2026-12-08",
       "officialNs": 141816624,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4855,7 +4998,7 @@
       "day": "2026-12-08",
       "officialNs": 141808320,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4893,7 +5036,7 @@
       "day": "2026-12-08",
       "officialNs": 141791376,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4931,7 +5074,7 @@
       "day": "2026-12-08",
       "officialNs": 141785072,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4944,7 +5087,7 @@
       "day": "2026-12-08",
       "officialNs": 141785072,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4957,7 +5100,7 @@
       "day": "2026-12-08",
       "officialNs": 141785072,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -4970,7 +5113,7 @@
       "day": "2026-12-08",
       "officialNs": 141785072,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5018,7 +5161,7 @@
       "day": "2026-12-08",
       "officialNs": 226494400,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5082,7 +5225,7 @@
       "day": "2026-12-09",
       "officialNs": 141777392,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5095,7 +5238,7 @@
       "day": "2026-12-09",
       "officialNs": 742515312,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5157,7 +5300,7 @@
       "day": "2026-12-09",
       "officialNs": 132330688,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5170,7 +5313,7 @@
       "day": "2026-12-09",
       "officialNs": 132173712,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5202,7 +5345,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:54328654a2962dfec5d8588ee0e1f0285adafee0aa77b584f925e922b0934815"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5217,7 +5360,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:ba2219bee89810f1896fb2d31b295d6f38d34e551f454406a4058cce028f3f29"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5246,7 +5389,7 @@
         "urn:rc:yukon:consensus-fast:submission:08c24da9-e1d1-40f9-8294-89012368310d"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:e6d5c2844fce4b178be9c546836e70ad70e8cbab2336560e389210764340fc79"
+        "@id": "urn:rc:sha256:efa2398b3b1fa192848b590ded51db6f08abcf80f15716791ce76acb39c6dbb4"
       }
     },
     {
@@ -5263,7 +5406,7 @@
       "outcome": "cancelled",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5277,7 +5420,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5291,7 +5434,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5305,7 +5448,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5319,7 +5462,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5333,7 +5476,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5347,7 +5490,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5361,7 +5504,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5375,7 +5518,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5389,7 +5532,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5430,7 +5573,7 @@
       "day": "2026-12-09",
       "officialNs": 132045760,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5444,7 +5587,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5458,7 +5601,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5494,7 +5637,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5508,7 +5651,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5555,7 +5698,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5569,7 +5712,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5584,7 +5727,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5599,7 +5742,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5613,7 +5756,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5650,7 +5793,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5664,7 +5807,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5679,7 +5822,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5693,7 +5836,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5707,7 +5850,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5721,7 +5864,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5736,7 +5879,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5756,7 +5899,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5770,7 +5913,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5784,7 +5927,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5796,7 +5939,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5810,7 +5953,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5824,7 +5967,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5838,7 +5981,7 @@
       "outcome": "failed",
       "day": "2026-12-09",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5903,7 +6046,7 @@
       "day": "2026-12-09",
       "officialNs": 122025456,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5937,7 +6080,7 @@
       "day": "2026-12-09",
       "officialNs": 132045760,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -5984,7 +6127,7 @@
       "day": "2026-12-09",
       "officialNs": 121850992,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6069,7 +6212,7 @@
       "day": "2026-12-09",
       "officialNs": 121824912,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6173,7 +6316,7 @@
       "day": "2026-12-09",
       "officialNs": 121824912,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6189,7 +6332,7 @@
       "day": "2026-12-09",
       "officialNs": 121799952,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6204,7 +6347,7 @@
       "day": "2026-12-09",
       "officialNs": 121799952,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6235,7 +6378,7 @@
       "day": "2026-12-09",
       "officialNs": 121824912,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6250,7 +6393,7 @@
       "day": "2026-12-09",
       "officialNs": 121811568,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6269,7 +6412,7 @@
       "day": "2026-12-09",
       "officialNs": 121801136,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6286,7 +6429,7 @@
       "day": "2026-12-09",
       "officialNs": 132045760,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6301,7 +6444,7 @@
       "day": "2026-12-09",
       "officialNs": 121799824,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:39098883a880aa5501821a39d7874a928930a3172b090ac4b5050cc71c2b14ac"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6314,7 +6457,7 @@
       "day": "2026-12-09",
       "officialNs": 121798352,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6334,7 +6477,7 @@
       "day": "2026-12-09",
       "officialNs": 121792992,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:33bb114025d2213ab325484b7979f8df884610b2cc570047fefa8df978533244"
+        "@id": "urn:rc:sha256:e12fe9c9d225878a613ebd3c2511c4027096444eb3deedae0fd3a36bd74808ac"
       }
     },
     {
@@ -6349,7 +6492,7 @@
       "day": "2026-12-09",
       "officialNs": 121794064,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:edc139b79ded220f02d5faefca2d3ee15c971958c3a4b1e23db2fdb3a8d6ec5f"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6364,7 +6507,7 @@
       "day": "2026-12-09",
       "officialNs": 121808096,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6379,7 +6522,7 @@
       "day": "2026-12-09",
       "officialNs": 121796400,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:a81425d0ba38d7d7c8dd6a86ab8403ab282d9a32d4775f6d7f6e1fcdf1c1390b"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6399,7 +6542,7 @@
       "day": "2026-12-10",
       "officialNs": 121791872,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:b0d234a92f6820a337e9c649d8e49bcfd509678a6845a2dc9988bae6cbbe30b1"
+        "@id": "urn:rc:sha256:fdd51f27c492c0705933eefd767501f7c610b6e44f81db2b49042c10288696a7"
       }
     },
     {
@@ -6414,7 +6557,7 @@
       "day": "2026-12-10",
       "officialNs": 549545536,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6427,7 +6570,7 @@
       "day": "2026-12-10",
       "officialNs": 121791872,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6442,7 +6585,7 @@
       "day": "2026-12-10",
       "officialNs": 121795200,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:9f90003f053310fce21e1cd410c72fed57b754747644985e73cb795e7e96f6a0"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6458,7 +6601,7 @@
       "day": "2026-12-10",
       "officialNs": 121791872,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:ba71b19f591a98212211355df52d7757db09004e94ed7baa17e6cd71a80ac76a"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6477,7 +6620,7 @@
       "day": "2026-12-10",
       "officialNs": 121791808,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:4ff053f8d5cb35dfab35d91abdc538901d6b857197930ceedb43096fcab1c7f4"
+        "@id": "urn:rc:sha256:8b350363a0f512141014cad356fd6fce366fa3ff1c82f44c3e138cc859ead547"
       }
     },
     {
@@ -6493,7 +6636,7 @@
       "day": "2026-12-10",
       "officialNs": 121791808,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:d84e7e115431d9ceb2b122ac2fb8c538e117833aec47b8cf278448999d7c5916"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6509,7 +6652,7 @@
       "day": "2026-12-10",
       "officialNs": 121791808,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:0566d5a9940ff252f1ec6c13eef12d0c9f47e1731aa30b833ab6d3595e7e4e87"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6526,7 +6669,7 @@
       "day": "2026-12-10",
       "officialNs": 121791808,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:aadcca69da570df97709fb78689fb8a09c2061bf5ea55884e9aaf7c92159d97b"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6541,7 +6684,7 @@
       "day": "2026-12-10",
       "officialNs": 121793488,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6558,7 +6701,7 @@
       "day": "2026-12-10",
       "officialNs": 121791808,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6592,7 +6735,7 @@
       "day": "2026-12-10",
       "officialNs": 121791488,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:afc4f38e1a5bde410857964b91f9f643498b8a20036d2b0abdf921137f66a080"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6612,7 +6755,7 @@
       "day": "2026-12-10",
       "officialNs": 121790688,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:a6a367abf235b5fda6636f3f1031bdeab0611b444a1316659f8aa2165a3fda92"
+        "@id": "urn:rc:sha256:0c3667049ae7244e05b15b59d78ef1086478149692986a33f03f250e523e8b89"
       }
     },
     {
@@ -6646,7 +6789,7 @@
       "day": "2026-12-10",
       "officialNs": 121790352,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6670,7 +6813,7 @@
         "urn:rc:yukon:consensus-fast:submission:f7899676-9274-48cf-a413-dd810326932f"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:0899049f296850e88985c4614817af5326f9b18a6e0833ef56822252a6d72408"
+        "@id": "urn:rc:sha256:fb9122bed8cd21c60a0b59124b1057e1e95de32e6c9b64bdd2e05bf7a865c423"
       }
     },
     {
@@ -6732,7 +6875,7 @@
       "day": "2026-12-10",
       "officialNs": 121790320,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:9c7fefff24ac777be29ffd6dd97c70b91986e797b445948b94b063f2535b616e"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6757,7 +6900,7 @@
         "urn:rc:yukon:consensus-fast:submission:f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:37bf95ce673171140b7b207a88f4b86b9f97fa7ba85f9dd67222faca99d72038"
+        "@id": "urn:rc:sha256:af380b20f9b1172df17d80281ca5519671c6e1f30f02a39fa1eb9c02becfaf99"
       }
     },
     {
@@ -6775,7 +6918,7 @@
       "day": "2026-12-10",
       "officialNs": 121790320,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6814,7 +6957,7 @@
       "day": "2026-12-10",
       "officialNs": 121790320,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6833,7 +6976,7 @@
       "day": "2026-12-10",
       "officialNs": 121790736,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6848,7 +6991,7 @@
       "day": "2026-12-10",
       "officialNs": 121790320,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6880,7 +7023,7 @@
       "outcome": "failed",
       "day": "2026-12-10",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6896,7 +7039,7 @@
       "day": "2026-12-10",
       "officialNs": 121824912,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6911,7 +7054,7 @@
       "day": "2026-12-10",
       "officialNs": 121789264,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6928,7 +7071,7 @@
       "day": "2026-12-10",
       "officialNs": 121824912,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6945,7 +7088,7 @@
       "day": "2026-12-10",
       "officialNs": 121824912,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6961,7 +7104,7 @@
       "outcome": "failed",
       "day": "2026-12-10",
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6979,7 +7122,7 @@
       "day": "2026-12-10",
       "officialNs": 121989712,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -6995,7 +7138,7 @@
       "day": "2026-12-10",
       "officialNs": 121789264,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7013,7 +7156,7 @@
       "day": "2026-12-10",
       "officialNs": 121824912,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7030,7 +7173,7 @@
       "day": "2026-12-10",
       "officialNs": 928285340,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7047,7 +7190,7 @@
       "day": "2026-12-10",
       "officialNs": 131189184,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7085,7 +7228,7 @@
       "day": "2026-12-10",
       "officialNs": 121789232,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7100,7 +7243,7 @@
       "day": "2026-12-10",
       "officialNs": 121790352,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7115,7 +7258,7 @@
       "day": "2026-12-10",
       "officialNs": 121789232,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7130,7 +7273,7 @@
       "day": "2026-12-10",
       "officialNs": 121789232,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7163,7 +7306,7 @@
       "day": "2026-12-10",
       "officialNs": 121789120,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7196,7 +7339,7 @@
       "day": "2026-12-10",
       "officialNs": 121789264,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7212,7 +7355,7 @@
       "day": "2026-12-10",
       "officialNs": 121824912,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7228,7 +7371,7 @@
       "day": "2026-12-10",
       "officialNs": 121789120,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7244,7 +7387,7 @@
       "day": "2026-12-10",
       "officialNs": 121789120,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7261,7 +7404,7 @@
       "day": "2026-12-10",
       "officialNs": 121824912,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7276,7 +7419,7 @@
       "day": "2026-12-11",
       "officialNs": 121789120,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:4f1f370b0cc15ed61da61dbee08b5fa2d5a250134d8f4a7e9b6102c5f72460c7"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7292,7 +7435,7 @@
       "day": "2026-12-11",
       "officialNs": 121787936,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:ab76face10ad93df1c5795dfe62f38a6fce6dd7f8c50100e6b92986e8f564877"
+        "@id": "urn:rc:sha256:0f05a6c35901d3fe7a41adf5e4af9605ac411b5c24c3fac1378cdc0cf4ebd228"
       }
     },
     {
@@ -7338,7 +7481,7 @@
       "day": "2026-12-11",
       "officialNs": 121787904,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7353,7 +7496,7 @@
       "day": "2026-12-11",
       "officialNs": 121787904,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7409,7 +7552,7 @@
       "day": "2026-12-11",
       "officialNs": 121789200,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7424,7 +7567,7 @@
       "day": "2026-12-11",
       "officialNs": 121787904,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7440,7 +7583,7 @@
       "day": "2026-12-11",
       "officialNs": 121789200,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7456,7 +7599,7 @@
       "day": "2026-12-11",
       "officialNs": 121787936,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7471,7 +7614,7 @@
       "day": "2026-12-11",
       "officialNs": 121789088,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7487,7 +7630,7 @@
       "day": "2026-12-11",
       "officialNs": 121789200,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7503,7 +7646,7 @@
       "day": "2026-12-11",
       "officialNs": 121787904,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7518,7 +7661,7 @@
       "day": "2026-12-11",
       "officialNs": 121788016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7551,7 +7694,7 @@
       "day": "2026-12-11",
       "officialNs": 121789200,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7567,7 +7710,7 @@
       "day": "2026-12-11",
       "officialNs": 121815760,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7580,7 +7723,7 @@
       "day": "2026-12-11",
       "officialNs": 121788016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7595,7 +7738,7 @@
       "day": "2026-12-11",
       "officialNs": 121787904,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7608,7 +7751,7 @@
       "day": "2026-12-11",
       "officialNs": 121788016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7726,7 +7869,7 @@
       "day": "2026-12-11",
       "officialNs": 121778576,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:74057bd137f3ca8b676f53e043d37fd871f377b8a8bffc65b0b111d66efc121c"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7745,7 +7888,7 @@
       "day": "2026-12-11",
       "officialNs": 121778448,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:846117dda62aa77849f9dbe709dea1d456b9a107d5911071ffa1c1b0df9ab447"
+        "@id": "urn:rc:sha256:ac8d0568eeaa4ab51a7dc0466b25abb15a0aa2b4724ec59954f6d85d09fe19b0"
       }
     },
     {
@@ -7760,7 +7903,7 @@
       "day": "2026-12-11",
       "officialNs": 121783088,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:89133085f1e2b7ea641ec55e92d9b3abb6a517d87938136ef011cd150e9e4ba3"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7837,7 +7980,7 @@
       "day": "2026-12-11",
       "officialNs": 121778400,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:1521232b016f069c88dbc3778fca344d0f72b27b630d3647310c629c5c077cf1"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7856,7 +7999,7 @@
       "day": "2026-12-11",
       "officialNs": 121780832,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7876,7 +8019,7 @@
       "day": "2026-12-11",
       "officialNs": 121777760,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7897,7 +8040,7 @@
       "day": "2026-12-11",
       "officialNs": 121783392,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7916,7 +8059,7 @@
       "day": "2026-12-12",
       "officialNs": 121776096,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7933,7 +8076,7 @@
       "day": "2026-12-12",
       "officialNs": 121782064,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7955,7 +8098,7 @@
       "day": "2026-12-12",
       "officialNs": 121784160,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -7978,7 +8121,7 @@
       "day": "2026-12-12",
       "officialNs": 121779232,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8033,7 +8176,7 @@
       "day": "2026-12-12",
       "officialNs": 121775760,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:496124f7d444f5926f28026c7d5326fd1a7cbc87b84b3f1e7f2a5516e98a6ea8"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8048,7 +8191,7 @@
       "day": "2026-12-12",
       "officialNs": 121776096,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8070,7 +8213,7 @@
       "day": "2026-12-12",
       "officialNs": 121777760,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8090,7 +8233,7 @@
       "day": "2026-12-12",
       "officialNs": 121778480,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8106,7 +8249,7 @@
       "day": "2026-12-12",
       "officialNs": 121775760,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8126,7 +8269,7 @@
       "day": "2026-12-12",
       "officialNs": 121775760,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:cb98819a8df6a6c9ec83d43b550f786fb67c7511e0ce5dffc101a816337bcd47"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8159,7 +8302,7 @@
       "day": "2026-12-12",
       "officialNs": 121775904,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8236,7 +8379,7 @@
       "day": "2026-12-12",
       "officialNs": 121771632,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:6b16e8df28e41432070c83afbea3f8dc23a2e23347ff8a5302edc6a16575f425"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8251,7 +8394,7 @@
       "day": "2026-12-12",
       "officialNs": 121771632,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8279,7 +8422,7 @@
       "day": "2026-12-12",
       "officialNs": 121770080,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:195756a04a54ba7fddb174f07a10c821e3f762372fe31f7b838ed1ae2d27b1b3"
+        "@id": "urn:rc:sha256:b26dbf910440da5fe6b4b374acc4cb8c57f5944410244dec5441799361182946"
       }
     },
     {
@@ -8295,7 +8438,7 @@
       "day": "2026-12-12",
       "officialNs": 121771632,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8337,7 +8480,7 @@
       "day": "2026-12-12",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8352,7 +8495,7 @@
       "day": "2026-12-12",
       "officialNs": 121774368,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8367,7 +8510,7 @@
       "day": "2026-12-12",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:64e82a9de6a14c6dd9413c233ee9a041319f7307c1398858b8c2af209562bf8b"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8383,7 +8526,7 @@
       "day": "2026-12-12",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:457ab018039e27deef86b2559ad8d96d886dcc404d785892f3cb58158489c36d"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8398,7 +8541,7 @@
       "day": "2026-12-12",
       "officialNs": 121771712,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:4bd40d678c02f1505fcc9e142835be0ead74380c3d6f58b380419edebab6a25f"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8415,7 +8558,7 @@
       "day": "2026-12-12",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:2a5c329089ef52f48cd741b8c6b4b060e318c4754777589d15a0ea4324ee3f8a"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8432,7 +8575,7 @@
       "day": "2026-12-12",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:683b1f023f56ebaf9acb47562965f9df03908c23938059dfdd9b03c79ca99f55"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8448,7 +8591,7 @@
       "day": "2026-12-12",
       "officialNs": 121771168,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:27c8d0863f50cd79debca0e2ba630c72f27a7df565e083195915f883f9cab38f"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8465,7 +8608,7 @@
       "day": "2026-12-12",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:031ba185ea1f8dfc4971864b0abf201c3000029f2f2ccfcbef41242f61ab08fe"
+        "@id": "urn:rc:sha256:7fbbe06fa6a2bfde8ebcde354548be6965de5875c30a9a7f9756623dfa460e2d"
       }
     },
     {
@@ -8482,7 +8625,7 @@
       "day": "2026-12-12",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:c8e43fd29d866c42db2b970d885053eebf2c5bcfbbd99ec81d2133b93b9877cc"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8520,7 +8663,7 @@
         "urn:rc:yukon:consensus-fast:submission:0b3c1c09-8e67-481f-8ffd-5c1a0893492a"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:13be30a0f9943e420d0edb6efd2169e7b09caa918826b9ecd6a605929e3d05c2"
+        "@id": "urn:rc:sha256:5bdbbdc94f0dc133c582d8a853d412119742a5dd6e1638dc7994dc4f1586534e"
       }
     },
     {
@@ -8537,7 +8680,7 @@
       "day": "2026-12-12",
       "officialNs": 121774544,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8552,7 +8695,7 @@
       "day": "2026-12-12",
       "officialNs": 121773680,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8568,7 +8711,7 @@
       "day": "2026-12-12",
       "officialNs": 121773680,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8584,7 +8727,7 @@
       "day": "2026-12-13",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:c33d74c4720af8b050d2faafbc84c5d70473cfc5d18823838e8f3664f88f53a4"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8600,7 +8743,7 @@
       "day": "2026-12-13",
       "officialNs": 121774560,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8615,7 +8758,7 @@
       "day": "2026-12-13",
       "officialNs": 121772752,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8642,7 +8785,7 @@
       "day": "2026-12-13",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:7110821a7c585421637e67deac3796a7e4bd8480fd915660c276380a8b313b29"
+        "@id": "urn:rc:sha256:8c4f5d608de14b549a29230e00db32bc667d538f7c0f636eb1713e7b0282ef34"
       }
     },
     {
@@ -8659,7 +8802,7 @@
       "day": "2026-12-13",
       "officialNs": 121777136,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8676,7 +8819,7 @@
       "day": "2026-12-13",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:ea3e4a0f747436988f2c8f8ba8fa5feb4c9506ead6a628838cfc309b39fd9bc1"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8703,7 +8846,7 @@
       "day": "2026-12-13",
       "officialNs": 121770560,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8719,7 +8862,7 @@
       "day": "2026-12-13",
       "officialNs": 121779376,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:855a912f069fd881d22b658d1a1c02ba89a93a544e3a285d8833fb9152954de2"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8736,7 +8879,7 @@
       "day": "2026-12-13",
       "officialNs": 121780704,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8754,7 +8897,7 @@
       "day": "2026-12-13",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:07b9cdb4ae6124ba54e780d2c6f54a1b142270a9e5c2469c7a8d664c7e2140ec"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8770,7 +8913,7 @@
       "day": "2026-12-13",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:71e8d6c7d1020ce0bd6575dbcb78cc477216e948c9e699827bbfefa18acc071e"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8787,7 +8930,7 @@
       "day": "2026-12-13",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5832e08d0d3dc8184e372c60671c86d2fc96250aaab8b4a9070279aa63afd8df"
+        "@id": "urn:rc:sha256:78aa6854ea170c3847f240cd64ef86522d379289dfba9d60628cdf6e4e0a50bc"
       }
     },
     {
@@ -8815,7 +8958,7 @@
       "day": "2026-12-13",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:cb997567931b46ad8fc21468bdcadf6c749b0e7d42aef66097833044a58b0bc8"
+        "@id": "urn:rc:sha256:114480593fac86da18d3cc3f629f22c7e0b5e2bef77f8c915910ffdfd9112a28"
       }
     },
     {
@@ -8831,7 +8974,7 @@
       "day": "2026-12-13",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:cd729f95641111a44674f5d1a02323e73dd48cfe40dbc15253c9741a51207aa1"
+        "@id": "urn:rc:sha256:2d9414639f8b33c925f3734f50ec46724ea7f55fac58dd6049cbf38f90107ec8"
       }
     },
     {
@@ -8847,7 +8990,7 @@
       "day": "2026-12-13",
       "officialNs": 121782080,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8903,7 +9046,7 @@
         "urn:rc:yukon:consensus-fast:submission:9ea4970a-8ae3-4574-93da-2b8928ef9e52"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:de515ed43fd982e23af652321acd6d3df6c2d14705cb3f5eeea79864cb1fd541"
+        "@id": "urn:rc:sha256:120db9fc3c1ce3cd443251f26c0f96c2f287b839f9a476b0c857d04e34006f23"
       }
     },
     {
@@ -8919,7 +9062,7 @@
       "day": "2026-12-13",
       "officialNs": 121777744,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8936,7 +9079,7 @@
       "day": "2026-12-13",
       "officialNs": 121771168,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8966,7 +9109,7 @@
       "day": "2026-12-13",
       "officialNs": 121772304,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8982,7 +9125,7 @@
       "day": "2026-12-13",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:40c423b260e89ee1377656eeee55823f40c6a12cd61af2cde17a15cfb13b2a84"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -8999,7 +9142,7 @@
       "day": "2026-12-13",
       "officialNs": 121774352,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -9029,7 +9172,7 @@
       "day": "2026-12-13",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:866321cf2f87eafcec1ca11cce934519567240c2af293925b8cdd0adb55be5f8"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -9046,7 +9189,7 @@
       "day": "2026-12-13",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:b8fa3b14438520204591f4bdc7ad5ee8bfcae07522616dbea88ba944775113eb"
+        "@id": "urn:rc:sha256:7ac551e031e4117642f50917ee366a87c6580c3a9203be29a504cf698008a0e7"
       }
     },
     {
@@ -9067,7 +9210,7 @@
       "day": "2026-12-14",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:0768cad903dcef639e4f37d1189d275aafcdd7d0cdee9e4926baa2f401ca6bde"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -9083,7 +9226,7 @@
       "day": "2026-12-14",
       "officialNs": 121770336,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:9e8a7b3df3092211f346157a1611684835544ec5495cd586a447a4b68d7ea638"
+        "@id": "urn:rc:sha256:d3042c9970b65dca91eab347b0049b9073616af55736006763df693882c1f268"
       }
     },
     {
@@ -9100,7 +9243,7 @@
       "day": "2026-12-14",
       "officialNs": 121770016,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -9170,7 +9313,7 @@
         "urn:rc:yukon:consensus-fast:submission:d22f3555-027a-45e5-8094-fe3942a92b9a"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5b1bca2dad7b636ba657da6367f85d283b5018204df109ba9fa77bb7e71214dc"
+        "@id": "urn:rc:sha256:dfe75b3ae23c4e06efe6948cc88cd1c89e7f6229187318764590d4237757df64"
       }
     },
     {
@@ -9185,7 +9328,7 @@
       "day": "2026-12-14",
       "officialNs": 121770336,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5edea332185b92dee583789ec058470ffd0345b01dcfbe370ffeb9ec5a7cd8be"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -9218,7 +9361,7 @@
       "day": "2026-12-14",
       "officialNs": 121769792,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:e4bf3365529df9d617a91f4afd39b352674bcf0e87c4928b225418d7bf13d150"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -9233,7 +9376,7 @@
       "day": "2026-12-14",
       "officialNs": 121771072,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:26cfd51c0cb2961f8cf1e4db6c8314db3342c65cce643bc9ff3db210c78d8858"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -9249,7 +9392,7 @@
       "day": "2026-12-14",
       "officialNs": 121769792,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:5c3a75c36d39fef5314f5422fcad7ae9500b719027225f1a896bd3a42cb5122f"
+        "@id": "urn:rc:sha256:c32b777ac05bf46e9ce4009e796014b666b38a6bb99db9939334869091ecf83e"
       }
     },
     {
@@ -9266,7 +9409,7 @@
       "day": "2026-12-14",
       "officialNs": 121770944,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:6410b8157d6d59ed1230852887035fe05f4f0c1fa21d56d60f31d22515086d33"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -9284,7 +9427,7 @@
       "day": "2026-12-14",
       "officialNs": 121769856,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:81c40fd64003c0728762d60050db56326672678afda86ad4bfea25197b64877f"
+        "@id": "urn:rc:sha256:4f4c65d8a91157310e722ad8075ac5fd1caf503c26684534fedc50105c47a564"
       }
     },
     {
@@ -9636,7 +9779,7 @@
       "day": "2026-12-14",
       "officialNs": 121769792,
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:2335ca599e671a3532c61d8ecd609fffda7b201eaee267c5db37a13c819364ed"
+        "@id": "urn:rc:sha256:3162c7fd9d288ceab293b3203dfda2f443d876a067b854cb684ec2d016bb6114"
       }
     },
     {
@@ -9680,7 +9823,7 @@
         "urn:rc:yukon:consensus-fast:submission:45519729-9095-44c3-9d2e-ddff8a6cb338"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:ce9399344fbd51bd27361c0939e1d055773b21231230ea7c25875c1d21e478e0"
+        "@id": "urn:rc:sha256:db38a5d83c61e06aedaee24ec5f83edf601d53d380135f036c78991663f8dc33"
       }
     },
     {
@@ -9750,7 +9893,7 @@
         "urn:rc:yukon:consensus-fast:submission:63a94a20-68a8-4fac-abdd-84d3865f2bd7"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:4411245e71b4ee386ed1cda4e52251ca7a03f948d7d180f9cdce4c3c2b04e552"
+        "@id": "urn:rc:sha256:cec2f838f7b3f48d6723510b47dcfdfa6fa31712916b463eb594092da1f2e323"
       }
     },
     {
@@ -9997,7 +10140,7 @@
         "urn:rc:yukon:consensus-fast:submission:45519729-9095-44c3-9d2e-ddff8a6cb338"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:dfd14f1b3e208b21583df5858ab7cf8c345f0aeb716e064df47bc8b91ee96c96"
+        "@id": "urn:rc:sha256:234037828d53720640a19fbd9e96c8ad5ecd9553377c710b46817131b5754575"
       }
     },
     {
@@ -10791,7 +10934,8 @@
         "urn:rc:yukon:consensus-fast:concept:retained-evidence",
         "urn:rc:yukon:consensus-fast:concept:deferred-vote",
         "urn:rc:yukon:consensus-fast:concept:excluded-fault",
-        "urn:rc:yukon:consensus-fast:concept:delayed-correction"
+        "urn:rc:yukon:consensus-fast:concept:delayed-correction",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence"
       ],
       "credits": [
         "urn:rc:yukon:consensus-fast:submission:b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
@@ -10801,7 +10945,7 @@
         "urn:rc:yukon:consensus-fast:submission:6e19a967-1e75-42f9-b3dc-4400a8814054"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:ec4ec2ce4830e9cc3f67ded93fe35e143e193321405e87f53cd47154c8551aac"
+        "@id": "urn:rc:sha256:490adbf64e8ebaf8a29c36dfb5e35feff92b68773e960a0c5efe01cf3fa8885e"
       }
     },
     {
@@ -10890,7 +11034,8 @@
         "urn:rc:yukon:consensus-fast:concept:protocol-refinement",
         "urn:rc:yukon:consensus-fast:concept:paired-comparison",
         "urn:rc:yukon:consensus-fast:concept:supporting-group",
-        "urn:rc:yukon:consensus-fast:concept:required-vote"
+        "urn:rc:yukon:consensus-fast:concept:required-vote",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence"
       ],
       "credits": [
         "urn:rc:yukon:consensus-fast:submission:505094bd-b3fb-4253-8398-f8b06f015c7c",
@@ -10900,7 +11045,7 @@
         "urn:rc:yukon:consensus-fast:submission:6e19a967-1e75-42f9-b3dc-4400a8814054"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:60c0a5637d83836c0904f7160ca13c393c1b5846e7c035929d23228e1f7bccdc"
+        "@id": "urn:rc:sha256:aca833b014cbb43abb16c2543386ddefba66ff6ed8ef6b03652a683a4bef0fdd"
       }
     },
     {
@@ -10972,7 +11117,8 @@
         "urn:rc:yukon:consensus-fast:concept:ack-binding",
         "urn:rc:yukon:consensus-fast:concept:row-reuse",
         "urn:rc:yukon:consensus-fast:concept:johnson-graph",
-        "urn:rc:yukon:consensus-fast:concept:required-vote"
+        "urn:rc:yukon:consensus-fast:concept:required-vote",
+        "urn:rc:yukon:consensus-fast:concept:designated-voter"
       ],
       "credits": [
         "urn:rc:yukon:consensus-fast:submission:36d15460-c822-41a4-a07a-3b23262b03d1",
@@ -10981,7 +11127,61 @@
         "urn:rc:yukon:consensus-fast:submission:66b5ac53-2313-4c18-bd79-2cce1374ad2d"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:58c3c6a9c0b3f5e7e2236e15ad1420a6f91c829c87c855175b157270cb1fdb14"
+        "@id": "urn:rc:sha256:bf6e4e30da168543288fff11c2b67dbd9c4419cba90bfedb7e50ed79190c320f"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:submission:4629e43b-63c0-4669-bf3b-9926b899825b",
+      "@type": "schema:CreativeWork",
+      "label": "Witness lets a designated voter check one report locally",
+      "schema:identifier": "4629e43b-63c0-4669-bf3b-9926b899825b",
+      "mentions": [
+        "urn:rc:yukon:consensus-fast:submission:3cefc635-3d84-4bc0-a678-08a70e1a6983",
+        "urn:rc:yukon:consensus-fast:submission:36d15460-c822-41a4-a07a-3b23262b03d1",
+        "urn:rc:yukon:consensus-fast:submission:505094bd-b3fb-4253-8398-f8b06f015c7c",
+        "urn:rc:yukon:consensus-fast:submission:b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+        "urn:rc:yukon:consensus-fast:submission:66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+        "urn:rc:yukon:consensus-fast:submission:28602efb-5cf8-4227-88eb-7e34976bbb76",
+        "urn:rc:yukon:consensus-fast:submission:6e19a967-1e75-42f9-b3dc-4400a8814054",
+        "urn:rc:yukon:consensus-fast:submission:e585fa7a-c934-4065-ae1f-75e85d64a493",
+        "urn:rc:yukon:consensus-fast:submission:3f2d46fd-41f6-42ed-98fc-6ac88bb94727",
+        "urn:rc:yukon:consensus-fast:submission:dd0de7e3-4ac4-4216-86cf-81e3707a0e8e",
+        "urn:rc:yukon:consensus-fast:submission:48487466-8549-431c-8c95-8b2c1e4b5304",
+        "urn:rc:yukon:consensus-fast:submission:45176d76-6210-4e0d-9e8c-242f98474049",
+        "urn:rc:yukon:consensus-fast:submission:69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1",
+        "urn:rc:yukon:consensus-fast:submission:418b1908-8f02-427b-807c-b5f8c1d36b34",
+        "urn:rc:yukon:consensus-fast:submission:d956fac3-6377-457d-b8df-fc4b53911ad1",
+        "urn:rc:yukon:consensus-fast:submission:6dcbb17a-6a17-4aef-a532-6782a6b458e7",
+        "urn:rc:yukon:consensus-fast:submission:63a94a20-68a8-4fac-abdd-84d3865f2bd7",
+        "urn:rc:yukon:consensus-fast:submission:597055b7-72f8-431a-ae4d-2a0b818723b5",
+        "urn:rc:yukon:consensus-fast:submission:a9f60be6-a2a7-4bc0-9fd9-eed806d5a669",
+        "urn:rc:yukon:consensus-fast:submission:8fabf5dd-4969-4fad-8b46-0c06666e72c8",
+        "urn:rc:yukon:consensus-fast:submission:19dc647e-c1fa-41ad-aaec-07ba37a96291",
+        "urn:rc:yukon:consensus-fast:submission:ee64fa09-300e-4fbc-ae5b-acf12fe4ac65",
+        "urn:rc:yukon:consensus-fast:submission:c86367bb-5657-486f-bce4-67502245ccad"
+      ],
+      "outcome": "rejected",
+      "day": "2026-12-15",
+      "officialNs": 121618480,
+      "about": [
+        "urn:rc:yukon:consensus-fast:concept:designated-voter",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence",
+        "urn:rc:yukon:consensus-fast:concept:local-knowledge",
+        "urn:rc:yukon:consensus-fast:concept:supporting-group",
+        "urn:rc:yukon:consensus-fast:concept:required-vote",
+        "urn:rc:yukon:consensus-fast:concept:origin-evidence",
+        "urn:rc:yukon:consensus-fast:concept:priority-order",
+        "urn:rc:yukon:consensus-fast:concept:deferred-vote",
+        "urn:rc:yukon:consensus-fast:concept:protocol-refinement"
+      ],
+      "credits": [
+        "urn:rc:yukon:consensus-fast:submission:3cefc635-3d84-4bc0-a678-08a70e1a6983",
+        "urn:rc:yukon:consensus-fast:submission:36d15460-c822-41a4-a07a-3b23262b03d1",
+        "urn:rc:yukon:consensus-fast:submission:505094bd-b3fb-4253-8398-f8b06f015c7c",
+        "urn:rc:yukon:consensus-fast:submission:e585fa7a-c934-4065-ae1f-75e85d64a493"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:e66ebc1b8892cf30f69a7a3887e979e2af2d2b6421633bd039cb30cdc53f48b5"
       }
     },
     {
@@ -12495,12 +12695,13 @@
         "urn:rc:yukon:consensus-fast:paper:aspen",
         "urn:rc:yukon:consensus-fast:paper:johnson-cliques",
         "urn:rc:yukon:consensus-fast:paper:small-bqs",
+        "urn:rc:yukon:consensus-fast:submission:4629e43b-63c0-4669-bf3b-9926b899825b",
         "urn:rc:yukon:consensus-fast:submission:3cefc635-3d84-4bc0-a678-08a70e1a6983",
         "urn:rc:yukon:consensus-fast:submission:36d15460-c822-41a4-a07a-3b23262b03d1",
         "urn:rc:yukon:consensus-fast:submission:0b3c1c09-8e67-481f-8ffd-5c1a0893492a"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:13383e31cca0288266caa560237b2c2771be5ccab3ad8d140a8d8607f2bd691b"
+        "@id": "urn:rc:sha256:58a96e4c935e2a65c299139b741e8d1a2ec6b585bdbb730eaed6b69f1eb6b773"
       }
     },
     {
@@ -12559,39 +12760,96 @@
         "urn:rc:yukon:consensus-fast:concept:priority-order",
         "urn:rc:yukon:consensus-fast:concept:required-vote",
         "urn:rc:yukon:consensus-fast:concept:supporting-group",
-        "urn:rc:yukon:consensus-fast:concept:neutral-report"
+        "urn:rc:yukon:consensus-fast:concept:neutral-report",
+        "urn:rc:yukon:consensus-fast:concept:designated-voter"
       ],
       "cites": [
         "urn:rc:yukon:consensus-fast:paper:johnson-cliques",
         "urn:rc:yukon:consensus-fast:paper:small-bqs",
         "urn:rc:yukon:consensus-fast:paper:quoracle",
+        "urn:rc:yukon:consensus-fast:submission:4629e43b-63c0-4669-bf3b-9926b899825b",
         "urn:rc:yukon:consensus-fast:submission:3cefc635-3d84-4bc0-a678-08a70e1a6983",
         "urn:rc:yukon:consensus-fast:submission:36d15460-c822-41a4-a07a-3b23262b03d1",
         "urn:rc:yukon:consensus-fast:submission:e585fa7a-c934-4065-ae1f-75e85d64a493"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:431bba7a7d6a7876e4628f665d523a467cdfe275ec6056c89692da9664238f15"
+        "@id": "urn:rc:sha256:7db870aa4145ed534a9f60ce2c89d43f5f5d6cc9281600293f7fe0c1ed11779a"
       }
     },
     {
       "@id": "urn:rc:yukon:consensus-fast:lead:local-signer",
       "@type": "schema:Question",
-      "label": "Can the signer’s own vote replace one required remote vote?",
-      "text": "Choose one signer common to the original and alternate groups for a label. Require that the signer itself supplied a direct vote. Track which facts survive when a different node sees an acknowledgment and starts recovery.",
+      "label": "Which participant can rely on its own vote?",
+      "text": "Compare receivers 3 and 6 using the report by 5 naming 23456. Try group 02456. Give both receivers the votes of 02346. Next remove the vote of 3. Only 3 with its own matching vote can use this report in that group.",
       "about": [
         "urn:rc:yukon:consensus-fast:concept:required-vote",
         "urn:rc:yukon:consensus-fast:concept:local-knowledge",
         "urn:rc:yukon:consensus-fast:concept:retained-evidence",
-        "urn:rc:yukon:consensus-fast:concept:ack-binding"
+        "urn:rc:yukon:consensus-fast:concept:ack-binding",
+        "urn:rc:yukon:consensus-fast:concept:designated-voter",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence"
       ],
       "cites": [
         "urn:rc:yukon:consensus-fast:paper:cheap-paxos",
         "urn:rc:yukon:consensus-fast:paper:small-bqs",
+        "urn:rc:yukon:consensus-fast:paper:velisarios",
+        "urn:rc:yukon:consensus-fast:paper:fire",
+        "urn:rc:yukon:consensus-fast:paper:asphalion",
+        "urn:rc:yukon:consensus-fast:submission:4629e43b-63c0-4669-bf3b-9926b899825b",
         "urn:rc:yukon:consensus-fast:submission:3cefc635-3d84-4bc0-a678-08a70e1a6983",
         "urn:rc:yukon:consensus-fast:submission:36d15460-c822-41a4-a07a-3b23262b03d1"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:f0d298c6170f99ee6abf20c684e7e3dd568fb4b8220d9b2a166e8b2cdb62b406"
+        "@id": "urn:rc:sha256:9e0627b7ed926ab0860b71c98b53ebebc32937037cee9bb8ebc8c746729198f2"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:lead:ordered-local-voters",
+      "@type": "schema:Question",
+      "label": "Which earlier voters must a second local voter retain?",
+      "text": "Assign voters 3 then 4 to an eligible report by 5 naming 23456. Require every ordinary use to retain both. Require a local use by 4 to retain 3. Remove only that last check and search for two conflicting supports, including supports that use different receiving groups.",
+      "about": [
+        "urn:rc:yukon:consensus-fast:concept:designated-voter",
+        "urn:rc:yukon:consensus-fast:concept:required-vote",
+        "urn:rc:yukon:consensus-fast:concept:row-reuse",
+        "urn:rc:yukon:consensus-fast:concept:priority-order",
+        "urn:rc:yukon:consensus-fast:concept:non-equivocation"
+      ],
+      "cites": [
+        "urn:rc:yukon:consensus-fast:paper:velisarios",
+        "urn:rc:yukon:consensus-fast:paper:asphalion",
+        "urn:rc:yukon:consensus-fast:paper:johnson-cliques",
+        "urn:rc:yukon:consensus-fast:submission:4629e43b-63c0-4669-bf3b-9926b899825b",
+        "urn:rc:yukon:consensus-fast:submission:3cefc635-3d84-4bc0-a678-08a70e1a6983",
+        "urn:rc:yukon:consensus-fast:submission:36d15460-c822-41a4-a07a-3b23262b03d1"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:a4677dfdf7e2f202cbea493b9253695e25e7b591a68d47ab0149b1cec253da45"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:lead:vote-before-receipt",
+      "@type": "schema:Question",
+      "label": "Which packet arrived before the acknowledgment?",
+      "text": "Hold the final messages visible to 6 fixed. At 3 vary the order of the report from 5, the explicit vote by 3 and the acknowledgment. When 5 is faulty, let it name different groups to the two recipients. Record what 3 had actually checked when it acknowledged.",
+      "about": [
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence",
+        "urn:rc:yukon:consensus-fast:concept:designated-voter",
+        "urn:rc:yukon:consensus-fast:concept:ack-binding",
+        "urn:rc:yukon:consensus-fast:concept:event-order",
+        "urn:rc:yukon:consensus-fast:concept:recovery-evidence"
+      ],
+      "cites": [
+        "urn:rc:yukon:consensus-fast:paper:bythos",
+        "urn:rc:yukon:consensus-fast:paper:fire",
+        "urn:rc:yukon:consensus-fast:paper:frugal",
+        "urn:rc:yukon:consensus-fast:submission:4629e43b-63c0-4669-bf3b-9926b899825b",
+        "urn:rc:yukon:consensus-fast:submission:505094bd-b3fb-4253-8398-f8b06f015c7c",
+        "urn:rc:yukon:consensus-fast:submission:36d15460-c822-41a4-a07a-3b23262b03d1",
+        "urn:rc:yukon:consensus-fast:submission:3cefc635-3d84-4bc0-a678-08a70e1a6983"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:573e0622fbc4edcd66315622088f48ff50e77324c4c10fcd6a098df48ed6b8d3"
       }
     }
   ]

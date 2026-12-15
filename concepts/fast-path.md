@@ -4,7 +4,7 @@ title: "Optimistic decisions"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["abraham-ren-xiang", "fast-byzantine-consensus", "opt-rbc", "paired-witness-broadcast", "crusader-rounds", "revisiting-recovery", "thelma", "chitu", "dgv-best-case", "fab-paxos", "bosco", "authenticated-good-case", "hydrangea", "hydrozoan", "fast-flexible", "relaxed-paxos", "zyzzyva", "sbft", "hotstuff-one", "finwhale", "kudzu", "asymmetric-bosco", "refined-quorums", "fast-tendermint", "common-case", "simple-it", "signature-free-simplex", "minimmit", "fast-tendermint-repairs", "elastic-quorums", "fast-paxos", "two-step-bounds", "flutter"]
+cites: ["abraham-ren-xiang", "fast-byzantine-consensus", "opt-rbc", "paired-witness-broadcast", "crusader-rounds", "revisiting-recovery", "thelma", "chitu", "dgv-best-case", "fab-paxos", "bosco", "authenticated-good-case", "hydrangea", "hydrozoan", "fast-flexible", "relaxed-paxos", "zyzzyva", "sbft", "hotstuff-one", "finwhale", "kudzu", "asymmetric-bosco", "refined-quorums", "fast-tendermint", "common-case", "simple-it", "signature-free-simplex", "minimmit", "fast-tendermint-repairs", "elastic-quorums", "fast-paxos", "two-step-bounds", "flutter", "frugal"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

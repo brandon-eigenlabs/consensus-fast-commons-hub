@@ -25,12 +25,15 @@ relations:
   - { rel: related, target: concepts/supporting-group.md }
   - { rel: related, target: concepts/johnson-graph.md }
   - { rel: related, target: concepts/required-vote.md }
+  - { rel: related, target: concepts/designated-voter.md }
   - { rel: motivates, target: leads/shared-row-budget.md }
   - { rel: motivates, target: leads/two-receivers.md }
   - { rel: motivates, target: leads/three-groups.md }
   - { rel: motivates, target: leads/exact-ack-group.md }
   - { rel: motivates, target: leads/guarded-reuse.md }
   - { rel: motivates, target: leads/replacement-families.md }
+  - { rel: motivates, target: leads/ordered-local-voters.md }
+  - { rel: related, target: negatives/independent-voters.md }
   - { rel: related, target: negatives/another-voter.md }
   - { rel: related, target: negatives/late-check.md }
   - { rel: related, target: negatives/unbound-origin.md }
@@ -61,11 +64,13 @@ In a pair of different groups, how many common honest senders can avoid fixing a
 
 ## Counterexamples and limits
 
+- [Two local voters cannot act independently](../negatives/independent-voters.md)
 - [A positive from a different sender can leave the conflict intact](../negatives/another-voter.md)
 - [Checking a deferred voter at the receiver can miss a disagreement at the sender](../negatives/late-check.md)
 - [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
 - [Five replies split 2, 2 and 1 can hide five votes for x elsewhere](../negatives/local-refusal.md)
-- [Two safe-looking extensions fail together](../negatives/two-extensions.md)
+
+[All related entries in the concept index](../concepts.md#row-reuse)
 
 ## Submission studies
 
@@ -86,4 +91,4 @@ In a pair of different groups, how many common honest senders can avoid fixing a
 
 ## Nearby concepts
 
-[Quorum families](../concepts/quorum-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Intersecting families](../concepts/intersecting-families.md) · [Possible fault sets](../concepts/fault-sets.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Supporting group](../concepts/supporting-group.md) · [Johnson graph](../concepts/johnson-graph.md) · [Required explicit vote](../concepts/required-vote.md)
+[Quorum families](../concepts/quorum-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Intersecting families](../concepts/intersecting-families.md) · [Possible fault sets](../concepts/fault-sets.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Supporting group](../concepts/supporting-group.md) · [Johnson graph](../concepts/johnson-graph.md) · [Required explicit vote](../concepts/required-vote.md) · [Designated local voter](../concepts/designated-voter.md)

@@ -14,6 +14,7 @@ relations:
   - { rel: related, target: concepts/required-vote.md }
   - { rel: related, target: concepts/supporting-group.md }
   - { rel: related, target: concepts/neutral-report.md }
+  - { rel: related, target: concepts/designated-voter.md }
 ---
 
 # Two reporters must agree on which omission has priority
@@ -47,4 +48,4 @@ Ignoring that priority at 1 admits 16 pairs of words, among 85,078 tested. This 
 
 ## Concepts
 
-[Priority among omissions](../concepts/priority-order.md) · [Required explicit vote](../concepts/required-vote.md) · [Supporting group](../concepts/supporting-group.md) · [Neutral reports](../concepts/neutral-report.md)
+[Priority among omissions](../concepts/priority-order.md) · [Required explicit vote](../concepts/required-vote.md) · [Supporting group](../concepts/supporting-group.md) · [Neutral reports](../concepts/neutral-report.md) · [Designated local voter](../concepts/designated-voter.md)

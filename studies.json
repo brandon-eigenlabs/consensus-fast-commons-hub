@@ -1754,7 +1754,8 @@
       "retained-evidence",
       "deferred-vote",
       "excluded-fault",
-      "delayed-correction"
+      "delayed-correction",
+      "receipt-evidence"
     ],
     "parents": [
       "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
@@ -1808,7 +1809,8 @@
       "protocol-refinement",
       "paired-comparison",
       "supporting-group",
-      "required-vote"
+      "required-vote",
+      "receipt-evidence"
     ],
     "parents": [
       "505094bd-b3fb-4253-8398-f8b06f015c7c",
@@ -1857,7 +1859,8 @@
       "ack-binding",
       "row-reuse",
       "johnson-graph",
-      "required-vote"
+      "required-vote",
+      "designated-voter"
     ],
     "parents": [
       "36d15460-c822-41a4-a07a-3b23262b03d1",
@@ -1870,5 +1873,33 @@
     "caveat": "The row and the authenticated advertisement play distinct roles. Neither authorizes a second value. The receiver still needs five positions and enough distinct origins. Acknowledgment timing, the release order and the permitted reports changed together.",
     "lead": "Allow a second participant to report for a family of groups with one common omission. If two reporters could serve both groups, can a required explicit positive from one of them rule out the overlap?",
     "public_commit": "a3079d97650f9dc2a7d59726521b7892e4a81bdf"
+  },
+  {
+    "id": "4629e43b-63c0-4669-bf3b-9926b899825b",
+    "date": "2026-12-15",
+    "score": 121618480,
+    "status": "rejected",
+    "title": "Witness lets a designated voter check one report locally",
+    "concepts": [
+      "designated-voter",
+      "receipt-evidence",
+      "local-knowledge",
+      "supporting-group",
+      "required-vote",
+      "origin-evidence",
+      "priority-order",
+      "deferred-vote",
+      "protocol-refinement"
+    ],
+    "parents": [
+      "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+      "36d15460-c822-41a4-a07a-3b23262b03d1",
+      "505094bd-b3fb-4253-8398-f8b06f015c7c",
+      "e585fa7a-c934-4065-ae1f-75e85d64a493"
+    ],
+    "mechanism": "An eligible report and its sender select 3 or 4. Ordinary uses must retain that voter. The voter can instead rely on its own explicit positive for this value. At a shared honest report, competing local uses then require incompatible votes from one actor. In a competing ordinary group the same honest actor could neither vote for the other value nor supply a neutral report.",
+    "evidence": "Witness scored 121,618,480 ns, 48 ns slower than Triangle. In the separate public profile run it took 121,615,744 ns, 1,040 ns faster than Triangle. Lower is better.",
+    "caveat": "The local argument needs the reachable state of the participant making the check. It cannot be transferred by a third party’s assertion. Timing, wire encodings, permitted groups and hint batches also changed. The official difference combines all these changes.",
+    "lead": "Order two local actors. For each eligible report, remove one actor from the messages available to another receiver and test whether the required group still exists."
   }
 ]

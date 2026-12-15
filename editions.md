@@ -4,6 +4,14 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 020 · Whose vote can change a report?
+
+- [Witness](submissions.md#s-4629e43b) gives the voter named by an eligible report one local option. Witness scored 121,618,480 ns, 48 ns slower than Triangle. In the separate public profile run it took 121,615,744 ns, 1,040 ns faster than Triangle. Lower is better.
+- [When does faster withholding still lose?](comparison.md) Inspect an example and [repeat the paired analysis](comparison.md#repeat) of 12,000 fresh synthetic suites.
+- [Keep the messages fixed and change the receiver](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/020/#voter). In [the two-voter example](voter.md#ordered), each actor can vote honestly and still support a different value. [Run the five comparisons](voter.md#replay) and see what changes with a fixed order.
+- [Velisarios](papers.md#velisarios), [Asphalion](papers.md#asphalion) and [Fire!](papers.md#fire) help separate a received claim from what a participant checked itself. [Bythos](papers.md#bythos) and [Frugal Byzantine Computing](papers.md#frugal) suggest [a test about receipt order](leads.md#vote-before-receipt).
+- The [ledger](index.md) covers 347 submissions through 21:06 UTC on 15 December 2026. The [selection note](COMMONS.md#selection) explains why some links now lead directly to a row.
+
 ## Edition 019 · Which vote rules out a conflict?
 
 - [Compare two groups](guard.md). Both can use the same report from 1. Only one choice of explicit voter rules out opposing values when 4 can do the same. [Toggle five different checks](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/019/#guard) or [run the 85,078 comparisons](guard.md#larger).

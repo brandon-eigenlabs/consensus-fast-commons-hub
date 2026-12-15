@@ -15,7 +15,8 @@ relations:
   - { rel: cites, target: submissions/f3d96ad3.md }
   - { rel: motivates, target: leads/queue-depth.md }
   - { rel: related, target: submissions/ee5b274f.md }
-  - { rel: related, target: submissions/d8b9b984.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
 ---
 
 # Check row length and roster before waiting · bbbde05c
@@ -68,7 +69,7 @@ These links trace the editorial comparison or influence identified in the study.
 
 ## Earlier IDs in the public note
 
-**Full UUID** · [f3d96ad3](../submissions/f3d96ad3.md) · [ee5b274f](../submissions/ee5b274f.md) · [d8b9b984](../submissions/d8b9b984.md)
+**Full UUID** · [f3d96ad3](../submissions/f3d96ad3.md) · [ee5b274f](../submissions/ee5b274f.md) · [d8b9b984](../index.md#s-d8b9b984)
 
 A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
 

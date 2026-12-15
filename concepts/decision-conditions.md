@@ -4,7 +4,7 @@ title: "Decision preconditions"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["action-preconditions", "sync-early-rbc", "kudzu", "asymmetric-bosco", "scalable-accountability", "lamport-bounds", "uniform-adopt-commit", "fast-tendermint-repairs", "threshold-decomposition", "quorum-trees", "two-step-bounds", "flutter", "small-bqs"]
+cites: ["action-preconditions", "sync-early-rbc", "kudzu", "asymmetric-bosco", "scalable-accountability", "lamport-bounds", "uniform-adopt-commit", "fast-tendermint-repairs", "threshold-decomposition", "quorum-trees", "two-step-bounds", "flutter", "small-bqs", "fire"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

@@ -62,6 +62,7 @@ relations:
   - { rel: motivates, target: leads/retain-first.md }
   - { rel: motivates, target: leads/missing-voter.md }
   - { rel: motivates, target: leads/exact-ack-group.md }
+  - { rel: motivates, target: leads/vote-before-receipt.md }
   - { rel: related, target: negatives/late-check.md }
   - { rel: related, target: negatives/cancel-overlap.md }
   - { rel: related, target: negatives/erased-support.md }

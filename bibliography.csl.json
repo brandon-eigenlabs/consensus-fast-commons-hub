@@ -280,6 +280,38 @@
     "DOI": "10.48550/arXiv.2601.03390"
   },
   {
+    "id": "asphalion",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Vukotic",
+        "given": "Ivana"
+      },
+      {
+        "family": "Rahli",
+        "given": "Vincent"
+      },
+      {
+        "family": "Esteves-Veríssimo",
+        "given": "Paulo"
+      }
+    ],
+    "title": "Asphalion: Trustworthy Shielding against Byzantine Faults",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM on Programming Languages",
+    "URL": "https://ilyasergey.net/CS6213/_static/papers/asphalion.pdf#page=21",
+    "DOI": "10.1145/3360564",
+    "page": "1-32",
+    "volume": "3",
+    "issue": "OOPSLA"
+  },
+  {
     "id": "asymmetric-bosco",
     "type": "paper-conference",
     "author": [
@@ -674,6 +706,44 @@
     "page": "130-143",
     "volume": "75",
     "issue": "2"
+  },
+  {
+    "id": "bythos",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Zhao",
+        "given": "Qiyuan"
+      },
+      {
+        "family": "Pîrlea",
+        "given": "George"
+      },
+      {
+        "family": "Grzeszkiewicz",
+        "given": "Karolina"
+      },
+      {
+        "family": "Gilbert",
+        "given": "Seth"
+      },
+      {
+        "family": "Sergey",
+        "given": "Ilya"
+      }
+    ],
+    "title": "Compositional Verification of Composite Byzantine Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "ACM CCS 2024",
+    "URL": "https://pirlea.net/papers/bythos-ccs24.pdf#page=5",
+    "DOI": "10.1145/3658644.3690355",
+    "page": "34-48"
   },
   {
     "id": "byz-generals",
@@ -1816,6 +1886,37 @@
     "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
+    "id": "fire",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Fruzsa",
+        "given": "Krisztina"
+      },
+      {
+        "family": "Kuznets",
+        "given": "Roman"
+      },
+      {
+        "family": "Schmid",
+        "given": "Ulrich"
+      }
+    ],
+    "title": "Fire!",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Electronic Proceedings in Theoretical Computer Science",
+    "URL": "https://arxiv.org/pdf/2106.11499v1#page=7",
+    "DOI": "10.4204/EPTCS.335.13",
+    "page": "139-153",
+    "volume": "335"
+  },
+  {
     "id": "flexible-bft",
     "type": "paper-conference",
     "author": [
@@ -1938,6 +2039,50 @@
     "URL": "https://arxiv.org/pdf/2412.14061v2#page=4",
     "DOI": "10.1145/3796701.3815946",
     "page": "500-511"
+  },
+  {
+    "id": "frugal",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Aguilera",
+        "given": "Marcos K."
+      },
+      {
+        "family": "Ben-David",
+        "given": "Naama"
+      },
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Papuc",
+        "given": "Dalia"
+      },
+      {
+        "family": "Xygkis",
+        "given": "Athanasios"
+      },
+      {
+        "family": "Zablotchi",
+        "given": "Igor"
+      }
+    ],
+    "title": "Frugal Byzantine Computing",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "35th International Symposium on Distributed Computing (DISC 2021)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol209-disc2021/LIPIcs.DISC.2021.3/LIPIcs.DISC.2021.3.pdf#page=11",
+    "DOI": "10.4230/LIPIcs.DISC.2021.3",
+    "page": "3:1-3:19",
+    "volume": "209",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
     "id": "graded-dispersal",
@@ -4412,6 +4557,40 @@
     "URL": "https://arxiv.org/abs/2301.04920",
     "DOI": "10.1145/3583668.3594567",
     "page": "332-343"
+  },
+  {
+    "id": "velisarios",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Rahli",
+        "given": "Vincent"
+      },
+      {
+        "family": "Vukotic",
+        "given": "Ivana"
+      },
+      {
+        "family": "Völp",
+        "given": "Marcus"
+      },
+      {
+        "family": "Esteves-Verissimo",
+        "given": "Paulo"
+      }
+    ],
+    "title": "Velisarios: Byzantine Fault-Tolerant Protocols Powered by Coq",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "ESOP 2018, LNCS 10801",
+    "URL": "https://pure-oai.bham.ac.uk/ws/files/71149303/Pages_from_2018_Book_ProgrammingLanguagesAndSystems_Chapter.pdf#page=21",
+    "DOI": "10.1007/978-3-319-89884-1_22",
+    "page": "619-650"
   },
   {
     "id": "verified-stellar",

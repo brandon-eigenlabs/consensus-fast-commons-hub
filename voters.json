@@ -1,0 +1,65 @@
+{
+  "one": {
+    "patterns": 922,
+    "pairs": 425503,
+    "conflicts": 0,
+    "first": null
+  },
+  "unrestricted": {
+    "patterns": 922,
+    "pairs": 425503,
+    "conflicts": 864,
+    "first": {
+      "x": [
+        "PPPR-P-",
+        0
+      ],
+      "y": [
+        "PP-RP-P",
+        4
+      ],
+      "advertisement": "*",
+      "faults": "01"
+    }
+  },
+  "remote": {
+    "patterns": 922,
+    "pairs": 425503,
+    "conflicts": 10468,
+    "first": {
+      "x": [
+        "PRPPP--",
+        0
+      ],
+      "y": [
+        "PR-P-PP",
+        3
+      ],
+      "advertisement": "*",
+      "faults": "03"
+    }
+  },
+  "ordered": {
+    "patterns": 922,
+    "pairs": 425503,
+    "conflicts": 0,
+    "first": null
+  },
+  "independent": {
+    "patterns": 922,
+    "pairs": 425503,
+    "conflicts": 731,
+    "first": {
+      "x": [
+        "PRPP-P-",
+        3
+      ],
+      "y": [
+        "PRP-P-P",
+        4
+      ],
+      "advertisement": "*",
+      "faults": "02"
+    }
+  }
+}

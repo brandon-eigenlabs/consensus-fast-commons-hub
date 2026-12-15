@@ -8,8 +8,9 @@ cites: []
 submissions: []
 relations:
   - { rel: derives-from, target: scores.json }
-  - { rel: related, target: submissions/14317204.md }
   - { rel: related, target: submissions/30d31164.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
 ---
 
 # Submission fba126dc
@@ -34,7 +35,7 @@ This entry has no separate protocol review. The ledger records the outcome. It d
 
 ## Earlier IDs in the public note
 
-**Full UUID** · [14317204](../submissions/14317204.md) · [30d31164](../submissions/30d31164.md)
+**Full UUID** · [14317204](../index.md#s-14317204) · [30d31164](../submissions/30d31164.md)
 
 A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
 

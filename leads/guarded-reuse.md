@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: LicenseRef-No-Additional-Grant
 cites: ["fast-paxos", "threshold-decomposition", "aspen", "johnson-cliques", "small-bqs"]
-submissions: ["3cefc635-3d84-4bc0-a678-08a70e1a6983", "36d15460-c822-41a4-a07a-3b23262b03d1", "0b3c1c09-8e67-481f-8ffd-5c1a0893492a"]
+submissions: ["4629e43b-63c0-4669-bf3b-9926b899825b", "3cefc635-3d84-4bc0-a678-08a70e1a6983", "36d15460-c822-41a4-a07a-3b23262b03d1", "0b3c1c09-8e67-481f-8ffd-5c1a0893492a"]
 relations:
   - { rel: derives-from, target: data/leads.json }
   - { rel: related, target: concepts/supporting-group.md }
@@ -44,6 +44,7 @@ Stop if two honest senders can still cover the same intersection for opposite va
 
 ## Related submissions
 
+- [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
 - [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
 - [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
 - [0b3c1c09 · Certify five participants with a mix of votes and rows](../submissions/0b3c1c09.md) · accepted

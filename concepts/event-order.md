@@ -4,7 +4,7 @@ title: "Order of local events"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["random-asynchrony", "chitu", "suredistrib", "quorum-trees", "quoracle"]
+cites: ["random-asynchrony", "chitu", "suredistrib", "quorum-trees", "quoracle", "bythos", "frugal"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -47,6 +47,7 @@ relations:
   - { rel: related, target: concepts/protocol-refinement.md }
   - { rel: related, target: concepts/execution-merging.md }
   - { rel: related, target: concepts/delayed-correction.md }
+  - { rel: related, target: concepts/receipt-evidence.md }
   - { rel: motivates, target: leads/callback-order.md }
   - { rel: motivates, target: leads/queue-depth.md }
   - { rel: motivates, target: leads/concentration.md }
@@ -59,6 +60,7 @@ relations:
   - { rel: motivates, target: leads/launch-margin.md }
   - { rel: motivates, target: leads/late-positive.md }
   - { rel: motivates, target: leads/restore-price.md }
+  - { rel: motivates, target: leads/vote-before-receipt.md }
   - { rel: related, target: negatives/empty-vote.md }
   - { rel: related, target: negatives/timing-reversal.md }
   - { rel: related, target: negatives/wire-experiments.md }
@@ -109,6 +111,8 @@ Does a shorter upload move a message ahead of another handler, or does it only s
 - [Quorum Tree Abstractions of Consensus Protocols](../papers/quorum-trees.md) (2023)
 - [Read-Write Quorum Systems Made Practical](../papers/quoracle.md) (2021)
 
+[All related entries in the concept index](../concepts.md#event-order)
+
 ## Nearby concepts
 
-[Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Message delays](../concepts/communication-depth.md) · [Quorum load](../concepts/quorum-load.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Merging executions](../concepts/execution-merging.md) · [Delayed correction](../concepts/delayed-correction.md)
+[Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Message delays](../concepts/communication-depth.md) · [Quorum load](../concepts/quorum-load.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Merging executions](../concepts/execution-merging.md) · [Delayed correction](../concepts/delayed-correction.md) · [Evidence of receipt](../concepts/receipt-evidence.md)

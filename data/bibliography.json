@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-15T19:55:14Z",
+  "as_of": "2026-12-15T21:06:21Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "entries": [
@@ -4562,10 +4562,183 @@
         "ack-binding",
         "recovery-evidence",
         "causal-paths",
-        "required-vote"
+        "required-vote",
+        "receipt-evidence"
       ],
       "relevance": "In 36d15460 an indication from 1 can precede its explicit vote. For each use, identify which sender already supplied the value and what binds it to this indication. If 1 and 4 could both reuse neutral reports, requiring an explicit vote from 4 excludes the case where both honest senders supply only rows.",
       "limitations": "A hash binds a specific command up to collision risk. A roster alone can fit either value. Cheap Paxos treats processor failures as crashes, so its one full copy rule gives no guarantee of an honest positive under two Byzantine faults.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "velisarios",
+      "title": "Velisarios: Byzantine Fault-Tolerant Protocols Powered by Coq",
+      "authors": [
+        "Vincent Rahli",
+        "Ivana Vukotic",
+        "Marcus Völp",
+        "Paulo Esteves-Verissimo"
+      ],
+      "year": 2018,
+      "venue": "ESOP 2018, LNCS 10801",
+      "identifiers": {
+        "url": "https://pure-oai.bham.ac.uk/ws/files/71149303/Pages_from_2018_Book_ProgrammingLanguagesAndSystems_Chapter.pdf#page=21",
+        "doi": "10.1007/978-3-319-89884-1_22"
+      },
+      "locators": [
+        {
+          "location": "§3.6 on p. 631 (PDF p. 14). §4.3 on pp. 635–639 (PDF pp. 18–22), especially the propagation and intersection lemmas on p. 638.",
+          "claim": "Velisarios tracks data that a node stores. The propagation lemma assumes a correct history at the owner and traces a stored item back to an event at that owner. The intersection lemma uses two certificates with distinct sources within each and 2k > n + f to find a shared source behind both."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "verification",
+        "local-knowledge",
+        "origin-evidence",
+        "quorum-certificates",
+        "protocol-refinement",
+        "designated-voter"
+      ],
+      "relevance": "Trace the vote used at 3 back to 3’s own transition. Trace a report by 5 separately. If an observer receives a larger message containing the report, which component authenticates the vote? A report can have a genuine source while leaving its recipient’s local checks unspecified.",
+      "limitations": "The certificate argument requires evidence from distinct sources for the certified information. A group of five with two neutral reports gives five positions and possibly only three positive votes. Applying the intersection lemma as if all five endorsed the value would lose this distinction.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "fire",
+      "title": "Fire!",
+      "authors": [
+        "Krisztina Fruzsa",
+        "Roman Kuznets",
+        "Ulrich Schmid"
+      ],
+      "year": 2021,
+      "venue": "TARK 2021, EPTCS 335",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2106.11499v1#page=7",
+        "doi": "10.4204/EPTCS.335.13",
+        "arxiv": "2106.11499v1"
+      },
+      "locators": [
+        {
+          "location": "Definition 3 on p. 144 (PDF p. 6). Lemmas 6–7 on p. 145 and Theorem 10 with Remark 11 on p. 146 (PDF pp. 7–8). Proof of Lemma 6 on p. 151 (PDF p. 13).",
+          "claim": "An agent with perfect recall can reason from its own action conditional on its correctness. In the firing task, unforgeability requires a correct agent that acts to believe a correct start occurred. Remark 11 explains why reasoning about another agent’s future beliefs needs a separate condition on that agent’s correctness."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "local-knowledge",
+        "decision-conditions",
+        "causal-paths",
+        "origin-evidence",
+        "designated-voter",
+        "receipt-evidence"
+      ],
+      "relevance": "Compare two statements about the same vote. In a proof about a reachable step by honest 3, its own matching vote can exclude another value. At 6, learning that an authenticated statement came from 3 leaves open whether 3 is faulty. Which premise for the local inference survives the move to 6?",
+      "limitations": "The paper allows faults that corrupt an agent’s perception and defines belief through alternative local histories. ConsensusFast proves claims about honest transitions directly. An honest participant need never decide at runtime whether it is honest.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "bythos",
+      "title": "Compositional Verification of Composite Byzantine Protocols",
+      "authors": [
+        "Qiyuan Zhao",
+        "George Pîrlea",
+        "Karolina Grzeszkiewicz",
+        "Seth Gilbert",
+        "Ilya Sergey"
+      ],
+      "year": 2024,
+      "venue": "ACM CCS 2024",
+      "identifiers": {
+        "url": "https://pirlea.net/papers/bythos-ccs24.pdf#page=5",
+        "doi": "10.1145/3658644.3690355"
+      },
+      "locators": [
+        {
+          "location": "§2.2.4, item (4), on PDF p. 5 and §2.3.3 on PDF p. 6. Algorithm 2 and §4.2.1 on PDF p. 11. The proceedings article spans pp. 34–48.",
+          "claim": "Bythos separates facts about a sent packet from facts requiring its receipt. In its broadcast example, a node can have echoed for a sender and round yet have answered a different proposal if the sender equivocated. In a separate confirmation protocol, a late participant needs to keep early submissions to ensure progress."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "verification",
+        "causal-paths",
+        "local-knowledge",
+        "event-order",
+        "protocol-refinement",
+        "receipt-evidence"
+      ],
+      "relevance": "Try two orders at the designated voter. In one, the report arrives before the voter casts its own vote. In the other, the vote comes first. Identify the step that checks both together. At a remote observer, require evidence relating the same sender, report and value before relying on an acknowledgment.",
+      "limitations": "The proof examples use ideal cryptographic primitives and explicit delivery assumptions. A local fact can remain true after more messages arrive, while the role it played in an earlier acknowledgment still needs to be established. Buffering alone cannot supply that link.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "frugal",
+      "title": "Frugal Byzantine Computing",
+      "authors": [
+        "Marcos K. Aguilera",
+        "Naama Ben-David",
+        "Rachid Guerraoui",
+        "Dalia Papuc",
+        "Athanasios Xygkis",
+        "Igor Zablotchi"
+      ],
+      "year": 2021,
+      "venue": "DISC 2021, LIPIcs 209, article 3",
+      "identifiers": {
+        "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol209-disc2021/LIPIcs.DISC.2021.3/LIPIcs.DISC.2021.3.pdf#page=11",
+        "doi": "10.4230/LIPIcs.DISC.2021.3"
+      },
+      "locators": [
+        {
+          "location": "Role definitions and §5.1 on p. 3:10. Algorithm 1, lines 21–40, and the example immediately below on p. 3:11 (PDF pp. 10–11).",
+          "claim": "The consistent broadcast receiver can deliver after seeing the same message in every slot. The slower rule checks n − f copies with the sender’s signature and excludes a conflicting signed value. A single pass over the slots can miss a concurrent conflict. The algorithm rereads empty slots until a pass fills none."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "fast-path",
+        "reliable-broadcast",
+        "quorum-intersection",
+        "event-order",
+        "local-knowledge",
+        "receipt-evidence"
+      ],
+      "relevance": "Label each fact by who could check it. A recipient can verify the signature on a copied value. Seeing no conflicting signed slot is a fact about that recipient’s scan. Likewise, learning that 5 reported a group leaves open whether 3 checked a matching vote at the time of its local action.",
+      "limitations": "The algorithm uses single-writer shared registers. Its copies can all carry the same sender’s signature. They cannot be counted as separate voters in ConsensusFast, and silence on an asynchronous channel cannot replace a register read.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "asphalion",
+      "title": "Asphalion: Trustworthy Shielding against Byzantine Faults",
+      "authors": [
+        "Ivana Vukotic",
+        "Vincent Rahli",
+        "Paulo Esteves-Veríssimo"
+      ],
+      "year": 2019,
+      "venue": "Proceedings of the ACM on Programming Languages 3 (OOPSLA), article 138",
+      "identifiers": {
+        "url": "https://ilyasergey.net/CS6213/_static/papers/asphalion.pdf#page=21",
+        "doi": "10.1145/3360564"
+      },
+      "locators": [
+        {
+          "location": "§6.6, equations (2)–(6), on p. 138:20. §6.7, Theorem 6.1, on p. 138:21. §7.2 on pp. 138:23–24 (PDF pp. 20–21 and 23–24).",
+          "claim": "The distributed lifting theorem compares two observations of trusted records. With the same owner and identifier, the underlying data agree when the system satisfies the paper’s assumptions. The proof traces both observations to their owner and applies uniqueness there. The MinBFT example spells out the assumptions needed for that step."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "verification",
+        "non-equivocation",
+        "origin-evidence",
+        "ack-binding",
+        "local-knowledge",
+        "designated-voter"
+      ],
+      "relevance": "Suppose two receivers use the same honest report locally. What forces the same voter to act in both cases? Fix that choice from the reporter and its original label, then use the uniqueness of the honest voter’s explicit vote. An ordinary use must still retain the designated voter in its group.",
+      "limitations": "The paper relies on trusted components that enforce identifier discipline even at a faulty host. ConsensusFast has no such counter. A fixed label identifies a voter, while the proof separately needs an honest local action and a binding vote before it can conclude equality.",
       "verified_at": "2026-12-15"
     }
   ]

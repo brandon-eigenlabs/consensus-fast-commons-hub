@@ -1,0 +1,38 @@
+[
+  {
+    "receiver": 3,
+    "reported": "23456",
+    "group": "02456",
+    "matching_votes": "02346",
+    "ordinary": false,
+    "own": true,
+    "accept": true
+  },
+  {
+    "receiver": 6,
+    "reported": "23456",
+    "group": "02456",
+    "matching_votes": "02346",
+    "ordinary": false,
+    "own": false,
+    "accept": false
+  },
+  {
+    "receiver": 3,
+    "reported": "23456",
+    "group": "02456",
+    "matching_votes": "0246",
+    "ordinary": false,
+    "own": false,
+    "accept": false
+  },
+  {
+    "receiver": 6,
+    "reported": "23456",
+    "group": "02356",
+    "matching_votes": "02346",
+    "ordinary": true,
+    "own": false,
+    "accept": true
+  }
+]

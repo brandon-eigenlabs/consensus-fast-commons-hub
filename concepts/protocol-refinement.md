@@ -4,7 +4,7 @@ title: "Protocol refinement"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["paxos-epr", "verified-stellar", "holistic-verification", "quorum-trees", "reconfigurable-quorums", "abstract-bft"]
+cites: ["paxos-epr", "verified-stellar", "holistic-verification", "quorum-trees", "reconfigurable-quorums", "abstract-bft", "velisarios", "bythos"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -12,6 +12,7 @@ relations:
   - { rel: related, target: submissions/66b5ac53.md }
   - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: submissions/3cefc635.md }
+  - { rel: related, target: submissions/4629e43b.md }
   - { rel: related, target: concepts/verification.md }
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/retained-evidence.md }
@@ -49,6 +50,7 @@ What permanent abstract fact follows from the receiver’s last acknowledgment?
 - [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
 - [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
 - [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
+- [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
 
 ## Papers
 

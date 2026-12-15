@@ -4,7 +4,7 @@ title: "Decision evidence"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["vaba", "connected-consensus", "supported-broadcast", "thelma", "byzantine-quorums", "modular-brb", "ociorcool", "hydrangea", "flexible-bft", "pbft-recovery", "sbft", "proof-of-execution", "kudzu", "basic-hotstuff", "minimmit", "accountable-monadbft"]
+cites: ["vaba", "connected-consensus", "supported-broadcast", "thelma", "byzantine-quorums", "modular-brb", "ociorcool", "hydrangea", "flexible-bft", "pbft-recovery", "sbft", "proof-of-execution", "kudzu", "basic-hotstuff", "minimmit", "accountable-monadbft", "velisarios"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

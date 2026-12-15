@@ -4,7 +4,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-82 curated case studies from [the 346-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+83 curated case studies from [the 347-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -90,6 +90,7 @@
 | [`36d15460`](submissions.md#s-36d15460) | Count a deferred vote when the group omits the primary | 121,621,840 | rejected |
 | [`d956fac3`](submissions.md#s-d956fac3) | Vary backup delays with the first two or three advertisements | 121,622,384 | rejected |
 | [`3cefc635`](submissions.md#s-3cefc635) | Triangle gives one report three possible groups | 121,618,432 | accepted |
+| [`4629e43b`](submissions.md#s-4629e43b) | Witness lets a designated voter check one report locally | 121,618,480 | rejected |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -1504,7 +1505,7 @@ Followed by · [`505094bd`](submissions.md#s-505094bd) · [`418b1908`](submissio
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`28602efb`](submissions.md#s-28602efb) · [`597055b7`](submissions.md#s-597055b7)
 
-Followed by · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissions.md#s-36d15460)
+Followed by · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissions.md#s-36d15460) · [`4629e43b`](submissions.md#s-4629e43b)
 
 <a name="s-505094bd"></a>
 ## Defer a vote’s value and repair a possible disagreement
@@ -1519,11 +1520,11 @@ Followed by · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissio
 
 **Test** — Use three cases for a terminal report from another follower. It can be absent, neutral or explicitly marked. Count which pairs still permit recovery of a dissenting value after a shortcut.
 
-[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Deferred vote](concepts.md#deferred-vote) · [Delayed correction](concepts.md#delayed-correction) · [Equivocation](concepts.md#equivocation) · [Excluded fault](concepts.md#excluded-fault) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Silence](concepts.md#silence) · [Wire encoding](concepts.md#wire-encoding)
+[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Deferred vote](concepts.md#deferred-vote) · [Delayed correction](concepts.md#delayed-correction) · [Equivocation](concepts.md#equivocation) · [Excluded fault](concepts.md#excluded-fault) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Silence](concepts.md#silence) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`a7704e29`](submissions.md#s-a7704e29) · [`6e19a967`](submissions.md#s-6e19a967)
 
-Followed by · [`36d15460`](submissions.md#s-36d15460) · [`3cefc635`](submissions.md#s-3cefc635)
+Followed by · [`36d15460`](submissions.md#s-36d15460) · [`3cefc635`](submissions.md#s-3cefc635) · [`4629e43b`](submissions.md#s-4629e43b)
 
 <a name="s-418b1908"></a>
 ## Hold a backup vote when the primary arrives second
@@ -1555,11 +1556,11 @@ Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissi
 
 **Test** — Try admitting the primary together with the deferred vote. Identify all three shared positions in two groups with faulty 0 and 2. Which honest message could still force the values to match?
 
-[Ack binding](concepts.md#ack-binding) · [Adoption](concepts.md#adoption) · [Deferred vote](concepts.md#deferred-vote) · [Excluded fault](concepts.md#excluded-fault) · [Origin evidence](concepts.md#origin-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Protocol refinement](concepts.md#protocol-refinement) · [Quorum intersection](concepts.md#quorum-intersection) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
+[Ack binding](concepts.md#ack-binding) · [Adoption](concepts.md#adoption) · [Deferred vote](concepts.md#deferred-vote) · [Excluded fault](concepts.md#excluded-fault) · [Origin evidence](concepts.md#origin-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Protocol refinement](concepts.md#protocol-refinement) · [Quorum intersection](concepts.md#quorum-intersection) · [Receipt evidence](concepts.md#receipt-evidence) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`505094bd`](submissions.md#s-505094bd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`6e19a967`](submissions.md#s-6e19a967)
 
-Followed by · [`3cefc635`](submissions.md#s-3cefc635)
+Followed by · [`3cefc635`](submissions.md#s-3cefc635) · [`4629e43b`](submissions.md#s-4629e43b)
 
 <a name="s-d956fac3"></a>
 ## Vary backup delays with the first two or three advertisements
@@ -1591,9 +1592,28 @@ Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
 **Test** — Allow a second participant to report for a family of groups with one common omission. If two reporters could serve both groups, can a required explicit positive from one of them rule out the overlap?
 
-[Ack binding](concepts.md#ack-binding) · [Deferred vote](concepts.md#deferred-vote) · [Johnson graph](concepts.md#johnson-graph) · [Origin evidence](concepts.md#origin-evidence) · [Protocol refinement](concepts.md#protocol-refinement) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
+[Ack binding](concepts.md#ack-binding) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Johnson graph](concepts.md#johnson-graph) · [Origin evidence](concepts.md#origin-evidence) · [Protocol refinement](concepts.md#protocol-refinement) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+Followed by · [`4629e43b`](submissions.md#s-4629e43b)
+
+<a name="s-4629e43b"></a>
+## Witness lets a designated voter check one report locally
+
+[4629e43b-63c0-4669-bf3b-9926b899825b](index.md#s-4629e43b) · 2026-12-15 · rejected · 121,618,480 ns officially · Source not linked
+
+**Mechanism** — An eligible report and its sender select 3 or 4. Ordinary uses must retain that voter. The voter can instead rely on its own explicit positive for this value. At a shared honest report, competing local uses then require incompatible votes from one actor. In a competing ordinary group the same honest actor could neither vote for the other value nor supply a neutral report.
+
+**Evidence** — Witness scored 121,618,480 ns, 48 ns slower than Triangle. In the separate public profile run it took 121,615,744 ns, 1,040 ns faster than Triangle. Lower is better.
+
+**Caveat** — The local argument needs the reachable state of the participant making the check. It cannot be transferred by a third party’s assertion. Timing, wire encodings, permitted groups and hint batches also changed. The official difference combines all these changes.
+
+**Test** — Order two local actors. For each eligible report, remove one actor from the messages available to another receiver and test whether the required group still exists.
+
+[Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Local knowledge](concepts.md#local-knowledge) · [Origin evidence](concepts.md#origin-evidence) · [Priority order](concepts.md#priority-order) · [Protocol refinement](concepts.md#protocol-refinement) · [Receipt evidence](concepts.md#receipt-evidence) · [Required vote](concepts.md#required-vote) · [Supporting group](concepts.md#supporting-group)
+
+Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd) · [`e585fa7a`](submissions.md#s-e585fa7a)
 
 ---
 

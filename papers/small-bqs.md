@@ -47,7 +47,7 @@ The protocols model correct clients and Byzantine servers. They provide safe reg
 
 - [Can a vote rule out a second shared report?](../leads/guarded-reuse.md)
 - [Which missing participant gets priority?](../leads/guard-order.md)
-- [Can the signer’s own vote replace one required remote vote?](../leads/local-signer.md)
+- [Which participant can rely on its own vote?](../leads/local-signer.md)
 
 ## Concepts
 

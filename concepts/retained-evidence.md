@@ -18,11 +18,14 @@ relations:
   - { rel: related, target: concepts/ack-binding.md }
   - { rel: related, target: concepts/protocol-refinement.md }
   - { rel: related, target: concepts/delayed-correction.md }
+  - { rel: related, target: concepts/receipt-evidence.md }
   - { rel: motivates, target: leads/retain-first.md }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/local-commit.md }
   - { rel: motivates, target: leads/late-positive.md }
   - { rel: motivates, target: leads/local-signer.md }
+  - { rel: related, target: negatives/omit-voter.md }
+  - { rel: related, target: negatives/trust-voter.md }
   - { rel: related, target: negatives/unbound-symbol.md }
   - { rel: related, target: negatives/erased-support.md }
 ---
@@ -50,6 +53,8 @@ After a switch, which honest participant can still tell a second observer about 
 
 ## Counterexamples and limits
 
+- [Ordinary use must retain the designated voter](../negatives/omit-voter.md)
+- [Another receiver cannot assume the voter is honest](../negatives/trust-voter.md)
 - [A symbol without an advertisement check can support the wrong value](../negatives/unbound-symbol.md)
 - [A single erased vote can hide an entire earlier stage](../negatives/erased-support.md)
 
@@ -70,4 +75,4 @@ After a switch, which honest participant can still tell a second observer about 
 
 ## Nearby concepts
 
-[Evidence carried into recovery](../concepts/recovery-evidence.md) · [Fallback and locks](../concepts/fallback.md) · [Adopting a preference](../concepts/adoption.md) · [Binding a vote](../concepts/binding.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Delayed correction](../concepts/delayed-correction.md)
+[Evidence carried into recovery](../concepts/recovery-evidence.md) · [Fallback and locks](../concepts/fallback.md) · [Adopting a preference](../concepts/adoption.md) · [Binding a vote](../concepts/binding.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Delayed correction](../concepts/delayed-correction.md) · [Evidence of receipt](../concepts/receipt-evidence.md)

@@ -14,6 +14,7 @@ relations:
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/causal-paths.md }
   - { rel: related, target: concepts/required-vote.md }
+  - { rel: related, target: concepts/receipt-evidence.md }
   - { rel: motivates, target: leads/local-signer.md }
 ---
 
@@ -43,10 +44,10 @@ A hash binds a specific command up to collision risk. A roster alone can fit eit
 
 ## Questions using this paper
 
-- [Can the signer’s own vote replace one required remote vote?](../leads/local-signer.md)
+- [Which participant can rely on its own vote?](../leads/local-signer.md)
 
 ## Concepts
 
-[Retaining evidence across stages](../concepts/retained-evidence.md) · [Neutral reports](../concepts/neutral-report.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Causal paths](../concepts/causal-paths.md) · [Required explicit vote](../concepts/required-vote.md)
+[Retaining evidence across stages](../concepts/retained-evidence.md) · [Neutral reports](../concepts/neutral-report.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Causal paths](../concepts/causal-paths.md) · [Required explicit vote](../concepts/required-vote.md) · [Evidence of receipt](../concepts/receipt-evidence.md)
 
 [Bibliography](../data/bibliography.json) · [BibTeX](../data/bibliography.bib) · [CSL JSON](../data/bibliography.csl.json)

@@ -4,7 +4,7 @@ title: "Local knowledge"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["flp", "dgv-best-case", "relaxed-paxos", "eventual-knowledge", "reliable-cone", "disjoint-belief", "action-preconditions", "silence", "null-messages", "unbeatable", "it-hotstuff", "paxos-epr", "byz-generals", "small-bqs"]
+cites: ["flp", "dgv-best-case", "relaxed-paxos", "eventual-knowledge", "reliable-cone", "disjoint-belief", "action-preconditions", "silence", "null-messages", "unbeatable", "it-hotstuff", "paxos-epr", "byz-generals", "small-bqs", "velisarios", "fire", "bythos", "frugal", "asphalion"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -14,6 +14,7 @@ relations:
   - { rel: related, target: submissions/45176d76.md }
   - { rel: related, target: submissions/dd0de7e3.md }
   - { rel: related, target: submissions/d63ef864.md }
+  - { rel: related, target: submissions/4629e43b.md }
   - { rel: related, target: concepts/indistinguishability.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/speculative-replies.md }
@@ -26,6 +27,7 @@ relations:
   - { rel: related, target: concepts/refusals.md }
   - { rel: related, target: concepts/deferred-vote.md }
   - { rel: related, target: concepts/excluded-fault.md }
+  - { rel: related, target: concepts/designated-voter.md }
   - { rel: motivates, target: leads/frozen-cut.md }
   - { rel: motivates, target: leads/backup-missing.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
@@ -35,6 +37,8 @@ relations:
   - { rel: motivates, target: leads/two-receivers.md }
   - { rel: motivates, target: leads/known-outside.md }
   - { rel: motivates, target: leads/local-signer.md }
+  - { rel: related, target: negatives/omit-voter.md }
+  - { rel: related, target: negatives/trust-voter.md }
   - { rel: related, target: negatives/inside-primary.md }
   - { rel: related, target: negatives/local-refusal.md }
   - { rel: related, target: negatives/absent-primary.md }
@@ -65,11 +69,13 @@ What could a receiver infer from its first two arrivals if either sender could e
 
 ## Counterexamples and limits
 
+- [Ordinary use must retain the designated voter](../negatives/omit-voter.md)
+- [Another receiver cannot assume the voter is honest](../negatives/trust-voter.md)
 - [An unresolved symbol and the primary can use up the entire intersection](../negatives/inside-primary.md)
 - [Five replies split 2, 2 and 1 can hide five votes for x elsewhere](../negatives/local-refusal.md)
 - [An early backup acknowledgment can conflict with unanimity](../negatives/absent-primary.md)
-- [A fixed missing acknowledgment leaves no universally safe roster](../negatives/four-acks.md)
-- [An earlier relay can shift the slowest receiver](../negatives/relay-floor.md)
+
+[All related entries in the concept index](../concepts.md#local-knowledge)
 
 ## Submission studies
 
@@ -78,6 +84,8 @@ What could a receiver infer from its first two arrivals if either sender could e
 - [45176d76 · Combine four equal votes with an explicit report](../submissions/45176d76.md) · accepted
 - [dd0de7e3 · An empty acknowledgement still needs a value](../submissions/dd0de7e3.md) · accepted
 - [d63ef864 · Send two batches and wait for a quorum](../submissions/d63ef864.md) · rejected
+
+[All related entries in the concept index](../concepts.md#local-knowledge)
 
 ## Papers
 
@@ -91,4 +99,4 @@ What could a receiver infer from its first two arrivals if either sender could e
 
 ## Nearby concepts
 
-[Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Speculative replies](../concepts/speculative-replies.md) · [Lean certificate and replay](../concepts/verification.md) · [Side information](../concepts/side-information.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Equivocation](../concepts/equivocation.md) · [Silence and null messages](../concepts/silence.md) · [Causal paths](../concepts/causal-paths.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Deferred votes](../concepts/deferred-vote.md) · [Excluding a known fault](../concepts/excluded-fault.md)
+[Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Speculative replies](../concepts/speculative-replies.md) · [Lean certificate and replay](../concepts/verification.md) · [Side information](../concepts/side-information.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Equivocation](../concepts/equivocation.md) · [Silence and null messages](../concepts/silence.md) · [Causal paths](../concepts/causal-paths.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Deferred votes](../concepts/deferred-vote.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Designated local voter](../concepts/designated-voter.md)
