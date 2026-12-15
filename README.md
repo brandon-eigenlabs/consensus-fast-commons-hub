@@ -18,6 +18,8 @@ In [edition 012](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/
 
 From [edition 013](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/013/#cover), vary two fast quorums and a recovery quorum. Check whether two possible fault sets can cover all common voters. Open a submission to compare the author’s listed parents, mentions in notes and the studies that cite it. The edition inventory binds the named files to their digests and semantic roles.
 
+From [edition 014](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/014/#rows), let two participants reuse a report on the same pair of rosters. Try each permission separately. Once both are enabled, identify the voters who can explain a disagreement. Four additional examples let you put a missing condition back into the rule.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.

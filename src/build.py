@@ -51,6 +51,40 @@ if ed>=13:
  d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
  assert all(r['id'][:8]in d['notes'] for r in studies)
  d['inventory']=members['inventory.json']
+if ed>=14:
+ def rowdata(obj):
+  assert hashlib.sha256(obj['source'].encode()).hexdigest()==obj['sha256']
+  out=obj['output']
+  cases={}
+  examples={'wide-five':('PPP--RR','PP-P-RR',[0,1]),
+            'two-positives':('PRP-RR-','PRP-RR-',[0,2]),
+            'two-switchers':('PPPPP--','-UUM-MM',[0,3]),
+            'unbound-zero':('PPPPP--','-UMM-MM',[2,3])}
+  for key in ('strict', *examples):
+   rec=out['rules'][key]
+   n=len(rec['descriptions'])
+   assert rec['pairs']==21*n*(n+1)//2
+   first=rec['first']
+   if key in examples:
+    assert (first['x'],first['y'],first['faults'])==examples[key]
+    i,j,a,b=rec['conflicts'][0]
+    assert (rec['descriptions'][i],rec['descriptions'][j],[a,b])==examples[key]
+   else:assert first is None and not rec['conflicts']
+   cases[key]=dict(first=first,count=len(rec['conflicts']),pairs=rec['pairs'])
+  assert [c['count'] for c in cases.values()]==[0,24,24,1248,756]
+  total=accepted=0
+  groups={}
+  for i,s in out['extensions']['per_sender'].items():
+   total+=s['checked']
+   accepted+=len(s['accepted'])
+   for u,v in s['accepted']:
+    assert all(len(g)==len(set(g))==5 and set(g)<=set('0123456') and i in g for g in (u,v))
+    groups.setdefault((u,v),[]).append(i)
+  pairs=[[u,v,i+j] for (u,v),ids in sorted(groups.items()) for i in sorted(ids) for j in sorted(ids) if i<j]
+  assert (total,accepted,len(pairs))==(772,129,51)
+  assert pairs[0]==['01234','01246','14'] and all(len(set(u)&set(v))==4 for u,v,_ in pairs)
+  return dict(cases=cases,pairs=pairs,accepted=accepted,tested=total)
+ d['rows']=rowdata(get('strict.json'))
 if ed>=12:
  a=get('binding.json')
  assert hashlib.sha256(a.pop('source').encode()).hexdigest()==a['sha256']

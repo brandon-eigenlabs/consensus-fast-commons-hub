@@ -445,3 +445,31 @@ summary{cursor:pointer;font-weight:560;color:var(--green)}
  #cvposition{font-size:13px}
 }
 @media(forced-colors:active){.cvgrid button[aria-pressed=true],.cvpresets button[aria-pressed=true]{border:2px solid Highlight}}
+
+.rwlab{container-type:inline-size}
+.rwlab .choose label{min-width:0}
+.rwlab .choose label[hidden]{display:none}
+.rwlab .choose select{min-width:0;min-height:42px;padding-inline:7px}
+#rwhelp{margin:11px 0 8px}
+#rwcontrols{display:flex;gap:7px}
+#rwcontrols label{display:flex;align-items:center;justify-content:center;gap:8px;flex:1;background:#fff;border:1px solid var(--line);border-radius:6px;cursor:pointer;min-height:42px;padding:5px 8px;font-size:14px;line-height:1.3;font-weight:600}
+#rwcontrols label:has(:checked){color:white;background:var(--deep);border-color:var(--deep)}
+#rwcontrols label:focus-within{outline:3px solid #be602d;outline-offset:2px}
+#rwcontrols input{accent-color:var(--green);width:18px;height:18px;flex-shrink:0;margin:0;cursor:pointer}
+.rwgrid{width:100%;table-layout:fixed;text-align:center;border-spacing:4px;margin:10px 0 0;font:550 15px/1.25 var(--mono)}
+.rwgrid th{color:var(--grey);font-size:14px}
+.rwgrid th:first-child{text-align:left;width:60px;font:600 14px/1.25 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+.rwgrid td{height:31px;padding:0;border-radius:5px;color:var(--grey)}
+.rwgrid td[data-role=P]{color:var(--deep);background:var(--pale)}
+.rwgrid td:is([data-role=R],[data-role=M]){color:white;background:var(--green)}
+.rwgrid td:is([data-role=U],[data-role=F]){color:#803310;background:#f6ddca}
+.rwgrid tbody tr:last-child td{height:23px}
+#rwlegend{margin:3px 0 11px}
+#rwresult{margin-top:10px;background:var(--pale);border-radius:8px;padding:13px 16px}
+#rwresult[data-split=true]{background:#f6e3d7}
+#rwresult strong{font-size:17px;line-height:1.35;display:block}
+#rwreason{margin:3px 0 0;font-size:14px;line-height:1.45}
+#rwcount{border-top:1px solid var(--line);padding-top:9px;margin:0}
+@container(max-width:520px){.rwlab .choose{display:block}.rwlab #rwpick{margin-top:9px}.rwgrid{border-spacing:2px 4px}.rwgrid th:first-child{width:48px;font-size:13px}}
+@container(max-width:335px){.rwlab .choose select{font-size:15px}.rwgrid{font-size:14px}#rwcontrols label{font-size:13px}#rwresult{padding:12px 10px}#rwresult strong{font-size:16px}}
+@media(forced-colors:active){#rwcontrols label:has(:checked){border:2px solid Highlight}}

@@ -200,6 +200,110 @@ function bindLab() {
  both.value=position([0,1]);other.value=position(examples.one);draw();
 }
 // Bits 0 through 6 name voters. The two fault sets are ordered and may overlap.
+function rowsLab(){
+ return `<div class="eyebrow">Interactive · Quorum families</div>
+ <h1>When can one row count twice?</h1>
+ <p class="lede">A row names five senders without naming a value. Try letting two senders reuse their rows, first separately and then together.</p>
+ <section class="bench rwlab" aria-label="Compare two supports">
+  <div class="choose">
+   <label>Rule to test<select id="rwcase">
+    <option value="combine">Combine permissions</option>
+    <option value="wide-five">Widen sender 5’s role</option>
+    <option value="two-positives">Accept two positives</option>
+    <option value="two-switchers">Allow two switches</option>
+    <option value="unbound-zero">Drop the primary check</option>
+   </select></label>
+   <label id="rwpick">Original → new group · senders<select id="rwpair"></select></label>
+  </div>
+  <p class="sidenote" id="rwhelp"></p>
+  <div id="rwcontrols" role="group" aria-label="Change permissions" aria-describedby="rwhelp"></div>
+  <div id="rwresult" role="status" aria-atomic="true">
+   <strong id="rwverdict"></strong><p id="rwreason"></p>
+  </div>
+  <table class="rwgrid" aria-label="Candidate reports by sender" aria-describedby="rwlegend">
+   <thead><tr><th scope="col">Sender</th>${[0,1,2,3,4,5,6].map(i=>'<th scope="col">'+i+'</th>').join('')}</tr></thead>
+   <tbody id="rwbody"></tbody>
+  </table>
+  <p class="sidenote" id="rwlegend"></p>
+  <p class="sidenote" id="rwcount"></p>
+ </section>
+ <h2>Which sender fixes the value?</h2>
+ <p>Both groups need five reports. Every honest sender has one fixed vote or one original row. Faulty senders can give a different answer to each recipient. Here the same two identities are faulty on both sides.</p>
+ <p>Two different groups of five can share three or four senders. With three in common, even one shared row could leave only two faulty votes in the overlap. With four in common, one shared row still leaves an honest voter. A second shared row can hide the split.</p>
+ <p>The regular rule needs three matching votes among five. A switch instead lets one nonprimary sender acknowledge a different value after four other nonprimary voters endorse it as the advertisement they saw from 0.</p>
+ <p class="sidenote">This diagnostic allows independent choices of votes and rows. A split means the evidence can fit two values. Establishing whether an execution reaches that state, returns or recovers requires separate arguments.</p>`+
+ actions([link(wiki+'strict.md','Derivation and examples ↗'),link(base+'strict.json','Data and Python check ↗')])+
+ menu([route('#q/shared-row-budget','Which extra group can a row support?','Check every affected pair before comparing timing.'),
+       route('#q/switch-ack-binding','What does a switch promise?','Distinguish the original vote from a later acknowledgment.'),
+       route('#switches','Compare backup voters','Explore earlier rules for switching sides.')]);
+}
+
+function bindRows(){
+ const {pairs,cases,accepted,tested}=data.rows;
+ const pick=el('rwpair'),mode=el('rwcase'),toggles=el('rwcontrols');
+ const presets={
+  'wide-five':['Let 5 reuse its row on either side','5 and 6 both sent the row 12356. Both proposed groups omit 4.',
+   'Both rows can hide the split','5 and 6 can now use the same original in both groups. Faulty 0 and 1 can back both values.',
+   'Sender 5 cannot serve both groups','Sender 5 can use 12356 on its original group or on 01235, which omits 4 and 6. Neither target fits.'],
+  'two-positives':['Let two votes suffice','The same five senders appear on both sides. Three honest senders supply the same rows.',
+   'Only the faulty senders need to vote','Both 0 and 2 can vote for each value. The other three positions carry no value.',
+   'Each side lacks a third vote','Three positive votes would require at least one honest sender to fix a single value.'],
+  'two-switchers':['Let both 1 and 2 switch','1 and 2 voted for x. The primary 0 can show y to 5 and 6.',
+   'Both values fit the reports','1 and 2 keep their votes for x and switch to y using marks from 3, 5 and 6. Faulty 3 can support both sides.',
+   'The switch lacks a fourth mark','Only three other senders mark y. The regular support for x still has five votes.'],
+  'unbound-zero':['Ignore 0’s advertisement','Honest 0 advertised y. The proposed group for x tries to count a vote from 0.',
+   'The primary can be counted against its own message','1 retains a vote for x but can switch to y with four marks. Only 2 and 3 need to equivocate.',
+   'The primary check rejects x','The group for x contains 0. Its value must match the honest primary’s advertisement of y.']
+ };
+ for(const [u,v,ids] of pairs) pick.add(new Option(u+' → '+v+' · '+ids[0]+', '+ids[1],String(pick.length)));
+ function draw(){
+  const [a,b]=Array.from(toggles.querySelectorAll('input'),x=>x.checked);
+  const demo=mode.value==='combine',rule=presets[mode.value];
+  const rec=cases[demo?'strict':mode.value];
+  let x,y,faults,title,why,note;
+  const split=demo?a&&b:a;
+  if(demo){
+   const [u,v,senders]=pairs[+pick.value], [i,j]=senders;
+   const shared=[...u].filter(t=>v.includes(t));
+   faults=shared.filter(t=>!senders.includes(t)).map(Number);
+   const role=g=>Array.from('0123456',t=>!g.includes(t)?'-':((a&&i===t)||(b&&j===t))?'R':'P').join('');
+   x=role(u);y=role(v);
+   const voters=a?j:b?i:i+' and '+j;
+   title=split?'Two different values fit':(a||b?'Sender '+voters+' rules out a split':'Two honest votes rule out a split');
+   why=split?i+' and '+j+' can reuse '+u+'. Faulty '+faults.join(' and ')+' can support both values. The remaining voters are '+[...u].find(t=>!v.includes(t))+' for x and '+[...v].find(t=>!u.includes(t))+' for y.':
+    'Four senders overlap. After the two faults and '+(a||b?'one row':'no rows')+', '+voters+' would have to vote for both x and y.';
+   note=format(accepted)+' of '+format(tested)+' single additions passed. These '+pairs.length+' examples combine two that passed separately.';
+  }else{
+   ({x,y,faults}=rec.first);
+   [title,why]=rule.slice(split?2:4,split?4:6);
+   const totals=split?rec:cases.strict;
+   note=(split?'With this change':'Under the strict rule')+', '+format(totals.count)+' of '+format(totals.pairs)+' comparisons admit a split.';
+  }
+  const meanings={R:'original row',P:'positive vote',M:'marked positive',U:'switching voter','-':'absent',F:'faulty',H:'honest'};
+  const tr=(name,s,v)=>'<tr><th scope="row">'+name+'</th>'+[...s].map((k,i)=>{
+   const cell=k==='P'?v:k==='-'?'–':k;
+   return '<td data-role="'+esc(k)+'" aria-label="Sender '+i+', '+meanings[k]+(k==='P'||k==='M'?' for '+v:'')+'">'+esc(cell)+'</td>';
+  }).join('')+'</tr>';
+  el('rwbody').innerHTML=tr('For x',x,'x')+tr('For y',y,'y')+tr('Status',Array.from('0123456',(_,i)=>faults.includes(i)?'F':'H').join(''));
+  el('rwlegend').textContent='x, y votes · '+(y.includes('U')?'M marks y · U switches':'R row')+' · F faulty · H honest · – absent';
+  el('rwresult').dataset.split=String(split);
+  el('rwverdict').textContent=title;
+  el('rwreason').textContent=why;
+  el('rwcount').textContent=note;
+ }
+ function reset(){
+  const demo=mode.value==='combine',rule=presets[mode.value];
+  el('rwpick').hidden=!demo;
+  el('rwhelp').textContent=demo?'Each digit is one sender. Select who may reuse the original row in the new group.':rule[1]+' Clear the box to restore the strict rule.';
+  const labels=demo?[...pairs[+pick.value][2]].map(i=>'Allow '+i):[rule[0]];
+  toggles.innerHTML=labels.map((label,i)=>'<label><input type="checkbox" '+(i?'':'checked')+'>'+esc(label)+'</label>').join('');
+  draw();
+ }
+ mode.onchange=pick.onchange=reset;
+ toggles.onchange=draw;
+ reset();
+}
+
 function coverAnalyze(fast,other,recovery){
  const shared=fast&other&recovery;
  const size=n=>{let k=0;for(;n;n&=n-1)k++;return k;};
@@ -787,6 +891,7 @@ function home() {
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
+ ...(data.rows?[route('#rows','When can one row count twice?','Combine two permissions that passed separately. Test four more counterexamples.')]:[]),
  ...(index.has('p/refined-quorums')?[route('#cover','Can two fault sets cover the overlap?','Change the two fast sets and the recovery set. Browse pairs of possible fault histories.')]:[]),
  ...(data.bounds?[route('#bounds','Can the final vote fit into one byte?','Choose a dictionary size and count the bits that have to arrive earlier.')]:[]),
  ...(data.switches?[route('#switches','Can two backup voters switch sides?','Pick two certificates and two faults. See which honest voter could rule out conflicting decisions.')]:[]),
@@ -851,12 +956,13 @@ function show() {
  const key=active(),r=index.get(key);
  browse(false);
  const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
- const article=!r ? (key==='home'?home():key==='cover'&&index.has('p/refined-quorums')?coverLab():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const article=!r ? (key==='home'?home():key==='rows'&&data.rows?rowsLab():key==='cover'&&index.has('p/refined-quorums')?coverLab():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
- const extra=index.has('p/refined-quorums')&&['refined-quorums','finwhale','quorum-intersection'].includes(r?.id)?menu([route('#cover','Explore Property 2','Try two fast sets, one recovery set and two possible fault histories.')]):data.bounds&&['binding','covering-design'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#bounds','Count the bits a short vote needs','Change the number of candidates and the length of the final code.')]):data.pairs&&(r?.id==='paired-comparison'||r?.concepts?.includes('paired-comparison'))?menu([route('#pairs','Test two designs on the same workload','Which gains survive a stricter threshold?')]):data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
+ const extra=data.rows&&['shared-row-budget','switch-ack-binding','federated-quorums','quorum-subsumption','quorum-families'].includes(r?.id)?menu([route('#rows','Test a shared row','Try two permissions together and restore four different guards.')]):index.has('p/refined-quorums')&&['refined-quorums','finwhale','quorum-intersection'].includes(r?.id)?menu([route('#cover','Explore Property 2','Try two fast sets, one recovery set and two possible fault histories.')]):data.bounds&&['binding','covering-design'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#bounds','Count the bits a short vote needs','Change the number of candidates and the length of the final code.')]):data.pairs&&(r?.id==='paired-comparison'||r?.concepts?.includes('paired-comparison'))?menu([route('#pairs','Test two designs on the same workload','Which gains survive a stricter threshold?')]):data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
  el('view').innerHTML=trail+article+extra+foot();
  if(key==='sets' && data.sets) bindSets();
  if(key==='opening' && data.opening) bindOpening();
+ if(key==='rows' && data.rows) bindRows();
  if(key==='cover' && index.has('p/refined-quorums')) bindCover();
  if(key==='bounds' && data.bounds) bindDictionary();
  if(key==='switches' && data.switches) bindSwitches();
@@ -865,7 +971,7 @@ function show() {
  if(key==='waves' && data.topics.indistinguishability) bindWaves();
  if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':key==='cover'?'Three quorums · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':key==='rows'?'Reusing a row · ':key==='cover'?'Three quorums · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};
