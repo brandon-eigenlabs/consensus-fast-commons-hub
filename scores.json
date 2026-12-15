@@ -5,7 +5,7 @@
   "unit": "ns",
   "direction": "lower",
   "created_through": "2026-12-15",
-  "captured": "2026-12-15 at 10:41 UTC",
+  "captured": "2026-12-15 at 11:04 UTC",
   "rows": [
     {
       "id": "b2902204-06e0-4058-b090-1cb796845d75",
@@ -2684,6 +2684,14 @@
       "date": "2026-12-15",
       "status": "rejected",
       "official_ns": 121668880,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "c5810572-b867-4991-94e4-2e43e2faf67b",
+      "date": "2026-12-15",
+      "status": "rejected",
+      "official_ns": 121663664,
       "promotion": null,
       "source_commit": null
     }

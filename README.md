@@ -1,8 +1,8 @@
 # ConsensusFast research library
 
-**Edition 005** · 47 papers · 48 case studies · 25 concepts · 19 research questions
+**Edition 006** · 54 papers · 52 case studies · 27 concepts · 22 research questions
 
-When can one short message stand for several possible quorums? Follow a count of [32,768 families of groups](rosters.md). Then try a [two-line counterexample](fragments.md) in which both receivers have enough fragments to decode.
+Five participants are still talking. The other two are silent. Can all five decide in [two message delays](two-waves.md)? Trace the same first messages in three different executions, then try [removing a sender in the third exchange](three-waves.md).
 
 [How the frontier moved](history.md) · [Comparing theorems](reading.md) · [Proof obligations](evidence.md) · [When to close a hint stream](hint-experiment.md)
 
@@ -35,7 +35,10 @@ When can one short message stand for several possible quorums? Follow a count of
 - [Reading the fast path against the agreement contract](reading.md)
 - [What recovery must remember](recovery.md)
 - [How many groups can use the same report?](rosters.md)
+- [Testing an acknowledgment shortcut across two active cliques](three-waves.md)
 - [How 25 bytes can change a vote](timing-margin.md)
+- [Can five active participants decide after two message delays?](two-waves.md)
+- [Model checks for the two-wave and three-wave arguments](wave-assumptions.md)
 
 ## What changed the critical path?
 
@@ -58,9 +61,9 @@ The diagram summarizes the roles of these paths. The [proof guide](model.md) exp
 
 ## Follow the evidence
 
-Captured 2026-12-15 at 10:41 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **326** records. Of these, **283** have scores. The lowest published value in this selection is **121,663,664 ns** ([`597055b7`](submissions.md#s-597055b7)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
+Captured 2026-12-15 at 11:04 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **327** records. Of these, **284** have scores. The lowest published value in this selection is **121,663,664 ns** ([`597055b7`](submissions.md#s-597055b7)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
 
 - **Read** the [papers](papers.md), [submission studies](submissions.md), [concept guide](concepts.md) and [research questions](leads.md).
 - **Import** [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) or the [annotated bibliography](bibliography.json).
-- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 417 nodes and 1721 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
-- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-005) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-005). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.
+- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 430 nodes and 1832 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
+- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-006) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-006). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.

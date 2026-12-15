@@ -67,7 +67,8 @@
       "fast-path",
       "external-validity",
       "fallback",
-      "recovery-evidence"
+      "recovery-evidence",
+      "communication-depth"
     ],
     "mechanism": "After exchanging inputs, each participant votes once. A receiver can return a locally validated value when every participant votes for it. The next broadcast respects a value that could already have won unanimously.",
     "evidence": "The author measured 187,374,752 ns publicly and described a two-delay return. The official score was 187,385,040 ns.",
@@ -87,7 +88,8 @@
     "concepts": [
       "fast-path",
       "quorum-intersection",
-      "fallback"
+      "fallback",
+      "indistinguishability"
     ],
     "mechanism": "A participant marks a value after seeing a quorum of matching candidates. A quorum of matching marks lets a receiver return a validated value. Lock rules carry the possible decision into reliable broadcast.",
     "evidence": "Yukon recorded 165,962,848 ns. The submission describes four message delays for the candidate-and-mark path, alongside the two-delay unanimous path.",
@@ -108,7 +110,8 @@
       "quorum-certificates",
       "quorum-intersection",
       "fallback",
-      "recovery-evidence"
+      "recovery-evidence",
+      "communication-depth"
     ],
     "mechanism": "Participants with a quorum of validated inputs can cast a ballot naming the group and a value. Matching ballots allow group members to commit. Seeing commitments from the whole group allows a decision.",
     "evidence": "The author reports a three-delay path when the five remaining senders agree on their roster. The official score was 144,232,512 ns.",
@@ -152,7 +155,8 @@
       "external-validity",
       "quorum-intersection",
       "fast-path",
-      "recovery-evidence"
+      "recovery-evidence",
+      "indistinguishability"
     ],
     "mechanism": "A sender with incomplete input delivery lists locally validated candidates up to its least observed input. A group checks matching votes and the smallest value shared by each pair of candidate lists before members commit.",
     "evidence": "The author reports reducing the withholding path from four message delays to three, with a public score of 132,339,808 ns. The official score was 132,386,032 ns.",
@@ -402,7 +406,8 @@
       "quorum-intersection",
       "external-validity",
       "fast-path",
-      "recovery-evidence"
+      "recovery-evidence",
+      "communication-depth"
     ],
     "mechanism": "Permit disjoint positive voters and eligible row senders to cover five participants, with at least one qualifying row. Keep the roster overlap checks, remove the four-voter minimum and drop a separate six-member rule that depended on that minimum.",
     "evidence": "The official score improved from 121,774,336 to 121,772,016 ns against the stated base. The author attributes a mean gain of 709.2 ns across 800 additional synthetic sets to faster decisions under withholding.",
@@ -847,7 +852,8 @@
       "fast-path",
       "input-pacing",
       "timing-margin",
-      "event-order"
+      "event-order",
+      "communication-depth"
     ],
     "parents": [
       "6dcbb17a-6a17-4aef-a532-6782a6b458e7",
@@ -935,7 +941,9 @@
       "quorum-certificates",
       "quorum-intersection",
       "intersecting-families",
-      "recovery-evidence"
+      "recovery-evidence",
+      "communication-depth",
+      "indistinguishability"
     ],
     "parents": [
       "6c890c93-917a-4e73-a84e-17a1591b184b"
@@ -1029,5 +1037,84 @@
     "evidence": "The author reports a 400 ns public improvement over 5be852ee. The crash maximum fell by 560 ns and the split maximum by 1,440 ns. The official score of 121,668,880 ns was 2,432 ns slower than the same baseline.",
     "caveat": "Two newer promotions already changed the wire format and the last hint budget. Comparing this result to the older parent measures a different question from whether it improved on the leader at validation.",
     "lead": "Use the same current control for the hint and reserve changes. Replay a late primary advertisement and record which local event commits the reserve to its first choice."
+  },
+  {
+    "id": "6b369eea-f277-47af-bf38-6f8523b7d8ba",
+    "date": "2026-12-09",
+    "score": null,
+    "status": "failed",
+    "title": "Join two coded halves before choosing the value",
+    "concepts": [
+      "erasure-coding",
+      "wire-encoding",
+      "recovery-evidence",
+      "quorum-certificates"
+    ],
+    "parents": [
+      "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
+      "8fabf5dd-4969-4fad-8b46-0c06666e72c8"
+    ],
+    "mechanism": "Each full reporter sends a two-byte tag and a coded half of each value. The note describes a deterministic choice for each pair of full lists. A receiver checks the pair choices and uses short acknowledgements for a group it has already committed to.",
+    "evidence": "The author reports a public score of 131,915,712 ns against 132,044,432 ns on bbb5a798. The public note for ee6a5a52 describes the same experiment. Both production runs stopped at setup and neither received an official score.",
+    "caveat": "The proof argument relies on two honest reporters whose lists lead to the same deterministic choice. The author tested the arithmetic separately. The tags alone cannot prove that two values agree, and a failure at setup says nothing about the proposed coding theorem.",
+    "lead": "For every competing pair of groups, find the common pair of full honest reports required by the decision rule. Test which collisions cause fallback and which would change a choice."
+  },
+  {
+    "id": "ee5b274f-6800-436b-99ba-316be343a101",
+    "date": "2026-12-10",
+    "score": 121790352,
+    "status": "rejected",
+    "title": "Let a pending vote go ahead of a short row",
+    "concepts": [
+      "event-order",
+      "timing-margin",
+      "wire-encoding"
+    ],
+    "parents": [
+      "f7899676-9274-48cf-a413-dd810326932f"
+    ],
+    "mechanism": "For a non-stub row of at most two payload bytes, wait for the second local hint delivery where the gate allows it. A vote can then enter the receiver queue ahead of the row. Long rows and several other paths keep their old schedule.",
+    "evidence": "The public score remained at 121,789,440 ns. The author reports a mean reduction of 1,055 ns across a separate sample of schedules. The official score tied the parent at 121,790,352 ns.",
+    "caveat": "A receiver that already saw the votes gains nothing from moving a short row back. A per-pair improvement can leave the maximum intact.",
+    "lead": "Count how often the first message after the last vote is a delayed row. Recheck the result after changing the short reference format."
+  },
+  {
+    "id": "bbbde05c-481d-41fa-8fa8-135af85f0e99",
+    "date": "2026-12-10",
+    "score": 121790320,
+    "status": "rejected",
+    "title": "Check row length and roster before waiting",
+    "concepts": [
+      "event-order",
+      "timing-margin",
+      "quorum-certificates"
+    ],
+    "parents": [
+      "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60"
+    ],
+    "mechanism": "Delay a one-byte row in groups containing participant 0. A second condition targets an intermediate-length row in groups containing the last participant. Both changes aim to let another handler finish first.",
+    "evidence": "The author reports no public score change and a 555 ns mean reduction on 24 additional workloads. Six withhold maxima improved and one regressed. The official score matched f3d96ad3 at 121,790,320 ns.",
+    "caveat": "A condition on payload bytes can change its meaning as compression changes. A different pair or a different scenario may set the maximum.",
+    "lead": "Record which vote overtakes which row and which receivers have recovered the same references. Then replay a later row format on the same orders."
+  },
+  {
+    "id": "c5810572-b867-4991-94e4-2e43e2faf67b",
+    "date": "2026-12-15",
+    "score": 121663664,
+    "status": "rejected",
+    "title": "Wait for one more validation before closing two streams",
+    "concepts": [
+      "hint-streaming",
+      "event-order",
+      "wire-encoding",
+      "timing-margin"
+    ],
+    "parents": [
+      "597055b7-72f8-431a-ae4d-2a0b818723b5"
+    ],
+    "mechanism": "Participants 4 and 5 close the last hint at validation 24. The ordinary budget at participant 4 also rises to eight entries. A vote can reference a value learned in the extra interval.",
+    "evidence": "The note reports a public change from 121,650,592 to 121,648,784 ns. In the twelve additional comparisons listed, three scores fell and nine were unchanged. The official run tied the promoted parent at 121,663,664 ns.",
+    "caveat": "The additional interval can make a vote smaller or put hint traffic ahead of a vote. A decrease of 1,808 ns on the public inputs did not establish a new record.",
+    "lead": "Hold the release rule fixed and vary only the cap. Then hold the cap fixed and vary the release. Measure each effect at the last receiver."
   }
 ]

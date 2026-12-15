@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-48 curated case studies from [the 326-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+52 curated case studies from [the 327-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -54,6 +54,10 @@
 | [`69b6e091`](submissions.md#s-69b6e091) | Cover five groups with one common omission | 121,773,376 | rejected |
 | [`d22f3555`](submissions.md#s-d22f3555) | Use a smaller family alongside six-person certificates | 121,770,016 | rejected |
 | [`218e05be`](submissions.md#s-218e05be) | Start the reserve vote as soon as the backup arrives | 121,668,880 | rejected |
+| [`6b369eea`](submissions.md#s-6b369eea) | Join two coded halves before choosing the value | — | failed |
+| [`ee5b274f`](submissions.md#s-ee5b274f) | Let a pending vote go ahead of a short row | 121,790,352 | rejected |
+| [`bbbde05c`](submissions.md#s-bbbde05c) | Check row length and roster before waiting | 121,790,320 | rejected |
+| [`c5810572`](submissions.md#s-c5810572) | Wait for one more validation before closing two streams | 121,663,664 | rejected |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -121,7 +125,7 @@ Earlier work · [`8621379f`](submissions.md#s-8621379f) · [`f6ff342b`](index.md
 
 **Test** — Can the same votes constrain a fallback choice without another round of messages?
 
-[External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Recovery evidence](concepts.md#recovery-evidence)
+[Communication depth](concepts.md#communication-depth) · [External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Recovery evidence](concepts.md#recovery-evidence)
 
 Earlier work · [`e59893bc`](index.md#s-e59893bc)
 
@@ -140,7 +144,7 @@ Followed by · [`fd274d59`](submissions.md#s-fd274d59)
 
 **Test** — How much of the candidate and mark evidence could travel in an earlier vote?
 
-[Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Quorum intersection](concepts.md#quorum-intersection)
+[Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Indistinguishability](concepts.md#indistinguishability) · [Quorum intersection](concepts.md#quorum-intersection)
 
 Earlier work · [`5f1975e5`](submissions.md#s-5f1975e5)
 
@@ -159,7 +163,7 @@ Followed by · [`82c90169`](submissions.md#s-82c90169)
 
 **Test** — What should a ballot carry so that different input tables can still support a common value?
 
-[Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+[Communication depth](concepts.md#communication-depth) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
 
 Earlier work · [`fd274d59`](submissions.md#s-fd274d59) · [`ddf5b2f8`](index.md#s-ddf5b2f8)
 
@@ -193,11 +197,11 @@ Earlier work · [`054999c1`](index.md#s-054999c1)
 
 **Test** — Which members must send full lists to preserve uniqueness of a group decision?
 
-[External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+[External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Indistinguishability](concepts.md#indistinguishability) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
 
 Earlier work · [`db339535`](index.md#s-db339535)
 
-Followed by · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
+Followed by · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`6b369eea`](submissions.md#s-6b369eea)
 
 <a name="s-bbb5a798"></a>
 ## Keep two honest lists and send shorter rows
@@ -216,7 +220,7 @@ Followed by · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissio
 
 Earlier work · [`08c24da9`](index.md#s-08c24da9)
 
-Followed by · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458)
+Followed by · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`6b369eea`](submissions.md#s-6b369eea)
 
 <a name="s-5818a4c9"></a>
 ## Mix full candidate lists with short prefixes
@@ -409,7 +413,7 @@ Earlier work · [`be231d85`](index.md#s-be231d85) · [`4143e18a`](index.md#s-414
 
 **Test** — What is the least evidence an eligible row can carry while still supporting uniqueness and the origin of a validated value?
 
-[External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+[Communication depth](concepts.md#communication-depth) · [External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
 
 Earlier work · [`69f7f6d4`](index.md#s-69f7f6d4)
 
@@ -777,7 +781,7 @@ Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a)
 
 **Test** — Deliver the acknowledgement first. Vary the arrival of the vote, row or full state and check that the same sender contributes at most once to each required count.
 
-[Event order](concepts.md#event-order) · [Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Quorum certificates](concepts.md#quorum-certificates) · [Recovery evidence](concepts.md#recovery-evidence) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Communication depth](concepts.md#communication-depth) · [Event order](concepts.md#event-order) · [Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Quorum certificates](concepts.md#quorum-certificates) · [Recovery evidence](concepts.md#recovery-evidence) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`19dc647e`](submissions.md#s-19dc647e) · [`5be852ee`](submissions.md#s-5be852ee)
 
@@ -799,6 +803,8 @@ Followed by · [`597055b7`](submissions.md#s-597055b7)
 [Hint streaming](concepts.md#hint-streaming) · [Split brain](concepts.md#split-brain) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`dd0de7e3`](submissions.md#s-dd0de7e3)
+
+Followed by · [`c5810572`](submissions.md#s-c5810572)
 
 <a name="s-48487466"></a>
 ## Let two reporters omit the group number
@@ -849,7 +855,7 @@ Earlier work · [`48487466`](submissions.md#s-48487466) · [`958f12bd`](index.md
 
 **Test** — Hold the four votes fixed. Move the explicit reporter through the possible positions in the retained group and record which proof rule applies.
 
-[Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+[Communication depth](concepts.md#communication-depth) · [Indistinguishability](concepts.md#indistinguishability) · [Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
 
 Earlier work · [`6c890c93`](submissions.md#s-6c890c93)
 
@@ -922,6 +928,74 @@ Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`42da6252`](index.md
 [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`5be852ee`](submissions.md#s-5be852ee)
+
+<a name="s-6b369eea"></a>
+## Join two coded halves before choosing the value
+
+[6b369eea-f277-47af-bf38-6f8523b7d8ba](index.md#s-6b369eea) · 2026-12-09 · failed · No official score · Source not linked
+
+**Mechanism** — Each full reporter sends a two-byte tag and a coded half of each value. The note describes a deterministic choice for each pair of full lists. A receiver checks the pair choices and uses short acknowledgements for a group it has already committed to.
+
+**Evidence** — The author reports a public score of 131,915,712 ns against 132,044,432 ns on bbb5a798. The public note for ee6a5a52 describes the same experiment. Both production runs stopped at setup and neither received an official score.
+
+**Caveat** — The proof argument relies on two honest reporters whose lists lead to the same deterministic choice. The author tested the arithmetic separately. The tags alone cannot prove that two values agree, and a failure at setup says nothing about the proposed coding theorem.
+
+**Test** — For every competing pair of groups, find the common pair of full honest reports required by the decision rule. Test which collisions cause fallback and which would change a choice.
+
+[Erasure coding](concepts.md#erasure-coding) · [Quorum certificates](concepts.md#quorum-certificates) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`bbb5a798`](submissions.md#s-bbb5a798) · [`8fabf5dd`](submissions.md#s-8fabf5dd)
+
+<a name="s-ee5b274f"></a>
+## Let a pending vote go ahead of a short row
+
+[ee5b274f-6800-436b-99ba-316be343a101](index.md#s-ee5b274f) · 2026-12-10 · rejected · 121,790,352 ns officially · Source not linked
+
+**Mechanism** — For a non-stub row of at most two payload bytes, wait for the second local hint delivery where the gate allows it. A vote can then enter the receiver queue ahead of the row. Long rows and several other paths keep their old schedule.
+
+**Evidence** — The public score remained at 121,789,440 ns. The author reports a mean reduction of 1,055 ns across a separate sample of schedules. The official score tied the parent at 121,790,352 ns.
+
+**Caveat** — A receiver that already saw the votes gains nothing from moving a short row back. A per-pair improvement can leave the maximum intact.
+
+**Test** — Count how often the first message after the last vote is a delayed row. Recheck the result after changing the short reference format.
+
+[Event order](concepts.md#event-order) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`f7899676`](index.md#s-f7899676)
+
+<a name="s-bbbde05c"></a>
+## Check row length and roster before waiting
+
+[bbbde05c-481d-41fa-8fa8-135af85f0e99](index.md#s-bbbde05c) · 2026-12-10 · rejected · 121,790,320 ns officially · Source not linked
+
+**Mechanism** — Delay a one-byte row in groups containing participant 0. A second condition targets an intermediate-length row in groups containing the last participant. Both changes aim to let another handler finish first.
+
+**Evidence** — The author reports no public score change and a 555 ns mean reduction on 24 additional workloads. Six withhold maxima improved and one regressed. The official score matched f3d96ad3 at 121,790,320 ns.
+
+**Caveat** — A condition on payload bytes can change its meaning as compression changes. A different pair or a different scenario may set the maximum.
+
+**Test** — Record which vote overtakes which row and which receivers have recovered the same references. Then replay a later row format on the same orders.
+
+[Event order](concepts.md#event-order) · [Quorum certificates](concepts.md#quorum-certificates) · [Timing margin](concepts.md#timing-margin)
+
+Earlier work · [`f3d96ad3`](index.md#s-f3d96ad3)
+
+<a name="s-c5810572"></a>
+## Wait for one more validation before closing two streams
+
+[c5810572-b867-4991-94e4-2e43e2faf67b](index.md#s-c5810572) · 2026-12-15 · rejected · 121,663,664 ns officially · Source not linked
+
+**Mechanism** — Participants 4 and 5 close the last hint at validation 24. The ordinary budget at participant 4 also rises to eight entries. A vote can reference a value learned in the extra interval.
+
+**Evidence** — The note reports a public change from 121,650,592 to 121,648,784 ns. In the twelve additional comparisons listed, three scores fell and nine were unchanged. The official run tied the promoted parent at 121,663,664 ns.
+
+**Caveat** — The additional interval can make a vote smaller or put hint traffic ahead of a vote. A decrease of 1,808 ns on the public inputs did not establish a new record.
+
+**Test** — Hold the release rule fixed and vary only the cap. Then hold the cap fixed and vary the release. Measure each effect at the last receiver.
+
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`597055b7`](submissions.md#s-597055b7)
 
 ---
 

@@ -64,7 +64,8 @@
     "concepts": [
       "lower-bounds",
       "probabilistic-liveness",
-      "fallback"
+      "fallback",
+      "indistinguishability"
     ],
     "result": "Every deterministic protocol for their nontrivial asynchronous consensus problem admits a nondeciding execution even when at most one process may stop.",
     "relevance": "Test an optimistic branch by delaying the message that makes it decisive. Identify the randomized step that still allows progress when the branch stays inconclusive.",
@@ -366,7 +367,8 @@
       "fast-path",
       "lower-bounds",
       "quorum-intersection",
-      "recovery-evidence"
+      "recovery-evidence",
+      "indistinguishability"
     ],
     "result": "For a protocol tolerating f faults with a two-message-delay path through t faults in the authors’ fast executions, the tight size is 3f + 2t − 1 for 1 ≤ t ≤ f when proposers can also be acceptors.",
     "relevance": "Substituting f = 2 gives seven participants for t = 1 and nine for t = 2. Examine how a later leader accounts for evidence that only a subset observed on the fast path.",
@@ -754,7 +756,8 @@
       "fallback",
       "fast-path",
       "recovery-evidence",
-      "quorum-intersection"
+      "quorum-intersection",
+      "indistinguishability"
     ],
     "result": "Four replicas suffice to exhibit two distinct failures during leader changes. Zyzzyva can choose a log incompatible with a prior decision. A progress certificate in a parameterized FaB protocol can leave no value eligible for the next proposal.",
     "relevance": "For each faster vote, write down the weakest report that a different receiver may ever see. Check whether it leaves two possible decisions. Also test a report with one preference and a conflicting certificate to see whether recovery stalls.",
@@ -1125,6 +1128,178 @@
     "relevance": "Record how many messages the slowest receiver processes, as well as total bytes. If a shortened vote needs a separate repair message, replay its arrival alongside the last votes and acknowledgments before predicting a latency improvement.",
     "limitation": "The measurements concern specific Go implementations, much larger messages and different fault models. Their observed crossover points give no numerical prediction for a 64-byte ConsensusFast input or its fixed processing charges.",
     "locator": "Version 1. Section 3, Table 3 on page 17. Section 4, Experiment 1, Figures 2–3 on pages 19–20 and Figures 5–7 on pages 22–23.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "dgv-best-case",
+    "title": "Best-Case Complexity of Asynchronous Byzantine Consensus",
+    "authors": [
+      "Partha Dutta",
+      "Rachid Guerraoui",
+      "Marko Vukolić"
+    ],
+    "year": 2005,
+    "venue": "EPFL I&C Technical Report 200499, February 2005 revision",
+    "url": "https://lpdwww.epfl.ch/upload/documents/publications/567931850DGV-feb-05.pdf",
+    "concepts": [
+      "lower-bounds",
+      "fast-path",
+      "recovery-evidence",
+      "indistinguishability",
+      "communication-depth"
+    ],
+    "result": "With one privileged proposer who is also an acceptor, two-round learning with Q failures in the favorable case requires more than 2Q + F + 2M − 2 acceptors. F and M distinguish the total and malicious failure budgets. The report gives a matching authenticated construction.",
+    "relevance": "Separate the number of failures that permit a shortcut from the number for which recovery must make progress. The same calculation with Q = F = M = 2 calls for at least nine acceptors under the report’s assumptions.",
+    "limitation": "The report assumes eventual synchrony, differentiated roles and a correct privileged proposer as the sole proposer in the favorable execution. The signed proposal in the matching construction is unavailable to ConsensusFast.",
+    "locator": "Definitions 1–3 on page 2. Section 4.2, Propositions L.4 and L.5 on page 19. Proposition Alg.4 on page 46.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "fab-paxos",
+    "title": "Fast Byzantine Consensus",
+    "authors": [
+      "Jean-Philippe Martin",
+      "Lorenzo Alvisi"
+    ],
+    "year": 2006,
+    "venue": "IEEE Transactions on Dependable and Secure Computing 3(3), pages 202–215",
+    "url": "https://www.cs.cornell.edu/lorenzo/papers/Martin06Fast.pdf",
+    "doi": "10.1109/TDSC.2006.35",
+    "concepts": [
+      "lower-bounds",
+      "fast-path",
+      "recovery-evidence",
+      "indistinguishability",
+      "communication-depth"
+    ],
+    "result": "FaB separates a favorable two-step path from recovery under a higher fault budget. Its silence definition constrains which messages are delivered to the parties outside the silent set.",
+    "relevance": "State whether a reference crash run has no first messages, delayed first messages, or a complete first exchange. These give different possibilities when trying to replay a five-party decision.",
+    "limitation": "The original optimality claim must be read with the later correction by Kuznetsov, Tonkikh and Zhang. Their formal treatment of the first round also differs. Use the explicit hypotheses of each version before moving between the numerical bounds.",
+    "locator": "Author PDF, Section VI, definitions of silent and two-step executions on page 11. Lemma 9 and the historical Theorem 1 on pages 11–12.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "bosco",
+    "title": "Bosco: One-Step Byzantine Asynchronous Consensus",
+    "authors": [
+      "Yee Jiun Song",
+      "Robbert van Renesse"
+    ],
+    "year": 2008,
+    "venue": "DISC 2008, LNCS 5218, pages 438–450",
+    "url": "https://research.cs.cornell.edu/Quicksilver/public_pdfs/52180438.pdf",
+    "doi": "10.1007/978-3-540-87779-0_30",
+    "concepts": [
+      "fast-path",
+      "fallback",
+      "quorum-intersection",
+      "communication-depth"
+    ],
+    "result": "The construction uses a strong vote count for an immediate decision and a weaker threshold to bias subsequent agreement. For identical initial values its one-step guarantees require n > 7t with faults or n > 5t when no processor fails in the favorable execution.",
+    "relevance": "Check whether every participant who misses a fast decision is nevertheless forced to enter fallback with the decided value. Distinguish pre-existing agreement on a local value from agreement reached after receiving advertisements.",
+    "limitation": "The one-step guarantee begins with unanimous inputs. Neither stated size condition holds for n = 7 and t = 2. This is a different task from deciding an externally validated value after two waves on distinct inputs.",
+    "locator": "Definitions 5–6 on page 440. Algorithm 1 on page 443. Theorems 7–8 on page 446.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "authenticated-good-case",
+    "title": "Good-case Latency of Byzantine Broadcast: A Complete Categorization",
+    "authors": [
+      "Ittai Abraham",
+      "Kartik Nayak",
+      "Ling Ren",
+      "Zhuolun Xiang"
+    ],
+    "year": 2021,
+    "venue": "ACM PODC 2021, pages 331–341",
+    "url": "https://arxiv.org/abs/2102.07240",
+    "doi": "10.1145/3465084.3467899",
+    "concepts": [
+      "lower-bounds",
+      "fast-path",
+      "reliable-broadcast",
+      "indistinguishability",
+      "communication-depth"
+    ],
+    "result": "For authenticated partially synchronous broadcast, the two-round good case requires at least 5f − 1 parties. The argument keeps track of preliminary messages when matching the visible parts of different executions. The asynchronous reliable-broadcast result has different termination requirements.",
+    "relevance": "List the exact first-wave packets already sent before an actor receives its proposal. Any argument that imitates a different fast execution must account for these preliminary transmissions as well as the final votes.",
+    "limitation": "This paper uses authentication with transferable evidence and a designated broadcaster. The lower bound uses honest-broadcaster validity in the good case. It does not directly constrain a protocol that may select any externally validated value.",
+    "locator": "Extended version v3, Theorem 5 on page 7, Theorem 7 and Figure 4 on pages 11–12, and Theorems 12–15 on pages 24–25.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "network-agnostic-validity",
+    "title": "Validity in Network-Agnostic Byzantine Agreement",
+    "authors": [
+      "Andrei Constantinescu",
+      "Marc Dufay",
+      "Diana Ghinea",
+      "Roger Wattenhofer"
+    ],
+    "year": 2025,
+    "venue": "DISC 2025, LIPIcs 356",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.24",
+    "doi": "10.4230/LIPIcs.DISC.2025.24",
+    "concepts": [
+      "external-validity",
+      "lower-bounds",
+      "probabilistic-liveness",
+      "indistinguishability"
+    ],
+    "result": "The similarity condition asks for a computable decision that remains admissible over every configuration similar to a given input configuration. Combining this condition with the relevant resilience tests characterizes the nontrivial validity properties solvable in their network-agnostic model.",
+    "relevance": "For a proposed shortcut, hold a few participants’ initial views fixed and vary all remaining inputs. Check whether the intersection of allowed outputs still contains a candidate. Local validation supplies a useful obstruction even without unanimity validity.",
+    "limitation": "The paper relates output sets to honest input configurations and considers both synchronous and asynchronous fault budgets. In ConsensusFast, validation events can arrive later and only the asynchronous contract is required.",
+    "locator": "Definition 12, Lemma 13 and Theorem 14 on page 24:15. Appendix C gives the necessity proof.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "hydrangea",
+    "title": "Hydrangea: Optimistic Two-Round Partial Synchrony with Improved Fault Resilience",
+    "authors": [
+      "Nibesh Shrestha",
+      "Aniket Kate",
+      "Kartik Nayak"
+    ],
+    "year": 2026,
+    "venue": "35th USENIX Security Symposium, pages 3677–3694",
+    "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/shrestha",
+    "concepts": [
+      "fast-path",
+      "lower-bounds",
+      "quorum-certificates",
+      "recovery-evidence",
+      "indistinguishability",
+      "communication-depth"
+    ],
+    "result": "The protocol combines an optimistic two-round path and a three-round good case for a larger fault budget. With n = 3f + 2c + k + 1 its two-round guarantee covers up to floor((c + k)/2) actual faults. Within its stated range, the lower bound rules out guaranteeing two-round broadcast for a fault budget above floor((c + k + 2)/2).",
+    "relevance": "At seven parties, f = 2 and c = k = 0, the construction guarantees the two-round case with no faults. The lower-bound proof illustrates why changing whether a sender participates in the first round matters when a second fault is silent.",
+    "limitation": "The safety and progress model distinguishes Byzantine faults and additional crashes. The construction uses authenticated partial synchrony and state machine replication. Its impossibility statement concerns designated broadcast and does not impose the same output rule as ConsensusFast.",
+    "locator": "USENIX proceedings PDF, Definitions 1–2 on PDF page 5, Theorem 3 on PDF page 6, and the protocol in Section 5 starting on PDF page 8.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "hydrozoan",
+    "title": "Hydrozoan: Latency-Adaptive DAG Consensus under Mixed Byzantine and Crash Faults",
+    "authors": [
+      "Qianyu Yu",
+      "Lefteris Kokoris-Kogias",
+      "Alberto Sonnino"
+    ],
+    "year": 2026,
+    "venue": "arXiv preprint 2609.25918",
+    "url": "https://arxiv.org/abs/2609.25918",
+    "doi": "10.48550/arXiv.2609.25918",
+    "concepts": [
+      "fast-path",
+      "quorum-intersection",
+      "recovery-evidence",
+      "verification",
+      "communication-depth"
+    ],
+    "result": "The basic and optimized DAG protocols let a fast and a regular decision rule run on the same history. The optimized variant combines n ≥ 3f + c + 2p − 1 and n ≥ 3f + 2c + 1 with a rule for handling equivocation evidence. Every later decision-round block has to preserve evidence for an earlier fast commit.",
+    "relevance": "At n = 7, f = 2 and c = 0 the optimized inequalities allow p = 1. Read the argument that fast evidence remains visible under later choices before proposing any shortcut based on six live senders.",
+    "limitation": "A receiver can check signed DAG ancestry under partial synchrony. ConsensusFast lacks such transferable histories. The authors’ Lean liveness argument takes population and synchrony of later rounds as hypotheses, unlike the challenge’s segmented-trace termination proof.",
+    "locator": "Section III for the network model. Section VI on pages 7–9. Appendix B, Lemmas 17–22 on pages 18–19. Appendix C, especially the trusted base on page 20.",
     "checked": "2026-12-15"
   }
 ]

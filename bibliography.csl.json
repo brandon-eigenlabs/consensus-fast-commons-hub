@@ -1493,5 +1493,217 @@
     "container-title": "arXiv preprint 2609.07521",
     "URL": "https://arxiv.org/abs/2609.07521",
     "DOI": "10.48550/arXiv.2609.07521"
+  },
+  {
+    "id": "dgv-best-case",
+    "type": "report",
+    "author": [
+      {
+        "family": "Dutta",
+        "given": "Partha"
+      },
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Vukolić",
+        "given": "Marko"
+      }
+    ],
+    "title": "Best-Case Complexity of Asynchronous Byzantine Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "container-title": "EPFL I&C Technical Report 200499, February 2005 revision",
+    "URL": "https://lpdwww.epfl.ch/upload/documents/publications/567931850DGV-feb-05.pdf"
+  },
+  {
+    "id": "fab-paxos",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Martin",
+        "given": "Jean-Philippe"
+      },
+      {
+        "family": "Alvisi",
+        "given": "Lorenzo"
+      }
+    ],
+    "title": "Fast Byzantine Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Dependable and Secure Computing",
+    "URL": "https://www.cs.cornell.edu/lorenzo/papers/Martin06Fast.pdf",
+    "DOI": "10.1109/TDSC.2006.35",
+    "page": "202-215",
+    "volume": "3",
+    "issue": "3"
+  },
+  {
+    "id": "bosco",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Song",
+        "given": "Yee Jiun"
+      },
+      {
+        "family": "van Renesse",
+        "given": "Robbert"
+      }
+    ],
+    "title": "Bosco: One-Step Byzantine Asynchronous Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing, 22nd International Symposium",
+    "URL": "https://research.cs.cornell.edu/Quicksilver/public_pdfs/52180438.pdf",
+    "DOI": "10.1007/978-3-540-87779-0_30",
+    "page": "438-450",
+    "collection-title": "Lecture Notes in Computer Science",
+    "volume": "5218"
+  },
+  {
+    "id": "authenticated-good-case",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Nayak",
+        "given": "Kartik"
+      },
+      {
+        "family": "Ren",
+        "given": "Ling"
+      },
+      {
+        "family": "Xiang",
+        "given": "Zhuolun"
+      }
+    ],
+    "title": "Good-case Latency of Byzantine Broadcast: A Complete Categorization",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 2021 ACM Symposium on Principles of Distributed Computing",
+    "URL": "https://arxiv.org/abs/2102.07240",
+    "DOI": "10.1145/3465084.3467899",
+    "page": "331-341"
+  },
+  {
+    "id": "network-agnostic-validity",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Constantinescu",
+        "given": "Andrei"
+      },
+      {
+        "family": "Dufay",
+        "given": "Marc"
+      },
+      {
+        "family": "Ghinea",
+        "given": "Diana"
+      },
+      {
+        "family": "Wattenhofer",
+        "given": "Roger"
+      }
+    ],
+    "title": "Validity in Network-Agnostic Byzantine Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "39th International Symposium on Distributed Computing (DISC 2025)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.24",
+    "DOI": "10.4230/LIPIcs.DISC.2025.24",
+    "page": "24:1-24:23",
+    "volume": "356",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "hydrangea",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Shrestha",
+        "given": "Nibesh"
+      },
+      {
+        "family": "Kate",
+        "given": "Aniket"
+      },
+      {
+        "family": "Nayak",
+        "given": "Kartik"
+      }
+    ],
+    "title": "Hydrangea: Optimistic Two-Round Partial Synchrony with Improved Fault Resilience",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "35th USENIX Security Symposium",
+    "URL": "https://www.usenix.org/conference/usenixsecurity26/presentation/shrestha",
+    "page": "3677-3694"
+  },
+  {
+    "id": "hydrozoan",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Yu",
+        "given": "Qianyu"
+      },
+      {
+        "family": "Kokoris-Kogias",
+        "given": "Lefteris"
+      },
+      {
+        "family": "Sonnino",
+        "given": "Alberto"
+      }
+    ],
+    "title": "Hydrozoan: Latency-Adaptive DAG Consensus under Mixed Byzantine and Crash Faults",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2609.25918",
+    "URL": "https://arxiv.org/abs/2609.25918",
+    "DOI": "10.48550/arXiv.2609.25918"
   }
 ]

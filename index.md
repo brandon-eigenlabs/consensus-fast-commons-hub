@@ -2,9 +2,9 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-Captured 2026-12-15 at 10:41 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial.
+Captured 2026-12-15 at 11:04 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial.
 
-326 records · 283 scored · 86 marked promoted. A dash means there is no official score. A score is a simulated number in nanoseconds. A link on a commit means it is in the public branch history we checked. Unlinked entries can still be located by full UUID in the challenge CLI. [Machine-readable index](scores.json) · [Interpretation](COMMONS.md)
+327 records · 284 scored · 86 marked promoted. A dash means there is no official score. A score is a simulated number in nanoseconds. A link on a commit means it is in the public branch history we checked. Unlinked entries can still be located by full UUID in the challenge CLI. [Machine-readable index](scores.json) · [Interpretation](COMMONS.md)
 
 | Date UTC | Submission UUID | Status | Official ns | Public source | Study |
 |---|---|---|---:|---|---|
@@ -97,7 +97,7 @@ Captured 2026-12-15 at 10:41 UTC via Yukon’s production CLI. This edition cove
 | 2026-12-09 | <a name="s-ee6a5a52"></a>`ee6a5a52-b7a7-409e-a1f7-db898b9a36c1` | failed | — | — | — |
 | 2026-12-09 | <a name="s-dc6679ab"></a>`dc6679ab-a27d-47d8-95a9-71891e4372b4` | failed | — | — | — |
 | 2026-12-09 | <a name="s-ba482d9d"></a>`ba482d9d-3649-41f4-91be-879f97487cf2` | failed | — | — | — |
-| 2026-12-09 | <a name="s-6b369eea"></a>`6b369eea-f277-47af-bf38-6f8523b7d8ba` | failed | — | — | — |
+| 2026-12-09 | <a name="s-6b369eea"></a>`6b369eea-f277-47af-bf38-6f8523b7d8ba` | failed | — | — | [Read](submissions.md#s-6b369eea) |
 | 2026-12-09 | <a name="s-bc8e2592"></a>`bc8e2592-9e21-45dc-a7f2-c125783693aa` | failed | — | — | — |
 | 2026-12-09 | <a name="s-90423ea9"></a>`90423ea9-0b4c-4237-aa62-916a27120a8b` | failed | — | — | — |
 | 2026-12-09 | <a name="s-4a4833a8"></a>`4a4833a8-f1c8-412d-b631-38fdb5e08b38` | failed | — | — | — |
@@ -164,11 +164,11 @@ Captured 2026-12-15 at 10:41 UTC via Yukon’s production CLI. This edition cove
 | 2026-12-10 | <a name="s-effc07b5"></a>`effc07b5-e81f-4ccf-b8bb-0f9fc068b7b9` | accepted · promoted | 121,790,688 | [4dcf3e80](https://github.com/Layr-Labs/consensus-fast-public/commit/4dcf3e807eab50fba2d038820cd96c862f00fb7f) | — |
 | 2026-12-10 | <a name="s-f7899676"></a>`f7899676-9274-48cf-a413-dd810326932f` | accepted · promoted | 121,790,352 | [ac2a72dd](https://github.com/Layr-Labs/consensus-fast-public/commit/ac2a72dd372c5165204627483299b9be5120430d) | — |
 | 2026-12-10 | <a name="s-69de32b3"></a>`69de32b3-372f-410e-a2ef-5a533c4f59de` | rejected | 121,790,352 | — | — |
-| 2026-12-10 | <a name="s-ee5b274f"></a>`ee5b274f-6800-436b-99ba-316be343a101` | rejected | 121,790,352 | — | — |
+| 2026-12-10 | <a name="s-ee5b274f"></a>`ee5b274f-6800-436b-99ba-316be343a101` | rejected | 121,790,352 | — | [Read](submissions.md#s-ee5b274f) |
 | 2026-12-10 | <a name="s-fe1de47f"></a>`fe1de47f-81c0-4129-987f-11e753afae63` | rejected | 121,824,544 | — | — |
 | 2026-12-10 | <a name="s-f3d96ad3"></a>`f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60` | accepted · promoted | 121,790,320 | [4aae42b8](https://github.com/Layr-Labs/consensus-fast-public/commit/4aae42b81983c3a494b43fcdc9608735f813c50b) | — |
 | 2026-12-10 | <a name="s-d8b9b984"></a>`d8b9b984-264a-48a8-a85f-c14f6c6aa4d7` | rejected | 121,790,320 | — | — |
-| 2026-12-10 | <a name="s-bbbde05c"></a>`bbbde05c-481d-41fa-8fa8-135af85f0e99` | rejected | 121,790,320 | — | — |
+| 2026-12-10 | <a name="s-bbbde05c"></a>`bbbde05c-481d-41fa-8fa8-135af85f0e99` | rejected | 121,790,320 | — | [Read](submissions.md#s-bbbde05c) |
 | 2026-12-10 | <a name="s-7b860f00"></a>`7b860f00-b854-47ca-bdc9-c8dc214ca205` | rejected | 121,790,320 | — | — |
 | 2026-12-10 | <a name="s-e4fae483"></a>`e4fae483-5649-4028-913b-7bca201eb7c5` | rejected | 549,545,536 | — | [Read](submissions.md#s-e4fae483) |
 | 2026-12-10 | <a name="s-48565c79"></a>`48565c79-7772-41f3-9c80-9a8160d9bd4f` | rejected | 121,790,320 | — | — |
@@ -334,6 +334,7 @@ Captured 2026-12-15 at 10:41 UTC via Yukon’s production CLI. This edition cove
 | 2026-12-15 | <a name="s-dd0de7e3"></a>`dd0de7e3-4ac4-4216-86cf-81e3707a0e8e` | accepted · promoted | 121,664,224 | [ef7c67d9](https://github.com/Layr-Labs/consensus-fast-public/commit/ef7c67d9cf0655ac64707e60602a9e6918493e4f) | [Read](submissions.md#s-dd0de7e3) |
 | 2026-12-15 | <a name="s-597055b7"></a>`597055b7-72f8-431a-ae4d-2a0b818723b5` | accepted · promoted | 121,663,664 | [1d1956da](https://github.com/Layr-Labs/consensus-fast-public/commit/1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2) | [Read](submissions.md#s-597055b7) |
 | 2026-12-15 | <a name="s-218e05be"></a>`218e05be-8593-4552-bcfc-244eb315b037` | rejected | 121,668,880 | — | [Read](submissions.md#s-218e05be) |
+| 2026-12-15 | <a name="s-c5810572"></a>`c5810572-b867-4991-94e4-2e43e2faf67b` | rejected | 121,663,664 | — | [Read](submissions.md#s-c5810572) |
 
 ---
 

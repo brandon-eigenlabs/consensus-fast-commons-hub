@@ -4,6 +4,14 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 006 · How many remote exchanges are necessary?
+
+The [two-wave example](two-waves.md) follows five active participants and two silent ones. The [third-wave variation](three-waves.md) tests a missing sender across different active groups. The [assumptions](wave-assumptions.md) identify what a formal proof would have to supply. Neither example establishes a universal simulator bound.
+
+- Seven [new sources](papers.md#dgv-best-case) range from best-case consensus to mixed-fault protocols. The glossary adds [indistinguishable histories](concepts.md#indistinguishability) and [message delays](concepts.md#communication-depth).
+- [Coded halves](submissions.md#s-6b369eea) illustrate why a failed production run and a rejected score need different descriptions. [Two row delays](submissions.md#s-ee5b274f) and a [hint schedule](submissions.md#s-c5810572) illustrate ties at different points in the competition.
+- Three [research questions](leads.md#two-waves) connect the examples to protocol tests. The [submission index](index.md) covers 327 entries as of December 15 at 11:04 UTC.
+
 ## Edition 005 · What does one honest witness know?
 
 The [roster calculation](rosters.md) counts the ways one sender’s report can fit multiple groups. In the [fragment example](fragments.md), two honest receivers agree about a shared piece of data and disagree about the value itself. The [enumeration data](intersections.json) covers both calculations.

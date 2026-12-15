@@ -4,7 +4,7 @@
 
 These are experiments, with explicit ways to disprove their usefulness. A score from a model, a public run and an official result answer different questions. Every executable change still needs the full certificate, a frozen public evaluation and a review against the [rules](https://github.com/Layr-Labs/consensus-fast-public/blob/7a4601688c8bc3511b0196e2d10d45011b8b2362/RULES.md).
 
-[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window) · [Can a revocable preference speed up a binding vote?](#provisional-recovery) · [Which events can a local checkpoint order?](#callback-order) · [When does a third sender help?](#priority-coverage) · [When does sending a flexible report early pay for its extra byte?](#roster-release) · [How many correct coordinates must two receivers share?](#coordinate-binding) · [When does a coded broadcast reduce the last receiver’s delay?](#coded-cost)
+[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window) · [Can a revocable preference speed up a binding vote?](#provisional-recovery) · [Which events can a local checkpoint order?](#callback-order) · [When does a third sender help?](#priority-coverage) · [When does sending a flexible report early pay for its extra byte?](#roster-release) · [How many correct coordinates must two receivers share?](#coordinate-binding) · [When does a coded broadcast reduce the last receiver’s delay?](#coded-cost) · [How much of a two-wave decision is fixed by three initial histories?](#two-waves) · [Can a receiver finish without a third message from one active sender?](#last-sender) · [Which earlier receipt changes the slowest receiver?](#queue-depth)
 
 <a name="commit-bridge"></a>
 ## Can an early decision survive a partial view?
@@ -290,6 +290,51 @@ These are experiments, with explicit ways to disprove their usefulness. A score 
 [Alhaddad et al. 2022](papers.md#balanced-brb) · [Albouy et al. 2023](papers.md#modular-brb) · [Wang et al. 2026](papers.md#coded-brb-benchmark) · [Locher 2026](papers.md#locher-failure) · [`53cca95d`](submissions.md#s-53cca95d) · [`799d28ca`](submissions.md#s-799d28ca) · [`597055b7`](submissions.md#s-597055b7)
 
 [Erasure coding](concepts.md#erasure-coding) · [Reliable broadcast](concepts.md#reliable-broadcast) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+
+<a name="two-waves"></a>
+## How much of a two-wave decision is fixed by three initial histories?
+
+**Conditional argument** — The same active five can see two different late validation lists. If three initial behaviors stay fixed, an observer recovering in a third execution may connect both fast decisions.
+
+**Experiment** — List what each participant knew before its first remote delivery. Change an input outside a fixed triple, couple the visible choices and check whether both fast transcripts can still share the returning observer. Repeat for all ten triples.
+
+**Keep fixed** — Construct supported finite traces for both safety comparisons. Supply a fair continuation and a positive-probability return in the middle execution. Account for all callbacks, including ideal primitives.
+
+**Stop if** a non-replayable oracle observation or dependency on an earlier response invalidates the proposed coupling.
+
+[Dutta et al. 2005](papers.md#dgv-best-case) · [Martin et al. 2006](papers.md#fab-paxos) · [Kuznetsov et al. 2021](papers.md#fast-byzantine-consensus) · [Constantinescu et al. 2025](papers.md#network-agnostic-validity) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd)
+
+[Communication depth](concepts.md#communication-depth) · [Indistinguishability](concepts.md#indistinguishability) · [Lower bounds](concepts.md#lower-bounds) · [Recovery evidence](concepts.md#recovery-evidence)
+
+<a name="last-sender"></a>
+## Can a receiver finish without a third message from one active sender?
+
+**Counterfactual test** — Eliminating one incoming packet can change what a remote participant can ever learn about the decision. A message carrying the missing information under another name still has a causal cost.
+
+**Experiment** — Compare two active groups of five that share a receiver and two other parties. Trace all dependencies of the receiver’s return. Vary the two nonshared inputs and replace the missing sender with one outside the first group.
+
+**Keep fixed** — If the two results may differ, locate the delivery, authentication guarantee or oracle outcome that breaks the replay. Show that every new fast return is respected by later fallback.
+
+**Stop if** identical recovery histories permit different fast values or the alternative group must wait an extra network delay on a required case.
+
+[Abraham et al. 2021](papers.md#authenticated-good-case) · [Shrestha et al. 2026](papers.md#hydrangea) · [Yu et al. 2026](papers.md#hydrozoan) · [Song et al. 2008](papers.md#bosco) · [`82c90169`](submissions.md#s-82c90169) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
+
+[Communication depth](concepts.md#communication-depth) · [Fast path](concepts.md#fast-path) · [Indistinguishability](concepts.md#indistinguishability) · [Recovery evidence](concepts.md#recovery-evidence)
+
+<a name="queue-depth"></a>
+## Which earlier receipt changes the slowest receiver?
+
+**Measurement design** — Two paths with equal communication depth can have different costs. A short row can occupy the handler that would otherwise process the decisive vote.
+
+**Experiment** — Mark the enqueue and service order at every required receiver. Hold the senders and candidate values fixed, then move one row, one hint and one vote separately. Report how many individual times improve and whether each maximum moves.
+
+**Keep fixed** — Keep the same voting and recovery conditions. Check local and hosted outcomes separately and keep paired comparisons for ties and regressions.
+
+**Stop if** the apparent saving depends on one favorable tie order or changes the underlying completion condition.
+
+[Song et al. 2008](papers.md#bosco) · [Locher 2026](papers.md#locher-failure) · [Wang et al. 2026](papers.md#coded-brb-benchmark) · [`ee5b274f`](submissions.md#s-ee5b274f) · [`bbbde05c`](submissions.md#s-bbbde05c) · [`c5810572`](submissions.md#s-c5810572) · [`597055b7`](submissions.md#s-597055b7)
+
+[Communication depth](concepts.md#communication-depth) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Timing margin](concepts.md#timing-margin)
 
 ---
 

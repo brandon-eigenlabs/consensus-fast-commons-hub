@@ -471,5 +471,83 @@
       "wire-encoding",
       "timing-margin"
     ]
+  },
+  {
+    "id": "two-waves",
+    "title": "How much of a two-wave decision is fixed by three initial histories?",
+    "state": "Conditional argument",
+    "why": "The same active five can see two different late validation lists. If three initial behaviors stay fixed, an observer recovering in a third execution may connect both fast decisions.",
+    "test": "List what each participant knew before its first remote delivery. Change an input outside a fixed triple, couple the visible choices and check whether both fast transcripts can still share the returning observer. Repeat for all ten triples.",
+    "obligation": "Construct supported finite traces for both safety comparisons. Supply a fair continuation and a positive-probability return in the middle execution. Account for all callbacks, including ideal primitives.",
+    "stop": "a non-replayable oracle observation or dependency on an earlier response invalidates the proposed coupling.",
+    "papers": [
+      "dgv-best-case",
+      "fab-paxos",
+      "fast-byzantine-consensus",
+      "network-agnostic-validity"
+    ],
+    "subs": [
+      "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
+      "82c90169-1fc0-46fc-9785-6b2e23631461",
+      "8fabf5dd-4969-4fad-8b46-0c06666e72c8"
+    ],
+    "concepts": [
+      "indistinguishability",
+      "communication-depth",
+      "recovery-evidence",
+      "lower-bounds"
+    ]
+  },
+  {
+    "id": "last-sender",
+    "title": "Can a receiver finish without a third message from one active sender?",
+    "state": "Counterfactual test",
+    "why": "Eliminating one incoming packet can change what a remote participant can ever learn about the decision. A message carrying the missing information under another name still has a causal cost.",
+    "test": "Compare two active groups of five that share a receiver and two other parties. Trace all dependencies of the receiver’s return. Vary the two nonshared inputs and replace the missing sender with one outside the first group.",
+    "obligation": "If the two results may differ, locate the delivery, authentication guarantee or oracle outcome that breaks the replay. Show that every new fast return is respected by later fallback.",
+    "stop": "identical recovery histories permit different fast values or the alternative group must wait an extra network delay on a required case.",
+    "papers": [
+      "authenticated-good-case",
+      "hydrangea",
+      "hydrozoan",
+      "bosco"
+    ],
+    "subs": [
+      "82c90169-1fc0-46fc-9785-6b2e23631461",
+      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
+      "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e"
+    ],
+    "concepts": [
+      "communication-depth",
+      "indistinguishability",
+      "fast-path",
+      "recovery-evidence"
+    ]
+  },
+  {
+    "id": "queue-depth",
+    "title": "Which earlier receipt changes the slowest receiver?",
+    "state": "Measurement design",
+    "why": "Two paths with equal communication depth can have different costs. A short row can occupy the handler that would otherwise process the decisive vote.",
+    "test": "Mark the enqueue and service order at every required receiver. Hold the senders and candidate values fixed, then move one row, one hint and one vote separately. Report how many individual times improve and whether each maximum moves.",
+    "obligation": "Keep the same voting and recovery conditions. Check local and hosted outcomes separately and keep paired comparisons for ties and regressions.",
+    "stop": "the apparent saving depends on one favorable tie order or changes the underlying completion condition.",
+    "papers": [
+      "bosco",
+      "locher-failure",
+      "coded-brb-benchmark"
+    ],
+    "subs": [
+      "ee5b274f-6800-436b-99ba-316be343a101",
+      "bbbde05c-481d-41fa-8fa8-135af85f0e99",
+      "c5810572-b867-4991-94e4-2e43e2faf67b",
+      "597055b7-72f8-431a-ae4d-2a0b818723b5"
+    ],
+    "concepts": [
+      "communication-depth",
+      "event-order",
+      "hint-streaming",
+      "timing-margin"
+    ]
   }
 ]
