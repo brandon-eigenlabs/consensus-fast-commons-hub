@@ -198,6 +198,137 @@ function bindLab() {
  });
  both.value=position([0,1]);other.value=position(examples.one);draw();
 }
+function switchLab(){
+ const rules=data.switches.methods;
+ const buttons=[['one','One switch'],['free','Up to two'],['tagged','Tagged']].map(([k,label])=>
+  '<button type="button" data-swrule="'+k+'" aria-pressed="'+(k==='free')+'">'+label+
+  '<small>'+format(rules[k].conflicts.length)+' conflicts</small></button>').join('');
+ const faults=[];
+ for(let i=0;i<6;i++) for(let j=i+1;j<7;j++) faults.push(option([i+','+j,i+' and '+j]));
+ return '<div class="eyebrow">Interactive · Backup votes</div><h1>Can two groups back different values?</h1>'+
+  '<p class="lede">Each group needs five reports. The two faulty voters can change their story. Can the honest voters prevent a conflict?</p>'+
+  '<section class="bench swlab" aria-label="Compare two groups of five">'+
+   '<div class="swrules" role="group" aria-label="Switch rule">'+buttons+'</div>'+
+   '<p id="swruletext"></p>'+
+   '<div class="swchoices">'+
+    '<label>Support for x<select id="swx"></select></label>'+
+    '<label>Support for y<select id="swy"></select></label>'+
+    '<label>Faulty voters<select id="swfaults">'+faults.join('')+'</select></label>'+
+   '</div>'+
+   '<div id="swgrid"></div>'+
+   '<div class="swlegend"><span><b>F</b> Faulty</span><span><b>✓</b> Fits both</span><span><b>×</b> Blocks</span><span><b>–</b> Outside</span></div>'+
+   '<div id="swverdict" role="status" aria-atomic="true"></div>'+
+   '<div id="swnav"><button type="button" id="swprev" aria-label="Previous conflict">←</button><span id="swposition"></span><button type="button" id="swnext" aria-label="Next conflict">→</button></div>'+
+   '<div id="swsamples"></div>'+
+  '</section>'+
+  '<p class="sidenote" id="swtotal"></p>'+
+  '<h2>Reading the reports</h2>'+
+  '<p>Each column follows one voter. <strong>P</strong> is a positive vote for the value on that row. <strong>L1</strong> and <strong>L2</strong> are fixed backup votes with different tags. A switch, shown as <strong>*1</strong> or <strong>*2</strong>, lets a voter acknowledge another value while keeping the original backup report and its tag.</p>'+
+  '<p><strong>E</strong> is a flexible report. This test allows two E roles to match without checking which groups the report can cover. A dash in a support row means the voter is absent from that group.</p>'+
+  '<h2>What does a conflict mean?</h2>'+
+  '<p>In a conflict, the shared honest voters could each supply a single report that fits both groups. The test compares every unordered pair of distinct supports with all 21 faulty pairs. It checks which reports can coexist. Message order and later recovery checks may still prevent two decisions.</p>'+
+  '<p class="sidenote">The numbers in the support menus are zero-based indices in the selected rule’s '+link(base+'switches.json','data and Python check')+'. Each conflict lists two support indices followed by the two faulty voters.</p>'+
+  menu([route(wiki+'switches.md','Follow the same voters through recovery','See the three histories behind the first conflict and the conditions needed to exclude it.'),route('#lab','Compare the groups alone','Try the overlap test without backup votes.')]);
+}
+function bindSwitches(){
+ const methods=data.switches.methods,root=document.querySelector('.swlab');
+ const x=el('swx'),y=el('swy'),faults=el('swfaults'),verdict=el('swverdict');
+ const names={backup:'Backup',one:'Single',two:'Double'};
+ const roles={P:'positive vote',E:'flexible report',L1:'fixed backup with tag 1',L2:'fixed backup with tag 2','*1':'switch with tag 1','*2':'switch with tag 2','-':'outside the group'};
+ const notes={
+  one:'A single switch needs four positive votes. Both groups must omit voter 0.',
+  free:'Two backup voters may switch together if three others vote for the new value. Both groups omit voter 0.',
+  tagged:'A double switch needs two tag 2 reports in the group 2–6. A backup group using tag 2 must also be 2–6. A single switch omits voter 0 for tag 1 or voter 1 for tag 2.'
+ };
+ const marks={bad:['F','faulty'],fits:['✓','fits both'],block:['×','blocks different values'],out:['–','outside the overlap']};
+ const ids=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:String(a[0]);
+ const plural=(a,singular,plural)=>a.length===1?singular:plural;
+ let current,previous,position;
+ function fits(a,b){
+  if(a==='P'||b==='P')return false;
+  if(a==='E'||b==='E')return a===b;
+  return a[1]===b[1]&&(a[0]==='*'||b[0]==='*');
+ }
+ function render(){
+  const [i,j]=[+x.value,+y.value],bad=faults.value.split(',').map(Number);
+  previous=[i,j];
+  const [a,b]=[current.supports[i].roles,current.supports[j].roles];
+  const blocked=[],ok=[];
+  const checks=a.map((r,t)=>{
+   const shared=r!=='-'&&b[t]!=='-';
+   if(bad.includes(t))return 'bad';
+   if(!shared)return 'out';
+   if(fits(r,b[t])){ok.push(t);return 'fits';}
+   blocked.push(t);return 'block';
+  });
+  const cells=(label,row)=>'<tr><th scope="row">'+label+'</th>'+row.map((r,t)=>
+   '<td data-swrole="'+esc(r)+'" class="sw-'+checks[t]+'"><span title="'+roles[r]+'">'+(r==='-'?'–':esc(r))+
+    '<span class="swspoken"> · '+roles[r]+'</span></span></td>').join('')+'</tr>';
+  el('swgrid').innerHTML='<table aria-label="Reports for two distinct values by voter"><thead><tr><th scope="col">ID</th>'+
+   a.map((_,t)=>'<th scope="col">'+t+'</th>').join('')+'</tr></thead><tbody>'+cells('x',a)+cells('y',b)+
+   '<tr><th scope="row"><span aria-hidden="true">?</span><span class="swspoken">Check</span></th>'+
+   checks.map(k=>'<td data-swcheck="'+k+'" class="sw-'+k+'"><strong aria-hidden="true">'+marks[k][0]+'</strong><span class="swspoken">'+marks[k][1]+'</span></td>').join('')+'</tr></tbody></table>';
+  let heading,detail;
+  if(blocked.length){
+   heading=plural(blocked,'Voter ','Voters ')+ids(blocked)+plural(blocked,' blocks',' block')+' this pair.';
+   const t=blocked[0],p=a[t],q=b[t];
+   detail='Voter '+t+(p===q?' would have to send '+(p==='P'?'positive':'fixed backup')+' votes for two different values.':
+     ' cannot use the same report as '+p+' for x and '+q+' for y.');
+  }else{
+   heading='Both supports fit different values.';
+   detail='The shared honest '+plural(ok,'voter is ','voters are ')+ids(ok)+'. '+
+    (ok.some(t=>a[t]==='E')?'The flexible reports can match under this test.':
+    'Each can keep the same backup report while switching.');
+  }
+  verdict.dataset.blocked=blocked.join(',');
+  verdict.dataset.case=[i,j,...bad].join(',');
+  verdict.dataset.conflict=String(!blocked.length);
+  verdict.innerHTML='<strong>'+esc(heading)+'</strong>'+esc(detail);
+  const lo=Math.min(i,j),hi=Math.max(i,j);
+  position=current.conflicts.findIndex(([s,t,f,g])=>s===lo&&t===hi&&f===bad[0]&&g===bad[1]);
+  const total=current.conflicts.length;
+  el('swposition').textContent=position<0?'Browse '+format(total)+' conflicts':'Conflict '+format(position+1)+' of '+format(total);
+  el('swtotal').textContent=format(total)+' conflicts in '+format(current.cases)+' checks across '+format(current.supports.length)+' supports. These counts depend on the rule and say nothing about how often a conflict occurs in a run.';
+ }
+ function load([i,j,f,g]){
+  x.value=i;y.value=j;faults.value=f+','+g;
+  render();
+ }
+ function choose(k){
+  current=methods[k];
+  root.dataset.rule=k;
+  for(const btn of root.querySelectorAll('[data-swrule]'))btn.setAttribute('aria-pressed',String(btn.dataset.swrule===k));
+  el('swruletext').textContent=notes[k];
+  const opts=current.supports.map((s,i)=>option([i,i+' · '+names[s.kind]])).join('');
+  x.innerHTML=opts;y.innerHTML=opts;
+  const examples=el('swsamples');
+  examples.replaceChildren();
+  el('swnav').hidden=current.conflicts.length===0;
+  if(current.conflicts.length){
+   for(const [kind,label] of [['backup','Backup vs double'],['two','Double vs double']]){
+    const rows=current.conflicts.filter(([a,b])=>[a,b].some(i=>current.supports[i].kind==='backup')===(kind==='backup'));
+    if(!rows.length)continue;
+    const btn=document.createElement('button');
+    btn.type='button';btn.dataset.swexample=kind;btn.textContent=label+' ('+format(rows.length)+')';
+    btn.onclick=()=>load(rows[0]);examples.append(btn);
+   }
+   load(current.conflicts[0]);
+  }else{
+   const a=current.supports.findIndex(s=>s.roles.join(',')==='-,L1,L1,L1,L1,L1,-');
+   const b=current.supports.findIndex(s=>k==='one'?s.roles[1]==='*1'&&s.roles[5]==='-':s.kind==='two'&&s.roles[2]==='*2'&&s.roles[5]==='*2');
+   load([a,b,3,4]);
+  }
+ }
+ x.onchange=()=>{if(x.value===y.value)y.value=previous[0];render();};
+ y.onchange=()=>{if(x.value===y.value)x.value=previous[1];render();};
+ faults.onchange=render;
+ const move=step=>{const list=current.conflicts;if(list.length)load(list[((position<0&&step<0?0:position)+step+list.length)%list.length]);};
+ el('swnext').onclick=()=>move(1);
+ el('swprev').onclick=()=>move(-1);
+ for(const btn of root.querySelectorAll('[data-swrule]'))btn.onclick=()=>choose(btn.dataset.swrule);
+ choose('free');
+}
+
 const pairNames={
  multi:'Multi',parts:'Two prefixes',quad01:'Four prefixes',unrestricted:'Relaxed filter',quad02:'Quad',shifted:'Later batch',
  cross:'Mixed reports',pause55:'Backup pacing',pause55_6:'Both delays',cross55:'Mix + 55 µs',combined:'Combined',combined_late:'Later combined'
@@ -504,6 +635,7 @@ function home() {
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
+ ...(data.switches?[route('#switches','Can two backup voters switch sides?','Pick two certificates and two faults. See which honest voter could rule out conflicting decisions.')]:[]),
  ...(data.pairs?[route('#pairs','How often does a change help?','Compare two designs on identical workloads and set the smallest difference that matters.')]:[]),
  ...(data.decoding?[route('#decode','What does a short vote mean?','Compare three encodings as hints arrive or local values change.'),route(wiki+'four-acks.md','Can one remote receiver skip a confirmation?','Test a four-acknowledgment shortcut against two ordinary decisions.')]:[]),
  ...(data.opening?[route('#opening','How two nanoseconds change a vote','Shift a sender’s timing and watch which participant speaks first.'),route(wiki+'acknowledgments.md','Can four reports justify an early reply?','Examine the Lean lemmas and a counterexample for a different sender.')]:[]),
@@ -555,18 +687,19 @@ function show() {
  const key=active(),r=index.get(key);
  browse(false);
  const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
- const article=!r ? (key==='home'?home():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const article=!r ? (key==='home'?home():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
  const extra=data.pairs&&(r?.id==='paired-comparison'||r?.concepts?.includes('paired-comparison'))?menu([route('#pairs','Test two designs on the same workload','Which gains survive a stricter threshold?')]):data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
  el('view').innerHTML=trail+article+extra+foot();
  if(key==='sets' && data.sets) bindSets();
  if(key==='opening' && data.opening) bindOpening();
+ if(key==='switches' && data.switches) bindSwitches();
  if(key==='pairs' && data.pairs) bindPairs();
  if(key==='decode' && data.decoding) bindDecode();
  if(key==='waves' && data.topics.indistinguishability) bindWaves();
  if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};

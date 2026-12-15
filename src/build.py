@@ -27,6 +27,16 @@ leads=get('leads.json')
 mentions=get('mentions.json')['edges']
 assert len(scores["rows"])+len(leads)+len(research)+len(topics)==len(graph)
 d=dict(edition=code,approval=approval,digest=edition,snapshot=scores['captured'],papers=research,studies=studies,questions=leads,topics=topics,submissions=scores['rows'],mentions=[[r['from'][:8],r['to'][:8],r['match']] for r in mentions])
+if ed>=11:
+ e=get('switches.json')
+ assert hashlib.sha256(e.pop('source').encode()).hexdigest()==e['sha256']
+ del e['output']
+ assert [len(e['methods'][k]['conflicts']) for k in ['one','free','tagged']]==[0,378,0]
+ for v in e['methods'].values():
+  n=len(v['supports'])
+  assert v['cases']==21*n*(n-1)//2 and all(len(x['roles'])==7 for x in v['supports'])
+  assert all(0<=i<j<n and 0<=x<y<7 for i,j,x,y in v['conflicts'])
+ d['switches']=e
 if ed>=10:
  e=get('pair-counts.json')
  assert e['sign']=='test minus control' and e['unit']=='ns'

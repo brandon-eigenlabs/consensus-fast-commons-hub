@@ -311,3 +311,70 @@ summary{cursor:pointer;font-weight:560;color:var(--green)}
  .pairlab .pscore{font-size:11px}
  .plegend i{display:block;margin-bottom:4px}
 }
+
+.swlab{container-type:inline-size}
+.swrules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;padding:4px;background:#fff;border:1px solid var(--line);border-radius:8px}
+.swrules button{font-size:15px;font-weight:600;border-radius:5px;padding:7px 2px;line-height:1.32;overflow-wrap:anywhere}
+.swrules small{display:block;margin-top:3px;font-size:13px;font-weight:450;color:var(--grey)}
+.swrules button[aria-pressed=true]{background:var(--deep);color:#fff}
+.swrules button[aria-pressed=true] small{color:#c5f1d6}
+#swruletext{margin:14px 0;font-size:15px;line-height:1.45}
+.swchoices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.swchoices label{display:block;color:var(--grey);font-size:14px;font-weight:550}
+.swchoices select{display:block;width:100%;font-size:16px;min-height:42px;font-weight:500;color:var(--ink);padding:7px;margin-top:4px}
+#swgrid table{table-layout:fixed;border-collapse:separate;border-spacing:4px 3px;width:100%;margin:12px auto 0;text-align:center;font:550 15px/1.4 var(--mono)}
+#swgrid th{color:var(--grey);font-size:14px}
+#swgrid th:first-child{width:36px}
+#swgrid tbody th{color:var(--ink);font:italic 20px var(--serif)}
+#swgrid tbody tr:last-child th{font:14px var(--mono);color:var(--grey)}
+#swgrid td{height:37px;border-radius:5px;background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
+#swgrid td.sw-fits{color:var(--green);background:#deeae3;box-shadow:none}
+#swgrid td.sw-bad{color:#803310;background:#f8dfcd;box-shadow:none}
+#swgrid td.sw-block{background:var(--deep);color:white;box-shadow:none}
+#swgrid td[data-swrole="-"],#swgrid td[data-swcheck=out]{color:var(--grey);box-shadow:none;background:transparent}
+#swgrid td[data-swcheck]{height:23px;font-size:14px;background:transparent;box-shadow:none}
+#swgrid td[data-swcheck=block]{color:var(--deep);font-size:19px}
+.swspoken{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.swlegend,#swsamples,#swnav{display:flex;flex-wrap:wrap;align-items:center;justify-content:center}
+.swlegend{font-size:13px;color:var(--grey);gap:3px 18px;margin:3px 0 14px}
+.swlegend b{font:600 14px var(--mono);color:var(--ink)}
+.swlegend b:first-child{margin-right:2px}
+#swverdict{font-size:15px;line-height:1.46;border-radius:6px;padding:13px 16px;background:var(--pale);overflow-wrap:anywhere}
+#swverdict strong{display:block;font-size:16px;margin-bottom:2px}
+#swverdict[data-conflict=true]{background:#f6e3d7}
+#swnav{margin-top:13px;gap:12px}
+#swnav[hidden]{display:none}
+#swnav button{background:white;border:1px solid #c2cdc7;width:44px;height:44px;border-radius:50%;font-size:20px;line-height:1}
+#swposition{min-width:20ch;text-align:center;font:13px var(--mono)}
+#swsamples{gap:0 19px}
+#swsamples button{font-size:14px;min-height:42px;text-decoration:underline;text-underline-offset:4px;color:var(--green)}
+#swsamples button:hover{color:var(--warm)}
+#swsamples:not(:empty){margin:3px 0 -9px}
+@container (max-width:465px){
+ .swchoices{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .swchoices label:last-child{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:8px}
+ .swchoices label:last-child select{max-width:calc(50% - 4px);margin:0}
+ .swchoices label{font-size:13px}
+ .swchoices select{padding:5px}
+ .swrules button{font-size:14px}
+ .swrules small{font-size:12px}
+ #swgrid table{border-spacing:2px;font-size:14px}
+ #swgrid th:first-child{width:22px}
+ #swgrid td{height:32px}
+ #swverdict{font-size:14px;padding:11px}
+ #swverdict strong{font-size:15px}
+ .swlegend{font-size:12px;gap:2px 9px}
+ #swsamples button{font-size:13px}
+}
+@container (max-width:330px){
+ .swrules button{font-size:12px}
+ .swrules small{font-size:11px}
+ .swlegend{gap:2px 7px;font-size:11px}
+ .swlegend b{font-size:12px}
+ #swruletext{font-size:14px}
+ #swsamples{justify-content:space-between;gap:0 4px}
+ #swsamples button{flex:1;line-height:1.3;min-height:48px;font-size:12px;text-underline-offset:2px}
+ #swnav{gap:4px}
+ #swposition{min-width:0;max-width:55%;flex-grow:1;font-size:12px}
+ .swchoices select{font-size:15px;padding:3px}
+}
