@@ -1,0 +1,733 @@
+# Experiments worth running
+
+[Individual questions](leads/README.md) · [Counterexamples and tests](negatives/README.md)
+
+[Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
+
+These are experiments, with explicit ways to disprove their usefulness. A score from a model, a public run and an official result answer different questions. Every executable change still needs the full certificate, a frozen public evaluation and a review against the [rules](https://github.com/Layr-Labs/consensus-fast-public/blob/7a4601688c8bc3511b0196e2d10d45011b8b2362/RULES.md).
+
+[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window) · [Can a revocable preference speed up a binding vote?](#provisional-recovery) · [Which events can a local checkpoint order?](#callback-order) · [When does a third sender help?](#priority-coverage) · [When does sending a flexible report early pay for its extra byte?](#roster-release) · [How many correct coordinates must two receivers share?](#coordinate-binding) · [When does a coded broadcast reduce the last receiver’s delay?](#coded-cost) · [How much of a two-wave decision is fixed by three initial histories?](#two-waves) · [Can a receiver finish without a third message from one active sender?](#last-sender) · [Which earlier receipt changes the slowest receiver?](#queue-depth) · [Can the explicit roster itself select a safe family?](#family-tag) · [Does recovery actually need the same honest witness?](#triple-view) · [When does concentrating the short role help?](#concentration) · [Can two advertisements stay in the same order under a larger shift?](#first-offset) · [What does a reply still permit its sender to do?](#frozen-cut) · [Can a reply exclude a rival without hearing the last voter?](#backup-missing) · [Can two full votes share a short representation?](#hint-ambiguity) · [Can a small difference between sets still need a large edit sketch?](#row-distance) · [Can one remote observer return with only four confirmations?](#four-replies) · [Can another batch speed up the last vote?](#last-hint) · [When does a lower mean hide more slow cases?](#paired-tail) · [Which contested votes are worth delaying?](#useful-traffic) · [Which receiver can use a relay that is one report short?](#relay-target) · [Can one positive voter combine reports from two different groups?](#row-combination) · [When can a backup voter acknowledge a different proposal?](#switch-witness) · [Can a sample guide timing without weakening the agreement test?](#sampling-guard) · [Which participant actually sets the time of the last return?](#delivery-gap) · [When can one byte bind a vote?](#final-code) · [Who supplies the missing bytes after a return?](#after-output) · [Can two faster hint schedules slow each other down?](#hint-coupling) · [Can two possible fault sets cover the common witnesses?](#two-histories) · [What makes an omitted vote recoverable?](#symbolic-vote) · [Is one early report more useful than two?](#two-early-rows) · [Which additional roster can a row safely name?](#shared-row-budget) · [What does a short acknowledgment certify after a switch?](#switch-ack-binding) · [When can silence stand in for a neutral report?](#neutral-versus-absent)
+
+<a name="commit-bridge"></a>
+## Can an early decision survive a partial view?
+
+**Proof obligation** — A single receiver may decide while another receiver sees only fragments. Counting a sender once is necessary, yet the sender may be allowed to support different phases with different meanings.
+
+**Experiment** — Enumerate pairs of size-five sender sets. Put both faulty identities in the intersection, delay one honest message to a second receiver and follow the fallback candidates still allowed. Specify the honest transition that excludes a conflicting value.
+
+**Keep fixed** — Preserve local validation, distinct senders and the invariant linking an early commit to every later fallback choice.
+
+**Stop if** one reachable honest state supports both a decided value and an incompatible fallback candidate.
+
+[Bracha 1987](papers.md#bracha) · [Fischer et al. 1985](papers.md#flp) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169)
+
+[Fallback](concepts.md#fallback) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection)
+
+<a name="hint-break-even"></a>
+## Does a shorter row justify a separate hint?
+
+**Testable** — The hint can arrive before the row and still delay another message. The fixed cost of handling one message can exceed the transmission cost saved by a short reference.
+
+**Experiment** — Compare explicit rows, a single candidate batch, and incremental batches. Hold the value ordering constant. Measure the last honest commit in each fault pair, messages handled before it, bytes and stalled references. Include reversed, delayed and missing hint deliveries.
+
+**Keep fixed** — Every decoded reference selects the intended value. A missing reference can be repaired by a full row or the general protocol.
+
+**Stop if** the change lowers total bytes but increases the weighted maxima, or decoding depends on delivery order that the proof does not require.
+
+[Cachin et al. 2005](papers.md#cachin-tessaro-avid) · [Civit et al. 2024](papers.md#hash-ext) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29)
+
+[Dispersal](concepts.md#dispersal) · [Hint streaming](concepts.md#hint-streaming) · [Wire encoding](concepts.md#wire-encoding)
+
+<a name="delay-reveal"></a>
+## What work can precede reconstruction?
+
+**Mechanism supported** — Starting a share earlier can overlap independent work. The same reasoning does not automatically apply to learning the random output.
+
+**Experiment** — Draw the dependencies between dealer selection, share delivery, candidate availability and reconstruction. Move one independent action at a time. Compare statistical progress under delayed honest inputs as well as the public profile.
+
+**Keep fixed** — Maintain the common-candidate argument before the adversary can use any revealed rank to change the eligible set.
+
+**Stop if** the success argument depends on the scheduler keeping a revealed rank hidden or following a favorable delivery order.
+
+[Das et al. 2024](papers.md#das-setup-free) · [Canetti et al. 1993](papers.md#canetti-rabin) · [Freitas et al. 2022](papers.md#approximate-coin) · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f)
+
+[Common coin](concepts.md#common-coin) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Secret sharing](concepts.md#secret-sharing)
+
+<a name="broadcast-transfer"></a>
+## When can an optimistic broadcast result help?
+
+**Open reduction** — A broadcast latency theorem counts delays to deliver one sender’s value. ConsensusFast has several possible senders and needs a single valid choice.
+
+**Experiment** — For each proposed shortcut, identify the sender, delivery event and optimistic premise. Construct two executions where different senders satisfy that premise at different recipients. Show exactly where the competing choices are reconciled.
+
+**Keep fixed** — A combined protocol must maintain agreement across sender instances and eventual progress through fallback under the frozen contract.
+
+**Stop if** agreement requires a distinguished honest sender or a transferable signature that the contract does not supply.
+
+[Abraham et al. 2022](papers.md#abraham-ren-xiang) · [Bracha 1987](papers.md#bracha) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5)
+
+[Fast path](concepts.md#fast-path) · [Lower bounds](concepts.md#lower-bounds) · [Reliable broadcast](concepts.md#reliable-broadcast)
+
+<a name="one-extra-event"></a>
+## How much can a delayed close save?
+
+**Exploratory model** — An empty closing hint still takes a message step. An early sender may be able to fold one additional value into the same batch. In the five-sender test the sign of the effect depends on how many validations remain.
+
+**Experiment** — Compare the original policy to a one-event hold only for earlier three-batch roles that have already sent two batches. Test a stalled validator, long descending ranks, a late packet and competing senders. Separate this change from any new short code.
+
+**Keep fixed** — Keep a decodable row available on demand. Keep the second self-delivery, exact prefix checks and an explicit repair message.
+
+**Stop if** a row must wait for a validation that need never happen, or a saved byte costs a new step at the slowest receiver.
+
+[Locher 2026](papers.md#locher-failure) · [Locher 2025](papers.md#locher-broadcast) · [`799d28ca`](submissions.md#s-799d28ca) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a)
+
+[Hint streaming](concepts.md#hint-streaming) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Wire encoding](concepts.md#wire-encoding)
+
+<a name="quiet-check"></a>
+## Can a local event release an already eligible row?
+
+**Candidate design** — A node may have a quorum of five validated inputs before the local hint that would release a row. One scheduled service opportunity could revisit that guard sooner. Additional work may instead compete with a useful input.
+
+**Experiment** — Let the sender arm one callback before its first hint. Record the number of distinct inputs. Only an unchanged five-entry validated set can use the new trigger. Compare which cases actually change their last honest commit. Delay the callback indefinitely in the proof analysis and vary its relative order in the model.
+
+**Keep fixed** — Require the existing readiness predicate. Neither the event nor its contents add a voter, certify a missing peer or prove elapsed network time. The general fallback must remain available.
+
+**Stop if** a repeated packet can advance quorum, or a caller can arm unbounded requests. Reject an improvement to a local queue if the end-to-end score regresses consistently.
+
+[Bertrand et al. 2019](papers.md#round-rigid-verification) · [Cachin et al. 2021](papers.md#revisiting-binary-consensus) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`6dcbb17a`](submissions.md#s-6dcbb17a)
+
+[Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Verification](concepts.md#verification)
+
+<a name="collision"></a>
+## What does a two-byte rank erase?
+
+**Codec test** — A rank derived from one varying word can have perfect separation while two coordinated changes cancel. Compact row filters can introduce distinct collisions of their own.
+
+**Experiment** — Hold the prefix fixed and vary each aligned word, then change two positions together. Round-trip the entire byte string at odd and even lengths and send conflicting prefixes before delivering the full values.
+
+**Keep fixed** — Full-byte equality decides identity. Transmit enough information to invert the first word and preserve an explicit encoding outside the short format.
+
+**Stop if** one decoded vote or list can change its meaning when the matching hint arrives out of order.
+
+[Civit et al. 2024](papers.md#hash-ext) · [Komatovic et al. 2026](papers.md#reducer) · [`63a94a20`](submissions.md#s-63a94a20) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`9dbbeab7`](submissions.md#s-9dbbeab7)
+
+[External validity](concepts.md#external-validity) · [Rank ordering](concepts.md#rank-ordering) · [Wire encoding](concepts.md#wire-encoding)
+
+<a name="fast-rbc"></a>
+## Does the broadcast optimism budget transfer?
+
+**Open proof question** — At seven nodes an honest broadcaster plus five behaving peers is stronger than an honest broadcaster with two arbitrary faulty peers. One-step differences in delivery bounds are easy to misattribute.
+
+**Experiment** — Make a table of who is assumed responsive in each fast delivery proof. Replace each delivery event with the exact local state it would yield in multi-valued agreement. Test a delayed second sender and different first-delivery times.
+
+**Keep fixed** — Separate honest-sender completion, delivery spread and agreement latency. Identify the distinct evidence that fixes one value across recipients.
+
+**Stop if** a proof step assumes that every honest party first heard from the same designated sender.
+
+[Shrestha et al. 2025](papers.md#opt-rbc) · [Polyanskii 2026](papers.md#paired-witness-broadcast) · [Kuznetsov et al. 2021](papers.md#fast-byzantine-consensus) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`3fda565a`](submissions.md#s-3fda565a)
+
+[Fast path](concepts.md#fast-path) · [Lower bounds](concepts.md#lower-bounds) · [Quorum intersection](concepts.md#quorum-intersection) · [Reliable broadcast](concepts.md#reliable-broadcast)
+
+<a name="sender-mask"></a>
+## Can an incremental sender mask preserve every certificate choice?
+
+**Equivalence test** — A receiver may already have a positive vote when it records a row from the same faulty source. A count of three votes and two rows covers anywhere from three to five senders.
+
+**Experiment** — For a fixed roster of five, pair every three-voter set with every two-row set. Compare a mask of distinct senders with the list implementation after each arrival. Then vary the roster, prefix role, local sender and candidate. Compare the selected ballot as well as the Boolean guard.
+
+**Keep fixed** — Preserve the roster-specific checks, one contribution per sender to coverage, eligible row content and the original order when more than one target qualifies. A mask indexes evidence. The receiver still checks the evidence itself.
+
+**Stop if** two histories that share a cache entry admit different ballots, or maintaining the cache costs more than the saved scans.
+
+[Bertrand et al. 2026](papers.md#finite-counter-verification) · [Abraham et al. 2024](papers.md#crusader-rounds) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`663430bd`](submissions.md#s-663430bd) · [`6dcbb17a`](submissions.md#s-6dcbb17a)
+
+[Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Verification](concepts.md#verification)
+
+<a name="pending-nomination"></a>
+## Would retaining an unresolved nomination save a full vote?
+
+**Receiver experiment** — An indexed nomination needs an earlier hint. A later empty vote needs that nomination. If either dependency arrives late, a receiver can miss a compact vote and wait for the full resend.
+
+**Experiment** — Compare four receiver policies that keep neither, either or both pending references for one eligible sender. Exercise all orders of a hint, an indexed nomination and an empty vote. Add a full resend, a repeated index, conflicting values and an absent hint. Count votes resolved before repair, memory held and the last honest commit.
+
+**Keep fixed** — Anchor each pending reference to the original sender and exact index. Preserve the first recorded vote, keep the full resend available and check that a late resolution preserves the sender’s nomination and vote invariants. Bound pending state even when a sender never completes.
+
+**Stop if** an ambiguous dependency supplies a vote, pending work can block recovery, or no reordered dependency occurs before a measured bottleneck.
+
+[Attiya et al. 2026](papers.md#supported-broadcast) · [Abraham et al. 2025](papers.md#graded-dispersal) · [Abraham et al. 2025](papers.md#abel) · [`53cca95d`](submissions.md#s-53cca95d) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`3fda565a`](submissions.md#s-3fda565a)
+
+[Fallback](concepts.md#fallback) · [Hint streaming](concepts.md#hint-streaming) · [Verification](concepts.md#verification) · [Wire encoding](concepts.md#wire-encoding)
+
+<a name="binding-prefix"></a>
+## At which event does a single recovery value become inevitable?
+
+**Proof question** — Two complete histories can each satisfy agreement yet choose different values after exactly the same early events. An optimization that treats that earlier state as binding must rule out the second continuation.
+
+**Experiment** — Save a global execution prefix at the first local ballot, the first group decision and the first validated return. At each cut, keep all hidden sender state fixed. Branch only on legal later deliveries, faulty actions and still-unrevealed choices. Search for two continuations yielding different honest returns.
+
+**Keep fixed** — State precisely which proposed action needs binding. For that action, prove one candidate survives every continuation or retain the slower recovery rule. Prove progress separately under each fair continuation.
+
+**Stop if** two continuations of the same prefix lead to different return values at a point the change treats as binding.
+
+[Abraham et al. 2022](papers.md#binding-crusader) · [Attiya et al. 2024](papers.md#connected-consensus) · [Abraham et al. 2024](papers.md#crusader-rounds) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`0b3c1c09`](submissions.md#s-0b3c1c09)
+
+[Fallback](concepts.md#fallback) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Quorum certificates](concepts.md#quorum-certificates) · [Split brain](concepts.md#split-brain)
+
+<a name="pace-counterfactual"></a>
+## Does a pacing rule still recover if useful arrival orders disappear?
+
+**Scheduling test** — A progress estimate can often identify when the minimum has probably arrived. A proof that relies on the next helpful order recurring needs a probability law for delivery.
+
+**Experiment** — Fix proposal bytes and the permitted random choices for paired finite prefixes. Keep the earliest low-ranked advertisement just outside the observer’s decision window in one prefix. Deliver it first in the other. Complete both fairly and compare nominations, local locks, delayed validations and time to recovery. Repeat across receiver positions.
+
+**Keep fixed** — Keep the scheduling estimate out of the evidence for agreement and the probability source for liveness. Derive a fresh progress bound for every allowed schedule if the optimization changes recovery.
+
+**Stop if** the proof assumes that an enabled link will win a delivery lottery, or a permitted arrival order leaves the recovery path permanently disabled.
+
+[Danezis et al. 2025](papers.md#random-asynchrony) · [Bertrand et al. 2019](papers.md#round-rigid-verification) · [Abraham et al. 2022](papers.md#binding-crusader) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`36130759`](submissions.md#s-36130759) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`3fda565a`](submissions.md#s-3fda565a)
+
+[Fallback](concepts.md#fallback) · [Input pacing](concepts.md#input-pacing) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Progress estimation](concepts.md#progress-estimation)
+
+<a name="trailer-window"></a>
+## How much queue variation can a priority vote tolerate?
+
+**Timing experiment** — A shorter opening frame can move a trailing vote ahead of a local checkpoint after five copies. Shortening it further can put the vote ahead even after six copies. Either crossover can change which proposal an honest receiver prefers.
+
+**Experiment** — Hold other protocol choices fixed. For each receiver, measure when the validated opening, the trailing message and the local hint are processed. Vary frame length, independent release delays and one competing frame. Record both signed margins, divergent early votes, recovery frequency and the maximum last honest commit by behavior.
+
+**Keep fixed** — Use local events only for scheduling. Prove every selected sender belongs to the locally validated input set. Keep the quorum, lock and recovery arguments valid when the intended event order never occurs.
+
+**Stop if** a faster median hides a slower behavior maximum, or a proposal is treated as widely delivered solely from a local ordering observation.
+
+[Danezis et al. 2025](papers.md#random-asynchrony) · [Attiya et al. 2024](papers.md#connected-consensus) · [`7f439355`](submissions.md#s-7f439355) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`28c427b2`](submissions.md#s-28c427b2) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856)
+
+[Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Timing margin](concepts.md#timing-margin)
+
+<a name="provisional-recovery"></a>
+## Can a revocable preference speed up a binding vote?
+
+**Partial proof for a fixed primary** — A receiver might save one handler by using a provisional endorsement. A change of preference then leaves different evidence at the receiver and at the endorsing participant.
+
+**Experiment** — Replay the example in the recovery study. Keep the endorsement, actual vote, group state and candidate as four separate facts. Vary which participant can decide, which senders a weak quorum can count, and whether the original endorser may stay silent.
+
+**Keep fixed** — Show that every possible early return excludes every different honest candidate. Give a separate termination argument for an honest endorser whose vote never reaches a particular recipient before recovery starts.
+
+**Stop if** a conflicting candidate remains possible, or the change requires a later message from a possibly silent sender.
+
+[Abraham et al. 2017](papers.md#revisiting-recovery) · [Abraham et al. 2018](papers.md#thelma) · [Gelashvili et al. 2022](papers.md#ditto) · [Attiya et al. 2024](papers.md#connected-consensus) · [Kotla et al. 2009](papers.md#zyzzyva) · [Gupta et al. 2021](papers.md#proof-of-execution) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`82c90169`](submissions.md#s-82c90169) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
+
+[Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Speculative replies](concepts.md#speculative-replies)
+
+<a name="callback-order"></a>
+## Which events can a local checkpoint order?
+
+**Timing test** — The order in which a node receives two events can differ from the order in which it processes them. The distinction matters if one of them is meant to end a waiting period.
+
+**Experiment** — Start with several pending validations, enqueue one authenticated message and then one local callback. Compare a physical self-message against a callback at the same trigger. Record queue insertions, processing order, the chosen proposal and the time of the last honest decision.
+
+**Keep fixed** — A control event may change when a node looks for evidence. It must not contribute a sender to a quorum. Check that recovery still runs if the checkpoint arrives before every useful packet.
+
+**Stop if** the wait no longer distinguishes which earlier messages have been handled, or requires a primitive to produce output outside its contract.
+
+[Huang et al. 2025](papers.md#chitu) · [Qiu et al. 2026](papers.md#suredistrib) · [Danezis et al. 2025](papers.md#random-asynchrony) · [`28c427b2`](submissions.md#s-28c427b2) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
+
+[Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Timing margin](concepts.md#timing-margin)
+
+<a name="priority-coverage"></a>
+## When does a third sender help?
+
+**Communication experiment** — Three distinct advertisers include an honest one in a seven-member committee with two faults. This observation alone cannot say what two receivers see in common.
+
+**Experiment** — Compare a fixed third advertiser to a third choice selected by prior evidence. Vary which two senders are silent and vary the order of local validations independently. Measure how often a proposed value reaches enough receivers to shorten the final vote.
+
+**Keep fixed** — Show that an honest observer never adopts an unvalidated value and that recovery works even if the selected advertisements reach disjoint groups first.
+
+**Stop if** the selection needs a trusted committee signal, or more coverage saves bytes without improving the worst completion.
+
+[Sony et al. 2024](papers.md#prioritized) · [Chen 2024](papers.md#ocior) · [Das et al. 2024](papers.md#das-setup-free) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
+
+[External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Input pacing](concepts.md#input-pacing) · [Leader election](concepts.md#leader-election)
+
+<a name="roster-release"></a>
+## When does sending a flexible report early pay for its extra byte?
+
+**Paired protocol experiment** — An explicit group number costs a byte but may let a sender release its report while waiting for a trailing advertisement. A later receiver might use a different eligible group.
+
+**Experiment** — Test a fixed group and a family with identical packet lengths. Then delay the flexible report until the fixed report could have been sent. Repeat with and without the group number. Check every pair of permitted interpretations and every placement of both faults.
+
+**Keep fixed** — Prove that the reporting identity is counted once, that every competing interpretation shares enough other honest evidence and that the full recovery path needs no cooperation from that reporter.
+
+**Stop if** either interpretation can leave conflicting values open in recovery, or all timing gains disappear with the same message lengths.
+
+[Erdős et al. 1961](papers.md#erdos-ko-rado) · [Malkhi et al. 1998](papers.md#byzantine-quorums) · [Abraham et al. 2017](papers.md#revisiting-recovery) · [`48487466`](submissions.md#s-48487466) · [`113c5b72`](submissions.md#s-113c5b72) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`69b6e091`](submissions.md#s-69b6e091) · [`d22f3555`](submissions.md#s-d22f3555) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`7a2ce48d`](submissions.md#s-7a2ce48d)
+
+[Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+
+<a name="coordinate-binding"></a>
+## How many correct coordinates must two receivers share?
+
+**Counterexample and proof obligation** — A pair of five-person groups may share only one honest participant. A single symbol from a code of dimension two can agree with two different values.
+
+**Experiment** — Start with degree-one polynomials. Check the two candidate groups against every pair of faults. Then replace one coded report by a whole-value commitment. Repeat against a decision followed by delayed recovery, including an omitted coordinator.
+
+**Keep fixed** — Require consistency of the value under every permitted decoding, local validation at return and a way for all honest participants to obtain the needed data.
+
+**Stop if** two receivers can credit the same honest symbol for incompatible values, or recovering the whole value requires a faulty sender.
+
+[Reed et al. 1960](papers.md#reed-solomon) · [Chen 2021](papers.md#cool) · [Abraham et al. 2025](papers.md#graded-dispersal) · [Chen 2024](papers.md#ociorcool) · [Chen 2025](papers.md#ocioracool) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`fe1de47f`](submissions.md#s-fe1de47f)
+
+[Dispersal](concepts.md#dispersal) · [Erasure coding](concepts.md#erasure-coding) · [External validity](concepts.md#external-validity) · [Quorum intersection](concepts.md#quorum-intersection)
+
+<a name="coded-cost"></a>
+## When does a coded broadcast reduce the last receiver’s delay?
+
+**Measurement design** — A shorter fragment can cost more than a full proposal if it requires another packet, a recovery request or extra work at the last receiver.
+
+**Experiment** — Measure full proposals, coded transfers and exact references with equal validation orders. Vary the payload in a separate model and retain the published 64-byte profile for the controlled comparison. Record wire bytes and handler counts through recovery, including failed proposals.
+
+**Keep fixed** — Apply the same validity, fault and delivery requirements to every method. Report full agreement and progress separately from single-source broadcast.
+
+**Stop if** a broadcast result relies on a weaker delivery guarantee or the additional exchanges erase the gain at the last honest receiver.
+
+[Alhaddad et al. 2022](papers.md#balanced-brb) · [Albouy et al. 2023](papers.md#modular-brb) · [Wang et al. 2026](papers.md#coded-brb-benchmark) · [Locher 2026](papers.md#locher-failure) · [`53cca95d`](submissions.md#s-53cca95d) · [`799d28ca`](submissions.md#s-799d28ca) · [`597055b7`](submissions.md#s-597055b7)
+
+[Erasure coding](concepts.md#erasure-coding) · [Reliable broadcast](concepts.md#reliable-broadcast) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+
+<a name="two-waves"></a>
+## How much of a two-wave decision is fixed by three initial histories?
+
+**Conditional argument** — The same active five can see two different late validation lists. If three initial behaviors stay fixed, an observer recovering in a third execution may connect both fast decisions.
+
+**Experiment** — List what each participant knew before its first remote delivery. Change an input outside a fixed triple, couple the visible choices and check whether both fast transcripts can still share the returning observer. Repeat for all ten triples.
+
+**Keep fixed** — Construct supported finite traces for both safety comparisons. Supply a fair continuation and a positive-probability return in the middle execution. Account for all callbacks, including ideal primitives.
+
+**Stop if** a non-replayable oracle observation or dependency on an earlier response invalidates the proposed coupling.
+
+[Dutta et al. 2005](papers.md#dgv-best-case) · [Martin et al. 2006](papers.md#fab-paxos) · [Kuznetsov et al. 2021](papers.md#fast-byzantine-consensus) · [Constantinescu et al. 2025](papers.md#network-agnostic-validity) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd)
+
+[Communication depth](concepts.md#communication-depth) · [Indistinguishability](concepts.md#indistinguishability) · [Lower bounds](concepts.md#lower-bounds) · [Recovery evidence](concepts.md#recovery-evidence)
+
+<a name="last-sender"></a>
+## Can a receiver finish without a third message from one active sender?
+
+**Counterfactual test** — Eliminating one incoming packet can change what a remote participant can ever learn about the decision. A message carrying the missing information under another name still has a causal cost.
+
+**Experiment** — Compare two active groups of five that share a receiver and two other parties. Trace all dependencies of the receiver’s return. Vary the two nonshared inputs and replace the missing sender with one outside the first group.
+
+**Keep fixed** — If the two results may differ, locate the delivery, authentication guarantee or oracle outcome that breaks the replay. Show that every new fast return is respected by later fallback.
+
+**Stop if** identical recovery histories permit different fast values or the alternative group must wait an extra network delay on a required case.
+
+[Abraham et al. 2021](papers.md#authenticated-good-case) · [Shrestha et al. 2026](papers.md#hydrangea) · [Yu et al. 2026](papers.md#hydrozoan) · [Song et al. 2008](papers.md#bosco) · [`82c90169`](submissions.md#s-82c90169) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
+
+[Communication depth](concepts.md#communication-depth) · [Fast path](concepts.md#fast-path) · [Indistinguishability](concepts.md#indistinguishability) · [Recovery evidence](concepts.md#recovery-evidence)
+
+<a name="queue-depth"></a>
+## Which earlier receipt changes the slowest receiver?
+
+**Measurement design** — Two paths with equal communication depth can have different costs. A short row can occupy the handler that would otherwise process the decisive vote.
+
+**Experiment** — Mark the enqueue and service order at every required receiver. Hold the senders and candidate values fixed, then move one row, one hint and one vote separately. Report how many individual times improve and whether each maximum moves.
+
+**Keep fixed** — Keep the same voting and recovery conditions. Check local and hosted outcomes separately and keep paired comparisons for ties and regressions.
+
+**Stop if** the apparent saving depends on one favorable tie order or changes the underlying completion condition.
+
+[Song et al. 2008](papers.md#bosco) · [Locher 2026](papers.md#locher-failure) · [Wang et al. 2026](papers.md#coded-brb-benchmark) · [`ee5b274f`](submissions.md#s-ee5b274f) · [`bbbde05c`](submissions.md#s-bbbde05c) · [`c5810572`](submissions.md#s-c5810572) · [`597055b7`](submissions.md#s-597055b7)
+
+[Communication depth](concepts.md#communication-depth) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Timing margin](concepts.md#timing-margin)
+
+<a name="family-tag"></a>
+## Can the explicit roster itself select a safe family?
+
+**Implemented in Multi** — Multi uses the original report to choose a family and verifies every pair. Can a different reporter cover a disjoint collection of rosters?
+
+**Experiment** — Let the original named group select a family. Require both the original and proposed groups to be members. Enumerate every pair of possible targets after deleting the reporter. Track that same original report in the state invariant and test conflicting packets from a faulty reporter.
+
+**Keep fixed** — Each honest contribution has a single origin. The proof must handle the case where different receivers see different faulty reports.
+
+**Stop if** an honest sender can be reinterpreted through two unrelated families, or the family can remove the last honest witness.
+
+[Erdős et al. 1961](papers.md#erdos-ko-rado) · [Alpos et al. 2024](papers.md#asymmetric-trust) · [Malkhi et al. 2019](papers.md#flexible-bft) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+[Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum families](concepts.md#quorum-families) · [Verification](concepts.md#verification)
+
+<a name="triple-view"></a>
+## Does recovery actually need the same honest witness?
+
+**Proof obligation** — Three five-member groups can share just one participant. A recovery proof that implicitly assumes this participant is honest leaves a gap.
+
+**Experiment** — For each recovery view, list two rival earlier decisions that fit the authenticated messages. A pair of different honest witnesses may suffice if a proved invariant ties their contributions together. Construct a decision table and prove that one of the rivals is impossible.
+
+**Keep fixed** — Allow a Byzantine sender to equivocate. Exclude a possibility only using evidence that is irrevocable for an honest node.
+
+**Stop if** a single valid view admits two executions that force incompatible returns.
+
+[Howard et al. 2017](papers.md#flexible-paxos) · [Howard et al. 2021](papers.md#fast-flexible) · [Howard et al. 2022](papers.md#relaxed-paxos) · [Abraham et al. 2018](papers.md#thelma) · [`45176d76`](submissions.md#s-45176d76) · [`28602efb`](submissions.md#s-28602efb) · [`5f1975e5`](submissions.md#s-5f1975e5)
+
+[Indistinguishability](concepts.md#indistinguishability) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+
+<a name="concentration"></a>
+## When does concentrating the short role help?
+
+**Measurement** — The last receiver may spend more time waiting for a long row than sending its own short one. Its frequency of membership alone does not reveal which delay dominates.
+
+**Experiment** — Use the same family sizes and rotate the designated reporter with an agreed public permutation. Measure the largest inclusion probability, per-sender bytes, queue completion and maximum decision time separately. Compare fixed roles and rotated roles on the same synthetic samples.
+
+**Keep fixed** — Use a common permutation known before any messages. Preserve authentication, role agreement, the fallback path and the original failure budget.
+
+**Stop if** the change improves only average load while consistently delaying the last decision.
+
+[Naor et al. 1998](papers.md#quorum-load) · [Malkhi et al. 2000](papers.md#masking-load) · [Malkhi et al. 1998](papers.md#byzantine-quorums) · [`14cb3cd2`](submissions.md#s-14cb3cd2) · [`28602efb`](submissions.md#s-28602efb) · [`48487466`](submissions.md#s-48487466)
+
+[Event order](concepts.md#event-order) · [Quorum families](concepts.md#quorum-families) · [Quorum load](concepts.md#quorum-load) · [Wire encoding](concepts.md#wire-encoding)
+
+<a name="first-offset"></a>
+## Can two advertisements stay in the same order under a larger shift?
+
+**Measurement** — A one-microsecond gap can reverse at opposite offsets of 501 ns. A larger separation may delay a vote elsewhere.
+
+**Experiment** — Shift each physical sender, then each link separately. Recheck the order at receivers on both sides of each sender. Compare the worst decision, early vote splits and any change to hint delivery.
+
+**Keep fixed** — Keep every membership and validity check. Use ordinary charged messages and callbacks. Vary visibility without telling the protocol who can see each sender.
+
+**Stop if** the extra spacing consistently lengthens the limiting queue or moves the reversal to a different pair.
+
+[Gueta et al. 2019](papers.md#sbft) · [Dufay et al. 2026](papers.md#adaptive-mvba) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`d197dff8`](submissions.md#s-d197dff8) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Timing margin](concepts.md#timing-margin)
+
+<a name="frozen-cut"></a>
+## What does a reply still permit its sender to do?
+
+**Integration question** — The selector for one early primary assumes each honest disclosure contains everything the sender can use later. Sending a new authorization after closing that record breaks the premise.
+
+**Experiment** — Add a transition that freezes the record before disclosure. Trace a late vote, fallback activation and a missing validation in either order. Prove the record available to recovery covers every way that sender can still help a direct decision.
+
+**Keep fixed** — Authenticate each report, preserve the ordinary fallback predicate, and include all fast return branches in the proof.
+
+**Stop if** a later commitment requires a fact the disclosed record omitted, or every honest cut can remain blocked on a faulty sender.
+
+[Castro et al. 2002](papers.md#pbft-recovery) · [Kang et al. 2025](papers.md#hotstuff-one) · [Gupta et al. 2021](papers.md#proof-of-execution) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+[Local knowledge](concepts.md#local-knowledge) · [Recovery evidence](concepts.md#recovery-evidence) · [Speculative replies](concepts.md#speculative-replies) · [Verification](concepts.md#verification)
+
+<a name="backup-missing"></a>
+## Can a reply exclude a rival without hearing the last voter?
+
+**Conditional counterexample** — A backup may see four early reports and just an advertisement from the fifth participant. The latter could still vote for a delayed primary in another execution.
+
+**Experiment** — Write the set of events each report depends on. Hold the advertising history fixed and change the missing ballot. Replay the disputed histories at an observer who did not receive either fast decision.
+
+**Keep fixed** — Allow two arbitrary Byzantine identities and preserve the separate unanimous rule. Check the same authenticated local histories through the delayed observer’s finite return.
+
+**Stop if** the delayed observer sees the same transcript under both forced results.
+
+[Halpern et al. 2001](papers.md#eventual-knowledge) · [Kuznets et al. 2019](papers.md#reliable-cone) · [Schlögl et al. 2023](papers.md#disjoint-belief) · [Abraham et al. 2017](papers.md#revisiting-recovery) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+[Indistinguishability](concepts.md#indistinguishability) · [Local knowledge](concepts.md#local-knowledge) · [Quorum intersection](concepts.md#quorum-intersection) · [Speculative replies](concepts.md#speculative-replies)
+
+<a name="hint-ambiguity"></a>
+## Can two full votes share a short representation?
+
+**Worked example** — A receiver can have a different set or order of validated values. A reference can still be unambiguous if it addresses a stable entry in the sender’s own stream.
+
+**Experiment** — Choose two 64-byte values with the same leading bytes. Reverse their order at one receiver and deliver a vote before its referenced hint at another. Record which vote is recoverable and when.
+
+**Keep fixed** — Every successful resolution by an honest sender and an honest receiver must preserve the required meaning. Provide a path to progress when an entry never arrives.
+
+**Stop if** the same authenticated prefix and code can stand for two different votes, or the only progress path requires a faulty sender to reveal a withheld hint.
+
+[Koulgi et al. 2003](papers.md#zero-error-side) · [Bar-Yossef et al. 2011](papers.md#index-coding) · [Lee et al. 2015](papers.md#coded-index) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`a7704e29`](submissions.md#s-a7704e29) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`d197dff8`](submissions.md#s-d197dff8)
+
+[Confusability](concepts.md#confusability) · [External validity](concepts.md#external-validity) · [Local knowledge](concepts.md#local-knowledge) · [Side information](concepts.md#side-information)
+
+<a name="row-distance"></a>
+## Can a small difference between sets still need a large edit sketch?
+
+**Measurement** — Two reporters can know the same entries in opposite orders. A summary for similar strings needs a defined serialization and a usable bound on distance.
+
+**Experiment** — Start with the same five values in reverse arrival order. Compare the edit distances before and after canonical sorting. Add an entry that changes rank and charge for the base identifier, the sketch and any recovery attempt.
+
+**Keep fixed** — Require exact validation for reconstructed full entries and fallback when the decoder lacks the promised base.
+
+**Stop if** the lightest representation that preserves progress is larger or reaches the last voter later than direct transmission.
+
+[Belazzougui 2015](papers.md#early-exchange) · [Cheng et al. 2018](papers.md#deterministic-sketch) · [Haeupler 2019](papers.md#optimal-exchange) · [`d63ef864`](submissions.md#s-d63ef864) · [`b8016cc3`](submissions.md#s-b8016cc3) · [`2b99c208`](submissions.md#s-2b99c208)
+
+[Document exchange](concepts.md#document-exchange) · [Rank ordering](concepts.md#rank-ordering) · [Side information](concepts.md#side-information) · [Wire encoding](concepts.md#wire-encoding)
+
+<a name="four-replies"></a>
+## Can one remote observer return with only four confirmations?
+
+**Conditional counterexample** — Dropping one third-wave message can leave two early decisions compatible with the same history at a delayed participant. A single observer needs a recovery argument too.
+
+**Experiment** — Fix a five-member group S and omitted participant d. Enumerate the other groups of size five that exclude d. Vary the inputs outside the common first-wave history and look for incompatible forced decisions.
+
+**Keep fixed** — State the exact dependency of each confirmation and how oracle responses and fair continuations are coupled. Preserve agreement with the unanimous branch.
+
+**Stop if** all six ordinary groups have the stated three-wave guarantee on arbitrary fresh inputs and the omitted sender supplies no equivalent evidence.
+
+[Halpern et al. 2001](papers.md#eventual-knowledge) · [Kuznets et al. 2019](papers.md#reliable-cone) · [Schlögl et al. 2023](papers.md#disjoint-belief) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+[Indistinguishability](concepts.md#indistinguishability) · [Local knowledge](concepts.md#local-knowledge) · [Recovery evidence](concepts.md#recovery-evidence) · [Speculative replies](concepts.md#speculative-replies)
+
+<a name="last-hint"></a>
+## Can another batch speed up the last vote?
+
+**Experiment** — A fourth hint batch can lift coverage while adding an event at every recipient. Which effect changes the fifth acknowledgment depends on the reserve’s position and the order of its uploads.
+
+**Experiment** — Change reserve and batch count independently. Replay a pair that is missing the primary and first backup. Log the last reference resolved and the time of the next receive handler at every honest participant.
+
+**Keep fixed** — Use ordinary local inputs for the choice. Model a remote participant that never sends and one that sends only to some recipients.
+
+**Stop if** additional coverage always arrives too late to help, or the limiting handler moves later even in the successful cases.
+
+[Albouy et al. 2025](papers.md#message-adversary) · [Bar-Yossef et al. 2011](papers.md#index-coding) · [Gueta et al. 2019](papers.md#sbft) · [`7922cfab`](submissions.md#s-7922cfab) · [`14cb3cd2`](submissions.md#s-14cb3cd2) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`621a7454`](submissions.md#s-621a7454)
+
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Side information](concepts.md#side-information)
+
+<a name="paired-tail"></a>
+## When does a lower mean hide more slow cases?
+
+**Reproducible experiment** — The last execution in a group determines its cost. Moving a hint batch can relieve a long delay in a few suites and delay many other suites slightly.
+
+**Experiment** — Run each pair on shared input streams. Count wins and losses at several thresholds and identify which class sets the change. Repeat on a second sample before deciding.
+
+**Keep fixed** — Compute both aggregate scores before subtraction. Preserve the official weights and separate official scores from model estimates.
+
+**Stop if** the measured benefit disappears across samples, or it depends on an unsupported approximation in the queue model.
+
+[Dolev et al. 2013](papers.md#cost-deciding) · [Elsheimy et al. 2026](papers.md#near-stopping) · [`5acab2a0`](submissions.md#s-5acab2a0) · [`b77fe264`](submissions.md#s-b77fe264) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+[Early stopping](concepts.md#early-stopping) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Timing margin](concepts.md#timing-margin)
+
+<a name="useful-traffic"></a>
+## Which contested votes are worth delaying?
+
+**Reproducible experiment** — A backup sees a competing proposal followed by the primary. If its own vote will be useful, a delay may be costly. If its vote will not match, another receiver could use that time.
+
+**Experiment** — Keep the preference and certificates fixed. Compare the delay separately and jointly with mixed reports. Then change local arrival times enough to reverse the first two usable proposals.
+
+**Keep fixed** — Use only the sender’s own current state. Charge every additional request. The choice and all quorum checks must remain safe without a timing assumption.
+
+**Stop if** the queue before the fifth matching report grows in the upper tail, or the apparent advantage depends on knowing who is faulty.
+
+[Efron et al. 2026](papers.md#lifeline) · [Albouy et al. 2022](papers.md#mbrb-steps) · [`1bc7fde5`](submissions.md#s-1bc7fde5) · [`214b77e5`](submissions.md#s-214b77e5) · [`6a1f3ca7`](submissions.md#s-6a1f3ca7) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+[Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Network assumptions](concepts.md#network-assumptions) · [Paired comparison](concepts.md#paired-comparison)
+
+<a name="relay-target"></a>
+## Which receiver can use a relay that is one report short?
+
+**Conditional bound** — The sender of the omitted report knows its own contribution. Another receiver can be missing exactly the fact required for recovery.
+
+**Experiment** — For a five-member roster, let each relay omit one recipient’s vote or wait for everyone. Enumerate all 3,125 choices. Mark where an early message forces an upgrade and another handler.
+
+**Keep fixed** — List the compatible opening histories needed for a different two-wave outcome. Account for each necessary send before treating a queue bound as attainable.
+
+**Stop if** a competing value remains possible at a delayed participant, or a different receiver now sets a later completion time.
+
+[Moses 2016](papers.md#action-preconditions) · [Albouy et al. 2023](papers.md#sync-early-rbc) · [Halpern et al. 2001](papers.md#eventual-knowledge) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+[Decision conditions](concepts.md#decision-conditions) · [Early stopping](concepts.md#early-stopping) · [Local knowledge](concepts.md#local-knowledge) · [Recovery evidence](concepts.md#recovery-evidence)
+
+<a name="row-combination"></a>
+## Can one positive voter combine reports from two different groups?
+
+**Agreement argument and test** — A single roster may lack a fifth voice even when five distinct identities have supplied useful evidence. The signer’s own position in both retained orders may distinguish compatible evidence.
+
+**Experiment** — Take three positives and two ordinary reports naming different groups. Compare the signer’s rank prefix on each group. Repeat against standard, five-report and six-report certificates and against another new certificate.
+
+**Keep fixed** — Count each identity once. Preserve at least one honest positive for recovery. Check what happens if one honest report can be reinterpreted as a different roster.
+
+**Stop if** opposing certificates can share only a row with incompatible interpretations or a full set of recovery disclosures loses the decision.
+
+[Howard et al. 2017](papers.md#flexible-paxos) · [Moses 2016](papers.md#action-preconditions) · [Ducros et al. 2026](papers.md#strong-efficiency) · [`45176d76`](submissions.md#s-45176d76) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+[Decision conditions](concepts.md#decision-conditions) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Rank ordering](concepts.md#rank-ordering) · [Recovery evidence](concepts.md#recovery-evidence)
+
+<a name="switch-witness"></a>
+## When can a backup voter acknowledge a different proposal?
+
+**Conditional counterexample and finite check** — With the primary missing, two five-person rosters can share just two honest participants. Treating both as free to switch can erase the only evidence linking two decisions.
+
+**Experiment** — List fixed and switching reports for both candidate groups. Try binding the two switching roles to exactly one permitted group, then continue each delayed participant from the same visible history.
+
+**Keep fixed** — Check agreement with every older certificate and with recovery. Keep the declaration of eligible groups immutable and readable after the sender stops.
+
+**Stop if** two different results remain consistent with one delayed participant’s history, even when ordinary acknowledgments outnumber tentative ones.
+
+[Polyanskii 2026](papers.md#paired-witness-broadcast) · [Madsen et al. 2020](papers.md#weak-strong) · [Ben-David et al. 2022](papers.md#compile-neq) · [Moses 2016](papers.md#action-preconditions) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`0b3c1c09`](submissions.md#s-0b3c1c09)
+
+[Backup switch](concepts.md#backup-switch) · [Indistinguishability](concepts.md#indistinguishability) · [Non equivocation](concepts.md#non-equivocation) · [Recovery evidence](concepts.md#recovery-evidence)
+
+<a name="sampling-guard"></a>
+## Can a sample guide timing without weakening the agreement test?
+
+**Design proposal** — A random ordering can reduce redundant transmissions, while a sampled quorum alone may miss all the honest witnesses of a conflicting decision.
+
+**Experiment** — Use a sample to select which hints go first. Keep the exact certificate check. Enumerate every possible backing set and rerun with the sampled participants silent until recovery.
+
+**Keep fixed** — The scheduler cannot invalidate eventual progress or weaken the local decision guard. Include an execution where every sampled participant is unhelpful.
+
+**Stop if** the protocol needs a sampling success event for safety or there is no bound on progress for a permitted schedule.
+
+[Malkhi et al. 2001](papers.md#probabilistic-quorums) · [Guerraoui et al. 2019](papers.md#scalable-brb) · [Bezerra et al. 2025](papers.md#dynamic-brb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`222424fb`](submissions.md#s-222424fb)
+
+[Hint streaming](concepts.md#hint-streaming) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Quorum intersection](concepts.md#quorum-intersection) · [Sampling risk](concepts.md#sampling-risk)
+
+<a name="delivery-gap"></a>
+## Which participant actually sets the time of the last return?
+
+**Measurement and conditional argument** — The first honest participant can finish while one remote participant is still processing responses. A three-step broadcast theorem also distinguishes the first delivery from the last.
+
+**Experiment** — Keep all five honest return times. Measure their range separately from the maximum, then try to remove one causal response in two otherwise compatible histories with different primary values.
+
+**Keep fixed** — Check the proposed shortcut against asynchronous executions and voters who see different primary messages. Merely finishing the first return earlier cannot justify omitting evidence.
+
+**Stop if** the last return does not improve in a held-out workload or the same recovery state would have to select two distinct values.
+
+[Polyanskii 2026](papers.md#paired-witness-broadcast) · [Shrestha et al. 2025](papers.md#opt-rbc) · [Amores-Sesar et al. 2025](papers.md#black-marlin) · [Dolev et al. 2013](papers.md#cost-deciding) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`222424fb`](submissions.md#s-222424fb)
+
+[Communication depth](concepts.md#communication-depth) · [Early stopping](concepts.md#early-stopping) · [Paired comparison](concepts.md#paired-comparison) · [Totality delay](concepts.md#totality-delay)
+
+<a name="final-code"></a>
+## When can one byte bind a vote?
+
+**Counting bound and interactive example** — An earlier hint can make a one-byte vote exact. If a value is first learned after the hint, a receiver may see the same short code for two different choices.
+
+**Experiment** — Fix the evidence known to the receiver. Connect every pair of choices it must still distinguish. Count the colors required, then repeat after adding one full prefix to the dictionary.
+
+**Keep fixed** — Prove that every accepted code from an honest sender determines the intended value in that receiver’s evidence. When evidence is missing, preserve progress on a path that can send the value later.
+
+**Stop if** two possible honest votes share the same accepted evidence or the necessary dictionary cannot arrive in time.
+
+[Briët et al. 2015](papers.md#promise-equality) · [Gordon et al. 1996](papers.md#covering-bound) · [Kontoyiannis et al. 2014](papers.md#finite-lossless) · [Cover 1973](papers.md#enumerative) · [Koulgi et al. 2003](papers.md#zero-error-side) · [`a7704e29`](submissions.md#s-a7704e29) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`6e19a967`](submissions.md#s-6e19a967) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e)
+
+[Binding](concepts.md#binding) · [Confusability](concepts.md#confusability) · [Covering design](concepts.md#covering-design) · [Lower bounds](concepts.md#lower-bounds) · [Side information](concepts.md#side-information) · [Wire encoding](concepts.md#wire-encoding)
+
+<a name="after-output"></a>
+## Who supplies the missing bytes after a return?
+
+**Proof obligation** — An early acknowledgment might show that several reporters accepted the same digest. A lagging node still needs the value and a way to recognize it.
+
+**Experiment** — Withhold all data from two parties. For every other party, list exactly which fragments remain retrievable from the moment of the first honest return. Repeat with the earliest participants no longer helping.
+
+**Keep fixed** — Distinguish a theorem requiring every participant to stop from a theorem requiring every honest participant to return. Check both progress and validation when only the smaller set continues to serve data.
+
+**Stop if** a receiver must count an unavailable value or all possible suppliers can stop before it obtains sufficient data.
+
+[Locher et al. 2025](papers.md#minicast) · [Locher et al. 2026](papers.md#minicast-rounds) · [Mizrahi et al. 2026](papers.md#pullcast) · [Polyanskii 2026](papers.md#paired-witness-broadcast) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6e19a967`](submissions.md#s-6e19a967)
+
+[Binding](concepts.md#binding) · [Dispersal](concepts.md#dispersal) · [Early stopping](concepts.md#early-stopping) · [Recovery evidence](concepts.md#recovery-evidence) · [Reliable broadcast](concepts.md#reliable-broadcast)
+
+<a name="hint-coupling"></a>
+## Can two faster hint schedules slow each other down?
+
+**Measured interaction in a queue model** — Two senders can each improve a paired average in isolation and still compete for enough receiver time to delay the first useful ballot.
+
+**Experiment** — Run all four combinations on the same suites. Subtract the two individual changes from the combined change. Trace the first queue where the joint arrival order differs.
+
+**Keep fixed** — Keep the actual selected vote bound to an exact value on every path. For the performance claim, also check the actual wire sizes, callbacks and the required last return in the frozen simulator.
+
+**Stop if** the joint schedule causes more waiting than it saves or different packet boundaries invalidate the estimate.
+
+[Cover 1973](papers.md#enumerative) · [Kontoyiannis et al. 2014](papers.md#finite-lossless) · [`531e11b1`](submissions.md#s-531e11b1) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`222424fb`](submissions.md#s-222424fb) · [`6e19a967`](submissions.md#s-6e19a967)
+
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+
+<a name="two-histories"></a>
+## Can two possible fault sets cover the common witnesses?
+
+**Interactive set calculation** — A fast decision and its recovery may use different sets. A witness common to all sets can be faulty in one of two alternative histories. A set-only test is useful even before the content of a vote is known.
+
+**Experiment** — Intersect two fast sets and one recovery set. Count all ordered pairs of possible fault sets that cover this intersection. Edit one fast set, then change the recovery membership.
+
+**Keep fixed** — Explain how the set-based hypotheses of the literature apply to the actual roles. For a claim about an impossibility, construct a pair of admissible histories with identical observations at an honest learner.
+
+**Stop if** the diagnostic relies on a common role, timing assumption or message interpretation that the protocol does not have.
+
+[Guerraoui et al. 2010](papers.md#refined-quorums) · [Cohen et al. 2019](papers.md#randomized-round-bound) · [Howard et al. 2021](papers.md#fast-flexible) · [Howard et al. 2022](papers.md#relaxed-paxos) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967)
+
+[Fault sets](concepts.md#fault-sets) · [Indistinguishability](concepts.md#indistinguishability) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+
+<a name="symbolic-vote"></a>
+## What makes an omitted vote recoverable?
+
+**Tested in a verified submission** — An honest primary can interpret a symbolic reference to its own advertisement. A follower that received a different value from a faulty primary cannot infer the original bytes from the symbol.
+
+**Experiment** — Require an explicit positive vote with an advertisement mark from each remaining follower. Let 1 use the symbol. In a run where 1 honestly disagrees with an apparent fast result, count how many honest followers must have marked that result.
+
+**Keep fixed** — Prove compatibility of the fast result with every certificate before recovery. Show that late neutral or positive reports enable an honest voter to form a candidate even without any disclosure by the faulty participants.
+
+**Stop if** two honest voters can justify incompatible results, or progress needs a missing faulty report.
+
+[Ladelsky et al. 2026](papers.md#finwhale) · [Shoup et al. 2025](papers.md#kudzu) · [Kampa 2023](papers.md#asymmetric-bosco) · [Vos et al. 2026](papers.md#fast-tendermint) · [Guerraoui et al. 2010](papers.md#refined-quorums) · [`6e19a967`](submissions.md#s-6e19a967) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`a7704e29`](submissions.md#s-a7704e29) · [`505094bd`](submissions.md#s-505094bd)
+
+[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Equivocation](concepts.md#equivocation) · [External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Neutral report](concepts.md#neutral-report) · [Recovery evidence](concepts.md#recovery-evidence)
+
+<a name="two-early-rows"></a>
+## Is one early report more useful than two?
+
+**Paired controls** — A compact report after one advertisement may serve several rosters. A later report after two advertisements may attach to only one. A sender-position cutoff can suppress both.
+
+**Experiment** — Hold the advertisement releases fixed. Disable one of the two report options at a time. Track which replacement vote is received before the last required acknowledgment.
+
+**Keep fixed** — Preserve the ordinary evidence rules and the ability to progress if the preferred replacement vote never becomes available.
+
+**Stop if** a supposed gain assumes that omitted reports can still serve as evidence or depends on predicting a private workload.
+
+[Shoup et al. 2025](papers.md#kudzu) · [Vos et al. 2026](papers.md#fast-tendermint) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`fb797c53`](submissions.md#s-fb797c53) · [`531e11b1`](submissions.md#s-531e11b1) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`b5dd9db7`](submissions.md#s-b5dd9db7)
+
+[Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Timing margin](concepts.md#timing-margin)
+
+<a name="shared-row-budget"></a>
+## Which additional roster can a row safely name?
+
+**Exact condition and finite check** — For two different five-member rosters, allowing one more sender to reuse its row can consume the last honest positive in their intersection. Choices that work separately can conflict together.
+
+**Experiment** — For every pair of rosters count identities that can use one immutable original row in both. Under independent report choices keep this count below the intersection size minus two. Try adding target 01246 to original 01234 at 1 alone, at 4 alone and at both. Recheck every affected pair before comparing delivery times.
+
+**Keep fixed** — Keep at least three positives per regular support, count only positions inside each roster and preserve a unique value for an honest primary. Check the new rule against switches, symbolic returns and recovery separately.
+
+**Stop if** two Byzantine common senders and shared rows can cover the whole intersection, or the predicted gain depends on a row an honest sender could never emit.
+
+[García-Pérez et al. 2019](papers.md#federated-quorums) · [Li et al. 2023](papers.md#quorum-subsumption) · [Malkhi et al. 1998](papers.md#byzantine-quorums) · [Erdős et al. 1961](papers.md#erdos-ko-rado) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`6e19a967`](submissions.md#s-6e19a967) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`e585fa7a`](submissions.md#s-e585fa7a)
+
+[Equivocation](concepts.md#equivocation) · [Fault sets](concepts.md#fault-sets) · [Intersecting families](concepts.md#intersecting-families) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Row reuse](concepts.md#row-reuse)
+
+<a name="switch-ack-binding"></a>
+## What does a short acknowledgment certify after a switch?
+
+**Proof obligation and paired controls** — An honest sender can retain its unmarked vote for x while committing to y. A recipient that binds every short acknowledgment to the sender’s old vote can then infer a commitment the sender never made.
+
+**Experiment** — Hold the original votes fixed. Compare a roster-only reply, a reply bound to the new value and an explicit commitment. For each choice delay the full state at one honest receiver, let both faulty participants stop and determine which local facts justify the first value-bearing acknowledgment.
+
+**Keep fixed** — Separate evidence that the sender committed to something from evidence for a particular value. Prove that each usable acknowledgment binds the intended value and that every honest recovery can obtain enough witnesses after a return.
+
+**Stop if** the same authenticated history still admits two inferred values, or progress requires another message from a faulty participant.
+
+[Yin et al. 2019](papers.md#basic-hotstuff) · [Sheng et al. 2021](papers.md#bft-forensics) · [Civit et al. 2026](papers.md#scalable-accountability) · [Vos et al. 2026](papers.md#fast-tendermint) · [`fb797c53`](submissions.md#s-fb797c53) · [`a7704e29`](submissions.md#s-a7704e29) · [`6e19a967`](submissions.md#s-6e19a967) · [`505094bd`](submissions.md#s-505094bd)
+
+[Ack binding](concepts.md#ack-binding) · [Backup switch](concepts.md#backup-switch) · [Binding](concepts.md#binding) · [Decision conditions](concepts.md#decision-conditions) · [Neutral report](concepts.md#neutral-report) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
+
+<a name="neutral-versus-absent"></a>
+## When can silence stand in for a neutral report?
+
+**Test of a proposed simplification** — A receiver that has heard nothing from a follower cannot tell a delay from a frozen unmarked vote. A symbolic voter can need two reports compatible with its old vote before carrying that vote into recovery.
+
+**Experiment** — Let 0 send x to four honest followers and y to an honest symbolic voter. Let the other faulty participant endorse y. Delay one honest endorsement of x. Fill in the two compatible positions, first requiring actual reports and then treating silence as neutral.
+
+**Keep fixed** — Require compatibility with every possible shortcut for x and eventual progress if the faulty reporters fall silent. A failure of a local implication still needs a reachable execution to establish a protocol flaw.
+
+**Stop if** the rule lets a single equivocation and one delayed message make y eligible even though a shortcut for x remains possible.
+
+[Ladelsky et al. 2026](papers.md#finwhale) · [Yin et al. 2019](papers.md#basic-hotstuff) · [Kampa 2023](papers.md#asymmetric-bosco) · [`505094bd`](submissions.md#s-505094bd) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`6e19a967`](submissions.md#s-6e19a967)
+
+[Adoption](concepts.md#adoption) · [Equivocation](concepts.md#equivocation) · [Indistinguishability](concepts.md#indistinguishability) · [Neutral report](concepts.md#neutral-report) · [Recovery evidence](concepts.md#recovery-evidence)
+
+---
+
+[Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)

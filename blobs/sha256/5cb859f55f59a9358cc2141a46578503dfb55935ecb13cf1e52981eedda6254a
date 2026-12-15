@@ -1,0 +1,44 @@
+---
+id: "sampling-risk"
+title: "Sampling risk"
+role: concept
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: ["probabilistic-quorums", "scalable-brb", "dynamic-brb", "scalable-accountability"]
+submissions: []
+relations:
+  - { rel: derives-from, target: concepts.md }
+  - { rel: related, target: switches.md }
+  - { rel: related, target: concepts/probabilistic-liveness.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/quorum-load.md }
+  - { rel: related, target: concepts/verification.md }
+  - { rel: motivates, target: leads/sampling-guard.md }
+---
+
+# Sampling risk
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+A small random subset may miss every honest witness of an earlier action. Separate the probability of choosing a bad subset from the consequence of using it. A missed opportunity for a fast return can be acceptable when a later path is safe and live. A possible pair of contradictory decisions violates agreement.
+
+## Check the assumption
+
+When one identity is the last possible witness, what happens on a sample that misses it?
+
+[How many backup voters can change sides?](../switches.md)
+
+## Questions to investigate
+
+- [Can a sample guide timing without weakening the agreement test?](../leads/sampling-guard.md)
+
+## Papers
+
+- [Probabilistic Quorum Systems](../papers/probabilistic-quorums.md) (2001)
+- [Scalable Byzantine Reliable Broadcast](../papers/scalable-brb.md) (2019)
+- [Dynamic Probabilistic Reliable Broadcast](../papers/dynamic-brb.md) (2025)
+- [Scalable Accountable Byzantine Agreement and Beyond](../papers/scalable-accountability.md) (2026)
+
+## Nearby concepts
+
+[Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Quorum load](../concepts/quorum-load.md) · [Lean certificate and replay](../concepts/verification.md)

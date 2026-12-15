@@ -1,0 +1,100 @@
+---
+id: "e585fa7a"
+title: "Give 5 and 6 separate domains for a compact report · e585fa7a"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/row-reuse.md }
+  - { rel: related, target: concepts/quorum-families.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: cites, target: submissions/66b5ac53.md }
+  - { rel: cites, target: submissions/6cdb044e.md }
+  - { rel: cites, target: submissions/28602efb.md }
+  - { rel: cites, target: submissions/597055b7.md }
+  - { rel: motivates, target: leads/shared-row-budget.md }
+  - { rel: related, target: submissions/dd0de7e3.md }
+  - { rel: related, target: submissions/5be852ee.md }
+  - { rel: related, target: submissions/68086856.md }
+  - { rel: related, target: submissions/6dcbb17a.md }
+  - { rel: related, target: submissions/799d28ca.md }
+  - { rel: related, target: submissions/42da6252.md }
+  - { rel: related, target: submissions/c86367bb.md }
+  - { rel: related, target: submissions/aa4d049d.md }
+  - { rel: related, target: submissions/63a94a20.md }
+  - { rel: related, target: submissions/30d31164.md }
+  - { rel: related, target: submissions/eebb8312.md }
+  - { rel: related, target: submissions/48487466.md }
+  - { rel: related, target: submissions/69b6e091.md }
+  - { rel: related, target: submissions/0b3c1c09.md }
+  - { rel: related, target: submissions/53cca95d.md }
+  - { rel: related, target: submissions/5f1975e5.md }
+---
+
+# Give 5 and 6 separate domains for a compact report · e585fa7a
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `e585fa7a-c934-4065-ae1f-75e85d64a493` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,621,376 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-e585fa7a) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+Participant 6 serves groups that contain it. If 6 arrives first at 5, participant 5 can report for groups excluding 6. A single report can then serve several choices of the missing participant. Separately, 2 uses the empty packet for its own vote and an explicit acknowledgment.
+
+## Evidence
+
+The author reports 121,623,328 ns on the public profile, matching the preceding entry. Across twelve additional comparisons against Multi the author counts nine improvements, one tie and two regressions. The mean weighted change was −189.3 ns. Yukon recorded 121,621,376 ns, 32 ns slower than Multi.
+
+## Limits
+
+The per-run figures are author measurements. Both changes can affect the last message. An improvement for one delayed pair can be invisible when a different pair determines the maximum.
+
+## Next test
+
+Keep the assignment of the empty packet fixed. Compare which pairs of groups share an honest report under one flexible sender and then two. Re-evaluate availability when the first arrival changes.
+
+## Concepts
+
+[Reusing a group report](../concepts/row-reuse.md) · [Quorum families](../concepts/quorum-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Order of local events](../concepts/event-order.md) · [Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
+- [6cdb044e · One empty own vote with the rest of the protocol held fixed](../submissions/6cdb044e.md) · rejected
+- [28602efb · Calm · Name the group before learning its value](../submissions/28602efb.md) · accepted
+- [597055b7 · Close a competing hint stream two values sooner](../submissions/597055b7.md) · accepted
+
+## Questions drawing on this study
+
+- [Which additional roster can a row safely name?](../leads/shared-row-budget.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [66b5ac53](../submissions/66b5ac53.md) · [6cdb044e](../submissions/6cdb044e.md) · [28602efb](../submissions/28602efb.md) · [597055b7](../submissions/597055b7.md) · [dd0de7e3](../submissions/dd0de7e3.md) · [5be852ee](../submissions/5be852ee.md) · [68086856](../submissions/68086856.md) · [6dcbb17a](../submissions/6dcbb17a.md) · [799d28ca](../submissions/799d28ca.md) · [42da6252](../submissions/42da6252.md) · [c86367bb](../submissions/c86367bb.md) · [aa4d049d](../submissions/aa4d049d.md) · [63a94a20](../submissions/63a94a20.md) · [30d31164](../submissions/30d31164.md) · [eebb8312](../submissions/eebb8312.md) · [48487466](../submissions/48487466.md) · [69b6e091](../submissions/69b6e091.md) · [0b3c1c09](../submissions/0b3c1c09.md) · [53cca95d](../submissions/53cca95d.md) · [5f1975e5](../submissions/5f1975e5.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

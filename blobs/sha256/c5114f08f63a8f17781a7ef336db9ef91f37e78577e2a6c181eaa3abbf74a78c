@@ -1,0 +1,138 @@
+---
+id: "66b5ac53"
+title: "Multi · Let one original report select several safe rosters · 66b5ac53"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: ["0b3c1c09-8e67-481f-8ffd-5c1a0893492a", "28602efb-5cf8-4227-88eb-7e34976bbb76", "30d31164-2636-4644-8a1f-0498e138d754", "45176d76-6210-4e0d-9e8c-242f98474049", "48487466-8549-431c-8c95-8b2c1e4b5304", "53cca95d-b832-4816-9b57-3e5bf3804b00", "597055b7-72f8-431a-ae4d-2a0b818723b5", "5be852ee-99df-4593-803e-662ae791aff5", "5f1975e5-18bc-4c14-9e00-ecdec7da7751", "63a94a20-68a8-4fac-abdd-84d3865f2bd7", "68086856-ebaf-4beb-9b9d-329c88ee8e4e", "69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1", "6dcbb17a-6a17-4aef-a532-6782a6b458e7", "8fabf5dd-4969-4fad-8b46-0c06666e72c8", "a9f60be6-a2a7-4bc0-9fd9-eed806d5a669", "aa4d049d-38d3-4573-bdc8-dea51f5007ec", "c86367bb-5657-486f-bce4-67502245ccad", "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e", "ee64fa09-300e-4fbc-ae5b-acf12fe4ac65", "eebb8312-3917-4be9-862a-cf7facf13f81"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/quorum-families.md }
+  - { rel: related, target: concepts/intersecting-families.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/secret-sharing.md }
+  - { rel: related, target: concepts/verification.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/early-stopping.md }
+  - { rel: related, target: concepts/backup-switch.md }
+  - { rel: related, target: concepts/fault-sets.md }
+  - { rel: related, target: concepts/row-reuse.md }
+  - { rel: motivates, target: leads/family-tag.md }
+  - { rel: motivates, target: leads/first-offset.md }
+  - { rel: motivates, target: leads/frozen-cut.md }
+  - { rel: motivates, target: leads/backup-missing.md }
+  - { rel: motivates, target: leads/four-replies.md }
+  - { rel: motivates, target: leads/last-hint.md }
+  - { rel: motivates, target: leads/paired-tail.md }
+  - { rel: motivates, target: leads/useful-traffic.md }
+  - { rel: motivates, target: leads/relay-target.md }
+  - { rel: motivates, target: leads/row-combination.md }
+  - { rel: motivates, target: leads/switch-witness.md }
+  - { rel: motivates, target: leads/sampling-guard.md }
+  - { rel: motivates, target: leads/delivery-gap.md }
+  - { rel: motivates, target: leads/two-histories.md }
+  - { rel: motivates, target: leads/symbolic-vote.md }
+  - { rel: motivates, target: leads/two-early-rows.md }
+  - { rel: motivates, target: leads/shared-row-budget.md }
+  - { rel: related, target: submissions/b2902204.md }
+---
+
+# Multi · Let one original report select several safe rosters · 66b5ac53
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `66b5ac53-2313-4c18-bd79-2cce1374ad2d` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,621,344 ns |
+| Public source commit | [5f0021840144520134b22735405a7d0a62d1c3e8](https://github.com/Layr-Labs/consensus-fast-public/commit/5f0021840144520134b22735405a7d0a62d1c3e8) |
+
+[Index row](../index.md#s-66b5ac53) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+One immutable short row from 6 selects a family by the first nonzero missing identity. The receiver checks the original roster, the new one and all pairwise overlaps after removing 6. An earlier sharing operation and bounded local work shape the order of advertised proposals.
+
+## Evidence
+
+We developed this entry. All 84 public executions passed at 121,623,392 ns, down 18,560 ns from Calm. The official promotion lowered the record by 26,304 ns. The public repository contains exactly the submission tree we tested.
+
+## Limits
+
+The public withholding maximum rose by 22,720 ns. In the first-wave model an offset of 501 ns in opposite directions can invert a pair and cause conflicting initial votes. The Lean argument does not depend on the timing prediction.
+
+## Next test
+
+Measure the arrival gap separately from total latency. Keep the same verified quorum condition while varying the release times and the number of recipients reached.
+
+## Concepts
+
+[Quorum families](../concepts/quorum-families.md) · [Intersecting families](../concepts/intersecting-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Order of local events](../concepts/event-order.md) · [Input pacing](../concepts/input-pacing.md) · [Timing margin](../concepts/timing-margin.md) · [Asynchronous secret sharing](../concepts/secret-sharing.md) · [Lean certificate and replay](../concepts/verification.md) · [Paired comparison](../concepts/paired-comparison.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Reusing a group report](../concepts/row-reuse.md)
+
+## Dependencies recorded by Yukon
+
+The lineage dataset distinguishes declared dependencies from applied attribution. A listed dependency alone establishes no award.
+
+- [0b3c1c09 · Certify five participants with a mix of votes and rows](../submissions/0b3c1c09.md) · accepted
+- [28602efb · Calm · Name the group before learning its value](../submissions/28602efb.md) · accepted
+- [30d31164 · Skip a nomination that already has a short reference](../submissions/30d31164.md) · accepted
+- [45176d76 · Combine four equal votes with an explicit report](../submissions/45176d76.md) · accepted
+- [48487466 · Let two reporters omit the group number](../submissions/48487466.md) · accepted
+- [53cca95d · Send candidate hints before the row is due](../submissions/53cca95d.md) · accepted
+- [597055b7 · Close a competing hint stream two values sooner](../submissions/597055b7.md) · accepted
+- [5be852ee · Let the backup advertisement mark the voting window](../submissions/5be852ee.md) · accepted
+- [5f1975e5 · Decide on unanimous direct votes](../submissions/5f1975e5.md) · accepted
+- [63a94a20 · Leave room for one frame between release times](../submissions/63a94a20.md) · accepted
+- [68086856 · Widen the timing margin before choosing a backup](../submissions/68086856.md) · accepted
+- [69b6e091 · Cover five groups with one common omission](../submissions/69b6e091.md) · rejected
+- [6dcbb17a · Prove the four-case scan and combine it with whole-value ranking](../submissions/6dcbb17a.md) · accepted
+- [8fabf5dd · Find the minimum shared by candidate rows](../submissions/8fabf5dd.md) · accepted
+- [a9f60be6 · Spend one byte to recover an explicit roster](../submissions/a9f60be6.md) · accepted
+- [aa4d049d · Rank the whole value and recover its first word](../submissions/aa4d049d.md) · accepted
+- [c86367bb](../submissions/c86367bb.md) · accepted
+- [dd0de7e3 · An empty acknowledgement still needs a value](../submissions/dd0de7e3.md) · accepted
+- [ee64fa09 · Use a trailing vote or ping to time a preferred advertisement](../submissions/ee64fa09.md) · rejected
+- [eebb8312 · Make room for the remaining votes](../submissions/eebb8312.md) · accepted
+
+## Questions drawing on this study
+
+- [Can the explicit roster itself select a safe family?](../leads/family-tag.md)
+- [Can two advertisements stay in the same order under a larger shift?](../leads/first-offset.md)
+- [What does a reply still permit its sender to do?](../leads/frozen-cut.md)
+- [Can a reply exclude a rival without hearing the last voter?](../leads/backup-missing.md)
+- [Can one remote observer return with only four confirmations?](../leads/four-replies.md)
+- [Can another batch speed up the last vote?](../leads/last-hint.md)
+- [When does a lower mean hide more slow cases?](../leads/paired-tail.md)
+- [Which contested votes are worth delaying?](../leads/useful-traffic.md)
+- [Which receiver can use a relay that is one report short?](../leads/relay-target.md)
+- [Can one positive voter combine reports from two different groups?](../leads/row-combination.md)
+- [When can a backup voter acknowledge a different proposal?](../leads/switch-witness.md)
+- [Can a sample guide timing without weakening the agreement test?](../leads/sampling-guard.md)
+- [Which participant actually sets the time of the last return?](../leads/delivery-gap.md)
+- [Can two possible fault sets cover the common witnesses?](../leads/two-histories.md)
+- [What makes an omitted vote recoverable?](../leads/symbolic-vote.md)
+- [Is one early report more useful than two?](../leads/two-early-rows.md)
+- [Which additional roster can a row safely name?](../leads/shared-row-budget.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [597055b7](../submissions/597055b7.md) · [28602efb](../submissions/28602efb.md)
+
+**Eight-character reference** · [48487466](../submissions/48487466.md) · [69b6e091](../submissions/69b6e091.md) · [b2902204](../submissions/b2902204.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

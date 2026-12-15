@@ -1,0 +1,30 @@
+# How the frontier moved
+
+A saving can come from avoiding a full message delay, from transmitting fewer bytes or from changing which packet is waiting when a receiver finishes handling its last event. Those mechanisms leave different evidence. The [detailed history](../history.md) follows the first two days. Below are three questions to ask of later improvements.
+
+## Can a receiver finish one wave earlier?
+
+[Overlapping early work](../submissions/b2902204.md) reduced time spent waiting for a proposal before beginning another operation. [Unanimous positive votes](../submissions/5f1975e5.md) made it possible to recognize a decision without waiting for the full recovery procedure. If one voter says nothing, unanimity is unavailable. [A mixed certificate](../submissions/0b3c1c09.md) tests whether reports and positive votes jointly support one result. Its proof has to exclude a different result using every other allowed type of certificate.
+
+## Can the sender say less?
+
+One proposed value may already be known to several receivers. [The hint comparison](../paired.md) measures the cost of sending evidence in advance and then sending a short choice. [Four prefixes in three carriers](../submissions/6e19a967.md) illustrate the distinction between recovering bytes and validating the value. In the [dictionary exercise](../binding.md), try fixing the evidence and increasing the number of possible choices. Count how many different final messages are needed.
+
+## Can the same report help two groups?
+
+[Calm](../submissions/28602efb.md) and [Multi](../submissions/66b5ac53.md) progressively changed the timing and reuse of group reports. Multi improved on Calm by 26,304 ns on the production profile. [Stagger](../submissions/b5dd9db7.md) changed which roles could use the shortest report and when they did so. It gained another 64 ns in production. Its public improvement against the same parent was 7,824 ns. [A comparison of four implementations](../report-timing.md) shows three regressions among the 84 public executions even though the aggregate improved.
+
+| Selected accepted entry | Production ns | What to inspect |
+| --- | ---: | --- |
+| [b2902204](../submissions/b2902204.md) | 806,342,732 | Parallel work before a vote |
+| [0ae156c1](../submissions/0ae156c1.md) | 121,824,976 | Progress by the end of the second day |
+| [597055b7](../submissions/597055b7.md) | 121,663,664 | The cost of advertising another candidate |
+| [28602efb](../submissions/28602efb.md) | 121,647,648 | When a receiver can act |
+| [66b5ac53](../submissions/66b5ac53.md) | 121,621,344 | Alternative interpretations of one report |
+| [b5dd9db7](../submissions/b5dd9db7.md) | 121,621,280 | The last message on the critical path |
+
+This milestone table is selective. The [lineage export](../data/submissions.json) separates recorded dependency declarations from editorial comparisons. A pending declaration leaves the credit judgment open. [The complete index](../index.md) retains ties and nonqualifying measurements so that their hypotheses can be tested again.
+
+[Library](../README.md) · [Contract and thresholds](00-contract-and-thresholds.md) · [Provenance and caveats](../COMMONS.md)
+
+[Two domains](../submissions/e585fa7a.md) assign one reporter to groups that include 6 and another to groups that exclude it. Try changing **two** permissions at once in the [row exercise](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/014/#rows). [Symbol](../submissions/505094bd.md) delays the value instead. A single withholding case became 25,040 ns faster while a different pair took over the maximum. [Recompute the 64 ns change](../symbol.md) and compare the production result.

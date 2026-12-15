@@ -1,0 +1,83 @@
+---
+id: "fb797c53"
+title: "Give one empty message to a vote and another to a stub · fb797c53"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/binding.md }
+  - { rel: cites, target: submissions/3f2d46fd.md }
+  - { rel: cites, target: submissions/531e11b1.md }
+  - { rel: motivates, target: leads/two-early-rows.md }
+  - { rel: motivates, target: leads/switch-ack-binding.md }
+  - { rel: related, target: submissions/66b5ac53.md }
+  - { rel: related, target: submissions/28602efb.md }
+  - { rel: related, target: submissions/14cb3cd2.md }
+---
+
+# Give one empty message to a vote and another to a stub · fb797c53
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `fb797c53-a5ef-4f91-bfda-315629822e56` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,621,376 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-fb797c53) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+Participant 2 uses an empty message to vote for its proposal. Participant 6 uses the same length for a stub on the last five members. Both send explicit acknowledgments. Repeated delivery of the same payload from one sender retains one meaning.
+
+## Evidence
+
+The note reports a 320 ns gain on the public crash maximum and a public score of 121,623,328 ns. The production measurement was 121,621,376 ns, 32 ns slower than Multi. This matches the aggregate of [ac2d77a2](../submissions/ac2d77a2.md) and [6cdb044e](../submissions/6cdb044e.md).
+
+## Limits
+
+The 2,400-suite comparison in the note includes the last-two change since [531e11b1](../submissions/531e11b1.md). Treating the combined gain as an effect of two bytes would overstate the measurement.
+
+## Next test
+
+For a single sender, cost the shorter vote and longer acknowledgment in the same scenario. Identify each packet’s position on the path to the final return.
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md) · [Order of local events](../concepts/event-order.md) · [Binding a vote](../concepts/binding.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [3f2d46fd · Let the last two participants report early](../submissions/3f2d46fd.md) · rejected
+- [531e11b1 · A second pacing search and a second tie](../submissions/531e11b1.md) · rejected
+
+## Questions drawing on this study
+
+- [Is one early report more useful than two?](../leads/two-early-rows.md)
+- [What does a short acknowledgment certify after a switch?](../leads/switch-ack-binding.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [3f2d46fd](../submissions/3f2d46fd.md) · [531e11b1](../submissions/531e11b1.md) · [66b5ac53](../submissions/66b5ac53.md) · [28602efb](../submissions/28602efb.md) · [14cb3cd2](../submissions/14cb3cd2.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
