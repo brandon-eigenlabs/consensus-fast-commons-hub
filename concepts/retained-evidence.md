@@ -4,7 +4,7 @@ title: "Retaining evidence across stages"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["it-hotstuff", "fast-tendermint-repairs", "bolt-dumbo", "holistic-verification"]
+cites: ["it-hotstuff", "fast-tendermint-repairs", "bolt-dumbo", "holistic-verification", "fast-paxos", "abstract-bft", "aspen"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -17,9 +17,11 @@ relations:
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/ack-binding.md }
   - { rel: related, target: concepts/protocol-refinement.md }
+  - { rel: related, target: concepts/delayed-correction.md }
   - { rel: motivates, target: leads/retain-first.md }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/local-commit.md }
+  - { rel: motivates, target: leads/late-positive.md }
   - { rel: related, target: negatives/unbound-symbol.md }
   - { rel: related, target: negatives/erased-support.md }
 ---
@@ -41,6 +43,7 @@ After a switch, which honest participant can still tell a second observer about 
 - [What must a switching voter remember about its first vote?](../leads/retain-first.md)
 - [Can a short vote count without the receiver checking the advertised value?](../leads/binding-symbol.md)
 - [What can a local commitment establish when the last five acknowledgments arrive?](../leads/local-commit.md)
+- [Can a late vote enable a return after recovery has begun?](../leads/late-positive.md)
 
 ## Counterexamples and limits
 
@@ -58,7 +61,10 @@ After a switch, which honest participant can still tell a second observer about 
 - [Revisiting Fast Tendermint: An Agreement Violation and Two Repairs](../papers/fast-tendermint-repairs.md) (2026)
 - [Bolt-Dumbo Transformer: Asynchronous Consensus As Fast As the Pipelined BFT](../papers/bolt-dumbo.md) (2022)
 - [Holistic Verification of Blockchain Consensus](../papers/holistic-verification.md) (2022)
+- [Fast Paxos](../papers/fast-paxos.md) (2006)
+
+[All related entries in the concept index](../concepts.md#retained-evidence)
 
 ## Nearby concepts
 
-[Evidence carried into recovery](../concepts/recovery-evidence.md) · [Fallback and locks](../concepts/fallback.md) · [Adopting a preference](../concepts/adoption.md) · [Binding a vote](../concepts/binding.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Protocol refinement](../concepts/protocol-refinement.md)
+[Evidence carried into recovery](../concepts/recovery-evidence.md) · [Fallback and locks](../concepts/fallback.md) · [Adopting a preference](../concepts/adoption.md) · [Binding a vote](../concepts/binding.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Delayed correction](../concepts/delayed-correction.md)

@@ -522,7 +522,8 @@
       "communication-depth",
       "indistinguishability",
       "local-knowledge",
-      "refusals"
+      "refusals",
+      "supporting-group"
     ],
     "parents": [
       "6c890c93-917a-4e73-a84e-17a1591b184b"
@@ -594,7 +595,8 @@
       "backup-switch",
       "row-reuse",
       "refusals",
-      "origin-evidence"
+      "origin-evidence",
+      "supporting-group"
     ],
     "mechanism": "Permit disjoint positive voters and eligible row senders to cover five participants, with at least one qualifying row. Keep the roster overlap checks, remove the four-voter minimum and drop a separate six-member rule that depended on that minimum.",
     "evidence": "The official score improved from 121,774,336 to 121,772,016 ns against the stated base. The author attributes a mean gain of 709.2 ns across 800 additional synthetic sets to faster decisions under withholding.",
@@ -1749,7 +1751,8 @@
       "causal-paths",
       "retained-evidence",
       "deferred-vote",
-      "excluded-fault"
+      "excluded-fault",
+      "delayed-correction"
     ],
     "parents": [
       "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
@@ -1801,7 +1804,8 @@
       "quorum-intersection",
       "adoption",
       "protocol-refinement",
-      "paired-comparison"
+      "paired-comparison",
+      "supporting-group"
     ],
     "parents": [
       "505094bd-b3fb-4253-8398-f8b06f015c7c",
@@ -1835,5 +1839,31 @@
     "evidence": "The author reports 121,615,504 ns on the public suite. Across 20 additional withholding suites the reported maxima improved in three cases, tied in sixteen and regressed in one. The weighted average difference from Stagger was −346.4 ns.",
     "caveat": "In a separate model, introducing the same timing ideas into Strict made 86 of 2,000 suites faster and 811 slower. Neither experiment establishes an absolute lower bound on the cost of a valid implementation.",
     "lead": "Keep the rule for 2 fixed and vary the rules for 3 and 4 alone. Locate the receiver that last validates a required backup positive after an earlier message has overtaken it."
+  },
+  {
+    "id": "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+    "date": "2026-12-15",
+    "score": 121618432,
+    "status": "accepted",
+    "title": "Triangle gives one report three possible groups",
+    "concepts": [
+      "supporting-group",
+      "origin-evidence",
+      "deferred-vote",
+      "protocol-refinement",
+      "ack-binding",
+      "row-reuse"
+    ],
+    "parents": [
+      "36d15460-c822-41a4-a07a-3b23262b03d1",
+      "505094bd-b3fb-4253-8398-f8b06f015c7c",
+      "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
+    ],
+    "mechanism": "When 1 hears 5 first it can name 12346. This report can also occupy position 1 in 12345 or 01234. Each pair of groups has a common omission. To supply an origin for the value in either of the first two groups, 1 must have advertised that value itself. In the third it can only supply membership. A frozen local commitment can confirm the value once five actual acknowledgments are present.",
+    "evidence": "Yukon promoted Triangle at 121,618,432 ns, 2,848 ns faster than Stagger. The two public results went in the other direction. Triangle took 121,616,784 ns against 121,615,568 ns for Stagger. Strict tied Triangle in the public run and cost 3,408 ns more in production.",
+    "caveat": "The row and the authenticated advertisement play distinct roles. Neither authorizes a second value. The receiver still needs five positions and enough distinct origins. Acknowledgment timing, the release order and the permitted reports changed together.",
+    "lead": "Allow a second participant to report for a family of groups with one common omission. If two reporters could serve both groups, can a required explicit positive from one of them rule out the overlap?",
+    "public_commit": "a3079d97650f9dc2a7d59726521b7892e4a81bdf"
   }
 ]

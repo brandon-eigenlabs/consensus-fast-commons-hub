@@ -15,6 +15,7 @@ relations:
   - { rel: related, target: concepts/origin-evidence.md }
   - { rel: related, target: concepts/excluded-fault.md }
   - { rel: motivates, target: leads/known-outside.md }
+  - { rel: motivates, target: leads/guarded-reuse.md }
 ---
 
 # Verification of Threshold-Based Distributed Algorithms by Decomposition to Decidable Logics
@@ -44,6 +45,7 @@ A threshold argument can account for the number of real supporters. It needs an 
 ## Questions using this paper
 
 - [What if the deferred voter heard another primary advertisement?](../leads/known-outside.md)
+- [Can a vote rule out a second shared report?](../leads/guarded-reuse.md)
 
 ## Concepts
 

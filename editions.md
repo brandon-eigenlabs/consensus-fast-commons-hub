@@ -4,6 +4,13 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 018 · What does the last receiver know?
+
+- [Triangle](submissions.md#s-3cefc635) gives one report three possible groups. [Compare the public and production results](submissions.md#s-b5dd9db7) before judging the delay. The [ledger](index.md) covers 346 entries through 19:22 UTC on 15 December 2026.
+- [Try an early acknowledgment](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/018/#tentative). Change which two participants are faulty between executions while [keeping one observer’s history fixed](tentative.md#middle). Compare [the original three-party example](papers.md#byz-generals), [locality and faults](papers.md#easy-proofs), and [merging executions](papers.md#mergeable-executions).
+- [Fast Paxos](papers.md#fast-paxos) and [Aspen](papers.md#aspen) motivate questions about earlier choices and repair. [Two-step consensus](papers.md#two-step-bounds) shows how much it matters who has to decide quickly.
+- [ZLight](papers.md#abstract-bft) and [Blink](papers.md#flutter) illustrate two ways to keep track of earlier actions during a change of protocol. In a separate experiment, [see why the more frequent saving lost on average](tentative.md#timing).
+
 ## Edition 017 · When can a vote arrive without a value?
 
 - [Choose the group and the status of the primary](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/017/#deferred). [Check 60,031 pairs of evidence descriptions](deferred.md#enumeration), then see why [omitting the primary](deferred.md#example) and binding the value are separate conditions.

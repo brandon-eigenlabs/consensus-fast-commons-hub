@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-15T18:52:44Z",
+  "as_of": "2026-12-15T19:22:41Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "leads": [
     {
@@ -1495,6 +1495,7 @@
         "heterogeneous-paxos"
       ],
       "submissions": [
+        "3cefc635-3d84-4bc0-a678-08a70e1a6983",
         "36d15460-c822-41a4-a07a-3b23262b03d1",
         "e585fa7a-c934-4065-ae1f-75e85d64a493",
         "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
@@ -1504,7 +1505,8 @@
         "origin-evidence",
         "quorum-intersection",
         "quorum-families",
-        "wire-encoding"
+        "wire-encoding",
+        "supporting-group"
       ]
     },
     {
@@ -1521,6 +1523,7 @@
         "paxos-epr"
       ],
       "submissions": [
+        "3cefc635-3d84-4bc0-a678-08a70e1a6983",
         "36d15460-c822-41a4-a07a-3b23262b03d1",
         "505094bd-b3fb-4253-8398-f8b06f015c7c",
         "b5dd9db7-f8e9-4a04-81da-9422fb9a6997"
@@ -1530,7 +1533,141 @@
         "decision-conditions",
         "ack-binding",
         "retained-evidence",
+        "probabilistic-liveness",
+        "supporting-group"
+      ]
+    },
+    {
+      "id": "exact-ack-group",
+      "title": "What does requiring the same five senders rule out?",
+      "state": "proof-obligation",
+      "hypothesis": "A receiver can collect acknowledgments for x from participants that each relied on a different group. Checking a deferred voter at the receiver may leave the original disagreement intact.",
+      "test_protocol": "Require every counted acknowledgment to identify the exact group used by the receiver. Recheck the two returns at 0, then vary the five senders, the participant acknowledging early and the observer’s report.",
+      "proof_or_resource_obligation": "Show that any remaining pair of different returns would require an honest sender to give incompatible evidence. Prove that a missing matching reply cannot prevent recovery.",
+      "stop_criteria": "Stop if a replay with compatible honest histories survives the group check, or progress depends on a faulty participant sending another reply.",
+      "cites": [
+        "fast-paxos",
+        "aspen",
+        "two-step-bounds"
+      ],
+      "submissions": [
+        "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+        "36d15460-c822-41a4-a07a-3b23262b03d1",
+        "505094bd-b3fb-4253-8398-f8b06f015c7c",
+        "e585fa7a-c934-4065-ae1f-75e85d64a493"
+      ],
+      "concepts": [
+        "tentative-ack",
+        "ack-binding",
+        "quorum-intersection",
+        "row-reuse",
+        "recovery-evidence",
+        "supporting-group"
+      ]
+    },
+    {
+      "id": "observer-replay",
+      "title": "Which event could let 6 distinguish the two histories?",
+      "state": "proof-obligation",
+      "hypothesis": "A list of compatible votes only describes a prefix. Recovery may introduce a new dependency before the observer returns.",
+      "test_protocol": "Take a finite middle execution through the return at 6. Trace each incoming event to its origin. Preserve the histories of 2, 3 and 6 in X and of 1, 5 and 6 in Y, including validation, ideal service replies and supported random choices.",
+      "proof_or_resource_obligation": "Construct both legal replays with the required returns at 0 and compatible continuations. If one fails, identify the earliest event that must change in the preserved histories.",
+      "stop_criteria": "Stop if the replay requires an impossible delivery, an unsupported local outcome or two conflicting actions from one honest participant.",
+      "cites": [
+        "byz-generals",
+        "easy-proofs",
+        "mergeable-executions"
+      ],
+      "submissions": [
+        "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+        "36d15460-c822-41a4-a07a-3b23262b03d1",
+        "505094bd-b3fb-4253-8398-f8b06f015c7c"
+      ],
+      "concepts": [
+        "execution-merging",
+        "indistinguishability",
+        "causal-paths",
+        "fault-sets",
         "probabilistic-liveness"
+      ]
+    },
+    {
+      "id": "late-positive",
+      "title": "Can a late vote enable a return after recovery has begun?",
+      "state": "proof-obligation",
+      "hypothesis": "A participant may have sent a recovery input by the time the deferred vote arrives. A later return must still agree with every outcome that earlier input permits.",
+      "test_protocol": "Move the explicit vote from 1 across the first recovery message. For each delivery order, enumerate which fallback values are still possible when the fast condition first holds.",
+      "proof_or_resource_obligation": "Show that a fast return forces every still-possible recovery decision to its value, including at a participant that receives no later correction.",
+      "stop_criteria": "Stop if one admissible earlier recovery input can enable a conflicting decision, or the fast return requires withdrawing a message another participant may already have used.",
+      "cites": [
+        "flutter",
+        "abstract-bft",
+        "aspen"
+      ],
+      "submissions": [
+        "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+        "505094bd-b3fb-4253-8398-f8b06f015c7c",
+        "36d15460-c822-41a4-a07a-3b23262b03d1"
+      ],
+      "concepts": [
+        "tentative-ack",
+        "fallback",
+        "retained-evidence",
+        "decision-conditions",
+        "event-order",
+        "delayed-correction"
+      ]
+    },
+    {
+      "id": "guarded-reuse",
+      "title": "Can a vote rule out a second shared report?",
+      "state": "proof-obligation",
+      "hypothesis": "Two groups of five with the same omitted sender share at least four positions. With two possible faults, an argument relying on at most one genuine shared report must exclude a second.",
+      "test_protocol": "Keep 2 outside both groups. Try reusing reports from 1 and 6. In a group containing 0 and 1, require an explicit positive for the chosen value from 1 whenever 6 reuses its label. Now exchange 1 and 2. Also check exact labels and every allowed alternative.",
+      "proof_or_resource_obligation": "Show that when both reporters are honest a required explicit positive rules out a report from that voter. If one is faulty, charge it to the fault budget. Check the cases where a symbol can replace the vote for a different purpose.",
+      "stop_criteria": "Stop if two honest senders can still cover the same intersection for opposite values, or the implementation accepts an unresolved symbol where the proof needs a positive.",
+      "cites": [
+        "fast-paxos",
+        "threshold-decomposition",
+        "aspen"
+      ],
+      "submissions": [
+        "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+        "36d15460-c822-41a4-a07a-3b23262b03d1",
+        "0b3c1c09-8e67-481f-8ffd-5c1a0893492a"
+      ],
+      "concepts": [
+        "supporting-group",
+        "origin-evidence",
+        "row-reuse",
+        "deferred-vote",
+        "quorum-intersection"
+      ]
+    },
+    {
+      "id": "restore-price",
+      "title": "Does saving a byte now make an explicit vote arrive too late?",
+      "state": "active-lead",
+      "hypothesis": "A shorter first packet can speed up the usual case. A receiver that needs an explicit vote may have to wait through several intervening transmissions.",
+      "test_protocol": "Keep the early decision rule fixed. Compare shortening a packet only when the reply is long with shortening every eligible reply. Count how often each helps and the size of the largest delays in each class.",
+      "proof_or_resource_obligation": "Ensure each short form still has an unambiguous sender, value and purpose. A receiver must know exactly when it needs the missing vote, and progress must survive its nonarrival.",
+      "stop_criteria": "Stop if the weighted increase in the worst withholding case exceeds the saving in the other classes, or a restored value can be interpreted as a different sender action.",
+      "cites": [
+        "flutter",
+        "abstract-bft",
+        "two-step-bounds"
+      ],
+      "submissions": [
+        "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+        "36d15460-c822-41a4-a07a-3b23262b03d1",
+        "505094bd-b3fb-4253-8398-f8b06f015c7c"
+      ],
+      "concepts": [
+        "delayed-correction",
+        "deferred-vote",
+        "paired-comparison",
+        "event-order",
+        "wire-encoding"
       ]
     }
   ]

@@ -12,14 +12,17 @@ relations:
   - { rel: related, target: submissions/0b3c1c09.md }
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/36d15460.md }
+  - { rel: related, target: submissions/3cefc635.md }
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/row-reuse.md }
   - { rel: related, target: concepts/neutral-report.md }
   - { rel: related, target: concepts/relay-threshold.md }
   - { rel: related, target: concepts/deferred-vote.md }
   - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/supporting-group.md }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/three-groups.md }
+  - { rel: motivates, target: leads/guarded-reuse.md }
   - { rel: related, target: negatives/unbound-symbol.md }
   - { rel: related, target: negatives/unbound-origin.md }
 ---
@@ -40,6 +43,7 @@ Which authentic statement fixes the value of the third origin?
 
 - [Can a short vote count without the receiver checking the advertised value?](../leads/binding-symbol.md)
 - [Can one report help three groups and supply a third origin?](../leads/three-groups.md)
+- [Can a vote rule out a second shared report?](../leads/guarded-reuse.md)
 
 ## Counterexamples and limits
 
@@ -51,6 +55,7 @@ Which authentic statement fixes the value of the third origin?
 - [0b3c1c09 · Certify five participants with a mix of votes and rows](../submissions/0b3c1c09.md) · accepted
 - [b5dd9db7 · Stagger the sharing and shorten two different reports](../submissions/b5dd9db7.md) · accepted
 - [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
+- [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
 
 ## Papers
 
@@ -60,4 +65,4 @@ Which authentic statement fixes the value of the third origin?
 
 ## Nearby concepts
 
-[External validity](../concepts/external-validity.md) · [Reusing a group report](../concepts/row-reuse.md) · [Neutral reports](../concepts/neutral-report.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Deferred votes](../concepts/deferred-vote.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md)
+[External validity](../concepts/external-validity.md) · [Reusing a group report](../concepts/row-reuse.md) · [Neutral reports](../concepts/neutral-report.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Deferred votes](../concepts/deferred-vote.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Supporting group](../concepts/supporting-group.md)

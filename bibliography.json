@@ -3196,5 +3196,220 @@
     "relevance": "Count distinct recoverable pieces of a candidate separately from the distinct senders confirming it. Check whether a sender contributing a prefix and its later suffix can accidentally be counted twice when a group changes.",
     "limitation": "The paper addresses crash faults and uses a stability condition for progress. Two Byzantine senders can equivocate about their fragments. The short prefixes in ConsensusFast are references within one sender’s history, with no distributed erasure code.",
     "checked": "2026-12-15"
+  },
+  {
+    "id": "byz-generals",
+    "title": "The Byzantine Generals Problem",
+    "authors": [
+      "Leslie Lamport",
+      "Robert Shostak",
+      "Marshall Pease"
+    ],
+    "year": 1982,
+    "venue": "ACM Transactions on Programming Languages and Systems 4(3)",
+    "doi": "10.1145/357172.357176",
+    "url": "https://lamport.azurewebsites.net/pubs/byz.pdf#page=4",
+    "concepts": [
+      "equivocation",
+      "indistinguishability",
+      "local-knowledge",
+      "network-assumptions",
+      "lower-bounds",
+      "execution-merging"
+    ],
+    "locator": "Interactive consistency conditions and §2 on printed pp. 384–386 (PDF pp. 3–5). Figures 1–2 on p. 385. Assumptions A1–A3 in §3 on p. 387 (PDF p. 6).",
+    "result": "With three participants and one possible fault, a recipient cannot tell whether a disagreement came from the sender or from the other recipient. In the oral-message model, applying the honest-sender condition to each recipient separately forces incompatible choices when the sender equivocates.",
+    "relevance": "Compare what 1 actually received from 0 with what 2 infers from 1’s symbol. Change which participant is faulty while preserving the messages observed at 2. Which extra statement would let 2 distinguish these histories?",
+    "limitation": "The authors present this example as an informal argument. Their oral-message algorithm assumes that missing messages can be detected. A delayed explicit vote in an asynchronous execution can still arrive, and seven participants exceed the three-party example.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "easy-proofs",
+    "title": "Easy impossibility proofs for distributed consensus problems",
+    "authors": [
+      "Michael J. Fischer",
+      "Nancy A. Lynch",
+      "Michael Merritt"
+    ],
+    "year": 1986,
+    "venue": "Distributed Computing 1(1)",
+    "doi": "10.1007/BF01843568",
+    "url": "https://groups.csail.mit.edu/tds/papers/Lynch/FischerLynchMerritt-dc.pdf#page=3",
+    "concepts": [
+      "indistinguishability",
+      "causal-paths",
+      "fault-sets",
+      "lower-bounds",
+      "network-assumptions",
+      "execution-merging"
+    ],
+    "locator": "Locality and Fault axioms on printed p. 28 (PDF p. 3). Theorem 1 and §3.1 on pp. 29–30 (PDF pp. 4–5). The discussion before §4 on p. 32 covers nondeterminism.",
+    "result": "The Locality axiom fixes a subsystem’s behavior once its devices, inputs and incoming edge histories are fixed. The Fault axiom lets a faulty device reproduce different outward behaviors toward different neighbors. A six-node covering of a triangle uses these two properties to compare executions.",
+    "relevance": "For each replay at observer 6, list the inputs to the honest group and the messages crossing into it. For every outgoing edge assigned to a faulty sender, identify the execution supplying that behavior. Check both directions for each participant that changes role.",
+    "limitation": "The first argument assumes deterministic behavior. In ConsensusFast a finite replay also needs compatible ideal functionality replies, supported random choices and a legal continuation. Local equality of packet counts alone establishes none of these.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "mergeable-executions",
+    "title": "All Byzantine Agreement Problems Are Expensive",
+    "authors": [
+      "Pierre Civit",
+      "Seth Gilbert",
+      "Rachid Guerraoui",
+      "Jovan Komatovic",
+      "Anton Paramonov",
+      "Manuel Vidigueira"
+    ],
+    "year": 2024,
+    "venue": "43rd ACM Symposium on Principles of Distributed Computing (PODC 2024)",
+    "doi": "10.1145/3662158.3662780",
+    "url": "https://arxiv.org/pdf/2311.08060v2#page=7",
+    "concepts": [
+      "indistinguishability",
+      "lower-bounds",
+      "fault-sets",
+      "causal-paths",
+      "message-adversary",
+      "execution-merging"
+    ],
+    "locator": "PODC 2024, pp. 157–169. In the linked extended version, Theorem 1 is on PDF p. 2. See Definition 2 and Lemma 3 on pp. 7–8, §4.2 on p. 10, and Algorithm 5 and Lemma 16 on p. 28.",
+    "result": "The paper proves a worst-case Ω(t²) message lower bound for deterministic agreement with t possible Byzantine faults when no output is always admissible. The weak-consensus proof combines two carefully related executions. The merge preserves the observations of two designated groups while satisfying the rules for sending and receiving messages.",
+    "relevance": "Write down exactly which observations each group must retain when one execution becomes two. Check that every delivery in the replay has a matching send. List the messages suppressed by faults separately from messages delayed until after 6 returns.",
+    "limitation": "The merge in the weak-consensus argument uses synchronous rounds and omission faults. Which groups may be isolated, and when, is part of its definition. The message bound gives no nanosecond lower bound for a randomized asynchronous run.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "fast-paxos",
+    "title": "Fast Paxos",
+    "authors": [
+      "Leslie Lamport"
+    ],
+    "year": 2006,
+    "venue": "Distributed Computing 19(2)",
+    "doi": "10.1007/s00446-006-0005-x",
+    "url": "https://web.eecs.umich.edu/~manosk/assets/papers/fast_paxos.pdf#page=9",
+    "concepts": [
+      "fast-path",
+      "quorum-intersection",
+      "recovery-evidence",
+      "quorum-families",
+      "retained-evidence",
+      "supporting-group"
+    ],
+    "locator": "§3.1, Observation 4 on printed p. 87 and the Quorum Requirement on p. 88 (PDF pp. 9–10). Figure 2 on p. 89 (PDF p. 11). Collision recovery begins in §3.2.",
+    "result": "A coordinator checks whether all the reports it received from the intersection with some earlier fast quorum could support one value at the highest reported ballot. Requiring the recovery quorum to meet every pair of fast quorums in a common acceptor prevents two different values from both passing that test.",
+    "relevance": "For each five-sender recovery view, retain every group that could have justified an earlier return. For a pair supporting different values, identify a common participant whose actual evidence would have to conflict. Count a report that can serve either group separately from a vote.",
+    "limitation": "The paper permits crash and recovery failures. Its acceptors vote at most once per round. In the Byzantine setting a single shared identity can equivocate, and an honest report can omit the value.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "two-step-bounds",
+    "title": "Brief Announcement: Revisiting Lower Bounds for Two-Step Consensus",
+    "authors": [
+      "Fedor Ryabinin",
+      "Alexey Gotsman",
+      "Pierre Sutra"
+    ],
+    "year": 2025,
+    "venue": "ACM Symposium on Principles of Distributed Computing (PODC 2025)",
+    "doi": "10.1145/3732772.3733541",
+    "url": "https://arxiv.org/pdf/2505.03627v2#page=2",
+    "concepts": [
+      "lower-bounds",
+      "fast-path",
+      "communication-depth",
+      "recovery-evidence",
+      "decision-conditions",
+      "execution-merging"
+    ],
+    "locator": "PODC 2025, pp. 58–61. The linked extended version is titled Revisiting Lower Bounds for Two-Step Consensus. See Definitions 2–4 and Theorems 1–2 on PDF p. 2, Lemma 1 on p. 3 and Definition 5 and Appendix B on pp. 5–6.",
+    "result": "For their two-step conditions with e initial crashes in fast executions and f crashes tolerated overall, the tight process counts are max(2e + f, 2f + 1) for the consensus task and max(2e + f − 1, 2f + 1) for the object. The task requires a fast decision by some process for each input configuration and stronger coverage under unanimity.",
+    "relevance": "State who must return early before proving a bound. Compare a run in which only 0 needs five acknowledgments with one in which a designated follower also has to return early. Identify which information a later participant must reconstruct in each case.",
+    "limitation": "The results concern crash failures and partial synchrony. The object permits a process never to propose, and its fast executions have their own definition. Neither formula is a Byzantine threshold for seven participants.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "abstract-bft",
+    "title": "The Next 700 BFT Protocols",
+    "authors": [
+      "Rachid Guerraoui",
+      "Nikola Knežević",
+      "Vivien Quéma",
+      "Marko Vukolić"
+    ],
+    "year": 2010,
+    "venue": "5th European Conference on Computer Systems (EuroSys 2010)",
+    "doi": "10.1145/1755913.1755950",
+    "url": "https://www.vukolic.com/700-Eurosys.pdf#page=5",
+    "concepts": [
+      "fallback",
+      "recovery-evidence",
+      "speculative-replies",
+      "retained-evidence",
+      "protocol-refinement",
+      "delayed-correction",
+      "tentative-ack"
+    ],
+    "locator": "EuroSys 2010, pp. 363–376. In the linked conference PDF see §2 and Figure 1 on pp. 3–4 and §§3.2–3.3 on p. 5. Footnote 5 on p. 3 identifies material deferred to a technical report.",
+    "result": "An abort can hand the next protocol a history that preserves committed requests and can also contain uncommitted requests. When ZLight cannot gather 3f + 1 consistent replies, the client can request signed histories and use 2f + 1 of them to construct the history for Backup.",
+    "relevance": "After an early acknowledgment, specify what recovery must preserve even if the sender subsequently changes its local conclusion. Distinguish a commitment another receiver could have used from an individual vote that has never justified a return.",
+    "limitation": "The example transfers authenticated histories between replicated services. A short acknowledgment in ConsensusFast cannot supply a transferable signed history. The authors also require a separate argument that the chosen sequence of protocols makes progress.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "flutter",
+    "title": "Fast Byzantine Total Order Broadcast",
+    "authors": [
+      "Matteo Monti",
+      "Martina Camaioni",
+      "Pierre-Louis Roman"
+    ],
+    "year": 2026,
+    "venue": "ACM Symposium on Principles of Distributed Computing (PODC 2026)",
+    "doi": "10.1145/3796701.3815946",
+    "url": "https://arxiv.org/pdf/2412.14061v2#page=4",
+    "concepts": [
+      "fast-path",
+      "fallback",
+      "decision-conditions",
+      "quorum-intersection",
+      "communication-depth",
+      "delayed-correction"
+    ],
+    "locator": "PODC 2026, pp. 500–511. Full version 2, Blink in §3.2 and Algorithm 1 on PDF p. 4. Lemmas 2–4 on pp. 14–15. Appendix A.3 on p. 16 compares the timing of the decision test with Bosco.",
+    "result": "With 5f + 1 servers, Blink submits the majority of its first 4f + 1 binary suggestions to an underlying consensus protocol. It keeps collecting suggestions. If one correct server ever has 4f + 1 for x, no correct server can collect 2f + 1 for the opposite value, so the two decision paths agree.",
+    "relevance": "When a late explicit vote arrives, check whether the fast return it would enable is compatible with every fallback input already sent. A five-vote set and a three-vote set among seven can intersect in just one identity. What extra evidence prevents that identity from equivocating?",
+    "limitation": "The majority rule uses a binary choice. At f = 2 the construction needs eleven servers. Its latency analysis distinguishes a message delay from a communication step, and its good-case timing assumptions do not follow from asynchronous fairness.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "aspen",
+    "title": "Aspen: Making Leaderless BFT Fast Paths Practical with Synchronized Clocks",
+    "authors": [
+      "Daniel Qian",
+      "Xiyu Hao",
+      "Jinkun Geng",
+      "Yuncheng Yao",
+      "Aurojit Panda",
+      "Jinyang Li",
+      "Anirudh Sivaraman"
+    ],
+    "year": 2026,
+    "venue": "arXiv preprint 2601.03390v3",
+    "doi": "10.48550/arXiv.2601.03390",
+    "url": "https://arxiv.org/pdf/2601.03390v3#page=7",
+    "concepts": [
+      "speculative-replies",
+      "ack-binding",
+      "recovery-evidence",
+      "retained-evidence",
+      "quorum-intersection",
+      "supporting-group"
+    ],
+    "locator": "Version 3, model on PDF p. 3. Figure 6 and §4.5.3 on p. 7. Theorem B.1 on p. 16, Lemmas B.5–B.6 on p. 18 and the safety proof on p. 19.",
+    "result": "For n = 3f + 2p + 1 replicas, the n − p fast replies and n − f repair records share at least f + p + 1 correct replicas. When reconstructing the log beyond its checkpoint, Aspen preserves a request in place when that many records agree on its index and history digest. Matching requests can have different prefixes.",
+    "relevance": "Compare replies that agree on a value with replies that also identify the group used to justify it. For n = 7 and f = 2 the paper’s formula gives p = 0, so its fast quorum would need all seven. Check which proof step fails with only five.",
+    "limitation": "Aspen uses signed messages and a replicated log. Its clocks influence speculative ordering, and its progress proof assumes partial synchrony. An exact group label in the acknowledgment experiment would still need a separate proof of what the label certifies.",
+    "checked": "2026-12-15"
   }
 ]

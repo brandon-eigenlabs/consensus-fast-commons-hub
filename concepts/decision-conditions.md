@@ -4,7 +4,7 @@ title: "Decision preconditions"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["action-preconditions", "sync-early-rbc", "kudzu", "asymmetric-bosco", "scalable-accountability", "lamport-bounds", "uniform-adopt-commit", "fast-tendermint-repairs", "threshold-decomposition", "quorum-trees"]
+cites: ["action-preconditions", "sync-early-rbc", "kudzu", "asymmetric-bosco", "scalable-accountability", "lamport-bounds", "uniform-adopt-commit", "fast-tendermint-repairs", "threshold-decomposition", "quorum-trees", "two-step-bounds", "flutter"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -23,11 +23,13 @@ relations:
   - { rel: related, target: concepts/ack-binding.md }
   - { rel: related, target: concepts/refusals.md }
   - { rel: related, target: concepts/protocol-refinement.md }
+  - { rel: related, target: concepts/tentative-ack.md }
   - { rel: motivates, target: leads/relay-target.md }
   - { rel: motivates, target: leads/row-combination.md }
   - { rel: motivates, target: leads/switch-ack-binding.md }
   - { rel: motivates, target: leads/two-receivers.md }
   - { rel: motivates, target: leads/local-commit.md }
+  - { rel: motivates, target: leads/late-positive.md }
   - { rel: related, target: negatives/local-refusal.md }
   - { rel: related, target: negatives/relay-floor.md }
 ---
@@ -76,4 +78,4 @@ Which message justifies returning now to a voter who has yet to see the other re
 
 ## Nearby concepts
 
-[Local knowledge](../concepts/local-knowledge.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Binding a vote](../concepts/binding.md) · [Adopting a preference](../concepts/adoption.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Protocol refinement](../concepts/protocol-refinement.md)
+[Local knowledge](../concepts/local-knowledge.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Binding a vote](../concepts/binding.md) · [Adopting a preference](../concepts/adoption.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Tentative acknowledgment](../concepts/tentative-ack.md)

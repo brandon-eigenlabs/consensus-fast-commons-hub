@@ -4,7 +4,7 @@ title: "Message adversaries"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["oblivious-adversaries"]
+cites: ["oblivious-adversaries", "mergeable-executions"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -44,6 +44,7 @@ Which distinctions between changing delivery sets and static faults matter for t
 ## Papers
 
 - [The Time Complexity of Consensus Under Oblivious Message Adversaries](../papers/oblivious-adversaries.md) (2023)
+- [All Byzantine Agreement Problems Are Expensive](../papers/mergeable-executions.md) (2024)
 
 ## Nearby concepts
 

@@ -4155,5 +4155,274 @@
     "container-title": "arXiv preprint 2612.12481v1",
     "URL": "https://arxiv.org/pdf/2612.12481v1#page=10",
     "DOI": "10.48550/arXiv.2612.12481"
+  },
+  {
+    "id": "byz-generals",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Lamport",
+        "given": "Leslie"
+      },
+      {
+        "family": "Shostak",
+        "given": "Robert"
+      },
+      {
+        "family": "Pease",
+        "given": "Marshall"
+      }
+    ],
+    "title": "The Byzantine Generals Problem",
+    "issued": {
+      "date-parts": [
+        [
+          1982
+        ]
+      ]
+    },
+    "container-title": "ACM Transactions on Programming Languages and Systems",
+    "URL": "https://lamport.azurewebsites.net/pubs/byz.pdf#page=4",
+    "DOI": "10.1145/357172.357176",
+    "page": "382-401",
+    "volume": "4",
+    "issue": "3"
+  },
+  {
+    "id": "easy-proofs",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Fischer",
+        "given": "Michael J."
+      },
+      {
+        "family": "Lynch",
+        "given": "Nancy A."
+      },
+      {
+        "family": "Merritt",
+        "given": "Michael"
+      }
+    ],
+    "title": "Easy impossibility proofs for distributed consensus problems",
+    "issued": {
+      "date-parts": [
+        [
+          1986
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing",
+    "URL": "https://groups.csail.mit.edu/tds/papers/Lynch/FischerLynchMerritt-dc.pdf#page=3",
+    "DOI": "10.1007/BF01843568",
+    "page": "26-39",
+    "volume": "1",
+    "issue": "1"
+  },
+  {
+    "id": "mergeable-executions",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Civit",
+        "given": "Pierre"
+      },
+      {
+        "family": "Gilbert",
+        "given": "Seth"
+      },
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Komatovic",
+        "given": "Jovan"
+      },
+      {
+        "family": "Paramonov",
+        "given": "Anton"
+      },
+      {
+        "family": "Vidigueira",
+        "given": "Manuel"
+      }
+    ],
+    "title": "All Byzantine Agreement Problems Are Expensive",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 43rd ACM Symposium on Principles of Distributed Computing",
+    "URL": "https://arxiv.org/pdf/2311.08060v2#page=7",
+    "DOI": "10.1145/3662158.3662780",
+    "page": "157-169"
+  },
+  {
+    "id": "fast-paxos",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Lamport",
+        "given": "Leslie"
+      }
+    ],
+    "title": "Fast Paxos",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing",
+    "URL": "https://web.eecs.umich.edu/~manosk/assets/papers/fast_paxos.pdf#page=9",
+    "DOI": "10.1007/s00446-006-0005-x",
+    "page": "79-103",
+    "volume": "19",
+    "issue": "2"
+  },
+  {
+    "id": "two-step-bounds",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Ryabinin",
+        "given": "Fedor"
+      },
+      {
+        "family": "Gotsman",
+        "given": "Alexey"
+      },
+      {
+        "family": "Sutra",
+        "given": "Pierre"
+      }
+    ],
+    "title": "Brief Announcement: Revisiting Lower Bounds for Two-Step Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM Symposium on Principles of Distributed Computing",
+    "URL": "https://arxiv.org/pdf/2505.03627v2#page=2",
+    "DOI": "10.1145/3732772.3733541",
+    "page": "58-61"
+  },
+  {
+    "id": "abstract-bft",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Knežević",
+        "given": "Nikola"
+      },
+      {
+        "family": "Quéma",
+        "given": "Vivien"
+      },
+      {
+        "family": "Vukolić",
+        "given": "Marko"
+      }
+    ],
+    "title": "The Next 700 BFT Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "container-title": "5th European Conference on Computer Systems (EuroSys 2010)",
+    "URL": "https://www.vukolic.com/700-Eurosys.pdf#page=5",
+    "DOI": "10.1145/1755913.1755950",
+    "page": "363-376"
+  },
+  {
+    "id": "flutter",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Monti",
+        "given": "Matteo"
+      },
+      {
+        "family": "Camaioni",
+        "given": "Martina"
+      },
+      {
+        "family": "Roman",
+        "given": "Pierre-Louis"
+      }
+    ],
+    "title": "Fast Byzantine Total Order Broadcast",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM Symposium on Principles of Distributed Computing",
+    "URL": "https://arxiv.org/pdf/2412.14061v2#page=4",
+    "DOI": "10.1145/3796701.3815946",
+    "page": "500-511"
+  },
+  {
+    "id": "aspen",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Qian",
+        "given": "Daniel"
+      },
+      {
+        "family": "Hao",
+        "given": "Xiyu"
+      },
+      {
+        "family": "Geng",
+        "given": "Jinkun"
+      },
+      {
+        "family": "Yao",
+        "given": "Yuncheng"
+      },
+      {
+        "family": "Panda",
+        "given": "Aurojit"
+      },
+      {
+        "family": "Li",
+        "given": "Jinyang"
+      },
+      {
+        "family": "Sivaraman",
+        "given": "Anirudh"
+      }
+    ],
+    "title": "Aspen: Making Leaderless BFT Fast Paths Practical with Synchronized Clocks",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2601.03390v3",
+    "URL": "https://arxiv.org/pdf/2601.03390v3#page=7",
+    "DOI": "10.48550/arXiv.2601.03390"
   }
 ]

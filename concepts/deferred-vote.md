@@ -11,6 +11,7 @@ relations:
   - { rel: related, target: deferred.md }
   - { rel: related, target: submissions/505094bd.md }
   - { rel: related, target: submissions/36d15460.md }
+  - { rel: related, target: submissions/3cefc635.md }
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/neutral-report.md }
   - { rel: related, target: concepts/wire-encoding.md }
@@ -19,8 +20,12 @@ relations:
   - { rel: related, target: concepts/local-knowledge.md }
   - { rel: related, target: concepts/excluded-fault.md }
   - { rel: related, target: concepts/origin-evidence.md }
+  - { rel: related, target: concepts/tentative-ack.md }
   - { rel: motivates, target: leads/known-outside.md }
   - { rel: motivates, target: leads/binding-symbol.md }
+  - { rel: motivates, target: leads/guarded-reuse.md }
+  - { rel: motivates, target: leads/restore-price.md }
+  - { rel: related, target: negatives/empty-vote.md }
   - { rel: related, target: negatives/inside-primary.md }
   - { rel: related, target: negatives/unbound-symbol.md }
 ---
@@ -41,9 +46,12 @@ What did the sender vote for if it heard a different advertisement from the prim
 
 - [What if the deferred voter heard another primary advertisement?](../leads/known-outside.md)
 - [Can a short vote count without the receiver checking the advertised value?](../leads/binding-symbol.md)
+- [Can a vote rule out a second shared report?](../leads/guarded-reuse.md)
+- [Does saving a byte now make an explicit vote arrive too late?](../leads/restore-price.md)
 
 ## Counterexamples and limits
 
+- [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
 - [An unresolved symbol and the primary can use up the entire intersection](../negatives/inside-primary.md)
 - [A symbol without an advertisement check can support the wrong value](../negatives/unbound-symbol.md)
 
@@ -51,7 +59,8 @@ What did the sender vote for if it heard a different advertisement from the prim
 
 - [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
 - [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
+- [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
 
 ## Nearby concepts
 
-[Binding a vote](../concepts/binding.md) · [Neutral reports](../concepts/neutral-report.md) · [Wire encoding](../concepts/wire-encoding.md) · [Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Local knowledge](../concepts/local-knowledge.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Evidence of origin](../concepts/origin-evidence.md)
+[Binding a vote](../concepts/binding.md) · [Neutral reports](../concepts/neutral-report.md) · [Wire encoding](../concepts/wire-encoding.md) · [Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Local knowledge](../concepts/local-knowledge.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md)

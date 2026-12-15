@@ -4,7 +4,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-81 curated case studies from [the 345-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+82 curated case studies from [the 346-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -89,6 +89,7 @@
 | [`418b1908`](submissions.md#s-418b1908) | Hold a backup vote when the primary arrives second | 121,621,280 | rejected |
 | [`36d15460`](submissions.md#s-36d15460) | Count a deferred vote when the group omits the primary | 121,621,840 | rejected |
 | [`d956fac3`](submissions.md#s-d956fac3) | Vary backup delays with the first two or three advertisements | 121,622,384 | rejected |
+| [`3cefc635`](submissions.md#s-3cefc635) | Triangle gives one report three possible groups | 121,618,432 | accepted |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -533,7 +534,7 @@ Followed by · [`45176d76`](submissions.md#s-45176d76)
 
 **Test** — Hold the four votes fixed. Move the explicit reporter through the possible positions in the retained group and record which proof rule applies.
 
-[Communication depth](concepts.md#communication-depth) · [Indistinguishability](concepts.md#indistinguishability) · [Intersecting families](concepts.md#intersecting-families) · [Local knowledge](concepts.md#local-knowledge) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Refusals](concepts.md#refusals)
+[Communication depth](concepts.md#communication-depth) · [Indistinguishability](concepts.md#indistinguishability) · [Intersecting families](concepts.md#intersecting-families) · [Local knowledge](concepts.md#local-knowledge) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Refusals](concepts.md#refusals) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`6c890c93`](submissions.md#s-6c890c93)
 
@@ -586,7 +587,7 @@ Earlier work · [`be231d85`](index.md#s-be231d85) · [`4143e18a`](index.md#s-414
 
 **Test** — What is the least evidence an eligible row can carry while still supporting uniqueness and the origin of a validated value?
 
-[Backup switch](concepts.md#backup-switch) · [Communication depth](concepts.md#communication-depth) · [Decision conditions](concepts.md#decision-conditions) · [External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Origin evidence](concepts.md#origin-evidence) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Refusals](concepts.md#refusals) · [Row reuse](concepts.md#row-reuse)
+[Backup switch](concepts.md#backup-switch) · [Communication depth](concepts.md#communication-depth) · [Decision conditions](concepts.md#decision-conditions) · [External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Origin evidence](concepts.md#origin-evidence) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Refusals](concepts.md#refusals) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`69f7f6d4`](index.md#s-69f7f6d4)
 
@@ -1148,7 +1149,7 @@ Followed by · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissio
 
 Earlier work · [`597055b7`](submissions.md#s-597055b7) · [`28602efb`](submissions.md#s-28602efb) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091)
 
-Followed by · [`6e19a967`](submissions.md#s-6e19a967) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd) · [`36d15460`](submissions.md#s-36d15460)
+Followed by · [`6e19a967`](submissions.md#s-6e19a967) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd) · [`36d15460`](submissions.md#s-36d15460) · [`3cefc635`](submissions.md#s-3cefc635)
 
 <a name="s-d63ef864"></a>
 ## Send two batches and wait for a quorum
@@ -1484,7 +1485,7 @@ Earlier work · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`531e11b1`](submissi
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e)
 
-Followed by · [`505094bd`](submissions.md#s-505094bd) · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissions.md#s-36d15460) · [`d956fac3`](submissions.md#s-d956fac3)
+Followed by · [`505094bd`](submissions.md#s-505094bd) · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissions.md#s-36d15460) · [`d956fac3`](submissions.md#s-d956fac3) · [`3cefc635`](submissions.md#s-3cefc635)
 
 <a name="s-e585fa7a"></a>
 ## Give 5 and 6 separate domains for a compact report
@@ -1518,11 +1519,11 @@ Followed by · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissio
 
 **Test** — Use three cases for a terminal report from another follower. It can be absent, neutral or explicitly marked. Count which pairs still permit recovery of a dissenting value after a shortcut.
 
-[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Deferred vote](concepts.md#deferred-vote) · [Equivocation](concepts.md#equivocation) · [Excluded fault](concepts.md#excluded-fault) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Silence](concepts.md#silence) · [Wire encoding](concepts.md#wire-encoding)
+[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Deferred vote](concepts.md#deferred-vote) · [Delayed correction](concepts.md#delayed-correction) · [Equivocation](concepts.md#equivocation) · [Excluded fault](concepts.md#excluded-fault) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Silence](concepts.md#silence) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`a7704e29`](submissions.md#s-a7704e29) · [`6e19a967`](submissions.md#s-6e19a967)
 
-Followed by · [`36d15460`](submissions.md#s-36d15460)
+Followed by · [`36d15460`](submissions.md#s-36d15460) · [`3cefc635`](submissions.md#s-3cefc635)
 
 <a name="s-418b1908"></a>
 ## Hold a backup vote when the primary arrives second
@@ -1554,9 +1555,11 @@ Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissi
 
 **Test** — Try admitting the primary together with the deferred vote. Identify all three shared positions in two groups with faulty 0 and 2. Which honest message could still force the values to match?
 
-[Ack binding](concepts.md#ack-binding) · [Adoption](concepts.md#adoption) · [Deferred vote](concepts.md#deferred-vote) · [Excluded fault](concepts.md#excluded-fault) · [Origin evidence](concepts.md#origin-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Protocol refinement](concepts.md#protocol-refinement) · [Quorum intersection](concepts.md#quorum-intersection) · [Row reuse](concepts.md#row-reuse)
+[Ack binding](concepts.md#ack-binding) · [Adoption](concepts.md#adoption) · [Deferred vote](concepts.md#deferred-vote) · [Excluded fault](concepts.md#excluded-fault) · [Origin evidence](concepts.md#origin-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Protocol refinement](concepts.md#protocol-refinement) · [Quorum intersection](concepts.md#quorum-intersection) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`505094bd`](submissions.md#s-505094bd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`6e19a967`](submissions.md#s-6e19a967)
+
+Followed by · [`3cefc635`](submissions.md#s-3cefc635)
 
 <a name="s-d956fac3"></a>
 ## Vary backup delays with the first two or three advertisements
@@ -1574,6 +1577,23 @@ Earlier work · [`505094bd`](submissions.md#s-505094bd) · [`b5dd9db7`](submissi
 [Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Sampling risk](concepts.md#sampling-risk) · [Timing margin](concepts.md#timing-margin)
 
 Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7)
+
+<a name="s-3cefc635"></a>
+## Triangle gives one report three possible groups
+
+[3cefc635-3d84-4bc0-a678-08a70e1a6983](index.md#s-3cefc635) · 2026-12-15 · accepted · 121,618,432 ns officially · [Public commit a3079d97](https://github.com/Layr-Labs/consensus-fast-public/commit/a3079d97650f9dc2a7d59726521b7892e4a81bdf)
+
+**Mechanism** — When 1 hears 5 first it can name 12346. This report can also occupy position 1 in 12345 or 01234. Each pair of groups has a common omission. To supply an origin for the value in either of the first two groups, 1 must have advertised that value itself. In the third it can only supply membership. A frozen local commitment can confirm the value once five actual acknowledgments are present.
+
+**Evidence** — Yukon promoted Triangle at 121,618,432 ns, 2,848 ns faster than Stagger. The two public results went in the other direction. Triangle took 121,616,784 ns against 121,615,568 ns for Stagger. Strict tied Triangle in the public run and cost 3,408 ns more in production.
+
+**Caveat** — The row and the authenticated advertisement play distinct roles. Neither authorizes a second value. The receiver still needs five positions and enough distinct origins. Acknowledgment timing, the release order and the permitted reports changed together.
+
+**Test** — Allow a second participant to report for a family of groups with one common omission. If two reporters could serve both groups, can a required explicit positive from one of them rule out the overlap?
+
+[Ack binding](concepts.md#ack-binding) · [Deferred vote](concepts.md#deferred-vote) · [Origin evidence](concepts.md#origin-evidence) · [Protocol refinement](concepts.md#protocol-refinement) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
+
+Earlier work · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53)
 
 ---
 

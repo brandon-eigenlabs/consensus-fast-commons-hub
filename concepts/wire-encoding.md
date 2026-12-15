@@ -64,6 +64,8 @@ relations:
   - { rel: motivates, target: leads/hint-coupling.md }
   - { rel: motivates, target: leads/switch-ack-binding.md }
   - { rel: motivates, target: leads/three-groups.md }
+  - { rel: motivates, target: leads/restore-price.md }
+  - { rel: related, target: negatives/empty-vote.md }
   - { rel: related, target: negatives/unbound-origin.md }
   - { rel: related, target: negatives/binding.md }
   - { rel: related, target: negatives/wire-experiments.md }
@@ -92,6 +94,7 @@ If a compact shape is already occupied, how does its original payload round-trip
 
 ## Counterexamples and limits
 
+- [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
 - [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
 - [One final byte cannot identify every fresh value](../negatives/binding.md)
 - [Two shorter hint schedules can slow each other down](../negatives/wire-experiments.md)

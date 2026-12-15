@@ -22,6 +22,7 @@ One proposed value may already be known to several receivers. [The hint comparis
 | [28602efb](../submissions/28602efb.md) | 121,647,648 | When a receiver can act |
 | [66b5ac53](../submissions/66b5ac53.md) | 121,621,344 | Alternative interpretations of one report |
 | [b5dd9db7](../submissions/b5dd9db7.md) | 121,621,280 | The last message on the critical path |
+| [3cefc635](../submissions/3cefc635.md) | 121,618,432 | Membership and evidence of origin |
 
 This milestone table is selective. The [lineage export](../data/submissions.json) separates recorded dependency declarations from editorial comparisons. A pending declaration leaves the credit judgment open. [The complete index](../index.md) retains ties and nonqualifying measurements so that their hypotheses can be tested again.
 
@@ -32,5 +33,7 @@ This milestone table is selective. The [lineage export](../data/submissions.json
 A [two-receiver exercise](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/016/#refusals) revisits [four votes and a report](../submissions/45176d76.md) and [mixed rosters](../submissions/0b3c1c09.md). An honest receiver can be sure it will never see five votes for x while another can still collect five. The [four evidence checks](../witnesses.md) identify exactly which senders can cause the views to diverge.
 
 [Change the primary’s place in a group](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/017/#deferred). [Strict](../submissions/36d15460.md) can use a vote whose value arrives later. The [two-observer check](../deferred.md) shows why the receiver needs both an omission and an advertisement check. Compare two changes to the time at which [a backup vote](../deferred.md#pacing) is sent.
+
+[Triangle](../submissions/3cefc635.md) can put a report from 1 in three different groups. The receiver checks separately whether it also has evidence that 1 supplied the value. Triangle improved the production result by 2,848 ns over Stagger while adding 1,216 ns to the public result. [Follow the observer at 6](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/018/#tentative) to see why a second receiver’s check of a vote might arrive too late. [Compare the three timing experiments](../tentative.md#timing) that motivated the question.
 
 [Library](../README.md) · [Contract and thresholds](00-contract-and-thresholds.md) · [Provenance and caveats](../COMMONS.md)

@@ -1,0 +1,67 @@
+---
+id: "supporting-group"
+title: "Supporting group"
+role: concept
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: ["fast-paxos", "aspen"]
+submissions: []
+relations:
+  - { rel: derives-from, target: concepts.md }
+  - { rel: related, target: tentative.md }
+  - { rel: related, target: submissions/45176d76.md }
+  - { rel: related, target: submissions/0b3c1c09.md }
+  - { rel: related, target: submissions/36d15460.md }
+  - { rel: related, target: submissions/3cefc635.md }
+  - { rel: related, target: concepts/ack-binding.md }
+  - { rel: related, target: concepts/quorum-families.md }
+  - { rel: related, target: concepts/origin-evidence.md }
+  - { rel: related, target: concepts/row-reuse.md }
+  - { rel: related, target: concepts/tentative-ack.md }
+  - { rel: motivates, target: leads/three-groups.md }
+  - { rel: motivates, target: leads/local-commit.md }
+  - { rel: motivates, target: leads/exact-ack-group.md }
+  - { rel: motivates, target: leads/guarded-reuse.md }
+  - { rel: related, target: negatives/late-check.md }
+  - { rel: related, target: negatives/unbound-origin.md }
+---
+
+# Supporting group
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+The participants whose messages justified one action. Two acknowledgments for the same value may have different supporting groups. The receiver may check each group, require equality or rely on a proof that works for every permitted combination.
+
+## Check the assumption
+
+Which five participants supported each of the two acknowledgments?
+
+[Can one early acknowledgment wait for the evidence?](../tentative.md)
+
+## Questions to investigate
+
+- [Can one report help three groups and supply a third origin?](../leads/three-groups.md)
+- [What can a local commitment establish when the last five acknowledgments arrive?](../leads/local-commit.md)
+- [What does requiring the same five senders rule out?](../leads/exact-ack-group.md)
+- [Can a vote rule out a second shared report?](../leads/guarded-reuse.md)
+
+## Counterexamples and limits
+
+- [Checking a deferred voter at the receiver can miss a disagreement at the sender](../negatives/late-check.md)
+- [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
+
+## Submission studies
+
+- [45176d76 · Combine four equal votes with an explicit report](../submissions/45176d76.md) · accepted
+- [0b3c1c09 · Certify five participants with a mix of votes and rows](../submissions/0b3c1c09.md) · accepted
+- [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
+- [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
+
+## Papers
+
+- [Fast Paxos](../papers/fast-paxos.md) (2006)
+- [Aspen: Making Leaderless BFT Fast Paths Practical with Synchronized Clocks](../papers/aspen.md) (2026)
+
+## Nearby concepts
+
+[What an acknowledgment confirms](../concepts/ack-binding.md) · [Quorum families](../concepts/quorum-families.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Reusing a group report](../concepts/row-reuse.md) · [Tentative acknowledgment](../concepts/tentative-ack.md)

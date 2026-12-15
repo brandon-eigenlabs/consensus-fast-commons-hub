@@ -15,15 +15,20 @@ relations:
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/e585fa7a.md }
   - { rel: related, target: submissions/36d15460.md }
+  - { rel: related, target: submissions/3cefc635.md }
   - { rel: related, target: concepts/quorum-families.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/quorum-certificates.md }
   - { rel: related, target: concepts/intersecting-families.md }
   - { rel: related, target: concepts/fault-sets.md }
   - { rel: related, target: concepts/origin-evidence.md }
+  - { rel: related, target: concepts/supporting-group.md }
   - { rel: motivates, target: leads/shared-row-budget.md }
   - { rel: motivates, target: leads/two-receivers.md }
   - { rel: motivates, target: leads/three-groups.md }
+  - { rel: motivates, target: leads/exact-ack-group.md }
+  - { rel: motivates, target: leads/guarded-reuse.md }
+  - { rel: related, target: negatives/late-check.md }
   - { rel: related, target: negatives/unbound-origin.md }
   - { rel: related, target: negatives/local-refusal.md }
   - { rel: related, target: negatives/two-extensions.md }
@@ -46,9 +51,13 @@ In a pair of different groups, how many common honest senders can avoid fixing a
 - [Which additional roster can a row safely name?](../leads/shared-row-budget.md)
 - [Can a mixed vote set justify a permanent refusal?](../leads/two-receivers.md)
 - [Can one report help three groups and supply a third origin?](../leads/three-groups.md)
+- [What does requiring the same five senders rule out?](../leads/exact-ack-group.md)
+
+[All related entries in the concept index](../concepts.md#row-reuse)
 
 ## Counterexamples and limits
 
+- [Checking a deferred voter at the receiver can miss a disagreement at the sender](../negatives/late-check.md)
 - [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
 - [Five replies split 2, 2 and 1 can hide five votes for x elsewhere](../negatives/local-refusal.md)
 - [Two safe-looking extensions fail together](../negatives/two-extensions.md)
@@ -70,4 +79,4 @@ In a pair of different groups, how many common honest senders can avoid fixing a
 
 ## Nearby concepts
 
-[Quorum families](../concepts/quorum-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Intersecting families](../concepts/intersecting-families.md) · [Possible fault sets](../concepts/fault-sets.md) · [Evidence of origin](../concepts/origin-evidence.md)
+[Quorum families](../concepts/quorum-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Intersecting families](../concepts/intersecting-families.md) · [Possible fault sets](../concepts/fault-sets.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Supporting group](../concepts/supporting-group.md)

@@ -45,6 +45,8 @@ relations:
   - { rel: related, target: concepts/paired-comparison.md }
   - { rel: related, target: concepts/causal-paths.md }
   - { rel: related, target: concepts/protocol-refinement.md }
+  - { rel: related, target: concepts/execution-merging.md }
+  - { rel: related, target: concepts/delayed-correction.md }
   - { rel: motivates, target: leads/callback-order.md }
   - { rel: motivates, target: leads/queue-depth.md }
   - { rel: motivates, target: leads/concentration.md }
@@ -55,6 +57,9 @@ relations:
   - { rel: motivates, target: leads/hint-coupling.md }
   - { rel: motivates, target: leads/two-early-rows.md }
   - { rel: motivates, target: leads/launch-margin.md }
+  - { rel: motivates, target: leads/late-positive.md }
+  - { rel: motivates, target: leads/restore-price.md }
+  - { rel: related, target: negatives/empty-vote.md }
   - { rel: related, target: negatives/timing-reversal.md }
   - { rel: related, target: negatives/wire-experiments.md }
 ---
@@ -82,6 +87,7 @@ Does a shorter upload move a message ahead of another handler, or does it only s
 
 ## Counterexamples and limits
 
+- [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
 - [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
 - [Two shorter hint schedules can slow each other down](../negatives/wire-experiments.md)
 
@@ -104,4 +110,4 @@ Does a shorter upload move a message ahead of another handler, or does it only s
 
 ## Nearby concepts
 
-[Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Message delays](../concepts/communication-depth.md) · [Quorum load](../concepts/quorum-load.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Protocol refinement](../concepts/protocol-refinement.md)
+[Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Message delays](../concepts/communication-depth.md) · [Quorum load](../concepts/quorum-load.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Merging executions](../concepts/execution-merging.md) · [Delayed correction](../concepts/delayed-correction.md)

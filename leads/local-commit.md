@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: LicenseRef-No-Additional-Grant
 cites: ["quorum-trees", "holistic-verification", "paxos-epr"]
-submissions: ["36d15460-c822-41a4-a07a-3b23262b03d1", "505094bd-b3fb-4253-8398-f8b06f015c7c", "b5dd9db7-f8e9-4a04-81da-9422fb9a6997"]
+submissions: ["3cefc635-3d84-4bc0-a678-08a70e1a6983", "36d15460-c822-41a4-a07a-3b23262b03d1", "505094bd-b3fb-4253-8398-f8b06f015c7c", "b5dd9db7-f8e9-4a04-81da-9422fb9a6997"]
 relations:
   - { rel: derives-from, target: data/leads.json }
   - { rel: related, target: concepts/protocol-refinement.md }
@@ -13,13 +13,14 @@ relations:
   - { rel: related, target: concepts/ack-binding.md }
   - { rel: related, target: concepts/retained-evidence.md }
   - { rel: related, target: concepts/probabilistic-liveness.md }
+  - { rel: related, target: concepts/supporting-group.md }
 ---
 
 # What can a local commitment establish when the last five acknowledgments arrive?
 
 [Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
 
-**Research status** · Refinement question
+**Research status** · Implemented in Triangle
 
 Five senders can acknowledge activity while fewer than three explicitly confirm one value. A participant might itself have an irreversible commitment before the fifth acknowledgment arrives.
 
@@ -37,6 +38,7 @@ Stop if the receiver can return using a vote that can still be superseded, or th
 
 ## Related submissions
 
+- [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
 - [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
 - [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
 - [b5dd9db7 · Stagger the sharing and shorten two different reports](../submissions/b5dd9db7.md) · accepted
@@ -49,6 +51,6 @@ Stop if the receiver can return using a vote that can still be superseded, or th
 
 ## Concepts
 
-[Protocol refinement](../concepts/protocol-refinement.md) · [Decision preconditions](../concepts/decision-conditions.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md)
+[Protocol refinement](../concepts/protocol-refinement.md) · [Decision preconditions](../concepts/decision-conditions.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Supporting group](../concepts/supporting-group.md)
 
 [Research question register](../data/leads.json)

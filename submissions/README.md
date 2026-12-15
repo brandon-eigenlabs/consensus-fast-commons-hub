@@ -44,6 +44,7 @@ Accepted entries, case studies and their references have individual pages. The i
 - [3512dd91 · Submission 3512dd91](3512dd91.md)
 - [36130759 · Track which side of the receiver a partial sender occupies · 36130759](36130759.md)
 - [36d15460 · Count a deferred vote when the group omits the primary · 36d15460](36d15460.md)
+- [3cefc635 · Triangle gives one report three possible groups · 3cefc635](3cefc635.md)
 - [3d87644d · Submission 3d87644d](3d87644d.md)
 - [3f2d46fd · Let the last two participants report early · 3f2d46fd](3f2d46fd.md)
 - [3fda565a · Let the nominator vote with two advertisements outstanding · 3fda565a](3fda565a.md)

@@ -1,8 +1,8 @@
 # ConsensusFast research library
 
-**Edition 017** · 130 papers · 81 case studies · 62 concepts · 59 research questions
+**Edition 018** · 138 papers · 82 case studies · 66 concepts · 64 research questions
 
-[When can a vote arrive without a value?](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/017/#deferred) Change who is in the group, then [check 60,031 pairs of evidence patterns](deferred.md#enumeration). Compare [Strict](submissions.md#s-36d15460) with [two timing experiments](submissions.md#s-418b1908) and [their transfer to another schedule](deferred.md#pacing).
+[Whose acknowledgment is it?](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/018/#tentative) Give two receivers different histories but [keep a third participant’s view fixed](tentative.md#middle). See how [Triangle](submissions.md#s-3cefc635) took the lead, then compare [three ways to shorten the first vote](tentative.md#timing).
 
 [How the frontier moved](history.md) · [Comparing theorems](reading.md) · [Proof obligations](evidence.md) · [When to close a hint stream](hint-experiment.md)
 
@@ -18,10 +18,10 @@
 
 | Browse one record at a time | Download structured data |
 | --- | --- |
-| [130 papers](papers/README.md) | [Annotated references](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL](data/bibliography.csl.json) |
-| [62 concepts](concepts/README.md) | [Content graph](data/semantic-graph.jsonld), [topic graph](semantic-graph.jsonld) |
-| [345 submission records](index.md) · [198 separate pages](submissions/README.md) | [Frontier](data/frontier.json), [source pins](data/pins.json), [studied lineage](data/submissions.json), [declarations](data/declarations.json) |
-| [59 open questions](leads/README.md) | [Questions, tests and stopping criteria](data/leads.json) |
+| [138 papers](papers/README.md) | [Annotated references](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL](data/bibliography.csl.json) |
+| [66 concepts](concepts/README.md) | [Content graph](data/semantic-graph.jsonld), [topic graph](semantic-graph.jsonld) |
+| [346 submission records](index.md) · [199 separate pages](submissions/README.md) | [Frontier](data/frontier.json), [source pins](data/pins.json), [studied lineage](data/submissions.json), [declarations](data/declarations.json) |
+| [64 open questions](leads/README.md) | [Questions, tests and stopping criteria](data/leads.json) |
 
 The library uses the inventory, page and provenance conventions in the [Yukon hub guide](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/d123f2bcba75c6ee6099fe33a21051561e56c98b). Verify the reading files with the [signed inventory](inventory.json). [Scope and terms](COMMONS.md) explain the release conventions and historical exceptions.
 
@@ -72,6 +72,7 @@ The library uses the inventory, page and provenance conventions in the [Yukon hu
 - [When can two rosters use the same row?](strict.md)
 - [How many backup voters can change sides?](switches.md)
 - [What does a deferred vote cost?](symbol.md)
+- [Can one early acknowledgment wait for the evidence?](tentative.md)
 - [Testing an acknowledgment shortcut across two active cliques](three-waves.md)
 - [How 25 bytes can change a vote](timing-margin.md)
 - [Can five active participants decide after two message delays?](two-waves.md)
@@ -100,9 +101,9 @@ The diagram summarizes the roles of these paths. The [proof guide](model.md) exp
 
 ## Follow the evidence
 
-Captured 2026-12-15 at 18:52 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **345** records. Of these, **302** have scores. The lowest published value in this selection is **121,621,280 ns** ([`b5dd9db7`](submissions.md#s-b5dd9db7)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
+Captured 2026-12-15 at 19:22 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **346** records. Of these, **303** have scores. The lowest published value in this selection is **121,618,432 ns** ([`3cefc635`](submissions.md#s-3cefc635)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
 
 - **Read** the [papers](papers.md), [submission studies](submissions.md), [concept guide](concepts.md) and [research questions](leads.md).
 - **Import** [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) or the [annotated bibliography](bibliography.json).
-- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 596 nodes and 3342 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
-- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-017) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-017). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.
+- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 614 nodes and 3528 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
+- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-018) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-018). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.

@@ -4,7 +4,7 @@ title: "Quorum families"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["revisiting-recovery", "thelma", "erdos-ko-rado", "byzantine-quorums", "fab-paxos", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "asymmetric-trust", "quorum-load", "masking-load", "dynamic-brb", "refined-quorums", "federated-quorums", "quorum-subsumption", "verified-stellar", "heterogeneous-paxos", "reconfigurable-quorums"]
+cites: ["revisiting-recovery", "thelma", "erdos-ko-rado", "byzantine-quorums", "fab-paxos", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "asymmetric-trust", "quorum-load", "masking-load", "dynamic-brb", "refined-quorums", "federated-quorums", "quorum-subsumption", "verified-stellar", "heterogeneous-paxos", "reconfigurable-quorums", "fast-paxos"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -24,6 +24,7 @@ relations:
   - { rel: related, target: concepts/quorum-load.md }
   - { rel: related, target: concepts/fault-sets.md }
   - { rel: related, target: concepts/row-reuse.md }
+  - { rel: related, target: concepts/supporting-group.md }
   - { rel: motivates, target: leads/family-tag.md }
   - { rel: motivates, target: leads/triple-view.md }
   - { rel: motivates, target: leads/concentration.md }
@@ -85,4 +86,4 @@ When a short report is reused, which second roster can count it without losing t
 
 ## Nearby concepts
 
-[Quorum intersection](../concepts/quorum-intersection.md) · [Intersecting families](../concepts/intersecting-families.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum load](../concepts/quorum-load.md) · [Possible fault sets](../concepts/fault-sets.md) · [Reusing a group report](../concepts/row-reuse.md)
+[Quorum intersection](../concepts/quorum-intersection.md) · [Intersecting families](../concepts/intersecting-families.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum load](../concepts/quorum-load.md) · [Possible fault sets](../concepts/fault-sets.md) · [Reusing a group report](../concepts/row-reuse.md) · [Supporting group](../concepts/supporting-group.md)

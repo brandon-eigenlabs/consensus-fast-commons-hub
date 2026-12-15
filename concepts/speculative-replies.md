@@ -4,7 +4,7 @@ title: "Speculative replies"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["revisiting-recovery", "thelma", "chitu", "zyzzyva", "proof-of-execution", "hotstuff-one", "accountable-monadbft"]
+cites: ["revisiting-recovery", "thelma", "chitu", "zyzzyva", "proof-of-execution", "hotstuff-one", "accountable-monadbft", "abstract-bft", "aspen"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -15,6 +15,7 @@ relations:
   - { rel: related, target: concepts/fast-path.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/tentative-ack.md }
   - { rel: motivates, target: leads/provisional-recovery.md }
   - { rel: motivates, target: leads/frozen-cut.md }
   - { rel: motivates, target: leads/backup-missing.md }
@@ -64,4 +65,4 @@ What additional evidence turns a provisional response into a binding acknowledgm
 
 ## Nearby concepts
 
-[Local knowledge](../concepts/local-knowledge.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Decision evidence](../concepts/quorum-certificates.md)
+[Local knowledge](../concepts/local-knowledge.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Tentative acknowledgment](../concepts/tentative-ack.md)

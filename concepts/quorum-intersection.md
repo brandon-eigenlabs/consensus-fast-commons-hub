@@ -4,7 +4,7 @@ title: "Quorum intersection"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["bracha", "fast-byzantine-consensus", "paired-witness-broadcast", "crusader-rounds", "finite-counter-verification", "revisiting-recovery", "erdos-ko-rado", "byzantine-quorums", "cool", "modular-brb", "bosco", "hydrozoan", "flexible-paxos", "fast-flexible", "flexible-bft", "asymmetric-trust", "masking-load", "disjoint-belief", "probabilistic-quorums", "minicast-rounds", "finwhale", "refined-quorums", "federated-quorums", "quorum-subsumption", "lamport-bounds", "uniform-adopt-commit", "signature-free-simplex", "it-hotstuff", "minimmit", "bolt-dumbo", "threshold-decomposition", "paxos-epr", "verified-stellar", "heterogeneous-paxos", "reconfigurable-quorums", "elastic-quorums"]
+cites: ["bracha", "fast-byzantine-consensus", "paired-witness-broadcast", "crusader-rounds", "finite-counter-verification", "revisiting-recovery", "erdos-ko-rado", "byzantine-quorums", "cool", "modular-brb", "bosco", "hydrozoan", "flexible-paxos", "fast-flexible", "flexible-bft", "asymmetric-trust", "masking-load", "disjoint-belief", "probabilistic-quorums", "minicast-rounds", "finwhale", "refined-quorums", "federated-quorums", "quorum-subsumption", "lamport-bounds", "uniform-adopt-commit", "signature-free-simplex", "it-hotstuff", "minimmit", "bolt-dumbo", "threshold-decomposition", "paxos-epr", "verified-stellar", "heterogeneous-paxos", "reconfigurable-quorums", "elastic-quorums", "fast-paxos", "flutter", "aspen"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -52,6 +52,9 @@ relations:
   - { rel: motivates, target: leads/retain-first.md }
   - { rel: motivates, target: leads/known-outside.md }
   - { rel: motivates, target: leads/three-groups.md }
+  - { rel: motivates, target: leads/exact-ack-group.md }
+  - { rel: motivates, target: leads/guarded-reuse.md }
+  - { rel: related, target: negatives/late-check.md }
   - { rel: related, target: negatives/inside-primary.md }
   - { rel: related, target: negatives/unbound-origin.md }
   - { rel: related, target: negatives/erased-support.md }
@@ -86,11 +89,11 @@ Identify the shared honest voter. Which exact fact about its report forces a uni
 
 ## Counterexamples and limits
 
+- [Checking a deferred voter at the receiver can miss a disagreement at the sender](../negatives/late-check.md)
 - [An unresolved symbol and the primary can use up the entire intersection](../negatives/inside-primary.md)
 - [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
 - [A single erased vote can hide an entire earlier stage](../negatives/erased-support.md)
 - [Three compatible followers can include a neutral pledger](../negatives/early-pledge.md)
-- [Two safe-looking extensions fail together](../negatives/two-extensions.md)
 
 [All related entries in the concept index](../concepts.md#quorum-intersection)
 

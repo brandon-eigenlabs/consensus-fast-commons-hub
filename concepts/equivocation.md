@@ -4,7 +4,7 @@ title: "Equivocation"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["finwhale", "fast-tendermint", "federated-quorums", "bft-forensics", "scalable-accountability", "fast-tendermint-repairs", "accountable-monadbft"]
+cites: ["finwhale", "fast-tendermint", "federated-quorums", "bft-forensics", "scalable-accountability", "fast-tendermint-repairs", "accountable-monadbft", "byz-generals"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

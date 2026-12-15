@@ -4,13 +4,14 @@ title: "Protocol refinement"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["paxos-epr", "verified-stellar", "holistic-verification", "quorum-trees", "reconfigurable-quorums"]
+cites: ["paxos-epr", "verified-stellar", "holistic-verification", "quorum-trees", "reconfigurable-quorums", "abstract-bft"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
   - { rel: related, target: deferred.md }
   - { rel: related, target: submissions/66b5ac53.md }
   - { rel: related, target: submissions/36d15460.md }
+  - { rel: related, target: submissions/3cefc635.md }
   - { rel: related, target: concepts/verification.md }
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/retained-evidence.md }
@@ -47,6 +48,7 @@ What permanent abstract fact follows from the receiver’s last acknowledgment?
 
 - [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
 - [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
+- [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
 
 ## Papers
 
@@ -55,6 +57,8 @@ What permanent abstract fact follows from the receiver’s last acknowledgment?
 - [Holistic Verification of Blockchain Consensus](../papers/holistic-verification.md) (2022)
 - [Quorum Tree Abstractions of Consensus Protocols](../papers/quorum-trees.md) (2023)
 - [Reconfigurable Heterogeneous Quorum Systems](../papers/reconfigurable-quorums.md) (2023)
+
+[All related entries in the concept index](../concepts.md#protocol-refinement)
 
 ## Nearby concepts
 
