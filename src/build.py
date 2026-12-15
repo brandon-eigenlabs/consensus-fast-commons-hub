@@ -51,6 +51,18 @@ if ed>=13:
  d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
  assert all(r['id'][:8]in d['notes'] for r in studies)
  d['inventory']=members['inventory.json']
+if ed>=20:
+ def voterdata(asset):
+     cases=[(3,'02456','02346'),(6,'02456','02346'),(3,'02456','0246'),(6,'02356','02346')]
+     assert isinstance(asset,list) and len(asset)==len(cases)
+     for r,(i,g,v) in zip(asset,cases):
+         ordinary='3' in g and '1' not in g and set(g)-{'5'}<=set(v)
+         own=i==3 and '3' in v
+         assert r==dict(receiver=i,reported='23456',group=g,matching_votes=v,
+                        ordinary=ordinary,own=own,accept=ordinary or own)
+         assert type(r['receiver']) is int and all(type(r[k]) is bool for k in ('ordinary','own','accept'))
+     return asset
+ d['voter']=voterdata(get('voter.json'))
 if ed>=19:
  assert '3cefc635' in {s['id'][:8] for s in scores['rows']}
  def guarddata(asset):
@@ -193,6 +205,7 @@ assert all(x['url'].startswith('https://')for x in research)
 packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u0026').replace('<',r'\u003c').replace('>',r'\u003e')
 def reader_asset(name):
  text=(here/name).read_text()
+ if ed<20:text=re.sub(r'/[*]voter-lab[*]/.*?/[*]end-voter-lab[*]/','',text,flags=re.S)
  if ed<19:text=re.sub(r'/[*]guard-lab[*]/.*?/[*]end-guard-lab[*]/','',text,flags=re.S)
  if ed<18:text=re.sub(r'/[*]tentative-lab[*]/.*?/[*]end-tentative-lab[*]/','',text,flags=re.S)
  if ed<17:text=re.sub(r'/[*]deferred-lab[*]/.*?/[*]end-deferred-lab[*]/','',text,flags=re.S)
