@@ -1,0 +1,63 @@
+---
+id: "ack-binding"
+title: "What an acknowledgment confirms"
+role: concept
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: ["basic-hotstuff", "bft-forensics", "scalable-accountability"]
+submissions: []
+relations:
+  - { rel: derives-from, target: concepts.md }
+  - { rel: related, target: strict.md }
+  - { rel: related, target: submissions/dd0de7e3.md }
+  - { rel: related, target: submissions/6e19a967.md }
+  - { rel: related, target: submissions/36d15460.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/decision-conditions.md }
+  - { rel: related, target: concepts/binding.md }
+  - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/backup-switch.md }
+  - { rel: related, target: concepts/retained-evidence.md }
+  - { rel: motivates, target: leads/switch-ack-binding.md }
+  - { rel: motivates, target: leads/retain-first.md }
+  - { rel: motivates, target: leads/local-commit.md }
+  - { rel: related, target: negatives/erased-support.md }
+---
+
+# What an acknowledgment confirms
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+A short acknowledgment can show that a participant reached a new phase. To infer which value it chose, a receiver needs a rule linking the acknowledgment to an earlier value-bearing message. That inference can fail when an honest sender is allowed to change its preference.
+
+## Check the assumption
+
+What does the old vote tell a receiver about an acknowledgment from a voter who can switch?
+
+[When can two rosters use the same row?](../strict.md)
+
+## Questions to investigate
+
+- [What does a short acknowledgment certify after a switch?](../leads/switch-ack-binding.md)
+- [What must a switching voter remember about its first vote?](../leads/retain-first.md)
+- [What can a local commitment establish when the last five acknowledgments arrive?](../leads/local-commit.md)
+
+## Counterexamples and limits
+
+- [A single erased vote can hide an entire earlier stage](../negatives/erased-support.md)
+
+## Submission studies
+
+- [dd0de7e3 · An empty acknowledgement still needs a value](../submissions/dd0de7e3.md) · accepted
+- [6e19a967 · Four prefixes and a vote across two rosters](../submissions/6e19a967.md) · rejected
+- [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
+
+## Papers
+
+- [HotStuff: BFT Consensus with Linearity and Responsiveness](../papers/basic-hotstuff.md) (2019)
+- [BFT Protocol Forensics](../papers/bft-forensics.md) (2021)
+- [Scalable Accountable Byzantine Agreement and Beyond](../papers/scalable-accountability.md) (2026)
+
+## Nearby concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Binding a vote](../concepts/binding.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Retaining evidence across stages](../concepts/retained-evidence.md)
