@@ -4,7 +4,7 @@ title: "Quorum intersection"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["bracha", "fast-byzantine-consensus", "paired-witness-broadcast", "crusader-rounds", "finite-counter-verification", "revisiting-recovery", "erdos-ko-rado", "byzantine-quorums", "cool", "modular-brb", "bosco", "hydrozoan", "flexible-paxos", "fast-flexible", "flexible-bft", "asymmetric-trust", "masking-load", "disjoint-belief", "probabilistic-quorums", "minicast-rounds", "finwhale", "refined-quorums", "federated-quorums", "quorum-subsumption", "lamport-bounds", "uniform-adopt-commit", "signature-free-simplex", "it-hotstuff", "minimmit", "bolt-dumbo"]
+cites: ["bracha", "fast-byzantine-consensus", "paired-witness-broadcast", "crusader-rounds", "finite-counter-verification", "revisiting-recovery", "erdos-ko-rado", "byzantine-quorums", "cool", "modular-brb", "bosco", "hydrozoan", "flexible-paxos", "fast-flexible", "flexible-bft", "asymmetric-trust", "masking-load", "disjoint-belief", "probabilistic-quorums", "minicast-rounds", "finwhale", "refined-quorums", "federated-quorums", "quorum-subsumption", "lamport-bounds", "uniform-adopt-commit", "signature-free-simplex", "it-hotstuff", "minimmit", "bolt-dumbo", "threshold-decomposition", "paxos-epr", "verified-stellar", "heterogeneous-paxos", "reconfigurable-quorums", "elastic-quorums"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -23,6 +23,7 @@ relations:
   - { rel: related, target: submissions/28602efb.md }
   - { rel: related, target: submissions/66b5ac53.md }
   - { rel: related, target: submissions/e585fa7a.md }
+  - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: concepts/quorum-certificates.md }
   - { rel: related, target: concepts/fallback.md }
   - { rel: related, target: concepts/recovery-evidence.md }
@@ -34,6 +35,7 @@ relations:
   - { rel: related, target: concepts/fault-sets.md }
   - { rel: related, target: concepts/row-reuse.md }
   - { rel: related, target: concepts/relay-threshold.md }
+  - { rel: related, target: concepts/excluded-fault.md }
   - { rel: motivates, target: leads/commit-bridge.md }
   - { rel: motivates, target: leads/fast-rbc.md }
   - { rel: motivates, target: leads/sender-mask.md }
@@ -48,6 +50,10 @@ relations:
   - { rel: motivates, target: leads/shared-row-budget.md }
   - { rel: motivates, target: leads/skip-handler.md }
   - { rel: motivates, target: leads/retain-first.md }
+  - { rel: motivates, target: leads/known-outside.md }
+  - { rel: motivates, target: leads/three-groups.md }
+  - { rel: related, target: negatives/inside-primary.md }
+  - { rel: related, target: negatives/unbound-origin.md }
   - { rel: related, target: negatives/erased-support.md }
   - { rel: related, target: negatives/early-pledge.md }
   - { rel: related, target: negatives/two-extensions.md }
@@ -80,11 +86,11 @@ Identify the shared honest voter. Which exact fact about its report forces a uni
 
 ## Counterexamples and limits
 
+- [An unresolved symbol and the primary can use up the entire intersection](../negatives/inside-primary.md)
+- [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
 - [A single erased vote can hide an entire earlier stage](../negatives/erased-support.md)
 - [Three compatible followers can include a neutral pledger](../negatives/early-pledge.md)
 - [Two safe-looking extensions fail together](../negatives/two-extensions.md)
-- [Three votes and two rows can count the same sender twice](../negatives/proof-experiments.md)
-- [One common coordinate cannot bind a line](../negatives/fragments.md)
 
 [All related entries in the concept index](../concepts.md#quorum-intersection)
 
@@ -110,4 +116,4 @@ Identify the shared honest voter. Which exact fact about its report forces a uni
 
 ## Nearby concepts
 
-[Decision evidence](../concepts/quorum-certificates.md) · [Fallback and locks](../concepts/fallback.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Intersecting families](../concepts/intersecting-families.md) · [Erasure coding](../concepts/erasure-coding.md) · [Quorum families](../concepts/quorum-families.md) · [Sampling risk](../concepts/sampling-risk.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Reusing a group report](../concepts/row-reuse.md) · [Relay thresholds](../concepts/relay-threshold.md)
+[Decision evidence](../concepts/quorum-certificates.md) · [Fallback and locks](../concepts/fallback.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Intersecting families](../concepts/intersecting-families.md) · [Erasure coding](../concepts/erasure-coding.md) · [Quorum families](../concepts/quorum-families.md) · [Sampling risk](../concepts/sampling-risk.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Reusing a group report](../concepts/row-reuse.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Excluding a known fault](../concepts/excluded-fault.md)

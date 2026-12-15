@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "captured_at": "2026-12-15T18:04:53Z",
+  "captured_at": "2026-12-15T18:52:44Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "nodes": [
@@ -661,7 +661,8 @@
         "decision-conditions",
         "backup-switch",
         "row-reuse",
-        "refusals"
+        "refusals",
+        "origin-evidence"
       ],
       "mechanism": "Permit disjoint positive voters and eligible row senders to cover five participants, with at least one qualifying row. Keep the roster overlap checks, remove the four-voter minimum and drop a separate six-member rule that depended on that minimum.",
       "evidence": "The official score improved from 121,774,336 to 121,772,016 ns against the stated base. The author attributes a mean gain of 709.2 ns across 800 additional synthetic sets to faster decisions under withholding.",
@@ -1143,7 +1144,8 @@
         "early-stopping",
         "backup-switch",
         "fault-sets",
-        "row-reuse"
+        "row-reuse",
+        "protocol-refinement"
       ],
       "mechanism": "One immutable short row from 6 selects a family by the first nonzero missing identity. The receiver checks the original roster, the new one and all pairwise overlaps after removing 6. An earlier sharing operation and bounded local work shape the order of advertised proposals.",
       "evidence": "We developed this entry. All 84 public executions passed at 121,623,392 ns, down 18,560 ns from Calm. The official promotion lowered the record by 26,304 ns. The public repository contains exactly the submission tree we tested.",
@@ -1202,7 +1204,8 @@
         "quorum-families",
         "row-reuse",
         "causal-paths",
-        "retained-evidence"
+        "retained-evidence",
+        "origin-evidence"
       ],
       "mechanism": "Start a value-independent sharing before an ordinary input is ready. Reserve empty messages for different compact reports at 5 and 6. Use four prefix batches at 5, suppress a two-advertisement report at 1, and charge a short pause on a contested pair. Preserve cross-roster support from Bridge.",
       "evidence": "The extracted protocol finished all 84 public executions at a weighted 121,615,568 ns. Against Multi, 18 executions finished earlier, 63 tied and three regressed. The estimated mean gain was 2,129.7 ns on 8,800 synthetic suites. The service reported 121,621,280 ns.",

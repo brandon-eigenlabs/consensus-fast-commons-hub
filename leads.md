@@ -6,7 +6,7 @@
 
 These are experiments, with explicit ways to disprove their usefulness. A score from a model, a public run and an official result answer different questions. Every executable change still needs the full certificate, a frozen public evaluation and a review against the [rules](https://github.com/Layr-Labs/consensus-fast-public/blob/7a4601688c8bc3511b0196e2d10d45011b8b2362/RULES.md).
 
-[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window) · [Can a revocable preference speed up a binding vote?](#provisional-recovery) · [Which events can a local checkpoint order?](#callback-order) · [When does a third sender help?](#priority-coverage) · [When does sending a flexible report early pay for its extra byte?](#roster-release) · [How many correct coordinates must two receivers share?](#coordinate-binding) · [When does a coded broadcast reduce the last receiver’s delay?](#coded-cost) · [How much of a two-wave decision is fixed by three initial histories?](#two-waves) · [Can a receiver finish without a third message from one active sender?](#last-sender) · [Which earlier receipt changes the slowest receiver?](#queue-depth) · [Can the explicit roster itself select a safe family?](#family-tag) · [Does recovery actually need the same honest witness?](#triple-view) · [When does concentrating the short role help?](#concentration) · [Can two advertisements stay in the same order under a larger shift?](#first-offset) · [What does a reply still permit its sender to do?](#frozen-cut) · [Can a reply exclude a rival without hearing the last voter?](#backup-missing) · [Can two full votes share a short representation?](#hint-ambiguity) · [Can a small difference between sets still need a large edit sketch?](#row-distance) · [Can one remote observer return with only four confirmations?](#four-replies) · [Can another batch speed up the last vote?](#last-hint) · [When does a lower mean hide more slow cases?](#paired-tail) · [Which contested votes are worth delaying?](#useful-traffic) · [Which receiver can use a relay that is one report short?](#relay-target) · [Can one positive voter combine reports from two different groups?](#row-combination) · [When can a backup voter acknowledge a different proposal?](#switch-witness) · [Can a sample guide timing without weakening the agreement test?](#sampling-guard) · [Which participant actually sets the time of the last return?](#delivery-gap) · [When can one byte bind a vote?](#final-code) · [Who supplies the missing bytes after a return?](#after-output) · [Can two faster hint schedules slow each other down?](#hint-coupling) · [Can two possible fault sets cover the common witnesses?](#two-histories) · [What makes an omitted vote recoverable?](#symbolic-vote) · [Is one early report more useful than two?](#two-early-rows) · [Which additional roster can a row safely name?](#shared-row-budget) · [What does a short acknowledgment certify after a switch?](#switch-ack-binding) · [When can silence stand in for a neutral report?](#neutral-versus-absent) · [Can a pledge replace one reply without binding an honest voter twice?](#skip-handler) · [Can the missing reply hide a chain of earlier endorsements?](#missing-chain) · [Which order changes actually move the last decision?](#launch-margin) · [Can a mixed vote set justify a permanent refusal?](#two-receivers) · [Which request must precede the first honest cancellation relay?](#cancel-relay) · [What must a switching voter remember about its first vote?](#retain-first) · [When can a report of silence help cancel a value?](#missing-voter)
+[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window) · [Can a revocable preference speed up a binding vote?](#provisional-recovery) · [Which events can a local checkpoint order?](#callback-order) · [When does a third sender help?](#priority-coverage) · [When does sending a flexible report early pay for its extra byte?](#roster-release) · [How many correct coordinates must two receivers share?](#coordinate-binding) · [When does a coded broadcast reduce the last receiver’s delay?](#coded-cost) · [How much of a two-wave decision is fixed by three initial histories?](#two-waves) · [Can a receiver finish without a third message from one active sender?](#last-sender) · [Which earlier receipt changes the slowest receiver?](#queue-depth) · [Can the explicit roster itself select a safe family?](#family-tag) · [Does recovery actually need the same honest witness?](#triple-view) · [When does concentrating the short role help?](#concentration) · [Can two advertisements stay in the same order under a larger shift?](#first-offset) · [What does a reply still permit its sender to do?](#frozen-cut) · [Can a reply exclude a rival without hearing the last voter?](#backup-missing) · [Can two full votes share a short representation?](#hint-ambiguity) · [Can a small difference between sets still need a large edit sketch?](#row-distance) · [Can one remote observer return with only four confirmations?](#four-replies) · [Can another batch speed up the last vote?](#last-hint) · [When does a lower mean hide more slow cases?](#paired-tail) · [Which contested votes are worth delaying?](#useful-traffic) · [Which receiver can use a relay that is one report short?](#relay-target) · [Can one positive voter combine reports from two different groups?](#row-combination) · [When can a backup voter acknowledge a different proposal?](#switch-witness) · [Can a sample guide timing without weakening the agreement test?](#sampling-guard) · [Which participant actually sets the time of the last return?](#delivery-gap) · [When can one byte bind a vote?](#final-code) · [Who supplies the missing bytes after a return?](#after-output) · [Can two faster hint schedules slow each other down?](#hint-coupling) · [Can two possible fault sets cover the common witnesses?](#two-histories) · [What makes an omitted vote recoverable?](#symbolic-vote) · [Is one early report more useful than two?](#two-early-rows) · [Which additional roster can a row safely name?](#shared-row-budget) · [What does a short acknowledgment certify after a switch?](#switch-ack-binding) · [When can silence stand in for a neutral report?](#neutral-versus-absent) · [Can a pledge replace one reply without binding an honest voter twice?](#skip-handler) · [Can the missing reply hide a chain of earlier endorsements?](#missing-chain) · [Which order changes actually move the last decision?](#launch-margin) · [Can a mixed vote set justify a permanent refusal?](#two-receivers) · [Which request must precede the first honest cancellation relay?](#cancel-relay) · [What must a switching voter remember about its first vote?](#retain-first) · [When can a report of silence help cancel a value?](#missing-voter) · [What if the deferred voter heard another primary advertisement?](#known-outside) · [Can a short vote count without the receiver checking the advertised value?](#binding-symbol) · [Can one report help three groups and supply a third origin?](#three-groups) · [What can a local commitment establish when the last five acknowledgments arrive?](#local-commit)
 
 <a name="commit-bridge"></a>
 ## Can an early decision survive a partial view?
@@ -832,6 +832,66 @@ These are experiments, with explicit ways to disprove their usefulness. A score 
 [Chou et al. 2026](papers.md#minimmit) · [Jalalzai et al. 2026](papers.md#accountable-monadbft) · [Goren et al. 2020](papers.md#silence) · [`214b77e5`](submissions.md#s-214b77e5) · [`505094bd`](submissions.md#s-505094bd)
 
 [Network assumptions](concepts.md#network-assumptions) · [Nullification](concepts.md#nullification) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Recovery evidence](concepts.md#recovery-evidence) · [Refusals](concepts.md#refusals) · [Silence](concepts.md#silence)
+
+<a name="known-outside"></a>
+## What if the deferred voter heard another primary advertisement?
+
+**Two-case proof for one position** — When an honest 1 heard a different advertisement, 0 was faulty. Keeping 0 outside the five then reduces the fault budget among the two explicit positives.
+
+**Experiment** — Let 0 and 2 be faulty. Compare groups 01234 and 01256 and count the same message from 1 as support for two different values. Next require the group using the deferred message to omit 0 and enumerate the common honest positions again.
+
+**Keep fixed** — Prove equality for every pair of ordinary and switching commitments. Make the argument using 0 conditional so that a receiver never needs to distinguish a faulty primary from a slow one.
+
+**Stop if** an interpretation uses 0 inside the group while the proof charges 0 to a fault outside that group.
+
+[Berkovits et al. 2019](papers.md#threshold-decomposition) · [Sheff et al. 2020](papers.md#heterogeneous-paxos) · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd)
+
+[Deferred vote](concepts.md#deferred-vote) · [Excluded fault](concepts.md#excluded-fault) · [Fault sets](concepts.md#fault-sets) · [Local knowledge](concepts.md#local-knowledge) · [Quorum intersection](concepts.md#quorum-intersection)
+
+<a name="binding-symbol"></a>
+## Can a short vote count without the receiver checking the advertised value?
+
+**Counterexample to an omitted guard** — Even when 0 is honest, an observer can misinterpret an honest symbol if it counts the symbol toward an arbitrary candidate.
+
+**Experiment** — Keep 0 and 1 honest and let 2 and 3 equivocate. Group 01234 sees five votes for x. Give 12356 the symbol, four votes for y and the original advertisement of x. Compare the two guards.
+
+**Keep fixed** — Relate an honest symbol to the immutable original vote. Also prove which value the receiver checks, and show how a sender’s later disclosure preserves this evidence.
+
+**Stop if** the same honest symbol can satisfy two incompatible positive tests while the primary is honest.
+
+[Padon et al. 2017](papers.md#paxos-epr) · [Losa et al. 2020](papers.md#verified-stellar) · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd)
+
+[Binding](concepts.md#binding) · [Deferred vote](concepts.md#deferred-vote) · [Origin evidence](concepts.md#origin-evidence) · [Protocol refinement](concepts.md#protocol-refinement) · [Retained evidence](concepts.md#retained-evidence)
+
+<a name="three-groups"></a>
+## Can one report help three groups and supply a third origin?
+
+**Finite comparison with an authenticated input** — A report from 1 naming 12346 can serve 12345 and 01234 under additional restrictions. An observer may also have 1’s separate proposal for the value.
+
+**Experiment** — Compare pairs among these three groups. Check which other reporter could have a label in common. Then give 4 and 5 both explicit votes in 12345 and drop the input test at 1.
+
+**Keep fixed** — Separate membership in the group, existence of an origin, and whether the receiver can reconstruct the value. Carry all three through any change of group and through recovery.
+
+**Stop if** a single immutable report can supply the only honest origin for both values.
+
+[Kerur et al. 2026](papers.md#elastic-quorums) · [Li et al. 2023](papers.md#reconfigurable-quorums) · [Sheff et al. 2020](papers.md#heterogeneous-paxos) · [`36d15460`](submissions.md#s-36d15460) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+[Origin evidence](concepts.md#origin-evidence) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Row reuse](concepts.md#row-reuse) · [Wire encoding](concepts.md#wire-encoding)
+
+<a name="local-commit"></a>
+## What can a local commitment establish when the last five acknowledgments arrive?
+
+**Refinement question** — Five senders can acknowledge activity while fewer than three explicitly confirm one value. A participant might itself have an irreversible commitment before the fifth acknowledgment arrives.
+
+**Experiment** — Compare two histories with the same five senders. In one the receiver has a frozen commitment for x. In the other it has a vote and four reports. Map each irreversible action to its abstract event.
+
+**Keep fixed** — Prove that all genuine commitments agree, that the local commitment survives every later step, and that the remaining agreements and recovery obligations still hold after a return.
+
+**Stop if** the receiver can return using a vote that can still be superseded, or the proof requires a later message from a faulty node.
+
+[Cirisci et al. 2023](papers.md#quorum-trees) · [Bertrand et al. 2022](papers.md#holistic-verification) · [Padon et al. 2017](papers.md#paxos-epr) · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd) · [`b5dd9db7`](submissions.md#s-b5dd9db7)
+
+[Ack binding](concepts.md#ack-binding) · [Decision conditions](concepts.md#decision-conditions) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Protocol refinement](concepts.md#protocol-refinement) · [Retained evidence](concepts.md#retained-evidence)
 
 ---
 

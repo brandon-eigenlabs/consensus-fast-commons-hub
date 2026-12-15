@@ -1427,5 +1427,105 @@
       "probabilistic-liveness",
       "recovery-evidence"
     ]
+  },
+  {
+    "id": "known-outside",
+    "title": "What if the deferred voter heard another primary advertisement?",
+    "state": "Two-case proof for one position",
+    "why": "When an honest 1 heard a different advertisement, 0 was faulty. Keeping 0 outside the five then reduces the fault budget among the two explicit positives.",
+    "test": "Let 0 and 2 be faulty. Compare groups 01234 and 01256 and count the same message from 1 as support for two different values. Next require the group using the deferred message to omit 0 and enumerate the common honest positions again.",
+    "obligation": "Prove equality for every pair of ordinary and switching commitments. Make the argument using 0 conditional so that a receiver never needs to distinguish a faulty primary from a slow one.",
+    "stop": "an interpretation uses 0 inside the group while the proof charges 0 to a fault outside that group.",
+    "papers": [
+      "threshold-decomposition",
+      "heterogeneous-paxos"
+    ],
+    "subs": [
+      "36d15460-c822-41a4-a07a-3b23262b03d1",
+      "505094bd-b3fb-4253-8398-f8b06f015c7c"
+    ],
+    "concepts": [
+      "deferred-vote",
+      "excluded-fault",
+      "local-knowledge",
+      "fault-sets",
+      "quorum-intersection"
+    ]
+  },
+  {
+    "id": "binding-symbol",
+    "title": "Can a short vote count without the receiver checking the advertised value?",
+    "state": "Counterexample to an omitted guard",
+    "why": "Even when 0 is honest, an observer can misinterpret an honest symbol if it counts the symbol toward an arbitrary candidate.",
+    "test": "Keep 0 and 1 honest and let 2 and 3 equivocate. Group 01234 sees five votes for x. Give 12356 the symbol, four votes for y and the original advertisement of x. Compare the two guards.",
+    "obligation": "Relate an honest symbol to the immutable original vote. Also prove which value the receiver checks, and show how a sender’s later disclosure preserves this evidence.",
+    "stop": "the same honest symbol can satisfy two incompatible positive tests while the primary is honest.",
+    "papers": [
+      "paxos-epr",
+      "verified-stellar"
+    ],
+    "subs": [
+      "36d15460-c822-41a4-a07a-3b23262b03d1",
+      "505094bd-b3fb-4253-8398-f8b06f015c7c"
+    ],
+    "concepts": [
+      "deferred-vote",
+      "binding",
+      "origin-evidence",
+      "protocol-refinement",
+      "retained-evidence"
+    ]
+  },
+  {
+    "id": "three-groups",
+    "title": "Can one report help three groups and supply a third origin?",
+    "state": "Finite comparison with an authenticated input",
+    "why": "A report from 1 naming 12346 can serve 12345 and 01234 under additional restrictions. An observer may also have 1’s separate proposal for the value.",
+    "test": "Compare pairs among these three groups. Check which other reporter could have a label in common. Then give 4 and 5 both explicit votes in 12345 and drop the input test at 1.",
+    "obligation": "Separate membership in the group, existence of an origin, and whether the receiver can reconstruct the value. Carry all three through any change of group and through recovery.",
+    "stop": "a single immutable report can supply the only honest origin for both values.",
+    "papers": [
+      "elastic-quorums",
+      "reconfigurable-quorums",
+      "heterogeneous-paxos"
+    ],
+    "subs": [
+      "36d15460-c822-41a4-a07a-3b23262b03d1",
+      "e585fa7a-c934-4065-ae1f-75e85d64a493",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
+    ],
+    "concepts": [
+      "row-reuse",
+      "origin-evidence",
+      "quorum-intersection",
+      "quorum-families",
+      "wire-encoding"
+    ]
+  },
+  {
+    "id": "local-commit",
+    "title": "What can a local commitment establish when the last five acknowledgments arrive?",
+    "state": "Refinement question",
+    "why": "Five senders can acknowledge activity while fewer than three explicitly confirm one value. A participant might itself have an irreversible commitment before the fifth acknowledgment arrives.",
+    "test": "Compare two histories with the same five senders. In one the receiver has a frozen commitment for x. In the other it has a vote and four reports. Map each irreversible action to its abstract event.",
+    "obligation": "Prove that all genuine commitments agree, that the local commitment survives every later step, and that the remaining agreements and recovery obligations still hold after a return.",
+    "stop": "the receiver can return using a vote that can still be superseded, or the proof requires a later message from a faulty node.",
+    "papers": [
+      "quorum-trees",
+      "holistic-verification",
+      "paxos-epr"
+    ],
+    "subs": [
+      "36d15460-c822-41a4-a07a-3b23262b03d1",
+      "505094bd-b3fb-4253-8398-f8b06f015c7c",
+      "b5dd9db7-f8e9-4a04-81da-9422fb9a6997"
+    ],
+    "concepts": [
+      "protocol-refinement",
+      "decision-conditions",
+      "ack-binding",
+      "retained-evidence",
+      "probabilistic-liveness"
+    ]
   }
 ]

@@ -1,0 +1,63 @@
+---
+id: "origin-evidence"
+title: "Evidence of origin"
+role: concept
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: ["threshold-decomposition", "paxos-epr", "elastic-quorums"]
+submissions: []
+relations:
+  - { rel: derives-from, target: concepts.md }
+  - { rel: related, target: deferred.md }
+  - { rel: related, target: submissions/0b3c1c09.md }
+  - { rel: related, target: submissions/b5dd9db7.md }
+  - { rel: related, target: submissions/36d15460.md }
+  - { rel: related, target: concepts/external-validity.md }
+  - { rel: related, target: concepts/row-reuse.md }
+  - { rel: related, target: concepts/neutral-report.md }
+  - { rel: related, target: concepts/relay-threshold.md }
+  - { rel: related, target: concepts/deferred-vote.md }
+  - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: motivates, target: leads/binding-symbol.md }
+  - { rel: motivates, target: leads/three-groups.md }
+  - { rel: related, target: negatives/unbound-symbol.md }
+  - { rel: related, target: negatives/unbound-origin.md }
+---
+
+# Evidence of origin
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+A vote, an authenticated proposal and a relay of a proposal establish different facts about who supplied a value. Keep track of the exact fact an honest participant must have established, especially when counting the same report toward a group and a minimum number of origins.
+
+## Check the assumption
+
+Which authentic statement fixes the value of the third origin?
+
+[When does a vote with no value count?](../deferred.md)
+
+## Questions to investigate
+
+- [Can a short vote count without the receiver checking the advertised value?](../leads/binding-symbol.md)
+- [Can one report help three groups and supply a third origin?](../leads/three-groups.md)
+
+## Counterexamples and limits
+
+- [A symbol without an advertisement check can support the wrong value](../negatives/unbound-symbol.md)
+- [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
+
+## Submission studies
+
+- [0b3c1c09 · Certify five participants with a mix of votes and rows](../submissions/0b3c1c09.md) · accepted
+- [b5dd9db7 · Stagger the sharing and shorten two different reports](../submissions/b5dd9db7.md) · accepted
+- [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
+
+## Papers
+
+- [Verification of Threshold-Based Distributed Algorithms by Decomposition to Decidable Logics](../papers/threshold-decomposition.md) (2019)
+- [Paxos Made EPR: Decidable Reasoning about Distributed Protocols](../papers/paxos-epr.md) (2017)
+- [Fast Paxos meets Erasure-Codes and Elastic Quorums](../papers/elastic-quorums.md) (2026)
+
+## Nearby concepts
+
+[External validity](../concepts/external-validity.md) · [Reusing a group report](../concepts/row-reuse.md) · [Neutral reports](../concepts/neutral-report.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Deferred votes](../concepts/deferred-vote.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md)

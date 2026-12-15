@@ -6,9 +6,12 @@ These pages separate counterexamples for one proposed rule from conditional limi
 
 - [A fixed active five cannot always finish in two replayable waves](two-waves.md)
 - [A fixed missing acknowledgment leaves no universally safe roster](four-acks.md)
+- [A reusable report alone cannot supply the last genuine origin](unbound-origin.md)
 - [A single erased vote can hide an entire earlier stage](erased-support.md)
+- [A symbol without an advertisement check can support the wrong value](unbound-symbol.md)
 - [An earlier relay can shift the slowest receiver](relay-floor.md)
 - [An early backup acknowledgment can conflict with unanimity](absent-primary.md)
+- [An unresolved symbol and the primary can use up the entire intersection](inside-primary.md)
 - [Five replies split 2, 2 and 1 can hide five votes for x elsewhere](local-refusal.md)
 - [Four cancellation requests can coexist with five endorsements](cancel-overlap.md)
 - [More early finishes can still raise the worst time](timing-reversal.md)

@@ -24,6 +24,7 @@ relations:
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: related, target: concepts/confusability.md }
   - { rel: related, target: concepts/adoption.md }
+  - { rel: related, target: concepts/origin-evidence.md }
   - { rel: motivates, target: leads/collision.md }
   - { rel: motivates, target: leads/priority-coverage.md }
   - { rel: motivates, target: leads/coordinate-binding.md }
@@ -79,4 +80,4 @@ Could a voter name a value it has yet to validate? What permits it to return tha
 
 ## Nearby concepts
 
-[Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Wire encoding](../concepts/wire-encoding.md) · [Confusability](../concepts/confusability.md) · [Adopting a preference](../concepts/adoption.md)
+[Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Wire encoding](../concepts/wire-encoding.md) · [Confusability](../concepts/confusability.md) · [Adopting a preference](../concepts/adoption.md) · [Evidence of origin](../concepts/origin-evidence.md)

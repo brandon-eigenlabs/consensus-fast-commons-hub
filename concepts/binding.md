@@ -4,7 +4,7 @@ title: "Binding a vote"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["promise-equality", "finite-lossless", "minicast", "fast-tendermint", "basic-hotstuff", "bft-forensics", "signature-free-simplex", "it-hotstuff"]
+cites: ["promise-equality", "finite-lossless", "minicast", "fast-tendermint", "basic-hotstuff", "bft-forensics", "signature-free-simplex", "it-hotstuff", "quorum-trees"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -25,12 +25,16 @@ relations:
   - { rel: related, target: concepts/neutral-report.md }
   - { rel: related, target: concepts/ack-binding.md }
   - { rel: related, target: concepts/retained-evidence.md }
+  - { rel: related, target: concepts/deferred-vote.md }
+  - { rel: related, target: concepts/protocol-refinement.md }
   - { rel: motivates, target: leads/final-code.md }
   - { rel: motivates, target: leads/after-output.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
   - { rel: motivates, target: leads/switch-ack-binding.md }
   - { rel: motivates, target: leads/cancel-relay.md }
   - { rel: motivates, target: leads/retain-first.md }
+  - { rel: motivates, target: leads/binding-symbol.md }
+  - { rel: related, target: negatives/unbound-symbol.md }
   - { rel: related, target: negatives/cancel-overlap.md }
   - { rel: related, target: negatives/erased-support.md }
   - { rel: related, target: negatives/binding.md }
@@ -59,6 +63,7 @@ Fix the receiver’s earlier messages. Could the same final byte name two differ
 
 ## Counterexamples and limits
 
+- [A symbol without an advertisement check can support the wrong value](../negatives/unbound-symbol.md)
 - [Four cancellation requests can coexist with five endorsements](../negatives/cancel-overlap.md)
 - [A single erased vote can hide an entire earlier stage](../negatives/erased-support.md)
 - [One final byte cannot identify every fresh value](../negatives/binding.md)
@@ -85,4 +90,4 @@ Fix the receiver’s earlier messages. Could the same final byte name two differ
 
 ## Nearby concepts
 
-[Wire encoding](../concepts/wire-encoding.md) · [Side information](../concepts/side-information.md) · [Confusability](../concepts/confusability.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Equivocation](../concepts/equivocation.md) · [Neutral reports](../concepts/neutral-report.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Retaining evidence across stages](../concepts/retained-evidence.md)
+[Wire encoding](../concepts/wire-encoding.md) · [Side information](../concepts/side-information.md) · [Confusability](../concepts/confusability.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Equivocation](../concepts/equivocation.md) · [Neutral reports](../concepts/neutral-report.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Deferred votes](../concepts/deferred-vote.md) · [Protocol refinement](../concepts/protocol-refinement.md)

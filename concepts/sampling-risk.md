@@ -9,6 +9,8 @@ submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
   - { rel: related, target: switches.md }
+  - { rel: related, target: submissions/418b1908.md }
+  - { rel: related, target: submissions/d956fac3.md }
   - { rel: related, target: concepts/probabilistic-liveness.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/quorum-load.md }
@@ -38,6 +40,11 @@ When one identity is the last possible witness, what happens on a sample that mi
 ## Counterexamples and limits
 
 - [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
+
+## Submission studies
+
+- [418b1908 · Hold a backup vote when the primary arrives second](../submissions/418b1908.md) · rejected
+- [d956fac3 · Vary backup delays with the first two or three advertisements](../submissions/d956fac3.md) · rejected
 
 ## Papers
 

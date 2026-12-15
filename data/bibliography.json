@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-15T18:04:53Z",
+  "as_of": "2026-12-15T18:52:44Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "entries": [
@@ -3887,6 +3887,277 @@
       ],
       "relevance": "Try assigning an ordered stage to a fast vote, a commitment and a return. Can one honest recovery observer still be two stages behind another after both collect five reports? A single such execution defeats a proposed reduction to two adjacent stages.",
       "limitations": "A certified position in an ordered log constrains its predecessors. Independent candidate values have no corresponding prefix order. The construction also assumes threshold cryptosystems with setup and a way to recover missing blocks.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "threshold-decomposition",
+      "title": "Verification of Threshold-Based Distributed Algorithms by Decomposition to Decidable Logics",
+      "authors": [
+        "Idan Berkovits",
+        "Marijana Lazić",
+        "Giuliano Losa",
+        "Oded Padon",
+        "Sharon Shoham"
+      ],
+      "year": 2019,
+      "venue": "arXiv preprint 1905.07805v1",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/1905.07805v1#page=12",
+        "doi": "10.48550/arXiv.1905.07805",
+        "arxiv": "1905.07805v1"
+      },
+      "locators": [
+        {
+          "location": "Extended version, Figure 1 on PDF p. 6, Theorem 1 on p. 10, Algorithm 1 on p. 12, Theorem 2 on p. 13 and Figure 2 on p. 20.",
+          "claim": "The authors give threshold sets first-order representations and infer valid intersection properties separately using set and arithmetic reasoning. This lets a protocol proof appeal to the resulting membership facts. Their experiments include the one-step decision path in Bosco."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "verification",
+        "quorum-intersection",
+        "fault-sets",
+        "decision-conditions",
+        "origin-evidence",
+        "excluded-fault"
+      ],
+      "relevance": "Ask for a second common honest identity after excluding one name. Then condition the query on an omitted primary that is already known to be faulty. Which assumptions let the proof exclude one more name?",
+      "limitations": "A threshold argument can account for the number of real supporters. It needs an additional predicate to tell whether a shared sender supplied a fixed value or a reusable report. Finiteness of the inference procedure also comes with hypotheses on the thresholds.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "paxos-epr",
+      "title": "Paxos Made EPR: Decidable Reasoning about Distributed Protocols",
+      "authors": [
+        "Oded Padon",
+        "Giuliano Losa",
+        "Mooly Sagiv",
+        "Sharon Shoham"
+      ],
+      "year": 2017,
+      "venue": "arXiv preprint 1710.07191v1",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/1710.07191v1#page=24",
+        "doi": "10.48550/arXiv.1710.07191",
+        "arxiv": "1710.07191v1"
+      },
+      "locators": [
+        {
+          "location": "Extended paper, Figure 2 on PDF p. 7 and Theorem 3.1 on p. 9. Quorum sorts on p. 15. Fast Paxos in §8.2 on pp. 24–25.",
+          "claim": "Derived relations can record facts that would otherwise require inconvenient patterns of quantification. The paper gives a soundness argument for the transformed safety proof and treats several Paxos variants. Fast Paxos uses an intersection involving one classic quorum and two fast quorums."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "verification",
+        "quorum-intersection",
+        "recovery-evidence",
+        "local-knowledge",
+        "origin-evidence",
+        "protocol-refinement"
+      ],
+      "relevance": "Introduce a relation saying that a named voter has already sent a genuine positive for x. Prove its preservation on each handler before using the relation to compare an ordinary report with a switch.",
+      "limitations": "The transformation preserves the safety conclusions under the stated conditions. It supplies neither Byzantine authentication nor a proof of eventual delivery. The intersection axioms for Paxos would need new justifications here.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "verified-stellar",
+      "title": "On the Formal Verification of the Stellar Consensus Protocol",
+      "authors": [
+        "Giuliano Losa",
+        "Mike Dodds"
+      ],
+      "year": 2020,
+      "venue": "2nd Workshop on Formal Methods for Blockchains (FMBC 2020)",
+      "identifiers": {
+        "url": "https://drops.dagstuhl.de/storage/01oasics/oasics-vol084-fmbc2020/OASIcs.FMBC.2020.9/OASIcs.FMBC.2020.9.pdf#page=7",
+        "doi": "10.4230/OASIcs.FMBC.2020.9"
+      },
+      "locators": [
+        {
+          "location": "FMBC 2020, §2.2–3 and the cascade discussion on PDF pp. 4–5, Figures 1 and 2 on pp. 7–8. See the discussion of the hand-checked interface on p. 7.",
+          "claim": "The proof uses Ivy to check protocol properties and Isabelle/HOL to establish the quorum facts required by the model. The cascade argument gives a way to extend a set already containing an appropriate quorum by finding another intact participant whose slices it blocks."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "verification",
+        "quorum-families",
+        "recovery-evidence",
+        "quorum-intersection",
+        "protocol-refinement"
+      ],
+      "relevance": "Compare every abstract quorum premise against its concrete Lean supplier. In particular, check whether the premise assigns a fact to the same sender who originated it and whether the exact terminal disclosure is guaranteed to arrive.",
+      "limitations": "The correspondence between the two formalizations was checked manually. The protocol’s intact sets and its use of eventual synchrony have no automatic translation to seven fixed participants under asynchronous fairness.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "holistic-verification",
+      "title": "Holistic Verification of Blockchain Consensus",
+      "authors": [
+        "Nathalie Bertrand",
+        "Vincent Gramoli",
+        "Igor Konnov",
+        "Marijana Lazić",
+        "Pierre Tholoniat",
+        "Josef Widder"
+      ],
+      "year": 2022,
+      "venue": "36th International Symposium on Distributed Computing (DISC 2022)",
+      "identifiers": {
+        "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol246-disc2022/LIPIcs.DISC.2022.10/LIPIcs.DISC.2022.10.pdf#page=14",
+        "doi": "10.4230/LIPIcs.DISC.2022.10"
+      },
+      "locators": [
+        {
+          "location": "DISC 2022, Table 1 on PDF p. 8, Theorem 6 on p. 14 and Table 2 with the discussion on pp. 15–16.",
+          "claim": "The Red Belly analysis separates an inner broadcast from an outer decision procedure. Threshold automata encode the two components. The termination argument combines properties checked by the model checker and a fairness assumption about the broadcast."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "verification",
+        "reliable-broadcast",
+        "probabilistic-liveness",
+        "fallback",
+        "retained-evidence",
+        "protocol-refinement"
+      ],
+      "relevance": "Try abstracting each honest participant by its immutable vote and the strongest evidence it can still disclose. Compare the recovery proof with a version that remembers only whether a participant has spoken.",
+      "limitations": "A fair broadcast abstraction must be established for the actual implementation before relying on it. A threshold count that forgets which sender gave a particular report may admit spurious histories. The benchmark has a quantitative termination statement as well.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "quorum-trees",
+      "title": "Quorum Tree Abstractions of Consensus Protocols",
+      "authors": [
+        "Berk Cirisci",
+        "Constantin Enea",
+        "Suha Orhun Mutluergil"
+      ],
+      "year": 2023,
+      "venue": "arXiv preprint 2301.09946v1",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2301.09946v1#page=10",
+        "doi": "10.48550/arXiv.2301.09946",
+        "arxiv": "2301.09946v1"
+      },
+      "locators": [
+        {
+          "location": "Extended paper, Proposition 3 on PDF p. 8, Theorem 1 on p. 10, refinement discussion on pp. 14–15 and Theorems 3–4 on pp. 19–20.",
+          "claim": "A quorum tree abstracts away message delivery order while recording successful additions and commitments. The authors characterize legal sequences of these operations and use the characterization to check refinements from several protocols, including HotStuff and PBFT."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "verification",
+        "event-order",
+        "binding",
+        "decision-conditions",
+        "protocol-refinement"
+      ],
+      "relevance": "Map the first irreversible commitment and each subsequent return to explicit events. Check whether two runs with the same abstract events may differ in which value a short acknowledgment can confirm.",
+      "limitations": "An overlapping collection of candidate groups has no obvious round-parent relation. A mapping to the tree needs a proof that discarded events cannot change the value attached to an abstract commitment.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "heterogeneous-paxos",
+      "title": "Heterogeneous Paxos: Technical Report",
+      "authors": [
+        "Isaac Sheff",
+        "Xinwen Wang",
+        "Robbert van Renesse",
+        "Andrew C. Myers"
+      ],
+      "year": 2020,
+      "venue": "arXiv preprint 2011.08253v2",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2011.08253v2#page=5",
+        "doi": "10.48550/arXiv.2011.08253",
+        "arxiv": "2011.08253v2"
+      },
+      "locators": [
+        {
+          "location": "Technical report v2, Definitions 1–4 on PDF pp. 4–5, learner graph discussion on pp. 5–7, Definitions 11–13 on pp. 8–9 and the message signer on p. 12.",
+          "claim": "Learners specify when they require agreement with other learners and which acceptor sets suffice for progress. The learner graph separates pairwise safety assumptions from the quorums that an individual learner can wait for."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "quorum-families",
+        "fault-sets",
+        "quorum-intersection",
+        "network-assumptions",
+        "excluded-fault"
+      ],
+      "relevance": "Create a table for pairs of decision rules. For each pair record the identities that must be honest for the two observations to agree. Check all permitted faults even when a given pair never appears in a performance trace.",
+      "limitations": "A heterogeneous protocol may require agreement only for learners connected under the actual fault assumptions. ConsensusFast requires agreement for every pair of honest returns. Signed message references are also a stronger communication mechanism.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "reconfigurable-quorums",
+      "title": "Reconfigurable Heterogeneous Quorum Systems",
+      "authors": [
+        "Xiao Li",
+        "Mohsen Lesani"
+      ],
+      "year": 2023,
+      "venue": "arXiv preprint 2304.02156v2",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2304.02156v2#page=6",
+        "doi": "10.48550/arXiv.2304.02156",
+        "arxiv": "2304.02156v2"
+      },
+      "locators": [
+        {
+          "location": "Full version v2, Definitions 3 and 6 on PDF pp. 4–5, Definitions 10–11 on p. 6 and the reconfiguration limits in Theorems 21–22 on p. 10.",
+          "claim": "The paper distinguishes quorum intersection, availability and a condition on smaller quorums that participants can use inside larger ones. Its definition of an outlived system combines those properties relative to a set of well-behaved participants."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "quorum-families",
+        "quorum-intersection",
+        "recovery-evidence",
+        "network-assumptions",
+        "protocol-refinement"
+      ],
+      "relevance": "For a fast group that excludes the primary, list which of its honest reporters can later obtain enough disclosures from the honest participants alone. Does a proposed substitute preserve both the intersection argument and that route to completion?",
+      "limitations": "Reinterpreting one report changes a local proof of support. Membership in this benchmark stays fixed. Reconfiguration theorems about adding and removing participants address a different operation.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "elastic-quorums",
+      "title": "Fast Paxos meets Erasure-Codes and Elastic Quorums",
+      "authors": [
+        "Rithwik Kerur",
+        "Dahlia Malkhi",
+        "Amit Wieder"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint 2612.12481v1",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2612.12481v1#page=10",
+        "doi": "10.48550/arXiv.2612.12481",
+        "arxiv": "2612.12481v1"
+      },
+      "locators": [
+        {
+          "location": "Version 1, Lemma 1 on PDF p. 10, Theorems 5–6 on pp. 13–14 and the fragment argument on p. 21.",
+          "claim": "Fast-eAID varies the number of coded fragments carried on different paths. Its key intersection property lets the next leader reconstruct a committed value while ruling out enough fragments for a rival from the same round. The transition can reuse the encoding."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "erasure-coding",
+        "fast-path",
+        "recovery-evidence",
+        "quorum-intersection",
+        "dispersal",
+        "origin-evidence"
+      ],
+      "relevance": "Count distinct recoverable pieces of a candidate separately from the distinct senders confirming it. Check whether a sender contributing a prefix and its later suffix can accidentally be counted twice when a group changes.",
+      "limitations": "The paper addresses crash faults and uses a stability condition for progress. Two Byzantine senders can equivocate about their fragments. The short prefixes in ConsensusFast are references within one sender’s history, with no distributed erasure code.",
       "verified_at": "2026-12-15"
     }
   ]

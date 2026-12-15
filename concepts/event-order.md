@@ -4,7 +4,7 @@ title: "Order of local events"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["random-asynchrony", "chitu", "suredistrib"]
+cites: ["random-asynchrony", "chitu", "suredistrib", "quorum-trees"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -33,6 +33,8 @@ relations:
   - { rel: related, target: submissions/fb797c53.md }
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/e585fa7a.md }
+  - { rel: related, target: submissions/418b1908.md }
+  - { rel: related, target: submissions/d956fac3.md }
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/progress-estimation.md }
   - { rel: related, target: concepts/input-pacing.md }
@@ -42,6 +44,7 @@ relations:
   - { rel: related, target: concepts/network-assumptions.md }
   - { rel: related, target: concepts/paired-comparison.md }
   - { rel: related, target: concepts/causal-paths.md }
+  - { rel: related, target: concepts/protocol-refinement.md }
   - { rel: motivates, target: leads/callback-order.md }
   - { rel: motivates, target: leads/queue-depth.md }
   - { rel: motivates, target: leads/concentration.md }
@@ -97,7 +100,8 @@ Does a shorter upload move a message ahead of another handler, or does it only s
 - [Byzantine Consensus in the Random Asynchronous Model](../papers/random-asynchrony.md) (2025)
 - [Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus](../papers/chitu.md) (2025)
 - [SureDistrib: Verifying Almost-Sure Termination of Composite Asynchronous Byzantine Protocols](../papers/suredistrib.md) (2026)
+- [Quorum Tree Abstractions of Consensus Protocols](../papers/quorum-trees.md) (2023)
 
 ## Nearby concepts
 
-[Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Message delays](../concepts/communication-depth.md) · [Quorum load](../concepts/quorum-load.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md)
+[Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Message delays](../concepts/communication-depth.md) · [Quorum load](../concepts/quorum-load.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Protocol refinement](../concepts/protocol-refinement.md)

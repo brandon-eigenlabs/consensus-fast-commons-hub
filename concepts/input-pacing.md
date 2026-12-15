@@ -41,6 +41,8 @@ relations:
   - { rel: related, target: submissions/b77fe264.md }
   - { rel: related, target: submissions/222424fb.md }
   - { rel: related, target: submissions/b5dd9db7.md }
+  - { rel: related, target: submissions/418b1908.md }
+  - { rel: related, target: submissions/d956fac3.md }
   - { rel: related, target: concepts/progress-estimation.md }
   - { rel: related, target: concepts/rank-ordering.md }
   - { rel: related, target: concepts/timing-margin.md }

@@ -11,6 +11,7 @@ relations:
   - { rel: related, target: recovery.md }
   - { rel: related, target: submissions/6e19a967.md }
   - { rel: related, target: submissions/505094bd.md }
+  - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: concepts/fallback.md }
   - { rel: related, target: concepts/fast-path.md }
   - { rel: related, target: concepts/recovery-evidence.md }
@@ -18,6 +19,7 @@ relations:
   - { rel: related, target: concepts/decision-conditions.md }
   - { rel: related, target: concepts/neutral-report.md }
   - { rel: related, target: concepts/retained-evidence.md }
+  - { rel: related, target: concepts/deferred-vote.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
   - { rel: motivates, target: leads/neutral-versus-absent.md }
   - { rel: motivates, target: leads/retain-first.md }
@@ -52,6 +54,7 @@ Which value can a voter safely carry into a public lock before it can decide?
 
 - [6e19a967 · Four prefixes and a vote across two rosters](../submissions/6e19a967.md) · rejected
 - [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
+- [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
 
 ## Papers
 
@@ -65,4 +68,4 @@ Which value can a voter safely carry into a public lock before it can decide?
 
 ## Nearby concepts
 
-[Fallback and locks](../concepts/fallback.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [External validity](../concepts/external-validity.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Neutral reports](../concepts/neutral-report.md) · [Retaining evidence across stages](../concepts/retained-evidence.md)
+[Fallback and locks](../concepts/fallback.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [External validity](../concepts/external-validity.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Neutral reports](../concepts/neutral-report.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Deferred votes](../concepts/deferred-vote.md)

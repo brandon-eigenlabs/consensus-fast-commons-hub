@@ -3897,5 +3897,263 @@
     "URL": "https://arxiv.org/pdf/2103.09425v4#page=16",
     "DOI": "10.1145/3548606.3559346",
     "page": "2159-2173"
+  },
+  {
+    "id": "threshold-decomposition",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Berkovits",
+        "given": "Idan"
+      },
+      {
+        "family": "Lazić",
+        "given": "Marijana"
+      },
+      {
+        "family": "Losa",
+        "given": "Giuliano"
+      },
+      {
+        "family": "Padon",
+        "given": "Oded"
+      },
+      {
+        "family": "Shoham",
+        "given": "Sharon"
+      }
+    ],
+    "title": "Verification of Threshold-Based Distributed Algorithms by Decomposition to Decidable Logics",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 1905.07805v1",
+    "URL": "https://arxiv.org/pdf/1905.07805v1#page=12",
+    "DOI": "10.48550/arXiv.1905.07805"
+  },
+  {
+    "id": "paxos-epr",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Padon",
+        "given": "Oded"
+      },
+      {
+        "family": "Losa",
+        "given": "Giuliano"
+      },
+      {
+        "family": "Sagiv",
+        "given": "Mooly"
+      },
+      {
+        "family": "Shoham",
+        "given": "Sharon"
+      }
+    ],
+    "title": "Paxos Made EPR: Decidable Reasoning about Distributed Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 1710.07191v1",
+    "URL": "https://arxiv.org/pdf/1710.07191v1#page=24",
+    "DOI": "10.48550/arXiv.1710.07191"
+  },
+  {
+    "id": "verified-stellar",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Losa",
+        "given": "Giuliano"
+      },
+      {
+        "family": "Dodds",
+        "given": "Mike"
+      }
+    ],
+    "title": "On the Formal Verification of the Stellar Consensus Protocol",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "2nd Workshop on Formal Methods for Blockchains (FMBC 2020)",
+    "URL": "https://drops.dagstuhl.de/storage/01oasics/oasics-vol084-fmbc2020/OASIcs.FMBC.2020.9/OASIcs.FMBC.2020.9.pdf#page=7",
+    "DOI": "10.4230/OASIcs.FMBC.2020.9",
+    "page": "9:1-9:9",
+    "volume": "84",
+    "collection-title": "Open Access Series in Informatics"
+  },
+  {
+    "id": "holistic-verification",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Bertrand",
+        "given": "Nathalie"
+      },
+      {
+        "family": "Gramoli",
+        "given": "Vincent"
+      },
+      {
+        "family": "Konnov",
+        "given": "Igor"
+      },
+      {
+        "family": "Lazić",
+        "given": "Marijana"
+      },
+      {
+        "family": "Tholoniat",
+        "given": "Pierre"
+      },
+      {
+        "family": "Widder",
+        "given": "Josef"
+      }
+    ],
+    "title": "Holistic Verification of Blockchain Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "36th International Symposium on Distributed Computing (DISC 2022)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol246-disc2022/LIPIcs.DISC.2022.10/LIPIcs.DISC.2022.10.pdf#page=14",
+    "DOI": "10.4230/LIPIcs.DISC.2022.10",
+    "page": "10:1-10:24",
+    "volume": "246",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "quorum-trees",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Cirisci",
+        "given": "Berk"
+      },
+      {
+        "family": "Enea",
+        "given": "Constantin"
+      },
+      {
+        "family": "Mutluergil",
+        "given": "Suha Orhun"
+      }
+    ],
+    "title": "Quorum Tree Abstractions of Consensus Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2301.09946v1",
+    "URL": "https://arxiv.org/pdf/2301.09946v1#page=10",
+    "DOI": "10.48550/arXiv.2301.09946"
+  },
+  {
+    "id": "heterogeneous-paxos",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Sheff",
+        "given": "Isaac"
+      },
+      {
+        "family": "Wang",
+        "given": "Xinwen"
+      },
+      {
+        "family": "van Renesse",
+        "given": "Robbert"
+      },
+      {
+        "family": "Myers",
+        "given": "Andrew C."
+      }
+    ],
+    "title": "Heterogeneous Paxos: Technical Report",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2011.08253v2",
+    "URL": "https://arxiv.org/pdf/2011.08253v2#page=5",
+    "DOI": "10.48550/arXiv.2011.08253"
+  },
+  {
+    "id": "reconfigurable-quorums",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Xiao"
+      },
+      {
+        "family": "Lesani",
+        "given": "Mohsen"
+      }
+    ],
+    "title": "Reconfigurable Heterogeneous Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2304.02156v2",
+    "URL": "https://arxiv.org/pdf/2304.02156v2#page=6",
+    "DOI": "10.48550/arXiv.2304.02156"
+  },
+  {
+    "id": "elastic-quorums",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Kerur",
+        "given": "Rithwik"
+      },
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Wieder",
+        "given": "Amit"
+      }
+    ],
+    "title": "Fast Paxos meets Erasure-Codes and Elastic Quorums",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2612.12481v1",
+    "URL": "https://arxiv.org/pdf/2612.12481v1#page=10",
+    "DOI": "10.48550/arXiv.2612.12481"
   }
 ]

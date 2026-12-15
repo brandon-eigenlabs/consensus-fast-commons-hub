@@ -4,7 +4,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-78 curated case studies from [the 342-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+81 curated case studies from [the 345-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -86,6 +86,9 @@
 | [`b5dd9db7`](submissions.md#s-b5dd9db7) | Stagger the sharing and shorten two different reports | 121,621,280 | accepted |
 | [`e585fa7a`](submissions.md#s-e585fa7a) | Give 5 and 6 separate domains for a compact report | 121,621,376 | rejected |
 | [`505094bd`](submissions.md#s-505094bd) | Defer a vote’s value and repair a possible disagreement | 121,622,416 | rejected |
+| [`418b1908`](submissions.md#s-418b1908) | Hold a backup vote when the primary arrives second | 121,621,280 | rejected |
+| [`36d15460`](submissions.md#s-36d15460) | Count a deferred vote when the group omits the primary | 121,621,840 | rejected |
+| [`d956fac3`](submissions.md#s-d956fac3) | Vary backup delays with the first two or three advertisements | 121,622,384 | rejected |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -583,7 +586,7 @@ Earlier work · [`be231d85`](index.md#s-be231d85) · [`4143e18a`](index.md#s-414
 
 **Test** — What is the least evidence an eligible row can carry while still supporting uniqueness and the origin of a validated value?
 
-[Backup switch](concepts.md#backup-switch) · [Communication depth](concepts.md#communication-depth) · [Decision conditions](concepts.md#decision-conditions) · [External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Refusals](concepts.md#refusals) · [Row reuse](concepts.md#row-reuse)
+[Backup switch](concepts.md#backup-switch) · [Communication depth](concepts.md#communication-depth) · [Decision conditions](concepts.md#decision-conditions) · [External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Origin evidence](concepts.md#origin-evidence) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Refusals](concepts.md#refusals) · [Row reuse](concepts.md#row-reuse)
 
 Earlier work · [`69f7f6d4`](index.md#s-69f7f6d4)
 
@@ -1141,11 +1144,11 @@ Followed by · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissio
 
 **Test** — Measure the arrival gap separately from total latency. Keep the same verified quorum condition while varying the release times and the number of recipients reached.
 
-[Backup switch](concepts.md#backup-switch) · [Early stopping](concepts.md#early-stopping) · [Event order](concepts.md#event-order) · [Fault sets](concepts.md#fault-sets) · [Input pacing](concepts.md#input-pacing) · [Intersecting families](concepts.md#intersecting-families) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Row reuse](concepts.md#row-reuse) · [Secret sharing](concepts.md#secret-sharing) · [Timing margin](concepts.md#timing-margin) · [Verification](concepts.md#verification)
+[Backup switch](concepts.md#backup-switch) · [Early stopping](concepts.md#early-stopping) · [Event order](concepts.md#event-order) · [Fault sets](concepts.md#fault-sets) · [Input pacing](concepts.md#input-pacing) · [Intersecting families](concepts.md#intersecting-families) · [Paired comparison](concepts.md#paired-comparison) · [Protocol refinement](concepts.md#protocol-refinement) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Row reuse](concepts.md#row-reuse) · [Secret sharing](concepts.md#secret-sharing) · [Timing margin](concepts.md#timing-margin) · [Verification](concepts.md#verification)
 
 Earlier work · [`597055b7`](submissions.md#s-597055b7) · [`28602efb`](submissions.md#s-28602efb) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091)
 
-Followed by · [`6e19a967`](submissions.md#s-6e19a967) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd)
+Followed by · [`6e19a967`](submissions.md#s-6e19a967) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd) · [`36d15460`](submissions.md#s-36d15460)
 
 <a name="s-d63ef864"></a>
 ## Send two batches and wait for a quorum
@@ -1331,7 +1334,7 @@ Followed by · [`799d28ca`](submissions.md#s-799d28ca)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091) · [`28602efb`](submissions.md#s-28602efb)
 
-Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
+Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd) · [`36d15460`](submissions.md#s-36d15460)
 
 <a name="s-222424fb"></a>
 ## When a pacing search predicts a gain and the service reports a tie
@@ -1426,7 +1429,7 @@ Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`ac2d77a2`](submissions.md#s-ac2d77a2)
 
-Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a)
+Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`418b1908`](submissions.md#s-418b1908)
 
 <a name="s-3f2d46fd"></a>
 ## Let the last two participants report early
@@ -1477,11 +1480,11 @@ Earlier work · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`531e11b1`](submissi
 
 **Test** — Track which member first acquires enough evidence for each acknowledgment. Separate link savings, cheaper decoding and a changed certificate. Keep rank order and payload lengths paired.
 
-[Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Row reuse](concepts.md#row-reuse) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Origin evidence](concepts.md#origin-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Row reuse](concepts.md#row-reuse) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e)
 
-Followed by · [`505094bd`](submissions.md#s-505094bd)
+Followed by · [`505094bd`](submissions.md#s-505094bd) · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissions.md#s-36d15460) · [`d956fac3`](submissions.md#s-d956fac3)
 
 <a name="s-e585fa7a"></a>
 ## Give 5 and 6 separate domains for a compact report
@@ -1500,6 +1503,8 @@ Followed by · [`505094bd`](submissions.md#s-505094bd)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`28602efb`](submissions.md#s-28602efb) · [`597055b7`](submissions.md#s-597055b7)
 
+Followed by · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissions.md#s-36d15460)
+
 <a name="s-505094bd"></a>
 ## Defer a vote’s value and repair a possible disagreement
 
@@ -1513,9 +1518,62 @@ Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6cdb044e`](submissi
 
 **Test** — Use three cases for a terminal report from another follower. It can be absent, neutral or explicitly marked. Count which pairs still permit recovery of a dissenting value after a shortcut.
 
-[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Equivocation](concepts.md#equivocation) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Silence](concepts.md#silence) · [Wire encoding](concepts.md#wire-encoding)
+[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Deferred vote](concepts.md#deferred-vote) · [Equivocation](concepts.md#equivocation) · [Excluded fault](concepts.md#excluded-fault) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Silence](concepts.md#silence) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`a7704e29`](submissions.md#s-a7704e29) · [`6e19a967`](submissions.md#s-6e19a967)
+
+Followed by · [`36d15460`](submissions.md#s-36d15460)
+
+<a name="s-418b1908"></a>
+## Hold a backup vote when the primary arrives second
+
+[418b1908-8f02-427b-807c-b5f8c1d36b34](index.md#s-418b1908) · 2026-12-15 · rejected · 121,621,280 ns officially · Source not linked
+
+**Mechanism** — Participant 1 can delay a backup positive by 50 microseconds when a remote nonprimary advertisement precedes 0. Participant 2 adds 15 microseconds when the first two remote names are 1 and 0. The sender already has the evidence it will use. Its decision to wait can let other messages enter a receiver’s queue first.
+
+**Evidence** — The note reports a public weighted result of 121,615,504 ns and improvements on two of thirteen sampled suites including the public suite. The production score tied Stagger. Applying these delays in a different model of Strict cost an average of 767.65 weighted ns across 2,000 paired suites.
+
+**Caveat** — The competition note concerns Stagger. The later model comparison concerns Strict and approximates the effect of the delays on its queues. The two designs put different participants on the last path.
+
+**Test** — Record the displaced message and the time the receiver first needed the delayed vote. How often is that vote necessary in the same local order but under a different set of senders?
+
+[Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Sampling risk](concepts.md#sampling-risk) · [Timing margin](concepts.md#timing-margin)
+
+Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`6cdb044e`](submissions.md#s-6cdb044e)
+
+<a name="s-36d15460"></a>
+## Count a deferred vote when the group omits the primary
+
+[36d15460-c822-41a4-a07a-3b23262b03d1](index.md#s-36d15460) · 2026-12-15 · rejected · 121,621,840 ns officially · Source not linked
+
+**Mechanism** — Use five named senders with at least three positive positions. One can be a deferred vote from 1 if 0 is outside and the receiver has 0’s matching advertisement. Distinct groups can share at most one honest reusable report. A participant that switches from an unmarked positive needs four other marked supporters excluding 0.
+
+**Evidence** — The local verification replayed 8,382 declarations. All 84 public executions passed, with a weighted result of 121,616,784 ns. A paired model comparison with the deferred option disabled gave 424 improvements and 8,576 ties. Yukon measured 560 ns slower than Stagger.
+
+**Caveat** — The value of a deferred vote depends on which advertisement its sender heard. A roster acknowledgment from a switching voter cannot confirm the value of its old vote. The model measures fast decisions and omits general recovery.
+
+**Test** — Try admitting the primary together with the deferred vote. Identify all three shared positions in two groups with faulty 0 and 2. Which honest message could still force the values to match?
+
+[Ack binding](concepts.md#ack-binding) · [Adoption](concepts.md#adoption) · [Deferred vote](concepts.md#deferred-vote) · [Excluded fault](concepts.md#excluded-fault) · [Origin evidence](concepts.md#origin-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Protocol refinement](concepts.md#protocol-refinement) · [Quorum intersection](concepts.md#quorum-intersection) · [Row reuse](concepts.md#row-reuse)
+
+Earlier work · [`505094bd`](submissions.md#s-505094bd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`6e19a967`](submissions.md#s-6e19a967)
+
+<a name="s-d956fac3"></a>
+## Vary backup delays with the first two or three advertisements
+
+[d956fac3-6377-457d-b8df-fc4b53911ad1](index.md#s-d956fac3) · 2026-12-15 · rejected · 121,622,384 ns officially · Source not linked
+
+**Mechanism** — The timing rule separates several orders that start with a nonprimary sender followed by 0. Participant 1 can keep a short delay after 5 and use a longer one after 3. A small set of three-advertisement orders can delay votes from 3 or 4 as well.
+
+**Evidence** — The author reports 121,615,504 ns on the public suite. Across 20 additional withholding suites the reported maxima improved in three cases, tied in sixteen and regressed in one. The weighted average difference from Stagger was −346.4 ns.
+
+**Caveat** — In a separate model, introducing the same timing ideas into Strict made 86 of 2,000 suites faster and 811 slower. Neither experiment establishes an absolute lower bound on the cost of a valid implementation.
+
+**Test** — Keep the rule for 2 fixed and vary the rules for 3 and 4 alone. Locate the receiver that last validates a required backup positive after an earlier message has overtaken it.
+
+[Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Sampling risk](concepts.md#sampling-risk) · [Timing margin](concepts.md#timing-margin)
+
+Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
 ---
 

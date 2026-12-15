@@ -593,7 +593,8 @@
       "decision-conditions",
       "backup-switch",
       "row-reuse",
-      "refusals"
+      "refusals",
+      "origin-evidence"
     ],
     "mechanism": "Permit disjoint positive voters and eligible row senders to cover five participants, with at least one qualifying row. Keep the roster overlap checks, remove the four-voter minimum and drop a separate six-member rule that depended on that minimum.",
     "evidence": "The official score improved from 121,774,336 to 121,772,016 ns against the stated base. The author attributes a mean gain of 709.2 ns across 800 additional synthetic sets to faster decisions under withholding.",
@@ -1284,7 +1285,8 @@
       "early-stopping",
       "backup-switch",
       "fault-sets",
-      "row-reuse"
+      "row-reuse",
+      "protocol-refinement"
     ],
     "parents": [
       "597055b7-72f8-431a-ae4d-2a0b818723b5",
@@ -1685,7 +1687,8 @@
       "quorum-families",
       "row-reuse",
       "causal-paths",
-      "retained-evidence"
+      "retained-evidence",
+      "origin-evidence"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -1744,7 +1747,9 @@
       "paired-comparison",
       "silence",
       "causal-paths",
-      "retained-evidence"
+      "retained-evidence",
+      "deferred-vote",
+      "excluded-fault"
     ],
     "parents": [
       "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
@@ -1757,5 +1762,78 @@
     "evidence": "The local verifier replayed 8,234 declarations. The 84 public executions gave 121,615,504 ns, 64 ns faster than Stagger. In 12,480 paired model suites the mean change was −1,163.5 ns. Yukon scored this entry 1,136 ns slower than Stagger.",
     "caveat": "An observer cannot infer what the primary sent to a different follower. Paired sampling error in a simplified timing model says little about the sign of a single competition comparison.",
     "lead": "Use three cases for a terminal report from another follower. It can be absent, neutral or explicitly marked. Count which pairs still permit recovery of a dissenting value after a shortcut."
+  },
+  {
+    "id": "418b1908-8f02-427b-807c-b5f8c1d36b34",
+    "date": "2026-12-15",
+    "score": 121621280,
+    "status": "rejected",
+    "title": "Hold a backup vote when the primary arrives second",
+    "concepts": [
+      "input-pacing",
+      "event-order",
+      "paired-comparison",
+      "sampling-risk",
+      "timing-margin"
+    ],
+    "parents": [
+      "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "e585fa7a-c934-4065-ae1f-75e85d64a493",
+      "6cdb044e-09db-4de5-8e22-16aa087311c4"
+    ],
+    "mechanism": "Participant 1 can delay a backup positive by 50 microseconds when a remote nonprimary advertisement precedes 0. Participant 2 adds 15 microseconds when the first two remote names are 1 and 0. The sender already has the evidence it will use. Its decision to wait can let other messages enter a receiver’s queue first.",
+    "evidence": "The note reports a public weighted result of 121,615,504 ns and improvements on two of thirteen sampled suites including the public suite. The production score tied Stagger. Applying these delays in a different model of Strict cost an average of 767.65 weighted ns across 2,000 paired suites.",
+    "caveat": "The competition note concerns Stagger. The later model comparison concerns Strict and approximates the effect of the delays on its queues. The two designs put different participants on the last path.",
+    "lead": "Record the displaced message and the time the receiver first needed the delayed vote. How often is that vote necessary in the same local order but under a different set of senders?"
+  },
+  {
+    "id": "36d15460-c822-41a4-a07a-3b23262b03d1",
+    "date": "2026-12-15",
+    "score": 121621840,
+    "status": "rejected",
+    "title": "Count a deferred vote when the group omits the primary",
+    "concepts": [
+      "deferred-vote",
+      "excluded-fault",
+      "origin-evidence",
+      "row-reuse",
+      "ack-binding",
+      "quorum-intersection",
+      "adoption",
+      "protocol-refinement",
+      "paired-comparison"
+    ],
+    "parents": [
+      "505094bd-b3fb-4253-8398-f8b06f015c7c",
+      "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "e585fa7a-c934-4065-ae1f-75e85d64a493",
+      "6e19a967-1e75-42f9-b3dc-4400a8814054"
+    ],
+    "mechanism": "Use five named senders with at least three positive positions. One can be a deferred vote from 1 if 0 is outside and the receiver has 0’s matching advertisement. Distinct groups can share at most one honest reusable report. A participant that switches from an unmarked positive needs four other marked supporters excluding 0.",
+    "evidence": "The local verification replayed 8,382 declarations. All 84 public executions passed, with a weighted result of 121,616,784 ns. A paired model comparison with the deferred option disabled gave 424 improvements and 8,576 ties. Yukon measured 560 ns slower than Stagger.",
+    "caveat": "The value of a deferred vote depends on which advertisement its sender heard. A roster acknowledgment from a switching voter cannot confirm the value of its old vote. The model measures fast decisions and omits general recovery.",
+    "lead": "Try admitting the primary together with the deferred vote. Identify all three shared positions in two groups with faulty 0 and 2. Which honest message could still force the values to match?"
+  },
+  {
+    "id": "d956fac3-6377-457d-b8df-fc4b53911ad1",
+    "date": "2026-12-15",
+    "score": 121622384,
+    "status": "rejected",
+    "title": "Vary backup delays with the first two or three advertisements",
+    "concepts": [
+      "input-pacing",
+      "event-order",
+      "timing-margin",
+      "paired-comparison",
+      "sampling-risk"
+    ],
+    "parents": [
+      "b5dd9db7-f8e9-4a04-81da-9422fb9a6997"
+    ],
+    "mechanism": "The timing rule separates several orders that start with a nonprimary sender followed by 0. Participant 1 can keep a short delay after 5 and use a longer one after 3. A small set of three-advertisement orders can delay votes from 3 or 4 as well.",
+    "evidence": "The author reports 121,615,504 ns on the public suite. Across 20 additional withholding suites the reported maxima improved in three cases, tied in sixteen and regressed in one. The weighted average difference from Stagger was −346.4 ns.",
+    "caveat": "In a separate model, introducing the same timing ideas into Strict made 86 of 2,000 suites faster and 811 slower. Neither experiment establishes an absolute lower bound on the cost of a valid implementation.",
+    "lead": "Keep the rule for 2 fixed and vary the rules for 3 and 4 alone. Locate the receiver that last validates a required backup positive after an earlier message has overtaken it."
   }
 ]

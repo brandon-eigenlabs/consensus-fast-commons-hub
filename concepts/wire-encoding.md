@@ -52,6 +52,7 @@ relations:
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/covering-design.md }
   - { rel: related, target: concepts/ack-binding.md }
+  - { rel: related, target: concepts/deferred-vote.md }
   - { rel: motivates, target: leads/hint-break-even.md }
   - { rel: motivates, target: leads/one-extra-event.md }
   - { rel: motivates, target: leads/collision.md }
@@ -62,6 +63,8 @@ relations:
   - { rel: motivates, target: leads/final-code.md }
   - { rel: motivates, target: leads/hint-coupling.md }
   - { rel: motivates, target: leads/switch-ack-binding.md }
+  - { rel: motivates, target: leads/three-groups.md }
+  - { rel: related, target: negatives/unbound-origin.md }
   - { rel: related, target: negatives/binding.md }
   - { rel: related, target: negatives/wire-experiments.md }
 ---
@@ -89,6 +92,7 @@ If a compact shape is already occupied, how does its original payload round-trip
 
 ## Counterexamples and limits
 
+- [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
 - [One final byte cannot identify every fresh value](../negatives/binding.md)
 - [Two shorter hint schedules can slow each other down](../negatives/wire-experiments.md)
 
@@ -114,4 +118,4 @@ If a compact shape is already occupied, how does its original payload round-trip
 
 ## Nearby concepts
 
-[Hint streams](../concepts/hint-streaming.md) · [External validity](../concepts/external-validity.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Side information](../concepts/side-information.md) · [Document exchange](../concepts/document-exchange.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [What an acknowledgment confirms](../concepts/ack-binding.md)
+[Hint streams](../concepts/hint-streaming.md) · [External validity](../concepts/external-validity.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Side information](../concepts/side-information.md) · [Document exchange](../concepts/document-exchange.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Deferred votes](../concepts/deferred-vote.md)

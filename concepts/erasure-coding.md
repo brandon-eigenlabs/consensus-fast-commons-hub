@@ -4,7 +4,7 @@ title: "Erasure coding"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["cachin-tessaro-avid", "graded-dispersal", "abel", "reed-solomon", "cool", "balanced-brb", "ociorcool", "ocioracool", "coded-brb-benchmark", "coded-index", "deterministic-sketch"]
+cites: ["cachin-tessaro-avid", "graded-dispersal", "abel", "reed-solomon", "cool", "balanced-brb", "ociorcool", "ocioracool", "coded-brb-benchmark", "coded-index", "deterministic-sketch", "elastic-quorums"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

@@ -4,7 +4,7 @@ title: "Local knowledge"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["flp", "dgv-best-case", "relaxed-paxos", "eventual-knowledge", "reliable-cone", "disjoint-belief", "action-preconditions", "silence", "null-messages", "unbeatable", "it-hotstuff"]
+cites: ["flp", "dgv-best-case", "relaxed-paxos", "eventual-knowledge", "reliable-cone", "disjoint-belief", "action-preconditions", "silence", "null-messages", "unbeatable", "it-hotstuff", "paxos-epr"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -24,6 +24,8 @@ relations:
   - { rel: related, target: concepts/silence.md }
   - { rel: related, target: concepts/causal-paths.md }
   - { rel: related, target: concepts/refusals.md }
+  - { rel: related, target: concepts/deferred-vote.md }
+  - { rel: related, target: concepts/excluded-fault.md }
   - { rel: motivates, target: leads/frozen-cut.md }
   - { rel: motivates, target: leads/backup-missing.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
@@ -31,6 +33,8 @@ relations:
   - { rel: motivates, target: leads/relay-target.md }
   - { rel: motivates, target: leads/missing-chain.md }
   - { rel: motivates, target: leads/two-receivers.md }
+  - { rel: motivates, target: leads/known-outside.md }
+  - { rel: related, target: negatives/inside-primary.md }
   - { rel: related, target: negatives/local-refusal.md }
   - { rel: related, target: negatives/absent-primary.md }
   - { rel: related, target: negatives/four-acks.md }
@@ -60,6 +64,7 @@ What could a receiver infer from its first two arrivals if either sender could e
 
 ## Counterexamples and limits
 
+- [An unresolved symbol and the primary can use up the entire intersection](../negatives/inside-primary.md)
 - [Five replies split 2, 2 and 1 can hide five votes for x elsewhere](../negatives/local-refusal.md)
 - [An early backup acknowledgment can conflict with unanimity](../negatives/absent-primary.md)
 - [A fixed missing acknowledgment leaves no universally safe roster](../negatives/four-acks.md)
@@ -85,4 +90,4 @@ What could a receiver infer from its first two arrivals if either sender could e
 
 ## Nearby concepts
 
-[Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Speculative replies](../concepts/speculative-replies.md) · [Lean certificate and replay](../concepts/verification.md) · [Side information](../concepts/side-information.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Equivocation](../concepts/equivocation.md) · [Silence and null messages](../concepts/silence.md) · [Causal paths](../concepts/causal-paths.md) · [Refusals and contrary votes](../concepts/refusals.md)
+[Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Speculative replies](../concepts/speculative-replies.md) · [Lean certificate and replay](../concepts/verification.md) · [Side information](../concepts/side-information.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Equivocation](../concepts/equivocation.md) · [Silence and null messages](../concepts/silence.md) · [Causal paths](../concepts/causal-paths.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Deferred votes](../concepts/deferred-vote.md) · [Excluding a known fault](../concepts/excluded-fault.md)

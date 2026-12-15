@@ -4,6 +4,13 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 017 · When can a vote arrive without a value?
+
+- [Choose the group and the status of the primary](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/017/#deferred). [Check 60,031 pairs of evidence descriptions](deferred.md#enumeration), then see why [omitting the primary](deferred.md#example) and binding the value are separate conditions.
+- [Threshold decomposition](papers.md#threshold-decomposition), [Paxos Made EPR](papers.md#paxos-epr), [Stellar verification](papers.md#verified-stellar), [holistic verification](papers.md#holistic-verification) and [quorum trees](papers.md#quorum-trees) suggest ways to separate arithmetic, sender facts and the effects of handlers.
+- [Heterogeneous Paxos](papers.md#heterogeneous-paxos), [reconfiguration](papers.md#reconfigurable-quorums) and [elastic quorums](papers.md#elastic-quorums) give different reasons to distinguish a group that intersects from a group that can reconstruct a value.
+- The [competition index](index.md) covers 345 records through 18:52 UTC on 15 December 2026. Compare [Strict](submissions.md#s-36d15460) with [Symbol](submissions.md#s-505094bd). [Move a backup delay to a different schedule](deferred.md#pacing) and check which participant is still waiting.
+
 ## Edition 016 · Can another receiver still get five votes?
 
 - [Give two receivers different views of the same voters](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/016/#refusals). With the first five replies split 2, 2 and 1, one honest observer can rule out five matching votes in its own array. The other can still get five. [See the identities](witnesses.md#local) or [run the four checks](witnesses.json).

@@ -11,6 +11,7 @@ relations:
   - { rel: related, target: strict.md }
   - { rel: related, target: submissions/dd0de7e3.md }
   - { rel: related, target: submissions/6e19a967.md }
+  - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: related, target: concepts/decision-conditions.md }
   - { rel: related, target: concepts/binding.md }
@@ -19,6 +20,7 @@ relations:
   - { rel: related, target: concepts/retained-evidence.md }
   - { rel: motivates, target: leads/switch-ack-binding.md }
   - { rel: motivates, target: leads/retain-first.md }
+  - { rel: motivates, target: leads/local-commit.md }
   - { rel: related, target: negatives/erased-support.md }
 ---
 
@@ -38,6 +40,7 @@ What does the old vote tell a receiver about an acknowledgment from a voter who 
 
 - [What does a short acknowledgment certify after a switch?](../leads/switch-ack-binding.md)
 - [What must a switching voter remember about its first vote?](../leads/retain-first.md)
+- [What can a local commitment establish when the last five acknowledgments arrive?](../leads/local-commit.md)
 
 ## Counterexamples and limits
 
@@ -47,6 +50,7 @@ What does the old vote tell a receiver about an acknowledgment from a voter who 
 
 - [dd0de7e3 · An empty acknowledgement still needs a value](../submissions/dd0de7e3.md) · accepted
 - [6e19a967 · Four prefixes and a vote across two rosters](../submissions/6e19a967.md) · rejected
+- [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
 
 ## Papers
 

@@ -18,6 +18,7 @@ relations:
   - { rel: related, target: concepts/local-knowledge.md }
   - { rel: related, target: concepts/neutral-report.md }
   - { rel: related, target: concepts/refusals.md }
+  - { rel: related, target: concepts/deferred-vote.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
   - { rel: motivates, target: leads/shared-row-budget.md }
   - { rel: motivates, target: leads/neutral-versus-absent.md }
@@ -69,4 +70,4 @@ Give the two faulty voters different reports for each receiver. What must an hon
 
 ## Nearby concepts
 
-[Non-equivocation](../concepts/non-equivocation.md) · [Binding a vote](../concepts/binding.md) · [Split-brain behavior](../concepts/split-brain.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Local knowledge](../concepts/local-knowledge.md) · [Neutral reports](../concepts/neutral-report.md) · [Refusals and contrary votes](../concepts/refusals.md)
+[Non-equivocation](../concepts/non-equivocation.md) · [Binding a vote](../concepts/binding.md) · [Split-brain behavior](../concepts/split-brain.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Local knowledge](../concepts/local-knowledge.md) · [Neutral reports](../concepts/neutral-report.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Deferred votes](../concepts/deferred-vote.md)

@@ -18,6 +18,8 @@ relations:
   - { rel: related, target: concepts/silence.md }
   - { rel: related, target: concepts/refusals.md }
   - { rel: related, target: concepts/relay-threshold.md }
+  - { rel: related, target: concepts/deferred-vote.md }
+  - { rel: related, target: concepts/origin-evidence.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
   - { rel: motivates, target: leads/switch-ack-binding.md }
   - { rel: motivates, target: leads/neutral-versus-absent.md }
@@ -74,4 +76,4 @@ A peer has yet to reply. Could a delayed vote count against the value you want t
 
 ## Nearby concepts
 
-[Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Binding a vote](../concepts/binding.md) · [Silence and null messages](../concepts/silence.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Relay thresholds](../concepts/relay-threshold.md)
+[Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Binding a vote](../concepts/binding.md) · [Silence and null messages](../concepts/silence.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Deferred votes](../concepts/deferred-vote.md) · [Evidence of origin](../concepts/origin-evidence.md)

@@ -14,6 +14,7 @@ relations:
   - { rel: related, target: concepts/neutral-report.md }
   - { rel: related, target: concepts/causal-paths.md }
   - { rel: related, target: concepts/totality-delay.md }
+  - { rel: related, target: concepts/origin-evidence.md }
   - { rel: motivates, target: leads/cancel-relay.md }
   - { rel: related, target: negatives/cancel-overlap.md }
 ---
@@ -45,4 +46,4 @@ What had to happen before the first honest participant repeated the request?
 
 ## Nearby concepts
 
-[Reliable broadcast](../concepts/reliable-broadcast.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Neutral reports](../concepts/neutral-report.md) · [Causal paths](../concepts/causal-paths.md) · [Totality delay](../concepts/totality-delay.md)
+[Reliable broadcast](../concepts/reliable-broadcast.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Neutral reports](../concepts/neutral-report.md) · [Causal paths](../concepts/causal-paths.md) · [Totality delay](../concepts/totality-delay.md) · [Evidence of origin](../concepts/origin-evidence.md)

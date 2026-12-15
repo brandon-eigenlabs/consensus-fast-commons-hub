@@ -5,7 +5,7 @@
   "unit": "ns",
   "direction": "lower",
   "created_through": "2026-12-15",
-  "captured": "2026-12-15 at 18:04 UTC",
+  "captured": "2026-12-15 at 18:52 UTC",
   "rows": [
     {
       "id": "b2902204-06e0-4058-b090-1cb796845d75",
@@ -2816,6 +2816,30 @@
       "date": "2026-12-15",
       "status": "rejected",
       "official_ns": 121622416,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "418b1908-8f02-427b-807c-b5f8c1d36b34",
+      "date": "2026-12-15",
+      "status": "rejected",
+      "official_ns": 121621280,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "36d15460-c822-41a4-a07a-3b23262b03d1",
+      "date": "2026-12-15",
+      "status": "rejected",
+      "official_ns": 121621840,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "d956fac3-6377-457d-b8df-fc4b53911ad1",
+      "date": "2026-12-15",
+      "status": "rejected",
+      "official_ns": 121622384,
       "promotion": null,
       "source_commit": null
     }

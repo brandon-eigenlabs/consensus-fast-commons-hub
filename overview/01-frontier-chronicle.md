@@ -31,4 +31,6 @@ This milestone table is selective. The [lineage export](../data/submissions.json
 
 A [two-receiver exercise](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/016/#refusals) revisits [four votes and a report](../submissions/45176d76.md) and [mixed rosters](../submissions/0b3c1c09.md). An honest receiver can be sure it will never see five votes for x while another can still collect five. The [four evidence checks](../witnesses.md) identify exactly which senders can cause the views to diverge.
 
+[Change the primary’s place in a group](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/017/#deferred). [Strict](../submissions/36d15460.md) can use a vote whose value arrives later. The [two-observer check](../deferred.md) shows why the receiver needs both an omission and an advertisement check. Compare two changes to the time at which [a backup vote](../deferred.md#pacing) is sent.
+
 [Library](../README.md) · [Contract and thresholds](00-contract-and-thresholds.md) · [Provenance and caveats](../COMMONS.md)
