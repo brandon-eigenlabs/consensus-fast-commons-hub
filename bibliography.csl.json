@@ -1705,5 +1705,219 @@
     "container-title": "arXiv preprint 2609.25918",
     "URL": "https://arxiv.org/abs/2609.25918",
     "DOI": "10.48550/arXiv.2609.25918"
+  },
+  {
+    "id": "flexible-paxos",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Howard",
+        "given": "Heidi"
+      },
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Spiegelman",
+        "given": "Alexander"
+      }
+    ],
+    "title": "Flexible Paxos: Quorum Intersection Revisited",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "20th International Conference on Principles of Distributed Systems (OPODIS 2016)",
+    "URL": "https://arxiv.org/pdf/1608.06696",
+    "DOI": "10.4230/LIPIcs.OPODIS.2016.25",
+    "page": "25:1-25:14",
+    "volume": "70",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "fast-flexible",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Howard",
+        "given": "Heidi"
+      },
+      {
+        "family": "Charapko",
+        "given": "Aleksey"
+      },
+      {
+        "family": "Mortier",
+        "given": "Richard"
+      }
+    ],
+    "title": "Fast Flexible Paxos: Relaxing Quorum Intersection for Fast Paxos",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 22nd International Conference on Distributed Computing and Networking",
+    "URL": "https://arxiv.org/pdf/2008.02671",
+    "DOI": "10.1145/3427796.3427815",
+    "page": "186-190"
+  },
+  {
+    "id": "relaxed-paxos",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Howard",
+        "given": "Heidi"
+      },
+      {
+        "family": "Mortier",
+        "given": "Richard"
+      }
+    ],
+    "title": "Relaxed Paxos: Quorum Intersection Revisited (Again)",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "9th Workshop on Principles and Practice of Consistency for Distributed Data, pages 16–23",
+    "URL": "https://arxiv.org/pdf/2203.03058",
+    "DOI": "10.1145/3517209.3524040",
+    "page": "16-23"
+  },
+  {
+    "id": "flexible-bft",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Nayak",
+        "given": "Kartik"
+      },
+      {
+        "family": "Ren",
+        "given": "Ling"
+      }
+    ],
+    "title": "Flexible Byzantine Fault Tolerance",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "ACM CCS 2019, pages 1041–1053",
+    "URL": "https://malkhi.com/files/Flex-BFT-CCS19.pdf",
+    "DOI": "10.1145/3319535.3354225",
+    "page": "1041-1053"
+  },
+  {
+    "id": "asymmetric-trust",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Alpos",
+        "given": "Orestis"
+      },
+      {
+        "family": "Cachin",
+        "given": "Christian"
+      },
+      {
+        "family": "Tackmann",
+        "given": "Björn"
+      },
+      {
+        "family": "Zanolini",
+        "given": "Luca"
+      }
+    ],
+    "title": "Asymmetric distributed trust",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing",
+    "URL": "https://arxiv.org/pdf/1906.09314",
+    "DOI": "10.1007/s00446-024-00469-1",
+    "page": "247-277",
+    "volume": "37",
+    "issue": "3"
+  },
+  {
+    "id": "quorum-load",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Naor",
+        "given": "Moni"
+      },
+      {
+        "family": "Wool",
+        "given": "Avishai"
+      }
+    ],
+    "title": "The Load, Capacity, and Availability of Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "container-title": "SIAM Journal on Computing",
+    "URL": "https://www.wisdom.weizmann.ac.il/~naor/PAPERS/quor.pdf",
+    "DOI": "10.1137/S0097539795281232",
+    "page": "423-447",
+    "volume": "27",
+    "issue": "2"
+  },
+  {
+    "id": "masking-load",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Reiter",
+        "given": "Michael K."
+      },
+      {
+        "family": "Wool",
+        "given": "Avishai"
+      }
+    ],
+    "title": "The Load and Availability of Byzantine Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "container-title": "SIAM Journal on Computing",
+    "URL": "https://users.ece.cmu.edu/~reiter/papers/2000/JoC.pdf",
+    "DOI": "10.1137/S0097539797325235",
+    "page": "1889-1906",
+    "volume": "29",
+    "issue": "6"
   }
 ]

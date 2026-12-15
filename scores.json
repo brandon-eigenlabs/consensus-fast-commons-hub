@@ -5,7 +5,7 @@
   "unit": "ns",
   "direction": "lower",
   "created_through": "2026-12-15",
-  "captured": "2026-12-15 at 11:04 UTC",
+  "captured": "2026-12-15 at 11:49 UTC",
   "rows": [
     {
       "id": "b2902204-06e0-4058-b090-1cb796845d75",
@@ -2694,6 +2694,24 @@
       "official_ns": 121663664,
       "promotion": null,
       "source_commit": null
+    },
+    {
+      "id": "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78",
+      "date": "2026-12-15",
+      "status": "accepted",
+      "official_ns": 121660912,
+      "promotion": "promoted",
+      "source_commit": "f22ad3092c4dc8514bf52a2b886c09d36694363f",
+      "source_url": "https://github.com/Layr-Labs/consensus-fast-public/commit/f22ad3092c4dc8514bf52a2b886c09d36694363f"
+    },
+    {
+      "id": "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "date": "2026-12-15",
+      "status": "accepted",
+      "official_ns": 121647648,
+      "promotion": "promoted",
+      "source_commit": "c31b1c28c518dd1fae6c11aec41bf9ffae736441",
+      "source_url": "https://github.com/Layr-Labs/consensus-fast-public/commit/c31b1c28c518dd1fae6c11aec41bf9ffae736441"
     }
   ]
 }

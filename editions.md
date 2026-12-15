@@ -4,6 +4,13 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 007 · Two readings of a report
+
+- [The worked example](quorums.md) compares one family, two families and a recovery view. Its [data](quorum-counts.json) count every ordered tuple and all 21 fault assignments.
+- [Two branches](campaign.md) compare our Calm submission with a separate promotion from the same parent. The [full index](index.md) has 329 submissions as of December 15 at 11:49 UTC.
+- Seven new [papers](papers.md#flexible-paxos) cover quorum requirements in different phases, previous decisions, Byzantine learners and access costs. The guide adds [quorum families](concepts.md#quorum-families) and [load](concepts.md#quorum-load).
+- Three [research questions](leads.md#family-tag) ask what fixes a report’s meaning, which witness recovery needs, and what it costs to concentrate one role.
+
 ## Edition 006 · How many remote exchanges are necessary?
 
 The [two-wave example](two-waves.md) follows five active participants and two silent ones. The [third-wave variation](three-waves.md) tests a missing sender across different active groups. The [assumptions](wave-assumptions.md) identify what a formal proof would have to supply. Neither example establishes a universal simulator bound.

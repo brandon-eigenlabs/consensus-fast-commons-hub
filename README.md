@@ -1,8 +1,8 @@
 # ConsensusFast research library
 
-**Edition 006** · 54 papers · 52 case studies · 27 concepts · 22 research questions
+**Edition 007** · 61 papers · 54 case studies · 29 concepts · 25 research questions
 
-Five participants are still talking. The other two are silent. Can all five decide in [two message delays](two-waves.md)? Trace the same first messages in three different executions, then try [removing a sender in the third exchange](three-waves.md).
+A short report names five people. [Can two receivers safely give it different meanings?](quorums.md) Compare the groups, erase the reporter, then add a later recovery view. Read how [two protocols from the same parent](campaign.md) performed in the competition.
 
 [How the frontier moved](history.md) · [Comparing theorems](reading.md) · [Proof obligations](evidence.md) · [When to close a hint stream](hint-experiment.md)
 
@@ -24,6 +24,7 @@ Five participants are still talking. The other two are silent. Can all five deci
 
 ### Field notes
 
+- [Two ways to move the next vote forward](campaign.md)
 - [What changed in the library](editions.md)
 - [Where a faster ConsensusFast decision can safely come from](evidence.md)
 - [What one shared voter can prove about a coded value](fragments.md)
@@ -32,6 +33,7 @@ Five participants are still talking. The other two are silent. Can all five deci
 - [When can a receiver use a shorter message?](proof-experiments.md)
 - [Three questions for the graph](queries.md)
 - [A queue that changed our prediction](queues.md)
+- [Can a single report stand for two groups?](quorums.md)
 - [Reading the fast path against the agreement contract](reading.md)
 - [What recovery must remember](recovery.md)
 - [How many groups can use the same report?](rosters.md)
@@ -61,9 +63,9 @@ The diagram summarizes the roles of these paths. The [proof guide](model.md) exp
 
 ## Follow the evidence
 
-Captured 2026-12-15 at 11:04 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **327** records. Of these, **284** have scores. The lowest published value in this selection is **121,663,664 ns** ([`597055b7`](submissions.md#s-597055b7)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
+Captured 2026-12-15 at 11:49 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **329** records. Of these, **286** have scores. The lowest published value in this selection is **121,647,648 ns** ([`28602efb`](submissions.md#s-28602efb)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
 
 - **Read** the [papers](papers.md), [submission studies](submissions.md), [concept guide](concepts.md) and [research questions](leads.md).
 - **Import** [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) or the [annotated bibliography](bibliography.json).
-- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 430 nodes and 1832 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
-- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-006) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-006). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.
+- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 444 nodes and 1934 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
+- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-007) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-007). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.

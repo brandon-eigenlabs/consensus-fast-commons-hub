@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-52 curated case studies from [the 327-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+54 curated case studies from [the 329-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -58,6 +58,8 @@
 | [`ee5b274f`](submissions.md#s-ee5b274f) | Let a pending vote go ahead of a short row | 121,790,352 | rejected |
 | [`bbbde05c`](submissions.md#s-bbbde05c) | Check row length and roster before waiting | 121,790,320 | rejected |
 | [`c5810572`](submissions.md#s-c5810572) | Wait for one more validation before closing two streams | 121,663,664 | rejected |
+| [`14cb3cd2`](submissions.md#s-14cb3cd2) | Let two receivers cover the delay before a local checkpoint | 121,660,912 | accepted |
+| [`28602efb`](submissions.md#s-28602efb) | Calm · Name the group before learning its value | 121,647,648 | accepted |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -455,7 +457,7 @@ Followed by · [`30d31164`](submissions.md#s-30d31164) · [`69b6e091`](submissio
 
 Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`114821b9`](index.md#s-114821b9)
 
-Followed by · [`28c427b2`](submissions.md#s-28c427b2) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`36130759`](submissions.md#s-36130759)
+Followed by · [`28c427b2`](submissions.md#s-28c427b2) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`36130759`](submissions.md#s-36130759) · [`28602efb`](submissions.md#s-28602efb)
 
 <a name="s-28c427b2"></a>
 ## Move priority from frame length to bounded release work
@@ -732,6 +734,8 @@ Followed by · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissio
 
 Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`19dc647e`](submissions.md#s-19dc647e)
 
+Followed by · [`28602efb`](submissions.md#s-28602efb)
+
 <a name="s-5be852ee"></a>
 ## Let the backup advertisement mark the voting window
 
@@ -749,7 +753,7 @@ Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`ee64fa09`](submissi
 
 Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`19dc647e`](submissions.md#s-19dc647e)
 
-Followed by · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`218e05be`](submissions.md#s-218e05be)
+Followed by · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`218e05be`](submissions.md#s-218e05be) · [`28602efb`](submissions.md#s-28602efb)
 
 <a name="s-621a7454"></a>
 ## Redistribute early hints away from the last vote
@@ -785,7 +789,7 @@ Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a)
 
 Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`19dc647e`](submissions.md#s-19dc647e) · [`5be852ee`](submissions.md#s-5be852ee)
 
-Followed by · [`597055b7`](submissions.md#s-597055b7)
+Followed by · [`597055b7`](submissions.md#s-597055b7) · [`28602efb`](submissions.md#s-28602efb)
 
 <a name="s-597055b7"></a>
 ## Close a competing hint stream two values sooner
@@ -804,7 +808,7 @@ Followed by · [`597055b7`](submissions.md#s-597055b7)
 
 Earlier work · [`dd0de7e3`](submissions.md#s-dd0de7e3)
 
-Followed by · [`c5810572`](submissions.md#s-c5810572)
+Followed by · [`c5810572`](submissions.md#s-c5810572) · [`14cb3cd2`](submissions.md#s-14cb3cd2) · [`28602efb`](submissions.md#s-28602efb)
 
 <a name="s-48487466"></a>
 ## Let two reporters omit the group number
@@ -819,11 +823,11 @@ Followed by · [`c5810572`](submissions.md#s-c5810572)
 
 **Test** — Retain the message contents and change only the time the designated sender may release its row. Does the extra flexibility unblock a receiver?
 
-[Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Wire encoding](concepts.md#wire-encoding)
+[Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`91b1fcaf`](index.md#s-91b1fcaf)
 
-Followed by · [`6c890c93`](submissions.md#s-6c890c93) · [`113c5b72`](submissions.md#s-113c5b72)
+Followed by · [`6c890c93`](submissions.md#s-6c890c93) · [`113c5b72`](submissions.md#s-113c5b72) · [`28602efb`](submissions.md#s-28602efb)
 
 <a name="s-113c5b72"></a>
 ## Add a third family of short reports
@@ -859,7 +863,7 @@ Earlier work · [`48487466`](submissions.md#s-48487466) · [`958f12bd`](index.md
 
 Earlier work · [`6c890c93`](submissions.md#s-6c890c93)
 
-Followed by · [`a9f60be6`](submissions.md#s-a9f60be6)
+Followed by · [`a9f60be6`](submissions.md#s-a9f60be6) · [`28602efb`](submissions.md#s-28602efb)
 
 <a name="s-a9f60be6"></a>
 ## Spend one byte to recover an explicit roster
@@ -874,7 +878,7 @@ Followed by · [`a9f60be6`](submissions.md#s-a9f60be6)
 
 **Test** — Use the same encoding for all acknowledgements and vary whether an explicit report can support a second group.
 
-[Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
+[Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum families](concepts.md#quorum-families) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`45176d76`](submissions.md#s-45176d76)
 
@@ -891,9 +895,11 @@ Earlier work · [`45176d76`](submissions.md#s-45176d76)
 
 **Test** — Try an explicit report for the same family. Distinguish saving a byte from allowing an earlier release before the last advertiser is known.
 
-[Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Wire encoding](concepts.md#wire-encoding)
+[Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`0b3c1c09`](submissions.md#s-0b3c1c09)
+
+Followed by · [`28602efb`](submissions.md#s-28602efb)
 
 <a name="s-d22f3555"></a>
 ## Use a smaller family alongside six-person certificates
@@ -908,7 +914,7 @@ Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`0b3c1c09`](submissi
 
 **Test** — Remove the two-group optimization only, retaining the larger certificate. Identify the last packet for each receiver whose time changes.
 
-[Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Timing margin](concepts.md#timing-margin)
+[Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum families](concepts.md#quorum-families) · [Timing margin](concepts.md#timing-margin)
 
 Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`42da6252`](index.md#s-42da6252) · [`9ea4970a`](index.md#s-9ea4970a)
 
@@ -996,6 +1002,40 @@ Earlier work · [`f3d96ad3`](index.md#s-f3d96ad3)
 [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`597055b7`](submissions.md#s-597055b7)
+
+<a name="s-14cb3cd2"></a>
+## Let two receivers cover the delay before a local checkpoint
+
+[14cb3cd2-b83b-4e1a-b95e-8469b41c6b78](index.md#s-14cb3cd2) · 2026-12-15 · accepted · 121,660,912 ns officially · [Public commit f22ad309](https://github.com/Layr-Labs/consensus-fast-public/commit/f22ad3092c4dc8514bf52a2b886c09d36694363f)
+
+**Mechanism** — Receivers 3 and 4 delay their first hint but can use a proposal or ping to act earlier. Both can choose the reserve when it leads. The primary sends a short alternative with trailing pings to occupy the upload link before its vote. Regular and alternative hints use different schedules.
+
+**Evidence** — The promoted source changes Das and DasSafety. The note reports 121,648,784 ns on public runs, 1,808 ns below the parent, and no initial split in its first-stage model of 1,282 configurations. The official improvement was 2,752 ns.
+
+**Caveat** — The schedule relies on the cost of serializing messages for its speed. No inference about a silent sender is sufficient to justify a decision. All the changes were measured together.
+
+**Test** — Compare one late receiver with two. Count the receivers whose vote advances by a full local handler and check whether the former bottleneck now waits behind the extra hints.
+
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Split brain](concepts.md#split-brain) · [Timing margin](concepts.md#timing-margin)
+
+Earlier work · [`597055b7`](submissions.md#s-597055b7)
+
+<a name="s-28602efb"></a>
+## Calm · Name the group before learning its value
+
+[28602efb-5cf8-4227-88eb-7e34976bbb76](index.md#s-28602efb) · 2026-12-15 · accepted · 121,647,648 ns officially · [Public commit c31b1c28](https://github.com/Layr-Labs/consensus-fast-public/commit/c31b1c28c518dd1fae6c11aec41bf9ffae736441)
+
+**Mechanism** — Move the second proposal to participant 6, often the last recipient. Participant 3 may issue an authenticated row naming a five-member group before the next value is known. Receivers can interpret it within a checked family of five groups sharing a common omission. A second short reporter can use prefixes from all its validated values.
+
+**Evidence** — We ran the frozen verifier and all 84 public simulations. The public score fell by 8,640 ns relative to 597055b7. The keyed score was 121,647,648 ns. Relative to that same parent the signed change was -16,016 ns. The local timing model reproduced all 420 required-node commit times on the public runs.
+
+**Caveat** — This is our submission. The choice of roles, report eligibility, vote encoder, hint batches and acknowledgement guard changed together. The family intersection after deleting the reporter is a set fact. Its use for agreement depends on the rest of the refinement proof.
+
+**Test** — Use the same sender prefix with and without family recognition. Record whether the second receiver can advance before the next proposal. Compare the actual acknowledgement queue and test the sensitivity to arrival offsets.
+
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Timing margin](concepts.md#timing-margin)
+
+Earlier work · [`597055b7`](submissions.md#s-597055b7) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`5be852ee`](submissions.md#s-5be852ee) · [`68086856`](submissions.md#s-68086856) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091) · [`45176d76`](submissions.md#s-45176d76) · [`30d31164`](submissions.md#s-30d31164)
 
 ---
 

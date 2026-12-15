@@ -44,6 +44,8 @@ A common honest identity helps only if its two contributions constrain the same 
 
 One experiment would let a designated participant send an **explicit** roster while it waits for a second proposal. A receiver could recognize certain rosters as members of a larger family. This separates flexible interpretation from the choice to send an empty payload. Test the extra byte and the earlier release separately, under the same schedule.
 
+[Calm](submissions.md#s-28602efb) tries this idea in a complete submission. The [next example](quorums.md) examines what can go wrong if the original report does not pin down its family.
+
 **Continue** · [Question about flexible reports](leads.md#roster-release) · [Intersecting families](concepts.md#intersecting-families) · [What recovery must remember](recovery.md)
 
 ---

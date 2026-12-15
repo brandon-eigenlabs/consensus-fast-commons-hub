@@ -4,7 +4,7 @@
 
 These are experiments, with explicit ways to disprove their usefulness. A score from a model, a public run and an official result answer different questions. Every executable change still needs the full certificate, a frozen public evaluation and a review against the [rules](https://github.com/Layr-Labs/consensus-fast-public/blob/7a4601688c8bc3511b0196e2d10d45011b8b2362/RULES.md).
 
-[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window) · [Can a revocable preference speed up a binding vote?](#provisional-recovery) · [Which events can a local checkpoint order?](#callback-order) · [When does a third sender help?](#priority-coverage) · [When does sending a flexible report early pay for its extra byte?](#roster-release) · [How many correct coordinates must two receivers share?](#coordinate-binding) · [When does a coded broadcast reduce the last receiver’s delay?](#coded-cost) · [How much of a two-wave decision is fixed by three initial histories?](#two-waves) · [Can a receiver finish without a third message from one active sender?](#last-sender) · [Which earlier receipt changes the slowest receiver?](#queue-depth)
+[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window) · [Can a revocable preference speed up a binding vote?](#provisional-recovery) · [Which events can a local checkpoint order?](#callback-order) · [When does a third sender help?](#priority-coverage) · [When does sending a flexible report early pay for its extra byte?](#roster-release) · [How many correct coordinates must two receivers share?](#coordinate-binding) · [When does a coded broadcast reduce the last receiver’s delay?](#coded-cost) · [How much of a two-wave decision is fixed by three initial histories?](#two-waves) · [Can a receiver finish without a third message from one active sender?](#last-sender) · [Which earlier receipt changes the slowest receiver?](#queue-depth) · [Can the explicit roster itself select a safe family?](#family-tag) · [Does recovery actually need the same honest witness?](#triple-view) · [When does concentrating the short role help?](#concentration)
 
 <a name="commit-bridge"></a>
 ## Can an early decision survive a partial view?
@@ -335,6 +335,51 @@ These are experiments, with explicit ways to disprove their usefulness. A score 
 [Song et al. 2008](papers.md#bosco) · [Locher 2026](papers.md#locher-failure) · [Wang et al. 2026](papers.md#coded-brb-benchmark) · [`ee5b274f`](submissions.md#s-ee5b274f) · [`bbbde05c`](submissions.md#s-bbbde05c) · [`c5810572`](submissions.md#s-c5810572) · [`597055b7`](submissions.md#s-597055b7)
 
 [Communication depth](concepts.md#communication-depth) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Timing margin](concepts.md#timing-margin)
+
+<a name="family-tag"></a>
+## Can the explicit roster itself select a safe family?
+
+**Candidate proof** — A single common omission permits five interpretations. Different first proposals may point to different omitted participants. Each interpretation needs a stable link to the authenticated report.
+
+**Experiment** — Let the original named group select a family. Require both the original and proposed groups to be members. Enumerate every pair of possible targets after deleting the reporter. Track that same original report in the state invariant and test conflicting packets from a faulty reporter.
+
+**Keep fixed** — Each honest contribution has a single origin. The proof must handle the case where different receivers see different faulty reports.
+
+**Stop if** an honest sender can be reinterpreted through two unrelated families, or the family can remove the last honest witness.
+
+[Erdős et al. 1961](papers.md#erdos-ko-rado) · [Alpos et al. 2024](papers.md#asymmetric-trust) · [Malkhi et al. 2019](papers.md#flexible-bft) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091) · [`28602efb`](submissions.md#s-28602efb)
+
+[Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum families](concepts.md#quorum-families) · [Verification](concepts.md#verification)
+
+<a name="triple-view"></a>
+## Does recovery actually need the same honest witness?
+
+**Proof obligation** — Three five-member groups can share just one participant. A recovery proof that implicitly assumes this participant is honest leaves a gap.
+
+**Experiment** — For each recovery view, list two rival earlier decisions that fit the authenticated messages. A pair of different honest witnesses may suffice if a proved invariant ties their contributions together. Construct a decision table and prove that one of the rivals is impossible.
+
+**Keep fixed** — Allow a Byzantine sender to equivocate. Exclude a possibility only using evidence that is irrevocable for an honest node.
+
+**Stop if** a single valid view admits two executions that force incompatible returns.
+
+[Howard et al. 2017](papers.md#flexible-paxos) · [Howard et al. 2021](papers.md#fast-flexible) · [Howard et al. 2022](papers.md#relaxed-paxos) · [Abraham et al. 2018](papers.md#thelma) · [`45176d76`](submissions.md#s-45176d76) · [`28602efb`](submissions.md#s-28602efb) · [`5f1975e5`](submissions.md#s-5f1975e5)
+
+[Indistinguishability](concepts.md#indistinguishability) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+
+<a name="concentration"></a>
+## When does concentrating the short role help?
+
+**Measurement** — The last receiver may spend more time waiting for a long row than sending its own short one. Its frequency of membership alone does not reveal which delay dominates.
+
+**Experiment** — Use the same family sizes and rotate the designated reporter with an agreed public permutation. Measure the largest inclusion probability, per-sender bytes, queue completion and maximum decision time separately. Compare fixed roles and rotated roles on the same synthetic samples.
+
+**Keep fixed** — Use a common permutation known before any messages. Preserve authentication, role agreement, the fallback path and the original failure budget.
+
+**Stop if** the change improves only average load while consistently delaying the last decision.
+
+[Naor et al. 1998](papers.md#quorum-load) · [Malkhi et al. 2000](papers.md#masking-load) · [Malkhi et al. 1998](papers.md#byzantine-quorums) · [`14cb3cd2`](submissions.md#s-14cb3cd2) · [`28602efb`](submissions.md#s-28602efb) · [`48487466`](submissions.md#s-48487466)
+
+[Event order](concepts.md#event-order) · [Quorum families](concepts.md#quorum-families) · [Quorum load](concepts.md#quorum-load) · [Wire encoding](concepts.md#wire-encoding)
 
 ---
 

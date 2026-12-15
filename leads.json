@@ -549,5 +549,81 @@
       "hint-streaming",
       "timing-margin"
     ]
+  },
+  {
+    "id": "family-tag",
+    "title": "Can the explicit roster itself select a safe family?",
+    "state": "Candidate proof",
+    "why": "A single common omission permits five interpretations. Different first proposals may point to different omitted participants. Each interpretation needs a stable link to the authenticated report.",
+    "test": "Let the original named group select a family. Require both the original and proposed groups to be members. Enumerate every pair of possible targets after deleting the reporter. Track that same original report in the state invariant and test conflicting packets from a faulty reporter.",
+    "obligation": "Each honest contribution has a single origin. The proof must handle the case where different receivers see different faulty reports.",
+    "stop": "an honest sender can be reinterpreted through two unrelated families, or the family can remove the last honest witness.",
+    "papers": [
+      "erdos-ko-rado",
+      "asymmetric-trust",
+      "flexible-bft"
+    ],
+    "subs": [
+      "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1",
+      "28602efb-5cf8-4227-88eb-7e34976bbb76"
+    ],
+    "concepts": [
+      "intersecting-families",
+      "quorum-families",
+      "quorum-certificates",
+      "verification"
+    ]
+  },
+  {
+    "id": "triple-view",
+    "title": "Does recovery actually need the same honest witness?",
+    "state": "Proof obligation",
+    "why": "Three five-member groups can share just one participant. A recovery proof that implicitly assumes this participant is honest leaves a gap.",
+    "test": "For each recovery view, list two rival earlier decisions that fit the authenticated messages. A pair of different honest witnesses may suffice if a proved invariant ties their contributions together. Construct a decision table and prove that one of the rivals is impossible.",
+    "obligation": "Allow a Byzantine sender to equivocate. Exclude a possibility only using evidence that is irrevocable for an honest node.",
+    "stop": "a single valid view admits two executions that force incompatible returns.",
+    "papers": [
+      "flexible-paxos",
+      "fast-flexible",
+      "relaxed-paxos",
+      "thelma"
+    ],
+    "subs": [
+      "45176d76-6210-4e0d-9e8c-242f98474049",
+      "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "5f1975e5-18bc-4c14-9e00-ecdec7da7751"
+    ],
+    "concepts": [
+      "quorum-families",
+      "recovery-evidence",
+      "indistinguishability",
+      "quorum-intersection"
+    ]
+  },
+  {
+    "id": "concentration",
+    "title": "When does concentrating the short role help?",
+    "state": "Measurement",
+    "why": "The last receiver may spend more time waiting for a long row than sending its own short one. Its frequency of membership alone does not reveal which delay dominates.",
+    "test": "Use the same family sizes and rotate the designated reporter with an agreed public permutation. Measure the largest inclusion probability, per-sender bytes, queue completion and maximum decision time separately. Compare fixed roles and rotated roles on the same synthetic samples.",
+    "obligation": "Use a common permutation known before any messages. Preserve authentication, role agreement, the fallback path and the original failure budget.",
+    "stop": "the change improves only average load while consistently delaying the last decision.",
+    "papers": [
+      "quorum-load",
+      "masking-load",
+      "byzantine-quorums"
+    ],
+    "subs": [
+      "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78",
+      "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "48487466-8549-431c-8c95-8b2c1e4b5304"
+    ],
+    "concepts": [
+      "quorum-load",
+      "quorum-families",
+      "event-order",
+      "wire-encoding"
+    ]
   }
 ]

@@ -899,7 +899,8 @@
       "intersecting-families",
       "quorum-intersection",
       "wire-encoding",
-      "quorum-certificates"
+      "quorum-certificates",
+      "quorum-families"
     ],
     "parents": [
       "91b1fcaf-03df-47d0-a415-0b381f65eb72"
@@ -964,7 +965,8 @@
       "intersecting-families",
       "quorum-certificates",
       "wire-encoding",
-      "recovery-evidence"
+      "recovery-evidence",
+      "quorum-families"
     ],
     "parents": [
       "45176d76-6210-4e0d-9e8c-242f98474049"
@@ -985,7 +987,8 @@
       "intersecting-families",
       "quorum-intersection",
       "wire-encoding",
-      "hint-streaming"
+      "hint-streaming",
+      "quorum-families"
     ],
     "parents": [
       "eebb8312-3917-4be9-862a-cf7facf13f81",
@@ -1006,7 +1009,8 @@
       "intersecting-families",
       "quorum-certificates",
       "timing-margin",
-      "hint-streaming"
+      "hint-streaming",
+      "quorum-families"
     ],
     "parents": [
       "eebb8312-3917-4be9-862a-cf7facf13f81",
@@ -1116,5 +1120,57 @@
     "evidence": "The note reports a public change from 121,650,592 to 121,648,784 ns. In the twelve additional comparisons listed, three scores fell and nine were unchanged. The official run tied the promoted parent at 121,663,664 ns.",
     "caveat": "The additional interval can make a vote smaller or put hint traffic ahead of a vote. A decrease of 1,808 ns on the public inputs did not establish a new record.",
     "lead": "Hold the release rule fixed and vary only the cap. Then hold the cap fixed and vary the release. Measure each effect at the last receiver."
+  },
+  {
+    "id": "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78",
+    "date": "2026-12-15",
+    "score": 121660912,
+    "status": "accepted",
+    "title": "Let two receivers cover the delay before a local checkpoint",
+    "concepts": [
+      "event-order",
+      "timing-margin",
+      "input-pacing",
+      "hint-streaming",
+      "split-brain"
+    ],
+    "parents": [
+      "597055b7-72f8-431a-ae4d-2a0b818723b5"
+    ],
+    "mechanism": "Receivers 3 and 4 delay their first hint but can use a proposal or ping to act earlier. Both can choose the reserve when it leads. The primary sends a short alternative with trailing pings to occupy the upload link before its vote. Regular and alternative hints use different schedules.",
+    "evidence": "The promoted source changes Das and DasSafety. The note reports 121,648,784 ns on public runs, 1,808 ns below the parent, and no initial split in its first-stage model of 1,282 configurations. The official improvement was 2,752 ns.",
+    "caveat": "The schedule relies on the cost of serializing messages for its speed. No inference about a silent sender is sufficient to justify a decision. All the changes were measured together.",
+    "lead": "Compare one late receiver with two. Count the receivers whose vote advances by a full local handler and check whether the former bottleneck now waits behind the extra hints.",
+    "public_commit": "f22ad3092c4dc8514bf52a2b886c09d36694363f"
+  },
+  {
+    "id": "28602efb-5cf8-4227-88eb-7e34976bbb76",
+    "date": "2026-12-15",
+    "score": 121647648,
+    "status": "accepted",
+    "title": "Calm · Name the group before learning its value",
+    "concepts": [
+      "quorum-families",
+      "intersecting-families",
+      "quorum-intersection",
+      "timing-margin",
+      "event-order",
+      "hint-streaming"
+    ],
+    "parents": [
+      "597055b7-72f8-431a-ae4d-2a0b818723b5",
+      "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e",
+      "5be852ee-99df-4593-803e-662ae791aff5",
+      "68086856-ebaf-4beb-9b9d-329c88ee8e4e",
+      "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1",
+      "45176d76-6210-4e0d-9e8c-242f98474049",
+      "30d31164-2636-4644-8a1f-0498e138d754"
+    ],
+    "mechanism": "Move the second proposal to participant 6, often the last recipient. Participant 3 may issue an authenticated row naming a five-member group before the next value is known. Receivers can interpret it within a checked family of five groups sharing a common omission. A second short reporter can use prefixes from all its validated values.",
+    "evidence": "We ran the frozen verifier and all 84 public simulations. The public score fell by 8,640 ns relative to 597055b7. The keyed score was 121,647,648 ns. Relative to that same parent the signed change was -16,016 ns. The local timing model reproduced all 420 required-node commit times on the public runs.",
+    "caveat": "This is our submission. The choice of roles, report eligibility, vote encoder, hint batches and acknowledgement guard changed together. The family intersection after deleting the reporter is a set fact. Its use for agreement depends on the rest of the refinement proof.",
+    "lead": "Use the same sender prefix with and without family recognition. Record whether the second receiver can advance before the next proposal. Compare the actual acknowledgement queue and test the sensitivity to arrival offsets.",
+    "public_commit": "c31b1c28c518dd1fae6c11aec41bf9ffae736441"
   }
 ]
