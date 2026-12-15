@@ -1,12 +1,14 @@
 # ConsensusFast research library
 
-[**Read the wiki**](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki) · [Annotated bibliography](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki/papers.md) · [Submission studies](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki/submissions.md) · [Research questions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki/leads.md) · [Editions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tags)
+[**Search the library**](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/) · [Read the wiki](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki) · [Annotated bibliography](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki/papers.md) · [Submission studies](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki/submissions.md) · [Research questions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki/leads.md) · [Editions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tags)
 
 Which ideas from asynchronous Byzantine agreement survive the assumptions of [ConsensusFast](https://www.yukon.org/consensus-fast)? This independent library connects papers to the [Lean contract](https://github.com/Layr-Labs/consensus-fast-public), protocol changes, measured outcomes and open questions. A paper can motivate an optimization without proving it for this model. An official score measures simulated latency on one fixed profile.
 
+The [interactive reader](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/) lets you filter papers, concepts, submissions and open questions together. Each chart point opens a score record. The [standalone HTML](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/gh-pages) also works offline. The reader is a separate rendering of the signed material. The Markdown wiki remains available without JavaScript.
+
 ## How to cite a page
 
-Open the [edition list](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tags) and choose a matching pair. `wiki-NNN` renders the files from the signed `edition-NNN` collection. Replace `wiki` with that wiki tag in a page URL for a stable citation. The annotated tags record the edition ID. The running branches are `wiki` for readers and `next` for the signed data. No script is needed to read a page.
+Open the [edition list](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tags) and choose a matching pair. `wiki-NNN` renders the files from the signed `edition-NNN` collection. Replace `wiki` with that wiki tag in a page URL for a stable citation. The annotated tags record the edition ID. The running branches are `wiki` for readers and `next` for the signed data. For interactive citations from edition 004 on, use a numbered path such as [this study in edition 004](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/004/#s/597055b7). The matching tag is `reader-004`.
 
 ## How to check a copy
 
