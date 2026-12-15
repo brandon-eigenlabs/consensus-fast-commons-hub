@@ -1,0 +1,359 @@
+{
+  "n": 7,
+  "f": 2,
+  "scope": "Finite sets and polynomial evaluations only. Pair counts include ordered choices with the same group on each side and every two-member fault set.",
+  "reporter": 5,
+  "omitted_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      6
+    ]
+  ],
+  "groups": [
+    [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      1,
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      6
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    [
+      0,
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      0,
+      2,
+      4,
+      5,
+      6
+    ],
+    [
+      0,
+      2,
+      3,
+      5,
+      6
+    ],
+    [
+      0,
+      2,
+      3,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      4,
+      5,
+      6
+    ],
+    [
+      0,
+      1,
+      3,
+      5,
+      6
+    ],
+    [
+      0,
+      1,
+      3,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      2,
+      5,
+      6
+    ],
+    [
+      0,
+      1,
+      2,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      5
+    ]
+  ],
+  "eligibility": "Every pair of groups shares at least three members other than the reporter.",
+  "families_checked": 32768,
+  "families_passing": 192,
+  "passing_by_size": {
+    "0": 1,
+    "1": 15,
+    "2": 60,
+    "3": 80,
+    "4": 30,
+    "5": 6
+  },
+  "largest": [
+    {
+      "omitted_in_all": 0,
+      "group_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "omitted_in_all": 1,
+      "group_indices": [
+        0,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "omitted_in_all": 2,
+      "group_indices": [
+        1,
+        5,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "omitted_in_all": 3,
+      "group_indices": [
+        2,
+        6,
+        9,
+        12,
+        13
+      ]
+    },
+    {
+      "omitted_in_all": 4,
+      "group_indices": [
+        3,
+        7,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "omitted_in_all": 6,
+      "group_indices": [
+        4,
+        8,
+        11,
+        13,
+        14
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "left": 5,
+      "right": 5,
+      "checked": 9261,
+      "minimum": 1,
+      "counts_by_honest_overlap": {
+        "1": 630,
+        "2": 3780,
+        "3": 3990,
+        "4": 840,
+        "5": 21
+      }
+    },
+    {
+      "left": 6,
+      "right": 5,
+      "checked": 3087,
+      "minimum": 2,
+      "counts_by_honest_overlap": {
+        "2": 630,
+        "3": 1680,
+        "4": 735,
+        "5": 42
+      }
+    },
+    {
+      "left": 6,
+      "right": 6,
+      "checked": 1029,
+      "minimum": 3,
+      "counts_by_honest_overlap": {
+        "3": 420,
+        "4": 525,
+        "5": 84
+      }
+    },
+    {
+      "left": 7,
+      "right": 5,
+      "checked": 441,
+      "minimum": 3,
+      "counts_by_honest_overlap": {
+        "3": 210,
+        "4": 210,
+        "5": 21
+      }
+    },
+    {
+      "left": 7,
+      "right": 6,
+      "checked": 147,
+      "minimum": 4,
+      "counts_by_honest_overlap": {
+        "4": 105,
+        "5": 42
+      }
+    },
+    {
+      "left": 7,
+      "right": 7,
+      "checked": 21,
+      "minimum": 5,
+      "counts_by_honest_overlap": {
+        "5": 21
+      }
+    }
+  ],
+  "example": {
+    "modulus": 11,
+    "faulty": [
+      0,
+      1
+    ],
+    "left": {
+      "intercept": 3,
+      "slope": 1,
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "values": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "right": {
+      "intercept": 1,
+      "slope": 2,
+      "ids": [
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "values": [
+        1,
+        3,
+        5,
+        0,
+        2
+      ]
+    }
+  }
+}
