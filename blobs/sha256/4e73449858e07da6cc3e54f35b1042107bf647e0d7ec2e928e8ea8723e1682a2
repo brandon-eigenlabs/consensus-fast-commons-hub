@@ -1,0 +1,393 @@
+[
+  {
+    "id": "commit-bridge",
+    "title": "Can an early decision survive a partial view?",
+    "state": "Proof obligation",
+    "why": "A single receiver may decide while another receiver sees only fragments. Counting a sender once is necessary, yet the sender may be allowed to support different phases with different meanings.",
+    "test": "Enumerate pairs of size-five sender sets. Put both faulty identities in the intersection, delay one honest message to a second receiver and follow the fallback candidates still allowed. Specify the honest transition that excludes a conflicting value.",
+    "obligation": "Preserve local validation, distinct senders and the invariant linking an early commit to every later fallback choice.",
+    "stop": "one reachable honest state supports both a decided value and an incompatible fallback candidate.",
+    "papers": [
+      "bracha",
+      "flp"
+    ],
+    "subs": [
+      "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
+      "fd274d59-d076-4fdf-8eb9-0b1a71598acf",
+      "82c90169-1fc0-46fc-9785-6b2e23631461"
+    ],
+    "concepts": [
+      "fallback",
+      "quorum-intersection",
+      "quorum-certificates"
+    ]
+  },
+  {
+    "id": "hint-break-even",
+    "title": "Does a shorter row justify a separate hint?",
+    "state": "Testable",
+    "why": "The hint can arrive before the row and still delay another message. The fixed cost of handling one message can exceed the transmission cost saved by a short reference.",
+    "test": "Compare explicit rows, a single candidate batch, and incremental batches. Hold the value ordering constant. Measure the last honest commit in each fault pair, messages handled before it, bytes and stalled references. Include reversed, delayed and missing hint deliveries.",
+    "obligation": "Every decoded reference selects the intended value. A missing reference can be repaired by a full row or the general protocol.",
+    "stop": "the change lowers total bytes but increases the weighted maxima, or decoding depends on delivery order that the proof does not require.",
+    "papers": [
+      "cachin-tessaro-avid",
+      "hash-ext"
+    ],
+    "subs": [
+      "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "53cca95d-b832-4816-9b57-3e5bf3804b00",
+      "a7704e29-d183-46ae-b539-839828315704"
+    ],
+    "concepts": [
+      "hint-streaming",
+      "wire-encoding",
+      "dispersal"
+    ]
+  },
+  {
+    "id": "delay-reveal",
+    "title": "What work can precede reconstruction?",
+    "state": "Mechanism supported",
+    "why": "Starting a share earlier can overlap independent work. The same reasoning does not automatically apply to learning the random output.",
+    "test": "Draw the dependencies between dealer selection, share delivery, candidate availability and reconstruction. Move one independent action at a time. Compare statistical progress under delayed honest inputs as well as the public profile.",
+    "obligation": "Maintain the common-candidate argument before the adversary can use any revealed rank to change the eligible set.",
+    "stop": "the success argument depends on the scheduler keeping a revealed rank hidden or following a favorable delivery order.",
+    "papers": [
+      "das-setup-free",
+      "canetti-rabin",
+      "approximate-coin"
+    ],
+    "subs": [
+      "b2902204-06e0-4058-b090-1cb796845d75",
+      "8621379f-c4bc-4740-9041-2f25a1527ee2"
+    ],
+    "concepts": [
+      "secret-sharing",
+      "common-coin",
+      "probabilistic-liveness"
+    ]
+  },
+  {
+    "id": "broadcast-transfer",
+    "title": "When can an optimistic broadcast result help?",
+    "state": "Open reduction",
+    "why": "A broadcast latency theorem counts delays to deliver one sender’s value. ConsensusFast has several possible senders and needs a single valid choice.",
+    "test": "For each proposed shortcut, identify the sender, delivery event and optimistic premise. Construct two executions where different senders satisfy that premise at different recipients. Show exactly where the competing choices are reconciled.",
+    "obligation": "A combined protocol must maintain agreement across sender instances and eventual progress through fallback under the frozen contract.",
+    "stop": "agreement requires a distinguished honest sender or a transferable signature that the contract does not supply.",
+    "papers": [
+      "abraham-ren-xiang",
+      "bracha"
+    ],
+    "subs": [
+      "c1ae53ed-88a6-4616-b670-f41af5822375",
+      "5f1975e5-18bc-4c14-9e00-ecdec7da7751"
+    ],
+    "concepts": [
+      "reliable-broadcast",
+      "lower-bounds",
+      "fast-path"
+    ]
+  },
+  {
+    "id": "one-extra-event",
+    "title": "How much can a delayed close save?",
+    "state": "Exploratory model",
+    "why": "An empty closing hint still takes a message step. An early sender may be able to fold one additional value into the same batch. In the five-sender test the sign of the effect depends on how many validations remain.",
+    "test": "Compare the original policy to a one-event hold only for earlier three-batch roles that have already sent two batches. Test a stalled validator, long descending ranks, a late packet and competing senders. Separate this change from any new short code.",
+    "obligation": "Keep a decodable row available on demand. Keep the second self-delivery, exact prefix checks and an explicit repair message.",
+    "stop": "a row must wait for a validation that need never happen, or a saved byte costs a new step at the slowest receiver.",
+    "papers": [
+      "locher-failure",
+      "locher-broadcast"
+    ],
+    "subs": [
+      "799d28ca-523e-4387-bf27-e2d12882a8ed",
+      "335c70d0-9612-4db4-a404-546fa3f0633c",
+      "6dcbb17a-6a17-4aef-a532-6782a6b458e7"
+    ],
+    "concepts": [
+      "hint-streaming",
+      "wire-encoding",
+      "probabilistic-liveness"
+    ]
+  },
+  {
+    "id": "quiet-check",
+    "title": "Can a local event release an already eligible row?",
+    "state": "Candidate design",
+    "why": "A node may have a quorum of five validated inputs before the local hint that would release a row. One scheduled service opportunity could revisit that guard sooner. Additional work may instead compete with a useful input.",
+    "test": "Let the sender arm one callback before its first hint. Record the number of distinct inputs. Only an unchanged five-entry validated set can use the new trigger. Compare which cases actually change their last honest commit. Delay the callback indefinitely in the proof analysis and vary its relative order in the model.",
+    "obligation": "Require the existing readiness predicate. Neither the event nor its contents add a voter, certify a missing peer or prove elapsed network time. The general fallback must remain available.",
+    "stop": "a repeated packet can advance quorum, or a caller can arm unbounded requests. Reject an improvement to a local queue if the end-to-end score regresses consistently.",
+    "papers": [
+      "round-rigid-verification",
+      "revisiting-binary-consensus"
+    ],
+    "subs": [
+      "1ced3b11-7e43-4eb5-a968-93e9bfc9d9be",
+      "aa4d049d-38d3-4573-bdc8-dea51f5007ec",
+      "6dcbb17a-6a17-4aef-a532-6782a6b458e7"
+    ],
+    "concepts": [
+      "input-pacing",
+      "progress-estimation",
+      "fast-path",
+      "verification"
+    ]
+  },
+  {
+    "id": "collision",
+    "title": "What does a two-byte rank erase?",
+    "state": "Codec test",
+    "why": "A rank derived from one varying word can have perfect separation while two coordinated changes cancel. Compact row filters can introduce distinct collisions of their own.",
+    "test": "Hold the prefix fixed and vary each aligned word, then change two positions together. Round-trip the entire byte string at odd and even lengths and send conflicting prefixes before delivering the full values.",
+    "obligation": "Full-byte equality decides identity. Transmit enough information to invert the first word and preserve an explicit encoding outside the short format.",
+    "stop": "one decoded vote or list can change its meaning when the matching hint arrives out of order.",
+    "papers": [
+      "hash-ext",
+      "reducer"
+    ],
+    "subs": [
+      "63a94a20-68a8-4fac-abdd-84d3865f2bd7",
+      "aa4d049d-38d3-4573-bdc8-dea51f5007ec",
+      "9dbbeab7-d322-4dcf-9acd-901101604a23"
+    ],
+    "concepts": [
+      "wire-encoding",
+      "rank-ordering",
+      "external-validity"
+    ]
+  },
+  {
+    "id": "fast-rbc",
+    "title": "Does the broadcast optimism budget transfer?",
+    "state": "Open proof question",
+    "why": "At seven nodes an honest broadcaster plus five behaving peers is stronger than an honest broadcaster with two arbitrary faulty peers. One-step differences in delivery bounds are easy to misattribute.",
+    "test": "Make a table of who is assumed responsive in each fast delivery proof. Replace each delivery event with the exact local state it would yield in multi-valued agreement. Test a delayed second sender and different first-delivery times.",
+    "obligation": "Separate honest-sender completion, delivery spread and agreement latency. Identify the distinct evidence that fixes one value across recipients.",
+    "stop": "a proof step assumes that every honest party first heard from the same designated sender.",
+    "papers": [
+      "opt-rbc",
+      "paired-witness-broadcast",
+      "fast-byzantine-consensus"
+    ],
+    "subs": [
+      "c1ae53ed-88a6-4616-b670-f41af5822375",
+      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
+      "3fda565a-9884-4067-b3b6-6eaacb258068"
+    ],
+    "concepts": [
+      "fast-path",
+      "lower-bounds",
+      "reliable-broadcast",
+      "quorum-intersection"
+    ]
+  },
+  {
+    "id": "sender-mask",
+    "title": "Can an incremental sender mask preserve every certificate choice?",
+    "state": "Equivalence test",
+    "why": "A receiver may already have a positive vote when it records a row from the same faulty source. A count of three votes and two rows covers anywhere from three to five senders.",
+    "test": "For a fixed roster of five, pair every three-voter set with every two-row set. Compare a mask of distinct senders with the list implementation after each arrival. Then vary the roster, prefix role, local sender and candidate. Compare the selected ballot as well as the Boolean guard.",
+    "obligation": "Preserve the roster-specific checks, one contribution per sender to coverage, eligible row content and the original order when more than one target qualifies. A mask indexes evidence. The receiver still checks the evidence itself.",
+    "stop": "two histories that share a cache entry admit different ballots, or maintaining the cache costs more than the saved scans.",
+    "papers": [
+      "finite-counter-verification",
+      "crusader-rounds"
+    ],
+    "subs": [
+      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
+      "663430bd-31a1-4033-a6dc-c2acbef85c1a",
+      "6dcbb17a-6a17-4aef-a532-6782a6b458e7"
+    ],
+    "concepts": [
+      "verification",
+      "quorum-intersection",
+      "quorum-certificates"
+    ]
+  },
+  {
+    "id": "pending-nomination",
+    "title": "Would retaining an unresolved nomination save a full vote?",
+    "state": "Receiver experiment",
+    "why": "An indexed nomination needs an earlier hint. A later empty vote needs that nomination. If either dependency arrives late, a receiver can miss a compact vote and wait for the full resend.",
+    "test": "Compare four receiver policies that keep neither, either or both pending references for one eligible sender. Exercise all orders of a hint, an indexed nomination and an empty vote. Add a full resend, a repeated index, conflicting values and an absent hint. Count votes resolved before repair, memory held and the last honest commit.",
+    "obligation": "Anchor each pending reference to the original sender and exact index. Preserve the first recorded vote, keep the full resend available and check that a late resolution preserves the sender’s nomination and vote invariants. Bound pending state even when a sender never completes.",
+    "stop": "an ambiguous dependency supplies a vote, pending work can block recovery, or no reordered dependency occurs before a measured bottleneck.",
+    "papers": [
+      "supported-broadcast",
+      "graded-dispersal",
+      "abel"
+    ],
+    "subs": [
+      "53cca95d-b832-4816-9b57-3e5bf3804b00",
+      "6dcbb17a-6a17-4aef-a532-6782a6b458e7",
+      "3fda565a-9884-4067-b3b6-6eaacb258068"
+    ],
+    "concepts": [
+      "hint-streaming",
+      "wire-encoding",
+      "fallback",
+      "verification"
+    ]
+  },
+  {
+    "id": "binding-prefix",
+    "title": "At which event does a single recovery value become inevitable?",
+    "state": "Proof question",
+    "why": "Two complete histories can each satisfy agreement yet choose different values after exactly the same early events. An optimization that treats that earlier state as binding must rule out the second continuation.",
+    "test": "Save a global execution prefix at the first local ballot, the first group decision and the first validated return. At each cut, keep all hidden sender state fixed. Branch only on legal later deliveries, faulty actions and still-unrevealed choices. Search for two continuations yielding different honest returns.",
+    "obligation": "State precisely which proposed action needs binding. For that action, prove one candidate survives every continuation or retain the slower recovery rule. Prove progress separately under each fair continuation.",
+    "stop": "two continuations of the same prefix lead to different return values at a point the change treats as binding.",
+    "papers": [
+      "binding-crusader",
+      "connected-consensus",
+      "crusader-rounds"
+    ],
+    "subs": [
+      "fd274d59-d076-4fdf-8eb9-0b1a71598acf",
+      "82c90169-1fc0-46fc-9785-6b2e23631461",
+      "8fabf5dd-4969-4fad-8b46-0c06666e72c8",
+      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a"
+    ],
+    "concepts": [
+      "quorum-certificates",
+      "fallback",
+      "split-brain",
+      "probabilistic-liveness"
+    ]
+  },
+  {
+    "id": "pace-counterfactual",
+    "title": "Does a pacing rule still recover if useful arrival orders disappear?",
+    "state": "Scheduling test",
+    "why": "A progress estimate can often identify when the minimum has probably arrived. A proof that relies on the next helpful order recurring needs a probability law for delivery.",
+    "test": "Fix proposal bytes and the permitted random choices for paired finite prefixes. Keep the earliest low-ranked advertisement just outside the observer’s decision window in one prefix. Deliver it first in the other. Complete both fairly and compare nominations, local locks, delayed validations and time to recovery. Repeat across receiver positions.",
+    "obligation": "Keep the scheduling estimate out of the evidence for agreement and the probability source for liveness. Derive a fresh progress bound for every allowed schedule if the optimization changes recovery.",
+    "stop": "the proof assumes that an enabled link will win a delivery lottery, or a permitted arrival order leaves the recovery path permanently disabled.",
+    "papers": [
+      "random-asynchrony",
+      "round-rigid-verification",
+      "binding-crusader"
+    ],
+    "subs": [
+      "f65a6a47-6c2f-46d3-b3c3-697a0ceb6dad",
+      "36130759-754c-42e0-83cf-43a33e57792a",
+      "6dcbb17a-6a17-4aef-a532-6782a6b458e7",
+      "3fda565a-9884-4067-b3b6-6eaacb258068"
+    ],
+    "concepts": [
+      "progress-estimation",
+      "input-pacing",
+      "probabilistic-liveness",
+      "fallback"
+    ]
+  },
+  {
+    "id": "trailer-window",
+    "title": "How much queue variation can a priority vote tolerate?",
+    "state": "Timing experiment",
+    "why": "A shorter opening frame can move a trailing vote ahead of a local checkpoint after five copies. Shortening it further can put the vote ahead even after six copies. Either crossover can change which proposal an honest receiver prefers.",
+    "test": "Hold other protocol choices fixed. For each receiver, measure when the validated opening, the trailing message and the local hint are processed. Vary frame length, independent release delays and one competing frame. Record both signed margins, divergent early votes, recovery frequency and the maximum last honest commit by behavior.",
+    "obligation": "Use local events only for scheduling. Prove every selected sender belongs to the locally validated input set. Keep the quorum, lock and recovery arguments valid when the intended event order never occurs.",
+    "stop": "a faster median hides a slower behavior maximum, or a proposal is treated as widely delivered solely from a local ordering observation.",
+    "papers": [
+      "random-asynchrony",
+      "connected-consensus"
+    ],
+    "subs": [
+      "7f439355-10ef-4568-aae3-4942a3b2fe3b",
+      "6bf452f6-4395-43ff-9184-cc17bda9fd44",
+      "28c427b2-b9e1-4545-a24c-172cd2b4edff",
+      "ee64fa09-300e-4fbc-ae5b-acf12fe4ac65",
+      "68086856-ebaf-4beb-9b9d-329c88ee8e4e"
+    ],
+    "concepts": [
+      "input-pacing",
+      "progress-estimation",
+      "fast-path",
+      "fallback",
+      "timing-margin"
+    ]
+  },
+  {
+    "id": "provisional-recovery",
+    "title": "Can a revocable preference speed up a binding vote?",
+    "state": "Safety test",
+    "why": "A receiver might save one handler by using a provisional endorsement. A change of preference then leaves different evidence at the receiver and at the endorsing participant.",
+    "test": "Replay the example in the recovery study. Keep the endorsement, actual vote, group state and candidate as four separate facts. Vary which participant can decide, which senders a weak quorum can count, and whether the original endorser may stay silent.",
+    "obligation": "Show that every possible early return excludes every different honest candidate. Give a separate termination argument for an honest endorser whose vote never reaches a particular recipient before recovery starts.",
+    "stop": "a conflicting candidate remains possible, or the change requires a later message from a possibly silent sender.",
+    "papers": [
+      "revisiting-recovery",
+      "thelma",
+      "ditto",
+      "connected-consensus"
+    ],
+    "subs": [
+      "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
+      "82c90169-1fc0-46fc-9785-6b2e23631461",
+      "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e"
+    ],
+    "concepts": [
+      "fast-path",
+      "recovery-evidence",
+      "fallback",
+      "quorum-intersection"
+    ]
+  },
+  {
+    "id": "callback-order",
+    "title": "Which events can a local checkpoint order?",
+    "state": "Timing test",
+    "why": "The order in which a node receives two events can differ from the order in which it processes them. The distinction matters if one of them is meant to end a waiting period.",
+    "test": "Start with several pending validations, enqueue one authenticated message and then one local callback. Compare a physical self-message against a callback at the same trigger. Record queue insertions, processing order, the chosen proposal and the time of the last honest decision.",
+    "obligation": "A control event may change when a node looks for evidence. It must not contribute a sender to a quorum. Check that recovery still runs if the checkpoint arrives before every useful packet.",
+    "stop": "the wait no longer distinguishes which earlier messages have been handled, or requires a primitive to produce output outside its contract.",
+    "papers": [
+      "chitu",
+      "suredistrib",
+      "random-asynchrony"
+    ],
+    "subs": [
+      "28c427b2-b9e1-4545-a24c-172cd2b4edff",
+      "68086856-ebaf-4beb-9b9d-329c88ee8e4e",
+      "5be852ee-99df-4593-803e-662ae791aff5",
+      "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e"
+    ],
+    "concepts": [
+      "event-order",
+      "input-pacing",
+      "timing-margin",
+      "progress-estimation"
+    ]
+  },
+  {
+    "id": "priority-coverage",
+    "title": "When does a third sender help?",
+    "state": "Communication experiment",
+    "why": "Three distinct advertisers include an honest one in a seven-member committee with two faults. This observation alone cannot say what two receivers see in common.",
+    "test": "Compare a fixed third advertiser to a third choice selected by prior evidence. Vary which two senders are silent and vary the order of local validations independently. Measure how often a proposed value reaches enough receivers to shorten the final vote.",
+    "obligation": "Show that an honest observer never adopts an unvalidated value and that recovery works even if the selected advertisements reach disjoint groups first.",
+    "stop": "the selection needs a trusted committee signal, or more coverage saves bytes without improving the worst completion.",
+    "papers": [
+      "prioritized",
+      "ocior",
+      "das-setup-free"
+    ],
+    "subs": [
+      "ee64fa09-300e-4fbc-ae5b-acf12fe4ac65",
+      "68086856-ebaf-4beb-9b9d-329c88ee8e4e",
+      "5be852ee-99df-4593-803e-662ae791aff5",
+      "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e"
+    ],
+    "concepts": [
+      "leader-election",
+      "input-pacing",
+      "external-validity",
+      "fallback"
+    ]
+  }
+]
