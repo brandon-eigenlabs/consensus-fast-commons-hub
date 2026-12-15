@@ -1,0 +1,108 @@
+---
+id: "0b3c1c09"
+title: "Certify five participants with a mix of votes and rows · 0b3c1c09"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: ["45176d76-6210-4e0d-9e8c-242f98474049", "69f7f6d4-dc81-4cb6-87b0-86cb0c4649fd"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/external-validity.md }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/communication-depth.md }
+  - { rel: related, target: concepts/decision-conditions.md }
+  - { rel: related, target: concepts/backup-switch.md }
+  - { rel: related, target: concepts/row-reuse.md }
+  - { rel: related, target: concepts/refusals.md }
+  - { rel: related, target: concepts/origin-evidence.md }
+  - { rel: related, target: concepts/supporting-group.md }
+  - { rel: motivates, target: leads/fast-rbc.md }
+  - { rel: motivates, target: leads/sender-mask.md }
+  - { rel: motivates, target: leads/binding-prefix.md }
+  - { rel: motivates, target: leads/roster-release.md }
+  - { rel: motivates, target: leads/coordinate-binding.md }
+  - { rel: motivates, target: leads/last-sender.md }
+  - { rel: motivates, target: leads/four-replies.md }
+  - { rel: motivates, target: leads/relay-target.md }
+  - { rel: motivates, target: leads/row-combination.md }
+  - { rel: motivates, target: leads/switch-witness.md }
+  - { rel: motivates, target: leads/shared-row-budget.md }
+  - { rel: motivates, target: leads/two-receivers.md }
+  - { rel: motivates, target: leads/guarded-reuse.md }
+---
+
+# Certify five participants with a mix of votes and rows · 0b3c1c09
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `0b3c1c09-8e67-481f-8ffd-5c1a0893492a` |
+| Date in UTC | 2026-12-12 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,772,016 ns |
+| Public source commit | [e90cc7da49acb98c2baeea70f04051a0d51539bb](https://github.com/Layr-Labs/consensus-fast-public/commit/e90cc7da49acb98c2baeea70f04051a0d51539bb) |
+
+[Index row](../index.md#s-0b3c1c09) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Permit disjoint positive voters and eligible row senders to cover five participants, with at least one qualifying row. Keep the roster overlap checks, remove the four-voter minimum and drop a separate six-member rule that depended on that minimum.
+
+## Evidence
+
+The official score improved from 121,774,336 to 121,772,016 ns against the stated base. The author attributes a mean gain of 709.2 ns across 800 additional synthetic sets to faster decisions under withholding.
+
+## Limits
+
+Five messages alone are insufficient. The proof needs distinct senders, the surviving overlap conditions and a row that supplies the required evidence.
+
+## Next test
+
+What is the least evidence an eligible row can carry while still supporting uniqueness and the origin of a validated value?
+
+## Concepts
+
+[Decision evidence](../concepts/quorum-certificates.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [External validity](../concepts/external-validity.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Message delays](../concepts/communication-depth.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Reusing a group report](../concepts/row-reuse.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Supporting group](../concepts/supporting-group.md)
+
+## Dependencies recorded by Yukon
+
+The lineage dataset distinguishes declared dependencies from applied attribution. A listed dependency alone establishes no award.
+
+- [45176d76 · Combine four equal votes with an explicit report](../submissions/45176d76.md) · accepted
+- [69f7f6d4](../submissions/69f7f6d4.md) · accepted
+
+## Questions drawing on this study
+
+- [Does the broadcast optimism budget transfer?](../leads/fast-rbc.md)
+- [Can an incremental sender mask preserve every certificate choice?](../leads/sender-mask.md)
+- [At which event does a single recovery value become inevitable?](../leads/binding-prefix.md)
+- [When does sending a flexible report early pay for its extra byte?](../leads/roster-release.md)
+- [How many correct coordinates must two receivers share?](../leads/coordinate-binding.md)
+- [Can a receiver finish without a third message from one active sender?](../leads/last-sender.md)
+- [Can one remote observer return with only four confirmations?](../leads/four-replies.md)
+- [Which receiver can use a relay that is one report short?](../leads/relay-target.md)
+- [Can one positive voter combine reports from two different groups?](../leads/row-combination.md)
+- [When can a backup voter acknowledge a different proposal?](../leads/switch-witness.md)
+- [Which additional roster can a row safely name?](../leads/shared-row-budget.md)
+- [Can a mixed vote set justify a permanent refusal?](../leads/two-receivers.md)
+- [Can a vote rule out a second shared report?](../leads/guarded-reuse.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [69f7f6d4](../submissions/69f7f6d4.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

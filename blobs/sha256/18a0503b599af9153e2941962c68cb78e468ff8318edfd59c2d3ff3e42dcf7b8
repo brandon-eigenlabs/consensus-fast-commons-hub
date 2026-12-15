@@ -1,0 +1,45 @@
+---
+id: "execution-merging"
+title: "Merging executions"
+role: concept
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: ["byz-generals", "easy-proofs", "mergeable-executions", "two-step-bounds"]
+submissions: []
+relations:
+  - { rel: derives-from, target: concepts.md }
+  - { rel: related, target: tentative.md }
+  - { rel: related, target: concepts/indistinguishability.md }
+  - { rel: related, target: concepts/causal-paths.md }
+  - { rel: related, target: concepts/fault-sets.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/probabilistic-liveness.md }
+  - { rel: motivates, target: leads/observer-replay.md }
+---
+
+# Merging executions
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+Construct one execution that preserves specified observations from several others. Each delivery needs a compatible send. Each honest participant needs one legal history, and the chosen faulty identities stay fixed within that execution.
+
+## Check the assumption
+
+Which messages into the group must be replayed before the observer can return?
+
+[Can one early acknowledgment wait for the evidence?](../tentative.md)
+
+## Questions to investigate
+
+- [Which event could let 6 distinguish the two histories?](../leads/observer-replay.md)
+
+## Papers
+
+- [The Byzantine Generals Problem](../papers/byz-generals.md) (1982)
+- [Easy impossibility proofs for distributed consensus problems](../papers/easy-proofs.md) (1986)
+- [All Byzantine Agreement Problems Are Expensive](../papers/mergeable-executions.md) (2024)
+- [Brief Announcement: Revisiting Lower Bounds for Two-Step Consensus](../papers/two-step-bounds.md) (2025)
+
+## Nearby concepts
+
+[Indistinguishable histories](../concepts/indistinguishability.md) · [Causal paths](../concepts/causal-paths.md) · [Possible fault sets](../concepts/fault-sets.md) · [Order of local events](../concepts/event-order.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md)
