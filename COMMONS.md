@@ -4,19 +4,19 @@
 
 ## Scope and selection
 
-This is an independent AI-assisted reading project for [https://www.yukon.org/consensus-fast](https://www.yukon.org/consensus-fast). The collection is curated by one dedicated public-audience signing key. No independent review by the organizer, original researchers or the Research Commons maintainers is implied. Captured 2026-12-15 at 09:20 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The worked example in [Model](model.md) is a separate fixed case. The profile and source links there are pinned to the indicated revisions.
+This is an independent AI-assisted reading project for [https://www.yukon.org/consensus-fast](https://www.yukon.org/consensus-fast). The collection is curated by one dedicated public-audience signing key. No independent review by the organizer, original researchers or the Research Commons maintainers is implied. Captured 2026-12-15 at 10:06 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The worked example in [Model](model.md) is a separate fixed case. The profile and source links there are pinned to the indicated revisions.
 
 **Collection** · `fa2fd38881f55a2c2e6140237df7d2a4f99dd11ee4f7d2786d6a4a647433276b`
 
 **Reader** · [Research Commons, next at 60eab76](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974)
 
-**Version** · [edition-003](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-003) and [wiki-003](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-003)
+**Version** · [edition-004](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-004) and [wiki-004](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-004)
 
 ## Evidence boundaries
 
 | Published bytes | How produced | What is missing |
 |---|---|---|
-| [Bibliography](bibliography.json), [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) | Primary-source reading with venue and DOI checks where available. 31 annotated works. Dates are publication years, or preprint years when noted. | Unsurveyed work and source full texts. A title and locator point back to the original. |
+| [Bibliography](bibliography.json), [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) | Primary-source reading with venue and DOI checks where available. 38 annotated works. Dates are publication years, or preprint years when noted. | Unsurveyed work and source full texts. A title and locator point back to the original. |
 | [Scores](scores.json) | Normalized editorial extract of the public full-track CLI listing. Keep only submission UUID, UTC creation day, displayed outcome, integer score, promotion and verifiable public commit. | No private workloads, unredacted API replies, solver identities or raw notes. A missing score is null. The source can change after capture. |
 | [Studies](studies.json), [leads](leads.json) | Mechanisms paraphrased from public notes and linked revisions. A parent is a reported dependency. An experimental lead is a proposed test. Scores are in ns. | We have not replayed every other entrant’s implementation. A reported parent need not be a direct Git ancestor. |
 | [Example](example.json) | Public run timings from the library contributor’s separately verified Linux build, plus selected fields from the official result. Five honest nodes per case, 21 pairs per behavior. | No official individual run traces. No independent replication claim. |
@@ -32,6 +32,10 @@ Each file on this wiki branch is an exact copy of one member blob of a Research 
 These are `authored` editorial datasets, reports and syntheses. They are a selection and transformation of evidence. We make no `observed` assertion about an exact API response and no executable derivation claim. We retain no raw API data here, so a complete rerunnable provenance chain would be misleading. The content hashes check bytes and the signatures identify the publishing key. They do not certify truth, freshness, human authorship, priority or time of observation. No external timestamp anchor was requested.
 
 A signed `describes` statement for each changed page points to related blobs. The JSON-LD file exposes finer links between concepts, submissions, papers and questions. `schema:about` marks a subject, `dcterms:references` marks work credited in a submission study, `schema:citation` records support for a research question and `skos:related` links nearby concepts. A link to an unstudied submission still resolves into the index.
+
+The [cross-reference list](cross-references.md) and [underlying pairs](mentions.json) derive from textual matches of earlier submission IDs. These add `schema:mentions` links to the graph. A mention may be a comparison or a warning. Consult [the query guide](queries.md) for examples and the definitions of the numeric and status fields.
+
+The bibliography uses Crossref and DataCite metadata for DOI checks and page ranges when available. Standalone preprints use the year of their first submission to arXiv. In particular [OciorMVBA](papers.md#ocior) was submitted on December 31, 2024. Its identifier and DataCite publication year refer to January 2025. Preprint revisions are identified in the reading notes when they affect a citation.
 
 ## Terms and updates
 

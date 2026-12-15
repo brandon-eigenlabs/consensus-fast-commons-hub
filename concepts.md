@@ -4,7 +4,7 @@
 
 Follow a concept to its papers, case studies and experiments. A shared term connects two records for comparison. Only the explicit earlier-work links in [submission studies](submissions.md) assert influence. [Graph data](semantic-graph.jsonld) includes both kinds of relation.
 
-[Asynchronous secret sharing](#secret-sharing) · [Common randomness](#common-coin) · [Cover gather](#cover-gather) · [Decision evidence](#quorum-certificates) · [External validity](#external-validity) · [Fallback and locks](#fallback) · [Hint streams](#hint-streaming) · [Information dispersal](#dispersal) · [Input pacing](#input-pacing) · [Leader election](#leader-election) · [Lean certificate and replay](#verification) · [Lower bounds](#lower-bounds) · [Optimistic decisions](#fast-path) · [Probabilistic liveness](#probabilistic-liveness) · [Progress estimation](#progress-estimation) · [Proposal ranking](#rank-ordering) · [Quorum intersection](#quorum-intersection) · [Reliable broadcast](#reliable-broadcast) · [Split-brain behavior](#split-brain) · [Timing margin](#timing-margin) · [Wire encoding](#wire-encoding)
+[Asynchronous secret sharing](#secret-sharing) · [Common randomness](#common-coin) · [Cover gather](#cover-gather) · [Decision evidence](#quorum-certificates) · [Evidence carried into recovery](#recovery-evidence) · [External validity](#external-validity) · [Fallback and locks](#fallback) · [Hint streams](#hint-streaming) · [Information dispersal](#dispersal) · [Input pacing](#input-pacing) · [Leader election](#leader-election) · [Lean certificate and replay](#verification) · [Lower bounds](#lower-bounds) · [Optimistic decisions](#fast-path) · [Order of local events](#event-order) · [Probabilistic liveness](#probabilistic-liveness) · [Progress estimation](#progress-estimation) · [Proposal ranking](#rank-ordering) · [Quorum intersection](#quorum-intersection) · [Reliable broadcast](#reliable-broadcast) · [Split-brain behavior](#split-brain) · [Timing margin](#timing-margin) · [Wire encoding](#wire-encoding)
 
 <a name="secret-sharing"></a>
 ## Asynchronous secret sharing
@@ -24,7 +24,7 @@ Nearby · [Common randomness](#common-coin) · [Cover gather](#cover-gather)
 
 A shared random choice can give participants a chance to converge despite adversarial scheduling. A proof must state who learns which outcome and when. If a random trial fails, safety must still hold. The challenge provides ideal secret sharing and hash interfaces, with no direct common-coin call.
 
-Read · [Canetti 1993](papers.md#canetti-rabin) · [Freitas 2022](papers.md#approximate-coin) · [Cohen 2023](papers.md#oblivious-coin) · [Cachin 2021](papers.md#revisiting-binary-consensus) · [Duan 2023](papers.md#fin) · [Mizrahi 2026](papers.md#subcubic-coin) · [Komatovic 2026](papers.md#reducer) · [Abraham 2022](papers.md#binding-crusader)
+Read · [Canetti 1993](papers.md#canetti-rabin) · [Freitas 2022](papers.md#approximate-coin) · [Cohen 2023](papers.md#oblivious-coin) · [Cachin 2021](papers.md#revisiting-binary-consensus) · [Duan 2023](papers.md#fin) · [Mizrahi 2026](papers.md#subcubic-coin) · [Komatovic 2026](papers.md#reducer) · [Abraham 2022](papers.md#binding-crusader) · [Gelashvili 2022](papers.md#ditto) · [Qiu 2026](papers.md#suredistrib) · [Chen 2024](papers.md#ocior) · [Sony 2024](papers.md#prioritized)
 
 Test · [What work can precede reconstruction?](leads.md#delay-reveal)
 
@@ -44,24 +44,37 @@ Nearby · [Leader election](#leader-election) · [Asynchronous secret sharing](#
 
 An authenticated inbox lets a recipient count distinct senders. Protocol-specific constraints tell it what their messages imply. Ordinary authenticated messages do not become transferable signatures. A compressed acknowledgment can depend on earlier local state.
 
-Read · [Abraham 2019](papers.md#vaba) · [Attiya 2024](papers.md#connected-consensus) · [Attiya 2026](papers.md#supported-broadcast)
+Read · [Abraham 2019](papers.md#vaba) · [Attiya 2024](papers.md#connected-consensus) · [Attiya 2026](papers.md#supported-broadcast) · [Abraham 2018](papers.md#thelma)
 
-Inspect · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca)
+Inspect · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`eebb8312`](submissions.md#s-eebb8312) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
 
 Test · [Can an early decision survive a partial view?](leads.md#commit-bridge) · [Can an incremental sender mask preserve every certificate choice?](leads.md#sender-mask) · [At which event does a single recovery value become inevitable?](leads.md#binding-prefix)
 
-Nearby · [Quorum intersection](#quorum-intersection) · [External validity](#external-validity) · [Optimistic decisions](#fast-path)
+Nearby · [Quorum intersection](#quorum-intersection) · [External validity](#external-validity) · [Optimistic decisions](#fast-path) · [Evidence carried into recovery](#recovery-evidence)
+
+<a name="recovery-evidence"></a>
+## Evidence carried into recovery
+
+Information an honest node can still rely on when an optimistic step ends without a local decision. Check who sent each report, whether a receiver can reconstruct its value, and what another node might have decided from messages that are still delayed.
+
+Read · [Kuznetsov 2021](papers.md#fast-byzantine-consensus) · [Abraham 2022](papers.md#binding-crusader) · [Attiya 2024](papers.md#connected-consensus) · [Abraham 2017](papers.md#revisiting-recovery) · [Abraham 2018](papers.md#thelma) · [Gelashvili 2022](papers.md#ditto)
+
+Inspect · [`5f1975e5`](submissions.md#s-5f1975e5) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`30d31164`](submissions.md#s-30d31164) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
+
+Test · [Can a revocable preference speed up a binding vote?](leads.md#provisional-recovery)
+
+Nearby · [Decision evidence](#quorum-certificates) · [Optimistic decisions](#fast-path) · [Fallback and locks](#fallback) · [Quorum intersection](#quorum-intersection)
 
 <a name="external-validity"></a>
 ## External validity
 
 Before returning a value, the deciding honest node must have validated it locally. A Byzantine participant may propose an arbitrary value. Seeing a plausible short reference alone cannot meet that local condition. The fallback’s validation propagation assumption belongs to the progress proof.
 
-Read · [Civit 2024](papers.md#hash-ext) · [Abraham 2019](papers.md#vaba) · [Duan 2023](papers.md#fin) · [Abraham 2024](papers.md#asynchronous-core-set) · [Civit 2023](papers.md#validity-of-consensus) · [Komatovic 2026](papers.md#reducer) · [Attiya 2024](papers.md#connected-consensus) · [Abraham 2025](papers.md#abel)
+Read · [Civit 2024](papers.md#hash-ext) · [Abraham 2019](papers.md#vaba) · [Duan 2023](papers.md#fin) · [Abraham 2024](papers.md#asynchronous-core-set) · [Civit 2023](papers.md#validity-of-consensus) · [Komatovic 2026](papers.md#reducer) · [Attiya 2024](papers.md#connected-consensus) · [Abraham 2025](papers.md#abel) · [Chen 2024](papers.md#ocior) · [Sony 2024](papers.md#prioritized)
 
 Inspect · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`20d24458`](submissions.md#s-20d24458) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
 
-Test · [What does a two-byte rank erase?](leads.md#collision)
+Test · [What does a two-byte rank erase?](leads.md#collision) · [When does a third sender help?](leads.md#priority-coverage)
 
 Nearby · [Probabilistic liveness](#probabilistic-liveness) · [Wire encoding](#wire-encoding)
 
@@ -70,13 +83,13 @@ Nearby · [Probabilistic liveness](#probabilistic-liveness) · [Wire encoding](#
 
 If optimistic voting stalls, participants move into a path with a general termination proof. A decision made by one honest node just before this transition constrains every outcome still possible after the transition. Test the case where only one receiver saw enough votes.
 
-Read · [Das 2024](papers.md#das-setup-free) · [Canetti 1993](papers.md#canetti-rabin) · [Fischer 1985](papers.md#flp) · [Duan 2023](papers.md#fin) · [Bertrand 2019](papers.md#round-rigid-verification) · [Abraham 2022](papers.md#binding-crusader) · [Attiya 2024](papers.md#connected-consensus) · [Abraham 2025](papers.md#abel) · [Danezis 2025](papers.md#random-asynchrony)
+Read · [Das 2024](papers.md#das-setup-free) · [Canetti 1993](papers.md#canetti-rabin) · [Fischer 1985](papers.md#flp) · [Duan 2023](papers.md#fin) · [Bertrand 2019](papers.md#round-rigid-verification) · [Abraham 2022](papers.md#binding-crusader) · [Attiya 2024](papers.md#connected-consensus) · [Abraham 2025](papers.md#abel) · [Danezis 2025](papers.md#random-asynchrony) · [Abraham 2017](papers.md#revisiting-recovery) · [Abraham 2018](papers.md#thelma) · [Gelashvili 2022](papers.md#ditto) · [Huang 2025](papers.md#chitu) · [Qiu 2026](papers.md#suredistrib)
 
 Inspect · [`8621379f`](submissions.md#s-8621379f) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`e4fae483`](submissions.md#s-e4fae483) · [`3fda565a`](submissions.md#s-3fda565a) · [`68086856`](submissions.md#s-68086856)
 
-Test · [Can an early decision survive a partial view?](leads.md#commit-bridge) · [Would retaining an unresolved nomination save a full vote?](leads.md#pending-nomination) · [At which event does a single recovery value become inevitable?](leads.md#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](leads.md#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](leads.md#trailer-window)
+Test · [Can an early decision survive a partial view?](leads.md#commit-bridge) · [Would retaining an unresolved nomination save a full vote?](leads.md#pending-nomination) · [At which event does a single recovery value become inevitable?](leads.md#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](leads.md#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](leads.md#trailer-window) · [Can a revocable preference speed up a binding vote?](leads.md#provisional-recovery) · [When does a third sender help?](leads.md#priority-coverage)
 
-Nearby · [Optimistic decisions](#fast-path) · [Probabilistic liveness](#probabilistic-liveness) · [Decision evidence](#quorum-certificates) · [Timing margin](#timing-margin)
+Nearby · [Optimistic decisions](#fast-path) · [Probabilistic liveness](#probabilistic-liveness) · [Decision evidence](#quorum-certificates) · [Timing margin](#timing-margin) · [Evidence carried into recovery](#recovery-evidence)
 
 <a name="hint-streaming"></a>
 ## Hint streams
@@ -85,18 +98,18 @@ A sender transmits likely candidates before its final row is ready. A short inde
 
 Read · [Cachin 2005](papers.md#cachin-tessaro-avid) · [Locher 2026](papers.md#locher-failure) · [Abraham 2025](papers.md#graded-dispersal) · [Attiya 2026](papers.md#supported-broadcast)
 
-Inspect · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`e4fae483`](submissions.md#s-e4fae483) · [`6c890c93`](submissions.md#s-6c890c93) · [`63a94a20`](submissions.md#s-63a94a20) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`799d28ca`](submissions.md#s-799d28ca) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee)
+Inspect · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`e4fae483`](submissions.md#s-e4fae483) · [`6c890c93`](submissions.md#s-6c890c93) · [`0c7db132`](submissions.md#s-0c7db132) · [`30d31164`](submissions.md#s-30d31164) · [`63a94a20`](submissions.md#s-63a94a20) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`799d28ca`](submissions.md#s-799d28ca) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee) · [`621a7454`](submissions.md#s-621a7454) · [`597055b7`](submissions.md#s-597055b7)
 
 Test · [Does a shorter row justify a separate hint?](leads.md#hint-break-even) · [How much can a delayed close save?](leads.md#one-extra-event) · [Would retaining an unresolved nomination save a full vote?](leads.md#pending-nomination)
 
-Nearby · [Wire encoding](#wire-encoding) · [Progress estimation](#progress-estimation)
+Nearby · [Wire encoding](#wire-encoding) · [Progress estimation](#progress-estimation) · [Order of local events](#event-order)
 
 <a name="dispersal"></a>
 ## Information dispersal
 
 Send pieces first and retrieve a full value only when needed. The cost calculation must include the checks for consistency, retrieval messages and the sender failures the retrieval rule must tolerate. At 64 bytes the framing overhead alone can erase the gain.
 
-Read · [Cachin 2005](papers.md#cachin-tessaro-avid) · [Civit 2024](papers.md#hash-ext) · [Locher 2025](papers.md#locher-broadcast) · [Shrestha 2025](papers.md#opt-rbc) · [Komatovic 2026](papers.md#reducer) · [Abraham 2025](papers.md#graded-dispersal) · [Abraham 2025](papers.md#abel)
+Read · [Cachin 2005](papers.md#cachin-tessaro-avid) · [Civit 2024](papers.md#hash-ext) · [Locher 2025](papers.md#locher-broadcast) · [Shrestha 2025](papers.md#opt-rbc) · [Komatovic 2026](papers.md#reducer) · [Abraham 2025](papers.md#graded-dispersal) · [Abraham 2025](papers.md#abel) · [Chen 2024](papers.md#ocior)
 
 Test · [Does a shorter row justify a separate hint?](leads.md#hint-break-even)
 
@@ -107,22 +120,24 @@ Nearby · [Reliable broadcast](#reliable-broadcast) · [Wire encoding](#wire-enc
 
 A sender can separate announcements by varying release work and frame length. Release work affects every destination, while a longer message also consumes service at each copy. Count both the delay and extra queue occupancy.
 
-Read · [Danezis 2025](papers.md#random-asynchrony)
+Read · [Danezis 2025](papers.md#random-asynchrony) · [Sony 2024](papers.md#prioritized)
 
-Inspect · [`f65a6a47`](submissions.md#s-f65a6a47) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`6c890c93`](submissions.md#s-6c890c93) · [`28c427b2`](submissions.md#s-28c427b2) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
+Inspect · [`f65a6a47`](submissions.md#s-f65a6a47) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`6c890c93`](submissions.md#s-6c890c93) · [`eebb8312`](submissions.md#s-eebb8312) · [`28c427b2`](submissions.md#s-28c427b2) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`621a7454`](submissions.md#s-621a7454) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
 
-Test · [Can a local event release an already eligible row?](leads.md#quiet-check) · [Does a pacing rule still recover if useful arrival orders disappear?](leads.md#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](leads.md#trailer-window)
+Test · [Can a local event release an already eligible row?](leads.md#quiet-check) · [Does a pacing rule still recover if useful arrival orders disappear?](leads.md#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](leads.md#trailer-window) · [Which events can a local checkpoint order?](leads.md#callback-order) · [When does a third sender help?](leads.md#priority-coverage)
 
-Nearby · [Progress estimation](#progress-estimation) · [Proposal ranking](#rank-ordering) · [Timing margin](#timing-margin)
+Nearby · [Progress estimation](#progress-estimation) · [Proposal ranking](#rank-ordering) · [Timing margin](#timing-margin) · [Order of local events](#event-order)
 
 <a name="leader-election"></a>
 ## Leader election
 
 A protocol can choose a candidate index by a random ranking. Agreement then needs a way to obtain and validate its associated value. A predictable ordering can help a fast path converge while supplying no probability bound against the scheduler.
 
-Read · [Das 2024](papers.md#das-setup-free) · [Cohen 2023](papers.md#oblivious-coin) · [Abraham 2019](papers.md#vaba)
+Read · [Das 2024](papers.md#das-setup-free) · [Cohen 2023](papers.md#oblivious-coin) · [Abraham 2019](papers.md#vaba) · [Gelashvili 2022](papers.md#ditto) · [Sony 2024](papers.md#prioritized)
 
 Inspect · [`e4fae483`](submissions.md#s-e4fae483)
+
+Test · [When does a third sender help?](leads.md#priority-coverage)
 
 Nearby · [Common randomness](#common-coin) · [Proposal ranking](#rank-ordering) · [Cover gather](#cover-gather)
 
@@ -131,7 +146,7 @@ Nearby · [Common randomness](#common-coin) · [Proposal ranking](#rank-ordering
 
 The verifier checks the required declarations, replays definitions and proofs, checks the certified protocol’s identity and audits the executable interface. The profile then measures a separate set of executions. Passing the first step alone gives no score.
 
-Read · [Cachin 2021](papers.md#revisiting-binary-consensus) · [Bertrand 2019](papers.md#round-rigid-verification) · [Attiya 2024](papers.md#connected-consensus) · [Bertrand 2026](papers.md#finite-counter-verification) · [Attiya 2026](papers.md#supported-broadcast)
+Read · [Cachin 2021](papers.md#revisiting-binary-consensus) · [Bertrand 2019](papers.md#round-rigid-verification) · [Attiya 2024](papers.md#connected-consensus) · [Bertrand 2026](papers.md#finite-counter-verification) · [Attiya 2026](papers.md#supported-broadcast) · [Qiu 2026](papers.md#suredistrib)
 
 Inspect · [`20d24458`](submissions.md#s-20d24458) · [`663430bd`](submissions.md#s-663430bd) · [`6dcbb17a`](submissions.md#s-6dcbb17a)
 
@@ -155,20 +170,33 @@ Nearby · [Reliable broadcast](#reliable-broadcast) · [Probabilistic liveness](
 
 A short exchange can produce evidence of a decision before the general randomized protocol finishes. If messages arrive too late, the same state must still permit progress. Look separately at unanimous votes, row certificates and the transition to fallback.
 
-Read · [Abraham 2022](papers.md#abraham-ren-xiang) · [Kuznetsov 2021](papers.md#fast-byzantine-consensus) · [Shrestha 2025](papers.md#opt-rbc) · [Polyanskii 2026](papers.md#paired-witness-broadcast) · [Abraham 2024](papers.md#crusader-rounds)
+Read · [Abraham 2022](papers.md#abraham-ren-xiang) · [Kuznetsov 2021](papers.md#fast-byzantine-consensus) · [Shrestha 2025](papers.md#opt-rbc) · [Polyanskii 2026](papers.md#paired-witness-broadcast) · [Abraham 2024](papers.md#crusader-rounds) · [Abraham 2017](papers.md#revisiting-recovery) · [Abraham 2018](papers.md#thelma) · [Huang 2025](papers.md#chitu)
 
-Inspect · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`28c427b2`](submissions.md#s-28c427b2) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee)
+Inspect · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`eebb8312`](submissions.md#s-eebb8312) · [`28c427b2`](submissions.md#s-28c427b2) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
 
-Test · [When can an optimistic broadcast result help?](leads.md#broadcast-transfer) · [Can a local event release an already eligible row?](leads.md#quiet-check) · [Does the broadcast optimism budget transfer?](leads.md#fast-rbc) · [How much queue variation can a priority vote tolerate?](leads.md#trailer-window)
+Test · [When can an optimistic broadcast result help?](leads.md#broadcast-transfer) · [Can a local event release an already eligible row?](leads.md#quiet-check) · [Does the broadcast optimism budget transfer?](leads.md#fast-rbc) · [How much queue variation can a priority vote tolerate?](leads.md#trailer-window) · [Can a revocable preference speed up a binding vote?](leads.md#provisional-recovery)
 
-Nearby · [Decision evidence](#quorum-certificates) · [Fallback and locks](#fallback) · [Split-brain behavior](#split-brain)
+Nearby · [Decision evidence](#quorum-certificates) · [Fallback and locks](#fallback) · [Split-brain behavior](#split-brain) · [Evidence carried into recovery](#recovery-evidence)
+
+<a name="event-order"></a>
+## Order of local events
+
+Upload completion, arrival, queuing and handling are different events. A receiver can act only on what has been processed. Two local queues can make the next event depend on its type as well as its arrival time.
+
+Read · [Danezis 2025](papers.md#random-asynchrony) · [Huang 2025](papers.md#chitu) · [Qiu 2026](papers.md#suredistrib)
+
+Inspect · [`28c427b2`](submissions.md#s-28c427b2) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
+
+Test · [Which events can a local checkpoint order?](leads.md#callback-order)
+
+Nearby · [Timing margin](#timing-margin) · [Progress estimation](#progress-estimation) · [Input pacing](#input-pacing) · [Hint streams](#hint-streaming)
 
 <a name="probabilistic-liveness"></a>
 ## Probabilistic liveness
 
 For every positive rational error tolerance, the contract provides a finite logical horizon within which return probability reaches one minus that tolerance after honest proposals, under the stated fairness and propagation hypotheses. The horizon may depend on the execution and tolerance. A simulator timeout would answer a different question.
 
-Read · [Fischer 1985](papers.md#flp) · [Freitas 2022](papers.md#approximate-coin) · [Shoup 2024](papers.md#shoup-smart-avss) · [Cohen 2023](papers.md#oblivious-coin) · [Cachin 2021](papers.md#revisiting-binary-consensus) · [Mizrahi 2026](papers.md#subcubic-coin) · [Bertrand 2019](papers.md#round-rigid-verification) · [Abraham 2022](papers.md#binding-crusader) · [Danezis 2025](papers.md#random-asynchrony) · [Bertrand 2026](papers.md#finite-counter-verification)
+Read · [Fischer 1985](papers.md#flp) · [Freitas 2022](papers.md#approximate-coin) · [Shoup 2024](papers.md#shoup-smart-avss) · [Cohen 2023](papers.md#oblivious-coin) · [Cachin 2021](papers.md#revisiting-binary-consensus) · [Mizrahi 2026](papers.md#subcubic-coin) · [Bertrand 2019](papers.md#round-rigid-verification) · [Abraham 2022](papers.md#binding-crusader) · [Danezis 2025](papers.md#random-asynchrony) · [Bertrand 2026](papers.md#finite-counter-verification) · [Qiu 2026](papers.md#suredistrib) · [Chen 2024](papers.md#ocior)
 
 Inspect · [`b2902204`](submissions.md#s-b2902204) · [`7f439355`](submissions.md#s-7f439355) · [`53cca95d`](submissions.md#s-53cca95d)
 
@@ -181,13 +209,13 @@ Nearby · [Fallback and locks](#fallback) · [Common randomness](#common-coin) �
 
 A receiver can make a scheduling prediction from the messages already received. If a prediction is wrong the choice must still satisfy every local voting condition and leave fallback available. Inferring which benchmark case is running would violate the generality rule.
 
-Read · [Locher 2026](papers.md#locher-failure) · [Danezis 2025](papers.md#random-asynchrony) · [Bertrand 2026](papers.md#finite-counter-verification)
+Read · [Locher 2026](papers.md#locher-failure) · [Danezis 2025](papers.md#random-asynchrony) · [Bertrand 2026](papers.md#finite-counter-verification) · [Huang 2025](papers.md#chitu)
 
 Inspect · [`f65a6a47`](submissions.md#s-f65a6a47) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`6c890c93`](submissions.md#s-6c890c93) · [`28c427b2`](submissions.md#s-28c427b2) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`3fda565a`](submissions.md#s-3fda565a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856)
 
-Test · [Can a local event release an already eligible row?](leads.md#quiet-check) · [Does a pacing rule still recover if useful arrival orders disappear?](leads.md#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](leads.md#trailer-window)
+Test · [Can a local event release an already eligible row?](leads.md#quiet-check) · [Does a pacing rule still recover if useful arrival orders disappear?](leads.md#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](leads.md#trailer-window) · [Which events can a local checkpoint order?](leads.md#callback-order)
 
-Nearby · [Input pacing](#input-pacing) · [Optimistic decisions](#fast-path) · [Timing margin](#timing-margin)
+Nearby · [Input pacing](#input-pacing) · [Optimistic decisions](#fast-path) · [Timing margin](#timing-margin) · [Order of local events](#event-order)
 
 <a name="rank-ordering"></a>
 ## Proposal ranking
@@ -207,20 +235,20 @@ Nearby · [Wire encoding](#wire-encoding) · [Leader election](#leader-election)
 
 Two sets of five members from a seven-member committee share at least three members. At most two can be faulty. To turn that arithmetic into safety, the protocol must also prove which incompatible messages an honest member cannot send.
 
-Read · [Bracha 1987](papers.md#bracha) · [Kuznetsov 2021](papers.md#fast-byzantine-consensus) · [Polyanskii 2026](papers.md#paired-witness-broadcast) · [Abraham 2024](papers.md#crusader-rounds) · [Bertrand 2026](papers.md#finite-counter-verification)
+Read · [Bracha 1987](papers.md#bracha) · [Kuznetsov 2021](papers.md#fast-byzantine-consensus) · [Polyanskii 2026](papers.md#paired-witness-broadcast) · [Abraham 2024](papers.md#crusader-rounds) · [Bertrand 2026](papers.md#finite-counter-verification) · [Abraham 2017](papers.md#revisiting-recovery)
 
 Inspect · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`799d28ca`](submissions.md#s-799d28ca)
 
-Test · [Can an early decision survive a partial view?](leads.md#commit-bridge) · [Does the broadcast optimism budget transfer?](leads.md#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](leads.md#sender-mask)
+Test · [Can an early decision survive a partial view?](leads.md#commit-bridge) · [Does the broadcast optimism budget transfer?](leads.md#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](leads.md#sender-mask) · [Can a revocable preference speed up a binding vote?](leads.md#provisional-recovery)
 
-Nearby · [Decision evidence](#quorum-certificates) · [Fallback and locks](#fallback)
+Nearby · [Decision evidence](#quorum-certificates) · [Fallback and locks](#fallback) · [Evidence carried into recovery](#recovery-evidence)
 
 <a name="reliable-broadcast"></a>
 ## Reliable broadcast
 
 One designated sender tries to get a consistent payload to every honest participant. Totality links one honest delivery to eventual delivery by others. A broadcast subroutine can establish those facts about a sender while participants still disagree about which sender to select.
 
-Read · [Bracha 1987](papers.md#bracha) · [Cachin 2005](papers.md#cachin-tessaro-avid) · [Abraham 2022](papers.md#abraham-ren-xiang) · [Duan 2023](papers.md#fin) · [Locher 2025](papers.md#locher-broadcast) · [Locher 2026](papers.md#locher-failure) · [Shrestha 2025](papers.md#opt-rbc) · [Polyanskii 2026](papers.md#paired-witness-broadcast) · [Abraham 2025](papers.md#graded-dispersal) · [Attiya 2026](papers.md#supported-broadcast)
+Read · [Bracha 1987](papers.md#bracha) · [Cachin 2005](papers.md#cachin-tessaro-avid) · [Abraham 2022](papers.md#abraham-ren-xiang) · [Duan 2023](papers.md#fin) · [Locher 2025](papers.md#locher-broadcast) · [Locher 2026](papers.md#locher-failure) · [Shrestha 2025](papers.md#opt-rbc) · [Polyanskii 2026](papers.md#paired-witness-broadcast) · [Abraham 2025](papers.md#graded-dispersal) · [Attiya 2026](papers.md#supported-broadcast) · [Huang 2025](papers.md#chitu)
 
 Inspect · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed)
 
@@ -235,7 +263,7 @@ One scored adversary sends different views to different groups. The certificate 
 
 Read · [Abraham 2024](papers.md#crusader-rounds)
 
-Inspect · [`20d24458`](submissions.md#s-20d24458) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`6bf452f6`](submissions.md#s-6bf452f6)
+Inspect · [`20d24458`](submissions.md#s-20d24458) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`597055b7`](submissions.md#s-597055b7)
 
 Test · [At which event does a single recovery value become inevitable?](leads.md#binding-prefix)
 
@@ -248,11 +276,11 @@ The margin between two local events measures how much their relative timing can 
 
 Read · [Danezis 2025](papers.md#random-asynchrony)
 
-Inspect · [`6bf452f6`](submissions.md#s-6bf452f6) · [`28c427b2`](submissions.md#s-28c427b2) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee)
+Inspect · [`6bf452f6`](submissions.md#s-6bf452f6) · [`0c7db132`](submissions.md#s-0c7db132) · [`28c427b2`](submissions.md#s-28c427b2) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`621a7454`](submissions.md#s-621a7454) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`597055b7`](submissions.md#s-597055b7)
 
-Test · [How much queue variation can a priority vote tolerate?](leads.md#trailer-window)
+Test · [How much queue variation can a priority vote tolerate?](leads.md#trailer-window) · [Which events can a local checkpoint order?](leads.md#callback-order)
 
-Nearby · [Input pacing](#input-pacing) · [Progress estimation](#progress-estimation) · [Fallback and locks](#fallback)
+Nearby · [Input pacing](#input-pacing) · [Progress estimation](#progress-estimation) · [Fallback and locks](#fallback) · [Order of local events](#event-order)
 
 <a name="wire-encoding"></a>
 ## Wire encoding
@@ -261,7 +289,7 @@ A reversible representation can transmit fewer bytes or use shorter message tags
 
 Read · [Civit 2024](papers.md#hash-ext) · [Locher 2025](papers.md#locher-broadcast) · [Abraham 2025](papers.md#graded-dispersal) · [Abraham 2025](papers.md#abel)
 
-Inspect · [`7f439355`](submissions.md#s-7f439355) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`6c890c93`](submissions.md#s-6c890c93) · [`63a94a20`](submissions.md#s-63a94a20) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`799d28ca`](submissions.md#s-799d28ca)
+Inspect · [`7f439355`](submissions.md#s-7f439355) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`53cca95d`](submissions.md#s-53cca95d) · [`a7704e29`](submissions.md#s-a7704e29) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`6c890c93`](submissions.md#s-6c890c93) · [`0c7db132`](submissions.md#s-0c7db132) · [`eebb8312`](submissions.md#s-eebb8312) · [`30d31164`](submissions.md#s-30d31164) · [`63a94a20`](submissions.md#s-63a94a20) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`335c70d0`](submissions.md#s-335c70d0) · [`9dbbeab7`](submissions.md#s-9dbbeab7) · [`799d28ca`](submissions.md#s-799d28ca) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`597055b7`](submissions.md#s-597055b7)
 
 Test · [Does a shorter row justify a separate hint?](leads.md#hint-break-even) · [How much can a delayed close save?](leads.md#one-extra-event) · [What does a two-byte rank erase?](leads.md#collision) · [Would retaining an unresolved nomination save a full vote?](leads.md#pending-nomination)
 

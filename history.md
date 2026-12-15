@@ -50,6 +50,12 @@ A round that starts by finding a common minimum needs information about many can
 
 [5be852ee](submissions.md#s-5be852ee) changes the reserve’s [decision rule](https://github.com/Layr-Labs/consensus-fast-public/blob/ebac57528f985cf61fa3c89c4e6b1075e8d0e5fd/submission/ConsensusCandidate/Specs/Das.lean#L3477-L3510). In some cases the backup advertisement supplies the ordering observation that previously required a separate wait. The reserve’s own advertisement cannot play that role because it is already local.
 
+## December 15 · Identify the comparison
+
+[dd0de7e3](submissions.md#s-dd0de7e3) reports a gain of 108,368 ns on the public profile over [6dcbb17a](submissions.md#s-6dcbb17a). Its official improvement over the immediately preceding promotion [5be852ee](submissions.md#s-5be852ee) is 2,224 ns. The two figures use different baselines and different evaluation runs. The next [small change](submissions.md#s-597055b7) alters a single cap. That pair improved by 576 ns in the author’s public comparison and 560 ns on the official scores.
+
+A [mention in an earlier-work list](cross-references.md#x-dd0de7e3) identifies one potential comparison. To attribute a speed change, check the selected control, [exact source change](https://github.com/Layr-Labs/consensus-fast-public/compare/ef7c67d9cf0655ac64707e60602a9e6918493e4f...1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2), workload and metric together.
+
 ## Experiments suggested by the record
 
 - Measure shorter rows and deferred closing separately. Vary late arrivals and reverse the order of candidate ranks to exercise long streams of hints.

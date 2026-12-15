@@ -4,7 +4,7 @@
 
 These are experiments, with explicit ways to disprove their usefulness. A score from a model, a public run and an official result answer different questions. Every executable change still needs the full certificate, a frozen public evaluation and a review against the [rules](https://github.com/Layr-Labs/consensus-fast-public/blob/7a4601688c8bc3511b0196e2d10d45011b8b2362/RULES.md).
 
-[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window)
+[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window) · [Can a revocable preference speed up a binding vote?](#provisional-recovery) · [Which events can a local checkpoint order?](#callback-order) · [When does a third sender help?](#priority-coverage)
 
 <a name="commit-bridge"></a>
 ## Can an early decision survive a partial view?
@@ -200,6 +200,51 @@ These are experiments, with explicit ways to disprove their usefulness. A score 
 [Danezis et al. 2025](papers.md#random-asynchrony) · [Attiya et al. 2024](papers.md#connected-consensus) · [`7f439355`](submissions.md#s-7f439355) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`28c427b2`](submissions.md#s-28c427b2) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856)
 
 [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Timing margin](concepts.md#timing-margin)
+
+<a name="provisional-recovery"></a>
+## Can a revocable preference speed up a binding vote?
+
+**Safety test** — A receiver might save one handler by using a provisional endorsement. A change of preference then leaves different evidence at the receiver and at the endorsing participant.
+
+**Experiment** — Replay the example in the recovery study. Keep the endorsement, actual vote, group state and candidate as four separate facts. Vary which participant can decide, which senders a weak quorum can count, and whether the original endorser may stay silent.
+
+**Keep fixed** — Show that every possible early return excludes every different honest candidate. Give a separate termination argument for an honest endorser whose vote never reaches a particular recipient before recovery starts.
+
+**Stop if** a conflicting candidate remains possible, or the change requires a later message from a possibly silent sender.
+
+[Abraham et al. 2017](papers.md#revisiting-recovery) · [Abraham et al. 2018](papers.md#thelma) · [Gelashvili et al. 2022](papers.md#ditto) · [Attiya et al. 2024](papers.md#connected-consensus) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`82c90169`](submissions.md#s-82c90169) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
+
+[Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+
+<a name="callback-order"></a>
+## Which events can a local checkpoint order?
+
+**Timing test** — The order in which a node receives two events can differ from the order in which it processes them. The distinction matters if one of them is meant to end a waiting period.
+
+**Experiment** — Start with several pending validations, enqueue one authenticated message and then one local callback. Compare a physical self-message against a callback at the same trigger. Record queue insertions, processing order, the chosen proposal and the time of the last honest decision.
+
+**Keep fixed** — A control event may change when a node looks for evidence. It must not contribute a sender to a quorum. Check that recovery still runs if the checkpoint arrives before every useful packet.
+
+**Stop if** the wait no longer distinguishes which earlier messages have been handled, or requires a primitive to produce output outside its contract.
+
+[Huang et al. 2025](papers.md#chitu) · [Qiu et al. 2026](papers.md#suredistrib) · [Danezis et al. 2025](papers.md#random-asynchrony) · [`28c427b2`](submissions.md#s-28c427b2) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
+
+[Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Timing margin](concepts.md#timing-margin)
+
+<a name="priority-coverage"></a>
+## When does a third sender help?
+
+**Communication experiment** — Three distinct advertisers include an honest one in a seven-member committee with two faults. This observation alone cannot say what two receivers see in common.
+
+**Experiment** — Compare a fixed third advertiser to a third choice selected by prior evidence. Vary which two senders are silent and vary the order of local validations independently. Measure how often a proposed value reaches enough receivers to shorten the final vote.
+
+**Keep fixed** — Show that an honest observer never adopts an unvalidated value and that recovery works even if the selected advertisements reach disjoint groups first.
+
+**Stop if** the selection needs a trusted committee signal, or more coverage saves bytes without improving the worst completion.
+
+[Sony et al. 2024](papers.md#prioritized) · [Chen 2024](papers.md#ocior) · [Das et al. 2024](papers.md#das-setup-free) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
+
+[External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Input pacing](concepts.md#input-pacing) · [Leader election](concepts.md#leader-election)
 
 ---
 

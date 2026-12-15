@@ -311,5 +311,83 @@
       "fallback",
       "timing-margin"
     ]
+  },
+  {
+    "id": "provisional-recovery",
+    "title": "Can a revocable preference speed up a binding vote?",
+    "state": "Safety test",
+    "why": "A receiver might save one handler by using a provisional endorsement. A change of preference then leaves different evidence at the receiver and at the endorsing participant.",
+    "test": "Replay the example in the recovery study. Keep the endorsement, actual vote, group state and candidate as four separate facts. Vary which participant can decide, which senders a weak quorum can count, and whether the original endorser may stay silent.",
+    "obligation": "Show that every possible early return excludes every different honest candidate. Give a separate termination argument for an honest endorser whose vote never reaches a particular recipient before recovery starts.",
+    "stop": "a conflicting candidate remains possible, or the change requires a later message from a possibly silent sender.",
+    "papers": [
+      "revisiting-recovery",
+      "thelma",
+      "ditto",
+      "connected-consensus"
+    ],
+    "subs": [
+      "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
+      "82c90169-1fc0-46fc-9785-6b2e23631461",
+      "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e"
+    ],
+    "concepts": [
+      "fast-path",
+      "recovery-evidence",
+      "fallback",
+      "quorum-intersection"
+    ]
+  },
+  {
+    "id": "callback-order",
+    "title": "Which events can a local checkpoint order?",
+    "state": "Timing test",
+    "why": "The order in which a node receives two events can differ from the order in which it processes them. The distinction matters if one of them is meant to end a waiting period.",
+    "test": "Start with several pending validations, enqueue one authenticated message and then one local callback. Compare a physical self-message against a callback at the same trigger. Record queue insertions, processing order, the chosen proposal and the time of the last honest decision.",
+    "obligation": "A control event may change when a node looks for evidence. It must not contribute a sender to a quorum. Check that recovery still runs if the checkpoint arrives before every useful packet.",
+    "stop": "the wait no longer distinguishes which earlier messages have been handled, or requires a primitive to produce output outside its contract.",
+    "papers": [
+      "chitu",
+      "suredistrib",
+      "random-asynchrony"
+    ],
+    "subs": [
+      "28c427b2-b9e1-4545-a24c-172cd2b4edff",
+      "68086856-ebaf-4beb-9b9d-329c88ee8e4e",
+      "5be852ee-99df-4593-803e-662ae791aff5",
+      "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e"
+    ],
+    "concepts": [
+      "event-order",
+      "input-pacing",
+      "timing-margin",
+      "progress-estimation"
+    ]
+  },
+  {
+    "id": "priority-coverage",
+    "title": "When does a third sender help?",
+    "state": "Communication experiment",
+    "why": "Three distinct advertisers include an honest one in a seven-member committee with two faults. This observation alone cannot say what two receivers see in common.",
+    "test": "Compare a fixed third advertiser to a third choice selected by prior evidence. Vary which two senders are silent and vary the order of local validations independently. Measure how often a proposed value reaches enough receivers to shorten the final vote.",
+    "obligation": "Show that an honest observer never adopts an unvalidated value and that recovery works even if the selected advertisements reach disjoint groups first.",
+    "stop": "the selection needs a trusted committee signal, or more coverage saves bytes without improving the worst completion.",
+    "papers": [
+      "prioritized",
+      "ocior",
+      "das-setup-free"
+    ],
+    "subs": [
+      "ee64fa09-300e-4fbc-ae5b-acf12fe4ac65",
+      "68086856-ebaf-4beb-9b9d-329c88ee8e4e",
+      "5be852ee-99df-4593-803e-662ae791aff5",
+      "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e"
+    ],
+    "concepts": [
+      "leader-election",
+      "input-pacing",
+      "external-validity",
+      "fallback"
+    ]
   }
 ]

@@ -174,9 +174,12 @@
         ]
       ]
     },
-    "container-title": "OPODIS 2021, LIPIcs 217",
+    "container-title": "25th International Conference on Principles of Distributed Systems (OPODIS 2021)",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2021.5",
-    "DOI": "10.4230/LIPIcs.OPODIS.2021.5"
+    "DOI": "10.4230/LIPIcs.OPODIS.2021.5",
+    "page": "5:1-5:20",
+    "volume": "217",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
     "id": "hash-ext",
@@ -219,9 +222,12 @@
         ]
       ]
     },
-    "container-title": "DISC 2024, LIPIcs 319",
+    "container-title": "38th International Symposium on Distributed Computing (DISC 2024)",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2024.14",
-    "DOI": "10.4230/LIPIcs.DISC.2024.14"
+    "DOI": "10.4230/LIPIcs.DISC.2024.14",
+    "page": "14:1-14:23",
+    "volume": "319",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
     "id": "approximate-coin",
@@ -248,9 +254,12 @@
         ]
       ]
     },
-    "container-title": "DISC 2022, LIPIcs 246",
+    "container-title": "36th International Symposium on Distributed Computing (DISC 2022)",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2022.24",
-    "DOI": "10.4230/LIPIcs.DISC.2022.24"
+    "DOI": "10.4230/LIPIcs.DISC.2022.24",
+    "page": "24:1-24:21",
+    "volume": "246",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
     "id": "shoup-smart-avss",
@@ -273,9 +282,12 @@
         ]
       ]
     },
-    "container-title": "Journal of Cryptology 37, article 27",
+    "container-title": "Journal of Cryptology",
     "URL": "https://link.springer.com/article/10.1007/s00145-024-09505-6",
-    "DOI": "10.1007/s00145-024-09505-6"
+    "DOI": "10.1007/s00145-024-09505-6",
+    "volume": "37",
+    "issue": "3",
+    "number": "27"
   },
   {
     "id": "oblivious-coin",
@@ -336,9 +348,12 @@
         ]
       ]
     },
-    "container-title": "DISC 2021, LIPIcs 209",
+    "container-title": "35th International Symposium on Distributed Computing (DISC 2021)",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2021.51",
-    "DOI": "10.4230/LIPIcs.DISC.2021.51"
+    "DOI": "10.4230/LIPIcs.DISC.2021.51",
+    "page": "51:1-51:4",
+    "volume": "209",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
     "id": "vaba",
@@ -429,10 +444,12 @@
         ]
       ]
     },
-    "container-title": "TCC 2024, LNCS 15367",
+    "container-title": "Theory of Cryptography",
     "URL": "https://eprint.iacr.org/2023/1130",
     "DOI": "10.1007/978-3-031-78023-3_15",
-    "page": "451-482"
+    "page": "451-482",
+    "collection-title": "Lecture Notes in Computer Science",
+    "volume": "15367"
   },
   {
     "id": "validity-of-consensus",
@@ -519,9 +536,12 @@
         ]
       ]
     },
-    "container-title": "OPODIS 2024, LIPIcs 324",
+    "container-title": "28th International Conference on Principles of Distributed Systems (OPODIS 2024)",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2024.16",
-    "DOI": "10.4230/LIPIcs.OPODIS.2024.16"
+    "DOI": "10.4230/LIPIcs.OPODIS.2024.16",
+    "page": "16:1-16:17",
+    "volume": "324",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
     "id": "locher-failure",
@@ -540,9 +560,12 @@
         ]
       ]
     },
-    "container-title": "OPODIS 2025, LIPIcs 361",
+    "container-title": "29th International Conference on Principles of Distributed Systems (OPODIS 2025)",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2025.12",
-    "DOI": "10.4230/LIPIcs.OPODIS.2025.12"
+    "DOI": "10.4230/LIPIcs.OPODIS.2025.12",
+    "page": "12:1-12:20",
+    "volume": "361",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
     "id": "opt-rbc",
@@ -628,9 +651,12 @@
         ]
       ]
     },
-    "container-title": "DISC 2026, LIPIcs 397",
+    "container-title": "40th International Symposium on Distributed Computing (DISC 2026)",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.39",
-    "DOI": "10.4230/LIPIcs.DISC.2026.39"
+    "DOI": "10.4230/LIPIcs.DISC.2026.39",
+    "page": "39:1-39:24",
+    "volume": "397",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
     "id": "reducer",
@@ -691,9 +717,12 @@
         ]
       ]
     },
-    "container-title": "CONCUR 2019, LIPIcs 140",
+    "container-title": "30th International Conference on Concurrency Theory (CONCUR 2019)",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CONCUR.2019.33",
-    "DOI": "10.4230/LIPIcs.CONCUR.2019.33"
+    "DOI": "10.4230/LIPIcs.CONCUR.2019.33",
+    "page": "33:1-33:15",
+    "volume": "140",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
     "id": "binding-crusader",
@@ -754,9 +783,12 @@
         ]
       ]
     },
-    "container-title": "OPODIS 2023, LIPIcs 286",
+    "container-title": "27th International Conference on Principles of Distributed Systems (OPODIS 2023)",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2023.29",
-    "DOI": "10.4230/LIPIcs.OPODIS.2023.29"
+    "DOI": "10.4230/LIPIcs.OPODIS.2023.29",
+    "page": "29:1-29:21",
+    "volume": "286",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
     "id": "connected-consensus",
@@ -779,9 +811,12 @@
         ]
       ]
     },
-    "container-title": "OPODIS 2023, LIPIcs 286",
+    "container-title": "27th International Conference on Principles of Distributed Systems (OPODIS 2023)",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2023.6",
-    "DOI": "10.4230/LIPIcs.OPODIS.2023.6"
+    "DOI": "10.4230/LIPIcs.OPODIS.2023.6",
+    "page": "6:1-6:23",
+    "volume": "286",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
     "id": "graded-dispersal",
@@ -808,9 +843,12 @@
         ]
       ]
     },
-    "container-title": "ITCS 2025, LIPIcs 325",
+    "container-title": "16th Innovations in Theoretical Computer Science Conference (ITCS 2025)",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ITCS.2025.1",
-    "DOI": "10.4230/LIPIcs.ITCS.2025.1"
+    "DOI": "10.4230/LIPIcs.ITCS.2025.1",
+    "page": "1:1-1:20",
+    "volume": "325",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
     "id": "abel",
@@ -833,9 +871,12 @@
         ]
       ]
     },
-    "container-title": "DISC 2025, LIPIcs 356",
+    "container-title": "39th International Symposium on Distributed Computing (DISC 2025)",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.1",
-    "DOI": "10.4230/LIPIcs.DISC.2025.1"
+    "DOI": "10.4230/LIPIcs.DISC.2025.1",
+    "page": "1:1-1:20",
+    "volume": "356",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
     "id": "random-asynchrony",
@@ -870,9 +911,12 @@
         ]
       ]
     },
-    "container-title": "DISC 2025, LIPIcs 356",
+    "container-title": "39th International Symposium on Distributed Computing (DISC 2025)",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.28",
-    "DOI": "10.4230/LIPIcs.DISC.2025.28"
+    "DOI": "10.4230/LIPIcs.DISC.2025.28",
+    "page": "28:1-28:22",
+    "volume": "356",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
     "id": "finite-counter-verification",
@@ -899,9 +943,12 @@
         ]
       ]
     },
-    "container-title": "CONCUR 2026, LIPIcs 391",
+    "container-title": "37th International Conference on Concurrency Theory (CONCUR 2026)",
     "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CONCUR.2026.20",
-    "DOI": "10.4230/LIPIcs.CONCUR.2026.20"
+    "DOI": "10.4230/LIPIcs.CONCUR.2026.20",
+    "page": "20:1-20:23",
+    "volume": "391",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
     "id": "supported-broadcast",
@@ -935,5 +982,243 @@
     "container-title": "arXiv preprint 2611.27663",
     "URL": "https://arxiv.org/abs/2611.27663",
     "DOI": "10.48550/arXiv.2611.27663"
+  },
+  {
+    "id": "revisiting-recovery",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Gueta",
+        "given": "Guy"
+      },
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Alvisi",
+        "given": "Lorenzo"
+      },
+      {
+        "family": "Kotla",
+        "given": "Rama"
+      },
+      {
+        "family": "Martin",
+        "given": "Jean-Philippe"
+      }
+    ],
+    "title": "Revisiting Fast Practical Byzantine Fault Tolerance",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 1712.01367",
+    "URL": "https://arxiv.org/abs/1712.01367",
+    "DOI": "10.48550/arXiv.1712.01367"
+  },
+  {
+    "id": "thelma",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Gueta",
+        "given": "Guy"
+      },
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Martin",
+        "given": "Jean-Philippe"
+      }
+    ],
+    "title": "Revisiting Fast Practical Byzantine Fault Tolerance: Thelma, Velma, and Zelma",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 1801.10022",
+    "URL": "https://arxiv.org/abs/1801.10022",
+    "DOI": "10.48550/arXiv.1801.10022"
+  },
+  {
+    "id": "ditto",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Gelashvili",
+        "given": "Rati"
+      },
+      {
+        "family": "Kokoris-Kogias",
+        "given": "Lefteris"
+      },
+      {
+        "family": "Sonnino",
+        "given": "Alberto"
+      },
+      {
+        "family": "Spiegelman",
+        "given": "Alexander"
+      },
+      {
+        "family": "Xiang",
+        "given": "Zhuolun"
+      }
+    ],
+    "title": "Jolteon and Ditto: Network-Adaptive Efficient Consensus with Asynchronous Fallback",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Financial Cryptography and Data Security",
+    "URL": "https://fc22.ifca.ai/preproceedings/35.pdf",
+    "DOI": "10.1007/978-3-031-18283-9_14",
+    "page": "296-315",
+    "collection-title": "Lecture Notes in Computer Science",
+    "volume": "13411"
+  },
+  {
+    "id": "chitu",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Huang",
+        "given": "Rongji"
+      },
+      {
+        "family": "Wang",
+        "given": "Xiangzhe"
+      },
+      {
+        "family": "Yan",
+        "given": "Xiaofeng"
+      },
+      {
+        "family": "Fan",
+        "given": "Lei"
+      },
+      {
+        "family": "Xue",
+        "given": "Guangtao"
+      },
+      {
+        "family": "Liu",
+        "given": "Shengyun"
+      }
+    ],
+    "title": "Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX ATC 2025",
+    "URL": "https://www.usenix.org/conference/atc25/presentation/huang-rongji",
+    "page": "923-942"
+  },
+  {
+    "id": "suredistrib",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Qiu",
+        "given": "Longfei"
+      },
+      {
+        "family": "Xiao",
+        "given": "Jingqi"
+      },
+      {
+        "family": "Shin",
+        "given": "Ji-Yong"
+      },
+      {
+        "family": "Shao",
+        "given": "Zhong"
+      }
+    ],
+    "title": "SureDistrib: Verifying Almost-Sure Termination of Composite Asynchronous Byzantine Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM on Programming Languages",
+    "URL": "https://flint.cs.yale.edu/flint/publications/suredistrib.pdf",
+    "DOI": "10.1145/3808293",
+    "page": "1152-1177",
+    "volume": "10",
+    "issue": "PLDI",
+    "number": "215"
+  },
+  {
+    "id": "ocior",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Jinyuan"
+      }
+    ],
+    "title": "OciorMVBA: Near-Optimal Error-Free Asynchronous MVBA",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2501.00214",
+    "URL": "https://arxiv.org/abs/2501.00214",
+    "DOI": "10.48550/arXiv.2501.00214"
+  },
+  {
+    "id": "prioritized",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Sony",
+        "given": "Nasit S"
+      },
+      {
+        "family": "Ding",
+        "given": "Xianzhong"
+      }
+    ],
+    "title": "Prioritized-MVBA: A New Approach to Design an Optimal Asynchronous Byzantine Agreement Protocol",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2406.03739",
+    "URL": "https://arxiv.org/abs/2406.03739",
+    "DOI": "10.48550/arXiv.2406.03739"
   }
 ]

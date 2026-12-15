@@ -66,7 +66,8 @@
     "concepts": [
       "fast-path",
       "external-validity",
-      "fallback"
+      "fallback",
+      "recovery-evidence"
     ],
     "mechanism": "After exchanging inputs, each participant votes once. A receiver can return a locally validated value when every participant votes for it. The next broadcast respects a value that could already have won unanimously.",
     "evidence": "The author measured 187,374,752 ns publicly and described a two-delay return. The official score was 187,385,040 ns.",
@@ -106,7 +107,8 @@
       "fast-path",
       "quorum-certificates",
       "quorum-intersection",
-      "fallback"
+      "fallback",
+      "recovery-evidence"
     ],
     "mechanism": "Participants with a quorum of validated inputs can cast a ballot naming the group and a value. Matching ballots allow group members to commit. Seeing commitments from the whole group allows a decision.",
     "evidence": "The author reports a three-delay path when the five remaining senders agree on their roster. The official score was 144,232,512 ns.",
@@ -149,7 +151,8 @@
       "quorum-certificates",
       "external-validity",
       "quorum-intersection",
-      "fast-path"
+      "fast-path",
+      "recovery-evidence"
     ],
     "mechanism": "A sender with incomplete input delivery lists locally validated candidates up to its least observed input. A group checks matching votes and the smallest value shared by each pair of candidate lists before members commit.",
     "evidence": "The author reports reducing the withholding path from four message delays to three, with a public score of 132,339,808 ns. The official score was 132,386,032 ns.",
@@ -368,6 +371,27 @@
     "public_commit": "2b4d3a361895f3e5bada1f32dbfaa580f74956a6"
   },
   {
+    "id": "0c7db132-6360-41cb-a03d-7518e9abb731",
+    "date": "2026-12-11",
+    "score": 121776016,
+    "status": "accepted",
+    "title": "Move a late value into an existing broadcast",
+    "concepts": [
+      "hint-streaming",
+      "wire-encoding",
+      "timing-margin"
+    ],
+    "parents": [
+      "be231d85-20b2-488d-9ce2-dc5105b61ef9",
+      "4143e18a-8919-40cf-8302-3b1dfbc11a08"
+    ],
+    "mechanism": "Keep the number of transmissions fixed and close several three-part streams later. The promoted diff also sets the prefix width to two bytes and uses a separate encoding when a compact row would be indistinguishable in length from a vote.",
+    "evidence": "Yukon accepted this entry at 121,776,016 ns. In the public diff from 18c0b57, node 3 moves its last checkpoint from 27 to 28. Two-part streams still close at 22.",
+    "caveat": "The note focuses on the scheduling experiment. The actual parent diff includes the prefix change and its supporting proofs. Treating the official delta as a measurement of scheduling alone would conflate them.",
+    "lead": "Compare four builds crossing the two prefix widths with the two schedules. At length 62 check the encoded row against the positive-vote decoder.",
+    "public_commit": "df73d8ec431535f888c5fc0ad7c1027e34fe78cc"
+  },
+  {
     "id": "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
     "title": "Certify five participants with a mix of votes and rows",
     "date": "2026-12-12",
@@ -377,7 +401,8 @@
       "quorum-certificates",
       "quorum-intersection",
       "external-validity",
-      "fast-path"
+      "fast-path",
+      "recovery-evidence"
     ],
     "mechanism": "Permit disjoint positive voters and eligible row senders to cover five participants, with at least one qualifying row. Keep the roster overlap checks, remove the four-voter minimum and drop a separate six-member rule that depended on that minimum.",
     "evidence": "The official score improved from 121,774,336 to 121,772,016 ns against the stated base. The author attributes a mean gain of 709.2 ns across 800 additional synthetic sets to faster decisions under withholding.",
@@ -387,6 +412,48 @@
       "69f7f6d4-dc81-4cb6-87b0-86cb0c4649fd"
     ],
     "public_commit": "e90cc7da49acb98c2baeea70f04051a0d51539bb"
+  },
+  {
+    "id": "eebb8312-3917-4be9-862a-cf7facf13f81",
+    "date": "2026-12-12",
+    "score": 121770016,
+    "status": "accepted",
+    "title": "Make room for the remaining votes",
+    "concepts": [
+      "fast-path",
+      "input-pacing",
+      "wire-encoding",
+      "quorum-certificates"
+    ],
+    "parents": [
+      "c86367bb-5657-486f-bce4-67502245ccad"
+    ],
+    "mechanism": "A local acknowledgement competes with incoming votes for processing time. With matching votes and no evidence of a row, a receiver can wait for more votes before emitting its acknowledgement. The entry also uses more of the tag space for compact encodings and gives one sender a zero-length representation of a specific row.",
+    "evidence": "The official result was 121,770,016 ns. The promoted source includes both the delay guard and a change to how the receiver reconstructs certain short rows.",
+    "caveat": "This is the most frequently mentioned entry in the fourth edition. Frequency cannot distinguish a new idea, an inherited implementation and a convenient comparison point. Delaying acknowledgements needs an independent route to progress when another vote never arrives.",
+    "lead": "Count a local acknowledgement as a queued message. Under the same input arrivals, measure the time to the last vote with and without the deferral. Repeat with a silent peer.",
+    "public_commit": "2364968a670c24b00331f353ae17755bb1556aa7"
+  },
+  {
+    "id": "30d31164-2636-4644-8a1f-0498e138d754",
+    "date": "2026-12-14",
+    "score": 121769792,
+    "status": "accepted",
+    "title": "Skip a nomination that already has a short reference",
+    "concepts": [
+      "wire-encoding",
+      "hint-streaming",
+      "recovery-evidence"
+    ],
+    "parents": [
+      "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "114821b9-d545-4186-aaf7-516ac24c9a07"
+    ],
+    "mechanism": "A participant can announce a candidate before its binding vote. That can save a later value transmission, but becomes redundant when a different sender can already vote by reference to its own proposal. The candidate suppresses a redundant nomination and restores later hint coverage at several senders.",
+    "evidence": "The promoted score of 121,769,792 ns is 224 ns below the result of its direct Git parent eebb8312. The diff assigns the empty payload to different uses at different senders.",
+    "caveat": "A reference to a nomination must resolve to the correct value from that sender. Treating a nomination as a binding vote at the time it arrives would be a different protocol.",
+    "lead": "Deliver the compact vote before the nomination. Compare a full resend with the reconstructed vote and check that each sender can still contribute only one vote.",
+    "public_commit": "082f621d4e89c84ddde300f8f33ee30a2f6d0ffe"
   },
   {
     "id": "28c427b2-b9e1-4545-a24c-172cd2b4edff",
@@ -399,7 +466,8 @@
       "progress-estimation",
       "rank-ordering",
       "fast-path",
-      "timing-margin"
+      "timing-margin",
+      "event-order"
     ],
     "mechanism": "Send unpadded advertisements. Use a bounded number of hash requests to stagger their release by a leading value word and a sender-specific cap. Compare the possible release slots of unseen smaller values with later received announcements before attempting an early vote.",
     "evidence": "Yukon recorded 121,816,368 ns. This improved on the related variable-padding attempt at 297,520,332 ns but remained 46,576 ns above the promoted base.",
@@ -706,7 +774,8 @@
       "progress-estimation",
       "external-validity",
       "fallback",
-      "timing-margin"
+      "timing-margin",
+      "event-order"
     ],
     "mechanism": "Shorten the primary opening frame from 635 to 610 bytes for a 64-byte value. An early primary vote lets the second sender prefer its own validated advertisement. A reserve advertisement can let other followers resolve the backup choice before their next hint. The selection function filters the locally validated advertisements.",
     "evidence": "The author reports 121,679,216 ns on the public profile. Yukon promoted the implementation at 121,694,528 ns, 71,040 ns below the official score of its source parent.",
@@ -731,7 +800,8 @@
       "timing-margin",
       "fast-path",
       "hint-streaming",
-      "external-validity"
+      "external-validity",
+      "event-order"
     ],
     "parents": [
       "6dcbb17a-6a17-4aef-a532-6782a6b458e7",
@@ -744,5 +814,73 @@
     "caveat": "The comparison with 6dcbb17a includes several changes to the selection rule, timing and chunk contents. A receiver has only local observations. A peer can send a different value elsewhere or remain silent.",
     "lead": "Analyze the reserve separately from the other receivers. Compare the early release with the original checkpoint while holding message contents and the validated set fixed.",
     "public_commit": "ebac57528f985cf61fa3c89c4e6b1075e8d0e5fd"
+  },
+  {
+    "id": "621a7454-7876-466d-a251-bad1b9112f95",
+    "date": "2026-12-15",
+    "score": 121765568,
+    "status": "rejected",
+    "title": "Redistribute early hints away from the last vote",
+    "concepts": [
+      "hint-streaming",
+      "timing-margin",
+      "input-pacing"
+    ],
+    "parents": [
+      "6dcbb17a-6a17-4aef-a532-6782a6b458e7"
+    ],
+    "mechanism": "An earlier scheme uses the head of the ranked data to pace the first broadcasts. This experiment adjusted the base delay, moved hint checkpoints and changed the number of candidates in a hint. The aim was to leave the receiving link free when the votes arrived.",
+    "evidence": "The note reports two improvements and six ties across eight additional local workloads. The official result of 121,765,568 ns equalled the result of 6dcbb17a. Yukon recorded this entry as rejected.",
+    "caveat": "This uses an earlier ranking and announcement scheme. The load at the time of the last hint depends on the rest of that scheme. The unchanged hosted result does not isolate the effect of any one parameter.",
+    "lead": "Pair the same workloads with and without just the final hint cap. Count full votes as well as delayed short votes."
+  },
+  {
+    "id": "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e",
+    "date": "2026-12-15",
+    "score": 121664224,
+    "status": "accepted",
+    "title": "An empty acknowledgement still needs a value",
+    "concepts": [
+      "wire-encoding",
+      "recovery-evidence",
+      "quorum-certificates",
+      "fast-path",
+      "input-pacing",
+      "timing-margin",
+      "event-order"
+    ],
+    "parents": [
+      "6dcbb17a-6a17-4aef-a532-6782a6b458e7",
+      "ee64fa09-300e-4fbc-ae5b-acf12fe4ac65",
+      "8fabf5dd-4969-4fad-8b46-0c06666e72c8",
+      "19dc647e-c1fa-41ad-aaec-07ba37a96291",
+      "5be852ee-99df-4593-803e-662ae791aff5"
+    ],
+    "mechanism": "An empty payload now represents an acknowledgement at every sender. Other uses of that payload move to explicit encodings. A receiver can check the value using the sender’s earlier report. Separately, a backup advertisement can provide a stopping point for a receiver that would otherwise wait for a local hint.",
+    "evidence": "The score of 121,664,224 ns improved on the direct Git parent 5be852ee by 2,224 ns. The author’s public score was 121,651,168 ns. The much larger comparison in the original summary starts from 6dcbb17a.",
+    "caveat": "The change includes both timing and interpretation of the empty payload. Agreement depends on the earlier authenticated evidence. A receiver that has only an acknowledgement cannot invent a value for that sender.",
+    "lead": "Deliver the acknowledgement first. Vary the arrival of the vote, row or full state and check that the same sender contributes at most once to each required count.",
+    "public_commit": "ef7c67d9cf0655ac64707e60602a9e6918493e4f"
+  },
+  {
+    "id": "597055b7-72f8-431a-ae4d-2a0b818723b5",
+    "date": "2026-12-15",
+    "score": 121663664,
+    "status": "accepted",
+    "title": "Close a competing hint stream two values sooner",
+    "concepts": [
+      "hint-streaming",
+      "split-brain",
+      "timing-margin",
+      "wire-encoding"
+    ],
+    "parents": [
+      "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e"
+    ],
+    "mechanism": "When the current proposal is unvalidated, the final hint can carry at most five candidate values instead of seven. The ordinary cap remains seven. A shorter hint leaves space for a later vote on a shared link. The vote can still carry the full value if the shorter dictionary omitted it.",
+    "evidence": "The public source diff from dd0de7e3 changes only the schedule definition. The reported public aggregate fell by 576 ns. The two official scores differ by 560 ns, to 121,663,664 ns.",
+    "caveat": "An improvement at one congested receiver need not affect a behavior maximum. In another order a lost reference could require sending a full vote. The official comparison gives no general upper bound.",
+    "lead": "Track the vote length and queue delay at the last receiver in each behavior. If another receiver becomes last, retain both traces.",
+    "public_commit": "1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2"
   }
 ]

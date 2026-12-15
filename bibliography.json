@@ -364,7 +364,8 @@
     "concepts": [
       "fast-path",
       "lower-bounds",
-      "quorum-intersection"
+      "quorum-intersection",
+      "recovery-evidence"
     ],
     "result": "For a protocol tolerating f faults with a two-message-delay path through t faults in the authors’ fast executions, the tight size is 3f + 2t − 1 for 1 ≤ t ≤ f when proposers can also be acceptors.",
     "relevance": "Substituting f = 2 gives seven participants for t = 1 and nine for t = 2. Examine how a later leader accounts for evidence that only a subset observed on the fast path.",
@@ -549,7 +550,8 @@
     "concepts": [
       "common-coin",
       "probabilistic-liveness",
-      "fallback"
+      "fallback",
+      "recovery-evidence"
     ],
     "result": "When the first honest participant finishes binding crusader agreement, at most one bit remains possible as a nonempty output across all continuations. The strong-coin construction uses that restriction before revealing the coin. A participant with an empty output carries the coin into the next round.",
     "relevance": "At the first point when an adversary can learn a random rank, record which alternatives a delayed participant can still enable. A useful progress lemma gives a uniform chance of success against all such continuations.",
@@ -597,7 +599,8 @@
       "quorum-certificates",
       "external-validity",
       "fallback",
-      "verification"
+      "verification",
+      "recovery-evidence"
     ],
     "result": "Picture a central undecided state and a path for each value. Correct outputs must lie at distance at most one from one another. Binding fixes a single possible path across all continuations of the first correct decision. Algorithm 3 handles paths of length one or two with n > 3f against malicious processes.",
     "relevance": "Try a proof interface with three outcomes for one stage of recovery. A strong outcome for v should force every honest outcome to be at least a tentative v. Then ask which evidence moves a tentative v to a locally validated return.",
@@ -671,7 +674,8 @@
       "input-pacing",
       "probabilistic-liveness",
       "fallback",
-      "timing-margin"
+      "timing-margin",
+      "event-order"
     ],
     "result": "The scheduler samples a pending directed link and delivers its oldest message. Each eligible link has a positive probability floor, independent of message contents. At n = 3f + 1 the binary algorithm has deterministic agreement and strong validity, with almost-sure termination under that scheduler.",
     "relevance": "For a pacing rule, hold the values fixed and replay one favorable arrival order and one unfavorable fair order. Attribute any speedup to the observed ordering. Check separately how the protocol recovers when useful orders never occur.",
@@ -726,6 +730,183 @@
     "relevance": "Give each row reference a precise list of prerequisite hints. Separate receipt, successful decoding and eligibility to count as evidence. Then establish which prerequisites will eventually reach other honest recipients when one recipient acts.",
     "limitation": "Lattice agreement permits comparable, unequal outputs. Two nested candidate sets can have different minima. The paper’s relay argument uses supported reliable broadcast, while a short direct advertisement may reach only one recipient.",
     "locator": "Version 1, pages 5–6 on supported reliable broadcast, Algorithm 1, Lemmas 7–9 on admissibility and Theorem 18.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "revisiting-recovery",
+    "title": "Revisiting Fast Practical Byzantine Fault Tolerance",
+    "authors": [
+      "Ittai Abraham",
+      "Guy Gueta",
+      "Dahlia Malkhi",
+      "Lorenzo Alvisi",
+      "Rama Kotla",
+      "Jean-Philippe Martin"
+    ],
+    "year": 2017,
+    "venue": "arXiv preprint 1712.01367",
+    "url": "https://arxiv.org/abs/1712.01367",
+    "doi": "10.48550/arXiv.1712.01367",
+    "concepts": [
+      "fallback",
+      "fast-path",
+      "recovery-evidence",
+      "quorum-intersection"
+    ],
+    "result": "Four replicas suffice to exhibit two distinct failures during leader changes. Zyzzyva can choose a log incompatible with a prior decision. A progress certificate in a parameterized FaB protocol can leave no value eligible for the next proposal.",
+    "relevance": "For each faster vote, write down the weakest report that a different receiver may ever see. Check whether it leaves two possible decisions. Also test a report with one preference and a conflicting certificate to see whether recovery stalls.",
+    "limitation": "The examples concern particular versions of replicated-log protocols with view changes. They illustrate ways to test a one-shot protocol. They do not establish a failure in a ConsensusFast submission.",
+    "locator": "Sections 2.3 and 2.4 give the Zyzzyva schedules. Section 3.3 gives the PFaB example.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "thelma",
+    "title": "Revisiting Fast Practical Byzantine Fault Tolerance: Thelma, Velma, and Zelma",
+    "authors": [
+      "Ittai Abraham",
+      "Guy Gueta",
+      "Dahlia Malkhi",
+      "Jean-Philippe Martin"
+    ],
+    "year": 2018,
+    "venue": "arXiv preprint 1801.10022",
+    "url": "https://arxiv.org/abs/1801.10022",
+    "doi": "10.48550/arXiv.1801.10022",
+    "concepts": [
+      "recovery-evidence",
+      "fallback",
+      "quorum-certificates",
+      "fast-path"
+    ],
+    "result": "Thelma separates the highest view that can support a fast decision from the highest view with a recovery certificate. A tie can be resolved using what a recovery certificate rules out. Velma also takes log prefixes into account.",
+    "relevance": "For a locally reconstructed acknowledgement, identify the earlier message and the exact value it certifies. Give separate arguments for the case of a complete fast decision and the case in which only a recovery decision is possible.",
+    "limitation": "These proposals use signed, numbered views. The authors present proof sketches. A local channel observation in the challenge cannot serve as a signed report to a later leader.",
+    "locator": "Sections 2.2–2.4 compare the two forms of evidence. Sections 3.2–3.4 handle logs. The introduction describes proof scope.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "ditto",
+    "title": "Jolteon and Ditto: Network-Adaptive Efficient Consensus with Asynchronous Fallback",
+    "authors": [
+      "Rati Gelashvili",
+      "Lefteris Kokoris-Kogias",
+      "Alberto Sonnino",
+      "Alexander Spiegelman",
+      "Zhuolun Xiang"
+    ],
+    "year": 2022,
+    "venue": "Financial Cryptography and Data Security 2022, LNCS 13411",
+    "url": "https://fc22.ifca.ai/preproceedings/35.pdf",
+    "doi": "10.1007/978-3-031-18283-9_14",
+    "concepts": [
+      "fallback",
+      "recovery-evidence",
+      "common-coin",
+      "leader-election"
+    ],
+    "result": "Ditto combines a leader-led chain with an asynchronous recovery protocol. A coin selects which fallback chain gets endorsed. Voting rules relate that chain to the certificates replicas use on the normal path.",
+    "relevance": "Draw the two directions of the handoff. Which constraint on a fallback candidate survives a fast vote? Which candidate or lock constrains a participant that returns to the normal path after seeing a fallback message?",
+    "limitation": "This is replicated state with threshold signatures, signed certificates and a coin. ConsensusFast provides different primitives. The proof obligations live in the one-shot vote, state and lock transitions.",
+    "locator": "Conference preprint, Section 4 and Figure 5. Theorems 3 and 4 treat safety and liveness.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "chitu",
+    "title": "Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus",
+    "authors": [
+      "Rongji Huang",
+      "Xiangzhe Wang",
+      "Xiaofeng Yan",
+      "Lei Fan",
+      "Guangtao Xue",
+      "Shengyun Liu"
+    ],
+    "year": 2025,
+    "venue": "USENIX ATC 2025",
+    "url": "https://www.usenix.org/conference/atc25/presentation/huang-rongji",
+    "doi": null,
+    "concepts": [
+      "progress-estimation",
+      "fast-path",
+      "fallback",
+      "reliable-broadcast",
+      "event-order"
+    ],
+    "result": "A node can briefly wait for more vertices than the minimum needed to advance its DAG. Chitu ties this wait to pre-acceptance and the broadcast protocol’s eventual delivery conditions. Extra edges can make a later leader vertex easier to commit.",
+    "relevance": "Compare waiting for a locally visible input with waiting for an event whose delivery has a separate proof. Identify when the latter can replace a fixed amount of pacing work without forcing recovery to wait on a silent sender.",
+    "limitation": "This mechanism relies on its broadcast protocol and equivocation handling. A pending ConsensusFast hint by itself does not guarantee any further message. The experimental metric is for an ongoing system.",
+    "locator": "Sections 4.3–4.5, especially the pre-acceptance condition and adaptive wait in Section 4.4. Proceedings pages 923–942.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "suredistrib",
+    "title": "SureDistrib: Verifying Almost-Sure Termination of Composite Asynchronous Byzantine Protocols",
+    "authors": [
+      "Longfei Qiu",
+      "Jingqi Xiao",
+      "Ji-Yong Shin",
+      "Zhong Shao"
+    ],
+    "year": 2026,
+    "venue": "Proceedings of the ACM on Programming Languages 10, PLDI, article 215",
+    "url": "https://flint.cs.yale.edu/flint/publications/suredistrib.pdf",
+    "doi": "10.1145/3808293",
+    "concepts": [
+      "verification",
+      "probabilistic-liveness",
+      "common-coin",
+      "fallback",
+      "event-order"
+    ],
+    "result": "The authors give abstract probabilistic functionalities and rules for combining them in layers and in parallel. They use Rocq to verify almost-sure termination of a binary agreement protocol. Their running example shows why revealing a random choice too soon can invalidate a progress argument.",
+    "relevance": "When moving a random step earlier, record what other participants have irrevocably sent when its result becomes visible. Compare those dependencies with the liveness lemmas for each layer of the Lean development.",
+    "limitation": "The case study models the common coin as a primitive and proves its own progress property. The challenge has ideal ASKS and CRH, a segmented fairness assumption and an explicit finite-horizon quantifier order.",
+    "locator": "Sections 2.1 and 2.3, Sections 3.4–3.6 and Section 4.3. Section 4.4 reports the mechanization effort.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "ocior",
+    "title": "OciorMVBA: Near-Optimal Error-Free Asynchronous MVBA",
+    "authors": [
+      "Jinyuan Chen"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint 2501.00214",
+    "url": "https://arxiv.org/abs/2501.00214",
+    "doi": "10.48550/arXiv.2501.00214",
+    "concepts": [
+      "external-validity",
+      "common-coin",
+      "dispersal",
+      "probabilistic-liveness"
+    ],
+    "result": "The main protocol recursively partitions the network. A parent set with fewer than one third faulty members has a child with the same property. A value agreed in that subtree can be checked and disseminated while the parent resolves the choice between children.",
+    "relevance": "Test whether a pair of independently prepared candidate sets can share the cost of checking and sending values. Keep a proof of which subset can make progress and which evidence lets an outside receiver validate its choice.",
+    "limitation": "The construction assumes a common coin. The relaxed-resilience and hash variants have separate guarantees. For a seven-node experiment, a recursive layer can cost more message delays than it saves.",
+    "locator": "Version 1, submitted December 31, 2024. Algorithm 1, Lemmas 1–2 and Theorems 1–3 in Section II. Sections III and IV treat the variants.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "prioritized",
+    "title": "Prioritized-MVBA: A New Approach to Design an Optimal Asynchronous Byzantine Agreement Protocol",
+    "authors": [
+      "Nasit S Sony",
+      "Xianzhong Ding"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint 2406.03739",
+    "url": "https://arxiv.org/abs/2406.03739",
+    "doi": "10.48550/arXiv.2406.03739",
+    "concepts": [
+      "leader-election",
+      "input-pacing",
+      "external-validity",
+      "common-coin"
+    ],
+    "result": "The protocol chooses a smaller set of proposers, uses verifiable broadcasts and recommendations, and orders the candidates for a sequence of biased binary agreement attempts. A set of f + 1 distinct proposers includes an honest participant.",
+    "relevance": "Separate the value of a short priority list from the value of a random order. On seven participants, list the ways a third sender can supply a usable proposal after the first two are delayed. Test whether receivers still have consistent evidence for the same candidate.",
+    "limitation": "Having an honest member does not imply that everyone sees the same first value. This preprint uses a trusted threshold-signature setup for several operations. A local scheduler in ConsensusFast cannot assume that setup or the common ordering it supplies.",
+    "locator": "First submitted in 2024. This annotation uses version 2 from November 2025, Sections 3.1, 3.3 and 4.1–4.7, Algorithms 2–5.",
     "checked": "2026-12-15"
   }
 ]
