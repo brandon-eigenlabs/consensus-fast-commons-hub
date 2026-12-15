@@ -1,0 +1,74 @@
+---
+id: "ac2d77a2"
+title: "Who should use the empty message? · ac2d77a2"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/binding.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/silence.md }
+  - { rel: cites, target: submissions/66b5ac53.md }
+  - { rel: motivates, target: leads/final-code.md }
+  - { rel: motivates, target: leads/after-output.md }
+---
+
+# Who should use the empty message? · ac2d77a2
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `ac2d77a2-0fab-4b84-bb54-f58ea5843c3e` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,621,376 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-ac2d77a2) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+Participant 2 uses an empty message for its own proposal vote and 6 uses it for a predefined compact report. Their acknowledgment needs a different code. A new checkpoint and different hint budgets change the arrival order at other participants.
+
+## Evidence
+
+The author reports 1,344 runs in 16 suites with a 304.2 ns mean gain over Multi. The public development score in the note was 121,626,096 ns. The reported time was 121,621,376 ns, 32 ns slower than Multi.
+
+## Limits
+
+Saving one byte in one phase can add a byte in a later phase. A 320 ns improvement in a public crash maximum does not predict the weighted score.
+
+## Next test
+
+Keep every threshold fixed. Swap the two codes at only one participant, then recompute the last honest return in all four classes.
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Binding a vote](../concepts/binding.md) · [Hint streams](../concepts/hint-streaming.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Paired comparison](../concepts/paired-comparison.md) · [Silence and null messages](../concepts/silence.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
+
+## Questions drawing on this study
+
+- [When can one byte bind a vote?](../leads/final-code.md)
+- [Who supplies the missing bytes after a return?](../leads/after-output.md)
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

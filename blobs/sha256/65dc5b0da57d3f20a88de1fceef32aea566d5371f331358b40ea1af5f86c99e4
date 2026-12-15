@@ -1,0 +1,849 @@
+{
+  "schema": "cf-phase-1",
+  "source": "Independent first-wave model on a finite family of synthetic schedules. No production measurements.",
+  "units": "Nanoseconds after subtracting one propagation delay and a common initialization offset. Widths include the network header.",
+  "committee": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "vector_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "model": {
+    "primary_ns": 203000,
+    "primary_bytes": 136,
+    "serialization_ns_per_byte": 80,
+    "sharing_bytes": 135,
+    "sharing_passes": 2,
+    "full_sharing_ns": 129600,
+    "ordinary_advertisement_floors_ns": [
+      190500,
+      190500,
+      183000,
+      183000,
+      190500,
+      190500
+    ],
+    "checkpoints_ns": [
+      261600,
+      261600,
+      341600,
+      381600,
+      301600,
+      301600
+    ],
+    "service_ns": 40000
+  },
+  "gaps": [
+    {
+      "index": 1,
+      "formula": "D2 + 240*w2 - 132000",
+      "motion_factor": 1
+    },
+    {
+      "index": 2,
+      "formula": "172000 - D2 - 480*w2",
+      "motion_factor": 1
+    },
+    {
+      "index": 3,
+      "formula": "D2 - D5 + 400*(w2 - w5)",
+      "motion_factor": 2
+    },
+    {
+      "index": 4,
+      "formula": "D5 + 560*w5 - 172000",
+      "motion_factor": 1
+    },
+    {
+      "index": 5,
+      "formula": "D5 + 480*w5 - D2 - 400*w2",
+      "motion_factor": 2
+    },
+    {
+      "index": 6,
+      "formula": "D5 + 240*w5 - 132000",
+      "motion_factor": 1
+    },
+    {
+      "index": 7,
+      "formula": "D3 + 240*w3 - 132000",
+      "motion_factor": 1
+    },
+    {
+      "index": 8,
+      "formula": "D3 + 320*w3 - D2 - 320*w2",
+      "motion_factor": 2
+    },
+    {
+      "index": 9,
+      "formula": "D4 + 240*w4 - 132000",
+      "motion_factor": 1
+    },
+    {
+      "index": 10,
+      "formula": "D4 + 400*w4 - D2 - 400*w2",
+      "motion_factor": 2
+    },
+    {
+      "index": 11,
+      "formula": "132000 - min(D3,D4) - 80*(w3 + w4 + 136)",
+      "motion_factor": 1
+    }
+  ],
+  "schedules": {
+    "reference": {
+      "start_ns": [
+        97500,
+        101500,
+        96500,
+        96500,
+        104000,
+        104000
+      ],
+      "bytes": [
+        136,
+        136,
+        156,
+        156,
+        136,
+        136
+      ],
+      "gaps_ns": [
+        2140,
+        5220,
+        -2500,
+        8160,
+        13380,
+        4640,
+        1940,
+        1400,
+        1940,
+        3000,
+        -340
+      ],
+      "margins_ns": [
+        2140,
+        5220,
+        -1250,
+        8160,
+        6690,
+        4640,
+        1940,
+        700,
+        1940,
+        1500,
+        -340
+      ],
+      "minimum_ns": -1250
+    },
+    "first_adjustment": {
+      "start_ns": [
+        97500,
+        101000,
+        96000,
+        96500,
+        99500,
+        104000
+      ],
+      "bytes": [
+        136,
+        136,
+        156,
+        156,
+        136,
+        136
+      ],
+      "gaps_ns": [
+        1640,
+        5720,
+        1500,
+        3660,
+        9380,
+        140,
+        1440,
+        1400,
+        1940,
+        3500,
+        160
+      ],
+      "margins_ns": [
+        1640,
+        5720,
+        750,
+        3660,
+        4690,
+        140,
+        1440,
+        700,
+        1940,
+        1750,
+        160
+      ],
+      "minimum_ns": 140
+    },
+    "spaced": {
+      "start_ns": [
+        97500,
+        102000,
+        96500,
+        95000,
+        100500,
+        104000
+      ],
+      "bytes": [
+        136,
+        136,
+        158,
+        158,
+        136,
+        136
+      ],
+      "gaps_ns": [
+        2640,
+        4720,
+        1500,
+        4660,
+        9380,
+        1140,
+        2420,
+        1540,
+        920,
+        1800,
+        840
+      ],
+      "margins_ns": [
+        2640,
+        4720,
+        750,
+        4660,
+        4690,
+        1140,
+        2420,
+        770,
+        920,
+        900,
+        840
+      ],
+      "minimum_ns": 750
+    }
+  },
+  "grid": {
+    "axes_inclusive_start_stop_step": {
+      "D2": [
+        98500,
+        103500,
+        500
+      ],
+      "D3": [
+        94000,
+        98000,
+        500
+      ],
+      "D4": [
+        93500,
+        99500,
+        500
+      ],
+      "D5": [
+        97500,
+        101500,
+        500
+      ],
+      "w2": [
+        136,
+        143,
+        1
+      ],
+      "w3": [
+        146,
+        168,
+        1
+      ],
+      "w4": [
+        144,
+        164,
+        1
+      ],
+      "w5": [
+        136,
+        144,
+        1
+      ]
+    },
+    "size": 402810408,
+    "threshold_ns": 700,
+    "screened_in": 190953,
+    "minimum_margin_histogram": [
+      [
+        700,
+        61045
+      ],
+      [
+        710,
+        2895
+      ],
+      [
+        720,
+        9738
+      ],
+      [
+        730,
+        5062
+      ],
+      [
+        740,
+        1479
+      ],
+      [
+        750,
+        36032
+      ],
+      [
+        760,
+        2689
+      ],
+      [
+        770,
+        2476
+      ],
+      [
+        780,
+        6075
+      ],
+      [
+        790,
+        1153
+      ],
+      [
+        800,
+        23038
+      ],
+      [
+        810,
+        661
+      ],
+      [
+        820,
+        3013
+      ],
+      [
+        830,
+        302
+      ],
+      [
+        840,
+        4829
+      ],
+      [
+        850,
+        9007
+      ],
+      [
+        860,
+        7859
+      ],
+      [
+        870,
+        210
+      ],
+      [
+        880,
+        6086
+      ],
+      [
+        890,
+        419
+      ],
+      [
+        900,
+        2841
+      ],
+      [
+        910,
+        440
+      ],
+      [
+        920,
+        61
+      ],
+      [
+        930,
+        160
+      ],
+      [
+        940,
+        458
+      ],
+      [
+        950,
+        1497
+      ],
+      [
+        960,
+        259
+      ],
+      [
+        970,
+        34
+      ],
+      [
+        980,
+        75
+      ],
+      [
+        990,
+        33
+      ],
+      [
+        1000,
+        650
+      ],
+      [
+        1020,
+        61
+      ],
+      [
+        1040,
+        89
+      ],
+      [
+        1050,
+        132
+      ],
+      [
+        1060,
+        4
+      ],
+      [
+        1070,
+        2
+      ],
+      [
+        1080,
+        2
+      ],
+      [
+        1090,
+        8
+      ],
+      [
+        1100,
+        42
+      ],
+      [
+        1110,
+        2
+      ],
+      [
+        1120,
+        12
+      ],
+      [
+        1130,
+        1
+      ],
+      [
+        1140,
+        22
+      ]
+    ],
+    "above_750": 74702,
+    "above_750_passing_queue_filter": 0,
+    "screened_at_750": 36032,
+    "queue_filter": "Preserve the nominal handler bound and all positive votes of the first adjustment at the required roles. Keep the earlier three-advertisement votes and the new first row for the five-copy race. Preserve modeled first-wave compatibility at the nominal point and all 128 independent launch endpoints of radius 700 ns."
+  },
+  "checks": {
+    "type": "Finite endpoints only for complete queues. The formulas give continuous shift margins only for the listed gaps.",
+    "schedules": {
+      "ordinary": 1,
+      "silent_pair": 21,
+      "partial_pair": 630,
+      "two_copies": 630
+    },
+    "independent_shifts": 7,
+    "corner_count_per_radius": 128,
+    "full_queue_radii_ns": [
+      700,
+      749
+    ],
+    "failed_support_checks": [
+      0,
+      0
+    ],
+    "nominal_reference_to_spaced_changes": [
+      {
+        "senders": [
+          3,
+          4
+        ],
+        "receiver": 1,
+        "reference_row": [],
+        "reference_handler": 4,
+        "spaced_row": [],
+        "spaced_handler": 3,
+        "schedules": 4
+      },
+      {
+        "senders": [
+          3,
+          4
+        ],
+        "receiver": 2,
+        "reference_row": [],
+        "reference_handler": 4,
+        "spaced_row": [],
+        "spaced_handler": 3,
+        "schedules": 6
+      },
+      {
+        "senders": [
+          3,
+          4
+        ],
+        "receiver": 6,
+        "reference_row": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "reference_handler": 1,
+        "spaced_row": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "spaced_handler": 1,
+        "schedules": 4
+      },
+      {
+        "senders": [
+          2,
+          5
+        ],
+        "receiver": 6,
+        "reference_row": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "reference_handler": 1,
+        "spaced_row": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "spaced_handler": 1,
+        "schedules": 4
+      }
+    ],
+    "tie_at_750": "Sender 2 reaches receiver 6 with sender 5. Sorting uplink ties by sender can change the first row. Both rows remain compatible in that example.",
+    "support_only_at_larger_radii": [
+      {
+        "radius_ns": 750,
+        "corners_with_conflicts": 0,
+        "conflicts": 0
+      },
+      {
+        "radius_ns": 770,
+        "corners_with_conflicts": 0,
+        "conflicts": 0
+      },
+      {
+        "radius_ns": 771,
+        "corners_with_conflicts": 32,
+        "conflicts": 352
+      },
+      {
+        "radius_ns": 780,
+        "corners_with_conflicts": 32,
+        "conflicts": 352
+      },
+      {
+        "radius_ns": 800,
+        "corners_with_conflicts": 32,
+        "conflicts": 352
+      }
+    ],
+    "differences_at_771": "Across the 128 endpoints, 32 have at least one loss of modeled first-wave agreement. A loss counts one recipient in one schedule. No claim about final agreement follows."
+  },
+  "examples": [
+    {
+      "path": "Three advertisements at receiver 1",
+      "senders": [
+        3,
+        4
+      ],
+      "audience": [
+        0,
+        1
+      ],
+      "receiver": 1,
+      "trace": {
+        "reference": [
+          [
+            "advertisement 3",
+            238580
+          ],
+          [
+            "advertisement 4",
+            251060
+          ],
+          [
+            "checkpoint",
+            261600
+          ],
+          [
+            "advertisement 0",
+            261940
+          ]
+        ],
+        "first_adjustment": [
+          [
+            "advertisement 3",
+            238080
+          ],
+          [
+            "advertisement 4",
+            250560
+          ],
+          [
+            "advertisement 0",
+            261440
+          ],
+          [
+            "checkpoint",
+            261600
+          ]
+        ],
+        "spaced": [
+          [
+            "advertisement 3",
+            237240
+          ],
+          [
+            "advertisement 4",
+            249880
+          ],
+          [
+            "advertisement 0",
+            260760
+          ],
+          [
+            "checkpoint",
+            261600
+          ]
+        ]
+      }
+    },
+    {
+      "path": "First advertisement at receiver 6",
+      "senders": [
+        2,
+        5
+      ],
+      "audience": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "receiver": 6,
+      "trace": {
+        "reference": [
+          [
+            "advertisement 2",
+            274780
+          ],
+          [
+            "advertisement 5",
+            285660
+          ],
+          [
+            "advertisement 0",
+            296540
+          ],
+          [
+            "checkpoint",
+            301600
+          ]
+        ],
+        "first_adjustment": [
+          [
+            "advertisement 5",
+            272780
+          ],
+          [
+            "advertisement 2",
+            283660
+          ],
+          [
+            "advertisement 0",
+            294540
+          ],
+          [
+            "checkpoint",
+            301600
+          ]
+        ],
+        "spaced": [
+          [
+            "advertisement 5",
+            273780
+          ],
+          [
+            "advertisement 2",
+            284660
+          ],
+          [
+            "advertisement 0",
+            295540
+          ],
+          [
+            "checkpoint",
+            301600
+          ]
+        ]
+      },
+      "endpoint_ns": [
+        -750,
+        -750,
+        -750,
+        -750,
+        -750,
+        750,
+        -750
+      ],
+      "endpoint_spaced": [
+        [
+          "advertisement 2",
+          274530
+        ],
+        [
+          "advertisement 5",
+          285410
+        ],
+        [
+          "advertisement 0",
+          296290
+        ],
+        [
+          "checkpoint",
+          301600
+        ]
+      ]
+    },
+    {
+      "path": "Order reversal at receiver 4",
+      "senders": [
+        0,
+        1
+      ],
+      "audience": [
+        4
+      ],
+      "receiver": 4,
+      "trace": {
+        "reference": [
+          [
+            "advertisement 1",
+            236980
+          ],
+          [
+            "advertisement 0",
+            269460
+          ],
+          [
+            "advertisement 2",
+            285500
+          ],
+          [
+            "advertisement 3",
+            297980
+          ]
+        ],
+        "first_adjustment": [
+          [
+            "advertisement 1",
+            236480
+          ],
+          [
+            "advertisement 0",
+            268960
+          ],
+          [
+            "advertisement 2",
+            285000
+          ],
+          [
+            "advertisement 3",
+            297480
+          ]
+        ],
+        "spaced": [
+          [
+            "advertisement 1",
+            236980
+          ],
+          [
+            "advertisement 0",
+            269460
+          ],
+          [
+            "advertisement 2",
+            286000
+          ],
+          [
+            "advertisement 3",
+            298640
+          ]
+        ]
+      },
+      "endpoint_ns": [
+        -771,
+        -771,
+        771,
+        -771,
+        -771,
+        -771,
+        -771
+      ],
+      "endpoint_spaced": [
+        [
+          "advertisement 1",
+          236209
+        ],
+        [
+          "advertisement 0",
+          268689
+        ],
+        [
+          "advertisement 3",
+          288529
+        ],
+        [
+          "advertisement 2",
+          299409
+        ]
+      ]
+    }
+  ]
+}
