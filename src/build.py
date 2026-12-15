@@ -27,6 +27,13 @@ leads=get('leads.json')
 mentions=get('mentions.json')['edges']
 assert len(scores["rows"])+len(leads)+len(research)+len(topics)==len(graph)
 d=dict(edition=code,approval=approval,digest=edition,snapshot=scores['captured'],papers=research,studies=studies,questions=leads,topics=topics,submissions=scores['rows'],mentions=[[r['from'][:8],r['to'][:8],r['match']] for r in mentions])
+if ed>=9:
+ e=get('reference-example.json')
+ assert e['vote']=='B' and e['cases']==2048 and list(e['values'])==list('ABC')
+ assert e['entries'][e['index']]==e['values']['B']
+ assert e['entries'][e['fragment']['slot']][64:]+e['fragment']['tail']==e['values']['B']
+ assert [next(i for i in range(1,65) if e['values'][k][:2*i]!=e['values']['B'][:2*i]) for k in 'AC']==[5,33]
+ d['decoding']=e
 if ed>=8:
  o=get('opening.json')
  assert len(o['public']['multi']['behaviours'])==4

@@ -230,3 +230,40 @@ summary{cursor:pointer;font-weight:560;color:var(--green)}
  #pipe strong{font-size:15px}
  .onset .patterns{gap:12px}
 }
+
+.dform{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:18px}
+.dform fieldset{margin:0;min-width:0;border:0;padding:0}
+.dform legend,.dform .arrival,.byteheading{font-size:14px;font-weight:600}
+.dform label{cursor:pointer}
+.dform fieldset label{display:inline-flex;gap:5px;font-size:17px;align-items:center;padding:11px 17px 6px 0}
+.dform input{width:18px;height:18px;accent-color:var(--green);margin:0}
+.dform select{display:block;color:var(--ink);margin-top:6px;width:100%;font:16px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+.byteheading{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px}
+#plen{font:600 14px var(--mono)}
+#nbytes{margin:9px 0 0;width:100%;accent-color:var(--green);cursor:pointer}
+.decode .patterns{row-gap:0}
+#answers{display:grid;gap:6px;margin-top:13px}
+.codec{display:grid;grid-template-columns:136px auto;align-items:baseline;gap:11px;padding:10px 14px;border-radius:6px}
+.codec>span{color:var(--grey);font-size:14px}
+.codec strong{display:block;font-size:16px}
+.codec small{display:block;font-size:14px}
+.codec.ok{background:var(--pale)}
+.codec.later{background:#e9ece9}
+.codec.caution{background:#f6e3d7}
+.hintslot{display:grid;grid-template-columns:62px 1fr 1fr 80px;align-items:center;text-align:center;gap:3px;margin-bottom:5px;font-size:15px}
+.hintslot b{text-align:left}
+.hintslot span{padding:6px;border:1px dashed #bdc7c3;border-radius:4px}
+.hintslot.sent span{background:var(--deep);color:#fff;border-color:var(--deep)}
+.hintslot small{color:var(--grey)}
+@media(max-width:610px){
+ .dform,.codec{grid-template-columns:1fr;gap:3px}
+ .dform select{max-width:100%}
+ .dform fieldset label{padding:7px 17px 8px 0}
+ .hintslot{grid-template-columns:42px 1fr 1fr 56px;font-size:13px}
+ .hintslot span{padding:6px 0}
+ .hintslot small{font-size:11px}
+ .decode{padding:13px}
+ .decode .patterns{font-size:13px;gap:0 13px}
+ .codec{padding:8px 12px}
+ .byteheading{flex-wrap:wrap}
+}

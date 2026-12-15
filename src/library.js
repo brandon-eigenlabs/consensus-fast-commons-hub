@@ -198,6 +198,70 @@ function bindLab() {
  });
  both.value=position([0,1]);other.value=position(examples.one);draw();
 }
+function decode() {
+ return '<div class="eyebrow">Interactive example · Side information</div><h1>What does the vote mean?</h1>'+
+ '<p class="lede">The sender chose B. Three 64-byte values share the same first four bytes. Change what the receiver knows and compare a local lookup with two ways to recover the original vote.</p>'+
+ '<section class="bench decode" aria-label="Vote and hint controls">'+
+ '<div class="dform"><fieldset id="known"><legend>Locally validated</legend>'+
+ ['A','B','C'].map(k=>'<label><input type="checkbox" id="has'+k+'" checked> '+k+'</label>').join('')+'</fieldset>'+
+ '<label class="arrival">Table delivered<select id="delivered"><option value="0">No entries</option><option value="1">Slot 0</option><option value="2" selected>Slots 0 and 1</option><option value="3">All three slots</option></select></label></div>'+
+ '<div class="patterns"><button data-sample="trap">One misleading match</button><button data-sample="half">An early vote</button><button data-sample="full">Everything available</button></div>'+
+ '<div class="byteheading"><label for="nbytes">Prefix used for lookup</label><output for="nbytes" id="plen"></output></div>'+
+ '<input id="nbytes" type="range" min="1" max="64" value="4" step="1" aria-label="Prefix length in bytes">'+
+ '<div class="patterns" aria-label="Example lengths">'+[4,5,32,33,64].map(i=>'<button data-plen="'+i+'">'+i+' bytes</button>').join('')+'</div>'+
+ '<div id="answers" aria-live="polite"></div></section>'+
+ '<h2>How each comparison works</h2><p>The fifth byte separates A from B. The first 32 bytes of B and C agree. Byte 33 separates them. A prefix can help choose a proposal, even when it leaves the meaning of another person’s vote uncertain.</p>'+
+ '<div id="parts" aria-label="Contents of the shared table"></div>'+
+ '<p>The sender publishes one fixed sequence. The whole reference reads slot 2. The partial one takes the last 32 bytes of slot 1 and appends the last 32 bytes of B from the vote. Slots start at zero. The table deliberately contains both encodings for comparison.</p>'+
+ '<p>This example assumes an honest sender and a fixed table. In an agreement protocol a faulty sender can equivocate. The evidence rule has to handle that separately. Recovering the bytes also leaves the requirement to validate the value before deciding.</p>'+
+ menu([route(wiki+'side-information.md','Read the worked example','Follow the proof obligations and the exact synthetic data.'),route('#c/confusability','Which values can be confused?','Find papers and tests about recovering a full value.'),route('#q/hint-ambiguity','Try another delivery order','Change a hint table while keeping the short code fixed.')]);
+}
+function bindDecode() {
+ const d=data.decoding;
+ const val=d.values, key=d.vote, target=val[key], f=d.fragment;
+ const labels=Object.keys(val);
+ const row=(label,s,t,flag)=>'<div class="codec '+flag+'"><span>'+esc(label)+'</span><div><strong>'+esc(s)+'</strong><small>'+esc(t)+'</small></div></div>';
+ function render() {
+  const n=Number(el('nbytes').value),received=Number(el('delivered').value);
+  const known=labels.filter(k=>el('has'+k).checked);
+  const prefix=target.slice(0,2*n);
+  const matches=known.filter(k=>val[k].startsWith(prefix));
+  const full=d.entries.slice(0,received);
+  const exact=full[d.index];
+  const frag=full[f.slot]?.slice(2*f.offset,2*(f.offset+f.count));
+  const joined=frag && frag+f.tail;
+  el('plen').value=n+' byte'+(n===1?'':'s');
+  const out=el('answers');
+  out.dataset.matches=matches.join('');
+  out.dataset.whole=exact===target?'B':'';
+  out.dataset.partial=joined===target?'B':'';
+  out.dataset.valid=String(known.includes(key));
+  const single=matches.length===1;
+  const local=single ? (matches[0]===key ? 'Correct here. A different local set can change the answer.' : 'The sender chose B. The only local match is misleading.') : (matches.length?'Several local candidates fit the same bytes.':'No validated value starts with these bytes.');
+  function recover(name,raw,slot) {
+   if(!raw)return row(name,'Waiting for slot '+slot,'The reference cannot yet be resolved.','later');
+   if(raw!==target)throw Error('Inconsistent reference example');
+   return row(name,'Recovered B',known.includes(key)?'The complete value is locally valid.':'B is still missing from the validation set.',known.includes(key)?'ok':'later');
+  }
+  out.innerHTML=row('Prefix lookup',matches.length?(single?'Only ':'Matches ')+matches.join(', '):'No match',local,single&&matches[0]===key?'ok':'caution')+
+   recover('Whole reference',exact,d.index)+recover('Partial reference',joined,f.slot);
+  const rows=[['A · first','A · last'],['A · first','B · first'],['B · first','B · last']];
+  el('parts').innerHTML=rows.map((slot,i)=>'<div class="hintslot '+(i<received?'sent':'late')+'"><b>Slot '+i+'</b>'+slot.map(t=>'<span>'+esc(t)+'</span>').join('')+'<small>'+(i<received?'Received':'Pending')+'</small></div>').join('');
+ }
+ el('nbytes').oninput=render;
+ el('delivered').onchange=render;
+ for(const k of labels)el('has'+k).onchange=render;
+ for(const b of document.querySelectorAll('[data-plen]'))b.onclick=()=>{el('nbytes').value=b.dataset.plen;render();};
+ for(const b of document.querySelectorAll('[data-sample]'))b.onclick=()=>{
+  const sample=b.dataset.sample;
+  for(const k of labels)el('has'+k).checked=sample!=='trap'||k==='A';
+  el('delivered').value=sample==='full'?'3':'2';
+  el('nbytes').value=sample==='full'?'33':'4';
+  render();
+ };
+ render();
+}
+
 function opening() {
  return '<div class="eyebrow">Interactive example · Input pacing</div><h1>Two nanoseconds can change a vote</h1>'+
  '<p class="lede">At receiver 1 a pair of advertisements can arrive before the primary. An ascending pair allows a vote for the backup. A descending pair makes this receiver wait.</p>'+
@@ -371,6 +435,7 @@ function home() {
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
+ ...(data.decoding?[route('#decode','What does a short vote mean?','Compare three encodings as hints arrive or local values change.'),route(wiki+'four-acks.md','Can one remote receiver skip a confirmation?','Test a four-acknowledgment shortcut against two ordinary decisions.')]:[]),
  ...(data.opening?[route('#opening','How two nanoseconds change a vote','Shift a sender’s timing and watch which participant speaks first.'),route(wiki+'acknowledgments.md','Can four reports justify an early reply?','Examine the Lean lemmas and a counterexample for a different sender.')]:[]),
  ...(data.topics.indistinguishability?[route('#waves','Replay a two-wave decision','Choose three witnesses and follow one recovery outcome across two possible decisions.')]:[]),
  ...(data.sets?[route('#sets','Would a witness survive recovery?','Compare two interpretations of a short report, then add the next view.')]:[]),
@@ -420,16 +485,17 @@ function show() {
  const key=active(),r=index.get(key);
  browse(false);
  const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
- const article=!r ? (key==='home'?home():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const article=!r ? (key==='home'?home():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
- const extra=data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
+ const extra=data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
  el('view').innerHTML=trail+article+extra+foot();
  if(key==='sets' && data.sets) bindSets();
  if(key==='opening' && data.opening) bindOpening();
+ if(key==='decode' && data.decoding) bindDecode();
  if(key==='waves' && data.topics.indistinguishability) bindWaves();
  if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};
