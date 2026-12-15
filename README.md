@@ -1,8 +1,8 @@
 # ConsensusFast research library
 
-**Edition 010** · 84 papers · 67 case studies · 38 concepts · 36 research questions
+**Edition 011** · 91 papers · 69 case studies · 42 concepts · 39 research questions
 
-[Compare paired runs](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/010/#pairs). Check when a faster mean hides slower individual outcomes. Follow [six hint schedules](paired.md), [mixed reports and pacing](mixed.md) and [a bound for one earlier relay](relay-floor.md).
+[Compare two official results with their public runs](settlement.md). Then [test a backup certificate](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/011/#switches) against a rival claim or [read the recovery counterexample](switches.md).
 
 [How the frontier moved](history.md) · [Comparing theorems](reading.md) · [Proof obligations](evidence.md) · [When to close a hint stream](hint-experiment.md)
 
@@ -45,7 +45,10 @@
 - [What recovery must remember](recovery.md)
 - [How early can one relay help?](relay-floor.md)
 - [How many groups can use the same report?](rosters.md)
+- [When a faster public run loses on the official workload](settlement.md)
 - [When does a short reference identify a vote?](side-information.md)
+- [Can the primary save its sixth response?](six-response.md)
+- [How many backup voters can change sides?](switches.md)
 - [Testing an acknowledgment shortcut across two active cliques](three-waves.md)
 - [How 25 bytes can change a vote](timing-margin.md)
 - [Can five active participants decide after two message delays?](two-waves.md)
@@ -72,9 +75,9 @@ The diagram summarizes the roles of these paths. The [proof guide](model.md) exp
 
 ## Follow the evidence
 
-Captured 2026-12-15 at 13:22 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **331** records. Of these, **288** have scores. The lowest published value in this selection is **121,621,344 ns** ([`66b5ac53`](submissions.md#s-66b5ac53)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
+Captured 2026-12-15 at 14:04 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **333** records. Of these, **290** have scores. The lowest published value in this selection is **121,621,344 ns** ([`66b5ac53`](submissions.md#s-66b5ac53)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
 
 - **Read** the [papers](papers.md), [submission studies](submissions.md), [concept guide](concepts.md) and [research questions](leads.md).
 - **Import** [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) or the [annotated bibliography](bibliography.json).
-- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 489 nodes and 2296 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
-- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-010) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-010). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.
+- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 505 nodes and 2412 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
+- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-011) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-011). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.

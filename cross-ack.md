@@ -37,7 +37,7 @@ There is also a recovery obligation. A quorum Q of genuine-or-faulty backers is 
 
 ## Verification status
 
-We added this alternative to our experimental branch of [Multi](submissions.md#s-66b5ac53). The local verifier replayed 7,894 declarations and accepted the certificate and its identity with the executable protocol. The executable audit covered 4,169 compiled functions. The full submission source digest was `f65b547acb2739688e774412bcb389d91a584f5c13bc37aed2cfc913968c360b`. The proof includes other changes to hint encoding and timing. This record concerns local verification and makes no claim of an official score.
+We added this alternative to our experimental branch of [Multi](submissions.md#s-66b5ac53). The local verifier replayed 7,894 declarations and accepted the certificate and its identity with the executable protocol. The executable audit covered 4,169 compiled functions. The full submission source digest was `f65b547acb2739688e774412bcb389d91a584f5c13bc37aed2cfc913968c360b`. The proof includes other changes to hint encoding and timing. The service subsequently verified the same submission source. [Bridge lost on score](settlement.md) by 1,136 ns to Multi.
 
 ## Timing experiment
 

@@ -4,6 +4,12 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 011 · What evidence survives a switch?
+
+- [Compare Bridge and Multi](settlement.md) on public and official workloads. The [submission index](index.md) captures 333 records as of 14:04 UTC on December 15. The new studies cover [our mixed certificate](submissions.md#s-6e19a967) and [a pacing search](submissions.md#s-222424fb).
+- [Change the reporting rule](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/011/#switches) and inspect the two fixed faults in each potential conflict. [Work through a recovery counterexample](switches.md) and [a missing-response argument](six-response.md).
+- Seven papers extend the reading list. Start with [totality delay](papers.md#confirm-ack), [probabilistic quorums](papers.md#probabilistic-quorums) or [non-equivocation](papers.md#weak-strong). Decide whether [a sample can ever authorize a return](leads.md#sampling-guard).
+
 ## Edition 010 · When is it worth waiting?
 
 - [Inspect a paired comparison](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/010/#pairs) across [six hint schedules](paired.md) and [eight ways of combining evidence and pacing](mixed.md). Change the threshold for a meaningful saving. The [counts](pair-counts.json) and two reproducible models cover all 18 comparisons.

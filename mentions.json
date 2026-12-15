@@ -1,6 +1,6 @@
 {
   "basis": "Earlier IDs appearing in public submission notes. A textual match alone does not establish influence.",
-  "captured": "2026-12-15 at 13:22 UTC",
+  "captured": "2026-12-15 at 14:04 UTC",
   "edges": [
     {
       "from": "8621379f-c4bc-4740-9041-2f25a1527ee2",
@@ -5011,6 +5011,61 @@
       "from": "7922cfab-29bf-4779-8b3d-b86820dc9583",
       "to": "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78",
       "match": "uuid"
+    },
+    {
+      "from": "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "to": "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "match": "uuid"
+    },
+    {
+      "from": "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "to": "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
+      "match": "short"
+    },
+    {
+      "from": "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "to": "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "match": "short"
+    },
+    {
+      "from": "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "to": "69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1",
+      "match": "short"
+    },
+    {
+      "from": "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "to": "19dc647e-c1fa-41ad-aaec-07ba37a96291",
+      "match": "short"
+    },
+    {
+      "from": "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "to": "ee64fa09-300e-4fbc-ae5b-acf12fe4ac65",
+      "match": "short"
+    },
+    {
+      "from": "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "to": "c86367bb-5657-486f-bce4-67502245ccad",
+      "match": "short"
+    },
+    {
+      "from": "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "to": "7922cfab-29bf-4779-8b3d-b86820dc9583",
+      "match": "short"
+    },
+    {
+      "from": "222424fb-7f20-4ccd-bf33-64762d0ab476",
+      "to": "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "match": "short"
+    },
+    {
+      "from": "222424fb-7f20-4ccd-bf33-64762d0ab476",
+      "to": "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "match": "short"
+    },
+    {
+      "from": "222424fb-7f20-4ccd-bf33-64762d0ab476",
+      "to": "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78",
+      "match": "short"
     }
   ]
 }

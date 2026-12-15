@@ -2680,5 +2680,234 @@
     },
     "container-title": "IACR Cryptology ePrint Archive, preprint 2026/2553",
     "URL": "https://opencryptology.org/2026/2553"
+  },
+  {
+    "id": "confirm-ack",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Polyanskii",
+        "given": "Nikita"
+      }
+    ],
+    "title": "Optimistic Reliable Broadcast in Three Steps",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2610.05445v1",
+    "URL": "https://arxiv.org/abs/2610.05445",
+    "DOI": "10.48550/arXiv.2610.05445"
+  },
+  {
+    "id": "probabilistic-quorums",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Reiter",
+        "given": "Michael K"
+      },
+      {
+        "family": "Wool",
+        "given": "Avishai"
+      },
+      {
+        "family": "Wright",
+        "given": "Rebecca N"
+      }
+    ],
+    "title": "Probabilistic Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "container-title": "Information and Computation",
+    "URL": "https://users.ece.cmu.edu/~reiter/papers/2001/IC.pdf",
+    "DOI": "10.1006/inco.2001.3054",
+    "page": "184-206",
+    "volume": "170",
+    "issue": "2"
+  },
+  {
+    "id": "scalable-brb",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Kuznetsov",
+        "given": "Petr"
+      },
+      {
+        "family": "Monti",
+        "given": "Matteo"
+      },
+      {
+        "family": "Pavlovic",
+        "given": "Matej"
+      },
+      {
+        "family": "Seredinschi",
+        "given": "Dragos-Adrian"
+      }
+    ],
+    "title": "Scalable Byzantine Reliable Broadcast",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "33rd International Symposium on Distributed Computing (DISC 2019)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2019.22",
+    "DOI": "10.4230/LIPIcs.DISC.2019.22",
+    "page": "22:1-22:16",
+    "volume": "146",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "dynamic-brb",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Bezerra",
+        "given": "João Paulo"
+      },
+      {
+        "family": "Anikina",
+        "given": "Veronika"
+      },
+      {
+        "family": "Kuznetsov",
+        "given": "Petr"
+      },
+      {
+        "family": "Schiff",
+        "given": "Liron"
+      },
+      {
+        "family": "Schmid",
+        "given": "Stefan"
+      }
+    ],
+    "title": "Dynamic Probabilistic Reliable Broadcast",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "28th International Conference on Principles of Distributed Systems (OPODIS 2024)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2024.31",
+    "DOI": "10.4230/LIPIcs.OPODIS.2024.31",
+    "page": "31:1-31:30",
+    "volume": "324",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "weak-strong",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Madsen",
+        "given": "Mads Frederik"
+      },
+      {
+        "family": "Debois",
+        "given": "Søren"
+      }
+    ],
+    "title": "On the Subject of Non-Equivocation: Defining Non-Equivocation in Synchronous Agreement Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "PODC 2020, pages 159–168",
+    "URL": "https://doi.org/10.1145/3382734.3405731",
+    "DOI": "10.1145/3382734.3405731",
+    "page": "159-168"
+  },
+  {
+    "id": "compile-neq",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Ben-David",
+        "given": "Naama"
+      },
+      {
+        "family": "Chan",
+        "given": "Benjamin Y."
+      },
+      {
+        "family": "Shi",
+        "given": "Elaine"
+      }
+    ],
+    "title": "Revisiting the Power of Non-Equivocation in Distributed Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "PODC 2022, pages 450–459",
+    "URL": "https://doi.org/10.1145/3519270.3538427",
+    "DOI": "10.1145/3519270.3538427",
+    "page": "450-459"
+  },
+  {
+    "id": "black-marlin",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Amores-Sesar",
+        "given": "Ignacio"
+      },
+      {
+        "family": "Grøndal",
+        "given": "Viktor"
+      },
+      {
+        "family": "Holmgård",
+        "given": "Adam"
+      },
+      {
+        "family": "Ottendal",
+        "given": "Mads"
+      }
+    ],
+    "title": "DAG It Off: Latency Prefers No Common Coins",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "39th International Symposium on Distributed Computing (DISC 2025)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.5",
+    "DOI": "10.4230/LIPIcs.DISC.2025.5",
+    "page": "5:1-5:17",
+    "volume": "356",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   }
 ]

@@ -85,6 +85,9 @@ Each row of the [paired counts](pair-counts.json) identifies its generator, seed
 
 The [timing study](submissions.md#s-214b77e5) compares another use of local evidence. Its waiting rule distinguishes direct voting from issuing a row. [Test whether waiting helps](leads.md#useful-traffic) when individual arrivals shift.
 
+
+[How did the combined implementation perform on the two measured workloads?](settlement.md)
+
 ---
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)

@@ -910,5 +910,81 @@
       "quorum-certificates",
       "recovery-evidence"
     ]
+  },
+  {
+    "id": "switch-witness",
+    "title": "When can a backup voter acknowledge a different proposal?",
+    "state": "Conditional counterexample and finite check",
+    "why": "With the primary missing, two five-person rosters can share just two honest participants. Treating both as free to switch can erase the only evidence linking two decisions.",
+    "test": "List fixed and switching reports for both candidate groups. Try binding the two switching roles to exactly one permitted group, then continue each delayed participant from the same visible history.",
+    "obligation": "Check agreement with every older certificate and with recovery. Keep the declaration of eligible groups immutable and readable after the sender stops.",
+    "stop": "two different results remain consistent with one delayed participant’s history, even when ordinary acknowledgments outnumber tentative ones.",
+    "papers": [
+      "confirm-ack",
+      "weak-strong",
+      "compile-neq",
+      "action-preconditions"
+    ],
+    "subs": [
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a"
+    ],
+    "concepts": [
+      "backup-switch",
+      "non-equivocation",
+      "recovery-evidence",
+      "indistinguishability"
+    ]
+  },
+  {
+    "id": "sampling-guard",
+    "title": "Can a sample guide timing without weakening the agreement test?",
+    "state": "Design proposal",
+    "why": "A random ordering can reduce redundant transmissions, while a sampled quorum alone may miss all the honest witnesses of a conflicting decision.",
+    "test": "Use a sample to select which hints go first. Keep the exact certificate check. Enumerate every possible backing set and rerun with the sampled participants silent until recovery.",
+    "obligation": "The scheduler cannot invalidate eventual progress or weaken the local decision guard. Include an execution where every sampled participant is unhelpful.",
+    "stop": "the protocol needs a sampling success event for safety or there is no bound on progress for a permitted schedule.",
+    "papers": [
+      "probabilistic-quorums",
+      "scalable-brb",
+      "dynamic-brb"
+    ],
+    "subs": [
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "222424fb-7f20-4ccd-bf33-64762d0ab476"
+    ],
+    "concepts": [
+      "sampling-risk",
+      "hint-streaming",
+      "probabilistic-liveness",
+      "quorum-intersection"
+    ]
+  },
+  {
+    "id": "delivery-gap",
+    "title": "Which participant actually sets the time of the last return?",
+    "state": "Measurement and conditional argument",
+    "why": "The first honest participant can finish while one remote participant is still processing responses. A three-step broadcast theorem also distinguishes the first delivery from the last.",
+    "test": "Keep all five honest return times. Measure their range separately from the maximum, then try to remove one causal response in two otherwise compatible histories with different primary values.",
+    "obligation": "Check the proposed shortcut against asynchronous executions and voters who see different primary messages. Merely finishing the first return earlier cannot justify omitting evidence.",
+    "stop": "the last return does not improve in a held-out workload or the same recovery state would have to select two distinct values.",
+    "papers": [
+      "confirm-ack",
+      "opt-rbc",
+      "black-marlin",
+      "cost-deciding"
+    ],
+    "subs": [
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "222424fb-7f20-4ccd-bf33-64762d0ab476"
+    ],
+    "concepts": [
+      "totality-delay",
+      "early-stopping",
+      "communication-depth",
+      "paired-comparison"
+    ]
   }
 ]

@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-67 curated case studies from [the 331-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+69 curated case studies from [the 333-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -73,6 +73,8 @@
 | [`5acab2a0`](submissions.md#s-5acab2a0) | Nominate early enough to reuse a short vote | 121,776,464 | rejected |
 | [`6a1f3ca7`](submissions.md#s-6a1f3ca7) | Shorten the upper end of the wire-padding curve | 121,767,248 | rejected |
 | [`b77fe264`](submissions.md#s-b77fe264) | Keep listening for one last useful hint at sender 3 | 121,767,248 | rejected |
+| [`6e19a967`](submissions.md#s-6e19a967) | Four prefixes and a vote across two rosters | 121,622,480 | rejected |
+| [`222424fb`](submissions.md#s-222424fb) | When a pacing search predicts a gain and the service reports a tie | 121,621,344 | rejected |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -140,7 +142,7 @@ Earlier work · [`8621379f`](submissions.md#s-8621379f) · [`f6ff342b`](index.md
 
 **Test** — Can the same votes constrain a fallback choice without another round of messages?
 
-[Communication depth](concepts.md#communication-depth) · [Decision conditions](concepts.md#decision-conditions) · [Early stopping](concepts.md#early-stopping) · [External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Local knowledge](concepts.md#local-knowledge) · [Recovery evidence](concepts.md#recovery-evidence)
+[Communication depth](concepts.md#communication-depth) · [Decision conditions](concepts.md#decision-conditions) · [Early stopping](concepts.md#early-stopping) · [External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Local knowledge](concepts.md#local-knowledge) · [Non equivocation](concepts.md#non-equivocation) · [Recovery evidence](concepts.md#recovery-evidence)
 
 Earlier work · [`e59893bc`](index.md#s-e59893bc)
 
@@ -464,7 +466,7 @@ Earlier work · [`733b233d`](index.md#s-733b233d)
 
 Earlier work · [`91b1fcaf`](index.md#s-91b1fcaf)
 
-Followed by · [`113c5b72`](submissions.md#s-113c5b72) · [`6c890c93`](submissions.md#s-6c890c93) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53)
+Followed by · [`113c5b72`](submissions.md#s-113c5b72) · [`6c890c93`](submissions.md#s-6c890c93) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967)
 
 <a name="s-113c5b72"></a>
 ## Add a third family of short reports
@@ -568,11 +570,11 @@ Earlier work · [`be231d85`](index.md#s-be231d85) · [`4143e18a`](index.md#s-414
 
 **Test** — What is the least evidence an eligible row can carry while still supporting uniqueness and the origin of a validated value?
 
-[Communication depth](concepts.md#communication-depth) · [Decision conditions](concepts.md#decision-conditions) · [External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+[Backup switch](concepts.md#backup-switch) · [Communication depth](concepts.md#communication-depth) · [Decision conditions](concepts.md#decision-conditions) · [External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
 
 Earlier work · [`69f7f6d4`](index.md#s-69f7f6d4)
 
-Followed by · [`69b6e091`](submissions.md#s-69b6e091)
+Followed by · [`69b6e091`](submissions.md#s-69b6e091) · [`6e19a967`](submissions.md#s-6e19a967)
 
 <a name="s-eebb8312"></a>
 ## Make room for the remaining votes
@@ -610,7 +612,7 @@ Followed by · [`69b6e091`](submissions.md#s-69b6e091) · [`d22f3555`](submissio
 
 Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`0b3c1c09`](submissions.md#s-0b3c1c09)
 
-Followed by · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53)
+Followed by · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967)
 
 <a name="s-d22f3555"></a>
 ## Use a smaller family alongside six-person certificates
@@ -1107,11 +1109,11 @@ Followed by · [`7922cfab`](submissions.md#s-7922cfab)
 
 **Test** — Use the same sender prefix with and without family recognition. Record whether the second receiver can advance before the next proposal. Compare the actual acknowledgement queue and test the sensitivity to arrival offsets.
 
-[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Timing margin](concepts.md#timing-margin)
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Non equivocation](concepts.md#non-equivocation) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Timing margin](concepts.md#timing-margin)
 
 Earlier work · [`597055b7`](submissions.md#s-597055b7) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`5be852ee`](submissions.md#s-5be852ee) · [`68086856`](submissions.md#s-68086856) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091) · [`45176d76`](submissions.md#s-45176d76) · [`30d31164`](submissions.md#s-30d31164)
 
-Followed by · [`66b5ac53`](submissions.md#s-66b5ac53)
+Followed by · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967)
 
 <a name="s-66b5ac53"></a>
 ## Multi · Let one original report select several safe rosters
@@ -1126,9 +1128,11 @@ Followed by · [`66b5ac53`](submissions.md#s-66b5ac53)
 
 **Test** — Measure the arrival gap separately from total latency. Keep the same verified quorum condition while varying the release times and the number of recipients reached.
 
-[Early stopping](concepts.md#early-stopping) · [Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Intersecting families](concepts.md#intersecting-families) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Secret sharing](concepts.md#secret-sharing) · [Timing margin](concepts.md#timing-margin) · [Verification](concepts.md#verification)
+[Backup switch](concepts.md#backup-switch) · [Early stopping](concepts.md#early-stopping) · [Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Intersecting families](concepts.md#intersecting-families) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Secret sharing](concepts.md#secret-sharing) · [Timing margin](concepts.md#timing-margin) · [Verification](concepts.md#verification)
 
 Earlier work · [`597055b7`](submissions.md#s-597055b7) · [`28602efb`](submissions.md#s-28602efb) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091)
+
+Followed by · [`6e19a967`](submissions.md#s-6e19a967) · [`222424fb`](submissions.md#s-222424fb)
 
 <a name="s-d63ef864"></a>
 ## Send two batches and wait for a quorum
@@ -1296,6 +1300,40 @@ Followed by · [`799d28ca`](submissions.md#s-799d28ca) · [`b77fe264`](submissio
 Earlier work · [`6a1f3ca7`](submissions.md#s-6a1f3ca7) · [`b8016cc3`](submissions.md#s-b8016cc3) · [`63a94a20`](submissions.md#s-63a94a20)
 
 Followed by · [`799d28ca`](submissions.md#s-799d28ca)
+
+<a name="s-6e19a967"></a>
+## Four prefixes and a vote across two rosters
+
+[6e19a967-1e75-42f9-b3dc-4400a8814054](index.md#s-6e19a967) · 2026-12-15 · rejected · 121,622,480 ns officially · Source not linked
+
+**Mechanism** — Three carriers hold four 48-byte prefixes. A vote supplies the 16-byte suffix of a partially announced value. A new certificate allows three ordinary positives and two eligible reports on different rosters, subject to rank and compatibility tests.
+
+**Evidence** — We developed Bridge. The independent local verifier replayed 7,894 declarations. Public development latency fell by 7,760 ns from Multi. The official result was 1,136 ns slower than Multi. Production verified the submission and rejected it on score.
+
+**Caveat** — Bridge also changes the timing of selected votes. Quad tied Bridge on the public maxima without those changes or the mixed certificate. The two service scores do not say which changes affected the official maxima.
+
+**Test** — Compare the public execution records under the same designated pair. Identify six shorter withholding executions against Quad and check whether the slowest execution changed.
+
+[Backup switch](concepts.md#backup-switch) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Quorum certificates](concepts.md#quorum-certificates) · [Rank ordering](concepts.md#rank-ordering) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091) · [`28602efb`](submissions.md#s-28602efb)
+
+<a name="s-222424fb"></a>
+## When a pacing search predicts a gain and the service reports a tie
+
+[222424fb-7f20-4ccd-bf33-64762d0ab476](index.md#s-222424fb) · 2026-12-15 · rejected · 121,621,344 ns officially · Source not linked
+
+**Mechanism** — The note separates schedules for participants with and without a validated own proposal. Each chooses the point and size of three transmissions. The author retained the parent’s certificates and decision rules.
+
+**Evidence** — The author reports a mean gain of 1,009 ns in 3,000 paired simulated suites, including 886 losses. The official score matched Multi to the nanosecond. A tie does not meet the service’s strict improvement requirement.
+
+**Caveat** — The note describes a model projection for this variant on the public workload. Distinguish that projection from the author’s simulator runs of the parent and from the production score.
+
+**Test** — Replay the two schedules on a common set of generated workloads. Log any difference in the first modeled delivery before comparing the final maximum.
+
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison)
+
+Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53)
 
 ---
 

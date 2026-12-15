@@ -2018,5 +2018,173 @@
     "limitation": "This is a preprint. The abstract assumes synchrony. An asymptotic guarantee does not determine the elapsed time of a seven-node execution.",
     "locator": "Open Cryptology record 2026/2553, abstract, paragraphs 1–3. Only the public abstract was reviewed.",
     "checked": "2026-12-15"
+  },
+  {
+    "id": "confirm-ack",
+    "title": "Optimistic Reliable Broadcast in Three Steps",
+    "authors": [
+      "Nikita Polyanskii"
+    ],
+    "year": 2026,
+    "venue": "arXiv preprint 2610.05445v1",
+    "doi": "10.48550/arXiv.2610.05445",
+    "url": "https://arxiv.org/abs/2610.05445",
+    "concepts": [
+      "reliable-broadcast",
+      "totality-delay",
+      "communication-depth",
+      "lower-bounds"
+    ],
+    "result": "For seven participants with at most two Byzantine, the paper gives signature-free asynchronous broadcast with two steps under an honest broadcaster and at most one fault. Three steps suffice with an honest broadcaster and two faults. A second construction bounds the gap between honest deliveries by three steps. The deterministic lower bound at this optimistic budget is also three.",
+    "relevance": "For a proposed late acknowledgment record the first and last delivery and which sender is required to be honest. Here the optimistic budget is floor(7/2) − 2 = 1 and the second construction needs at least ceil((20 − 3)/3) = 6 participants in the range 7 ≤ n < 8.",
+    "limitation": "The result is for one designated broadcaster. A withheld opening still needs a common validated choice and a way to recover when that sender does not cooperate. The deterministic lower bound cannot be applied unchanged to a randomized agreement protocol.",
+    "locator": "Preprint abstract and Table 1 on page 1, including the footnote on Theorem 1.1. We specialize the reported parameter ranges here.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "probabilistic-quorums",
+    "title": "Probabilistic Quorum Systems",
+    "authors": [
+      "Dahlia Malkhi",
+      "Michael K Reiter",
+      "Avishai Wool",
+      "Rebecca N Wright"
+    ],
+    "year": 2001,
+    "venue": "Information and Computation 170(2), pages 184–206",
+    "doi": "10.1006/inco.2001.3054",
+    "url": "https://users.ece.cmu.edu/~reiter/papers/2001/IC.pdf",
+    "concepts": [
+      "sampling-risk",
+      "quorum-load",
+      "quorum-intersection"
+    ],
+    "result": "The authors pair a family of subsets with a distribution over access choices. They trade a small chance of insufficient intersection for lower server load and analyze variants for benign and arbitrary failures.",
+    "relevance": "When a search samples two supports, distinguish the chance of discovering a bad pair from the existence of one. Enumerate every allowed support pair once a seven-participant shortlist is small enough.",
+    "limitation": "The certificate in this challenge requires agreement in every reachable execution. A high probability of intersection cannot replace the proof, even if a very large sample has zero observed conflicts.",
+    "locator": "Abstract and pages 184–185, introduction and discussion of the Byzantine setting.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "scalable-brb",
+    "title": "Scalable Byzantine Reliable Broadcast",
+    "authors": [
+      "Rachid Guerraoui",
+      "Petr Kuznetsov",
+      "Matteo Monti",
+      "Matej Pavlovic",
+      "Dragos-Adrian Seredinschi"
+    ],
+    "year": 2019,
+    "venue": "LIPIcs 146, DISC 2019, article 22",
+    "doi": "10.4230/LIPIcs.DISC.2019.22",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2019.22",
+    "concepts": [
+      "sampling-risk",
+      "reliable-broadcast",
+      "quorum-load"
+    ],
+    "result": "The probabilistic service allows a small failure probability for each broadcast property. Samples take the place of full quorums, reducing per-participant costs to logarithmic order in the system size under the stated conditions.",
+    "relevance": "Try sampling to rank which reports to send first. Give the receiver an exact authorization test on the messages actually collected and a fair way to obtain the remaining reports.",
+    "limitation": "The conference article and the extended version have different bylines. We cite the five-author conference record. Transplanting the full relaxed broadcast abstraction would change the safety guarantee.",
+    "locator": "Conference publisher abstract, paragraphs 2–4, and publisher author list. The complexity statement is abstract-level.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "dynamic-brb",
+    "title": "Dynamic Probabilistic Reliable Broadcast",
+    "authors": [
+      "João Paulo Bezerra",
+      "Veronika Anikina",
+      "Petr Kuznetsov",
+      "Liron Schiff",
+      "Stefan Schmid"
+    ],
+    "year": 2025,
+    "venue": "LIPIcs 324, OPODIS 2024, article 31, published in 2025",
+    "doi": "10.4230/LIPIcs.OPODIS.2024.31",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2024.31",
+    "concepts": [
+      "sampling-risk",
+      "reliable-broadcast",
+      "network-assumptions",
+      "quorum-families"
+    ],
+    "result": "The proposed broadcast service uses a small group of witnesses. It updates their selection with a stream-local hash function designed to adapt to small differences in the input streams, under a slowly adaptive adversary.",
+    "relevance": "List which local observations define the witness group. Check the intersection of groups that can arise when two receivers see different prefixes of the same senders’ traffic.",
+    "limitation": "Here Byzantine identities are fixed. The ideal collision-resistant hash binds messages without promising a random distribution or the behavior of a stream-local hash. The paper studies a probabilistic service.",
+    "locator": "Publisher abstract, paragraphs 1–3. The entry describes the selection method at the level of that abstract.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "weak-strong",
+    "title": "On the Subject of Non-Equivocation: Defining Non-Equivocation in Synchronous Agreement Systems",
+    "authors": [
+      "Mads Frederik Madsen",
+      "Søren Debois"
+    ],
+    "year": 2020,
+    "venue": "PODC 2020, pages 159–168",
+    "doi": "10.1145/3382734.3405731",
+    "url": "https://doi.org/10.1145/3382734.3405731",
+    "concepts": [
+      "non-equivocation",
+      "split-brain",
+      "network-assumptions",
+      "lower-bounds"
+    ],
+    "result": "In a synchronous reliable-channel model the authors separate weak and strong restrictions on how a faulty sender can treat different peers. Their agreement bounds differ in both fault threshold and number of communication rounds.",
+    "relevance": "Write an explicit table of who may receive nothing and who may receive different votes. A report authenticated as coming from one participant need not be identical at all honest recipients.",
+    "limitation": "The synchronous rounds and the restrictions on faulty behavior both change the problem. A withheld message and an arbitrarily delayed honest message can have the same effect on a local asynchronous view.",
+    "locator": "Author manuscript, abstract and introduction on page 1. The publisher record fixes the title and page range.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "compile-neq",
+    "title": "Revisiting the Power of Non-Equivocation in Distributed Protocols",
+    "authors": [
+      "Naama Ben-David",
+      "Benjamin Y. Chan",
+      "Elaine Shi"
+    ],
+    "year": 2022,
+    "venue": "PODC 2022, pages 450–459",
+    "doi": "10.1145/3519270.3538427",
+    "url": "https://doi.org/10.1145/3519270.3538427",
+    "concepts": [
+      "non-equivocation",
+      "network-assumptions",
+      "verification"
+    ],
+    "result": "The paper studies compiling asynchronous crash-tolerant protocols into protocols resilient to Byzantine behavior with a non-equivocation primitive. It gives a compiler designed to preserve security and privacy with polynomial overhead.",
+    "relevance": "Before borrowing a crash-only shortcut, identify which helper proves a participant did not emit contrary messages. A local check preventing a correct participant from voting twice says nothing about a faulty one.",
+    "limitation": "Authenticated channels and the hash interface alone do not provide the primitive assumed by the compiler. The complexity result does not estimate the latency of an individual fast decision.",
+    "locator": "ACM abstract and DOI metadata. We use the stated goal and overhead, without an independent review of the compiler proof.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "black-marlin",
+    "title": "DAG It Off: Latency Prefers No Common Coins",
+    "authors": [
+      "Ignacio Amores-Sesar",
+      "Viktor Grøndal",
+      "Adam Holmgård",
+      "Mads Ottendal"
+    ],
+    "year": 2025,
+    "venue": "LIPIcs 356, DISC 2025, article 5",
+    "doi": "10.4230/LIPIcs.DISC.2025.5",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.5",
+    "concepts": [
+      "common-coin",
+      "network-assumptions",
+      "communication-depth",
+      "totality-delay"
+    ],
+    "result": "Black Marlin organizes partially synchronous Byzantine atomic broadcast around a directed acyclic graph. The authors avoid separate reliable broadcast and common coin primitives and report three communication rounds in their favorable setting.",
+    "relevance": "Inspect which received messages do two jobs. Could an advertisement also serve as an authenticated report, and which receipts would a recovering participant still need to see?",
+    "limitation": "Atomic broadcast can amortize information across decisions and this result assumes partial synchrony. The three rounds do not give the time from first to last honest return in one asynchronous instance.",
+    "locator": "Publisher record and abstract in the corresponding DataCite record. We have not reanalyzed the empirical protocol comparison.",
+    "checked": "2026-12-15"
   }
 ]
