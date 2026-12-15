@@ -29,7 +29,7 @@ Two local properties make it possible to filter the collection.
 Run each SPARQL query on the downloaded graph. The local prefix below refers to this edition’s field definitions.
 
 ```sparql
-PREFIX cf: <https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-007/queries.md#>
+PREFIX cf: <https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-008/queries.md#>
 PREFIX schema: <https://schema.org/>
 SELECT ?id ?time WHERE {
   ?s cf:outcome "accepted" ; cf:officialNs ?time ; schema:identifier ?id .
@@ -38,7 +38,7 @@ ORDER BY ASC(?time) ?id
 LIMIT 3
 ```
 
-The first record in this snapshot is [28602efb](submissions.md#s-28602efb) at 121,647,648 ns. The [score table](scores.json) preserves the distinction between acceptance and promotion.
+The first record in this snapshot is [66b5ac53](submissions.md#s-66b5ac53) at 121,621,344 ns. The [score table](scores.json) preserves the distinction between acceptance and promotion.
 
 ## Separate mentions from reviewed influences
 

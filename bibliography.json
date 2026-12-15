@@ -65,7 +65,8 @@
       "lower-bounds",
       "probabilistic-liveness",
       "fallback",
-      "indistinguishability"
+      "indistinguishability",
+      "local-knowledge"
     ],
     "result": "Every deterministic protocol for their nontrivial asynchronous consensus problem admits a nondeciding execution even when at most one process may stop.",
     "relevance": "Test an optimistic branch by delaying the message that makes it decisive. Identify the randomized step that still allows progress when the branch stays inconclusive.",
@@ -758,7 +759,8 @@
       "recovery-evidence",
       "quorum-intersection",
       "indistinguishability",
-      "quorum-families"
+      "quorum-families",
+      "speculative-replies"
     ],
     "result": "Four replicas suffice to exhibit two distinct failures during leader changes. Zyzzyva can choose a log incompatible with a prior decision. A progress certificate in a parameterized FaB protocol can leave no value eligible for the next proposal.",
     "relevance": "For each faster vote, write down the weakest report that a different receiver may ever see. Check whether it leaves two possible decisions. Also test a report with one preference and a conflicting certificate to see whether recovery stalls.",
@@ -784,7 +786,8 @@
       "fallback",
       "quorum-certificates",
       "fast-path",
-      "quorum-families"
+      "quorum-families",
+      "speculative-replies"
     ],
     "result": "Thelma separates the highest view that can support a fast decision from the highest view with a recovery certificate. A tie can be resolved using what a recovery certificate rules out. Velma also takes log prefixes into account.",
     "relevance": "For a locally reconstructed acknowledgement, identify the earlier message and the exact value it certifies. Give separate arguments for the case of a complete fast decision and the case in which only a recovery decision is possible.",
@@ -838,7 +841,8 @@
       "fast-path",
       "fallback",
       "reliable-broadcast",
-      "event-order"
+      "event-order",
+      "speculative-replies"
     ],
     "result": "A node can briefly wait for more vertices than the minimum needed to advance its DAG. Chitu ties this wait to pre-acceptance and the broadcast protocol’s eventual delivery conditions. Extra edges can make a later leader vertex easier to commit.",
     "relevance": "Compare waiting for a locally visible input with waiting for an event whose delivery has a separate proof. Identify when the latter can replace a fixed amount of pacing work without forcing recovery to wait on a silent sender.",
@@ -1150,7 +1154,8 @@
       "fast-path",
       "recovery-evidence",
       "indistinguishability",
-      "communication-depth"
+      "communication-depth",
+      "local-knowledge"
     ],
     "result": "With one privileged proposer who is also an acceptor, two-round learning with Q failures in the favorable case requires more than 2Q + F + 2M − 2 acceptors. F and M distinguish the total and malicious failure budgets. The report gives a matching authenticated construction.",
     "relevance": "Separate the number of failures that permit a shortcut from the number for which recovery must make progress. The same calculation with Q = F = M = 2 calls for at least nine acceptors under the report’s assumptions.",
@@ -1369,7 +1374,8 @@
       "recovery-evidence",
       "quorum-families",
       "verification",
-      "fast-path"
+      "fast-path",
+      "local-knowledge"
     ],
     "result": "A proposer reasons from the persistent register contents it has read. A table summarizes which values a previous quorum could still decide. The history can rule out a rival decision with less evidence than a fixed rule requiring intersection with all previous quorums.",
     "relevance": "For each recovery view, list the decisions that still fit its observations. Keep enough evidence to exclude a second value when two different explanations of a short report survive.",
@@ -1470,6 +1476,223 @@
     "relevance": "Ask what the shared witnesses have to do. Recovering a majority over possibly erroneous replies is a stronger requirement than finding a single honest identity constrained by its earlier vote.",
     "limitation": "At b = 2, masking needs at least five shared members. Two distinct five-member rosters never satisfy that test. The comparison rules out applying this masking argument to the roster family, while leaving other certificate proofs open.",
     "locator": "Section 3 on masking and load, then Section 4.1, Theorem 4.1 and Corollary 4.2.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "pbft-recovery",
+    "title": "Practical Byzantine Fault Tolerance and Proactive Recovery",
+    "authors": [
+      "Miguel Castro",
+      "Barbara Liskov"
+    ],
+    "year": 2002,
+    "venue": "ACM Transactions on Computer Systems 20(4), pages 398–461",
+    "doi": "10.1145/571637.571640",
+    "url": "https://pages.cs.wisc.edu/~remzi/Classes/739/Fall2018/Papers/p398-castro.pdf",
+    "concepts": [
+      "recovery-evidence",
+      "quorum-certificates",
+      "fallback"
+    ],
+    "result": "A prepared certificate constrains one view. A local commitment requires that certificate and 2f + 1 commits for the position and view. The later view change reads evidence of preparation to protect prior commitments.",
+    "relevance": "Write down the fact that sending an acknowledgment implies about its sender. Taking away one prepare-like input can invalidate that implication even if the final count stays at five.",
+    "limitation": "Sequence numbers, view change and proactive recovery in a replicated state machine differ from an asynchronous one-shot return. Neither the liveness argument nor its timing assumptions transfer directly.",
+    "locator": "Section 4.3, especially pages 408–409, and Section 4.5 on view change.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "zyzzyva",
+    "title": "Zyzzyva: Speculative Byzantine Fault Tolerance",
+    "authors": [
+      "Ramakrishna Kotla",
+      "Lorenzo Alvisi",
+      "Mike Dahlin",
+      "Allen Clement",
+      "Edmund Wong"
+    ],
+    "year": 2009,
+    "venue": "ACM Transactions on Computer Systems 27(4), article 7",
+    "doi": "10.1145/1658357.1658358",
+    "url": "https://www.cs.utexas.edu/~lorenzo/papers/a7-kotla.pdf",
+    "concepts": [
+      "speculative-replies",
+      "fast-path",
+      "recovery-evidence"
+    ],
+    "result": "The proposed client protocol can complete on 3f + 1 matching responses. With 2f + 1 through 3f matches, the client instead sends replicas a certificate and waits for confirmations.",
+    "relevance": "Separate an early response from permission to act. At f = 2 compare a client seeing seven matches to one seeing five and track the extra dissemination in the latter case.",
+    "limitation": "Read the proposal alongside the later view-change counterexamples in Revisiting Fast Practical Byzantine Fault Tolerance. The original recovery argument cannot be used as a black box.",
+    "locator": "Section 2, Figure 1(a–b) and pages 7:6–7:8. See also the view-change protocol in Section 3.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "sbft",
+    "title": "SBFT: A Scalable and Decentralized Trust Infrastructure",
+    "authors": [
+      "Guy Golan Gueta",
+      "Ittai Abraham",
+      "Shelly Grossman",
+      "Dahlia Malkhi",
+      "Benny Pinkas",
+      "Michael K. Reiter",
+      "Dragos-Adrian Seredinschi",
+      "Orr Tamir",
+      "Alin Tomescu"
+    ],
+    "year": 2019,
+    "venue": "IEEE/IFIP DSN, pages 568–580",
+    "doi": "10.1109/DSN.2019.00063",
+    "url": "https://arxiv.org/abs/1804.01626",
+    "concepts": [
+      "quorum-certificates",
+      "fast-path",
+      "communication-depth",
+      "wire-encoding"
+    ],
+    "result": "On the fast path a collector combines 3f + c + 1 shares for a decision block and sends a compact threshold signature to the replicas. With a constant number of collectors this part uses a linear number of messages.",
+    "relevance": "Count the additional return hop as well as total bytes. A collector that saves bandwidth can make a serialized quorum slower if its confirmation arrives a propagation delay later.",
+    "limitation": "A threshold key and transferable proof do essential work here. The challenge provides authenticated channels and ideal sharing under its own setup assumptions. A local list of claimed senders supplies no such proof.",
+    "locator": "Preprint page 4, numbered fast-path steps 1–4, Figure 1 and the paragraph on commit and execution collectors.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "proof-of-execution",
+    "title": "Proof-of-Execution: Reaching Consensus through Fault-Tolerant Speculation",
+    "authors": [
+      "Suyash Gupta",
+      "Jelle Hellings",
+      "Sajjad Rahnama",
+      "Mohammad Sadoghi"
+    ],
+    "year": 2021,
+    "venue": "EDBT, pages 301–312",
+    "doi": "10.5441/002/edbt.2021.27",
+    "url": "https://openproceedings.org/2021/conf/edbt/p111.pdf",
+    "concepts": [
+      "speculative-replies",
+      "recovery-evidence",
+      "quorum-certificates"
+    ],
+    "result": "In the threshold-signature version the primary certifies support before replicas execute. A client gathers n − f identical reports. This leaves at least n − 2f honest executors whose history matters during recovery.",
+    "relevance": "Trace what the later participants can learn if the client disappears. For seven replicas, three honest witnesses to execution may survive among the original five. Their records must describe the same action.",
+    "limitation": "A report of speculative execution follows a certified proposal in this example. Four unconfirmed votes and a fifth sender with an incomplete view are different evidence.",
+    "locator": "Section 3.2, especially Figure 2 and page 304. Section 3.3 describes recovery.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "hotstuff-one",
+    "title": "HotStuff-1: Linear Consensus with One-Phase Speculation",
+    "authors": [
+      "Dakai Kang",
+      "Suyash Gupta",
+      "Dahlia Malkhi",
+      "Mohammad Sadoghi"
+    ],
+    "year": 2025,
+    "venue": "Proceedings of the ACM on Management of Data 3(3), article 171",
+    "doi": "10.1145/3725308",
+    "url": "https://arxiv.org/abs/2408.04728",
+    "concepts": [
+      "speculative-replies",
+      "recovery-evidence",
+      "fast-path"
+    ],
+    "result": "The prefix rule conditions speculative execution on a predecessor already known to commit. A second rule connects a proposal and its prepare certificate across adjacent views. These conditions restrict when an early client response is useful.",
+    "relevance": "Identify the exact prior fact an early sender may assume. For one-shot agreement it might concern a previous positive report and the impossibility of later helping a conflicting branch.",
+    "limitation": "This is a protocol for ordered transactions. The prefix in its rule is a history of transactions. Short bit strings used as matching hints in the competition have a separate meaning.",
+    "locator": "Preprint Section 3, Definitions 3.1 and 3.2, and the discussion of rollback that follows.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "eventual-knowledge",
+    "title": "A Characterization of Eventual Byzantine Agreement",
+    "authors": [
+      "Joseph Y. Halpern",
+      "Yoram Moses",
+      "Orli Waarts"
+    ],
+    "year": 2001,
+    "venue": "SIAM Journal on Computing 31(3), pages 838–865",
+    "doi": "10.1137/S0097539798340217",
+    "url": "https://epubs.siam.org/doi/abs/10.1137/S0097539798340217",
+    "concepts": [
+      "local-knowledge",
+      "indistinguishability",
+      "lower-bounds"
+    ],
+    "result": "The authors characterize eventual agreement through continual common knowledge for crash and omission failures. This accommodates decisions at different times.",
+    "relevance": "Distinguish the first honest return from the later obligation to make every delayed participant converge. An argument that demands simultaneous knowledge at all nodes may overstate what must happen before the first return.",
+    "limitation": "The failure modes here rule out arbitrary Byzantine equivocation. Recheck even a simple argument about what two observers can infer when a sender can present different histories.",
+    "locator": "Journal abstract and introductory discussion of continual common knowledge and crash and omission failures.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "reliable-cone",
+    "title": "Causality and Epistemic Reasoning in Byzantine Multi-Agent Systems",
+    "authors": [
+      "Roman Kuznets",
+      "Laurent Prosperi",
+      "Ulrich Schmid",
+      "Krisztina Fruzsa"
+    ],
+    "year": 2019,
+    "venue": "TARK, EPTCS 297, pages 293–312",
+    "doi": "10.4204/EPTCS.297.19",
+    "url": "https://arxiv.org/abs/1907.09112",
+    "concepts": [
+      "local-knowledge",
+      "indistinguishability",
+      "recovery-evidence"
+    ],
+    "result": "The reliable causal cone restricts which prior events can inform an agent when faults can corrupt a chain. In the paper’s setting an event in that cone is necessary for a particular conditional form of knowledge called hope. A single run containing such a chain can still be ambiguous.",
+    "relevance": "Try changing the fault assignment while preserving the observer’s messages. A chain of reliable relays in one run may disappear in an alternative history with the same local view.",
+    "limitation": "Use the reasoning method with care. The paper models a broad class of agent and environment actions. Its epistemic operators and admissibility conditions require a separate correspondence to Lean traces.",
+    "locator": "Section 4 on causal structure and Section 5, Theorem 13 with the example immediately after it.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "disjoint-belief",
+    "title": "A Sufficient Condition for Gaining Belief in Byzantine Fault-Tolerant Distributed Systems",
+    "authors": [
+      "Thomas Schlögl",
+      "Ulrich Schmid"
+    ],
+    "year": 2023,
+    "venue": "TARK, EPTCS 379, pages 487–506",
+    "doi": "10.4204/EPTCS.379.37",
+    "url": "https://arxiv.org/abs/2304.00389",
+    "concepts": [
+      "local-knowledge",
+      "quorum-intersection",
+      "recovery-evidence"
+    ],
+    "result": "For a persistent fact, a sufficient condition uses more disjoint chains of appropriate reports than the remaining fault budget. Agents already believed faulty are removed before counting the eligible chains.",
+    "relevance": "Draw the identities on every route. Two disjoint sets of last-hop senders can still depend on a single equivocating source. Count that source only once when testing how many faults can explain the observation.",
+    "limitation": "An absent or slow packet alone gives no warrant to subtract its sender from the fault budget. The theorem also imposes semantic conditions on the reports in a chain.",
+    "locator": "Definitions around 3.17 and Theorem 3.18. Page range follows the DOI record for the full 20-page paper.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "adaptive-mvba",
+    "title": "Optimal Adaptive Multi-Valued Byzantine Agreement",
+    "authors": [
+      "Marc Dufay",
+      "Anton Paramonov",
+      "Roger Wattenhofer"
+    ],
+    "year": 2026,
+    "venue": "arXiv preprint 2608.17552",
+    "doi": "10.48550/arXiv.2608.17552",
+    "url": "https://arxiv.org/abs/2608.17552",
+    "concepts": [
+      "probabilistic-liveness",
+      "communication-depth",
+      "wire-encoding"
+    ],
+    "result": "The asynchronous result obtains expected constant rounds and expected bit cost O(n log n · κ + tL + t²κ), for t < n/3, value length L and security parameter κ. The authors also give separate results that depend on the actual number of faults under stronger timing assumptions.",
+    "relevance": "Use the split between value traffic and authentication overhead to choose which bytes to measure. At small n a protocol saving value bytes can still delay the last receiver with control messages.",
+    "limitation": "The asynchronous statement assumes PKI and a computationally bounded adversary. Its t² term uses the threshold t. Substituting the realized number of faulty processes from another theorem would change the claim.",
+    "locator": "Theorems 1.1–1.4, specifically Theorem 1.3 for asynchrony.",
     "checked": "2026-12-15"
   }
 ]

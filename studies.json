@@ -68,7 +68,8 @@
       "external-validity",
       "fallback",
       "recovery-evidence",
-      "communication-depth"
+      "communication-depth",
+      "local-knowledge"
     ],
     "mechanism": "After exchanging inputs, each participant votes once. A receiver can return a locally validated value when every participant votes for it. The next broadcast respects a value that could already have won unanimously.",
     "evidence": "The author measured 187,374,752 ns publicly and described a two-delay return. The official score was 187,385,040 ns.",
@@ -111,7 +112,8 @@
       "quorum-intersection",
       "fallback",
       "recovery-evidence",
-      "communication-depth"
+      "communication-depth",
+      "speculative-replies"
     ],
     "mechanism": "Participants with a quorum of validated inputs can cast a ballot naming the group and a value. Matching ballots allow group members to commit. Seeing commitments from the whole group allows a decision.",
     "evidence": "The author reports a three-delay path when the five remaining senders agree on their roster. The official score was 144,232,512 ns.",
@@ -207,6 +209,27 @@
       "bbb5a798-5e73-422d-bd6b-1e7964af2c72"
     ],
     "public_commit": "6e60dc7dcdc1bb8da6c4f5959dbfefded1783a54"
+  },
+  {
+    "id": "6b369eea-f277-47af-bf38-6f8523b7d8ba",
+    "date": "2026-12-09",
+    "score": null,
+    "status": "failed",
+    "title": "Join two coded halves before choosing the value",
+    "concepts": [
+      "erasure-coding",
+      "wire-encoding",
+      "recovery-evidence",
+      "quorum-certificates"
+    ],
+    "parents": [
+      "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
+      "8fabf5dd-4969-4fad-8b46-0c06666e72c8"
+    ],
+    "mechanism": "Each full reporter sends a two-byte tag and a coded half of each value. The note describes a deterministic choice for each pair of full lists. A receiver checks the pair choices and uses short acknowledgements for a group it has already committed to.",
+    "evidence": "The author reports a public score of 131,915,712 ns against 132,044,432 ns on bbb5a798. The public note for ee6a5a52 describes the same experiment. Both production runs stopped at setup and neither received an official score.",
+    "caveat": "The proof argument relies on two honest reporters whose lists lead to the same deterministic choice. The author tested the arithmetic separately. The tags alone cannot prove that two values agree, and a failure at setup says nothing about the proposed coding theorem.",
+    "lead": "For every competing pair of groups, find the common pair of full honest reports required by the decision rule. Test which collisions cause fallback and which would change a choice."
   },
   {
     "id": "20d24458-c48f-4f9f-b35d-5f986f54809a",
@@ -334,6 +357,64 @@
     "public_commit": "6a1204132a82cc25967dcea372015b2d78110e0f"
   },
   {
+    "id": "ee5b274f-6800-436b-99ba-316be343a101",
+    "date": "2026-12-10",
+    "score": 121790352,
+    "status": "rejected",
+    "title": "Let a pending vote go ahead of a short row",
+    "concepts": [
+      "event-order",
+      "timing-margin",
+      "wire-encoding"
+    ],
+    "parents": [
+      "f7899676-9274-48cf-a413-dd810326932f"
+    ],
+    "mechanism": "For a non-stub row of at most two payload bytes, wait for the second local hint delivery where the gate allows it. A vote can then enter the receiver queue ahead of the row. Long rows and several other paths keep their old schedule.",
+    "evidence": "The public score remained at 121,789,440 ns. The author reports a mean reduction of 1,055 ns across a separate sample of schedules. The official score tied the parent at 121,790,352 ns.",
+    "caveat": "A receiver that already saw the votes gains nothing from moving a short row back. A per-pair improvement can leave the maximum intact.",
+    "lead": "Count how often the first message after the last vote is a delayed row. Recheck the result after changing the short reference format."
+  },
+  {
+    "id": "fe1de47f-81c0-4129-987f-11e753afae63",
+    "date": "2026-12-10",
+    "score": 121824544,
+    "status": "rejected",
+    "title": "Look up a proposal by four bytes and vote for the full value",
+    "concepts": [
+      "wire-encoding",
+      "external-validity",
+      "local-knowledge",
+      "rank-ordering"
+    ],
+    "parents": [
+      "90900dcc-3c50-4c44-821e-c4fb41fcd7ef"
+    ],
+    "mechanism": "When the application decoder allows it, a sender advertises the first four encoded bytes. A peer resolves this key against its own validated inputs. Peers can select different matches. Each vote and the evidence used for the final result still identify an exact value.",
+    "evidence": "The author reports 4,368,029 aggregate protocol bytes across the public executions, down from 4,559,669 for the local predecessor. All public times were unchanged at a weighted 121,822,112 ns. The official result exceeded the earlier public parent’s official score by 26,864 ns.",
+    "caveat": "A shorter advertisement did not move the limiting event in that comparison. A local lookup can select a different value at each receiver when two encodings have the same prefix.",
+    "lead": "Construct a pair with the same first four bytes. Give observers opposite validation orders and check when full-value evidence resolves the ambiguity."
+  },
+  {
+    "id": "bbbde05c-481d-41fa-8fa8-135af85f0e99",
+    "date": "2026-12-10",
+    "score": 121790320,
+    "status": "rejected",
+    "title": "Check row length and roster before waiting",
+    "concepts": [
+      "event-order",
+      "timing-margin",
+      "quorum-certificates"
+    ],
+    "parents": [
+      "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60"
+    ],
+    "mechanism": "Delay a one-byte row in groups containing participant 0. A second condition targets an intermediate-length row in groups containing the last participant. Both changes aim to let another handler finish first.",
+    "evidence": "The author reports no public score change and a 555 ns mean reduction on 24 additional workloads. Six withhold maxima improved and one regressed. The official score matched f3d96ad3 at 121,790,320 ns.",
+    "caveat": "A condition on payload bytes can change its meaning as compression changes. A different pair or a different scenario may set the maximum.",
+    "lead": "Record which vote overtakes which row and which receivers have recovered the same references. Then replay a later row format on the same orders."
+  },
+  {
     "id": "e4fae483-5649-4028-913b-7bca201eb7c5",
     "title": "Restrict preferred nominations while retaining every voter",
     "date": "2026-12-10",
@@ -352,6 +433,49 @@
     "parents": [
       "733b233d-7ec7-4847-8547-8d3e0e3a8143"
     ]
+  },
+  {
+    "id": "48487466-8549-431c-8c95-8b2c1e4b5304",
+    "date": "2026-12-11",
+    "score": 121787904,
+    "status": "accepted",
+    "title": "Let two reporters omit the group number",
+    "concepts": [
+      "intersecting-families",
+      "quorum-intersection",
+      "wire-encoding",
+      "quorum-certificates",
+      "quorum-families"
+    ],
+    "parents": [
+      "91b1fcaf-03df-47d0-a415-0b381f65eb72"
+    ],
+    "mechanism": "A short row identifies a family of groups through its sender. Reporter 6 can represent five groups that omit 5. Reporter 5 can represent four that include 6 and omit 4. In either family any two eligible groups share three other identities. The commitment proof uses a common honest participant outside the short role.",
+    "evidence": "The promoted code lists both families in ekrCands and proves their intersection property in das_ekrStub_overlap. The official score improved by 32 ns over the previous promotion, from 121,787,936 to 121,787,904 ns. The public comparison in the note also gives 32 ns.",
+    "caveat": "The entry also changed the advertisement schedule. The score difference does not isolate the cost of omitting one byte. The other evidence in a group is still needed.",
+    "lead": "Retain the message contents and change only the time the designated sender may release its row. Does the extra flexibility unblock a receiver?",
+    "public_commit": "c65aa48350d31d50400dd09b644be6eeb4781a50"
+  },
+  {
+    "id": "113c5b72-af90-4301-bdc0-5974434fd38a",
+    "date": "2026-12-11",
+    "score": 121789200,
+    "status": "rejected",
+    "title": "Add a third family of short reports",
+    "concepts": [
+      "intersecting-families",
+      "quorum-certificates",
+      "input-pacing",
+      "hint-streaming"
+    ],
+    "parents": [
+      "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "958f12bd-ea7c-49a5-ab3e-e0343cf48fed"
+    ],
+    "mechanism": "The note assigns another short role to 4 and makes its eligible groups omit 3. It also changes advertisement lengths and the final hint thresholds of 6. The common omission lets the author compare separate interpretations of the short report.",
+    "evidence": "The author reports the same public score as 958f12bd and a 944 ns improvement over 48487466. The official result, 121,789,200 ns, was 1,296 ns slower than the latter promotion.",
+    "caveat": "The three-family comparison also changes the traffic schedule. A larger collection of eligible groups need not help the last receiver. The study relies on the submission text for the implementation details.",
+    "lead": "Count the executions in which the extra family supplies the last piece of eligible evidence, then repeat with the original padding."
   },
   {
     "id": "6c890c93-917a-4e73-a84e-17a1591b184b",
@@ -373,6 +497,52 @@
       "48487466-8549-431c-8c95-8b2c1e4b5304"
     ],
     "public_commit": "2b4d3a361895f3e5bada1f32dbfaa580f74956a6"
+  },
+  {
+    "id": "45176d76-6210-4e0d-9e8c-242f98474049",
+    "date": "2026-12-11",
+    "score": 121779728,
+    "status": "accepted",
+    "title": "Combine four equal votes with an explicit report",
+    "concepts": [
+      "quorum-certificates",
+      "quorum-intersection",
+      "intersecting-families",
+      "recovery-evidence",
+      "communication-depth",
+      "indistinguishability",
+      "local-knowledge"
+    ],
+    "parents": [
+      "6c890c93-917a-4e73-a84e-17a1591b184b"
+    ],
+    "mechanism": "A receiver with at least four matching votes can use a report from a different sender about a five-person group. The fast test excludes ambiguous rows in that role and checks which retained members have voted. Available lists and prefixes still constrain the candidate.",
+    "evidence": "The public source adds a cert5 branch to Fast.certifiesFor. The author reports 112 ns of public improvement over 6c890c93. The official difference was 5,456 ns, from 121,785,184 to 121,779,728 ns.",
+    "caveat": "This test includes sender membership and ordering conditions. Four votes plus an arbitrary outside message would not establish the same result. The entry also adjusts hint timing and the acknowledgement encoding.",
+    "lead": "Hold the four votes fixed. Move the explicit reporter through the possible positions in the retained group and record which proof rule applies.",
+    "public_commit": "06a61826b15a9cb49b61ec6567a5316d1dff8c57"
+  },
+  {
+    "id": "a9f60be6-a2a7-4bc0-9fd9-eed806d5a669",
+    "date": "2026-12-11",
+    "score": 121778576,
+    "status": "accepted",
+    "title": "Spend one byte to recover an explicit roster",
+    "concepts": [
+      "intersecting-families",
+      "quorum-certificates",
+      "wire-encoding",
+      "recovery-evidence",
+      "quorum-families"
+    ],
+    "parents": [
+      "45176d76-6210-4e0d-9e8c-242f98474049"
+    ],
+    "mechanism": "The implementation disables the flexible empty reports. Short rows identify their group explicitly and every sender can reserve the empty payload for an acknowledgement. The mixed certificate can now use more of the available rows, subject to the retained-member checks.",
+    "evidence": "The public revision sets isEkrStub to false and makes ekrCands empty. The public result in the note improves by 2,416 ns. The official score fell by 1,152 ns, to 121,778,576 ns.",
+    "caveat": "A shorter acknowledgement and a less restrictive row rule changed together. The result cannot establish a universal preference between explicit and implicit groups.",
+    "lead": "Use the same encoding for all acknowledgements and vary whether an explicit report can support a second group.",
+    "public_commit": "55f90f1ae271d142d13844c0c0e6d0d0918a736e"
   },
   {
     "id": "0c7db132-6360-41cb-a03d-7518e9abb731",
@@ -440,6 +610,51 @@
     "public_commit": "2364968a670c24b00331f353ae17755bb1556aa7"
   },
   {
+    "id": "69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1",
+    "date": "2026-12-12",
+    "score": 121773376,
+    "status": "rejected",
+    "title": "Cover five groups with one common omission",
+    "concepts": [
+      "intersecting-families",
+      "quorum-intersection",
+      "wire-encoding",
+      "hint-streaming",
+      "quorum-families"
+    ],
+    "parents": [
+      "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a"
+    ],
+    "mechanism": "The note describes the five groups of size five containing 4 but excluding 0. For any two such groups, removing 4 from their intersection leaves at least three identities. The candidate also changes which early values to announce for shorter reports.",
+    "evidence": "The note reports a 48 ns public gain over eebb8312, from 121,782,144 to 121,782,096 ns. The official result went the other way. At 121,773,376 ns, it was 3,360 ns slower than eebb8312.",
+    "caveat": "The five-group construction is maximal for this particular overlap test. That property alone gives no elapsed-time guarantee. We used the public description for this rejected attempt.",
+    "lead": "Try an explicit report for the same family. Distinguish saving a byte from allowing an earlier release before the last advertiser is known."
+  },
+  {
+    "id": "d22f3555-027a-45e5-8094-fe3942a92b9a",
+    "date": "2026-12-13",
+    "score": 121770016,
+    "status": "rejected",
+    "title": "Use a smaller family alongside six-person certificates",
+    "concepts": [
+      "intersecting-families",
+      "quorum-certificates",
+      "timing-margin",
+      "hint-streaming",
+      "quorum-families"
+    ],
+    "parents": [
+      "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "42da6252-6bbf-4eb9-8761-aa50e825b0cf",
+      "9ea4970a-8ae3-4574-93da-2b8928ef9e52"
+    ],
+    "mechanism": "The note combines a two-group role for 4 with mixed certificates over six participants. It also changes which messages use empty payloads, the final hint timing and the candidate filter. The stated aim is to reduce delays on several paths at once.",
+    "evidence": "The reported public score is 4,464 ns lower than the comparison to eebb8312. The reported improvement came from the withholding maximum. The official score of 121,770,016 ns equalled eebb8312.",
+    "caveat": "No promoted source for this attempt was available in the checked history. The bundle changes too many mechanisms to pin the reported public improvement on the shorter report.",
+    "lead": "Remove the two-group optimization only, retaining the larger certificate. Identify the last packet for each receiver whose time changes."
+  },
+  {
     "id": "30d31164-2636-4644-8a1f-0498e138d754",
     "date": "2026-12-14",
     "score": 121769792,
@@ -482,6 +697,49 @@
       "30d31164-2636-4644-8a1f-0498e138d754",
       "d63ef864-ff84-42b4-9b3b-29e03878c037"
     ]
+  },
+  {
+    "id": "7a2ce48d-9af6-4642-a8a6-3ad90f4511d5",
+    "date": "2026-12-14",
+    "score": 121769856,
+    "status": "rejected",
+    "title": "Name a provisional roster before all five inputs arrive",
+    "concepts": [
+      "input-pacing",
+      "progress-estimation",
+      "intersecting-families",
+      "event-order"
+    ],
+    "parents": [
+      "214b77e5-5b91-417b-92f5-fd83c47381df",
+      "30d31164-2636-4644-8a1f-0498e138d754",
+      "28c427b2-b9e1-4545-a24c-172cd2b4edff"
+    ],
+    "mechanism": "A sender with three or four validated advertisements checks the arrival order. It compares estimated upload times for the absent members with the latest one observed. If the test excludes exactly two, it can propose the other five as a row. Positive voting takes precedence.",
+    "evidence": "The note reports a 9,920 ns drop in the public withholding maximum and a 1,984 ns drop in weighted time. The official score tied the previous attempt 214b77e5 and missed the promoted score by 64 ns.",
+    "caveat": "The roster is a prediction. It contributes neither the missing votes nor the acknowledgments. Different valid arrival orders can make an early proposal useless.",
+    "lead": "Replay a shared set of validations with skewed arrival times. Count correct roster guesses separately from changes in the fifth acknowledgment."
+  },
+  {
+    "id": "d197dff8-a48d-47c2-94fe-c5e3a65b17c1",
+    "date": "2026-12-14",
+    "score": 121770336,
+    "status": "rejected",
+    "title": "Keep exact hints while staggering the last batch",
+    "concepts": [
+      "hint-streaming",
+      "wire-encoding",
+      "event-order",
+      "progress-estimation"
+    ],
+    "parents": [
+      "30d31164-2636-4644-8a1f-0498e138d754",
+      "fba126dc-6649-44ff-813e-532f3a41a118"
+    ],
+    "mechanism": "Participant 1 closes its hint stream at validation 27, one earlier. A receiver keeps exact information for values already available in full and uses short prefixes for the remaining entries. The author also restricts speculative pre-nomination at participant 3.",
+    "evidence": "The reported public result of 121,775,472 ns tied the development parent. The official time was 544 ns slower than 30d31164. The submission was rejected.",
+    "caveat": "Three changes move at once. The measured difference cannot tell us how often exact comparison prevented a false prefix match or how much a different packet order cost.",
+    "lead": "Compare four schedules crossing exact matching with the changed threshold while freezing the nomination policy. Include deliberate two-byte collisions."
   },
   {
     "id": "63a94a20-68a8-4fac-abdd-84d3865f2bd7",
@@ -853,7 +1111,9 @@
       "input-pacing",
       "timing-margin",
       "event-order",
-      "communication-depth"
+      "communication-depth",
+      "local-knowledge",
+      "speculative-replies"
     ],
     "parents": [
       "6dcbb17a-6a17-4aef-a532-6782a6b458e7",
@@ -890,139 +1150,6 @@
     "public_commit": "1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2"
   },
   {
-    "id": "48487466-8549-431c-8c95-8b2c1e4b5304",
-    "date": "2026-12-11",
-    "score": 121787904,
-    "status": "accepted",
-    "title": "Let two reporters omit the group number",
-    "concepts": [
-      "intersecting-families",
-      "quorum-intersection",
-      "wire-encoding",
-      "quorum-certificates",
-      "quorum-families"
-    ],
-    "parents": [
-      "91b1fcaf-03df-47d0-a415-0b381f65eb72"
-    ],
-    "mechanism": "A short row identifies a family of groups through its sender. Reporter 6 can represent five groups that omit 5. Reporter 5 can represent four that include 6 and omit 4. In either family any two eligible groups share three other identities. The commitment proof uses a common honest participant outside the short role.",
-    "evidence": "The promoted code lists both families in ekrCands and proves their intersection property in das_ekrStub_overlap. The official score improved by 32 ns over the previous promotion, from 121,787,936 to 121,787,904 ns. The public comparison in the note also gives 32 ns.",
-    "caveat": "The entry also changed the advertisement schedule. The score difference does not isolate the cost of omitting one byte. The other evidence in a group is still needed.",
-    "lead": "Retain the message contents and change only the time the designated sender may release its row. Does the extra flexibility unblock a receiver?",
-    "public_commit": "c65aa48350d31d50400dd09b644be6eeb4781a50"
-  },
-  {
-    "id": "113c5b72-af90-4301-bdc0-5974434fd38a",
-    "date": "2026-12-11",
-    "score": 121789200,
-    "status": "rejected",
-    "title": "Add a third family of short reports",
-    "concepts": [
-      "intersecting-families",
-      "quorum-certificates",
-      "input-pacing",
-      "hint-streaming"
-    ],
-    "parents": [
-      "48487466-8549-431c-8c95-8b2c1e4b5304",
-      "958f12bd-ea7c-49a5-ab3e-e0343cf48fed"
-    ],
-    "mechanism": "The note assigns another short role to 4 and makes its eligible groups omit 3. It also changes advertisement lengths and the final hint thresholds of 6. The common omission lets the author compare separate interpretations of the short report.",
-    "evidence": "The author reports the same public score as 958f12bd and a 944 ns improvement over 48487466. The official result, 121,789,200 ns, was 1,296 ns slower than the latter promotion.",
-    "caveat": "The three-family comparison also changes the traffic schedule. A larger collection of eligible groups need not help the last receiver. The study relies on the submission text for the implementation details.",
-    "lead": "Count the executions in which the extra family supplies the last piece of eligible evidence, then repeat with the original padding."
-  },
-  {
-    "id": "45176d76-6210-4e0d-9e8c-242f98474049",
-    "date": "2026-12-11",
-    "score": 121779728,
-    "status": "accepted",
-    "title": "Combine four equal votes with an explicit report",
-    "concepts": [
-      "quorum-certificates",
-      "quorum-intersection",
-      "intersecting-families",
-      "recovery-evidence",
-      "communication-depth",
-      "indistinguishability"
-    ],
-    "parents": [
-      "6c890c93-917a-4e73-a84e-17a1591b184b"
-    ],
-    "mechanism": "A receiver with at least four matching votes can use a report from a different sender about a five-person group. The fast test excludes ambiguous rows in that role and checks which retained members have voted. Available lists and prefixes still constrain the candidate.",
-    "evidence": "The public source adds a cert5 branch to Fast.certifiesFor. The author reports 112 ns of public improvement over 6c890c93. The official difference was 5,456 ns, from 121,785,184 to 121,779,728 ns.",
-    "caveat": "This test includes sender membership and ordering conditions. Four votes plus an arbitrary outside message would not establish the same result. The entry also adjusts hint timing and the acknowledgement encoding.",
-    "lead": "Hold the four votes fixed. Move the explicit reporter through the possible positions in the retained group and record which proof rule applies.",
-    "public_commit": "06a61826b15a9cb49b61ec6567a5316d1dff8c57"
-  },
-  {
-    "id": "a9f60be6-a2a7-4bc0-9fd9-eed806d5a669",
-    "date": "2026-12-11",
-    "score": 121778576,
-    "status": "accepted",
-    "title": "Spend one byte to recover an explicit roster",
-    "concepts": [
-      "intersecting-families",
-      "quorum-certificates",
-      "wire-encoding",
-      "recovery-evidence",
-      "quorum-families"
-    ],
-    "parents": [
-      "45176d76-6210-4e0d-9e8c-242f98474049"
-    ],
-    "mechanism": "The implementation disables the flexible empty reports. Short rows identify their group explicitly and every sender can reserve the empty payload for an acknowledgement. The mixed certificate can now use more of the available rows, subject to the retained-member checks.",
-    "evidence": "The public revision sets isEkrStub to false and makes ekrCands empty. The public result in the note improves by 2,416 ns. The official score fell by 1,152 ns, to 121,778,576 ns.",
-    "caveat": "A shorter acknowledgement and a less restrictive row rule changed together. The result cannot establish a universal preference between explicit and implicit groups.",
-    "lead": "Use the same encoding for all acknowledgements and vary whether an explicit report can support a second group.",
-    "public_commit": "55f90f1ae271d142d13844c0c0e6d0d0918a736e"
-  },
-  {
-    "id": "69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1",
-    "date": "2026-12-12",
-    "score": 121773376,
-    "status": "rejected",
-    "title": "Cover five groups with one common omission",
-    "concepts": [
-      "intersecting-families",
-      "quorum-intersection",
-      "wire-encoding",
-      "hint-streaming",
-      "quorum-families"
-    ],
-    "parents": [
-      "eebb8312-3917-4be9-862a-cf7facf13f81",
-      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a"
-    ],
-    "mechanism": "The note describes the five groups of size five containing 4 but excluding 0. For any two such groups, removing 4 from their intersection leaves at least three identities. The candidate also changes which early values to announce for shorter reports.",
-    "evidence": "The note reports a 48 ns public gain over eebb8312, from 121,782,144 to 121,782,096 ns. The official result went the other way. At 121,773,376 ns, it was 3,360 ns slower than eebb8312.",
-    "caveat": "The five-group construction is maximal for this particular overlap test. That property alone gives no elapsed-time guarantee. We used the public description for this rejected attempt.",
-    "lead": "Try an explicit report for the same family. Distinguish saving a byte from allowing an earlier release before the last advertiser is known."
-  },
-  {
-    "id": "d22f3555-027a-45e5-8094-fe3942a92b9a",
-    "date": "2026-12-13",
-    "score": 121770016,
-    "status": "rejected",
-    "title": "Use a smaller family alongside six-person certificates",
-    "concepts": [
-      "intersecting-families",
-      "quorum-certificates",
-      "timing-margin",
-      "hint-streaming",
-      "quorum-families"
-    ],
-    "parents": [
-      "eebb8312-3917-4be9-862a-cf7facf13f81",
-      "42da6252-6bbf-4eb9-8761-aa50e825b0cf",
-      "9ea4970a-8ae3-4574-93da-2b8928ef9e52"
-    ],
-    "mechanism": "The note combines a two-group role for 4 with mixed certificates over six participants. It also changes which messages use empty payloads, the final hint timing and the candidate filter. The stated aim is to reduce delays on several paths at once.",
-    "evidence": "The reported public score is 4,464 ns lower than the comparison to eebb8312. The reported improvement came from the withholding maximum. The official score of 121,770,016 ns equalled eebb8312.",
-    "caveat": "No promoted source for this attempt was available in the checked history. The bundle changes too many mechanisms to pin the reported public improvement on the shorter report.",
-    "lead": "Remove the two-group optimization only, retaining the larger certificate. Identify the last packet for each receiver whose time changes."
-  },
-  {
     "id": "218e05be-8593-4552-bcfc-244eb315b037",
     "date": "2026-12-15",
     "score": 121668880,
@@ -1041,65 +1168,6 @@
     "evidence": "The author reports a 400 ns public improvement over 5be852ee. The crash maximum fell by 560 ns and the split maximum by 1,440 ns. The official score of 121,668,880 ns was 2,432 ns slower than the same baseline.",
     "caveat": "Two newer promotions already changed the wire format and the last hint budget. Comparing this result to the older parent measures a different question from whether it improved on the leader at validation.",
     "lead": "Use the same current control for the hint and reserve changes. Replay a late primary advertisement and record which local event commits the reserve to its first choice."
-  },
-  {
-    "id": "6b369eea-f277-47af-bf38-6f8523b7d8ba",
-    "date": "2026-12-09",
-    "score": null,
-    "status": "failed",
-    "title": "Join two coded halves before choosing the value",
-    "concepts": [
-      "erasure-coding",
-      "wire-encoding",
-      "recovery-evidence",
-      "quorum-certificates"
-    ],
-    "parents": [
-      "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
-      "8fabf5dd-4969-4fad-8b46-0c06666e72c8"
-    ],
-    "mechanism": "Each full reporter sends a two-byte tag and a coded half of each value. The note describes a deterministic choice for each pair of full lists. A receiver checks the pair choices and uses short acknowledgements for a group it has already committed to.",
-    "evidence": "The author reports a public score of 131,915,712 ns against 132,044,432 ns on bbb5a798. The public note for ee6a5a52 describes the same experiment. Both production runs stopped at setup and neither received an official score.",
-    "caveat": "The proof argument relies on two honest reporters whose lists lead to the same deterministic choice. The author tested the arithmetic separately. The tags alone cannot prove that two values agree, and a failure at setup says nothing about the proposed coding theorem.",
-    "lead": "For every competing pair of groups, find the common pair of full honest reports required by the decision rule. Test which collisions cause fallback and which would change a choice."
-  },
-  {
-    "id": "ee5b274f-6800-436b-99ba-316be343a101",
-    "date": "2026-12-10",
-    "score": 121790352,
-    "status": "rejected",
-    "title": "Let a pending vote go ahead of a short row",
-    "concepts": [
-      "event-order",
-      "timing-margin",
-      "wire-encoding"
-    ],
-    "parents": [
-      "f7899676-9274-48cf-a413-dd810326932f"
-    ],
-    "mechanism": "For a non-stub row of at most two payload bytes, wait for the second local hint delivery where the gate allows it. A vote can then enter the receiver queue ahead of the row. Long rows and several other paths keep their old schedule.",
-    "evidence": "The public score remained at 121,789,440 ns. The author reports a mean reduction of 1,055 ns across a separate sample of schedules. The official score tied the parent at 121,790,352 ns.",
-    "caveat": "A receiver that already saw the votes gains nothing from moving a short row back. A per-pair improvement can leave the maximum intact.",
-    "lead": "Count how often the first message after the last vote is a delayed row. Recheck the result after changing the short reference format."
-  },
-  {
-    "id": "bbbde05c-481d-41fa-8fa8-135af85f0e99",
-    "date": "2026-12-10",
-    "score": 121790320,
-    "status": "rejected",
-    "title": "Check row length and roster before waiting",
-    "concepts": [
-      "event-order",
-      "timing-margin",
-      "quorum-certificates"
-    ],
-    "parents": [
-      "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60"
-    ],
-    "mechanism": "Delay a one-byte row in groups containing participant 0. A second condition targets an intermediate-length row in groups containing the last participant. Both changes aim to let another handler finish first.",
-    "evidence": "The author reports no public score change and a 555 ns mean reduction on 24 additional workloads. Six withhold maxima improved and one regressed. The official score matched f3d96ad3 at 121,790,320 ns.",
-    "caveat": "A condition on payload bytes can change its meaning as compression changes. A different pair or a different scenario may set the maximum.",
-    "lead": "Record which vote overtakes which row and which receivers have recovered the same references. Then replay a later row format on the same orders."
   },
   {
     "id": "c5810572-b867-4991-94e4-2e43e2faf67b",
@@ -1172,5 +1240,33 @@
     "caveat": "This is our submission. The choice of roles, report eligibility, vote encoder, hint batches and acknowledgement guard changed together. The family intersection after deleting the reporter is a set fact. Its use for agreement depends on the rest of the refinement proof.",
     "lead": "Use the same sender prefix with and without family recognition. Record whether the second receiver can advance before the next proposal. Compare the actual acknowledgement queue and test the sensitivity to arrival offsets.",
     "public_commit": "c31b1c28c518dd1fae6c11aec41bf9ffae736441"
+  },
+  {
+    "id": "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+    "date": "2026-12-15",
+    "score": 121621344,
+    "status": "accepted",
+    "title": "Multi · Let one original report select several safe rosters",
+    "concepts": [
+      "quorum-families",
+      "intersecting-families",
+      "quorum-intersection",
+      "event-order",
+      "input-pacing",
+      "timing-margin",
+      "secret-sharing",
+      "verification"
+    ],
+    "parents": [
+      "597055b7-72f8-431a-ae4d-2a0b818723b5",
+      "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1"
+    ],
+    "mechanism": "One immutable short row from 6 selects a family by the first nonzero missing identity. The receiver checks the original roster, the new one and all pairwise overlaps after removing 6. An earlier sharing operation and bounded local work shape the order of advertised proposals.",
+    "evidence": "We developed this entry. All 84 public executions passed at 121,623,392 ns, down 18,560 ns from Calm. The official promotion lowered the record by 26,304 ns. The public repository contains exactly the submission tree we tested.",
+    "caveat": "The public withholding maximum rose by 22,720 ns. In the first-wave model an offset of 501 ns in opposite directions can invert a pair and cause conflicting initial votes. The Lean argument does not depend on the timing prediction.",
+    "lead": "Measure the arrival gap separately from total latency. Keep the same verified quorum condition while varying the release times and the number of recipients reached.",
+    "public_commit": "5f0021840144520134b22735405a7d0a62d1c3e8"
   }
 ]

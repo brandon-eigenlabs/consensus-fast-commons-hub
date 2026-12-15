@@ -52,6 +52,9 @@ Choosing uniformly among all 21 groups includes each participant with probabilit
 
 **Try it** · [Compare rosters in the reader](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/007/#sets) · [Test a family tag](leads.md#family-tag) · [Separate recovery evidence from a witness count](leads.md#triple-view)
 
+
+**Next** · [How Multi selects a family from the source report](opening.md).
+
 ---
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)

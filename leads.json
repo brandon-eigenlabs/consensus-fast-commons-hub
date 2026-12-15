@@ -315,7 +315,7 @@
   {
     "id": "provisional-recovery",
     "title": "Can a revocable preference speed up a binding vote?",
-    "state": "Safety test",
+    "state": "Partial proof for a fixed primary",
     "why": "A receiver might save one handler by using a provisional endorsement. A change of preference then leaves different evidence at the receiver and at the endorsing participant.",
     "test": "Replay the example in the recovery study. Keep the endorsement, actual vote, group state and candidate as four separate facts. Vary which participant can decide, which senders a weak quorum can count, and whether the original endorser may stay silent.",
     "obligation": "Show that every possible early return excludes every different honest candidate. Give a separate termination argument for an honest endorser whose vote never reaches a particular recipient before recovery starts.",
@@ -324,7 +324,9 @@
       "revisiting-recovery",
       "thelma",
       "ditto",
-      "connected-consensus"
+      "connected-consensus",
+      "zyzzyva",
+      "proof-of-execution"
     ],
     "subs": [
       "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
@@ -335,7 +337,8 @@
       "fast-path",
       "recovery-evidence",
       "fallback",
-      "quorum-intersection"
+      "quorum-intersection",
+      "speculative-replies"
     ]
   },
   {
@@ -410,7 +413,8 @@
       "a9f60be6-a2a7-4bc0-9fd9-eed806d5a669",
       "69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1",
       "d22f3555-027a-45e5-8094-fe3942a92b9a",
-      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a"
+      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
+      "7a2ce48d-9af6-4642-a8a6-3ad90f4511d5"
     ],
     "concepts": [
       "intersecting-families",
@@ -437,7 +441,8 @@
     "subs": [
       "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
       "8fabf5dd-4969-4fad-8b46-0c06666e72c8",
-      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a"
+      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
+      "fe1de47f-81c0-4129-987f-11e753afae63"
     ],
     "concepts": [
       "erasure-coding",
@@ -553,8 +558,8 @@
   {
     "id": "family-tag",
     "title": "Can the explicit roster itself select a safe family?",
-    "state": "Candidate proof",
-    "why": "A single common omission permits five interpretations. Different first proposals may point to different omitted participants. Each interpretation needs a stable link to the authenticated report.",
+    "state": "Implemented in Multi",
+    "why": "Multi uses the original report to choose a family and verifies every pair. Can a different reporter cover a disjoint collection of rosters?",
     "test": "Let the original named group select a family. Require both the original and proposed groups to be members. Enumerate every pair of possible targets after deleting the reporter. Track that same original report in the state invariant and test conflicting packets from a faulty reporter.",
     "obligation": "Each honest contribution has a single origin. The proof must handle the case where different receivers see different faulty reports.",
     "stop": "an honest sender can be reinterpreted through two unrelated families, or the family can remove the last honest witness.",
@@ -566,7 +571,8 @@
     "subs": [
       "48487466-8549-431c-8c95-8b2c1e4b5304",
       "69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1",
-      "28602efb-5cf8-4227-88eb-7e34976bbb76"
+      "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
     ],
     "concepts": [
       "intersecting-families",
@@ -624,6 +630,82 @@
       "quorum-families",
       "event-order",
       "wire-encoding"
+    ]
+  },
+  {
+    "id": "first-offset",
+    "title": "Can two advertisements stay in the same order under a larger shift?",
+    "state": "Measurement",
+    "why": "A one-microsecond gap can reverse at opposite offsets of 501 ns. A larger separation may delay a vote elsewhere.",
+    "test": "Shift each physical sender, then each link separately. Recheck the order at receivers on both sides of each sender. Compare the worst decision, early vote splits and any change to hint delivery.",
+    "obligation": "Keep every membership and validity check. Use ordinary charged messages and callbacks. Vary visibility without telling the protocol who can see each sender.",
+    "stop": "the extra spacing consistently lengthens the limiting queue or moves the reversal to a different pair.",
+    "papers": [
+      "sbft",
+      "adaptive-mvba"
+    ],
+    "subs": [
+      "7a2ce48d-9af6-4642-a8a6-3ad90f4511d5",
+      "d197dff8-a48d-47c2-94fe-c5e3a65b17c1",
+      "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
+    ],
+    "concepts": [
+      "event-order",
+      "timing-margin",
+      "input-pacing",
+      "hint-streaming"
+    ]
+  },
+  {
+    "id": "frozen-cut",
+    "title": "What does a reply still permit its sender to do?",
+    "state": "Integration question",
+    "why": "The selector for one early primary assumes each honest disclosure contains everything the sender can use later. Sending a new authorization after closing that record breaks the premise.",
+    "test": "Add a transition that freezes the record before disclosure. Trace a late vote, fallback activation and a missing validation in either order. Prove the record available to recovery covers every way that sender can still help a direct decision.",
+    "obligation": "Authenticate each report, preserve the ordinary fallback predicate, and include all fast return branches in the proof.",
+    "stop": "a later commitment requires a fact the disclosed record omitted, or every honest cut can remain blocked on a faulty sender.",
+    "papers": [
+      "pbft-recovery",
+      "hotstuff-one",
+      "proof-of-execution"
+    ],
+    "subs": [
+      "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
+      "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
+    ],
+    "concepts": [
+      "speculative-replies",
+      "recovery-evidence",
+      "local-knowledge",
+      "verification"
+    ]
+  },
+  {
+    "id": "backup-missing",
+    "title": "Can a reply exclude a rival without hearing the last voter?",
+    "state": "Conditional counterexample",
+    "why": "A backup may see four early reports and just an advertisement from the fifth participant. The latter could still vote for a delayed primary in another execution.",
+    "test": "Write the set of events each report depends on. Hold the advertising history fixed and change the missing ballot. Replay the disputed histories at an observer who did not receive either fast decision.",
+    "obligation": "Allow two arbitrary Byzantine identities and preserve the separate unanimous rule. Check the same authenticated local histories through the delayed observer’s finite return.",
+    "stop": "the delayed observer sees the same transcript under both forced results.",
+    "papers": [
+      "eventual-knowledge",
+      "reliable-cone",
+      "disjoint-belief",
+      "revisiting-recovery"
+    ],
+    "subs": [
+      "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
+      "7a2ce48d-9af6-4642-a8a6-3ad90f4511d5",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
+    ],
+    "concepts": [
+      "local-knowledge",
+      "speculative-replies",
+      "indistinguishability",
+      "quorum-intersection"
     ]
   }
 ]

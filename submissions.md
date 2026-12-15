@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-54 curated case studies from [the 329-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+58 curated case studies from [the 330-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -16,19 +16,31 @@
 | [`8fabf5dd`](submissions.md#s-8fabf5dd) | Find the minimum shared by candidate rows | 132,386,032 | accepted |
 | [`bbb5a798`](submissions.md#s-bbb5a798) | Keep two honest lists and send shorter rows | 132,093,040 | accepted |
 | [`5818a4c9`](submissions.md#s-5818a4c9) | Mix full candidate lists with short prefixes | 132,045,760 | accepted |
+| [`6b369eea`](submissions.md#s-6b369eea) | Join two coded halves before choosing the value | — | failed |
 | [`20d24458`](submissions.md#s-20d24458) | Advertise a validated alternative during startup | — | failed |
 | [`53cca95d`](submissions.md#s-53cca95d) | Send candidate hints before the row is due | 131,875,664 | accepted |
 | [`19dc647e`](submissions.md#s-19dc647e) | Bring validated advertisements into the scored protocol | 121,979,168 | accepted |
 | [`a7704e29`](submissions.md#s-a7704e29) | Use one advertised value for both hints and votes | 121,849,840 | accepted |
 | [`f65a6a47`](submissions.md#s-f65a6a47) | Pace inputs by value to vote one message earlier | 121,805,664 | accepted |
 | [`6bf452f6`](submissions.md#s-6bf452f6) | Limit padding to separate successive transmissions | 121,799,952 | accepted |
+| [`ee5b274f`](submissions.md#s-ee5b274f) | Let a pending vote go ahead of a short row | 121,790,352 | rejected |
+| [`fe1de47f`](submissions.md#s-fe1de47f) | Look up a proposal by four bytes and vote for the full value | 121,824,544 | rejected |
+| [`bbbde05c`](submissions.md#s-bbbde05c) | Check row length and roster before waiting | 121,790,320 | rejected |
 | [`e4fae483`](submissions.md#s-e4fae483) | Restrict preferred nominations while retaining every voter | 549,545,536 | rejected |
+| [`48487466`](submissions.md#s-48487466) | Let two reporters omit the group number | 121,787,904 | accepted |
+| [`113c5b72`](submissions.md#s-113c5b72) | Add a third family of short reports | 121,789,200 | rejected |
 | [`6c890c93`](submissions.md#s-6c890c93) | Separate the release time from the cost per recipient | 121,785,184 | accepted |
+| [`45176d76`](submissions.md#s-45176d76) | Combine four equal votes with an explicit report | 121,779,728 | accepted |
+| [`a9f60be6`](submissions.md#s-a9f60be6) | Spend one byte to recover an explicit roster | 121,778,576 | accepted |
 | [`0c7db132`](submissions.md#s-0c7db132) | Move a late value into an existing broadcast | 121,776,016 | accepted |
 | [`0b3c1c09`](submissions.md#s-0b3c1c09) | Certify five participants with a mix of votes and rows | 121,772,016 | accepted |
 | [`eebb8312`](submissions.md#s-eebb8312) | Make room for the remaining votes | 121,770,016 | accepted |
+| [`69b6e091`](submissions.md#s-69b6e091) | Cover five groups with one common omission | 121,773,376 | rejected |
+| [`d22f3555`](submissions.md#s-d22f3555) | Use a smaller family alongside six-person certificates | 121,770,016 | rejected |
 | [`30d31164`](submissions.md#s-30d31164) | Skip a nomination that already has a short reference | 121,769,792 | accepted |
 | [`28c427b2`](submissions.md#s-28c427b2) | Move priority from frame length to bounded release work | 121,816,368 | rejected |
+| [`7a2ce48d`](submissions.md#s-7a2ce48d) | Name a provisional roster before all five inputs arrive | 121,769,856 | rejected |
+| [`d197dff8`](submissions.md#s-d197dff8) | Keep exact hints while staggering the last batch | 121,770,336 | rejected |
 | [`63a94a20`](submissions.md#s-63a94a20) | Leave room for one frame between release times | 121,767,248 | accepted |
 | [`c5b58667`](submissions.md#s-c5b58667) | Shorten the wait after a validated quorum | 131,767,712 | rejected |
 | [`1ced3b11`](submissions.md#s-1ced3b11) | Restore a wider timing estimate and resolve hinted values exactly | 121,769,856 | rejected |
@@ -47,19 +59,11 @@
 | [`621a7454`](submissions.md#s-621a7454) | Redistribute early hints away from the last vote | 121,765,568 | rejected |
 | [`dd0de7e3`](submissions.md#s-dd0de7e3) | An empty acknowledgement still needs a value | 121,664,224 | accepted |
 | [`597055b7`](submissions.md#s-597055b7) | Close a competing hint stream two values sooner | 121,663,664 | accepted |
-| [`48487466`](submissions.md#s-48487466) | Let two reporters omit the group number | 121,787,904 | accepted |
-| [`113c5b72`](submissions.md#s-113c5b72) | Add a third family of short reports | 121,789,200 | rejected |
-| [`45176d76`](submissions.md#s-45176d76) | Combine four equal votes with an explicit report | 121,779,728 | accepted |
-| [`a9f60be6`](submissions.md#s-a9f60be6) | Spend one byte to recover an explicit roster | 121,778,576 | accepted |
-| [`69b6e091`](submissions.md#s-69b6e091) | Cover five groups with one common omission | 121,773,376 | rejected |
-| [`d22f3555`](submissions.md#s-d22f3555) | Use a smaller family alongside six-person certificates | 121,770,016 | rejected |
 | [`218e05be`](submissions.md#s-218e05be) | Start the reserve vote as soon as the backup arrives | 121,668,880 | rejected |
-| [`6b369eea`](submissions.md#s-6b369eea) | Join two coded halves before choosing the value | — | failed |
-| [`ee5b274f`](submissions.md#s-ee5b274f) | Let a pending vote go ahead of a short row | 121,790,352 | rejected |
-| [`bbbde05c`](submissions.md#s-bbbde05c) | Check row length and roster before waiting | 121,790,320 | rejected |
 | [`c5810572`](submissions.md#s-c5810572) | Wait for one more validation before closing two streams | 121,663,664 | rejected |
 | [`14cb3cd2`](submissions.md#s-14cb3cd2) | Let two receivers cover the delay before a local checkpoint | 121,660,912 | accepted |
 | [`28602efb`](submissions.md#s-28602efb) | Calm · Name the group before learning its value | 121,647,648 | accepted |
+| [`66b5ac53`](submissions.md#s-66b5ac53) | Multi · Let one original report select several safe rosters | 121,621,344 | accepted |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -127,7 +131,7 @@ Earlier work · [`8621379f`](submissions.md#s-8621379f) · [`f6ff342b`](index.md
 
 **Test** — Can the same votes constrain a fallback choice without another round of messages?
 
-[Communication depth](concepts.md#communication-depth) · [External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Recovery evidence](concepts.md#recovery-evidence)
+[Communication depth](concepts.md#communication-depth) · [External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Local knowledge](concepts.md#local-knowledge) · [Recovery evidence](concepts.md#recovery-evidence)
 
 Earlier work · [`e59893bc`](index.md#s-e59893bc)
 
@@ -165,7 +169,7 @@ Followed by · [`82c90169`](submissions.md#s-82c90169)
 
 **Test** — What should a ballot carry so that different input tables can still support a common value?
 
-[Communication depth](concepts.md#communication-depth) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+[Communication depth](concepts.md#communication-depth) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Speculative replies](concepts.md#speculative-replies)
 
 Earlier work · [`fd274d59`](submissions.md#s-fd274d59) · [`ddf5b2f8`](index.md#s-ddf5b2f8)
 
@@ -203,7 +207,7 @@ Earlier work · [`054999c1`](index.md#s-054999c1)
 
 Earlier work · [`db339535`](index.md#s-db339535)
 
-Followed by · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`6b369eea`](submissions.md#s-6b369eea)
+Followed by · [`6b369eea`](submissions.md#s-6b369eea) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
 
 <a name="s-bbb5a798"></a>
 ## Keep two honest lists and send shorter rows
@@ -222,7 +226,7 @@ Followed by · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissio
 
 Earlier work · [`08c24da9`](index.md#s-08c24da9)
 
-Followed by · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`6b369eea`](submissions.md#s-6b369eea)
+Followed by · [`5818a4c9`](submissions.md#s-5818a4c9) · [`6b369eea`](submissions.md#s-6b369eea) · [`20d24458`](submissions.md#s-20d24458)
 
 <a name="s-5818a4c9"></a>
 ## Mix full candidate lists with short prefixes
@@ -242,6 +246,23 @@ Followed by · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissio
 Earlier work · [`bbb5a798`](submissions.md#s-bbb5a798)
 
 Followed by · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e)
+
+<a name="s-6b369eea"></a>
+## Join two coded halves before choosing the value
+
+[6b369eea-f277-47af-bf38-6f8523b7d8ba](index.md#s-6b369eea) · 2026-12-09 · failed · No official score · Source not linked
+
+**Mechanism** — Each full reporter sends a two-byte tag and a coded half of each value. The note describes a deterministic choice for each pair of full lists. A receiver checks the pair choices and uses short acknowledgements for a group it has already committed to.
+
+**Evidence** — The author reports a public score of 131,915,712 ns against 132,044,432 ns on bbb5a798. The public note for ee6a5a52 describes the same experiment. Both production runs stopped at setup and neither received an official score.
+
+**Caveat** — The proof argument relies on two honest reporters whose lists lead to the same deterministic choice. The author tested the arithmetic separately. The tags alone cannot prove that two values agree, and a failure at setup says nothing about the proposed coding theorem.
+
+**Test** — For every competing pair of groups, find the common pair of full honest reports required by the decision rule. Test which collisions cause fallback and which would change a choice.
+
+[Erasure coding](concepts.md#erasure-coding) · [Quorum certificates](concepts.md#quorum-certificates) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`bbb5a798`](submissions.md#s-bbb5a798) · [`8fabf5dd`](submissions.md#s-8fabf5dd)
 
 <a name="s-20d24458"></a>
 ## Advertise a validated alternative during startup
@@ -349,6 +370,57 @@ Earlier work · [`d64616c9`](index.md#s-d64616c9)
 
 Earlier work · [`452a832d`](index.md#s-452a832d)
 
+<a name="s-ee5b274f"></a>
+## Let a pending vote go ahead of a short row
+
+[ee5b274f-6800-436b-99ba-316be343a101](index.md#s-ee5b274f) · 2026-12-10 · rejected · 121,790,352 ns officially · Source not linked
+
+**Mechanism** — For a non-stub row of at most two payload bytes, wait for the second local hint delivery where the gate allows it. A vote can then enter the receiver queue ahead of the row. Long rows and several other paths keep their old schedule.
+
+**Evidence** — The public score remained at 121,789,440 ns. The author reports a mean reduction of 1,055 ns across a separate sample of schedules. The official score tied the parent at 121,790,352 ns.
+
+**Caveat** — A receiver that already saw the votes gains nothing from moving a short row back. A per-pair improvement can leave the maximum intact.
+
+**Test** — Count how often the first message after the last vote is a delayed row. Recheck the result after changing the short reference format.
+
+[Event order](concepts.md#event-order) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`f7899676`](index.md#s-f7899676)
+
+<a name="s-fe1de47f"></a>
+## Look up a proposal by four bytes and vote for the full value
+
+[fe1de47f-81c0-4129-987f-11e753afae63](index.md#s-fe1de47f) · 2026-12-10 · rejected · 121,824,544 ns officially · Source not linked
+
+**Mechanism** — When the application decoder allows it, a sender advertises the first four encoded bytes. A peer resolves this key against its own validated inputs. Peers can select different matches. Each vote and the evidence used for the final result still identify an exact value.
+
+**Evidence** — The author reports 4,368,029 aggregate protocol bytes across the public executions, down from 4,559,669 for the local predecessor. All public times were unchanged at a weighted 121,822,112 ns. The official result exceeded the earlier public parent’s official score by 26,864 ns.
+
+**Caveat** — A shorter advertisement did not move the limiting event in that comparison. A local lookup can select a different value at each receiver when two encodings have the same prefix.
+
+**Test** — Construct a pair with the same first four bytes. Give observers opposite validation orders and check when full-value evidence resolves the ambiguity.
+
+[External validity](concepts.md#external-validity) · [Local knowledge](concepts.md#local-knowledge) · [Rank ordering](concepts.md#rank-ordering) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`90900dcc`](index.md#s-90900dcc)
+
+<a name="s-bbbde05c"></a>
+## Check row length and roster before waiting
+
+[bbbde05c-481d-41fa-8fa8-135af85f0e99](index.md#s-bbbde05c) · 2026-12-10 · rejected · 121,790,320 ns officially · Source not linked
+
+**Mechanism** — Delay a one-byte row in groups containing participant 0. A second condition targets an intermediate-length row in groups containing the last participant. Both changes aim to let another handler finish first.
+
+**Evidence** — The author reports no public score change and a 555 ns mean reduction on 24 additional workloads. Six withhold maxima improved and one regressed. The official score matched f3d96ad3 at 121,790,320 ns.
+
+**Caveat** — A condition on payload bytes can change its meaning as compression changes. A different pair or a different scenario may set the maximum.
+
+**Test** — Record which vote overtakes which row and which receivers have recovered the same references. Then replay a later row format on the same orders.
+
+[Event order](concepts.md#event-order) · [Quorum certificates](concepts.md#quorum-certificates) · [Timing margin](concepts.md#timing-margin)
+
+Earlier work · [`f3d96ad3`](index.md#s-f3d96ad3)
+
 <a name="s-e4fae483"></a>
 ## Restrict preferred nominations while retaining every voter
 
@@ -365,6 +437,42 @@ Earlier work · [`452a832d`](index.md#s-452a832d)
 [Fallback](concepts.md#fallback) · [Hint streaming](concepts.md#hint-streaming) · [Leader election](concepts.md#leader-election) · [Rank ordering](concepts.md#rank-ordering)
 
 Earlier work · [`733b233d`](index.md#s-733b233d)
+
+<a name="s-48487466"></a>
+## Let two reporters omit the group number
+
+[48487466-8549-431c-8c95-8b2c1e4b5304](index.md#s-48487466) · 2026-12-11 · accepted · 121,787,904 ns officially · [Public commit c65aa483](https://github.com/Layr-Labs/consensus-fast-public/commit/c65aa48350d31d50400dd09b644be6eeb4781a50)
+
+**Mechanism** — A short row identifies a family of groups through its sender. Reporter 6 can represent five groups that omit 5. Reporter 5 can represent four that include 6 and omit 4. In either family any two eligible groups share three other identities. The commitment proof uses a common honest participant outside the short role.
+
+**Evidence** — The promoted code lists both families in ekrCands and proves their intersection property in das_ekrStub_overlap. The official score improved by 32 ns over the previous promotion, from 121,787,936 to 121,787,904 ns. The public comparison in the note also gives 32 ns.
+
+**Caveat** — The entry also changed the advertisement schedule. The score difference does not isolate the cost of omitting one byte. The other evidence in a group is still needed.
+
+**Test** — Retain the message contents and change only the time the designated sender may release its row. Does the extra flexibility unblock a receiver?
+
+[Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`91b1fcaf`](index.md#s-91b1fcaf)
+
+Followed by · [`113c5b72`](submissions.md#s-113c5b72) · [`6c890c93`](submissions.md#s-6c890c93) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+<a name="s-113c5b72"></a>
+## Add a third family of short reports
+
+[113c5b72-af90-4301-bdc0-5974434fd38a](index.md#s-113c5b72) · 2026-12-11 · rejected · 121,789,200 ns officially · Source not linked
+
+**Mechanism** — The note assigns another short role to 4 and makes its eligible groups omit 3. It also changes advertisement lengths and the final hint thresholds of 6. The common omission lets the author compare separate interpretations of the short report.
+
+**Evidence** — The author reports the same public score as 958f12bd and a 944 ns improvement over 48487466. The official result, 121,789,200 ns, was 1,296 ns slower than the latter promotion.
+
+**Caveat** — The three-family comparison also changes the traffic schedule. A larger collection of eligible groups need not help the last receiver. The study relies on the submission text for the implementation details.
+
+**Test** — Count the executions in which the extra family supplies the last piece of eligible evidence, then repeat with the original padding.
+
+[Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates)
+
+Earlier work · [`48487466`](submissions.md#s-48487466) · [`958f12bd`](index.md#s-958f12bd)
 
 <a name="s-6c890c93"></a>
 ## Separate the release time from the cost per recipient
@@ -384,6 +492,42 @@ Earlier work · [`733b233d`](index.md#s-733b233d)
 Earlier work · [`48487466`](submissions.md#s-48487466)
 
 Followed by · [`45176d76`](submissions.md#s-45176d76)
+
+<a name="s-45176d76"></a>
+## Combine four equal votes with an explicit report
+
+[45176d76-6210-4e0d-9e8c-242f98474049](index.md#s-45176d76) · 2026-12-11 · accepted · 121,779,728 ns officially · [Public commit 06a61826](https://github.com/Layr-Labs/consensus-fast-public/commit/06a61826b15a9cb49b61ec6567a5316d1dff8c57)
+
+**Mechanism** — A receiver with at least four matching votes can use a report from a different sender about a five-person group. The fast test excludes ambiguous rows in that role and checks which retained members have voted. Available lists and prefixes still constrain the candidate.
+
+**Evidence** — The public source adds a cert5 branch to Fast.certifiesFor. The author reports 112 ns of public improvement over 6c890c93. The official difference was 5,456 ns, from 121,785,184 to 121,779,728 ns.
+
+**Caveat** — This test includes sender membership and ordering conditions. Four votes plus an arbitrary outside message would not establish the same result. The entry also adjusts hint timing and the acknowledgement encoding.
+
+**Test** — Hold the four votes fixed. Move the explicit reporter through the possible positions in the retained group and record which proof rule applies.
+
+[Communication depth](concepts.md#communication-depth) · [Indistinguishability](concepts.md#indistinguishability) · [Intersecting families](concepts.md#intersecting-families) · [Local knowledge](concepts.md#local-knowledge) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+
+Earlier work · [`6c890c93`](submissions.md#s-6c890c93)
+
+Followed by · [`a9f60be6`](submissions.md#s-a9f60be6) · [`28602efb`](submissions.md#s-28602efb)
+
+<a name="s-a9f60be6"></a>
+## Spend one byte to recover an explicit roster
+
+[a9f60be6-a2a7-4bc0-9fd9-eed806d5a669](index.md#s-a9f60be6) · 2026-12-11 · accepted · 121,778,576 ns officially · [Public commit 55f90f1a](https://github.com/Layr-Labs/consensus-fast-public/commit/55f90f1ae271d142d13844c0c0e6d0d0918a736e)
+
+**Mechanism** — The implementation disables the flexible empty reports. Short rows identify their group explicitly and every sender can reserve the empty payload for an acknowledgement. The mixed certificate can now use more of the available rows, subject to the retained-member checks.
+
+**Evidence** — The public revision sets isEkrStub to false and makes ekrCands empty. The public result in the note improves by 2,416 ns. The official score fell by 1,152 ns, to 121,778,576 ns.
+
+**Caveat** — A shorter acknowledgement and a less restrictive row rule changed together. The result cannot establish a universal preference between explicit and implicit groups.
+
+**Test** — Use the same encoding for all acknowledgements and vary whether an explicit report can support a second group.
+
+[Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum families](concepts.md#quorum-families) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`45176d76`](submissions.md#s-45176d76)
 
 <a name="s-0c7db132"></a>
 ## Move a late value into an existing broadcast
@@ -438,7 +582,43 @@ Followed by · [`69b6e091`](submissions.md#s-69b6e091)
 
 Earlier work · [`c86367bb`](index.md#s-c86367bb)
 
-Followed by · [`30d31164`](submissions.md#s-30d31164) · [`69b6e091`](submissions.md#s-69b6e091) · [`d22f3555`](submissions.md#s-d22f3555)
+Followed by · [`69b6e091`](submissions.md#s-69b6e091) · [`d22f3555`](submissions.md#s-d22f3555) · [`30d31164`](submissions.md#s-30d31164)
+
+<a name="s-69b6e091"></a>
+## Cover five groups with one common omission
+
+[69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1](index.md#s-69b6e091) · 2026-12-12 · rejected · 121,773,376 ns officially · Source not linked
+
+**Mechanism** — The note describes the five groups of size five containing 4 but excluding 0. For any two such groups, removing 4 from their intersection leaves at least three identities. The candidate also changes which early values to announce for shorter reports.
+
+**Evidence** — The note reports a 48 ns public gain over eebb8312, from 121,782,144 to 121,782,096 ns. The official result went the other way. At 121,773,376 ns, it was 3,360 ns slower than eebb8312.
+
+**Caveat** — The five-group construction is maximal for this particular overlap test. That property alone gives no elapsed-time guarantee. We used the public description for this rejected attempt.
+
+**Test** — Try an explicit report for the same family. Distinguish saving a byte from allowing an earlier release before the last advertiser is known.
+
+[Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`0b3c1c09`](submissions.md#s-0b3c1c09)
+
+Followed by · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+<a name="s-d22f3555"></a>
+## Use a smaller family alongside six-person certificates
+
+[d22f3555-027a-45e5-8094-fe3942a92b9a](index.md#s-d22f3555) · 2026-12-13 · rejected · 121,770,016 ns officially · Source not linked
+
+**Mechanism** — The note combines a two-group role for 4 with mixed certificates over six participants. It also changes which messages use empty payloads, the final hint timing and the candidate filter. The stated aim is to reduce delays on several paths at once.
+
+**Evidence** — The reported public score is 4,464 ns lower than the comparison to eebb8312. The reported improvement came from the withholding maximum. The official score of 121,770,016 ns equalled eebb8312.
+
+**Caveat** — No promoted source for this attempt was available in the checked history. The bundle changes too many mechanisms to pin the reported public improvement on the shorter report.
+
+**Test** — Remove the two-group optimization only, retaining the larger certificate. Identify the last packet for each receiver whose time changes.
+
+[Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum families](concepts.md#quorum-families) · [Timing margin](concepts.md#timing-margin)
+
+Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`42da6252`](index.md#s-42da6252) · [`9ea4970a`](index.md#s-9ea4970a)
 
 <a name="s-30d31164"></a>
 ## Skip a nomination that already has a short reference
@@ -457,7 +637,7 @@ Followed by · [`30d31164`](submissions.md#s-30d31164) · [`69b6e091`](submissio
 
 Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`114821b9`](index.md#s-114821b9)
 
-Followed by · [`28c427b2`](submissions.md#s-28c427b2) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`36130759`](submissions.md#s-36130759) · [`28602efb`](submissions.md#s-28602efb)
+Followed by · [`28c427b2`](submissions.md#s-28c427b2) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`d197dff8`](submissions.md#s-d197dff8) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`36130759`](submissions.md#s-36130759) · [`28602efb`](submissions.md#s-28602efb)
 
 <a name="s-28c427b2"></a>
 ## Move priority from frame length to bounded release work
@@ -476,6 +656,46 @@ Followed by · [`28c427b2`](submissions.md#s-28c427b2) · [`63a94a20`](submissio
 
 Earlier work · [`30d31164`](submissions.md#s-30d31164) · [`d63ef864`](index.md#s-d63ef864)
 
+Followed by · [`7a2ce48d`](submissions.md#s-7a2ce48d)
+
+<a name="s-7a2ce48d"></a>
+## Name a provisional roster before all five inputs arrive
+
+[7a2ce48d-9af6-4642-a8a6-3ad90f4511d5](index.md#s-7a2ce48d) · 2026-12-14 · rejected · 121,769,856 ns officially · Source not linked
+
+**Mechanism** — A sender with three or four validated advertisements checks the arrival order. It compares estimated upload times for the absent members with the latest one observed. If the test excludes exactly two, it can propose the other five as a row. Positive voting takes precedence.
+
+**Evidence** — The note reports a 9,920 ns drop in the public withholding maximum and a 1,984 ns drop in weighted time. The official score tied the previous attempt 214b77e5 and missed the promoted score by 64 ns.
+
+**Caveat** — The roster is a prediction. It contributes neither the missing votes nor the acknowledgments. Different valid arrival orders can make an early proposal useless.
+
+**Test** — Replay a shared set of validations with skewed arrival times. Count correct roster guesses separately from changes in the fifth acknowledgment.
+
+[Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Intersecting families](concepts.md#intersecting-families) · [Progress estimation](concepts.md#progress-estimation)
+
+Earlier work · [`214b77e5`](index.md#s-214b77e5) · [`30d31164`](submissions.md#s-30d31164) · [`28c427b2`](submissions.md#s-28c427b2)
+
+Followed by · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11)
+
+<a name="s-d197dff8"></a>
+## Keep exact hints while staggering the last batch
+
+[d197dff8-a48d-47c2-94fe-c5e3a65b17c1](index.md#s-d197dff8) · 2026-12-14 · rejected · 121,770,336 ns officially · Source not linked
+
+**Mechanism** — Participant 1 closes its hint stream at validation 27, one earlier. A receiver keeps exact information for values already available in full and uses short prefixes for the remaining entries. The author also restricts speculative pre-nomination at participant 3.
+
+**Evidence** — The reported public result of 121,775,472 ns tied the development parent. The official time was 544 ns slower than 30d31164. The submission was rejected.
+
+**Caveat** — Three changes move at once. The measured difference cannot tell us how often exact comparison prevented a false prefix match or how much a different packet order cost.
+
+**Test** — Compare four schedules crossing exact matching with the changed threshold while freezing the nomination policy. Include deliberate two-byte collisions.
+
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Progress estimation](concepts.md#progress-estimation) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`30d31164`](submissions.md#s-30d31164) · [`fba126dc`](index.md#s-fba126dc)
+
+Followed by · [`63a94a20`](submissions.md#s-63a94a20)
+
 <a name="s-63a94a20"></a>
 ## Leave room for one frame between release times
 
@@ -491,7 +711,7 @@ Earlier work · [`30d31164`](submissions.md#s-30d31164) · [`d63ef864`](index.md
 
 [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Wire encoding](concepts.md#wire-encoding)
 
-Earlier work · [`30d31164`](submissions.md#s-30d31164) · [`fba126dc`](index.md#s-fba126dc) · [`d197dff8`](index.md#s-d197dff8)
+Earlier work · [`30d31164`](submissions.md#s-30d31164) · [`fba126dc`](index.md#s-fba126dc) · [`d197dff8`](submissions.md#s-d197dff8)
 
 Followed by · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d)
 
@@ -510,7 +730,7 @@ Followed by · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissio
 
 [Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Quorum certificates](concepts.md#quorum-certificates)
 
-Earlier work · [`30d31164`](submissions.md#s-30d31164) · [`7a2ce48d`](index.md#s-7a2ce48d) · [`5acab2a0`](index.md#s-5acab2a0)
+Earlier work · [`30d31164`](submissions.md#s-30d31164) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`5acab2a0`](index.md#s-5acab2a0)
 
 Followed by · [`1ced3b11`](submissions.md#s-1ced3b11)
 
@@ -529,7 +749,7 @@ Followed by · [`1ced3b11`](submissions.md#s-1ced3b11)
 
 [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Quorum certificates](concepts.md#quorum-certificates)
 
-Earlier work · [`7a2ce48d`](index.md#s-7a2ce48d) · [`63a94a20`](submissions.md#s-63a94a20) · [`5acab2a0`](index.md#s-5acab2a0) · [`c5b58667`](submissions.md#s-c5b58667)
+Earlier work · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`63a94a20`](submissions.md#s-63a94a20) · [`5acab2a0`](index.md#s-5acab2a0) · [`c5b58667`](submissions.md#s-c5b58667)
 
 Followed by · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d)
 
@@ -785,7 +1005,7 @@ Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a)
 
 **Test** — Deliver the acknowledgement first. Vary the arrival of the vote, row or full state and check that the same sender contributes at most once to each required count.
 
-[Communication depth](concepts.md#communication-depth) · [Event order](concepts.md#event-order) · [Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Quorum certificates](concepts.md#quorum-certificates) · [Recovery evidence](concepts.md#recovery-evidence) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Communication depth](concepts.md#communication-depth) · [Event order](concepts.md#event-order) · [Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Local knowledge](concepts.md#local-knowledge) · [Quorum certificates](concepts.md#quorum-certificates) · [Recovery evidence](concepts.md#recovery-evidence) · [Speculative replies](concepts.md#speculative-replies) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`19dc647e`](submissions.md#s-19dc647e) · [`5be852ee`](submissions.md#s-5be852ee)
 
@@ -808,115 +1028,7 @@ Followed by · [`597055b7`](submissions.md#s-597055b7) · [`28602efb`](submissio
 
 Earlier work · [`dd0de7e3`](submissions.md#s-dd0de7e3)
 
-Followed by · [`c5810572`](submissions.md#s-c5810572) · [`14cb3cd2`](submissions.md#s-14cb3cd2) · [`28602efb`](submissions.md#s-28602efb)
-
-<a name="s-48487466"></a>
-## Let two reporters omit the group number
-
-[48487466-8549-431c-8c95-8b2c1e4b5304](index.md#s-48487466) · 2026-12-11 · accepted · 121,787,904 ns officially · [Public commit c65aa483](https://github.com/Layr-Labs/consensus-fast-public/commit/c65aa48350d31d50400dd09b644be6eeb4781a50)
-
-**Mechanism** — A short row identifies a family of groups through its sender. Reporter 6 can represent five groups that omit 5. Reporter 5 can represent four that include 6 and omit 4. In either family any two eligible groups share three other identities. The commitment proof uses a common honest participant outside the short role.
-
-**Evidence** — The promoted code lists both families in ekrCands and proves their intersection property in das_ekrStub_overlap. The official score improved by 32 ns over the previous promotion, from 121,787,936 to 121,787,904 ns. The public comparison in the note also gives 32 ns.
-
-**Caveat** — The entry also changed the advertisement schedule. The score difference does not isolate the cost of omitting one byte. The other evidence in a group is still needed.
-
-**Test** — Retain the message contents and change only the time the designated sender may release its row. Does the extra flexibility unblock a receiver?
-
-[Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Wire encoding](concepts.md#wire-encoding)
-
-Earlier work · [`91b1fcaf`](index.md#s-91b1fcaf)
-
-Followed by · [`6c890c93`](submissions.md#s-6c890c93) · [`113c5b72`](submissions.md#s-113c5b72) · [`28602efb`](submissions.md#s-28602efb)
-
-<a name="s-113c5b72"></a>
-## Add a third family of short reports
-
-[113c5b72-af90-4301-bdc0-5974434fd38a](index.md#s-113c5b72) · 2026-12-11 · rejected · 121,789,200 ns officially · Source not linked
-
-**Mechanism** — The note assigns another short role to 4 and makes its eligible groups omit 3. It also changes advertisement lengths and the final hint thresholds of 6. The common omission lets the author compare separate interpretations of the short report.
-
-**Evidence** — The author reports the same public score as 958f12bd and a 944 ns improvement over 48487466. The official result, 121,789,200 ns, was 1,296 ns slower than the latter promotion.
-
-**Caveat** — The three-family comparison also changes the traffic schedule. A larger collection of eligible groups need not help the last receiver. The study relies on the submission text for the implementation details.
-
-**Test** — Count the executions in which the extra family supplies the last piece of eligible evidence, then repeat with the original padding.
-
-[Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates)
-
-Earlier work · [`48487466`](submissions.md#s-48487466) · [`958f12bd`](index.md#s-958f12bd)
-
-<a name="s-45176d76"></a>
-## Combine four equal votes with an explicit report
-
-[45176d76-6210-4e0d-9e8c-242f98474049](index.md#s-45176d76) · 2026-12-11 · accepted · 121,779,728 ns officially · [Public commit 06a61826](https://github.com/Layr-Labs/consensus-fast-public/commit/06a61826b15a9cb49b61ec6567a5316d1dff8c57)
-
-**Mechanism** — A receiver with at least four matching votes can use a report from a different sender about a five-person group. The fast test excludes ambiguous rows in that role and checks which retained members have voted. Available lists and prefixes still constrain the candidate.
-
-**Evidence** — The public source adds a cert5 branch to Fast.certifiesFor. The author reports 112 ns of public improvement over 6c890c93. The official difference was 5,456 ns, from 121,785,184 to 121,779,728 ns.
-
-**Caveat** — This test includes sender membership and ordering conditions. Four votes plus an arbitrary outside message would not establish the same result. The entry also adjusts hint timing and the acknowledgement encoding.
-
-**Test** — Hold the four votes fixed. Move the explicit reporter through the possible positions in the retained group and record which proof rule applies.
-
-[Communication depth](concepts.md#communication-depth) · [Indistinguishability](concepts.md#indistinguishability) · [Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
-
-Earlier work · [`6c890c93`](submissions.md#s-6c890c93)
-
-Followed by · [`a9f60be6`](submissions.md#s-a9f60be6) · [`28602efb`](submissions.md#s-28602efb)
-
-<a name="s-a9f60be6"></a>
-## Spend one byte to recover an explicit roster
-
-[a9f60be6-a2a7-4bc0-9fd9-eed806d5a669](index.md#s-a9f60be6) · 2026-12-11 · accepted · 121,778,576 ns officially · [Public commit 55f90f1a](https://github.com/Layr-Labs/consensus-fast-public/commit/55f90f1ae271d142d13844c0c0e6d0d0918a736e)
-
-**Mechanism** — The implementation disables the flexible empty reports. Short rows identify their group explicitly and every sender can reserve the empty payload for an acknowledgement. The mixed certificate can now use more of the available rows, subject to the retained-member checks.
-
-**Evidence** — The public revision sets isEkrStub to false and makes ekrCands empty. The public result in the note improves by 2,416 ns. The official score fell by 1,152 ns, to 121,778,576 ns.
-
-**Caveat** — A shorter acknowledgement and a less restrictive row rule changed together. The result cannot establish a universal preference between explicit and implicit groups.
-
-**Test** — Use the same encoding for all acknowledgements and vary whether an explicit report can support a second group.
-
-[Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum families](concepts.md#quorum-families) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
-
-Earlier work · [`45176d76`](submissions.md#s-45176d76)
-
-<a name="s-69b6e091"></a>
-## Cover five groups with one common omission
-
-[69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1](index.md#s-69b6e091) · 2026-12-12 · rejected · 121,773,376 ns officially · Source not linked
-
-**Mechanism** — The note describes the five groups of size five containing 4 but excluding 0. For any two such groups, removing 4 from their intersection leaves at least three identities. The candidate also changes which early values to announce for shorter reports.
-
-**Evidence** — The note reports a 48 ns public gain over eebb8312, from 121,782,144 to 121,782,096 ns. The official result went the other way. At 121,773,376 ns, it was 3,360 ns slower than eebb8312.
-
-**Caveat** — The five-group construction is maximal for this particular overlap test. That property alone gives no elapsed-time guarantee. We used the public description for this rejected attempt.
-
-**Test** — Try an explicit report for the same family. Distinguish saving a byte from allowing an earlier release before the last advertiser is known.
-
-[Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Wire encoding](concepts.md#wire-encoding)
-
-Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`0b3c1c09`](submissions.md#s-0b3c1c09)
-
-Followed by · [`28602efb`](submissions.md#s-28602efb)
-
-<a name="s-d22f3555"></a>
-## Use a smaller family alongside six-person certificates
-
-[d22f3555-027a-45e5-8094-fe3942a92b9a](index.md#s-d22f3555) · 2026-12-13 · rejected · 121,770,016 ns officially · Source not linked
-
-**Mechanism** — The note combines a two-group role for 4 with mixed certificates over six participants. It also changes which messages use empty payloads, the final hint timing and the candidate filter. The stated aim is to reduce delays on several paths at once.
-
-**Evidence** — The reported public score is 4,464 ns lower than the comparison to eebb8312. The reported improvement came from the withholding maximum. The official score of 121,770,016 ns equalled eebb8312.
-
-**Caveat** — No promoted source for this attempt was available in the checked history. The bundle changes too many mechanisms to pin the reported public improvement on the shorter report.
-
-**Test** — Remove the two-group optimization only, retaining the larger certificate. Identify the last packet for each receiver whose time changes.
-
-[Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum families](concepts.md#quorum-families) · [Timing margin](concepts.md#timing-margin)
-
-Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`42da6252`](index.md#s-42da6252) · [`9ea4970a`](index.md#s-9ea4970a)
+Followed by · [`c5810572`](submissions.md#s-c5810572) · [`14cb3cd2`](submissions.md#s-14cb3cd2) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53)
 
 <a name="s-218e05be"></a>
 ## Start the reserve vote as soon as the backup arrives
@@ -934,57 +1046,6 @@ Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`42da6252`](index.md
 [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`5be852ee`](submissions.md#s-5be852ee)
-
-<a name="s-6b369eea"></a>
-## Join two coded halves before choosing the value
-
-[6b369eea-f277-47af-bf38-6f8523b7d8ba](index.md#s-6b369eea) · 2026-12-09 · failed · No official score · Source not linked
-
-**Mechanism** — Each full reporter sends a two-byte tag and a coded half of each value. The note describes a deterministic choice for each pair of full lists. A receiver checks the pair choices and uses short acknowledgements for a group it has already committed to.
-
-**Evidence** — The author reports a public score of 131,915,712 ns against 132,044,432 ns on bbb5a798. The public note for ee6a5a52 describes the same experiment. Both production runs stopped at setup and neither received an official score.
-
-**Caveat** — The proof argument relies on two honest reporters whose lists lead to the same deterministic choice. The author tested the arithmetic separately. The tags alone cannot prove that two values agree, and a failure at setup says nothing about the proposed coding theorem.
-
-**Test** — For every competing pair of groups, find the common pair of full honest reports required by the decision rule. Test which collisions cause fallback and which would change a choice.
-
-[Erasure coding](concepts.md#erasure-coding) · [Quorum certificates](concepts.md#quorum-certificates) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
-
-Earlier work · [`bbb5a798`](submissions.md#s-bbb5a798) · [`8fabf5dd`](submissions.md#s-8fabf5dd)
-
-<a name="s-ee5b274f"></a>
-## Let a pending vote go ahead of a short row
-
-[ee5b274f-6800-436b-99ba-316be343a101](index.md#s-ee5b274f) · 2026-12-10 · rejected · 121,790,352 ns officially · Source not linked
-
-**Mechanism** — For a non-stub row of at most two payload bytes, wait for the second local hint delivery where the gate allows it. A vote can then enter the receiver queue ahead of the row. Long rows and several other paths keep their old schedule.
-
-**Evidence** — The public score remained at 121,789,440 ns. The author reports a mean reduction of 1,055 ns across a separate sample of schedules. The official score tied the parent at 121,790,352 ns.
-
-**Caveat** — A receiver that already saw the votes gains nothing from moving a short row back. A per-pair improvement can leave the maximum intact.
-
-**Test** — Count how often the first message after the last vote is a delayed row. Recheck the result after changing the short reference format.
-
-[Event order](concepts.md#event-order) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
-
-Earlier work · [`f7899676`](index.md#s-f7899676)
-
-<a name="s-bbbde05c"></a>
-## Check row length and roster before waiting
-
-[bbbde05c-481d-41fa-8fa8-135af85f0e99](index.md#s-bbbde05c) · 2026-12-10 · rejected · 121,790,320 ns officially · Source not linked
-
-**Mechanism** — Delay a one-byte row in groups containing participant 0. A second condition targets an intermediate-length row in groups containing the last participant. Both changes aim to let another handler finish first.
-
-**Evidence** — The author reports no public score change and a 555 ns mean reduction on 24 additional workloads. Six withhold maxima improved and one regressed. The official score matched f3d96ad3 at 121,790,320 ns.
-
-**Caveat** — A condition on payload bytes can change its meaning as compression changes. A different pair or a different scenario may set the maximum.
-
-**Test** — Record which vote overtakes which row and which receivers have recovered the same references. Then replay a later row format on the same orders.
-
-[Event order](concepts.md#event-order) · [Quorum certificates](concepts.md#quorum-certificates) · [Timing margin](concepts.md#timing-margin)
-
-Earlier work · [`f3d96ad3`](index.md#s-f3d96ad3)
 
 <a name="s-c5810572"></a>
 ## Wait for one more validation before closing two streams
@@ -1036,6 +1097,25 @@ Earlier work · [`597055b7`](submissions.md#s-597055b7)
 [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Timing margin](concepts.md#timing-margin)
 
 Earlier work · [`597055b7`](submissions.md#s-597055b7) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`5be852ee`](submissions.md#s-5be852ee) · [`68086856`](submissions.md#s-68086856) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091) · [`45176d76`](submissions.md#s-45176d76) · [`30d31164`](submissions.md#s-30d31164)
+
+Followed by · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+<a name="s-66b5ac53"></a>
+## Multi · Let one original report select several safe rosters
+
+[66b5ac53-2313-4c18-bd79-2cce1374ad2d](index.md#s-66b5ac53) · 2026-12-15 · accepted · 121,621,344 ns officially · [Public commit 5f002184](https://github.com/Layr-Labs/consensus-fast-public/commit/5f0021840144520134b22735405a7d0a62d1c3e8)
+
+**Mechanism** — One immutable short row from 6 selects a family by the first nonzero missing identity. The receiver checks the original roster, the new one and all pairwise overlaps after removing 6. An earlier sharing operation and bounded local work shape the order of advertised proposals.
+
+**Evidence** — We developed this entry. All 84 public executions passed at 121,623,392 ns, down 18,560 ns from Calm. The official promotion lowered the record by 26,304 ns. The public repository contains exactly the submission tree we tested.
+
+**Caveat** — The public withholding maximum rose by 22,720 ns. In the first-wave model an offset of 501 ns in opposite directions can invert a pair and cause conflicting initial votes. The Lean argument does not depend on the timing prediction.
+
+**Test** — Measure the arrival gap separately from total latency. Keep the same verified quorum condition while varying the release times and the number of recipients reached.
+
+[Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Intersecting families](concepts.md#intersecting-families) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Secret sharing](concepts.md#secret-sharing) · [Timing margin](concepts.md#timing-margin) · [Verification](concepts.md#verification)
+
+Earlier work · [`597055b7`](submissions.md#s-597055b7) · [`28602efb`](submissions.md#s-28602efb) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091)
 
 ---
 

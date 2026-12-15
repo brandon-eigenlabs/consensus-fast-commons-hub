@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-On December 15, two submissions improved the full-track record. Both authors started from [597055b7](submissions.md#s-597055b7). One changed the timing for two receivers. The other changed what a reporter can say before it learns a value.
+These two December 15 submissions successively improved the full-track record. Both authors started from [597055b7](submissions.md#s-597055b7). One changed the timing for two receivers. The other changed what a reporter can say before it learns a value.
 
 | Submission | Public ns | Official ns | Official change from the common parent |
 |---|---:|---:|---:|
@@ -44,6 +44,9 @@ For a separate check, we drew 4,096 matched synthetic suites in a simplified que
 A more informative follow-up would hold the role assignment and wire schedule fixed, then vary only the early release and the recognized family. Count each receiver that reaches the same justified vote one handler earlier. Record the changed maximum separately.
 
 **Continue** · [Change the family in a worked example](quorums.md) · [Follow the score calculation](model.md) · [Test reporter concentration](leads.md#concentration)
+
+
+**Next** · [Multi changes the report and the order of advertisements](opening.md).
 
 ---
 

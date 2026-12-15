@@ -4,6 +4,13 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 008 · What may a sender promise early?
+
+- [Multi](opening.md) reached 121,621,344 ns officially. Use the [timing slider](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/008/#opening) to see how changing two arrival times changes a vote. The [public data](opening.json) cover three protocols.
+- Four new studies include [short lookup keys](submissions.md#s-fe1de47f), [a provisional roster](submissions.md#s-7a2ce48d), [staggered hints](submissions.md#s-d197dff8) and [Multi](submissions.md#s-66b5ac53). The [index](index.md) covers 330 entries at 12:23 UTC on December 15.
+- Nine new papers cover [speculative replies](concepts.md#speculative-replies), [local knowledge](concepts.md#local-knowledge), and communication costs. Three [questions](leads.md#first-offset) connect the papers to tests of the implementation.
+- [A proof exercise](acknowledgments.md) includes an executable recovery selector. A separate [counterexample](absent-primary.md) explains why changing the early sender needs a fresh argument.
+
 ## Edition 007 · Two readings of a report
 
 - [The worked example](quorums.md) compares one family, two families and a recovery view. Its [data](quorum-counts.json) count every ordered tuple and all 21 fault assignments.
