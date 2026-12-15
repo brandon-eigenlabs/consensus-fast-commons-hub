@@ -1,0 +1,283 @@
+{
+  "widths": [
+    512,
+    256
+  ],
+  "visible_lengths": [
+    false,
+    true
+  ],
+  "ordered_cases": 8060,
+  "impossible": 120,
+  "results_sha256": "55b1d660e1239cb66b6702f58b119599f0b245d7680b2a91e651dc99ba0ef726",
+  "order": "Width, visible lengths, number of entries from 1 to 31, then byte allowance from 0 to 64. Hash the compact JSON list of bit counts with null for impossible choices.",
+  "dictionary_examples": [
+    {
+      "entries": 1,
+      "target_bits": 512,
+      "final_bytes": 0,
+      "prior_bits": 512
+    },
+    {
+      "entries": 1,
+      "target_bits": 512,
+      "final_bytes": 1,
+      "prior_bits": 504
+    },
+    {
+      "entries": 1,
+      "target_bits": 512,
+      "final_bytes": 2,
+      "prior_bits": 496
+    },
+    {
+      "entries": 1,
+      "target_bits": 512,
+      "final_bytes": 17,
+      "prior_bits": 376
+    },
+    {
+      "entries": 1,
+      "target_bits": 512,
+      "final_bytes": 32,
+      "prior_bits": 256
+    },
+    {
+      "entries": 1,
+      "target_bits": 512,
+      "final_bytes": 64,
+      "prior_bits": 0
+    },
+    {
+      "entries": 26,
+      "target_bits": 512,
+      "final_bytes": 0,
+      "prior_bits": null
+    },
+    {
+      "entries": 26,
+      "target_bits": 512,
+      "final_bytes": 1,
+      "prior_bits": 13106
+    },
+    {
+      "entries": 26,
+      "target_bits": 512,
+      "final_bytes": 2,
+      "prior_bits": 12897
+    },
+    {
+      "entries": 26,
+      "target_bits": 512,
+      "final_bytes": 17,
+      "prior_bits": 9777
+    },
+    {
+      "entries": 26,
+      "target_bits": 512,
+      "final_bytes": 32,
+      "prior_bits": 6657
+    },
+    {
+      "entries": 26,
+      "target_bits": 512,
+      "final_bytes": 64,
+      "prior_bits": 0
+    },
+    {
+      "entries": 31,
+      "target_bits": 512,
+      "final_bytes": 0,
+      "prior_bits": null
+    },
+    {
+      "entries": 31,
+      "target_bits": 512,
+      "final_bytes": 1,
+      "prior_bits": 15627
+    },
+    {
+      "entries": 31,
+      "target_bits": 512,
+      "final_bytes": 2,
+      "prior_bits": 15377
+    },
+    {
+      "entries": 31,
+      "target_bits": 512,
+      "final_bytes": 17,
+      "prior_bits": 11657
+    },
+    {
+      "entries": 31,
+      "target_bits": 512,
+      "final_bytes": 32,
+      "prior_bits": 7937
+    },
+    {
+      "entries": 31,
+      "target_bits": 512,
+      "final_bytes": 64,
+      "prior_bits": 0
+    },
+    {
+      "entries": 1,
+      "target_bits": 256,
+      "final_bytes": 0,
+      "prior_bits": 256
+    },
+    {
+      "entries": 1,
+      "target_bits": 256,
+      "final_bytes": 1,
+      "prior_bits": 248
+    },
+    {
+      "entries": 1,
+      "target_bits": 256,
+      "final_bytes": 2,
+      "prior_bits": 240
+    },
+    {
+      "entries": 1,
+      "target_bits": 256,
+      "final_bytes": 17,
+      "prior_bits": 120
+    },
+    {
+      "entries": 1,
+      "target_bits": 256,
+      "final_bytes": 32,
+      "prior_bits": 0
+    },
+    {
+      "entries": 1,
+      "target_bits": 256,
+      "final_bytes": 64,
+      "prior_bits": 0
+    },
+    {
+      "entries": 26,
+      "target_bits": 256,
+      "final_bytes": 0,
+      "prior_bits": null
+    },
+    {
+      "entries": 26,
+      "target_bits": 256,
+      "final_bytes": 1,
+      "prior_bits": 6450
+    },
+    {
+      "entries": 26,
+      "target_bits": 256,
+      "final_bytes": 2,
+      "prior_bits": 6241
+    },
+    {
+      "entries": 26,
+      "target_bits": 256,
+      "final_bytes": 17,
+      "prior_bits": 3121
+    },
+    {
+      "entries": 26,
+      "target_bits": 256,
+      "final_bytes": 32,
+      "prior_bits": 0
+    },
+    {
+      "entries": 26,
+      "target_bits": 256,
+      "final_bytes": 64,
+      "prior_bits": 0
+    },
+    {
+      "entries": 31,
+      "target_bits": 256,
+      "final_bytes": 0,
+      "prior_bits": null
+    },
+    {
+      "entries": 31,
+      "target_bits": 256,
+      "final_bytes": 1,
+      "prior_bits": 7691
+    },
+    {
+      "entries": 31,
+      "target_bits": 256,
+      "final_bytes": 2,
+      "prior_bits": 7441
+    },
+    {
+      "entries": 31,
+      "target_bits": 256,
+      "final_bytes": 17,
+      "prior_bits": 3721
+    },
+    {
+      "entries": 31,
+      "target_bits": 256,
+      "final_bytes": 32,
+      "prior_bits": 0
+    },
+    {
+      "entries": 31,
+      "target_bits": 256,
+      "final_bytes": 64,
+      "prior_bits": 0
+    }
+  ],
+  "tag_bits": 136,
+  "empty_and_one_byte_count": 257,
+  "six_sender_witness": 1543,
+  "rank_bits": [
+    {
+      "count": 1,
+      "bits": 16
+    },
+    {
+      "count": 2,
+      "bits": 32
+    },
+    {
+      "count": 3,
+      "bits": 46
+    },
+    {
+      "count": 4,
+      "bits": 60
+    },
+    {
+      "count": 5,
+      "bits": 74
+    },
+    {
+      "count": 6,
+      "bits": 87
+    },
+    {
+      "count": 7,
+      "bits": 100
+    },
+    {
+      "count": 8,
+      "bits": 113
+    },
+    {
+      "count": 9,
+      "bits": 126
+    },
+    {
+      "count": 10,
+      "bits": 139
+    },
+    {
+      "count": 11,
+      "bits": 151
+    }
+  ],
+  "source": "\"\"\"Exact lower bounds for an optional dictionary lookup. Run with Python 3.10 or newer.\"\"\"\nfrom math import comb\nimport hashlib,json\n\ndef bound(n, width, b, lengths):\n    \"\"\"n distinct possible targets, width-bit words, b bytes in the last message.\"\"\"\n    M = 1 << width\n    codes = ((256**(b+1)-1)//255 if lengths else 256**b)\n    if codes < n:\n        return None\n    blocks = (comb(M,n)-1)//comb(min(codes,M),n)+1\n    return (blocks-1).bit_length()\n\ndef compute():\n    cases = []\n    for width in [512, 256]:\n        for lengths in [False, True]:\n            for n in range(1, 32):\n                for b in range(65):\n                    v = bound(n, width, b, lengths)\n                    if b and v is not None:\n                        prev = bound(n, width, b-1, lengths)\n                        assert prev is None or prev >= v\n                    if v is not None:\n                        assert 0 <= v <= n*width\n                        if b*8 >= width:\n                            assert v == 0\n                    cases.append(v)\n    assert bound(1,512,0,False) == 512\n    assert bound(2,512,0,True) is None\n    assert bound(31,512,1,False) == 15627\n    assert bound(26,512,1,False) == 13106\n    assert bound(31,512,17,False) == 11657\n    assert (256**17-1)//255 < 160*256**16 <= 256**17\n    assert (256**64-1)//255 < 2**512 - 31\n    index = json.dumps(cases,separators=(',',':')).encode()\n    return dict(widths=[512,256],visible_lengths=[False,True],ordered_cases=len(cases),\n        impossible=cases.count(None),results_sha256=hashlib.sha256(index).hexdigest(),\n        order='Width, visible lengths, number of entries from 1 to 31, then byte allowance from 0 to 64. Hash the compact JSON list of bit counts with null for impossible choices.',\n        dictionary_examples=[dict(entries=n,target_bits=w,final_bytes=b,prior_bits=bound(n,w,b,False))\n            for w in [512,256] for n in [1,26,31] for b in [0,1,2,17,32,64]],\n        tag_bits=(160*256**16-1).bit_length(),\n        empty_and_one_byte_count=257,\n        six_sender_witness=6*257+1,\n        rank_bits=[dict(count=n,bits=(comb(65536+n-1,n)-1).bit_length()) for n in range(1,12)])\nif __name__ == '__main__':\n    print(json.dumps(compute(),indent=2))\n",
+  "sha256": "45032d346c6a0e3eeb93f95314b6a531115f02e5b20e411c8dd515b05d1c9b75"
+}

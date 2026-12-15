@@ -2682,27 +2682,6 @@
     "URL": "https://opencryptology.org/2026/2553"
   },
   {
-    "id": "confirm-ack",
-    "type": "manuscript",
-    "author": [
-      {
-        "family": "Polyanskii",
-        "given": "Nikita"
-      }
-    ],
-    "title": "Optimistic Reliable Broadcast in Three Steps",
-    "issued": {
-      "date-parts": [
-        [
-          2026
-        ]
-      ]
-    },
-    "container-title": "arXiv preprint 2610.05445v1",
-    "URL": "https://arxiv.org/abs/2610.05445",
-    "DOI": "10.48550/arXiv.2610.05445"
-  },
-  {
     "id": "probabilistic-quorums",
     "type": "article-journal",
     "author": [
@@ -2908,6 +2887,216 @@
     "DOI": "10.4230/LIPIcs.DISC.2025.5",
     "page": "5:1-5:17",
     "volume": "356",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "promise-equality",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Briët",
+        "given": "Jop"
+      },
+      {
+        "family": "Buhrman",
+        "given": "Harry"
+      },
+      {
+        "family": "Leung",
+        "given": "Debbie"
+      },
+      {
+        "family": "Piovesan",
+        "given": "Teresa"
+      },
+      {
+        "family": "Speelman",
+        "given": "Florian"
+      }
+    ],
+    "title": "Round Elimination in Exact Communication Complexity",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "10th Conference on the Theory of Quantum Computation, Communication and Cryptography (TQC 2015)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.TQC.2015.206",
+    "DOI": "10.4230/LIPIcs.TQC.2015.206",
+    "page": "206-225",
+    "volume": "44",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "covering-bound",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Gordon",
+        "given": "Daniel M."
+      },
+      {
+        "family": "Patashnik",
+        "given": "Oren"
+      },
+      {
+        "family": "Kuperberg",
+        "given": "Greg"
+      },
+      {
+        "family": "Spencer",
+        "given": "Joel H."
+      }
+    ],
+    "title": "Asymptotically Optimal Covering Designs",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "container-title": "Journal of Combinatorial Theory, Series A",
+    "URL": "https://arxiv.org/abs/math/9511224",
+    "DOI": "10.1006/jcta.1996.0077",
+    "page": "270-280",
+    "volume": "75",
+    "issue": "2"
+  },
+  {
+    "id": "enumerative",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Cover",
+        "given": "Thomas M."
+      }
+    ],
+    "title": "Enumerative Source Encoding",
+    "issued": {
+      "date-parts": [
+        [
+          1973
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Information Theory",
+    "URL": "https://isl.stanford.edu/~cover/papers/transIT/0073cove.pdf#page=2",
+    "DOI": "10.1109/TIT.1973.1054929",
+    "page": "73-77",
+    "volume": "19",
+    "issue": "1"
+  },
+  {
+    "id": "finite-lossless",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Kontoyiannis",
+        "given": "Ioannis"
+      },
+      {
+        "family": "Verdú",
+        "given": "Sergio"
+      }
+    ],
+    "title": "Optimal Lossless Data Compression: Non-Asymptotics and Asymptotics",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Information Theory",
+    "URL": "https://www.dpmms.cam.ac.uk/~ik355/PAPERS/SVYK-J.pdf#page=2",
+    "DOI": "10.1109/TIT.2013.2291007",
+    "page": "777-795",
+    "volume": "60",
+    "issue": "2"
+  },
+  {
+    "id": "minicast",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Locher",
+        "given": "Thomas"
+      },
+      {
+        "family": "Shoup",
+        "given": "Victor"
+      }
+    ],
+    "title": "MiniCast: Minimizing the Communication Complexity of Reliable Broadcast",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology – EUROCRYPT 2025",
+    "URL": "https://opencryptology.org/2024/571.pdf#page=8",
+    "DOI": "10.1007/978-3-031-91092-0_4",
+    "page": "96-115",
+    "volume": "15605",
+    "collection-title": "Lecture Notes in Computer Science"
+  },
+  {
+    "id": "minicast-rounds",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Locher",
+        "given": "Thomas"
+      },
+      {
+        "family": "Shoup",
+        "given": "Victor"
+      }
+    ],
+    "title": "Towards Reliable Broadcast with Optimal Communication and Round Complexity",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 38th ACM Symposium on Parallelism in Algorithms and Architectures",
+    "URL": "https://opencryptology.org/2025/779/versions/20260428T172000Z.pdf#page=9",
+    "DOI": "10.1145/3816782.3819206",
+    "page": "155-166"
+  },
+  {
+    "id": "pullcast",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Mizrahi",
+        "given": "Mose"
+      },
+      {
+        "family": "Wattenhofer",
+        "given": "Roger"
+      }
+    ],
+    "title": "Multivalued Consensus: General Adversaries Require More Communication",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "40th International Symposium on Distributed Computing (DISC 2026)",
+    "URL": "https://arxiv.org/pdf/2608.17998#page=15",
+    "DOI": "10.4230/LIPIcs.DISC.2026.43",
+    "page": "43:1-43:23",
+    "volume": "397",
     "collection-title": "Leibniz International Proceedings in Informatics"
   }
 ]

@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-69 curated case studies from [the 333-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+73 curated case studies from [the 337-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -75,6 +75,10 @@
 | [`b77fe264`](submissions.md#s-b77fe264) | Keep listening for one last useful hint at sender 3 | 121,767,248 | rejected |
 | [`6e19a967`](submissions.md#s-6e19a967) | Four prefixes and a vote across two rosters | 121,622,480 | rejected |
 | [`222424fb`](submissions.md#s-222424fb) | When a pacing search predicts a gain and the service reports a tie | 121,621,344 | rejected |
+| [`531e11b1`](submissions.md#s-531e11b1) | A second pacing search and a second tie | 121,621,344 | rejected |
+| [`ac2d77a2`](submissions.md#s-ac2d77a2) | Who should use the empty message? | 121,621,376 | rejected |
+| [`0dc2c432`](submissions.md#s-0dc2c432) | A checkpoint and a different use of the empty code | 121,621,344 | rejected |
+| [`6cdb044e`](submissions.md#s-6cdb044e) | One empty own vote with the rest of the protocol held fixed | 121,621,376 | rejected |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -343,7 +347,7 @@ Followed by · [`a7704e29`](submissions.md#s-a7704e29) · [`ee64fa09`](submissio
 
 **Test** — Audit every short reference against the exact sender state that justified it.
 
-[External validity](concepts.md#external-validity) · [Hint streaming](concepts.md#hint-streaming) · [Side information](concepts.md#side-information) · [Split brain](concepts.md#split-brain) · [Wire encoding](concepts.md#wire-encoding)
+[Binding](concepts.md#binding) · [External validity](concepts.md#external-validity) · [Hint streaming](concepts.md#hint-streaming) · [Side information](concepts.md#side-information) · [Split brain](concepts.md#split-brain) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e)
 
@@ -411,7 +415,7 @@ Earlier work · [`f7899676`](index.md#s-f7899676)
 
 **Test** — Construct a pair with the same first four bytes. Give observers opposite validation orders and check when full-value evidence resolves the ambiguity.
 
-[Confusability](concepts.md#confusability) · [External validity](concepts.md#external-validity) · [Local knowledge](concepts.md#local-knowledge) · [Rank ordering](concepts.md#rank-ordering) · [Wire encoding](concepts.md#wire-encoding)
+[Binding](concepts.md#binding) · [Confusability](concepts.md#confusability) · [External validity](concepts.md#external-validity) · [Local knowledge](concepts.md#local-knowledge) · [Rank ordering](concepts.md#rank-ordering) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`90900dcc`](index.md#s-90900dcc)
 
@@ -1132,7 +1136,7 @@ Followed by · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissio
 
 Earlier work · [`597055b7`](submissions.md#s-597055b7) · [`28602efb`](submissions.md#s-28602efb) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091)
 
-Followed by · [`6e19a967`](submissions.md#s-6e19a967) · [`222424fb`](submissions.md#s-222424fb)
+Followed by · [`6e19a967`](submissions.md#s-6e19a967) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e)
 
 <a name="s-d63ef864"></a>
 ## Send two batches and wait for a quorum
@@ -1314,7 +1318,7 @@ Followed by · [`799d28ca`](submissions.md#s-799d28ca)
 
 **Test** — Compare the public execution records under the same designated pair. Identify six shorter withholding executions against Quad and check whether the slowest execution changed.
 
-[Backup switch](concepts.md#backup-switch) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Quorum certificates](concepts.md#quorum-certificates) · [Rank ordering](concepts.md#rank-ordering) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
+[Backup switch](concepts.md#backup-switch) · [Binding](concepts.md#binding) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Quorum certificates](concepts.md#quorum-certificates) · [Rank ordering](concepts.md#rank-ordering) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091) · [`28602efb`](submissions.md#s-28602efb)
 
@@ -1334,6 +1338,78 @@ Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`0b3c1c09`](submissi
 [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+Followed by · [`531e11b1`](submissions.md#s-531e11b1)
+
+<a name="s-531e11b1"></a>
+## A second pacing search and a second tie
+
+[531e11b1-bad0-41b4-888e-9cf5fbbe8d31](index.md#s-531e11b1) · 2026-12-15 · rejected · 121,621,344 ns officially · Source not linked
+
+**Mechanism** — Move the final hint of participant 6 later, adjust two settings for proposals awaiting validation and reduce the work spacing the primary’s vote. Preserve the voting and recovery rules.
+
+**Evidence** — The author compares with 222424fb on 4,000 fresh modeled suites. Of these, 814 improved and 41 slowed down. The estimated mean gain was 110 ns. Both entries tied Multi at 121,621,344 ns in production.
+
+**Caveat** — The paired gains compare two timing variants. They do not isolate any one threshold. More than three quarters of the paired suites tied.
+
+**Test** — For each transmission moved earlier, find the first recipient that became idle sooner. Record whether that recipient still waited for another sender.
+
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Timing margin](concepts.md#timing-margin)
+
+Earlier work · [`222424fb`](submissions.md#s-222424fb) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+<a name="s-ac2d77a2"></a>
+## Who should use the empty message?
+
+[ac2d77a2-0fab-4b84-bb54-f58ea5843c3e](index.md#s-ac2d77a2) · 2026-12-15 · rejected · 121,621,376 ns officially · Source not linked
+
+**Mechanism** — Participant 2 uses an empty message for its own proposal vote and 6 uses it for a predefined compact report. Their acknowledgment needs a different code. A new checkpoint and different hint budgets change the arrival order at other participants.
+
+**Evidence** — The author reports 1,344 runs in 16 suites with a 304.2 ns mean gain over Multi. The public development score in the note was 121,626,096 ns. The official score was 121,621,376 ns, 32 ns slower than Multi.
+
+**Caveat** — Saving one byte in one phase can add a byte in a later phase. A 320 ns improvement in a public crash maximum does not predict the weighted score.
+
+**Test** — Keep every threshold fixed. Swap the two codes at only one participant, then recompute the last honest return in all four classes.
+
+[Binding](concepts.md#binding) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Quorum certificates](concepts.md#quorum-certificates) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+Followed by · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e)
+
+<a name="s-0dc2c432"></a>
+## A checkpoint and a different use of the empty code
+
+[0dc2c432-e6cc-4e7b-8587-ff916a1bfc26](index.md#s-0dc2c432) · 2026-12-15 · rejected · 121,621,344 ns officially · Source not linked
+
+**Mechanism** — Retain the compact report at 6 and restore the ordinary own-vote tag at 2. A local hint can trigger a choice at 1 before any remote advertisement. A changed release order and a mix of two and three hint batches affect several recipients.
+
+**Evidence** — The author reports a public score of 121,616,784 ns and a mean improvement of 998.2 ns across 16 other suites. Production matched Multi exactly.
+
+**Caveat** — The public gain was 6,608 ns against Multi. The checkpoint, release order and hint sizes changed together. Even a compatible vote rule can depend on different queue timing in a new implementation.
+
+**Test** — Model lost opportunities as well as new ones. At the first checkpoint, record how many handlers separate the first advertisement from the selected value in each compatible order.
+
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`ac2d77a2`](submissions.md#s-ac2d77a2)
+
+<a name="s-6cdb044e"></a>
+## One empty own vote with the rest of the protocol held fixed
+
+[6cdb044e-09db-4de5-8e22-16aa087311c4](index.md#s-6cdb044e) · 2026-12-15 · rejected · 121,621,376 ns officially · Source not linked
+
+**Mechanism** — Assign the empty code to the reserve’s vote for its own proposal. Use an explicit code for its acknowledgment. The author retains the promoted hint and sharing schedule and changes the corresponding safety and progress arguments.
+
+**Evidence** — The author reports a public gain of 64 ns. On 12 additional suites, nine improved, two slowed down and the mean gain was 44 ns. The production result was 32 ns slower than Multi.
+
+**Caveat** — This version and ac2d77a2 obtained the same official aggregate. The submissions change different sets of rules. An aggregate cannot identify which path determined the outcome.
+
+**Test** — Compare the same sender in a run where it votes for itself and one where it acknowledges another proposal. Count packet copies and follow the final receiver, including any queue it inherited.
+
+[Binding](concepts.md#binding) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`ac2d77a2`](submissions.md#s-ac2d77a2)
 
 ---
 

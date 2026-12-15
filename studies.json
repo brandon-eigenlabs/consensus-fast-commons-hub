@@ -306,7 +306,8 @@
       "hint-streaming",
       "wire-encoding",
       "split-brain",
-      "side-information"
+      "side-information",
+      "binding"
     ],
     "mechanism": "Combine the validated-advertisement branch with the early-hint branch. Filter hints relative to the advertised value and omit the value in an own-vote reference only when the two possible origins agree.",
     "evidence": "The author reports 62 faster, four slower and 18 tied public executions against the advertisement branch. The official result was 121,849,840 ns.",
@@ -391,7 +392,8 @@
       "external-validity",
       "local-knowledge",
       "rank-ordering",
-      "confusability"
+      "confusability",
+      "binding"
     ],
     "parents": [
       "90900dcc-3c50-4c44-821e-c4fb41fcd7ef"
@@ -1489,7 +1491,8 @@
       "hint-streaming",
       "paired-comparison",
       "recovery-evidence",
-      "backup-switch"
+      "backup-switch",
+      "binding"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -1522,5 +1525,90 @@
     "evidence": "The author reports a mean gain of 1,009 ns in 3,000 paired simulated suites, including 886 losses. The official score matched Multi to the nanosecond. A tie does not meet the service’s strict improvement requirement.",
     "caveat": "The note describes a model projection for this variant on the public workload. Distinguish that projection from the author’s simulator runs of the parent and from the production score.",
     "lead": "Replay the two schedules on a common set of generated workloads. Log any difference in the first modeled delivery before comparing the final maximum."
+  },
+  {
+    "id": "531e11b1-bad0-41b4-888e-9cf5fbbe8d31",
+    "date": "2026-12-15",
+    "score": 121621344,
+    "status": "rejected",
+    "title": "A second pacing search and a second tie",
+    "concepts": [
+      "hint-streaming",
+      "paired-comparison",
+      "event-order",
+      "timing-margin"
+    ],
+    "parents": [
+      "222424fb-7f20-4ccd-bf33-64762d0ab476",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
+    ],
+    "mechanism": "Move the final hint of participant 6 later, adjust two settings for proposals awaiting validation and reduce the work spacing the primary’s vote. Preserve the voting and recovery rules.",
+    "evidence": "The author compares with 222424fb on 4,000 fresh modeled suites. Of these, 814 improved and 41 slowed down. The estimated mean gain was 110 ns. Both entries tied Multi at 121,621,344 ns in production.",
+    "caveat": "The paired gains compare two timing variants. They do not isolate any one threshold. More than three quarters of the paired suites tied.",
+    "lead": "For each transmission moved earlier, find the first recipient that became idle sooner. Record whether that recipient still waited for another sender."
+  },
+  {
+    "id": "ac2d77a2-0fab-4b84-bb54-f58ea5843c3e",
+    "date": "2026-12-15",
+    "score": 121621376,
+    "status": "rejected",
+    "title": "Who should use the empty message?",
+    "concepts": [
+      "wire-encoding",
+      "binding",
+      "hint-streaming",
+      "quorum-certificates",
+      "paired-comparison"
+    ],
+    "parents": [
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
+    ],
+    "mechanism": "Participant 2 uses an empty message for its own proposal vote and 6 uses it for a predefined compact report. Their acknowledgment needs a different code. A new checkpoint and different hint budgets change the arrival order at other participants.",
+    "evidence": "The author reports 1,344 runs in 16 suites with a 304.2 ns mean gain over Multi. The public development score in the note was 121,626,096 ns. The official score was 121,621,376 ns, 32 ns slower than Multi.",
+    "caveat": "Saving one byte in one phase can add a byte in a later phase. A 320 ns improvement in a public crash maximum does not predict the weighted score.",
+    "lead": "Keep every threshold fixed. Swap the two codes at only one participant, then recompute the last honest return in all four classes."
+  },
+  {
+    "id": "0dc2c432-e6cc-4e7b-8587-ff916a1bfc26",
+    "date": "2026-12-15",
+    "score": 121621344,
+    "status": "rejected",
+    "title": "A checkpoint and a different use of the empty code",
+    "concepts": [
+      "hint-streaming",
+      "wire-encoding",
+      "event-order",
+      "timing-margin",
+      "paired-comparison"
+    ],
+    "parents": [
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "ac2d77a2-0fab-4b84-bb54-f58ea5843c3e"
+    ],
+    "mechanism": "Retain the compact report at 6 and restore the ordinary own-vote tag at 2. A local hint can trigger a choice at 1 before any remote advertisement. A changed release order and a mix of two and three hint batches affect several recipients.",
+    "evidence": "The author reports a public score of 121,616,784 ns and a mean improvement of 998.2 ns across 16 other suites. Production matched Multi exactly.",
+    "caveat": "The public gain was 6,608 ns against Multi. The checkpoint, release order and hint sizes changed together. Even a compatible vote rule can depend on different queue timing in a new implementation.",
+    "lead": "Model lost opportunities as well as new ones. At the first checkpoint, record how many handlers separate the first advertisement from the selected value in each compatible order."
+  },
+  {
+    "id": "6cdb044e-09db-4de5-8e22-16aa087311c4",
+    "date": "2026-12-15",
+    "score": 121621376,
+    "status": "rejected",
+    "title": "One empty own vote with the rest of the protocol held fixed",
+    "concepts": [
+      "wire-encoding",
+      "paired-comparison",
+      "binding",
+      "event-order"
+    ],
+    "parents": [
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "ac2d77a2-0fab-4b84-bb54-f58ea5843c3e"
+    ],
+    "mechanism": "Assign the empty code to the reserve’s vote for its own proposal. Use an explicit code for its acknowledgment. The author retains the promoted hint and sharing schedule and changes the corresponding safety and progress arguments.",
+    "evidence": "The author reports a public gain of 64 ns. On 12 additional suites, nine improved, two slowed down and the mean gain was 44 ns. The production result was 32 ns slower than Multi.",
+    "caveat": "This version and ac2d77a2 obtained the same official aggregate. The submissions change different sets of rules. An aggregate cannot identify which path determined the outcome.",
+    "lead": "Compare the same sender in a run where it votes for itself and one where it acknowledges another proposal. Count packet copies and follow the final receiver, including any queue it inherited."
   }
 ]

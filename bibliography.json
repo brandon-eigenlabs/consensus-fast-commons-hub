@@ -461,13 +461,18 @@
       "reliable-broadcast",
       "fast-path",
       "lower-bounds",
-      "quorum-intersection"
+      "quorum-intersection",
+      "totality-delay",
+      "communication-depth"
     ],
-    "result": "The paired-witness construction at n = 7 and f = 2 supports two-step delivery with an honest broadcaster and at most one fault, three-step delivery with an honest broadcaster at the full budget, and at most three steps from first to last honest delivery.",
-    "relevance": "Trace two witnesses through different recipients’ histories. Check whether a receiver missing one witness can still obtain enough information to finish after a peer delivers.",
-    "limitation": "The final three-step metric starts at first delivery. ConsensusFast starts counting at input availability. The paper is a preprint and its deterministic lower bound concerns broadcast.",
-    "locator": "Theorems 1.1–1.2 and Corollary 1.3, page 2.",
-    "checked": "2026-12-15"
+    "result": "For seven participants with at most two Byzantine, the paper gives signature-free asynchronous broadcast with two steps under an honest broadcaster and at most one fault. Three steps suffice with an honest broadcaster and two faults. A second construction bounds the gap between honest deliveries by three steps. The deterministic lower bound at this optimistic budget is also three.",
+    "relevance": "For seven parties, follow the two witnesses through the recipients’ histories. The optimistic fault budget is floor(7/2) − 2 = 1. Check separately when the last delivery happens and whether a peer missing a witness can finish.",
+    "limitation": "The gap between deliveries starts with the first delivery. ConsensusFast measures from input availability and must agree even if one sender withholds a value. The paper is a preprint about broadcast.",
+    "locator": "Preprint Table 1 and the note to Theorem 1.1 on p. 1. Theorems 1.1–1.2 and Corollary 1.3 on p. 2. The two annotations in edition 011 are combined here.",
+    "checked": "2026-12-15",
+    "alsoCitedAs": [
+      "confirm-ack"
+    ]
   },
   {
     "id": "subcubic-coin",
@@ -2020,28 +2025,6 @@
     "checked": "2026-12-15"
   },
   {
-    "id": "confirm-ack",
-    "title": "Optimistic Reliable Broadcast in Three Steps",
-    "authors": [
-      "Nikita Polyanskii"
-    ],
-    "year": 2026,
-    "venue": "arXiv preprint 2610.05445v1",
-    "doi": "10.48550/arXiv.2610.05445",
-    "url": "https://arxiv.org/abs/2610.05445",
-    "concepts": [
-      "reliable-broadcast",
-      "totality-delay",
-      "communication-depth",
-      "lower-bounds"
-    ],
-    "result": "For seven participants with at most two Byzantine, the paper gives signature-free asynchronous broadcast with two steps under an honest broadcaster and at most one fault. Three steps suffice with an honest broadcaster and two faults. A second construction bounds the gap between honest deliveries by three steps. The deterministic lower bound at this optimistic budget is also three.",
-    "relevance": "For a proposed late acknowledgment record the first and last delivery and which sender is required to be honest. Here the optimistic budget is floor(7/2) − 2 = 1 and the second construction needs at least ceil((20 − 3)/3) = 6 participants in the range 7 ≤ n < 8.",
-    "limitation": "The result is for one designated broadcaster. A withheld opening still needs a common validated choice and a way to recover when that sender does not cooperate. The deterministic lower bound cannot be applied unchanged to a randomized agreement protocol.",
-    "locator": "Preprint abstract and Table 1 on page 1, including the footnote on Theorem 1.1. We specialize the reported parameter ranges here.",
-    "checked": "2026-12-15"
-  },
-  {
     "id": "probabilistic-quorums",
     "title": "Probabilistic Quorum Systems",
     "authors": [
@@ -2185,6 +2168,172 @@
     "relevance": "Inspect which received messages do two jobs. Could an advertisement also serve as an authenticated report, and which receipts would a recovering participant still need to see?",
     "limitation": "Atomic broadcast can amortize information across decisions and this result assumes partial synchrony. The three rounds do not give the time from first to last honest return in one asynchronous instance.",
     "locator": "Publisher record and abstract in the corresponding DataCite record. We have not reanalyzed the empirical protocol comparison.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "promise-equality",
+    "title": "Round Elimination in Exact Communication Complexity",
+    "authors": [
+      "Jop Briët",
+      "Harry Buhrman",
+      "Debbie Leung",
+      "Teresa Piovesan",
+      "Florian Speelman"
+    ],
+    "year": 2015,
+    "venue": "TQC 2015, LIPIcs 44, 206–225",
+    "doi": "10.4230/LIPIcs.TQC.2015.206",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.TQC.2015.206",
+    "concepts": [
+      "confusability",
+      "side-information",
+      "lower-bounds",
+      "binding",
+      "wire-encoding"
+    ],
+    "result": "For classical exact equality under a promise, put an edge between distinct inputs that the promise allows a verifier to compare. Distinct colors are necessary on adjacent vertices. Sending a color attains the deterministic cost in one message.",
+    "relevance": "Make two proposed votes adjacent when the same receiver evidence must distinguish them. A clique gives a lower bound on the number of final messages. Check which earlier hints make some pairs impossible.",
+    "limitation": "The equality problem assumes a fixed promise. A protocol can change the receiver’s evidence, use an ideal functionality or delay accepting the vote. The paper also treats quantum protocols, which are outside this application.",
+    "locator": "Classical promise equality, Section 2.1 and Lemma 2.1, p. 211.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "covering-bound",
+    "title": "Asymptotically Optimal Covering Designs",
+    "authors": [
+      "Daniel M. Gordon",
+      "Oren Patashnik",
+      "Greg Kuperberg",
+      "Joel H. Spencer"
+    ],
+    "year": 1996,
+    "venue": "Journal of Combinatorial Theory, Series A 75(2), 270–280",
+    "doi": "10.1006/jcta.1996.0077",
+    "url": "https://arxiv.org/abs/math/9511224",
+    "concepts": [
+      "covering-design",
+      "lower-bounds",
+      "wire-encoding",
+      "hint-streaming"
+    ],
+    "result": "Cover all subsets of size t in a universe of size v using larger blocks of size k. Counting the t-subsets per block gives a lower bound. The paper constructs coverings asymptotically meeting that bound with fixed k and t as v increases.",
+    "relevance": "Let each possible hint transcript mark a block of values its final codes can recover. Cover every candidate set of size t. Divide the total number of such sets by the maximum number covered by one transcript.",
+    "limitation": "A counting bound alone supplies no efficient dictionary, incremental hint schedule or proof for arbitrary Byzantine messages. The finite arithmetic in this edition uses only the lower bound.",
+    "locator": "Preprint abstract and p. 1. Theorem 1 gives the stronger recursive inequality attributed to Schönheim.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "enumerative",
+    "title": "Enumerative Source Encoding",
+    "authors": [
+      "Thomas M. Cover"
+    ],
+    "year": 1973,
+    "venue": "IEEE Transactions on Information Theory 19(1), 73–77",
+    "url": "https://isl.stanford.edu/~cover/papers/transIT/0073cove.pdf#page=2",
+    "doi": "10.1109/TIT.1973.1054929",
+    "concepts": [
+      "wire-encoding",
+      "hint-streaming",
+      "covering-design"
+    ],
+    "result": "Allowed words in a finite alphabet can be numbered by counting how many words precede each symbol given the preceding prefix. The same counts let the decoder recover the word from its rank.",
+    "relevance": "For k sorted 16-bit heads, add the position to each head to get strictly increasing coordinates. Count the resulting subsets before reserving bytes for a rank. Test equal heads with different tails.",
+    "limitation": "The enumeration assumes a known set of allowed words. A network message also needs a recoverable list length, a stable order for equal heads and a way to distinguish other packet types.",
+    "locator": "Propositions 1–2 and the inverse algorithm, pp. 73–74.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "finite-lossless",
+    "title": "Optimal Lossless Data Compression: Non-Asymptotics and Asymptotics",
+    "authors": [
+      "Ioannis Kontoyiannis",
+      "Sergio Verdú"
+    ],
+    "year": 2014,
+    "venue": "IEEE Transactions on Information Theory 60(2), 777–795",
+    "url": "https://www.dpmms.cam.ac.uk/~ik355/PAPERS/SVYK-J.pdf#page=2",
+    "doi": "10.1109/TIT.2013.2291007",
+    "concepts": [
+      "wire-encoding",
+      "side-information",
+      "lower-bounds",
+      "binding"
+    ],
+    "result": "For a finite block with visible codeword boundaries, an optimal injective binary code assigns the shortest available strings to the most likely inputs. These include one empty string and all strings below a given length.",
+    "relevance": "Count available byte strings in each decoding context. If every one of 160 slots can pair with every 16-byte suffix, even all lengths from zero through 16 cannot encode the pairs. One more byte suffices in a dedicated format.",
+    "limitation": "The result concerns source-code length. Sender identity and prior messages can change the decoding context, and a shorter packet need not reduce the latest commit time.",
+    "locator": "Property 1 and equation (14), p. 778 of the journal version.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "minicast",
+    "title": "MiniCast: Minimizing the Communication Complexity of Reliable Broadcast",
+    "authors": [
+      "Thomas Locher",
+      "Victor Shoup"
+    ],
+    "year": 2025,
+    "venue": "EUROCRYPT 2025, 96–115",
+    "url": "https://opencryptology.org/2024/571.pdf#page=8",
+    "doi": "10.1007/978-3-031-91092-0_4",
+    "concepts": [
+      "reliable-broadcast",
+      "dispersal",
+      "recovery-evidence",
+      "wire-encoding",
+      "binding"
+    ],
+    "result": "With authenticated point-to-point links, collision-resistant hashes and t < n/3, the four-round base protocol supports asynchronous reliable broadcast. Optimizations reduce communication for an ℓ-bit message to 1.5ℓn + O(κn² log n) bits with κ-bit digests.",
+    "relevance": "A confirmer that reconstructs the message can send certified pieces to lagging voters. For any proposed removal of a retransmission, trace which honest participants still supply the missing data.",
+    "limitation": "The bound uses recipient-specific omissions. Regular challenge messages are broadcast, and one sender’s delivery guarantee does not cover the choice of a validated consensus value. The security statement is computational.",
+    "locator": "Full paper, Figure 1, Theorem 4.1 and Sections 4.1–4.1.1, equations (3)–(4), pp. 8–11.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "minicast-rounds",
+    "title": "Towards Reliable Broadcast with Optimal Communication and Round Complexity",
+    "authors": [
+      "Thomas Locher",
+      "Victor Shoup"
+    ],
+    "year": 2026,
+    "venue": "ACM SPAA 2026, 155–166",
+    "url": "https://opencryptology.org/2025/779/versions/20260428T172000Z.pdf#page=9",
+    "doi": "10.1145/3816782.3819206",
+    "concepts": [
+      "reliable-broadcast",
+      "dispersal",
+      "communication-depth",
+      "quorum-intersection"
+    ],
+    "result": "The hash-based MiniCast∗ protocol uses three rounds with an honest broadcaster under t < n/3. It sends at most 1.5ℓn + 9ℓ + O(κn² log n) bits. Two further protocols obtain two rounds using threshold signatures.",
+    "relevance": "With seven parties and two faults, the vote guard requires five echoes or three votes for a common tag, plus three certified pieces that recover the voter's own fragment. Trace those two requirements separately after the faulty senders go silent.",
+    "limitation": "The protocol relies on authenticated point-to-point communication and computational assumptions. Its per-recipient pieces, signatures for the shorter variants and long-message savings need separate justification in the challenge.",
+    "locator": "Revised full paper, Sections 2.4–3, Figure 1 and Theorem 3.1. See Theorems 4.1 and 5.1 for the signature assumptions.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "pullcast",
+    "title": "Multivalued Consensus: General Adversaries Require More Communication",
+    "authors": [
+      "Mose Mizrahi",
+      "Roger Wattenhofer"
+    ],
+    "year": 2026,
+    "venue": "DISC 2026, 43:1–43:23",
+    "url": "https://arxiv.org/pdf/2608.17998#page=15",
+    "doi": "10.4230/LIPIcs.DISC.2026.43",
+    "concepts": [
+      "reliable-broadcast",
+      "lower-bounds",
+      "recovery-evidence",
+      "probabilistic-liveness"
+    ],
+    "result": "For specific projective adversary families parametrized by dimension d, terminating reliable broadcast under efficient send omissions costs Ω(Ln^(1+1/d)) expected bits when L = Ω(n^(1−1/d)) and safety probability exceeds one half by a constant. PullCast allows service after output and achieves perfect reliability against general omissions with O(Ln + n² log n) bits at fixed redundancy.",
+    "relevance": "Trace whether a lagging party needs new responses from an actor that already returned. Distinguish scheduled delivery of earlier messages from new transmissions after the return.",
+    "limitation": "The lower bound uses non-threshold fault families and a termination requirement stronger than merely returning a value. The constructive theorem covers omissions. The full version only sketches an extension to Byzantine behavior.",
+    "locator": "Full version, Theorem 3, pp. 15–16, Section 6.1 and Theorem 8, pp. 19–21. Section 7, p. 26, discusses crash faults separately.",
     "checked": "2026-12-15"
   }
 ]

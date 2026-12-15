@@ -4,7 +4,7 @@
 
 These are experiments, with explicit ways to disprove their usefulness. A score from a model, a public run and an official result answer different questions. Every executable change still needs the full certificate, a frozen public evaluation and a review against the [rules](https://github.com/Layr-Labs/consensus-fast-public/blob/7a4601688c8bc3511b0196e2d10d45011b8b2362/RULES.md).
 
-[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window) · [Can a revocable preference speed up a binding vote?](#provisional-recovery) · [Which events can a local checkpoint order?](#callback-order) · [When does a third sender help?](#priority-coverage) · [When does sending a flexible report early pay for its extra byte?](#roster-release) · [How many correct coordinates must two receivers share?](#coordinate-binding) · [When does a coded broadcast reduce the last receiver’s delay?](#coded-cost) · [How much of a two-wave decision is fixed by three initial histories?](#two-waves) · [Can a receiver finish without a third message from one active sender?](#last-sender) · [Which earlier receipt changes the slowest receiver?](#queue-depth) · [Can the explicit roster itself select a safe family?](#family-tag) · [Does recovery actually need the same honest witness?](#triple-view) · [When does concentrating the short role help?](#concentration) · [Can two advertisements stay in the same order under a larger shift?](#first-offset) · [What does a reply still permit its sender to do?](#frozen-cut) · [Can a reply exclude a rival without hearing the last voter?](#backup-missing) · [Can two full votes share a short representation?](#hint-ambiguity) · [Can a small difference between sets still need a large edit sketch?](#row-distance) · [Can one remote observer return with only four confirmations?](#four-replies) · [Can another batch speed up the last vote?](#last-hint) · [When does a lower mean hide more slow cases?](#paired-tail) · [Which contested votes are worth delaying?](#useful-traffic) · [Which receiver can use a relay that is one report short?](#relay-target) · [Can one positive voter combine reports from two different groups?](#row-combination) · [When can a backup voter acknowledge a different proposal?](#switch-witness) · [Can a sample guide timing without weakening the agreement test?](#sampling-guard) · [Which participant actually sets the time of the last return?](#delivery-gap)
+[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window) · [Can a revocable preference speed up a binding vote?](#provisional-recovery) · [Which events can a local checkpoint order?](#callback-order) · [When does a third sender help?](#priority-coverage) · [When does sending a flexible report early pay for its extra byte?](#roster-release) · [How many correct coordinates must two receivers share?](#coordinate-binding) · [When does a coded broadcast reduce the last receiver’s delay?](#coded-cost) · [How much of a two-wave decision is fixed by three initial histories?](#two-waves) · [Can a receiver finish without a third message from one active sender?](#last-sender) · [Which earlier receipt changes the slowest receiver?](#queue-depth) · [Can the explicit roster itself select a safe family?](#family-tag) · [Does recovery actually need the same honest witness?](#triple-view) · [When does concentrating the short role help?](#concentration) · [Can two advertisements stay in the same order under a larger shift?](#first-offset) · [What does a reply still permit its sender to do?](#frozen-cut) · [Can a reply exclude a rival without hearing the last voter?](#backup-missing) · [Can two full votes share a short representation?](#hint-ambiguity) · [Can a small difference between sets still need a large edit sketch?](#row-distance) · [Can one remote observer return with only four confirmations?](#four-replies) · [Can another batch speed up the last vote?](#last-hint) · [When does a lower mean hide more slow cases?](#paired-tail) · [Which contested votes are worth delaying?](#useful-traffic) · [Which receiver can use a relay that is one report short?](#relay-target) · [Can one positive voter combine reports from two different groups?](#row-combination) · [When can a backup voter acknowledge a different proposal?](#switch-witness) · [Can a sample guide timing without weakening the agreement test?](#sampling-guard) · [Which participant actually sets the time of the last return?](#delivery-gap) · [When can one byte bind a vote?](#final-code) · [Who supplies the missing bytes after a return?](#after-output) · [Can two faster hint schedules slow each other down?](#hint-coupling)
 
 <a name="commit-bridge"></a>
 ## Can an early decision survive a partial view?
@@ -557,7 +557,7 @@ These are experiments, with explicit ways to disprove their usefulness. A score 
 
 **Stop if** two different results remain consistent with one delayed participant’s history, even when ordinary acknowledgments outnumber tentative ones.
 
-[Polyanskii 2026](papers.md#confirm-ack) · [Madsen et al. 2020](papers.md#weak-strong) · [Ben-David et al. 2022](papers.md#compile-neq) · [Moses 2016](papers.md#action-preconditions) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`0b3c1c09`](submissions.md#s-0b3c1c09)
+[Polyanskii 2026](papers.md#paired-witness-broadcast) · [Madsen et al. 2020](papers.md#weak-strong) · [Ben-David et al. 2022](papers.md#compile-neq) · [Moses 2016](papers.md#action-preconditions) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`0b3c1c09`](submissions.md#s-0b3c1c09)
 
 [Backup switch](concepts.md#backup-switch) · [Indistinguishability](concepts.md#indistinguishability) · [Non equivocation](concepts.md#non-equivocation) · [Recovery evidence](concepts.md#recovery-evidence)
 
@@ -587,9 +587,54 @@ These are experiments, with explicit ways to disprove their usefulness. A score 
 
 **Stop if** the last return does not improve in a held-out workload or the same recovery state would have to select two distinct values.
 
-[Polyanskii 2026](papers.md#confirm-ack) · [Shrestha et al. 2025](papers.md#opt-rbc) · [Amores-Sesar et al. 2025](papers.md#black-marlin) · [Dolev et al. 2013](papers.md#cost-deciding) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`222424fb`](submissions.md#s-222424fb)
+[Polyanskii 2026](papers.md#paired-witness-broadcast) · [Shrestha et al. 2025](papers.md#opt-rbc) · [Amores-Sesar et al. 2025](papers.md#black-marlin) · [Dolev et al. 2013](papers.md#cost-deciding) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`222424fb`](submissions.md#s-222424fb)
 
 [Communication depth](concepts.md#communication-depth) · [Early stopping](concepts.md#early-stopping) · [Paired comparison](concepts.md#paired-comparison) · [Totality delay](concepts.md#totality-delay)
+
+<a name="final-code"></a>
+## When can one byte bind a vote?
+
+**Counting bound and interactive example** — An earlier hint can make a one-byte vote exact. If a value is first learned after the hint, a receiver may see the same short code for two different choices.
+
+**Experiment** — Fix the evidence known to the receiver. Connect every pair of choices it must still distinguish. Count the colors required, then repeat after adding one full prefix to the dictionary.
+
+**Keep fixed** — Prove that every accepted code from an honest sender determines the intended value in that receiver’s evidence. When evidence is missing, preserve progress on a path that can send the value later.
+
+**Stop if** two possible honest votes share the same accepted evidence or the necessary dictionary cannot arrive in time.
+
+[Briët et al. 2015](papers.md#promise-equality) · [Gordon et al. 1996](papers.md#covering-bound) · [Kontoyiannis et al. 2014](papers.md#finite-lossless) · [Cover 1973](papers.md#enumerative) · [Koulgi et al. 2003](papers.md#zero-error-side) · [`a7704e29`](submissions.md#s-a7704e29) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`6e19a967`](submissions.md#s-6e19a967) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e)
+
+[Binding](concepts.md#binding) · [Confusability](concepts.md#confusability) · [Covering design](concepts.md#covering-design) · [Lower bounds](concepts.md#lower-bounds) · [Side information](concepts.md#side-information) · [Wire encoding](concepts.md#wire-encoding)
+
+<a name="after-output"></a>
+## Who supplies the missing bytes after a return?
+
+**Proof obligation** — An early acknowledgment might show that several reporters accepted the same digest. A lagging node still needs the value and a way to recognize it.
+
+**Experiment** — Withhold all data from two parties. For every other party, list exactly which fragments remain retrievable from the moment of the first honest return. Repeat with the earliest participants no longer helping.
+
+**Keep fixed** — Distinguish a theorem requiring every participant to stop from a theorem requiring every honest participant to return. Check both progress and validation when only the smaller set continues to serve data.
+
+**Stop if** a receiver must count an unavailable value or all possible suppliers can stop before it obtains sufficient data.
+
+[Locher et al. 2025](papers.md#minicast) · [Locher et al. 2026](papers.md#minicast-rounds) · [Mizrahi et al. 2026](papers.md#pullcast) · [Polyanskii 2026](papers.md#paired-witness-broadcast) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6e19a967`](submissions.md#s-6e19a967)
+
+[Binding](concepts.md#binding) · [Dispersal](concepts.md#dispersal) · [Early stopping](concepts.md#early-stopping) · [Recovery evidence](concepts.md#recovery-evidence) · [Reliable broadcast](concepts.md#reliable-broadcast)
+
+<a name="hint-coupling"></a>
+## Can two faster hint schedules slow each other down?
+
+**Measured interaction in a queue model** — Two senders can each improve a paired average in isolation and still compete for enough receiver time to delay the first useful ballot.
+
+**Experiment** — Run all four combinations on the same suites. Subtract the two individual changes from the combined change. Trace the first queue where the joint arrival order differs.
+
+**Keep fixed** — Keep the actual selected vote bound to an exact value on every path. For the performance claim, also check the actual wire sizes, callbacks and the required last return in the frozen simulator.
+
+**Stop if** the joint schedule causes more waiting than it saves or different packet boundaries invalidate the estimate.
+
+[Cover 1973](papers.md#enumerative) · [Kontoyiannis et al. 2014](papers.md#finite-lossless) · [`531e11b1`](submissions.md#s-531e11b1) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`222424fb`](submissions.md#s-222424fb) · [`6e19a967`](submissions.md#s-6e19a967)
+
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 ---
 

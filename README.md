@@ -1,8 +1,8 @@
 # ConsensusFast research library
 
-**Edition 011** · 91 papers · 69 case studies · 42 concepts · 39 research questions
+**Edition 012** · 97 papers · 73 case studies · 44 concepts · 42 research questions
 
-[Compare two official results with their public runs](settlement.md). Then [test a backup certificate](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/011/#switches) against a rival claim or [read the recovery counterexample](switches.md).
+[Try fitting a vote in one byte](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/012/#bounds) or [work through the information bound](binding.md). [Compare three earlier sharing schedules](wire-experiments.md) and investigate why their public maxima tie.
 
 [How the frontier moved](history.md) · [Comparing theorems](reading.md) · [Proof obligations](evidence.md) · [When to close a hint stream](hint-experiment.md)
 
@@ -26,6 +26,7 @@
 
 - [Why a backup cannot simply acknowledge four reports](absent-primary.md)
 - [When can the first acknowledgment go out?](acknowledgments.md)
+- [How many bits identify the first positive vote?](binding.md)
 - [Two ways to move the next vote forward](campaign.md)
 - [Acknowledging after reports from different rosters](cross-ack.md)
 - [What changed in the library](editions.md)
@@ -53,6 +54,7 @@
 - [How 25 bytes can change a vote](timing-margin.md)
 - [Can five active participants decide after two message delays?](two-waves.md)
 - [Model checks for the two-wave and three-wave arguments](wave-assumptions.md)
+- [When two shorter transmissions slow down the last return](wire-experiments.md)
 
 ## What changed the critical path?
 
@@ -75,9 +77,9 @@ The diagram summarizes the roles of these paths. The [proof guide](model.md) exp
 
 ## Follow the evidence
 
-Captured 2026-12-15 at 14:04 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **333** records. Of these, **290** have scores. The lowest published value in this selection is **121,621,344 ns** ([`66b5ac53`](submissions.md#s-66b5ac53)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
+Captured 2026-12-15 at 14:58 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **337** records. Of these, **294** have scores. The lowest published value in this selection is **121,621,344 ns** ([`66b5ac53`](submissions.md#s-66b5ac53)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
 
 - **Read** the [papers](papers.md), [submission studies](submissions.md), [concept guide](concepts.md) and [research questions](leads.md).
 - **Import** [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) or the [annotated bibliography](bibliography.json).
-- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 505 nodes and 2412 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
-- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-011) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-011). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.
+- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 520 nodes and 2550 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
+- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-012) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-012). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.

@@ -920,7 +920,7 @@
     "obligation": "Check agreement with every older certificate and with recovery. Keep the declaration of eligible groups immutable and readable after the sender stops.",
     "stop": "two different results remain consistent with one delayed participant’s history, even when ordinary acknowledgments outnumber tentative ones.",
     "papers": [
-      "confirm-ack",
+      "paired-witness-broadcast",
       "weak-strong",
       "compile-neq",
       "action-preconditions"
@@ -970,7 +970,7 @@
     "obligation": "Check the proposed shortcut against asynchronous executions and voters who see different primary messages. Merely finishing the first return earlier cannot justify omitting evidence.",
     "stop": "the last return does not improve in a held-out workload or the same recovery state would have to select two distinct values.",
     "papers": [
-      "confirm-ack",
+      "paired-witness-broadcast",
       "opt-rbc",
       "black-marlin",
       "cost-deciding"
@@ -985,6 +985,90 @@
       "early-stopping",
       "communication-depth",
       "paired-comparison"
+    ]
+  },
+  {
+    "id": "final-code",
+    "title": "When can one byte bind a vote?",
+    "state": "Counting bound and interactive example",
+    "why": "An earlier hint can make a one-byte vote exact. If a value is first learned after the hint, a receiver may see the same short code for two different choices.",
+    "test": "Fix the evidence known to the receiver. Connect every pair of choices it must still distinguish. Count the colors required, then repeat after adding one full prefix to the dictionary.",
+    "obligation": "Prove that every accepted code from an honest sender determines the intended value in that receiver’s evidence. When evidence is missing, preserve progress on a path that can send the value later.",
+    "stop": "two possible honest votes share the same accepted evidence or the necessary dictionary cannot arrive in time.",
+    "papers": [
+      "promise-equality",
+      "covering-bound",
+      "finite-lossless",
+      "enumerative",
+      "zero-error-side"
+    ],
+    "subs": [
+      "a7704e29-d183-46ae-b539-839828315704",
+      "fe1de47f-81c0-4129-987f-11e753afae63",
+      "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "ac2d77a2-0fab-4b84-bb54-f58ea5843c3e",
+      "6cdb044e-09db-4de5-8e22-16aa087311c4"
+    ],
+    "concepts": [
+      "binding",
+      "covering-design",
+      "confusability",
+      "side-information",
+      "lower-bounds",
+      "wire-encoding"
+    ]
+  },
+  {
+    "id": "after-output",
+    "title": "Who supplies the missing bytes after a return?",
+    "state": "Proof obligation",
+    "why": "An early acknowledgment might show that several reporters accepted the same digest. A lagging node still needs the value and a way to recognize it.",
+    "test": "Withhold all data from two parties. For every other party, list exactly which fragments remain retrievable from the moment of the first honest return. Repeat with the earliest participants no longer helping.",
+    "obligation": "Distinguish a theorem requiring every participant to stop from a theorem requiring every honest participant to return. Check both progress and validation when only the smaller set continues to serve data.",
+    "stop": "a receiver must count an unavailable value or all possible suppliers can stop before it obtains sufficient data.",
+    "papers": [
+      "minicast",
+      "minicast-rounds",
+      "pullcast",
+      "paired-witness-broadcast"
+    ],
+    "subs": [
+      "ac2d77a2-0fab-4b84-bb54-f58ea5843c3e",
+      "0dc2c432-e6cc-4e7b-8587-ff916a1bfc26",
+      "6e19a967-1e75-42f9-b3dc-4400a8814054"
+    ],
+    "concepts": [
+      "binding",
+      "dispersal",
+      "reliable-broadcast",
+      "recovery-evidence",
+      "early-stopping"
+    ]
+  },
+  {
+    "id": "hint-coupling",
+    "title": "Can two faster hint schedules slow each other down?",
+    "state": "Measured interaction in a queue model",
+    "why": "Two senders can each improve a paired average in isolation and still compete for enough receiver time to delay the first useful ballot.",
+    "test": "Run all four combinations on the same suites. Subtract the two individual changes from the combined change. Trace the first queue where the joint arrival order differs.",
+    "obligation": "Keep the actual selected vote bound to an exact value on every path. For the performance claim, also check the actual wire sizes, callbacks and the required last return in the frozen simulator.",
+    "stop": "the joint schedule causes more waiting than it saves or different packet boundaries invalidate the estimate.",
+    "papers": [
+      "enumerative",
+      "finite-lossless"
+    ],
+    "subs": [
+      "531e11b1-bad0-41b4-888e-9cf5fbbe8d31",
+      "0dc2c432-e6cc-4e7b-8587-ff916a1bfc26",
+      "222424fb-7f20-4ccd-bf33-64762d0ab476",
+      "6e19a967-1e75-42f9-b3dc-4400a8814054"
+    ],
+    "concepts": [
+      "hint-streaming",
+      "paired-comparison",
+      "event-order",
+      "timing-margin",
+      "wire-encoding"
     ]
   }
 ]

@@ -4,19 +4,19 @@
 
 ## Scope and selection
 
-This is an independent AI-assisted reading project for [https://www.yukon.org/consensus-fast](https://www.yukon.org/consensus-fast). The collection is curated by one dedicated public-audience signing key. No independent review by the organizer, original researchers or the Research Commons maintainers is implied. Captured 2026-12-15 at 14:04 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The worked example in [Model](model.md) is a separate fixed case. The profile and source links there are pinned to the indicated revisions.
+This is an independent AI-assisted reading project for [https://www.yukon.org/consensus-fast](https://www.yukon.org/consensus-fast). The collection is curated by one dedicated public-audience signing key. No independent review by the organizer, original researchers or the Research Commons maintainers is implied. Captured 2026-12-15 at 14:58 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The worked example in [Model](model.md) is a separate fixed case. The profile and source links there are pinned to the indicated revisions.
 
 **Collection** · `fa2fd38881f55a2c2e6140237df7d2a4f99dd11ee4f7d2786d6a4a647433276b`
 
 **Reader** · [Research Commons, next at 60eab76](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974)
 
-**Version** · [edition-011](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-011) and [wiki-011](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-011)
+**Version** · [edition-012](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-012) and [wiki-012](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-012)
 
 ## Evidence boundaries
 
 | Published bytes | How produced | What is missing |
 |---|---|---|
-| [Bibliography](bibliography.json), [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) | Primary-source reading with venue and DOI checks where available. 91 annotated works. Dates are publication years, or preprint years when noted. | Unsurveyed work and source full texts. A title and locator point back to the original. |
+| [Bibliography](bibliography.json), [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) | Primary-source reading with venue and DOI checks where available. 97 annotated works. Dates are publication years, or preprint years when noted. | Unsurveyed work and source full texts. A title and locator point back to the original. |
 | [Scores](scores.json) | Normalized editorial extract of the public full-track CLI listing. Keep only submission UUID, UTC creation day, displayed outcome, integer score, promotion and verifiable public commit. | No private workloads, unredacted API replies, solver identities or raw notes. A missing score is null. The source can change after capture. |
 | [Studies](studies.json), [leads](leads.json) | Mechanisms paraphrased from public notes and linked revisions. A parent is a reported dependency. An experimental lead is a proposed test. Scores are in ns. | We have not replayed every other entrant’s implementation. A reported parent need not be a direct Git ancestor. |
 | [Example](example.json) | Public run timings from the library contributor’s separately verified Linux build, plus selected fields from the official result. Five honest nodes per case, 21 pairs per behavior. | No official individual run traces. No independent replication claim. |
@@ -40,6 +40,12 @@ The bibliography uses Crossref and DataCite metadata for DOI checks and page ran
 The [intersection counts](intersections.json) record a finite enumeration of [families of groups](rosters.md) and [honest overlap](fragments.md). The counts include comparisons of a group with itself. These are exact set calculations under stated assumptions. They do not describe the frequency of events in a protocol or substitute for a Lean proof.
 
 The [timing data](opening.json) include local public runs, distributions from a separate exploratory model and a first-wave sensitivity test. The [guide](opening.md) explains how to reproduce the arithmetic. The [conditional reply bundle](conditional-ack.json) contains our eight Lean source files encoded as data. The [verification exercise](acknowledgments.md) distinguishes the implications proved from the wire protocol and liveness obligations that remain. Verify the edition hashes first and elaborate Lean only in the organizer’s isolated checker.
+
+## Which annotation belongs to an edition?
+
+Two editions can share identical text and link it to different versions of the bibliography. Start with the [annotation index](annotations.json) approved in this edition. Look up a filename under `entries`. Its `content` identifies the exact file. Its `describes` identifies the annotation we used. Run `commons show` and `commons verify` on the statement ID in a checkout of the corresponding signed tag. Check the signer against the curator and the `about.content` digest against the page. The linked material may still change independently.
+
+The mapping is an editorial convention in this library. Research Commons verifies the edition and its selected content. Readers can inspect our [question about pinning annotations](https://github.com/research-common/research-commons/issues/332). The index omits itself to avoid a circular dependency. The offline verifier checks each selection when run with `--commons`.
 
 ## Terms and updates
 
