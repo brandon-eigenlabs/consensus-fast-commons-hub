@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "captured_at": "2026-12-15T17:37:26Z",
+  "captured_at": "2026-12-15T18:04:53Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "nodes": [
@@ -562,7 +562,8 @@
         "recovery-evidence",
         "communication-depth",
         "indistinguishability",
-        "local-knowledge"
+        "local-knowledge",
+        "refusals"
       ],
       "mechanism": "A receiver with at least four matching votes can use a report from a different sender about a five-person group. The fast test excludes ambiguous rows in that role and checks which retained members have voted. Available lists and prefixes still constrain the candidate.",
       "evidence": "The public source adds a cert5 branch to Fast.certifiesFor. The author reports 112 ns of public improvement over 6c890c93. The official difference was 5,456 ns, from 121,785,184 to 121,779,728 ns.",
@@ -659,7 +660,8 @@
         "communication-depth",
         "decision-conditions",
         "backup-switch",
-        "row-reuse"
+        "row-reuse",
+        "refusals"
       ],
       "mechanism": "Permit disjoint positive voters and eligible row senders to cover five participants, with at least one qualifying row. Keep the roster overlap checks, remove the four-voter minimum and drop a separate six-member rule that depended on that minimum.",
       "evidence": "The official score improved from 121,774,336 to 121,772,016 ns against the stated base. The author attributes a mean gain of 709.2 ns across 800 additional synthetic sets to faster decisions under withholding.",
@@ -1199,7 +1201,8 @@
         "hint-streaming",
         "quorum-families",
         "row-reuse",
-        "causal-paths"
+        "causal-paths",
+        "retained-evidence"
       ],
       "mechanism": "Start a value-independent sharing before an ordinary input is ready. Reserve empty messages for different compact reports at 5 and 6. Use four prefix batches at 5, suppress a two-advertisement report at 1, and charge a short pause on a contested pair. Preserve cross-roster support from Bridge.",
       "evidence": "The extracted protocol finished all 84 public executions at a weighted 121,615,568 ns. Against Multi, 18 executions finished earlier, 63 tied and three regressed. The estimated mean gain was 2,129.7 ns on 8,800 synthetic suites. The service reported 121,621,280 ns.",

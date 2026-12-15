@@ -17,6 +17,7 @@ relations:
   - { rel: related, target: concepts/backup-switch.md }
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/equivocation.md }
+  - { rel: related, target: concepts/nullification.md }
   - { rel: motivates, target: leads/switch-witness.md }
   - { rel: related, target: negatives/switches.md }
 ---
@@ -54,4 +55,4 @@ Does the receiver have evidence of a unique proposal, or just the name of the se
 
 ## Nearby concepts
 
-[Split-brain behavior](../concepts/split-brain.md) · [Network assumptions](../concepts/network-assumptions.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Binding a vote](../concepts/binding.md) · [Equivocation](../concepts/equivocation.md)
+[Split-brain behavior](../concepts/split-brain.md) · [Network assumptions](../concepts/network-assumptions.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Binding a vote](../concepts/binding.md) · [Equivocation](../concepts/equivocation.md) · [Nullification](../concepts/nullification.md)

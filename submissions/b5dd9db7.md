@@ -21,12 +21,14 @@ relations:
   - { rel: related, target: concepts/quorum-families.md }
   - { rel: related, target: concepts/row-reuse.md }
   - { rel: related, target: concepts/causal-paths.md }
+  - { rel: related, target: concepts/retained-evidence.md }
   - { rel: cites, target: submissions/222424fb.md }
   - { rel: cites, target: submissions/531e11b1.md }
   - { rel: cites, target: submissions/0dc2c432.md }
   - { rel: motivates, target: leads/two-early-rows.md }
   - { rel: motivates, target: leads/skip-handler.md }
   - { rel: motivates, target: leads/launch-margin.md }
+  - { rel: motivates, target: leads/retain-first.md }
   - { rel: related, target: submissions/7922cfab.md }
   - { rel: related, target: submissions/fb797c53.md }
   - { rel: related, target: submissions/597055b7.md }
@@ -72,7 +74,7 @@ Track which member first acquires enough evidence for each acknowledgment. Separ
 
 ## Concepts
 
-[Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Quorum families](../concepts/quorum-families.md) · [Reusing a group report](../concepts/row-reuse.md) · [Causal paths](../concepts/causal-paths.md)
+[Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Quorum families](../concepts/quorum-families.md) · [Reusing a group report](../concepts/row-reuse.md) · [Causal paths](../concepts/causal-paths.md) · [Retaining evidence across stages](../concepts/retained-evidence.md)
 
 ## Dependencies recorded by Yukon
 
@@ -112,6 +114,7 @@ These links trace the editorial comparison or influence identified in the study.
 - [Is one early report more useful than two?](../leads/two-early-rows.md)
 - [Can a pledge replace one reply without binding an honest voter twice?](../leads/skip-handler.md)
 - [Which order changes actually move the last decision?](../leads/launch-margin.md)
+- [What must a switching voter remember about its first vote?](../leads/retain-first.md)
 
 ## Earlier IDs in the public note
 

@@ -60,6 +60,62 @@
     "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
+    "id": "accountable-monadbft",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Jalalzai",
+        "given": "Mohammad Mussadiq"
+      },
+      {
+        "family": "Babel",
+        "given": "Kushal"
+      },
+      {
+        "family": "Komatovic",
+        "given": "Jovan"
+      },
+      {
+        "family": "Klenze",
+        "given": "Tobias"
+      },
+      {
+        "family": "Das",
+        "given": "Sourav"
+      },
+      {
+        "family": "Elsheimy",
+        "given": "Fatima"
+      },
+      {
+        "family": "Setrin",
+        "given": "Mike"
+      },
+      {
+        "family": "Bergschneider",
+        "given": "John"
+      },
+      {
+        "family": "Gilkalaye",
+        "given": "Babak Poorebrahim"
+      }
+    ],
+    "title": "Accountable MonadBFT: Fast, Responsive, Fork-Resistant Consensus with Speculation Accountability",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "40th International Symposium on Distributed Computing (DISC 2026)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol397-disc2026/LIPIcs.DISC.2026.47/LIPIcs.DISC.2026.47.pdf#page=14",
+    "DOI": "10.4230/LIPIcs.DISC.2026.47",
+    "page": "47:1-47:24",
+    "volume": "397",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
     "id": "action-preconditions",
     "type": "paper-conference",
     "author": [
@@ -457,6 +513,36 @@
     "page": "5:1-5:17",
     "volume": "356",
     "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "bolt-dumbo",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "Yuan"
+      },
+      {
+        "family": "Lu",
+        "given": "Zhenliang"
+      },
+      {
+        "family": "Tang",
+        "given": "Qiang"
+      }
+    ],
+    "title": "Bolt-Dumbo Transformer: Asynchronous Consensus As Fast As the Pipelined BFT",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "ACM CCS 2022, pp. 2159–2173",
+    "URL": "https://arxiv.org/pdf/2103.09425v4#page=16",
+    "DOI": "10.1145/3548606.3559346",
+    "page": "2159-2173"
   },
   {
     "id": "bosco",
@@ -1341,6 +1427,27 @@
     "DOI": "10.48550/arXiv.2608.13434"
   },
   {
+    "id": "fast-tendermint-repairs",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Ranchal-Pedrosa",
+        "given": "Alejandro"
+      }
+    ],
+    "title": "Revisiting Fast Tendermint: An Agreement Violation and Two Repairs",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2610.16442v2",
+    "URL": "https://arxiv.org/pdf/2610.16442v2#page=3",
+    "DOI": "10.48550/arXiv.2610.16442"
+  },
+  {
     "id": "federated-quorums",
     "type": "paper-conference",
     "author": [
@@ -1792,6 +1899,34 @@
     "issue": "3"
   },
   {
+    "id": "it-hotstuff",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Stern",
+        "given": "Gilad"
+      }
+    ],
+    "title": "Information Theoretic HotStuff",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "24th International Conference on Principles of Distributed Systems (OPODIS 2020)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol184-opodis2020/LIPIcs.OPODIS.2020.11/LIPIcs.OPODIS.2020.11.pdf#page=11",
+    "DOI": "10.4230/LIPIcs.OPODIS.2020.11",
+    "page": "11:1-11:16",
+    "volume": "184",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
     "id": "kudzu",
     "type": "paper-conference",
     "author": [
@@ -2089,6 +2224,35 @@
     "URL": "https://opencryptology.org/2025/779/versions/20260428T172000Z.pdf#page=9",
     "DOI": "10.1145/3816782.3819206",
     "page": "155-166"
+  },
+  {
+    "id": "minimmit",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Chou",
+        "given": "Brendan Kobayashi"
+      },
+      {
+        "family": "Lewis-Pye",
+        "given": "Andrew"
+      },
+      {
+        "family": "O’Grady",
+        "given": "Patrick"
+      }
+    ],
+    "title": "Minimmit: Fast Finality with Even Faster Blocks",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Financial Cryptography 2026, authors’ arXiv version 7",
+    "URL": "https://arxiv.org/pdf/2508.10862v7#page=11",
+    "DOI": "10.48550/arXiv.2508.10862"
   },
   {
     "id": "modular-brb",
@@ -3205,6 +3369,39 @@
     "number": "27"
   },
   {
+    "id": "signature-free-simplex",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Losa",
+        "given": "Giuliano"
+      },
+      {
+        "family": "Wang",
+        "given": "Xuechao"
+      },
+      {
+        "family": "Xiang",
+        "given": "Zhuolun"
+      },
+      {
+        "family": "Yu",
+        "given": "Qianyu"
+      }
+    ],
+    "title": "Simple and Fast Signature-Free Blockchain Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2609.32985v1",
+    "URL": "https://arxiv.org/pdf/2609.32985v1#page=13",
+    "DOI": "10.48550/arXiv.2609.32985"
+  },
+  {
     "id": "silence",
     "type": "article-journal",
     "author": [
@@ -3231,6 +3428,43 @@
     "page": "1-26",
     "volume": "67",
     "issue": "1"
+  },
+  {
+    "id": "simple-it",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Yu",
+        "given": "Qianyu"
+      },
+      {
+        "family": "Villacis",
+        "given": "Juan"
+      },
+      {
+        "family": "Losa",
+        "given": "Giuliano"
+      },
+      {
+        "family": "Xiang",
+        "given": "Zhuolun"
+      },
+      {
+        "family": "Wang",
+        "given": "Xuechao"
+      }
+    ],
+    "title": "Simple-IT: Practical Low-Latency Signature-Free BFT Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2606.14404v2",
+    "URL": "https://arxiv.org/pdf/2606.14404v2#page=10",
+    "DOI": "10.48550/arXiv.2606.14404"
   },
   {
     "id": "strong-efficiency",
@@ -3459,6 +3693,39 @@
     "page": "123-143",
     "volume": "35",
     "issue": "2"
+  },
+  {
+    "id": "uniform-adopt-commit",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Fernández-Pinto",
+        "given": "Antonio J."
+      },
+      {
+        "family": "Bravo",
+        "given": "Manuel"
+      },
+      {
+        "family": "Chockler",
+        "given": "Gregory"
+      },
+      {
+        "family": "Gotsman",
+        "given": "Alexey"
+      }
+    ],
+    "title": "Optimal Signature-Free Consensus Made Simple",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2611.41761v1, extended version for OPODIS 2026",
+    "URL": "https://arxiv.org/pdf/2611.41761v1#page=10",
+    "DOI": "10.48550/arXiv.2611.41761"
   },
   {
     "id": "vaba",

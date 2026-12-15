@@ -4,7 +4,7 @@ title: "Evidence carried into recovery"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["fast-byzantine-consensus", "binding-crusader", "connected-consensus", "revisiting-recovery", "thelma", "ditto", "byzantine-quorums", "balanced-brb", "modular-brb", "ocioracool", "dgv-best-case", "fab-paxos", "hydrangea", "hydrozoan", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "pbft-recovery", "zyzzyva", "proof-of-execution", "hotstuff-one", "reliable-cone", "disjoint-belief", "minicast", "pullcast", "finwhale", "kudzu", "basic-hotstuff", "bft-forensics", "scalable-accountability", "silence", "common-case"]
+cites: ["fast-byzantine-consensus", "binding-crusader", "connected-consensus", "revisiting-recovery", "thelma", "ditto", "byzantine-quorums", "balanced-brb", "modular-brb", "ocioracool", "dgv-best-case", "fab-paxos", "hydrangea", "hydrozoan", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "pbft-recovery", "zyzzyva", "proof-of-execution", "hotstuff-one", "reliable-cone", "disjoint-belief", "minicast", "pullcast", "finwhale", "kudzu", "basic-hotstuff", "bft-forensics", "scalable-accountability", "silence", "common-case", "it-hotstuff", "minimmit", "fast-tendermint-repairs", "accountable-monadbft", "bolt-dumbo"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -37,6 +37,9 @@ relations:
   - { rel: related, target: concepts/neutral-report.md }
   - { rel: related, target: concepts/ack-binding.md }
   - { rel: related, target: concepts/silence.md }
+  - { rel: related, target: concepts/refusals.md }
+  - { rel: related, target: concepts/retained-evidence.md }
+  - { rel: related, target: concepts/nullification.md }
   - { rel: motivates, target: leads/provisional-recovery.md }
   - { rel: motivates, target: leads/roster-release.md }
   - { rel: motivates, target: leads/two-waves.md }
@@ -53,6 +56,12 @@ relations:
   - { rel: motivates, target: leads/switch-ack-binding.md }
   - { rel: motivates, target: leads/neutral-versus-absent.md }
   - { rel: motivates, target: leads/skip-handler.md }
+  - { rel: motivates, target: leads/cancel-relay.md }
+  - { rel: motivates, target: leads/retain-first.md }
+  - { rel: motivates, target: leads/missing-voter.md }
+  - { rel: related, target: negatives/cancel-overlap.md }
+  - { rel: related, target: negatives/erased-support.md }
+  - { rel: related, target: negatives/delayed-vote.md }
   - { rel: related, target: negatives/early-pledge.md }
   - { rel: related, target: negatives/silent-report.md }
   - { rel: related, target: negatives/four-acks.md }
@@ -85,11 +94,11 @@ Can a delayed observer exclude a hidden earlier return from the reports it actua
 
 ## Counterexamples and limits
 
+- [Four cancellation requests can coexist with five endorsements](../negatives/cancel-overlap.md)
+- [A single erased vote can hide an entire earlier stage](../negatives/erased-support.md)
+- [Reports of silence do not make the missing voter an objector](../negatives/delayed-vote.md)
 - [Three compatible followers can include a neutral pledger](../negatives/early-pledge.md)
 - [One delayed endorsement can look neutral](../negatives/silent-report.md)
-- [A fixed missing acknowledgment leaves no universally safe roster](../negatives/four-acks.md)
-- [Two unrestricted switches admit conflicting supports](../negatives/switches.md)
-- [A fixed active five cannot always finish in two replayable waves](../negatives/two-waves.md)
 
 [All related entries in the concept index](../concepts.md#recovery-evidence)
 
@@ -115,4 +124,4 @@ Can a delayed observer exclude a hidden earlier return from the reports it actua
 
 ## Nearby concepts
 
-[Decision evidence](../concepts/quorum-certificates.md) · [Optimistic decisions](../concepts/fast-path.md) · [Fallback and locks](../concepts/fallback.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum families](../concepts/quorum-families.md) · [Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Equivocation](../concepts/equivocation.md) · [Adopting a preference](../concepts/adoption.md) · [Neutral reports](../concepts/neutral-report.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Silence and null messages](../concepts/silence.md)
+[Decision evidence](../concepts/quorum-certificates.md) · [Optimistic decisions](../concepts/fast-path.md) · [Fallback and locks](../concepts/fallback.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum families](../concepts/quorum-families.md) · [Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Equivocation](../concepts/equivocation.md) · [Adopting a preference](../concepts/adoption.md) · [Neutral reports](../concepts/neutral-report.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Silence and null messages](../concepts/silence.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Nullification](../concepts/nullification.md)

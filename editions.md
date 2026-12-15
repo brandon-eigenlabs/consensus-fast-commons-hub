@@ -4,6 +4,13 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 016 · Can another receiver still get five votes?
+
+- [Give two receivers different views of the same voters](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/016/#refusals). With the first five replies split 2, 2 and 1, one honest observer can rule out five matching votes in its own array. The other can still get five. [See the identities](witnesses.md#local) or [run the four checks](witnesses.json).
+- Compare [Uniform Adopt-Commit](papers.md#uniform-adopt-commit) and [the Fast Tendermint repairs](papers.md#fast-tendermint-repairs). Trace a [cancellation relay](witnesses.md#relay) through [Simple-IT](papers.md#simple-it) and [signature-free view agreement](papers.md#signature-free-simplex).
+- Try [erasing a first-stage vote](witnesses.md#stages). [Information Theoretic HotStuff](papers.md#it-hotstuff) and [Bolt-Dumbo](papers.md#bolt-dumbo) preserve different kinds of evidence across stages. [Minimmit](papers.md#minimmit) and [Accountable MonadBFT](papers.md#accountable-monadbft) motivate the [delayed-vote test](witnesses.md#delays).
+- The [competition index](index.md) covers 342 public records through 18:04 UTC on 15 December 2026. Revisit [four votes plus a report](submissions.md#s-45176d76), [a mixed roster](submissions.md#s-0b3c1c09) and [a deferred vote](submissions.md#s-505094bd).
+
 ## Edition 015 · When can a leader skip a reply?
 
 - [Change the packet size and the number of handlers](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/015/#early). Compare a one-byte saving with a missing response, then [try the same pledge in two histories](early.md). A recovery test that accepts three compatible followers can admit a conflicting value.

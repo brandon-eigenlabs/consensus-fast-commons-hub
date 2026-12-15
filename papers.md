@@ -122,6 +122,14 @@ Each entry has a key that also works in [BibTeX](bibliography.bib), [CSL JSON](b
 | [Unbeatable consensus](papers.md#unbeatable) | 2022 | [Hidden paths](concepts.md#hidden-paths) · [Indistinguishability](concepts.md#indistinguishability) |
 | [Lower Bounds on Consensus](papers.md#lamport-bounds) | 2000 | [Causal paths](concepts.md#causal-paths) · [Lower bounds](concepts.md#lower-bounds) |
 | [The Time Complexity of Consensus Under Oblivious Message Adversaries](papers.md#oblivious-adversaries) | 2023 | [Hidden paths](concepts.md#hidden-paths) · [Message adversary](concepts.md#message-adversary) |
+| [Optimal Signature-Free Consensus Made Simple](papers.md#uniform-adopt-commit) | 2026 | [Adoption](concepts.md#adoption) · [Neutral report](concepts.md#neutral-report) |
+| [Simple-IT: Practical Low-Latency Signature-Free BFT Consensus](papers.md#simple-it) | 2026 | [Neutral report](concepts.md#neutral-report) · [Reliable broadcast](concepts.md#reliable-broadcast) |
+| [Simple and Fast Signature-Free Blockchain Consensus](papers.md#signature-free-simplex) | 2026 | [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) |
+| [Information Theoretic HotStuff](papers.md#it-hotstuff) | 2021 | [Fallback](concepts.md#fallback) · [Recovery evidence](concepts.md#recovery-evidence) |
+| [Minimmit: Fast Finality with Even Faster Blocks](papers.md#minimmit) | 2026 | [Fast path](concepts.md#fast-path) · [Neutral report](concepts.md#neutral-report) |
+| [Revisiting Fast Tendermint: An Agreement Violation and Two Repairs](papers.md#fast-tendermint-repairs) | 2026 | [Equivocation](concepts.md#equivocation) · [Recovery evidence](concepts.md#recovery-evidence) |
+| [Accountable MonadBFT: Fast, Responsive, Fork-Resistant Consensus with Speculation Accountability](papers.md#accountable-monadbft) | 2026 | [Equivocation](concepts.md#equivocation) · [Silence](concepts.md#silence) |
+| [Bolt-Dumbo Transformer: Asynchronous Consensus As Fast As the Pipelined BFT](papers.md#bolt-dumbo) | 2022 | [Fallback](concepts.md#fallback) · [Recovery evidence](concepts.md#recovery-evidence) |
 
 <a name="das-setup-free"></a>
 ## Asynchronous Consensus without Trusted Setup or Public-Key Cryptography
@@ -1992,7 +2000,7 @@ Raïssa Nataf, Guy Goren, Yoram Moses. DISC 2023, LIPIcs 281, article 30, 2023. 
 
 [Causal paths](concepts.md#causal-paths) · [Fault sets](concepts.md#fault-sets) · [Local knowledge](concepts.md#local-knowledge) · [Silence](concepts.md#silence)
 
-Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`45176d76`](submissions.md#s-45176d76) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`d63ef864`](submissions.md#s-d63ef864) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
+Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`45176d76`](submissions.md#s-45176d76) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`d63ef864`](submissions.md#s-d63ef864) · [`214b77e5`](submissions.md#s-214b77e5) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
 
 <a name="common-case"></a>
 ## Byzantine Consensus in the Common Case
@@ -2009,7 +2017,7 @@ Guy Goren, Yoram Moses. arXiv preprint 1905.06087v1, 2019. [Source](https://arxi
 
 [External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Recovery evidence](concepts.md#recovery-evidence) · [Silence](concepts.md#silence)
 
-Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`6b369eea`](submissions.md#s-6b369eea) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`e4fae483`](submissions.md#s-e4fae483) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`eebb8312`](submissions.md#s-eebb8312) · [`30d31164`](submissions.md#s-30d31164) · [`28c427b2`](submissions.md#s-28c427b2) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`6e19a967`](submissions.md#s-6e19a967) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`6b369eea`](submissions.md#s-6b369eea) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`e4fae483`](submissions.md#s-e4fae483) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`eebb8312`](submissions.md#s-eebb8312) · [`30d31164`](submissions.md#s-30d31164) · [`28c427b2`](submissions.md#s-28c427b2) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`214b77e5`](submissions.md#s-214b77e5) · [`6e19a967`](submissions.md#s-6e19a967) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
 
 <a name="unbeatable"></a>
 ## Unbeatable consensus
@@ -2061,6 +2069,142 @@ Kyrill Winkler, Ami Paz, Hugo Rincon Galeana, Stefan Schmid, Ulrich Schmid. ITCS
 [Communication depth](concepts.md#communication-depth) · [Hidden paths](concepts.md#hidden-paths) · [Indistinguishability](concepts.md#indistinguishability) · [Lower bounds](concepts.md#lower-bounds) · [Message adversary](concepts.md#message-adversary)
 
 Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`45176d76`](submissions.md#s-45176d76) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
+
+<a name="uniform-adopt-commit"></a>
+## Optimal Signature-Free Consensus Made Simple
+
+Antonio J. Fernández-Pinto, Manuel Bravo, Gregory Chockler, Alexey Gotsman. arXiv preprint 2611.41761v1, extended version for OPODIS 2026, 2026. [Source](https://arxiv.org/pdf/2611.41761v1#page=10) · [DOI 10.48550/arXiv.2611.41761](https://doi.org/10.48550/arXiv.2611.41761)
+
+**Result** — A process keeps the first vote from each sender. It can announce a neutral candidate after finding n − f votes in which no value occurs n − 2f times. A local intersection argument prevents a correct sender from announcing that candidate and a commitment. A separate relay step ensures that an adoption can spread even when faulty senders withhold their earlier messages.
+
+**Application** — At seven participants, try five reports split 2, 2 and 1. A neutral announcement based on that split must stay incompatible with a five-vote commitment even after the last two reports arrive. Repeat the check when one report can support several rosters.
+
+**Boundary** — The vote array has one immutable value per sender. Reinterpreting a row after a later message changes the local intersection argument. The full protocol assumes partial synchrony and its proposal-validity rule differs from local validation here.
+
+**Where to check** — Version 1, §5, Figure 4, lines 57–84, Lemmas 1–2 and Theorem 3, PDF pp. 9–11. The consensus latency statement is Corollary 10 on p. 14. Checked 2026-12-15. Cite as `uniform-adopt-commit`.
+
+[Adoption](concepts.md#adoption) · [Decision conditions](concepts.md#decision-conditions) · [Fallback](concepts.md#fallback) · [Neutral report](concepts.md#neutral-report) · [Quorum intersection](concepts.md#quorum-intersection) · [Refusals](concepts.md#refusals)
+
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`e4fae483`](submissions.md#s-e4fae483) · [`48487466`](submissions.md#s-48487466) · [`45176d76`](submissions.md#s-45176d76) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`69b6e091`](submissions.md#s-69b6e091) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`68086856`](submissions.md#s-68086856) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`214b77e5`](submissions.md#s-214b77e5) · [`6e19a967`](submissions.md#s-6e19a967) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd)
+
+<a name="simple-it"></a>
+## Simple-IT: Practical Low-Latency Signature-Free BFT Consensus
+
+Qianyu Yu, Juan Villacis, Giuliano Losa, Zhuolun Xiang, Xuechao Wang. arXiv preprint 2606.14404v2, 2026. [Source](https://arxiv.org/pdf/2606.14404v2#page=10) · [DOI 10.48550/arXiv.2606.14404](https://doi.org/10.48550/arXiv.2606.14404)
+
+**Result** — A correct party cannot vote to commit a round and raise its timeout flag. Confirmation of the flag implies at least n − 2f correct parties raised it, which excludes a commitment from n − f voters. A party can help relay a flag without having raised it. Once a correct party confirms the flag, confirmation spreads within two message delays after the later of that event and network stabilization.
+
+**Application** — Separate a sender’s own irreversible refusal from its later relay of other refusals. Try making a relay count as an original refusal and look for a commit voter that is also entitled to relay.
+
+**Boundary** — Confirmation uses an additional notification protocol. The three-delay optimistic bound with the faster broadcast requires timely delivery from the start, correct leaders through the measured round and at most one Byzantine participant when n = 7 and f = 2.
+
+**Where to check** — Version 2, Lemma 1, PDF pp. 8–10. Figure 4 on p. 10, Lemmas 9–10, Lemma 12 and Corollary 3 on pp. 11–12. See also Definition 3 on p. 4. Checked 2026-12-15. Cite as `simple-it`.
+
+[Fast path](concepts.md#fast-path) · [Network assumptions](concepts.md#network-assumptions) · [Neutral report](concepts.md#neutral-report) · [Relay threshold](concepts.md#relay-threshold) · [Reliable broadcast](concepts.md#reliable-broadcast) · [Totality delay](concepts.md#totality-delay)
+
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`eebb8312`](submissions.md#s-eebb8312) · [`28c427b2`](submissions.md#s-28c427b2) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`1bc7fde5`](submissions.md#s-1bc7fde5) · [`214b77e5`](submissions.md#s-214b77e5) · [`505094bd`](submissions.md#s-505094bd)
+
+<a name="signature-free-simplex"></a>
+## Simple and Fast Signature-Free Blockchain Consensus
+
+Giuliano Losa, Xuechao Wang, Zhuolun Xiang, Qianyu Yu. arXiv preprint 2609.32985v1, 2026. [Source](https://arxiv.org/pdf/2609.32985v1#page=13) · [DOI 10.48550/arXiv.2609.32985](https://doi.org/10.48550/arXiv.2609.32985)
+
+**Result** — In the asynchronous view agreement protocol for n ≥ 3f + 1, a correct party may announce multiple candidates but cannot announce a commitment and a different candidate, including the disable signal. If any correct party commits x, no correct party can prepare a different value or disable that instance. When all correct parties request disabling, every correct party eventually either prepares a value or disables.
+
+**Application** — Try distinguishing a request to leave the fast path from proof that the path has been disabled. Which previously sent acknowledgment must block the first request, and which evidence can still make a receiver prepare a value?
+
+**Boundary** — The clearing guarantee allows preparation instead of disabling. The surrounding chain protocol assumes eventual synchrony. Its two-delay good case uses a different construction requiring n ≥ 5f + 1, which excludes seven participants with two faults.
+
+**Where to check** — Version 1, §4.1, Figures 3–5 and Table 1, PDF pp. 12–14. Appendix C, Theorem C.1 and Lemmas C.5–C.8, pp. 31–34. Checked 2026-12-15. Cite as `signature-free-simplex`.
+
+[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Quorum intersection](concepts.md#quorum-intersection) · [Relay threshold](concepts.md#relay-threshold)
+
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`e4fae483`](submissions.md#s-e4fae483) · [`48487466`](submissions.md#s-48487466) · [`45176d76`](submissions.md#s-45176d76) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`eebb8312`](submissions.md#s-eebb8312) · [`69b6e091`](submissions.md#s-69b6e091) · [`28c427b2`](submissions.md#s-28c427b2) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`fb797c53`](submissions.md#s-fb797c53) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd)
+
+<a name="it-hotstuff"></a>
+## Information Theoretic HotStuff
+
+Ittai Abraham, Gilad Stern. OPODIS 2020, LIPIcs 184, article 11, 2021. [Source](https://drops.dagstuhl.de/storage/00lipics/lipics-vol184-opodis2020/LIPIcs.OPODIS.2020.11/LIPIcs.OPODIS.2020.11.pdf#page=11) · [DOI 10.4230/LIPIcs.OPODIS.2020.11](https://doi.org/10.4230/LIPIcs.OPODIS.2020.11)
+
+**Result** — To move away from a locked value, a party checks a proposal’s view information and f + 1 supporting reports. A report can qualify through either a sufficiently recent different value or a retained earlier view witnessing a change. Lemma 10 identifies conditions on a correct party’s second-stage state that guarantee f + 1 honest first-stage witnesses can supply that support.
+
+**Application** — Compare two histories that end with the same latest value. Keep the view of the last different value in just one history. Test whether removing that field loses the witnesses needed to reopen an obsolete lock.
+
+**Boundary** — These reports summarize a particular sequence of quorum-backed stages. Three ordinary disagreements at seven participants cannot substitute for those stages. The progress proof also relies on partial synchrony.
+
+**Where to check** — Algorithms 6–7 and Lemma 10, pp. 11:10–11:11. See also Lemma 5 on p. 11:8 and Theorem 12 on p. 11:12. Checked 2026-12-15. Cite as `it-hotstuff`.
+
+[Binding](concepts.md#binding) · [Fallback](concepts.md#fallback) · [Local knowledge](concepts.md#local-knowledge) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence)
+
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`6b369eea`](submissions.md#s-6b369eea) · [`a7704e29`](submissions.md#s-a7704e29) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`e4fae483`](submissions.md#s-e4fae483) · [`48487466`](submissions.md#s-48487466) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`69b6e091`](submissions.md#s-69b6e091) · [`30d31164`](submissions.md#s-30d31164) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`68086856`](submissions.md#s-68086856) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`d63ef864`](submissions.md#s-d63ef864) · [`6e19a967`](submissions.md#s-6e19a967) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`fb797c53`](submissions.md#s-fb797c53) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd)
+
+<a name="minimmit"></a>
+## Minimmit: Fast Finality with Even Faster Blocks
+
+Brendan Kobayashi Chou, Andrew Lewis-Pye, Patrick O’Grady. Financial Cryptography 2026, authors’ arXiv version 7, 2026. [Source](https://arxiv.org/pdf/2508.10862v7#page=11) · [DOI 10.48550/arXiv.2508.10862](https://doi.org/10.48550/arXiv.2508.10862)
+
+**Result** — A voter that already supported a block can nullify its view after seeing 2f + 1 distinct signers who either nullified the view or voted for another block. The proof considers the first correct supporter of a block with n − f votes who could nullify. At most 2f parties lie outside its correct supporters, and none of those supporters could yet have supplied the missing evidence.
+
+**Application** — If an acknowledgment and a later refusal can come from the same honest sender, identify the earliest such refusal among the honest supporters. Count the distinct sources available before that event, including senders whose reports fit two values.
+
+**Boundary** — The protocol assumes n ≥ 5f + 1, signatures, a public-key infrastructure and partial synchrony. At seven participants and two faults the two certificate sizes both become five, and the paper’s view-progress argument cannot simply be reused.
+
+**Where to check** — Version 7, §2, p. 4 and §4, pp. 8–9. Algorithm 1, lines 13–14 and 24–28, and Lemmas 5.1–5.3, PDF pp. 10–12. Checked 2026-12-15. Cite as `minimmit`.
+
+[Fast path](concepts.md#fast-path) · [Neutral report](concepts.md#neutral-report) · [Nullification](concepts.md#nullification) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Refusals](concepts.md#refusals)
+
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`6b369eea`](submissions.md#s-6b369eea) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`bbbde05c`](submissions.md#s-bbbde05c) · [`48487466`](submissions.md#s-48487466) · [`113c5b72`](submissions.md#s-113c5b72) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`eebb8312`](submissions.md#s-eebb8312) · [`69b6e091`](submissions.md#s-69b6e091) · [`d22f3555`](submissions.md#s-d22f3555) · [`30d31164`](submissions.md#s-30d31164) · [`28c427b2`](submissions.md#s-28c427b2) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd)
+
+<a name="fast-tendermint-repairs"></a>
+## Revisiting Fast Tendermint: An Agreement Violation and Two Repairs
+
+Alejandro Ranchal-Pedrosa. arXiv preprint 2610.16442v2, 2026. [Source](https://arxiv.org/pdf/2610.16442v2#page=3) · [DOI 10.48550/arXiv.2610.16442](https://doi.org/10.48550/arXiv.2610.16442)
+
+**Result** — To rule out a decision for x from a single round’s signed votes, count distinct signers whose observed votes exclude x. At least 2f + 1 such signers leave too few possible supporters for n − f votes. With one record per sender, a set that passes this test for every value rules out a decision in that round. The author traces a missed update in the original protocol and explains the revised transition.
+
+**Application** — For each possible value, erase the two strongest apparent objections as possible Byzantine votes. An unresolved symbol or a flexible row that could support the value supplies no objection. Test the remaining exclusions before allowing recovery to forget the round.
+
+**Boundary** — The counterexample concerns the original Fast Tendermint specification. The claim that every quorum supplies either a value certificate or enough exclusions requires n ≥ 5f + 1. Signatures also let later recipients check evidence they did not receive directly.
+
+**Where to check** — Version 2, §2.1, Definition 1 and Lemmas 2–3, PDF p. 3. Section 3, Lemma 4 on p. 4. The arXiv record says “Two Repairs” and the PDF title says “Its Repairs”. Checked 2026-12-15. Cite as `fast-tendermint-repairs`.
+
+[Decision conditions](concepts.md#decision-conditions) · [Equivocation](concepts.md#equivocation) · [Fast path](concepts.md#fast-path) · [Neutral report](concepts.md#neutral-report) · [Recovery evidence](concepts.md#recovery-evidence) · [Refusals](concepts.md#refusals) · [Retained evidence](concepts.md#retained-evidence)
+
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`6b369eea`](submissions.md#s-6b369eea) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`eebb8312`](submissions.md#s-eebb8312) · [`30d31164`](submissions.md#s-30d31164) · [`28c427b2`](submissions.md#s-28c427b2) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`214b77e5`](submissions.md#s-214b77e5) · [`6e19a967`](submissions.md#s-6e19a967) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
+
+<a name="accountable-monadbft"></a>
+## Accountable MonadBFT: Fast, Responsive, Fork-Resistant Consensus with Speculation Accountability
+
+Mohammad Mussadiq Jalalzai, Kushal Babel, Jovan Komatovic, Tobias Klenze, Sourav Das, Fatima Elsheimy, Mike Setrin, John Bergschneider, Babak Poorebrahim Gilkalaye. DISC 2026, LIPIcs 397, article 47, 2026. [Source](https://drops.dagstuhl.de/storage/00lipics/lipics-vol397-disc2026/LIPIcs.DISC.2026.47/LIPIcs.DISC.2026.47.pdf#page=14) · [DOI 10.4230/LIPIcs.DISC.2026.47](https://doi.org/10.4230/LIPIcs.DISC.2026.47)
+
+**Result** — An incomplete timeout certificate drawn from 2f + 1 validators must have a unique highest proposal. When the highest proposals conflict, a complete certificate accounts for every validator with either a local tip or a combined proof of silence. The leader selects a most frequent tip among those at the highest view. A silence proof combines attestations from 2f + 1 validators.
+
+**Application** — In a recovery table, give an absent sender its own column. Compare a missing message, a received refusal and several peers saying that they heard nothing. Which one actually constrains what the sender could have told a different observer?
+
+**Boundary** — A silence report depends on a waiting interval and its accuracy depends on network stabilization. The challenge permits unbounded finite delays and supplies no transferable signed attestations. Accountability for reversing speculation is also weaker than irrevocable agreement.
+
+**Where to check** — Sections 5.2.1–5.2.2, pp. 47:14–47:15. Section 5.3 on p. 47:16 distinguishes evidence of silence from direct evidence of misbehavior. Checked 2026-12-15. Cite as `accountable-monadbft`.
+
+[Equivocation](concepts.md#equivocation) · [Nullification](concepts.md#nullification) · [Quorum certificates](concepts.md#quorum-certificates) · [Recovery evidence](concepts.md#recovery-evidence) · [Silence](concepts.md#silence) · [Speculative replies](concepts.md#speculative-replies)
+
+Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`6b369eea`](submissions.md#s-6b369eea) · [`a7704e29`](submissions.md#s-a7704e29) · [`bbbde05c`](submissions.md#s-bbbde05c) · [`48487466`](submissions.md#s-48487466) · [`113c5b72`](submissions.md#s-113c5b72) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`eebb8312`](submissions.md#s-eebb8312) · [`d22f3555`](submissions.md#s-d22f3555) · [`30d31164`](submissions.md#s-30d31164) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`214b77e5`](submissions.md#s-214b77e5) · [`6e19a967`](submissions.md#s-6e19a967) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
+
+<a name="bolt-dumbo"></a>
+## Bolt-Dumbo Transformer: Asynchronous Consensus As Fast As the Pipelined BFT
+
+Yuan Lu, Zhenliang Lu, Qiang Tang. ACM CCS 2022, pp. 2159–2173, 2022. [Source](https://arxiv.org/pdf/2103.09425v4#page=16) · [DOI 10.1145/3548606.3559346](https://doi.org/10.1145/3548606.3559346)
+
+**Result** — The fast broadcast abstraction limits how far a valid log can advance after enough honest parties abandon it. When a valid block exists at the highest pending position R at the start of synchronization, the authors show that honest inputs to agreement lie in the two adjacent positions R and R − 1. Their fallback can then use agreement specialized to consecutive integers.
+
+**Application** — Try assigning an ordered stage to a fast vote, a commitment and a return. Can one honest recovery observer still be two stages behind another after both collect five reports? A single such execution defeats a proposed reduction to two adjacent stages.
+
+**Boundary** — A certified position in an ordered log constrains its predecessors. Independent candidate values have no corresponding prefix order. The construction also assumes threshold cryptosystems with setup and a way to recover missing blocks.
+
+**Where to check** — Authors’ version 4, Definition 5.1, PDF p. 7, Figure 13 on p. 10, Appendix C, Claims 1–3, pp. 16–17. The DOI identifies the conference paper. Checked 2026-12-15. Cite as `bolt-dumbo`.
+
+[Adoption](concepts.md#adoption) · [Fallback](concepts.md#fallback) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence)
+
+Studies sharing a concept · [`b2902204`](submissions.md#s-b2902204) · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`6b369eea`](submissions.md#s-6b369eea) · [`53cca95d`](submissions.md#s-53cca95d) · [`e4fae483`](submissions.md#s-e4fae483) · [`48487466`](submissions.md#s-48487466) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`69b6e091`](submissions.md#s-69b6e091) · [`30d31164`](submissions.md#s-30d31164) · [`3fda565a`](submissions.md#s-3fda565a) · [`799d28ca`](submissions.md#s-799d28ca) · [`68086856`](submissions.md#s-68086856) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd)
 
 ---
 

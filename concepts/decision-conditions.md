@@ -4,7 +4,7 @@ title: "Decision preconditions"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["action-preconditions", "sync-early-rbc", "kudzu", "asymmetric-bosco", "scalable-accountability", "lamport-bounds"]
+cites: ["action-preconditions", "sync-early-rbc", "kudzu", "asymmetric-bosco", "scalable-accountability", "lamport-bounds", "uniform-adopt-commit", "fast-tendermint-repairs"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -21,9 +21,12 @@ relations:
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/adoption.md }
   - { rel: related, target: concepts/ack-binding.md }
+  - { rel: related, target: concepts/refusals.md }
   - { rel: motivates, target: leads/relay-target.md }
   - { rel: motivates, target: leads/row-combination.md }
   - { rel: motivates, target: leads/switch-ack-binding.md }
+  - { rel: motivates, target: leads/two-receivers.md }
+  - { rel: related, target: negatives/local-refusal.md }
   - { rel: related, target: negatives/relay-floor.md }
 ---
 
@@ -44,9 +47,11 @@ Which message justifies returning now to a voter who has yet to see the other re
 - [Which receiver can use a relay that is one report short?](../leads/relay-target.md)
 - [Can one positive voter combine reports from two different groups?](../leads/row-combination.md)
 - [What does a short acknowledgment certify after a switch?](../leads/switch-ack-binding.md)
+- [Can a mixed vote set justify a permanent refusal?](../leads/two-receivers.md)
 
 ## Counterexamples and limits
 
+- [Five replies split 2, 2 and 1 can hide five votes for x elsewhere](../negatives/local-refusal.md)
 - [An earlier relay can shift the slowest receiver](../negatives/relay-floor.md)
 
 ## Submission studies
@@ -67,4 +72,4 @@ Which message justifies returning now to a voter who has yet to see the other re
 
 ## Nearby concepts
 
-[Local knowledge](../concepts/local-knowledge.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Binding a vote](../concepts/binding.md) · [Adopting a preference](../concepts/adoption.md) · [What an acknowledgment confirms](../concepts/ack-binding.md)
+[Local knowledge](../concepts/local-knowledge.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Binding a vote](../concepts/binding.md) · [Adopting a preference](../concepts/adoption.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Refusals and contrary votes](../concepts/refusals.md)

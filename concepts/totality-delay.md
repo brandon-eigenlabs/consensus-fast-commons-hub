@@ -4,7 +4,7 @@ title: "Totality delay"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["paired-witness-broadcast", "black-marlin"]
+cites: ["paired-witness-broadcast", "black-marlin", "simple-it"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -12,6 +12,7 @@ relations:
   - { rel: related, target: concepts/reliable-broadcast.md }
   - { rel: related, target: concepts/early-stopping.md }
   - { rel: related, target: concepts/communication-depth.md }
+  - { rel: related, target: concepts/relay-threshold.md }
   - { rel: motivates, target: leads/delivery-gap.md }
 ---
 
@@ -35,7 +36,8 @@ Which receiver remains after the first participant can return, and what still ho
 
 - [Optimistic Reliable Broadcast in Three Steps](../papers/paired-witness-broadcast.md) (2026)
 - [DAG It Off: Latency Prefers No Common Coins](../papers/black-marlin.md) (2025)
+- [Simple-IT: Practical Low-Latency Signature-Free BFT Consensus](../papers/simple-it.md) (2026)
 
 ## Nearby concepts
 
-[Reliable broadcast](../concepts/reliable-broadcast.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Message delays](../concepts/communication-depth.md)
+[Reliable broadcast](../concepts/reliable-broadcast.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Message delays](../concepts/communication-depth.md) · [Relay thresholds](../concepts/relay-threshold.md)

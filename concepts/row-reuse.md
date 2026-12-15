@@ -20,6 +20,8 @@ relations:
   - { rel: related, target: concepts/intersecting-families.md }
   - { rel: related, target: concepts/fault-sets.md }
   - { rel: motivates, target: leads/shared-row-budget.md }
+  - { rel: motivates, target: leads/two-receivers.md }
+  - { rel: related, target: negatives/local-refusal.md }
   - { rel: related, target: negatives/two-extensions.md }
 ---
 
@@ -38,9 +40,11 @@ In a pair of different groups, how many common honest senders can avoid fixing a
 ## Questions to investigate
 
 - [Which additional roster can a row safely name?](../leads/shared-row-budget.md)
+- [Can a mixed vote set justify a permanent refusal?](../leads/two-receivers.md)
 
 ## Counterexamples and limits
 
+- [Five replies split 2, 2 and 1 can hide five votes for x elsewhere](../negatives/local-refusal.md)
 - [Two safe-looking extensions fail together](../negatives/two-extensions.md)
 
 ## Submission studies

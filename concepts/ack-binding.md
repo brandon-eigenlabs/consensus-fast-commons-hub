@@ -16,7 +16,10 @@ relations:
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/backup-switch.md }
+  - { rel: related, target: concepts/retained-evidence.md }
   - { rel: motivates, target: leads/switch-ack-binding.md }
+  - { rel: motivates, target: leads/retain-first.md }
+  - { rel: related, target: negatives/erased-support.md }
 ---
 
 # What an acknowledgment confirms
@@ -34,6 +37,11 @@ What does the old vote tell a receiver about an acknowledgment from a voter who 
 ## Questions to investigate
 
 - [What does a short acknowledgment certify after a switch?](../leads/switch-ack-binding.md)
+- [What must a switching voter remember about its first vote?](../leads/retain-first.md)
+
+## Counterexamples and limits
+
+- [A single erased vote can hide an entire earlier stage](../negatives/erased-support.md)
 
 ## Submission studies
 
@@ -48,4 +56,4 @@ What does the old vote tell a receiver about an acknowledgment from a voter who 
 
 ## Nearby concepts
 
-[Wire encoding](../concepts/wire-encoding.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Binding a vote](../concepts/binding.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Switching a backup vote](../concepts/backup-switch.md)
+[Wire encoding](../concepts/wire-encoding.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Binding a vote](../concepts/binding.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Retaining evidence across stages](../concepts/retained-evidence.md)

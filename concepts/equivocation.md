@@ -4,7 +4,7 @@ title: "Equivocation"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["finwhale", "fast-tendermint", "federated-quorums", "bft-forensics", "scalable-accountability"]
+cites: ["finwhale", "fast-tendermint", "federated-quorums", "bft-forensics", "scalable-accountability", "fast-tendermint-repairs", "accountable-monadbft"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -17,9 +17,12 @@ relations:
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/local-knowledge.md }
   - { rel: related, target: concepts/neutral-report.md }
+  - { rel: related, target: concepts/refusals.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
   - { rel: motivates, target: leads/shared-row-budget.md }
   - { rel: motivates, target: leads/neutral-versus-absent.md }
+  - { rel: motivates, target: leads/two-receivers.md }
+  - { rel: related, target: negatives/local-refusal.md }
   - { rel: related, target: negatives/two-extensions.md }
   - { rel: related, target: negatives/silent-report.md }
 ---
@@ -41,9 +44,11 @@ Give the two faulty voters different reports for each receiver. What must an hon
 - [What makes an omitted vote recoverable?](../leads/symbolic-vote.md)
 - [Which additional roster can a row safely name?](../leads/shared-row-budget.md)
 - [When can silence stand in for a neutral report?](../leads/neutral-versus-absent.md)
+- [Can a mixed vote set justify a permanent refusal?](../leads/two-receivers.md)
 
 ## Counterexamples and limits
 
+- [Five replies split 2, 2 and 1 can hide five votes for x elsewhere](../negatives/local-refusal.md)
 - [Two safe-looking extensions fail together](../negatives/two-extensions.md)
 - [One delayed endorsement can look neutral](../negatives/silent-report.md)
 
@@ -60,6 +65,8 @@ Give the two faulty voters different reports for each receiver. What must an hon
 - [BFT Protocol Forensics](../papers/bft-forensics.md) (2021)
 - [Scalable Accountable Byzantine Agreement and Beyond](../papers/scalable-accountability.md) (2026)
 
+[All related entries in the concept index](../concepts.md#equivocation)
+
 ## Nearby concepts
 
-[Non-equivocation](../concepts/non-equivocation.md) · [Binding a vote](../concepts/binding.md) · [Split-brain behavior](../concepts/split-brain.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Local knowledge](../concepts/local-knowledge.md) · [Neutral reports](../concepts/neutral-report.md)
+[Non-equivocation](../concepts/non-equivocation.md) · [Binding a vote](../concepts/binding.md) · [Split-brain behavior](../concepts/split-brain.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Local knowledge](../concepts/local-knowledge.md) · [Neutral reports](../concepts/neutral-report.md) · [Refusals and contrary votes](../concepts/refusals.md)

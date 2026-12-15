@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-15T17:37:26Z",
+  "as_of": "2026-12-15T18:04:53Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "entries": [
@@ -3608,6 +3608,285 @@
       ],
       "relevance": "When two fast histories have no direct conflict, look for intermediate histories. Keep track of which learner sees an identical prefix on each edge and whether one candidate remains possible throughout the connected component.",
       "limitations": "A round graph specifies which deliveries occur in that round. An arbitrary fair asynchronous execution lacks those rounds, and the challenge permits inconsistent messages from faulty participants.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "uniform-adopt-commit",
+      "title": "Optimal Signature-Free Consensus Made Simple",
+      "authors": [
+        "Antonio J. Fernández-Pinto",
+        "Manuel Bravo",
+        "Gregory Chockler",
+        "Alexey Gotsman"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint 2611.41761v1, extended version for OPODIS 2026",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2611.41761v1#page=10",
+        "doi": "10.48550/arXiv.2611.41761",
+        "arxiv": "2611.41761v1"
+      },
+      "locators": [
+        {
+          "location": "Version 1, §5, Figure 4, lines 57–84, Lemmas 1–2 and Theorem 3, PDF pp. 9–11. The consensus latency statement is Corollary 10 on p. 14.",
+          "claim": "A process keeps the first vote from each sender. It can announce a neutral candidate after finding n − f votes in which no value occurs n − 2f times. A local intersection argument prevents a correct sender from announcing that candidate and a commitment. A separate relay step ensures that an adoption can spread even when faulty senders withhold their earlier messages."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "adoption",
+        "neutral-report",
+        "fallback",
+        "quorum-intersection",
+        "decision-conditions",
+        "refusals"
+      ],
+      "relevance": "At seven participants, try five reports split 2, 2 and 1. A neutral announcement based on that split must stay incompatible with a five-vote commitment even after the last two reports arrive. Repeat the check when one report can support several rosters.",
+      "limitations": "The vote array has one immutable value per sender. Reinterpreting a row after a later message changes the local intersection argument. The full protocol assumes partial synchrony and its proposal-validity rule differs from local validation here.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "simple-it",
+      "title": "Simple-IT: Practical Low-Latency Signature-Free BFT Consensus",
+      "authors": [
+        "Qianyu Yu",
+        "Juan Villacis",
+        "Giuliano Losa",
+        "Zhuolun Xiang",
+        "Xuechao Wang"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint 2606.14404v2",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2606.14404v2#page=10",
+        "doi": "10.48550/arXiv.2606.14404",
+        "arxiv": "2606.14404v2"
+      },
+      "locators": [
+        {
+          "location": "Version 2, Lemma 1, PDF pp. 8–10. Figure 4 on p. 10, Lemmas 9–10, Lemma 12 and Corollary 3 on pp. 11–12. See also Definition 3 on p. 4.",
+          "claim": "A correct party cannot vote to commit a round and raise its timeout flag. Confirmation of the flag implies at least n − 2f correct parties raised it, which excludes a commitment from n − f voters. A party can help relay a flag without having raised it. Once a correct party confirms the flag, confirmation spreads within two message delays after the later of that event and network stabilization."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "neutral-report",
+        "reliable-broadcast",
+        "totality-delay",
+        "fast-path",
+        "network-assumptions",
+        "relay-threshold"
+      ],
+      "relevance": "Separate a sender’s own irreversible refusal from its later relay of other refusals. Try making a relay count as an original refusal and look for a commit voter that is also entitled to relay.",
+      "limitations": "Confirmation uses an additional notification protocol. The three-delay optimistic bound with the faster broadcast requires timely delivery from the start, correct leaders through the measured round and at most one Byzantine participant when n = 7 and f = 2.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "signature-free-simplex",
+      "title": "Simple and Fast Signature-Free Blockchain Consensus",
+      "authors": [
+        "Giuliano Losa",
+        "Xuechao Wang",
+        "Zhuolun Xiang",
+        "Qianyu Yu"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint 2609.32985v1",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2609.32985v1#page=13",
+        "doi": "10.48550/arXiv.2609.32985",
+        "arxiv": "2609.32985v1"
+      },
+      "locators": [
+        {
+          "location": "Version 1, §4.1, Figures 3–5 and Table 1, PDF pp. 12–14. Appendix C, Theorem C.1 and Lemmas C.5–C.8, pp. 31–34.",
+          "claim": "In the asynchronous view agreement protocol for n ≥ 3f + 1, a correct party may announce multiple candidates but cannot announce a commitment and a different candidate, including the disable signal. If any correct party commits x, no correct party can prepare a different value or disable that instance. When all correct parties request disabling, every correct party eventually either prepares a value or disables."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "fast-path",
+        "fallback",
+        "binding",
+        "adoption",
+        "quorum-intersection",
+        "relay-threshold"
+      ],
+      "relevance": "Try distinguishing a request to leave the fast path from proof that the path has been disabled. Which previously sent acknowledgment must block the first request, and which evidence can still make a receiver prepare a value?",
+      "limitations": "The clearing guarantee allows preparation instead of disabling. The surrounding chain protocol assumes eventual synchrony. Its two-delay good case uses a different construction requiring n ≥ 5f + 1, which excludes seven participants with two faults.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "it-hotstuff",
+      "title": "Information Theoretic HotStuff",
+      "authors": [
+        "Ittai Abraham",
+        "Gilad Stern"
+      ],
+      "year": 2021,
+      "venue": "OPODIS 2020, LIPIcs 184, article 11",
+      "identifiers": {
+        "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol184-opodis2020/LIPIcs.OPODIS.2020.11/LIPIcs.OPODIS.2020.11.pdf#page=11",
+        "doi": "10.4230/LIPIcs.OPODIS.2020.11"
+      },
+      "locators": [
+        {
+          "location": "Algorithms 6–7 and Lemma 10, pp. 11:10–11:11. See also Lemma 5 on p. 11:8 and Theorem 12 on p. 11:12.",
+          "claim": "To move away from a locked value, a party checks a proposal’s view information and f + 1 supporting reports. A report can qualify through either a sufficiently recent different value or a retained earlier view witnessing a change. Lemma 10 identifies conditions on a correct party’s second-stage state that guarantee f + 1 honest first-stage witnesses can supply that support."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "fallback",
+        "recovery-evidence",
+        "local-knowledge",
+        "quorum-intersection",
+        "binding",
+        "retained-evidence"
+      ],
+      "relevance": "Compare two histories that end with the same latest value. Keep the view of the last different value in just one history. Test whether removing that field loses the witnesses needed to reopen an obsolete lock.",
+      "limitations": "These reports summarize a particular sequence of quorum-backed stages. Three ordinary disagreements at seven participants cannot substitute for those stages. The progress proof also relies on partial synchrony.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "minimmit",
+      "title": "Minimmit: Fast Finality with Even Faster Blocks",
+      "authors": [
+        "Brendan Kobayashi Chou",
+        "Andrew Lewis-Pye",
+        "Patrick O’Grady"
+      ],
+      "year": 2026,
+      "venue": "Financial Cryptography 2026, authors’ arXiv version 7",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2508.10862v7#page=11",
+        "doi": "10.48550/arXiv.2508.10862",
+        "arxiv": "2508.10862v7"
+      },
+      "locators": [
+        {
+          "location": "Version 7, §2, p. 4 and §4, pp. 8–9. Algorithm 1, lines 13–14 and 24–28, and Lemmas 5.1–5.3, PDF pp. 10–12.",
+          "claim": "A voter that already supported a block can nullify its view after seeing 2f + 1 distinct signers who either nullified the view or voted for another block. The proof considers the first correct supporter of a block with n − f votes who could nullify. At most 2f parties lie outside its correct supporters, and none of those supporters could yet have supplied the missing evidence."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "fast-path",
+        "neutral-report",
+        "recovery-evidence",
+        "quorum-certificates",
+        "quorum-intersection",
+        "nullification",
+        "refusals"
+      ],
+      "relevance": "If an acknowledgment and a later refusal can come from the same honest sender, identify the earliest such refusal among the honest supporters. Count the distinct sources available before that event, including senders whose reports fit two values.",
+      "limitations": "The protocol assumes n ≥ 5f + 1, signatures, a public-key infrastructure and partial synchrony. At seven participants and two faults the two certificate sizes both become five, and the paper’s view-progress argument cannot simply be reused.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "fast-tendermint-repairs",
+      "title": "Revisiting Fast Tendermint: An Agreement Violation and Two Repairs",
+      "authors": [
+        "Alejandro Ranchal-Pedrosa"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint 2610.16442v2",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2610.16442v2#page=3",
+        "doi": "10.48550/arXiv.2610.16442",
+        "arxiv": "2610.16442v2"
+      },
+      "locators": [
+        {
+          "location": "Version 2, §2.1, Definition 1 and Lemmas 2–3, PDF p. 3. Section 3, Lemma 4 on p. 4. The arXiv record says “Two Repairs” and the PDF title says “Its Repairs”.",
+          "claim": "To rule out a decision for x from a single round’s signed votes, count distinct signers whose observed votes exclude x. At least 2f + 1 such signers leave too few possible supporters for n − f votes. With one record per sender, a set that passes this test for every value rules out a decision in that round. The author traces a missed update in the original protocol and explains the revised transition."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "recovery-evidence",
+        "equivocation",
+        "fast-path",
+        "decision-conditions",
+        "neutral-report",
+        "refusals",
+        "retained-evidence"
+      ],
+      "relevance": "For each possible value, erase the two strongest apparent objections as possible Byzantine votes. An unresolved symbol or a flexible row that could support the value supplies no objection. Test the remaining exclusions before allowing recovery to forget the round.",
+      "limitations": "The counterexample concerns the original Fast Tendermint specification. The claim that every quorum supplies either a value certificate or enough exclusions requires n ≥ 5f + 1. Signatures also let later recipients check evidence they did not receive directly.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "accountable-monadbft",
+      "title": "Accountable MonadBFT: Fast, Responsive, Fork-Resistant Consensus with Speculation Accountability",
+      "authors": [
+        "Mohammad Mussadiq Jalalzai",
+        "Kushal Babel",
+        "Jovan Komatovic",
+        "Tobias Klenze",
+        "Sourav Das",
+        "Fatima Elsheimy",
+        "Mike Setrin",
+        "John Bergschneider",
+        "Babak Poorebrahim Gilkalaye"
+      ],
+      "year": 2026,
+      "venue": "DISC 2026, LIPIcs 397, article 47",
+      "identifiers": {
+        "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol397-disc2026/LIPIcs.DISC.2026.47/LIPIcs.DISC.2026.47.pdf#page=14",
+        "doi": "10.4230/LIPIcs.DISC.2026.47"
+      },
+      "locators": [
+        {
+          "location": "Sections 5.2.1–5.2.2, pp. 47:14–47:15. Section 5.3 on p. 47:16 distinguishes evidence of silence from direct evidence of misbehavior.",
+          "claim": "An incomplete timeout certificate drawn from 2f + 1 validators must have a unique highest proposal. When the highest proposals conflict, a complete certificate accounts for every validator with either a local tip or a combined proof of silence. The leader selects a most frequent tip among those at the highest view. A silence proof combines attestations from 2f + 1 validators."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "silence",
+        "equivocation",
+        "speculative-replies",
+        "quorum-certificates",
+        "recovery-evidence",
+        "nullification"
+      ],
+      "relevance": "In a recovery table, give an absent sender its own column. Compare a missing message, a received refusal and several peers saying that they heard nothing. Which one actually constrains what the sender could have told a different observer?",
+      "limitations": "A silence report depends on a waiting interval and its accuracy depends on network stabilization. The challenge permits unbounded finite delays and supplies no transferable signed attestations. Accountability for reversing speculation is also weaker than irrevocable agreement.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "bolt-dumbo",
+      "title": "Bolt-Dumbo Transformer: Asynchronous Consensus As Fast As the Pipelined BFT",
+      "authors": [
+        "Yuan Lu",
+        "Zhenliang Lu",
+        "Qiang Tang"
+      ],
+      "year": 2022,
+      "venue": "ACM CCS 2022, pp. 2159–2173",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2103.09425v4#page=16",
+        "doi": "10.1145/3548606.3559346",
+        "arxiv": "2103.09425v4"
+      },
+      "locators": [
+        {
+          "location": "Authors’ version 4, Definition 5.1, PDF p. 7, Figure 13 on p. 10, Appendix C, Claims 1–3, pp. 16–17. The DOI identifies the conference paper.",
+          "claim": "The fast broadcast abstraction limits how far a valid log can advance after enough honest parties abandon it. When a valid block exists at the highest pending position R at the start of synchronization, the authors show that honest inputs to agreement lie in the two adjacent positions R and R − 1. Their fallback can then use agreement specialized to consecutive integers."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "fallback",
+        "recovery-evidence",
+        "adoption",
+        "quorum-intersection",
+        "probabilistic-liveness",
+        "retained-evidence"
+      ],
+      "relevance": "Try assigning an ordered stage to a fast vote, a commitment and a return. Can one honest recovery observer still be two stages behind another after both collect five reports? A single such execution defeats a proposed reduction to two adjacent stages.",
+      "limitations": "A certified position in an ordered log constrains its predecessors. Independent candidate values have no corresponding prefix order. The construction also assumes threshold cryptosystems with setup and a way to recover missing blocks.",
       "verified_at": "2026-12-15"
     }
   ]

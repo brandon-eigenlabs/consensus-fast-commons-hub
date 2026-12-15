@@ -4,7 +4,7 @@ title: "Fallback and locks"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["das-setup-free", "canetti-rabin", "flp", "fin", "round-rigid-verification", "binding-crusader", "connected-consensus", "abel", "random-asynchrony", "revisiting-recovery", "thelma", "ditto", "chitu", "suredistrib", "ocioracool", "bosco", "asymmetric-trust", "pbft-recovery", "asymmetric-bosco", "fast-tendermint", "quorum-subsumption", "common-case"]
+cites: ["das-setup-free", "canetti-rabin", "flp", "fin", "round-rigid-verification", "binding-crusader", "connected-consensus", "abel", "random-asynchrony", "revisiting-recovery", "thelma", "ditto", "chitu", "suredistrib", "ocioracool", "bosco", "asymmetric-trust", "pbft-recovery", "asymmetric-bosco", "fast-tendermint", "quorum-subsumption", "common-case", "uniform-adopt-commit", "signature-free-simplex", "it-hotstuff", "bolt-dumbo"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -23,6 +23,7 @@ relations:
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/adoption.md }
+  - { rel: related, target: concepts/retained-evidence.md }
   - { rel: motivates, target: leads/commit-bridge.md }
   - { rel: motivates, target: leads/pending-nomination.md }
   - { rel: motivates, target: leads/binding-prefix.md }
@@ -75,4 +76,4 @@ What will an honest voter propose if a peer already returned and the remaining w
 
 ## Nearby concepts
 
-[Optimistic decisions](../concepts/fast-path.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Timing margin](../concepts/timing-margin.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Adopting a preference](../concepts/adoption.md)
+[Optimistic decisions](../concepts/fast-path.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Timing margin](../concepts/timing-margin.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Adopting a preference](../concepts/adoption.md) · [Retaining evidence across stages](../concepts/retained-evidence.md)

@@ -4,7 +4,7 @@ title: "Optimistic decisions"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["abraham-ren-xiang", "fast-byzantine-consensus", "opt-rbc", "paired-witness-broadcast", "crusader-rounds", "revisiting-recovery", "thelma", "chitu", "dgv-best-case", "fab-paxos", "bosco", "authenticated-good-case", "hydrangea", "hydrozoan", "fast-flexible", "relaxed-paxos", "zyzzyva", "sbft", "hotstuff-one", "finwhale", "kudzu", "asymmetric-bosco", "refined-quorums", "fast-tendermint", "common-case"]
+cites: ["abraham-ren-xiang", "fast-byzantine-consensus", "opt-rbc", "paired-witness-broadcast", "crusader-rounds", "revisiting-recovery", "thelma", "chitu", "dgv-best-case", "fab-paxos", "bosco", "authenticated-good-case", "hydrangea", "hydrozoan", "fast-flexible", "relaxed-paxos", "zyzzyva", "sbft", "hotstuff-one", "finwhale", "kudzu", "asymmetric-bosco", "refined-quorums", "fast-tendermint", "common-case", "simple-it", "signature-free-simplex", "minimmit", "fast-tendermint-repairs"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -39,6 +39,7 @@ relations:
   - { rel: related, target: concepts/speculative-replies.md }
   - { rel: related, target: concepts/early-stopping.md }
   - { rel: related, target: concepts/adoption.md }
+  - { rel: related, target: concepts/nullification.md }
   - { rel: motivates, target: leads/broadcast-transfer.md }
   - { rel: motivates, target: leads/quiet-check.md }
   - { rel: motivates, target: leads/fast-rbc.md }
@@ -97,4 +98,4 @@ What must remain visible to a participant who missed the first successful return
 
 ## Nearby concepts
 
-[Decision evidence](../concepts/quorum-certificates.md) · [Fallback and locks](../concepts/fallback.md) · [Split-brain behavior](../concepts/split-brain.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Message delays](../concepts/communication-depth.md) · [Speculative replies](../concepts/speculative-replies.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Adopting a preference](../concepts/adoption.md)
+[Decision evidence](../concepts/quorum-certificates.md) · [Fallback and locks](../concepts/fallback.md) · [Split-brain behavior](../concepts/split-brain.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Message delays](../concepts/communication-depth.md) · [Speculative replies](../concepts/speculative-replies.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Adopting a preference](../concepts/adoption.md) · [Nullification](../concepts/nullification.md)

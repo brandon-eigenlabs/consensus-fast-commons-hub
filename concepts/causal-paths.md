@@ -19,10 +19,13 @@ relations:
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/silence.md }
+  - { rel: related, target: concepts/relay-threshold.md }
   - { rel: motivates, target: leads/queue-depth.md }
   - { rel: motivates, target: leads/backup-missing.md }
   - { rel: motivates, target: leads/skip-handler.md }
   - { rel: motivates, target: leads/launch-margin.md }
+  - { rel: motivates, target: leads/cancel-relay.md }
+  - { rel: related, target: negatives/cancel-overlap.md }
   - { rel: related, target: negatives/early-pledge.md }
   - { rel: related, target: negatives/timing-reversal.md }
   - { rel: related, target: negatives/absent-primary.md }
@@ -47,8 +50,11 @@ Which earlier message changes a vote at the next checkpoint?
 - [Can a pledge replace one reply without binding an honest voter twice?](../leads/skip-handler.md)
 - [Which order changes actually move the last decision?](../leads/launch-margin.md)
 
+[All related entries in the concept index](../concepts.md#causal-paths)
+
 ## Counterexamples and limits
 
+- [Four cancellation requests can coexist with five endorsements](../negatives/cancel-overlap.md)
 - [Three compatible followers can include a neutral pledger](../negatives/early-pledge.md)
 - [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
 - [An early backup acknowledgment can conflict with unanimity](../negatives/absent-primary.md)
@@ -72,4 +78,4 @@ Which earlier message changes a vote at the next checkpoint?
 
 ## Nearby concepts
 
-[Hidden paths](../concepts/hidden-paths.md) · [Message delays](../concepts/communication-depth.md) · [Local knowledge](../concepts/local-knowledge.md) · [Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Silence and null messages](../concepts/silence.md)
+[Hidden paths](../concepts/hidden-paths.md) · [Message delays](../concepts/communication-depth.md) · [Local knowledge](../concepts/local-knowledge.md) · [Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Silence and null messages](../concepts/silence.md) · [Relay thresholds](../concepts/relay-threshold.md)

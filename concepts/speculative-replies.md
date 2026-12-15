@@ -4,7 +4,7 @@ title: "Speculative replies"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["revisiting-recovery", "thelma", "chitu", "zyzzyva", "proof-of-execution", "hotstuff-one"]
+cites: ["revisiting-recovery", "thelma", "chitu", "zyzzyva", "proof-of-execution", "hotstuff-one", "accountable-monadbft"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

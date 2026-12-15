@@ -4,7 +4,7 @@ title: "Adopting a preference"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["kudzu", "asymmetric-bosco", "fast-tendermint"]
+cites: ["kudzu", "asymmetric-bosco", "fast-tendermint", "uniform-adopt-commit", "signature-free-simplex", "bolt-dumbo"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -17,8 +17,11 @@ relations:
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/decision-conditions.md }
   - { rel: related, target: concepts/neutral-report.md }
+  - { rel: related, target: concepts/retained-evidence.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
   - { rel: motivates, target: leads/neutral-versus-absent.md }
+  - { rel: motivates, target: leads/retain-first.md }
+  - { rel: related, target: negatives/erased-support.md }
   - { rel: related, target: negatives/silent-report.md }
 ---
 
@@ -38,9 +41,11 @@ Which value can a voter safely carry into a public lock before it can decide?
 
 - [What makes an omitted vote recoverable?](../leads/symbolic-vote.md)
 - [When can silence stand in for a neutral report?](../leads/neutral-versus-absent.md)
+- [What must a switching voter remember about its first vote?](../leads/retain-first.md)
 
 ## Counterexamples and limits
 
+- [A single erased vote can hide an entire earlier stage](../negatives/erased-support.md)
 - [One delayed endorsement can look neutral](../negatives/silent-report.md)
 
 ## Submission studies
@@ -53,7 +58,11 @@ Which value can a voter safely carry into a public lock before it can decide?
 - [Kudzu: Fast and Simple High-Throughput BFT](../papers/kudzu.md) (2025)
 - [Introduction to Consensus in Weakly Byzantine Asynchronous Environments](../papers/asymmetric-bosco.md) (2023)
 - [Fast Tendermint: Speeding Up a Foundational Consensus Protocol](../papers/fast-tendermint.md) (2026)
+- [Optimal Signature-Free Consensus Made Simple](../papers/uniform-adopt-commit.md) (2026)
+- [Simple and Fast Signature-Free Blockchain Consensus](../papers/signature-free-simplex.md) (2026)
+
+[All related entries in the concept index](../concepts.md#adoption)
 
 ## Nearby concepts
 
-[Fallback and locks](../concepts/fallback.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [External validity](../concepts/external-validity.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Neutral reports](../concepts/neutral-report.md)
+[Fallback and locks](../concepts/fallback.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [External validity](../concepts/external-validity.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Neutral reports](../concepts/neutral-report.md) · [Retaining evidence across stages](../concepts/retained-evidence.md)

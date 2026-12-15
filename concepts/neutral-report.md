@@ -4,7 +4,7 @@ title: "Neutral reports"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["finwhale", "kudzu", "silence"]
+cites: ["finwhale", "kudzu", "silence", "uniform-adopt-commit", "simple-it", "minimmit", "fast-tendermint-repairs"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -16,10 +16,16 @@ relations:
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/silence.md }
+  - { rel: related, target: concepts/refusals.md }
+  - { rel: related, target: concepts/relay-threshold.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
   - { rel: motivates, target: leads/switch-ack-binding.md }
   - { rel: motivates, target: leads/neutral-versus-absent.md }
   - { rel: motivates, target: leads/skip-handler.md }
+  - { rel: motivates, target: leads/two-receivers.md }
+  - { rel: motivates, target: leads/cancel-relay.md }
+  - { rel: related, target: negatives/local-refusal.md }
+  - { rel: related, target: negatives/cancel-overlap.md }
   - { rel: related, target: negatives/early-pledge.md }
   - { rel: related, target: negatives/silent-report.md }
 ---
@@ -43,8 +49,12 @@ A peer has yet to reply. Could a delayed vote count against the value you want t
 - [When can silence stand in for a neutral report?](../leads/neutral-versus-absent.md)
 - [Can a pledge replace one reply without binding an honest voter twice?](../leads/skip-handler.md)
 
+[All related entries in the concept index](../concepts.md#neutral-report)
+
 ## Counterexamples and limits
 
+- [Five replies split 2, 2 and 1 can hide five votes for x elsewhere](../negatives/local-refusal.md)
+- [Four cancellation requests can coexist with five endorsements](../negatives/cancel-overlap.md)
 - [Three compatible followers can include a neutral pledger](../negatives/early-pledge.md)
 - [One delayed endorsement can look neutral](../negatives/silent-report.md)
 
@@ -57,7 +67,11 @@ A peer has yet to reply. Could a delayed vote count against the value you want t
 - [FinWhale: An Optimally Resilient 2 Rounds Terminating DAG Protocol](../papers/finwhale.md) (2026)
 - [Kudzu: Fast and Simple High-Throughput BFT](../papers/kudzu.md) (2025)
 - [Silence](../papers/silence.md) (2020)
+- [Optimal Signature-Free Consensus Made Simple](../papers/uniform-adopt-commit.md) (2026)
+- [Simple-IT: Practical Low-Latency Signature-Free BFT Consensus](../papers/simple-it.md) (2026)
+
+[All related entries in the concept index](../concepts.md#neutral-report)
 
 ## Nearby concepts
 
-[Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Binding a vote](../concepts/binding.md) · [Silence and null messages](../concepts/silence.md)
+[Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Binding a vote](../concepts/binding.md) · [Silence and null messages](../concepts/silence.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Relay thresholds](../concepts/relay-threshold.md)

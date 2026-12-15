@@ -4,7 +4,7 @@ title: "Reliable broadcast"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["bracha", "cachin-tessaro-avid", "abraham-ren-xiang", "fin", "locher-broadcast", "locher-failure", "opt-rbc", "paired-witness-broadcast", "graded-dispersal", "supported-broadcast", "chitu", "balanced-brb", "modular-brb", "ociorcool", "coded-brb-benchmark", "authenticated-good-case", "message-adversary", "sync-early-rbc", "mbrb-steps", "scalable-brb", "dynamic-brb", "minicast", "minicast-rounds", "pullcast", "federated-quorums", "quorum-subsumption"]
+cites: ["bracha", "cachin-tessaro-avid", "abraham-ren-xiang", "fin", "locher-broadcast", "locher-failure", "opt-rbc", "paired-witness-broadcast", "graded-dispersal", "supported-broadcast", "chitu", "balanced-brb", "modular-brb", "ociorcool", "coded-brb-benchmark", "authenticated-good-case", "message-adversary", "sync-early-rbc", "mbrb-steps", "scalable-brb", "dynamic-brb", "minicast", "minicast-rounds", "pullcast", "federated-quorums", "quorum-subsumption", "simple-it"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -16,10 +16,13 @@ relations:
   - { rel: related, target: concepts/lower-bounds.md }
   - { rel: related, target: concepts/dispersal.md }
   - { rel: related, target: concepts/totality-delay.md }
+  - { rel: related, target: concepts/relay-threshold.md }
   - { rel: motivates, target: leads/broadcast-transfer.md }
   - { rel: motivates, target: leads/fast-rbc.md }
   - { rel: motivates, target: leads/coded-cost.md }
   - { rel: motivates, target: leads/after-output.md }
+  - { rel: motivates, target: leads/cancel-relay.md }
+  - { rel: related, target: negatives/cancel-overlap.md }
 ---
 
 # Reliable broadcast
@@ -41,6 +44,12 @@ Which delivery guarantees would be lost if recipients skipped a confirmation pha
 - [When does a coded broadcast reduce the last receiver’s delay?](../leads/coded-cost.md)
 - [Who supplies the missing bytes after a return?](../leads/after-output.md)
 
+[All related entries in the concept index](../concepts.md#reliable-broadcast)
+
+## Counterexamples and limits
+
+- [Four cancellation requests can coexist with five endorsements](../negatives/cancel-overlap.md)
+
 ## Submission studies
 
 - [b2902204 · Start secret sharing while proposals travel](../submissions/b2902204.md) · accepted
@@ -59,4 +68,4 @@ Which delivery guarantees would be lost if recipients skipped a confirmation pha
 
 ## Nearby concepts
 
-[Quorum intersection](../concepts/quorum-intersection.md) · [Lower bounds](../concepts/lower-bounds.md) · [Information dispersal](../concepts/dispersal.md) · [Totality delay](../concepts/totality-delay.md)
+[Quorum intersection](../concepts/quorum-intersection.md) · [Lower bounds](../concepts/lower-bounds.md) · [Information dispersal](../concepts/dispersal.md) · [Totality delay](../concepts/totality-delay.md) · [Relay thresholds](../concepts/relay-threshold.md)

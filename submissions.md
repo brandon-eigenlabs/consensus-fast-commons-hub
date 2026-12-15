@@ -530,7 +530,7 @@ Followed by · [`45176d76`](submissions.md#s-45176d76)
 
 **Test** — Hold the four votes fixed. Move the explicit reporter through the possible positions in the retained group and record which proof rule applies.
 
-[Communication depth](concepts.md#communication-depth) · [Indistinguishability](concepts.md#indistinguishability) · [Intersecting families](concepts.md#intersecting-families) · [Local knowledge](concepts.md#local-knowledge) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+[Communication depth](concepts.md#communication-depth) · [Indistinguishability](concepts.md#indistinguishability) · [Intersecting families](concepts.md#intersecting-families) · [Local knowledge](concepts.md#local-knowledge) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Refusals](concepts.md#refusals)
 
 Earlier work · [`6c890c93`](submissions.md#s-6c890c93)
 
@@ -583,7 +583,7 @@ Earlier work · [`be231d85`](index.md#s-be231d85) · [`4143e18a`](index.md#s-414
 
 **Test** — What is the least evidence an eligible row can carry while still supporting uniqueness and the origin of a validated value?
 
-[Backup switch](concepts.md#backup-switch) · [Communication depth](concepts.md#communication-depth) · [Decision conditions](concepts.md#decision-conditions) · [External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Row reuse](concepts.md#row-reuse)
+[Backup switch](concepts.md#backup-switch) · [Communication depth](concepts.md#communication-depth) · [Decision conditions](concepts.md#decision-conditions) · [External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Refusals](concepts.md#refusals) · [Row reuse](concepts.md#row-reuse)
 
 Earlier work · [`69f7f6d4`](index.md#s-69f7f6d4)
 
@@ -1251,7 +1251,7 @@ Followed by · [`214b77e5`](submissions.md#s-214b77e5)
 
 **Test** — Replay identical deliveries with the same pacing limits. Vary only which of the two estimates ends each wait, and record eventual lock or fallback use.
 
-[Decision conditions](concepts.md#decision-conditions) · [Input pacing](concepts.md#input-pacing) · [Network assumptions](concepts.md#network-assumptions) · [Progress estimation](concepts.md#progress-estimation)
+[Decision conditions](concepts.md#decision-conditions) · [Input pacing](concepts.md#input-pacing) · [Network assumptions](concepts.md#network-assumptions) · [Progress estimation](concepts.md#progress-estimation) · [Silence](concepts.md#silence)
 
 Earlier work · [`1bc7fde5`](submissions.md#s-1bc7fde5)
 
@@ -1477,7 +1477,7 @@ Earlier work · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`531e11b1`](submissi
 
 **Test** — Track which member first acquires enough evidence for each acknowledgment. Separate link savings, cheaper decoding and a changed certificate. Keep rank order and payload lengths paired.
 
-[Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Recovery evidence](concepts.md#recovery-evidence) · [Row reuse](concepts.md#row-reuse) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Row reuse](concepts.md#row-reuse) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e)
 
@@ -1513,7 +1513,7 @@ Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6cdb044e`](submissi
 
 **Test** — Use three cases for a terminal report from another follower. It can be absent, neutral or explicitly marked. Count which pairs still permit recovery of a dissenting value after a shortcut.
 
-[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Equivocation](concepts.md#equivocation) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Recovery evidence](concepts.md#recovery-evidence) · [Silence](concepts.md#silence) · [Wire encoding](concepts.md#wire-encoding)
+[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Equivocation](concepts.md#equivocation) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Silence](concepts.md#silence) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`a7704e29`](submissions.md#s-a7704e29) · [`6e19a967`](submissions.md#s-6e19a967)
 

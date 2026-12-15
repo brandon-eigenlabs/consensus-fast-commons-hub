@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-15T17:37:26Z",
+  "as_of": "2026-12-15T18:04:53Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "leads": [
     {
@@ -1327,6 +1327,110 @@
         "input-pacing",
         "causal-paths",
         "sampling-risk"
+      ]
+    },
+    {
+      "id": "two-receivers",
+      "title": "Can a mixed vote set justify a permanent refusal?",
+      "state": "proof-obligation",
+      "hypothesis": "An observer with votes split 2, 2 and 1 cannot collect five identical votes locally. Two Byzantine voters could tell another observer a different story.",
+      "test_protocol": "Fix who sent each vote and let the two objections to x from participants 2 and 3 change into support for x at a second receiver. Now replace one objection with a row and check every roster that the row might support.",
+      "proof_or_resource_obligation": "Specify what the first honest observer must refuse after sending the mixed report. Check its later acknowledgments and its possible contribution to a recovery certificate.",
+      "stop_criteria": "Stop if one honest sender can report a refusal and later provide the exact support that the refusal promised to withhold.",
+      "cites": [
+        "uniform-adopt-commit",
+        "fast-tendermint-repairs"
+      ],
+      "submissions": [
+        "45176d76-6210-4e0d-9e8c-242f98474049",
+        "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
+        "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
+      ],
+      "concepts": [
+        "refusals",
+        "equivocation",
+        "local-knowledge",
+        "neutral-report",
+        "row-reuse",
+        "decision-conditions"
+      ]
+    },
+    {
+      "id": "cancel-relay",
+      "title": "Which request must precede the first honest cancellation relay?",
+      "state": "proof-obligation",
+      "hypothesis": "An honest sender can sometimes relay a conclusion without having made an original request. Five endorsements and four original cancellation requests can coexist among seven identities if two senders are faulty.",
+      "test_protocol": "Give participants 0, 1, 2, 5 and 6 endorsements. Give participants 3 through 6 cancellation requests. Try a rule requiring four requests or three relays. Trace the earliest genuine relay and every later recipient.",
+      "proof_or_resource_obligation": "State separate predicates for making and repeating a request. For every recovery path identify exactly what follows from seeing three relays and what additional evidence forces a compatible value.",
+      "stop_criteria": "Stop if a cancellation step can discard the only compatible candidate while a five-person commitment is still possible.",
+      "cites": [
+        "simple-it",
+        "signature-free-simplex"
+      ],
+      "submissions": [
+        "505094bd-b3fb-4253-8398-f8b06f015c7c",
+        "3f2d46fd-41f6-42ed-98fc-6ac88bb94727"
+      ],
+      "concepts": [
+        "relay-threshold",
+        "reliable-broadcast",
+        "binding",
+        "neutral-report",
+        "causal-paths",
+        "recovery-evidence"
+      ]
+    },
+    {
+      "id": "retain-first",
+      "title": "What must a switching voter remember about its first vote?",
+      "state": "proof-obligation",
+      "hypothesis": "With three second-stage reports for x, an honest report can force five earlier supporters. Another five-record view may contain only one honest member of those earlier supporters.",
+      "test_protocol": "Give both observers three shared identities, two of whom can equivocate. Switch the third voter to y before it discloses its history. Test whether its new record preserves the single fact needed about x. Repeat with both x and y in the state.",
+      "proof_or_resource_obligation": "Any negative record sent early must also stop its sender from adding the denied support later. Prove the progress bound separately for each candidate before reasoning about agreement.",
+      "stop_criteria": "Stop if a high view for x coexists with another view from which all honest first-stage support for x has disappeared.",
+      "cites": [
+        "it-hotstuff",
+        "bolt-dumbo",
+        "fast-tendermint-repairs"
+      ],
+      "submissions": [
+        "505094bd-b3fb-4253-8398-f8b06f015c7c",
+        "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+        "b5dd9db7-f8e9-4a04-81da-9422fb9a6997"
+      ],
+      "concepts": [
+        "retained-evidence",
+        "recovery-evidence",
+        "binding",
+        "ack-binding",
+        "quorum-intersection",
+        "adoption"
+      ]
+    },
+    {
+      "id": "missing-voter",
+      "title": "When can a report of silence help cancel a value?",
+      "state": "proof-obligation",
+      "hypothesis": "Five observers can all miss one honest vote. A later delivery can still complete a quorum even if the observers reported the delay truthfully.",
+      "test_protocol": "Start with x supporters 0, 1, 2, 5, 6 and contrary votes 3, 4, 5, 6. Delay every message from 2. Compare a third party’s report about the delay with an irrevocable refusal from 2.",
+      "proof_or_resource_obligation": "Explain why the protocol can still recover if 2 is faulty and never replies. Check whether the argument imports a delivery deadline absent from the frozen contract.",
+      "stop_criteria": "Stop if a delayed vote reverses the cancellation or waiting for a named participant stops recovery.",
+      "cites": [
+        "minimmit",
+        "accountable-monadbft",
+        "silence"
+      ],
+      "submissions": [
+        "214b77e5-5b91-417b-92f5-fd83c47381df",
+        "505094bd-b3fb-4253-8398-f8b06f015c7c"
+      ],
+      "concepts": [
+        "nullification",
+        "silence",
+        "refusals",
+        "network-assumptions",
+        "probabilistic-liveness",
+        "recovery-evidence"
       ]
     }
   ]

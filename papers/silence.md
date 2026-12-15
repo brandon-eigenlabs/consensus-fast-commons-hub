@@ -15,6 +15,7 @@ relations:
   - { rel: related, target: concepts/network-assumptions.md }
   - { rel: related, target: concepts/neutral-report.md }
   - { rel: motivates, target: leads/skip-handler.md }
+  - { rel: motivates, target: leads/missing-voter.md }
 ---
 
 # Silence
@@ -44,6 +45,7 @@ A receiver in ConsensusFast has no synchronous deadline for ruling out a late se
 ## Questions using this paper
 
 - [Can a pledge replace one reply without binding an honest voter twice?](../leads/skip-handler.md)
+- [When can a report of silence help cancel a value?](../leads/missing-voter.md)
 
 ## Concepts
 

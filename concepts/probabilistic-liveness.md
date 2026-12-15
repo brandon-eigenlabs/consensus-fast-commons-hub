@@ -4,7 +4,7 @@ title: "Probabilistic liveness"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["flp", "approximate-coin", "shoup-smart-avss", "oblivious-coin", "revisiting-binary-consensus", "subcubic-coin", "round-rigid-verification", "binding-crusader", "random-asynchrony", "finite-counter-verification", "suredistrib", "ocior", "ocioracool", "network-agnostic-validity", "adaptive-mvba", "pullcast", "randomized-round-bound"]
+cites: ["flp", "approximate-coin", "shoup-smart-avss", "oblivious-coin", "revisiting-binary-consensus", "subcubic-coin", "round-rigid-verification", "binding-crusader", "random-asynchrony", "finite-counter-verification", "suredistrib", "ocior", "ocioracool", "network-agnostic-validity", "adaptive-mvba", "pullcast", "randomized-round-bound", "bolt-dumbo"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -22,6 +22,8 @@ relations:
   - { rel: motivates, target: leads/binding-prefix.md }
   - { rel: motivates, target: leads/pace-counterfactual.md }
   - { rel: motivates, target: leads/sampling-guard.md }
+  - { rel: motivates, target: leads/missing-voter.md }
+  - { rel: related, target: negatives/delayed-vote.md }
 ---
 
 # Probabilistic liveness
@@ -44,6 +46,10 @@ Can a fair execution produce a finite supported return even when there is no com
 - [Does a pacing rule still recover if useful arrival orders disappear?](../leads/pace-counterfactual.md)
 
 [All related entries in the concept index](../concepts.md#probabilistic-liveness)
+
+## Counterexamples and limits
+
+- [Reports of silence do not make the missing voter an objector](../negatives/delayed-vote.md)
 
 ## Submission studies
 

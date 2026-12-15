@@ -29,4 +29,6 @@ This milestone table is selective. The [lineage export](../data/submissions.json
 
 [Skipping one reply](../early.md) could save an entire handler. A pledge that replaces it can also constrain which values survive recovery. [Compare the two costs](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/015/#early), then [check why saving time on thousands of individual executions may leave a maximum unchanged](../schedules.md).
 
+A [two-receiver exercise](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/016/#refusals) revisits [four votes and a report](../submissions/45176d76.md) and [mixed rosters](../submissions/0b3c1c09.md). An honest receiver can be sure it will never see five votes for x while another can still collect five. The [four evidence checks](../witnesses.md) identify exactly which senders can cause the views to diverge.
+
 [Library](../README.md) · [Contract and thresholds](00-contract-and-thresholds.md) · [Provenance and caveats](../COMMONS.md)
