@@ -12,6 +12,8 @@ From [edition 005](https://brandon-eigenlabs.github.io/consensus-fast-commons-hu
 
 From [edition 006](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/006/#waves), replay a two-wave decision. Select two silent participants and three active participants with identical first messages. Compare who can see which history in three executions. The [assumptions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-006/wave-assumptions.md) describe what else a formal proof would require.
 
+In [edition 010](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/010/#pairs), compare 18 pairs of designs on shared synthetic workloads. Set a minimum difference and count the suites that get faster, stay within that threshold or get slower. The [methods and results](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-010/paired.md) distinguish the timing estimates from public development runs and official scores.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.

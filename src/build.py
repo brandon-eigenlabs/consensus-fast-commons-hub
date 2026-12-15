@@ -27,6 +27,19 @@ leads=get('leads.json')
 mentions=get('mentions.json')['edges']
 assert len(scores["rows"])+len(leads)+len(research)+len(topics)==len(graph)
 d=dict(edition=code,approval=approval,digest=edition,snapshot=scores['captured'],papers=research,studies=studies,questions=leads,topics=topics,submissions=scores['rows'],mentions=[[r['from'][:8],r['to'][:8],r['match']] for r in mentions])
+if ed>=10:
+ e=get('pair-counts.json')
+ assert e['sign']=='test minus control' and e['unit']=='ns'
+ assert len(e['comparisons'])==18
+ for p in e['comparisons']:
+  r=get(p['sample']+'.json')
+  sample=r['second_sample'] if p['sample']=='paired' else r['default']
+  assert p['suites']==sample['suites'] and p['seed']==sample['seed'] and p['csv_sha256']==sample['csv_sha256']
+  for k,v in p['measures'].items():
+   assert sum(n for _,n in v['counts'])==p['suites']
+   assert round(sum(n*x for x,n in v['counts'])/p['suites'],3)==v['average']
+   assert abs(v['average']-(sample['variants'][p['test']]['mean_ns'][k]-sample['variants'][p['control']]['mean_ns'][k]))<=.0011
+ d['pairs']=e['comparisons']
 if ed>=9:
  e=get('reference-example.json')
  assert e['vote']=='B' and e['cases']==2048 and list(e['values'])==list('ABC')

@@ -198,6 +198,75 @@ function bindLab() {
  });
  both.value=position([0,1]);other.value=position(examples.one);draw();
 }
+const pairNames={
+ multi:'Multi',parts:'Two prefixes',quad01:'Four prefixes',unrestricted:'Relaxed filter',quad02:'Quad',shifted:'Later batch',
+ cross:'Mixed reports',pause55:'Backup pacing',pause55_6:'Both delays',cross55:'Mix + 55 µs',combined:'Combined',combined_late:'Later combined'
+};
+const designMeaning={
+ multi:'The earlier promoted control with one flexible reporter.',
+ parts:'Add a second reporter and let sender 3 pack two 32-byte prefixes together. The schedule and row filter change too.',
+ quad01:'Three carriers hold four 48-byte prefixes. A partial vote supplies the missing suffix.',
+ unrestricted:'Sender 5 may omit the short filter even in groups without the primary.',
+ quad02:'Pack four prefixes, allow the relaxed filter at 5 and keep complete entries from the high end at sender 3.',
+ shifted:'Start with Quad and move the last regular hint at 3 and 5 one validation later.',
+ cross:'Start with Quad and let one signer combine eligible ordinary reports about different groups.',
+ pause55:'Start with Quad and delay contested backup votes at 1 and 2 by 55 µs.',
+ pause55_6:'Apply the 55 µs delay at senders 1 and 2 and delay certain votes at 3 by 6 µs.',
+ cross55:'Combine mixed reports with the delay at senders 1 and 2.',
+ combined:'Combine mixed reports with both timing changes. Keep the original last batch.',
+ combined_late:'Use mixed reports, both delays and the later final batch.'
+};
+function pairedRuns(){
+ const opt=m=>data.pairs.map((p,i)=>p.sample!==m?'':'<option value="'+i+'"'+(i===11?' selected':'')+'>'+esc(pairNames[p.control])+' → '+esc(pairNames[p.test])+'</option>').join('');
+ return '<div class="eyebrow">Interactive experiment · Paired runs</div><h1>How often does it help?</h1>'+
+  '<p class="lede">Give two designs the same workload. A lower mean can come from a few large wins or many small ones. Change the minimum difference you care about to see which gains survive.</p>'+
+  '<section class="bench pairlab" aria-label="Compare two protocol designs">'+
+  '<div class="choose"><label for="pchange">Control → Test<select id="pchange"><optgroup label="Hint schedules · 16,384 suites">'+opt('paired')+'</optgroup><optgroup label="Evidence and pacing · 8,000 suites">'+opt('mixed')+'</optgroup></select></label></div>'+
+  '<div class="patterns">'+[[3,'Pack more hints'],[7,'Mix reports'],[11,'Add pacing'],[17,'Wait longer']].map(([i,v])=>'<button data-pair="'+i+'">'+v+'</button>').join('')+'</div>'+
+  '<div class="phead"><label for="threshold">Ignore changes up to</label><output id="plimit" for="threshold"></output></div>'+
+  '<input id="threshold" type="range" min="0" max="10000" value="0" step="10">'+
+  '<div class="pbounds"><span>0 ns</span><button id="preset">Count every change</button><span>10 µs</span></div>'+
+  '<div id="pout" aria-live="polite"></div></section>'+
+  '<div id="pexplain"></div><h2>How to read the comparison</h2>'+
+  '<p>Each synthetic suite covers 21 designated pairs in four modes. Take the slowest required decision in each mode. Honest-behaving has 40% weight and the other modes have 20% each. The weighted comparison uses both scores from the same suite.</p>'+
+  '<p>The chart shows how often the test is faster or slower by more than the threshold. The mean uses <strong>all</strong> paired differences. Negative values favor the test. The ± interval estimates Monte Carlo variability for this generator only.</p>'+
+  '<p>These are simulated experiments from an independent timing model. The published service scores and the local formal proofs answer separate questions.</p>'+
+  menu([route(wiki+'paired.md','Try six hint schedules','Reproduce two synthetic samples and inspect the public development runs.'),route(wiki+'mixed.md','Compare mixed reports and pacing','Rebuild the eight designs and check when the timing rules apply.'),route(wiki+'cross-ack.md','Read the agreement argument','Trace two rosters through the certificate checks.'),route('#q/paired-tail','When is a lower mean worth the risk?','Use the same test on a second sample.')]);
+}
+function bindPairs(){
+ const options=el('pchange'),bar=el('threshold'),panel=el('pout');
+ const labels={score:'Weighted',h:'Honest',c:'Crash',w:'Withhold',s:'Split-brain'};
+ const signed=n=>(n>0?'+':n<0?'−':'')+Math.abs(n).toLocaleString('en-US',{maximumFractionDigits:1,minimumFractionDigits:1});
+ function render(){
+  const i=Number(options.value),p=data.pairs[i],n=p.suites,limit=Number(bar.value);
+  el('plimit').textContent=duration(limit);
+  bar.setAttribute('aria-valuetext',duration(limit));
+  const rows=Object.entries(labels).map(([id,label])=>{
+   const d=p.measures[id],count=[0,0,0];
+   for(const [delta,ct] of d.counts) count[delta < -limit?0:delta > limit?2:1]+=ct;
+   return {id,label,d,count};
+  });
+  const r=rows[0],legend=['Faster',limit===0?'Tied':'Within limit','Slower'],colors=['plus','neutral','minus'];
+  panel.dataset.size=n;
+  panel.dataset.comparison=i;
+  const describe=parts=>parts.map((x,j)=>format(x)+' '+legend[j].toLowerCase()).join(', ');
+  panel.innerHTML='<div class="phead pscore"><strong>'+format(n)+' paired suites</strong><span>Mean difference</span></div>'+
+   rows.map(o=>'<div class="pairrow" data-stat="'+o.id+'" data-counts="'+o.count.join(',')+'"><span>'+o.label+'</span>'+
+   '<div class="pbar" role="img" aria-label="'+o.label+', '+describe(o.count)+'" title="'+describe(o.count)+'">'+
+   o.count.map((ct,j)=>'<i class="'+colors[j]+'" style="width:'+(100*ct/n)+'%"></i>').join('')+'</div>'+
+   '<span class="pavg">'+signed(o.d.average)+' ns</span></div>').join('')+
+   '<div class="plegend">'+r.count.map((ct,j)=>'<div><i class="'+colors[j]+'"></i>'+legend[j]+'<b>'+format(ct)+'</b><span>'+(100*ct/n).toFixed(1)+'%</span></div>').join('')+'</div>'+
+   '<p class="sidenote">Weighted outcomes by count. Mean change '+signed(r.d.average)+' ± '+format(Math.round(10*r.d.halfwidth)/10)+' ns at an approximate 95% confidence level.</p>';
+  el('pexplain').innerHTML='<h2>What changed?</h2>'+[p.control,p.test].map(k=>'<p><strong>'+esc(pairNames[k])+'</strong> · '+esc(designMeaning[k])+'</p>').join('')+
+   '<p class="sidenote">Reference run '+format(p.seed)+' · '+link(base+'pair-counts.json','Paired counts')+' · '+link(base+p.sample+'.json','Source and results')+'</p>';
+  for(const b of document.querySelectorAll('[data-pair]')) b.setAttribute('aria-pressed',String(i===Number(b.dataset.pair)));
+ }
+ bar.oninput=options.onchange=render;
+ el('preset').onclick=()=>{bar.value='0';render();};
+ for(const b of document.querySelectorAll('[data-pair]'))b.onclick=()=>{options.value=b.dataset.pair;render();};
+ render();
+}
+
 function decode() {
  return '<div class="eyebrow">Interactive example · Side information</div><h1>What does the vote mean?</h1>'+
  '<p class="lede">The sender chose B. Three 64-byte values share the same first four bytes. Change what the receiver knows and compare a local lookup with two ways to recover the original vote.</p>'+
@@ -435,6 +504,7 @@ function home() {
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
+ ...(data.pairs?[route('#pairs','How often does a change help?','Compare two designs on identical workloads and set the smallest difference that matters.')]:[]),
  ...(data.decoding?[route('#decode','What does a short vote mean?','Compare three encodings as hints arrive or local values change.'),route(wiki+'four-acks.md','Can one remote receiver skip a confirmation?','Test a four-acknowledgment shortcut against two ordinary decisions.')]:[]),
  ...(data.opening?[route('#opening','How two nanoseconds change a vote','Shift a sender’s timing and watch which participant speaks first.'),route(wiki+'acknowledgments.md','Can four reports justify an early reply?','Examine the Lean lemmas and a counterexample for a different sender.')]:[]),
  ...(data.topics.indistinguishability?[route('#waves','Replay a two-wave decision','Choose three witnesses and follow one recovery outcome across two possible decisions.')]:[]),
@@ -485,17 +555,18 @@ function show() {
  const key=active(),r=index.get(key);
  browse(false);
  const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
- const article=!r ? (key==='home'?home():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const article=!r ? (key==='home'?home():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
- const extra=data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
+ const extra=data.pairs&&(r?.id==='paired-comparison'||r?.concepts?.includes('paired-comparison'))?menu([route('#pairs','Test two designs on the same workload','Which gains survive a stricter threshold?')]):data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
  el('view').innerHTML=trail+article+extra+foot();
  if(key==='sets' && data.sets) bindSets();
  if(key==='opening' && data.opening) bindOpening();
+ if(key==='pairs' && data.pairs) bindPairs();
  if(key==='decode' && data.decoding) bindDecode();
  if(key==='waves' && data.topics.indistinguishability) bindWaves();
  if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};

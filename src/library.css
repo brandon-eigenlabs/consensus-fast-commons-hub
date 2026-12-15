@@ -267,3 +267,47 @@ summary{cursor:pointer;font-weight:560;color:var(--green)}
  .codec{padding:8px 12px}
  .byteheading{flex-wrap:wrap}
 }
+
+.pairlab .choose label{min-width:0}
+.pairlab .patterns{margin-bottom:16px}
+.pairlab .patterns [aria-pressed=true]{font-weight:650;color:var(--deep)}
+.phead,.pbounds{display:flex;align-items:baseline;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.phead{font-size:15px;font-weight:550}
+#plimit{color:var(--green);font:600 15px var(--mono)}
+#threshold{margin:10px 0 3px;display:block;width:100%;accent-color:var(--deep);cursor:pointer}
+.pbounds{font:12px var(--mono);color:var(--grey)}
+.pbounds button{font:13px system-ui;color:var(--green);text-decoration:underline;text-underline-offset:3px;padding:4px 0}
+.pscore{margin-top:20px;border-top:1px solid #c4cdc8;padding:15px 0 6px;color:var(--grey);font-size:13px}
+.pairrow{display:grid;grid-template-columns:84px auto 117px;gap:9px;font-size:14px;align-items:center;padding:4px 0}
+.pbar{display:flex;overflow:hidden;border-radius:3px;height:14px;background:#c6cdc7}
+.plus{background:#0e6b60}
+.neutral{background:#cdd4d0}
+.minus{background:#b64d21}
+.pavg{text-align:right;white-space:nowrap;font:14px var(--mono)}
+.pairrow[data-stat=score]{font-weight:650;padding-bottom:10px}
+.pairrow[data-stat=score] .pavg{font-weight:600}
+.pairrow[data-stat=score] .pbar{height:22px}
+.plegend{display:grid;grid-template-columns:repeat(3,1fr);margin-top:15px;border-top:1px solid var(--line);padding:15px 0 3px}
+.plegend>div{padding-left:14px;color:var(--grey);font-size:14px;border-left:1px solid var(--line)}
+.plegend>div:first-child{border:0;padding-left:0}
+.plegend i{display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:2px}
+.plegend b{display:block;color:var(--ink);font-size:clamp(23px,2.2vw,32px);line-height:1.28;font-weight:550;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+#pout p{margin:15px 0 0}
+@media(max-width:620px){
+ .pairlab{padding:14px}
+ .pairrow{grid-template-columns:66px auto 98px;font-size:12px;gap:5px}
+ .pavg{font-size:12px}
+ .plegend>div{font-size:12px;padding-left:8px}
+ .plegend i{width:8px;height:8px;margin-right:4px}
+ .plegend b{font-size:20px}
+ .pairlab .patterns{gap:0 12px}
+ .pairlab .patterns button,.pbounds button,.pscore{font-size:12px}
+ .phead{font-size:14px}
+}
+@media(max-width:390px){
+ .pairrow{grid-template-columns:1fr 1fr;gap:3px}
+ .pbar{grid-column:span 2;grid-row:2;height:10px}
+ .pbounds{font-size:11px}
+ .pairlab .pscore{font-size:11px}
+ .plegend i{display:block;margin-bottom:4px}
+}
