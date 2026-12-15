@@ -1,0 +1,840 @@
+@inproceedings{das-setup-free,
+  author = {Das, Sourav and Duan, Sisi and Liu, Shengqi and Momose, Atsuki and Ren, Ling and Shoup, Victor},
+  title = {{Asynchronous Consensus without Trusted Setup or Public-Key Cryptography}},
+  year = {2024},
+  booktitle = {ACM CCS 2024},
+  pages = {3242--3256},
+  doi = {10.1145/3658644.3670327},
+  url = {https://eprint.iacr.org/2024/677}
+}
+
+@inproceedings{canetti-rabin,
+  author = {Canetti, Ran and Rabin, Tal},
+  title = {{Fast Asynchronous Byzantine Agreement with Optimal Resilience}},
+  year = {1993},
+  booktitle = {ACM STOC 1993},
+  pages = {42--51},
+  doi = {10.1145/167088.167105},
+  url = {https://cris.tau.ac.il/en/publications/fast-asynchronous-byzantine-agreement-with-optimal-resilience/}
+}
+
+@article{flp,
+  author = {Fischer, Michael J. and Lynch, Nancy A. and Paterson, Michael S.},
+  title = {{Impossibility of Distributed Consensus with One Faulty Process}},
+  year = {1985},
+  journal = {Journal of the ACM},
+  pages = {374--382},
+  volume = {32},
+  number = {2},
+  doi = {10.1145/3149.214121},
+  url = {https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf}
+}
+
+@article{bracha,
+  author = {Bracha, Gabriel},
+  title = {{Asynchronous Byzantine Agreement Protocols}},
+  year = {1987},
+  journal = {Information and Computation},
+  pages = {130--143},
+  volume = {75},
+  number = {2},
+  doi = {10.1016/0890-5401(87)90054-X},
+  url = {https://doi.org/10.1016/0890-5401(87)90054-X}
+}
+
+@inproceedings{cachin-tessaro-avid,
+  author = {Cachin, Christian and Tessaro, Stefano},
+  title = {{Asynchronous Verifiable Information Dispersal}},
+  year = {2005},
+  booktitle = {IEEE SRDS 2005},
+  pages = {191--202},
+  doi = {10.1109/RELDIS.2005.9},
+  url = {https://homes.cs.washington.edu/~tessaro/papers/dds.pdf}
+}
+
+@inproceedings{abraham-ren-xiang,
+  author = {Abraham, Ittai and Ren, Ling and Xiang, Zhuolun},
+  title = {{Good-Case and Bad-Case Latency of Unauthenticated Byzantine Broadcast: A Complete Categorization}},
+  year = {2022},
+  booktitle = {25th International Conference on Principles of Distributed Systems (OPODIS 2021)},
+  pages = {5:1--5:20},
+  volume = {217},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.OPODIS.2021.5},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2021.5}
+}
+
+@inproceedings{hash-ext,
+  author = {Civit, Pierre and Dzulfikar, Muhammad Ayaz and Gilbert, Seth and Guerraoui, Rachid and Komatovic, Jovan and Vidigueira, Manuel and Zablotchi, Igor},
+  title = {{Efficient Signature-Free Validated Agreement}},
+  year = {2024},
+  booktitle = {38th International Symposium on Distributed Computing (DISC 2024)},
+  pages = {14:1--14:23},
+  volume = {319},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.DISC.2024.14},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2024.14}
+}
+
+@inproceedings{approximate-coin,
+  author = {Freitas, Luciano and Kuznetsov, Petr and Tonkikh, Andrei},
+  title = {{Distributed Randomness from Approximate Agreement}},
+  year = {2022},
+  booktitle = {36th International Symposium on Distributed Computing (DISC 2022)},
+  pages = {24:1--24:21},
+  volume = {246},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.DISC.2022.24},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2022.24}
+}
+
+@article{shoup-smart-avss,
+  author = {Shoup, Victor and Smart, Nigel P.},
+  title = {{Lightweight Asynchronous Verifiable Secret Sharing with Optimal Resilience}},
+  year = {2024},
+  journal = {Journal of Cryptology},
+  volume = {37},
+  number = {3},
+  eid = {27},
+  doi = {10.1007/s00145-024-09505-6},
+  url = {https://link.springer.com/article/10.1007/s00145-024-09505-6}
+}
+
+@inproceedings{oblivious-coin,
+  author = {Cohen, Ran and Forghani, Pouyan and Garay, Juan and Patel, Rutvik and Zikas, Vassilis},
+  title = {{Concurrent Asynchronous Byzantine Agreement in Expected-Constant Rounds, Revisited}},
+  year = {2023},
+  booktitle = {TCC 2023},
+  pages = {422--451},
+  doi = {10.1007/978-3-031-48624-1_16},
+  url = {https://arxiv.org/abs/2312.14506}
+}
+
+@inproceedings{revisiting-binary-consensus,
+  author = {Cachin, Christian and Zanolini, Luca},
+  title = {{Brief Announcement: Revisiting Signature-Free Asynchronous Byzantine Consensus}},
+  year = {2021},
+  booktitle = {35th International Symposium on Distributed Computing (DISC 2021)},
+  pages = {51:1--51:4},
+  volume = {209},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.DISC.2021.51},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2021.51}
+}
+
+@inproceedings{vaba,
+  author = {Abraham, Ittai and Malkhi, Dahlia and Spiegelman, Alexander},
+  title = {{Asymptotically Optimal Validated Asynchronous Byzantine Agreement}},
+  year = {2019},
+  booktitle = {ACM PODC 2019},
+  pages = {337--346},
+  doi = {10.1145/3293611.3331612},
+  url = {https://malkhi.com/files/VABA-PODC2019.pdf}
+}
+
+@inproceedings{fin,
+  author = {Duan, Sisi and Wang, Xin and Zhang, Haibin},
+  title = {{FIN: Practical Signature-Free Asynchronous Common Subset in Constant Time}},
+  year = {2023},
+  booktitle = {ACM CCS 2023},
+  pages = {815--829},
+  doi = {10.1145/3576915.3616633},
+  url = {https://eprint.iacr.org/2023/154}
+}
+
+@inproceedings{asynchronous-core-set,
+  author = {Abraham, Ittai and Asharov, Gilad and Patra, Arpita and Stern, Gilad},
+  title = {{Asynchronous Agreement on a Core Set in Constant Expected Time and More Efficient Asynchronous VSS and MPC}},
+  year = {2024},
+  booktitle = {Theory of Cryptography},
+  pages = {451--482},
+  series = {Lecture Notes in Computer Science},
+  volume = {15367},
+  doi = {10.1007/978-3-031-78023-3_15},
+  url = {https://eprint.iacr.org/2023/1130}
+}
+
+@inproceedings{validity-of-consensus,
+  author = {Civit, Pierre and Gilbert, Seth and Guerraoui, Rachid and Komatovic, Jovan and Vidigueira, Manuel},
+  title = {{On the Validity of Consensus}},
+  year = {2023},
+  booktitle = {ACM PODC 2023},
+  pages = {332--343},
+  doi = {10.1145/3583668.3594567},
+  url = {https://arxiv.org/abs/2301.04920}
+}
+
+@inproceedings{fast-byzantine-consensus,
+  author = {Kuznetsov, Petr and Tonkikh, Andrei and Zhang, Yan X.},
+  title = {{Revisiting Optimal Resilience of Fast Byzantine Consensus}},
+  year = {2021},
+  booktitle = {ACM PODC 2021},
+  pages = {343--353},
+  doi = {10.1145/3465084.3467924},
+  url = {https://arxiv.org/abs/2102.12825}
+}
+
+@inproceedings{locher-broadcast,
+  author = {Locher, Thomas},
+  title = {{Byzantine Reliable Broadcast with Low Communication and Time Complexity}},
+  year = {2025},
+  booktitle = {28th International Conference on Principles of Distributed Systems (OPODIS 2024)},
+  pages = {16:1--16:17},
+  volume = {324},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.OPODIS.2024.16},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2024.16}
+}
+
+@inproceedings{locher-failure,
+  author = {Locher, Thomas},
+  title = {{Efficient Byzantine Reliable Broadcast in the Failure Case}},
+  year = {2026},
+  booktitle = {29th International Conference on Principles of Distributed Systems (OPODIS 2025)},
+  pages = {12:1--12:20},
+  volume = {361},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.OPODIS.2025.12},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2025.12}
+}
+
+@inproceedings{opt-rbc,
+  author = {Shrestha, Nibesh and Yu, Qianyu and Kate, Aniket and Losa, Giuliano and Nayak, Kartik and Wang, Xuechao},
+  title = {{Optimistic, Signature-Free Reliable Broadcast and Its Applications}},
+  year = {2025},
+  booktitle = {ACM CCS 2025},
+  pages = {3780--3794},
+  doi = {10.1145/3719027.3765220},
+  url = {https://arxiv.org/abs/2505.02761}
+}
+
+@misc{paired-witness-broadcast,
+  author = {Polyanskii, Nikita},
+  title = {{Optimistic Reliable Broadcast in Three Steps}},
+  year = {2026},
+  howpublished = {arXiv preprint 2610.05445},
+  doi = {10.48550/arXiv.2610.05445},
+  url = {https://arxiv.org/abs/2610.05445}
+}
+
+@inproceedings{subcubic-coin,
+  author = {Mizrahi, Mose and Wattenhofer, Roger},
+  title = {{Subcubic Coin Tossing in Asynchrony Without PKI}},
+  year = {2026},
+  booktitle = {40th International Symposium on Distributed Computing (DISC 2026)},
+  pages = {39:1--39:24},
+  volume = {397},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.DISC.2026.39},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.39}
+}
+
+@inproceedings{reducer,
+  author = {Komatovic, Jovan and Neu, Joachim and Roughgarden, Tim},
+  title = {{Hash-Based Asynchronous MVBA with Optimal Complexity and Near-Optimal Resilience}},
+  year = {2026},
+  booktitle = {IEEE ICDCS 2026},
+  pages = {98--108},
+  doi = {10.1109/2575-8411.2026.00017},
+  url = {https://arxiv.org/abs/2410.12755}
+}
+
+@inproceedings{round-rigid-verification,
+  author = {Bertrand, Nathalie and Konnov, Igor and Lazić, Marijana and Widder, Josef},
+  title = {{Verification of Randomized Consensus Algorithms Under Round-Rigid Adversaries}},
+  year = {2019},
+  booktitle = {30th International Conference on Concurrency Theory (CONCUR 2019)},
+  pages = {33:1--33:15},
+  volume = {140},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.CONCUR.2019.33},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CONCUR.2019.33}
+}
+
+@inproceedings{binding-crusader,
+  author = {Abraham, Ittai and Ben-David, Naama and Yandamuri, Sravya},
+  title = {{Efficient and Adaptively Secure Asynchronous Binary Agreement via Binding Crusader Agreement}},
+  year = {2022},
+  booktitle = {ACM PODC 2022},
+  pages = {381--391},
+  doi = {10.1145/3519270.3538426},
+  url = {https://opencryptology.org/2022/711}
+}
+
+@inproceedings{crusader-rounds,
+  author = {Abraham, Ittai and Ben-David, Naama and Stern, Gilad and Yandamuri, Sravya},
+  title = {{On the Round Complexity of Asynchronous Crusader Agreement}},
+  year = {2024},
+  booktitle = {27th International Conference on Principles of Distributed Systems (OPODIS 2023)},
+  pages = {29:1--29:21},
+  volume = {286},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.OPODIS.2023.29},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2023.29}
+}
+
+@inproceedings{connected-consensus,
+  author = {Attiya, Hagit and Welch, Jennifer L.},
+  title = {{Multi-Valued Connected Consensus: A New Perspective on Crusader Agreement and Adopt-Commit}},
+  year = {2024},
+  booktitle = {27th International Conference on Principles of Distributed Systems (OPODIS 2023)},
+  pages = {6:1--6:23},
+  volume = {286},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.OPODIS.2023.6},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2023.6}
+}
+
+@inproceedings{graded-dispersal,
+  author = {Abraham, Ittai and Asharov, Gilad and Chandramouli, Anirudh},
+  title = {{Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance}},
+  year = {2025},
+  booktitle = {16th Innovations in Theoretical Computer Science Conference (ITCS 2025)},
+  pages = {1:1--1:20},
+  volume = {325},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.ITCS.2025.1},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ITCS.2025.1}
+}
+
+@inproceedings{abel,
+  author = {Abraham, Ittai and Asharov, Gilad},
+  title = {{ABEL: Perfect Asynchronous Byzantine Extension from List-Decoding}},
+  year = {2025},
+  booktitle = {39th International Symposium on Distributed Computing (DISC 2025)},
+  pages = {1:1--1:20},
+  volume = {356},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.DISC.2025.1},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.1}
+}
+
+@inproceedings{random-asynchrony,
+  author = {Danezis, George and Komatovic, Jovan and Kokoris-Kogias, Lefteris and Sonnino, Alberto and Zablotchi, Igor},
+  title = {{Byzantine Consensus in the Random Asynchronous Model}},
+  year = {2025},
+  booktitle = {39th International Symposium on Distributed Computing (DISC 2025)},
+  pages = {28:1--28:22},
+  volume = {356},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.DISC.2025.28},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.28}
+}
+
+@inproceedings{finite-counter-verification,
+  author = {Bertrand, Nathalie and Ghorpade, Pranav and Rubin, Sasha},
+  title = {{Parameterized Verification of Asynchronous Round-Based Distributed Algorithms via Reduction to Finite-Counter Systems}},
+  year = {2026},
+  booktitle = {37th International Conference on Concurrency Theory (CONCUR 2026)},
+  pages = {20:1--20:23},
+  volume = {391},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.CONCUR.2026.20},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CONCUR.2026.20}
+}
+
+@misc{supported-broadcast,
+  author = {Attiya, Hagit and Kolegain, Yao David and Labourel, Arnaud and Milani, Alessia},
+  title = {{Asynchronous Byzantine Lattice Agreement with Logarithmic Response Time and Optimal Resilience}},
+  year = {2026},
+  howpublished = {arXiv preprint 2611.27663},
+  doi = {10.48550/arXiv.2611.27663},
+  url = {https://arxiv.org/abs/2611.27663}
+}
+
+@misc{revisiting-recovery,
+  author = {Abraham, Ittai and Gueta, Guy and Malkhi, Dahlia and Alvisi, Lorenzo and Kotla, Rama and Martin, Jean-Philippe},
+  title = {{Revisiting Fast Practical Byzantine Fault Tolerance}},
+  year = {2017},
+  howpublished = {arXiv preprint 1712.01367},
+  doi = {10.48550/arXiv.1712.01367},
+  url = {https://arxiv.org/abs/1712.01367}
+}
+
+@misc{thelma,
+  author = {Abraham, Ittai and Gueta, Guy and Malkhi, Dahlia and Martin, Jean-Philippe},
+  title = {{Revisiting Fast Practical Byzantine Fault Tolerance: Thelma, Velma, and Zelma}},
+  year = {2018},
+  howpublished = {arXiv preprint 1801.10022},
+  doi = {10.48550/arXiv.1801.10022},
+  url = {https://arxiv.org/abs/1801.10022}
+}
+
+@inproceedings{ditto,
+  author = {Gelashvili, Rati and Kokoris-Kogias, Lefteris and Sonnino, Alberto and Spiegelman, Alexander and Xiang, Zhuolun},
+  title = {{Jolteon and Ditto: Network-Adaptive Efficient Consensus with Asynchronous Fallback}},
+  year = {2022},
+  booktitle = {Financial Cryptography and Data Security},
+  pages = {296--315},
+  series = {Lecture Notes in Computer Science},
+  volume = {13411},
+  doi = {10.1007/978-3-031-18283-9_14},
+  url = {https://fc22.ifca.ai/preproceedings/35.pdf}
+}
+
+@inproceedings{chitu,
+  author = {Huang, Rongji and Wang, Xiangzhe and Yan, Xiaofeng and Fan, Lei and Xue, Guangtao and Liu, Shengyun},
+  title = {{Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus}},
+  year = {2025},
+  booktitle = {USENIX ATC 2025},
+  pages = {923--942},
+  url = {https://www.usenix.org/conference/atc25/presentation/huang-rongji}
+}
+
+@article{suredistrib,
+  author = {Qiu, Longfei and Xiao, Jingqi and Shin, Ji-Yong and Shao, Zhong},
+  title = {{SureDistrib: Verifying Almost-Sure Termination of Composite Asynchronous Byzantine Protocols}},
+  year = {2026},
+  journal = {Proceedings of the ACM on Programming Languages},
+  pages = {1152--1177},
+  volume = {10},
+  number = {PLDI},
+  eid = {215},
+  doi = {10.1145/3808293},
+  url = {https://flint.cs.yale.edu/flint/publications/suredistrib.pdf}
+}
+
+@misc{ocior,
+  author = {Chen, Jinyuan},
+  title = {{OciorMVBA: Near-Optimal Error-Free Asynchronous MVBA}},
+  year = {2024},
+  howpublished = {arXiv preprint 2501.00214},
+  doi = {10.48550/arXiv.2501.00214},
+  url = {https://arxiv.org/abs/2501.00214}
+}
+
+@misc{prioritized,
+  author = {Sony, Nasit S and Ding, Xianzhong},
+  title = {{Prioritized-MVBA: A New Approach to Design an Optimal Asynchronous Byzantine Agreement Protocol}},
+  year = {2024},
+  howpublished = {arXiv preprint 2406.03739},
+  doi = {10.48550/arXiv.2406.03739},
+  url = {https://arxiv.org/abs/2406.03739}
+}
+
+@article{erdos-ko-rado,
+  author = {Erdős, P. and Ko, Chao and Rado, R.},
+  title = {{Intersection Theorems for Systems of Finite Sets}},
+  year = {1961},
+  journal = {The Quarterly Journal of Mathematics},
+  pages = {313--320},
+  volume = {12},
+  number = {1},
+  doi = {10.1093/qmath/12.1.313},
+  url = {https://www.renyi.hu/~p_erdos/1961-07.pdf}
+}
+
+@article{byzantine-quorums,
+  author = {Malkhi, Dahlia and Reiter, Michael},
+  title = {{Byzantine Quorum Systems}},
+  year = {1998},
+  journal = {Distributed Computing},
+  pages = {203--213},
+  volume = {11},
+  number = {4},
+  doi = {10.1007/s004460050050},
+  url = {https://users.ece.cmu.edu/~reiter/papers/1998/DC.pdf}
+}
+
+@article{reed-solomon,
+  author = {Reed, I. S. and Solomon, G.},
+  title = {{Polynomial Codes Over Certain Finite Fields}},
+  year = {1960},
+  journal = {Journal of the Society for Industrial and Applied Mathematics},
+  pages = {300--304},
+  volume = {8},
+  number = {2},
+  doi = {10.1137/0108018},
+  url = {https://sites.math.rutgers.edu/~zeilberg/akherim/ReedS1960.pdf}
+}
+
+@inproceedings{cool,
+  author = {Chen, Jinyuan},
+  title = {{Optimal Error-Free Multi-Valued Byzantine Agreement}},
+  year = {2021},
+  booktitle = {35th International Symposium on Distributed Computing (DISC 2021)},
+  pages = {17:1--17:19},
+  volume = {209},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.DISC.2021.17},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2021.17}
+}
+
+@inproceedings{balanced-brb,
+  author = {Alhaddad, Nicolas and Das, Sourav and Duan, Sisi and Ren, Ling and Varia, Mayank and Xiang, Zhuolun and Zhang, Haibin},
+  title = {{Balanced Byzantine Reliable Broadcast with Near-Optimal Communication and Improved Computation}},
+  year = {2022},
+  booktitle = {Proceedings of the 2022 ACM Symposium on Principles of Distributed Computing},
+  pages = {399--417},
+  doi = {10.1145/3519270.3538475},
+  url = {https://bchainzhang.github.io/files/podcbrb.pdf}
+}
+
+@inproceedings{modular-brb,
+  author = {Albouy, Timothé and Frey, Davide and Raynal, Michel and Taïani, François},
+  title = {{A Modular Approach to Construct Signature-Free BRB Algorithms Under a Message Adversary}},
+  year = {2023},
+  booktitle = {26th International Conference on Principles of Distributed Systems (OPODIS 2022)},
+  pages = {26:1--26:23},
+  volume = {253},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.OPODIS.2022.26},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2022.26}
+}
+
+@misc{ociorcool,
+  author = {Chen, Jinyuan},
+  title = {{OciorCOOL: Faster Byzantine Agreement and Reliable Broadcast}},
+  year = {2024},
+  howpublished = {arXiv preprint 2409.06008},
+  doi = {10.48550/arXiv.2409.06008},
+  url = {https://arxiv.org/abs/2409.06008}
+}
+
+@misc{ocioracool,
+  author = {Chen, Jinyuan},
+  title = {{COOL Is Optimal in Error-Free Asynchronous Byzantine Agreement}},
+  year = {2025},
+  howpublished = {arXiv preprint 2511.00263},
+  doi = {10.48550/arXiv.2511.00263},
+  url = {https://arxiv.org/abs/2511.00263}
+}
+
+@misc{coded-brb-benchmark,
+  author = {Wang, Yenan and Kullberg, Jesper and Persson, Fabian Paglianno and Schiller, Elad Michael and Albouy, Timothé},
+  title = {{From Bracha to Coded MBRB: Benchmarking Byzantine Reliable Broadcast Implementations}},
+  year = {2026},
+  howpublished = {arXiv preprint 2609.07521},
+  doi = {10.48550/arXiv.2609.07521},
+  url = {https://arxiv.org/abs/2609.07521}
+}
+
+@misc{dgv-best-case,
+  author = {Dutta, Partha and Guerraoui, Rachid and Vukolić, Marko},
+  title = {{Best-Case Complexity of Asynchronous Byzantine Consensus}},
+  year = {2005},
+  howpublished = {EPFL I\&C Technical Report 200499, February 2005 revision},
+  url = {https://lpdwww.epfl.ch/upload/documents/publications/567931850DGV-feb-05.pdf}
+}
+
+@article{fab-paxos,
+  author = {Martin, Jean-Philippe and Alvisi, Lorenzo},
+  title = {{Fast Byzantine Consensus}},
+  year = {2006},
+  journal = {IEEE Transactions on Dependable and Secure Computing},
+  pages = {202--215},
+  volume = {3},
+  number = {3},
+  doi = {10.1109/TDSC.2006.35},
+  url = {https://www.cs.cornell.edu/lorenzo/papers/Martin06Fast.pdf}
+}
+
+@inproceedings{bosco,
+  author = {Song, Yee Jiun and van Renesse, Robbert},
+  title = {{Bosco: One-Step Byzantine Asynchronous Consensus}},
+  year = {2008},
+  booktitle = {Distributed Computing, 22nd International Symposium},
+  pages = {438--450},
+  series = {Lecture Notes in Computer Science},
+  volume = {5218},
+  doi = {10.1007/978-3-540-87779-0_30},
+  url = {https://research.cs.cornell.edu/Quicksilver/public_pdfs/52180438.pdf}
+}
+
+@inproceedings{authenticated-good-case,
+  author = {Abraham, Ittai and Nayak, Kartik and Ren, Ling and Xiang, Zhuolun},
+  title = {{Good-case Latency of Byzantine Broadcast: A Complete Categorization}},
+  year = {2021},
+  booktitle = {Proceedings of the 2021 ACM Symposium on Principles of Distributed Computing},
+  pages = {331--341},
+  doi = {10.1145/3465084.3467899},
+  url = {https://arxiv.org/abs/2102.07240}
+}
+
+@inproceedings{network-agnostic-validity,
+  author = {Constantinescu, Andrei and Dufay, Marc and Ghinea, Diana and Wattenhofer, Roger},
+  title = {{Validity in Network-Agnostic Byzantine Agreement}},
+  year = {2025},
+  booktitle = {39th International Symposium on Distributed Computing (DISC 2025)},
+  pages = {24:1--24:23},
+  volume = {356},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.DISC.2025.24},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.24}
+}
+
+@inproceedings{hydrangea,
+  author = {Shrestha, Nibesh and Kate, Aniket and Nayak, Kartik},
+  title = {{Hydrangea: Optimistic Two-Round Partial Synchrony with Improved Fault Resilience}},
+  year = {2026},
+  booktitle = {35th USENIX Security Symposium},
+  pages = {3677--3694},
+  url = {https://www.usenix.org/conference/usenixsecurity26/presentation/shrestha}
+}
+
+@misc{hydrozoan,
+  author = {Yu, Qianyu and Kokoris-Kogias, Lefteris and Sonnino, Alberto},
+  title = {{Hydrozoan: Latency-Adaptive DAG Consensus under Mixed Byzantine and Crash Faults}},
+  year = {2026},
+  howpublished = {arXiv preprint 2609.25918},
+  doi = {10.48550/arXiv.2609.25918},
+  url = {https://arxiv.org/abs/2609.25918}
+}
+
+@inproceedings{flexible-paxos,
+  author = {Howard, Heidi and Malkhi, Dahlia and Spiegelman, Alexander},
+  title = {{Flexible Paxos: Quorum Intersection Revisited}},
+  year = {2017},
+  booktitle = {20th International Conference on Principles of Distributed Systems (OPODIS 2016)},
+  pages = {25:1--25:14},
+  volume = {70},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.OPODIS.2016.25},
+  url = {https://arxiv.org/pdf/1608.06696}
+}
+
+@article{fast-flexible,
+  author = {Howard, Heidi and Charapko, Aleksey and Mortier, Richard},
+  title = {{Fast Flexible Paxos: Relaxing Quorum Intersection for Fast Paxos}},
+  year = {2021},
+  journal = {Proceedings of the 22nd International Conference on Distributed Computing and Networking},
+  pages = {186--190},
+  doi = {10.1145/3427796.3427815},
+  url = {https://arxiv.org/pdf/2008.02671}
+}
+
+@inproceedings{relaxed-paxos,
+  author = {Howard, Heidi and Mortier, Richard},
+  title = {{Relaxed Paxos: Quorum Intersection Revisited (Again)}},
+  year = {2022},
+  booktitle = {9th Workshop on Principles and Practice of Consistency for Distributed Data, pages 16–23},
+  pages = {16--23},
+  doi = {10.1145/3517209.3524040},
+  url = {https://arxiv.org/pdf/2203.03058}
+}
+
+@inproceedings{flexible-bft,
+  author = {Malkhi, Dahlia and Nayak, Kartik and Ren, Ling},
+  title = {{Flexible Byzantine Fault Tolerance}},
+  year = {2019},
+  booktitle = {ACM CCS 2019, pages 1041–1053},
+  pages = {1041--1053},
+  doi = {10.1145/3319535.3354225},
+  url = {https://malkhi.com/files/Flex-BFT-CCS19.pdf}
+}
+
+@article{asymmetric-trust,
+  author = {Alpos, Orestis and Cachin, Christian and Tackmann, Björn and Zanolini, Luca},
+  title = {{Asymmetric distributed trust}},
+  year = {2024},
+  journal = {Distributed Computing},
+  pages = {247--277},
+  volume = {37},
+  number = {3},
+  doi = {10.1007/s00446-024-00469-1},
+  url = {https://arxiv.org/pdf/1906.09314}
+}
+
+@article{quorum-load,
+  author = {Naor, Moni and Wool, Avishai},
+  title = {{The Load, Capacity, and Availability of Quorum Systems}},
+  year = {1998},
+  journal = {SIAM Journal on Computing},
+  pages = {423--447},
+  volume = {27},
+  number = {2},
+  doi = {10.1137/S0097539795281232},
+  url = {https://www.wisdom.weizmann.ac.il/~naor/PAPERS/quor.pdf}
+}
+
+@article{masking-load,
+  author = {Malkhi, Dahlia and Reiter, Michael K. and Wool, Avishai},
+  title = {{The Load and Availability of Byzantine Quorum Systems}},
+  year = {2000},
+  journal = {SIAM Journal on Computing},
+  pages = {1889--1906},
+  volume = {29},
+  number = {6},
+  doi = {10.1137/S0097539797325235},
+  url = {https://users.ece.cmu.edu/~reiter/papers/2000/JoC.pdf}
+}
+
+@article{pbft-recovery,
+  author = {Castro, Miguel and Liskov, Barbara},
+  title = {{Practical Byzantine Fault Tolerance and Proactive Recovery}},
+  year = {2002},
+  journal = {ACM Transactions on Computer Systems},
+  pages = {398--461},
+  volume = {20},
+  number = {4},
+  doi = {10.1145/571637.571640},
+  url = {https://pages.cs.wisc.edu/~remzi/Classes/739/Fall2018/Papers/p398-castro.pdf}
+}
+
+@article{zyzzyva,
+  author = {Kotla, Ramakrishna and Alvisi, Lorenzo and Dahlin, Mike and Clement, Allen and Wong, Edmund},
+  title = {{Zyzzyva: Speculative Byzantine Fault Tolerance}},
+  year = {2009},
+  journal = {ACM Transactions on Computer Systems},
+  pages = {1--39},
+  volume = {27},
+  number = {4},
+  eid = {7},
+  doi = {10.1145/1658357.1658358},
+  url = {https://www.cs.utexas.edu/~lorenzo/papers/a7-kotla.pdf}
+}
+
+@inproceedings{sbft,
+  author = {Golan Gueta, Guy and Abraham, Ittai and Grossman, Shelly and Malkhi, Dahlia and Pinkas, Benny and Reiter, Michael K. and Seredinschi, Dragos-Adrian and Tamir, Orr and Tomescu, Alin},
+  title = {{SBFT: A Scalable and Decentralized Trust Infrastructure}},
+  year = {2019},
+  booktitle = {49th Annual IEEE/IFIP International Conference on Dependable Systems and Networks},
+  pages = {568--580},
+  doi = {10.1109/DSN.2019.00063},
+  url = {https://arxiv.org/abs/1804.01626}
+}
+
+@inproceedings{proof-of-execution,
+  author = {Gupta, Suyash and Hellings, Jelle and Rahnama, Sajjad and Sadoghi, Mohammad},
+  title = {{Proof-of-Execution: Reaching Consensus through Fault-Tolerant Speculation}},
+  year = {2021},
+  booktitle = {Proceedings of the 24th International Conference on Extending Database Technology},
+  pages = {301--312},
+  doi = {10.5441/002/edbt.2021.27},
+  url = {https://openproceedings.org/2021/conf/edbt/p111.pdf}
+}
+
+@article{hotstuff-one,
+  author = {Kang, Dakai and Gupta, Suyash and Malkhi, Dahlia and Sadoghi, Mohammad},
+  title = {{HotStuff-1: Linear Consensus with One-Phase Speculation}},
+  year = {2025},
+  journal = {Proceedings of the ACM on Management of Data},
+  pages = {1--29},
+  volume = {3},
+  number = {3},
+  eid = {171},
+  doi = {10.1145/3725308},
+  url = {https://arxiv.org/abs/2408.04728}
+}
+
+@article{eventual-knowledge,
+  author = {Halpern, Joseph Y. and Moses, Yoram and Waarts, Orli},
+  title = {{A Characterization of Eventual Byzantine Agreement}},
+  year = {2001},
+  journal = {SIAM Journal on Computing},
+  pages = {838--865},
+  volume = {31},
+  number = {3},
+  doi = {10.1137/S0097539798340217},
+  url = {https://epubs.siam.org/doi/abs/10.1137/S0097539798340217}
+}
+
+@inproceedings{reliable-cone,
+  author = {Kuznets, Roman and Prosperi, Laurent and Schmid, Ulrich and Fruzsa, Krisztina},
+  title = {{Causality and Epistemic Reasoning in Byzantine Multi-Agent Systems}},
+  year = {2019},
+  booktitle = {Theoretical Aspects of Rationality and Knowledge},
+  pages = {293--312},
+  volume = {297},
+  series = {Electronic Proceedings in Theoretical Computer Science},
+  doi = {10.4204/EPTCS.297.19},
+  url = {https://arxiv.org/abs/1907.09112}
+}
+
+@inproceedings{disjoint-belief,
+  author = {Schlögl, Thomas and Schmid, Ulrich},
+  title = {{A Sufficient Condition for Gaining Belief in Byzantine Fault-Tolerant Distributed Systems}},
+  year = {2023},
+  booktitle = {Theoretical Aspects of Rationality and Knowledge},
+  pages = {487--506},
+  volume = {379},
+  series = {Electronic Proceedings in Theoretical Computer Science},
+  doi = {10.4204/EPTCS.379.37},
+  url = {https://arxiv.org/abs/2304.00389}
+}
+
+@misc{adaptive-mvba,
+  author = {Dufay, Marc and Paramonov, Anton and Wattenhofer, Roger},
+  title = {{Optimal Adaptive Multi-Valued Byzantine Agreement}},
+  year = {2026},
+  howpublished = {arXiv preprint 2608.17552},
+  doi = {10.48550/arXiv.2608.17552},
+  url = {https://arxiv.org/abs/2608.17552}
+}
+
+@article{zero-error-side,
+  author = {Koulgi, Prashant and Tuncel, Ertem and Regunathan, Shankar L. and Rose, Kenneth},
+  title = {{On Zero-Error Source Coding With Decoder Side Information}},
+  year = {2003},
+  journal = {IEEE Transactions on Information Theory},
+  pages = {99--111},
+  volume = {49},
+  number = {1},
+  doi = {10.1109/TIT.2002.806154},
+  url = {https://scl.ece.ucsb.edu/sites/default/files/publications/d03_3_0.pdf}
+}
+
+@article{index-coding,
+  author = {Bar-Yossef, Ziv and Birk, Yitzhak and Jayram, T. S. and Kol, Tomer},
+  title = {{Index Coding With Side Information}},
+  year = {2011},
+  journal = {IEEE Transactions on Information Theory},
+  pages = {1479--1494},
+  volume = {57},
+  number = {3},
+  doi = {10.1109/TIT.2010.2103753},
+  url = {https://webee.technion.ac.il/people/zivby/papers/indexing/indexing.full.pdf}
+}
+
+@article{coded-index,
+  author = {Lee, Namyoon and Dimakis, Alexandros G. and Heath, Jr., Robert W.},
+  title = {{Index Coding With Coded Side-Information}},
+  year = {2015},
+  journal = {IEEE Communications Letters},
+  pages = {319--322},
+  volume = {19},
+  number = {3},
+  doi = {10.1109/LCOMM.2015.2388477},
+  url = {https://arxiv.org/abs/1501.00077}
+}
+
+@inproceedings{optimal-exchange,
+  author = {Haeupler, Bernhard},
+  title = {{Optimal Document Exchange and New Codes for Insertions and Deletions}},
+  year = {2019},
+  booktitle = {2019 IEEE 60th Annual Symposium on Foundations of Computer Science (FOCS)},
+  pages = {334--347},
+  doi = {10.1109/FOCS.2019.00029},
+  url = {https://arxiv.org/abs/1804.03604}
+}
+
+@inproceedings{deterministic-sketch,
+  author = {Cheng, Kuan and Jin, Zhengzhong and Li, Xin and Wu, Ke},
+  title = {{Deterministic Document Exchange Protocols, and Almost Optimal Binary Codes for Edit Errors}},
+  year = {2018},
+  booktitle = {2018 IEEE 59th Annual Symposium on Foundations of Computer Science (FOCS)},
+  pages = {200--211},
+  doi = {10.1109/FOCS.2018.00028},
+  url = {https://arxiv.org/abs/1804.05776}
+}
+
+@inproceedings{message-adversary,
+  author = {Albouy, Timothé and Frey, Davide and Gelles, Ran and Hazay, Carmit and Raynal, Michel and Schiller, Elad Michael and Taïani, François and Zikas, Vassilis},
+  title = {{Near-Optimal Communication Byzantine Reliable Broadcast Under a Message Adversary}},
+  year = {2025},
+  booktitle = {28th International Conference on Principles of Distributed Systems (OPODIS 2024)},
+  pages = {14:1--14:29},
+  volume = {324},
+  series = {Leibniz International Proceedings in Informatics},
+  doi = {10.4230/LIPIcs.OPODIS.2024.14},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2024.14}
+}
+
+@misc{early-exchange,
+  author = {Belazzougui, Djamal},
+  title = {{Efficient Deterministic Single Round Document Exchange for Edit Distance}},
+  year = {2015},
+  howpublished = {arXiv preprint 1511.09229v2},
+  doi = {10.48550/arXiv.1511.09229},
+  url = {https://arxiv.org/abs/1511.09229}
+}

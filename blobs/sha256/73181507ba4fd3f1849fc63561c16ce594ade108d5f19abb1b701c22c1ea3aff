@@ -1,0 +1,23 @@
+{
+  "scope": "Synthetic example of an honest sender with an immutable ordered stream. The prefix experiment is a lookup, while the other alternatives reconstruct the full vote. Any further protocol steps are outside this example.",
+  "values": {
+    "A": "a61d31a014588132a59291fcdf0d422b1b03c9cd334a3348fa16fd95c48c5f8f53323cd54e887ae631bece25e62b5599d85bac41f5b6a0ef3d5b60532be2f66f",
+    "B": "a61d31a0210ce6c1dd1a87936cf8936ac4b0dc46db8ef7cbc01e21be95afe84790c26484f790a3016258dae242ca044301a911050cb904903541ffb5af829e8b",
+    "C": "a61d31a0210ce6c1dd1a87936cf8936ac4b0dc46db8ef7cbc01e21be95afe84795e76061f5242b78597e208fee5bd3fc008df47ecc9e2867fac2811793e48705"
+  },
+  "vote": "B",
+  "entries": [
+    "a61d31a014588132a59291fcdf0d422b1b03c9cd334a3348fa16fd95c48c5f8f53323cd54e887ae631bece25e62b5599d85bac41f5b6a0ef3d5b60532be2f66f",
+    "a61d31a014588132a59291fcdf0d422b1b03c9cd334a3348fa16fd95c48c5f8fa61d31a0210ce6c1dd1a87936cf8936ac4b0dc46db8ef7cbc01e21be95afe847",
+    "a61d31a0210ce6c1dd1a87936cf8936ac4b0dc46db8ef7cbc01e21be95afe84790c26484f790a3016258dae242ca044301a911050cb904903541ffb5af829e8b"
+  ],
+  "index": 2,
+  "fragment": {
+    "slot": 1,
+    "offset": 32,
+    "count": 32,
+    "tail": "90c26484f790a3016258dae242ca044301a911050cb904903541ffb5af829e8b"
+  },
+  "unit": "byte",
+  "cases": 2048
+}
