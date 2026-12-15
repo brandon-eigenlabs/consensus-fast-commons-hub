@@ -198,6 +198,64 @@ function bindLab() {
  });
  both.value=position([0,1]);other.value=position(examples.one);draw();
 }
+function sets() {
+ const s=data.sets;
+ return '<div class="eyebrow">Interactive example · Recovery evidence</div><h1>Who is still a witness at recovery?</h1>'+
+ '<p class="lede">Two receivers use one short report from participant 3. They agree to leave out 0 but can disagree about the fifth member. Remove the reporter, then see how many shared witnesses also appear in a later view.</p>'+
+ '<section class="bench setbench" aria-label="Test the overlap of two interpretations with a later view">'+
+ '<div class="choose"><label>A leaves out<select id="setA"></select></label><label>B leaves out<select id="setB"></select></label><label>Later view omits<select id="viewT"></select></label></div>'+
+ '<div class="patterns"><button data-sets="lost">Lose a witness</button><button data-sets="kept">Keep all three</button><button data-sets="rival">Change B’s family</button></div>'+
+ '<label class="rival"><input type="checkbox" id="rival"> Let B exclude 1 instead of 0</label>'+
+ '<div id="overlap"></div><div id="result" role="status"></div></section>'+
+ '<p class="sidenote">Up to two of the remaining witnesses could be faulty. The calculation asks who must be honest. A proof must also show which value their previous messages force.</p>'+
+ '<h2>Why a later view matters</h2>'+
+ '<p>With a single family there are five ways to pick A, five for B and 21 for the later view. Each pair of groups passes the first overlap test. In the '+format(s.recovery.by_overlap[1]+s.recovery.by_overlap[2])+' cases below with at most two witnesses left, all of them could be faulty.</p>'+
+ '<div class="stats">'+[1,2,3,4].map(i=>'<div><span>'+i+' '+(i===1?'witness':'witnesses')+'</span><b>'+s.recovery.by_overlap[i]+'</b></div>').join('')+'</div>'+
+ '<p>Changing the permitted meaning of B can break even the first comparison. Each family works internally, yet '+s.cross.by_overlap[2]+' of the 25 pairs across these families leave only two other witnesses.</p>'+
+ actions([link(wiki+'quorums.md','Read the worked example ↗'),link(base+'quorum-counts.json','Enumeration data ↗'),link('#lab','Compare two rosters')])+
+ section('Related records',['c/quorum-families','s/28602efb','q/family-tag','q/triple-view','p/fast-flexible','p/flexible-bft'].map(k=>index.get(k)));
+}
+function bindSets() {
+ const {n,f,reporter,groups,family,rival}=data.sets;
+ const a=el('setA'),b=el('setB'),t=el('viewT'),mode=el('rival');
+ const ids=Array.from({length:n},(_,i)=>i);
+ const key=g=>ids.filter(j=>!g.includes(j)).join('');
+ function choices(input,records){
+  input.innerHTML=records.sets.map(g=>option([key(g),key(g).split('').join(' and ')])).join('');
+ }
+ const roster=input=>ids.filter(i=>!input.value.includes(String(i)));
+ function draw(){
+  const A=roster(a),B=roster(b),T=roster(t);
+  const pair=A.filter(i=>i!==reporter&&B.includes(i)),all=pair.filter(i=>T.includes(i));
+  function row(name,G,removed=false) {
+   return '<tr><th scope="row">'+name+'</th>'+ids.map(i=>{
+    const inGroup=G.includes(i),excluded=removed&&i===reporter;
+    const status=excluded?'R':inGroup?String(i):'–';
+    const color=excluded||inGroup&&i===reporter?' reporter':!inGroup?' absent':all.includes(i)?' shared':pair.includes(i)?' pair':'';
+    return '<td><span class="disc'+color+'" aria-label="'+(excluded?'Reporter excluded':(inGroup?'Member ':'Absent ')+i)+'">'+status+'</span></td>';
+   }).join('')+'</tr>';
+  }
+  el('overlap').innerHTML='<table><caption>R marks the excluded reporter. Dark circles show witnesses in all three groups.</caption><tbody>'+
+     row('A',A)+row('B',B)+row('Both',pair,true)+row('Later',T)+row('All three',all,true)+'</tbody></table>';
+  const verdict=el('result');
+  verdict.dataset.pair=pair.join('');verdict.dataset.all=all.join('');
+  verdict.className=all.length>f?'pass':'problem';
+  const reason=pair.length<=f?'The first comparison can already fail':all.length<=f?'The later view can hide every honest witness':'An honest witness remains in all three';
+  const rest=all.length===0?'No one remains.':all.length===1?'One remains and could be faulty.':all.length===2?'Both of the two who remain could be faulty.':'At least '+(all.length-f)+' must be honest.';
+  verdict.innerHTML='<strong>'+reason+'</strong><p>'+pair.length+' people besides the reporter belong to both A and B. The later view includes '+all.length+' of them. '+rest+'</p>';
+ }
+ function preset(id){
+  mode.checked=id==='rival';
+  choices(b,mode.checked?rival:family);
+  a.value='06';b.value=mode.checked?'12':'05';t.value=id==='lost'?'12':'05';draw();
+ }
+ choices(a,family);choices(t,groups);
+ mode.onchange=()=>{choices(b,mode.checked?rival:family);b.value=mode.checked?'12':'05';draw();};
+ for(const input of [a,b,t])input.onchange=draw;
+ for(const btn of document.querySelectorAll('[data-sets]'))btn.onclick=()=>preset(btn.dataset.sets);
+ preset('lost');
+}
+
 function waves() {
  return '<div class="eyebrow">Interactive example · Two remote exchanges</div><h1>Could five people decide in two waves?</h1>'+
  '<p class="lede">Start with two successful executions, P and Q. The same five participants are active in both. Three of them send identical first messages. Follow the other two into a recovery attempt where neither can be trusted.</p>'+
@@ -264,6 +322,7 @@ function home() {
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
  ...(data.topics.indistinguishability?[route('#waves','Replay a two-wave decision','Choose three witnesses and follow one recovery outcome across two possible decisions.')]:[]),
+ ...(data.sets?[route('#sets','Would a witness survive recovery?','Compare two interpretations of a short report, then add the next view.')]:[]),
  ...(data.lab?[route('#lab','Compare two groups of five','Change who is absent and count the honest people both groups must share.')]:[]),
  route('#s/'+short(best.id),'Trace the best promoted score',bySub(best.id).title+' · '+short(best.id)),
  route('#p/das-setup-free','Start with the underlying protocol','How setup-free asynchronous agreement handles Byzantine faults.'),
@@ -310,14 +369,15 @@ function show() {
  const key=active(),r=index.get(key);
  browse(false);
  const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
- const article=!r ? (key==='home'?home():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const article=!r ? (key==='home'?home():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
- const extra=data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
+ const extra=data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
  el('view').innerHTML=trail+article+extra+foot();
+ if(key==='sets' && data.sets) bindSets();
  if(key==='waves' && data.topics.indistinguishability) bindWaves();
  if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};
