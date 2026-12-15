@@ -71,6 +71,12 @@ function filter() {
  const k = el('kind').value, t = el('topic').value, terms=norm(el('search').value).split(/\s+/).filter(Boolean);
  const hits = records.filter(r => matches(r,k,t,terms));
  if(k==='s' || k==='wins') hits.sort((a,b) => latestOrder.get(a.id)-latestOrder.get(b.id));
+ // A full ID or its prefix should find the entry itself before its citations.
+ if(terms.length===1 && terms[0].length>=4) {
+  const key=terms[0];
+  const rank=r=>r.id===key?0:r.id.startsWith(key)?1:2;
+  hits.sort((a,b)=>rank(a)-rank(b));
+ }
  el('count').textContent = count(hits.length);
  el('list').innerHTML = hits.map(r => '<a class="entry" id="result-'+esc(r.key)+'" href="#'+esc(r.key)+'"><span class="meta"><span>'+esc(rtype(r))+'</span><span>'+esc(r.sub)+'</span></span><strong>'+esc(r.title)+'</strong></a>').join('') ||
  '<div class="empty">No matches. Try a shorter phrase, remove a filter or press Reset.</div>';
@@ -192,6 +198,61 @@ function bindLab() {
  });
  both.value=position([0,1]);other.value=position(examples.one);draw();
 }
+function waves() {
+ return '<div class="eyebrow">Interactive example · Two remote exchanges</div><h1>Could five people decide in two waves?</h1>'+
+ '<p class="lede">Start with two successful executions, P and Q. The same five participants are active in both. Three of them send identical first messages. Follow the other two into a recovery attempt where neither can be trusted.</p>'+
+ '<section class="bench waves" aria-label="Replay a conditional argument"><div class="choose"><label>Silent in P and Q<select id="silent"></select></label><label>Same first messages<select id="fixed"></select></label></div>'+
+ '<div id="setupWave"></div><div class="scenes" role="group" aria-label="Choose a comparison execution"><button data-scene="M">M · Recover</button><button data-scene="X">X · Replay P</button><button data-scene="Y">Y · Replay Q</button></div>'+
+ '<div id="story" aria-live="polite"></div></section>'+
+ '<p class="sidenote">Each comparison uses its own fixed pair of faults. Nobody changes identity or fault status during an execution. Matching colors show which local histories are reproduced.</p>'+
+ '<h2>Why the outputs coincide</h2><p id="bridge"></p>'+
+ '<h2>When the argument applies</h2><p>A second-wave sender can use first-wave deliveries. If it needs a reply to one of those deliveries, follow the extra exchange before applying the argument. Local choices and oracle replies must be reproducible, and the recovery execution must admit a fair continuation. Transferable proofs or different validation constraints require a new check.</p>'+
+ '<p>This is a conditional argument about which messages a participant can see. The role selector checks the set arithmetic. It does not execute the Lean protocol or establish a numerical latency bound.</p>'+
+ actions([link(wiki+'two-waves.md','Read the full argument ↗'),link(wiki+'wave-assumptions.md','Check the assumptions ↗'),link(wiki+'three-waves.md','Add a third exchange ↗')])+
+ section('Related records',['c/indistinguishability','p/dgv-best-case','p/fast-byzantine-consensus','p/network-agnostic-validity','s/5f1975e5','q/last-sender'].map(k=>index.get(k)));
+}
+function bindWaves() {
+ const ids=[0,1,2,3,4,5,6], silent=el('silent'),fixed=el('fixed');
+ const sets=(xs,n)=>n===0?[[]]:xs.flatMap((a,k)=>sets(xs.slice(k+1),n-1).map(t=>[a,...t]));
+ const choices=xs=>xs.map(s=>option([s.join(''),s.join(', ')])).join('');
+ const read=x=>Array.from(x.value,Number);
+ let scene='M';
+ silent.innerHTML=choices(sets(ids,2));silent.value='04';
+ function selectFixed(){
+   const list=ids.filter(i=>!read(silent).includes(i));
+   fixed.innerHTML=choices(sets(list,3));render();
+ }
+ function render(){
+   const [o,w]=read(silent),[a,b,c]=read(fixed),[i,j]=ids.filter(k=>![o,w,a,b,c].includes(k));
+   const story = {
+     M:[[i,j],[a,b],[c],[o,w],
+      'A shared recovery outcome',
+      'Faulty participants '+i+' and '+j+' imitate P to '+a+' and '+b+', and Q to '+c+'. Delay the new traffic from '+o+' and '+w+' until the other three have sent their second messages. Then allow the five honest participants to proceed fairly.',
+      'Choose one supported continuation in which '+o+' returns v.'],
+     X:[[c,w],[i,j],[],[o,a,b],
+      'Reproduce the first decision',
+      'Participant '+c+' now imitates P to '+i+' and '+j+'. The replies from '+a+' and '+b+' already fit P. To '+o+', '+a+' and '+b+', the faulty pair reproduces the recovery history. Delay extra traffic from '+i+' and '+j+' to those three.',
+      'Participant '+i+' can return x as in P. Participant '+o+' still returns v. Agreement gives x = v.'],
+     Y:[[a,b],[],[i,j],[o,c,w],
+      'Reproduce the second decision',
+      'This time '+c+' supplies the genuine reply from Q. Participants '+a+' and '+b+' fill in the other two replies to '+i+' and '+j+', while reproducing recovery for '+o+', '+c+' and '+w+'. Delay extra traffic as before.',
+      'Participant '+i+' can return y as in Q. Participant '+o+' still returns v. Agreement gives y = v.']
+   };
+   const [faults,p,q,m,head,body,conclusion]=story[scene];
+   const groups=[faults,p,q,m], marks=['F','P','Q','M'], labels=['Faulty','P history','Q history','Recovery'];
+   el('setupWave').innerHTML='<p>In both reference executions, '+i+' and '+j+' are active. Suppose '+i+' returns <b>x</b> in P and <b>y</b> in Q. Compare the three executions below.</p>';
+   el('story').innerHTML='<div class="roles">'+ids.map(k=>{
+     const n=groups.findIndex(z=>z.includes(k));
+     return '<div data-role="'+marks[n]+'" aria-label="Participant '+k+', '+labels[n]+'"><b>'+k+'</b><small>'+marks[n]+'</small></div>';
+   }).join('')+'</div><div class="legend">'+labels.map((s,n)=>groups[n].length?'<span data-kindof="'+marks[n]+'"><b>'+marks[n]+'</b> '+s+'</span>':'').join('')+'</div>'+
+     '<h3>'+head+'</h3><p>'+body+'</p><p class="inference">'+conclusion+'</p>';
+   el('bridge').innerHTML='The agreement comparisons occur within X and Y. The connection between them is participant '+o+'’s identical local view through its recovery return. That gives <b>x = v = y</b>. Now try changing the fixed triple. If every such replay works, a fast result is fixed by each triple even though the other inputs may change.';
+   for(const b of document.querySelectorAll('[data-scene]'))b.setAttribute('aria-pressed',String(scene===b.dataset.scene));
+ }
+ for(const b of document.querySelectorAll('[data-scene]'))b.onclick=()=>{scene=b.dataset.scene;render();};
+ fixed.onchange=render;silent.onchange=selectFixed;selectFixed();
+}
+
 function home() {
  const nav = [['p',data.papers.length+' papers'],['review',data.studies.length+' studies'],['c',Object.keys(data.topics).length+' concepts'],['q',data.questions.length+' questions'],['s',latest.length+' submissions']];
  return '<div class="welcome"><div class="eyebrow">Field notes · Edition '+code+'</div><h1>How fast can seven nodes agree?</h1>'+
@@ -202,6 +263,7 @@ function home() {
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
+ ...(data.topics.indistinguishability?[route('#waves','Replay a two-wave decision','Choose three witnesses and follow one recovery outcome across two possible decisions.')]:[]),
  ...(data.lab?[route('#lab','Compare two groups of five','Change who is absent and count the honest people both groups must share.')]:[]),
  route('#s/'+short(best.id),'Trace the best promoted score',bySub(best.id).title+' · '+short(best.id)),
  route('#p/das-setup-free','Start with the underlying protocol','How setup-free asynchronous agreement handles Byzantine faults.'),
@@ -248,13 +310,14 @@ function show() {
  const key=active(),r=index.get(key);
  browse(false);
  const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
- const article=!r ? (key==='home'?home():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const article=!r ? (key==='home'?home():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
- const extra=data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
+ const extra=data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
  el('view').innerHTML=trail+article+extra+foot();
+ if(key==='waves' && data.topics.indistinguishability) bindWaves();
  if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};

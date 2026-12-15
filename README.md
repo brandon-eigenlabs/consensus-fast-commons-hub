@@ -10,6 +10,8 @@ Use an edition path for a stable reference, for example [edition 004](https://br
 
 From [edition 005](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/005/#lab), try comparing two groups of five. The example uses the signed enumeration in `intersections.json`. The arithmetic checks how many honest identities must be present. Agreement needs an additional protocol argument.
 
+From [edition 006](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/006/#waves), replay a two-wave decision. Select two silent participants and three active participants with identical first messages. Compare who can see which history in three executions. The [assumptions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-006/wave-assumptions.md) describe what else a formal proof would require.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.
