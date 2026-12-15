@@ -51,6 +51,17 @@ if ed>=13:
  d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
  assert all(r['id'][:8]in d['notes'] for r in studies)
  d['inventory']=members['inventory.json']
+if ed>=15:
+ def earlydata(asset):
+     import hashlib
+     assert hashlib.sha256(asset['source'].encode()).hexdigest()==asset['sha256']
+     out=asset['output']
+     assert out['assignments']==dict(same=1260,different=1260)
+     assert out['timing']==dict(batch_ns=50021600,first_opening_at_least_ns=50051360,
+                                response_at_least_ns=51301600,six_empty_ns=101562960,
+                                six_one_byte_ns=101563120)
+     return out['timing']
+ d['early']=earlydata(get('early.json'))
 if ed>=14:
  def rowdata(obj):
   assert hashlib.sha256(obj['source'].encode()).hexdigest()==obj['sha256']
@@ -134,8 +145,12 @@ if ed>=5:
 assert len(set(x['id'][:8] for x in scores['rows']))==len(scores['rows'])
 assert all(x['url'].startswith('https://')for x in research)
 packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u0026').replace('<',r'\u003c').replace('>',r'\u003e')
+def reader_asset(name):
+ text=(here/name).read_text()
+ if ed>=15:return text
+ return re.sub(r'/[*]early-lab[*]/.*?/[*]end-early-lab[*]/','',text,flags=re.S)
 template=(here/'index.tpl').read_text()
-output=template.replace('@@CODE@@',code).replace('@@CSS@@',(here/'library.css').read_text()).replace('@@JS@@',(here/'library.js').read_text()).replace('@@JSON@@',packed)
+output=template.replace('@@CODE@@',code).replace('@@CSS@@',reader_asset('library.css')).replace('@@JS@@',reader_asset('library.js')).replace('@@JSON@@',packed)
 assert not re.search(r'/Users/|/private/|PRIVATE KEY|YUKON_API_TOKEN|solverAccountId|solverUsername|@@[A-Z]+@@',output)
 target=Path(os.environ.get('DEST',here/'publish'))
 target.mkdir(parents=True,exist_ok=True)

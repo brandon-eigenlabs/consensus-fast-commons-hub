@@ -200,7 +200,98 @@ function bindLab() {
  both.value=position([0,1]);other.value=position(examples.one);draw();
 }
 // Bits 0 through 6 name voters. The two fault sets are ordered and may overlap.
-function rowsLab(){
+/*early-lab*/function earlyLab(){
+ return `<div class="eyebrow">Interactive · Message timing</div>
+ <h1>Can the leader skip one reply?</h1>
+ <p class="lede">Participant 0 wants to return x. Try shrinking each reply, then replace the last reply with a pledge sent before participant 6 heard the proposal.</p>
+ <section class="bench ealab" aria-label="Time the replies at participant 0">
+  <div class="eacontrols">
+   <fieldset>
+    <legend>Payload per reply</legend>
+    <div class="eaoptions">${[0,1,64].map(n=>'<label><input type="radio" name="eabytes" value="'+n+'"'+(n===1?' checked':'')+'>'+n+' B</label>').join('')}</div>
+   </fieldset>
+   <label for="earecord">What 6 sends
+    <select id="earecord">
+     <option value="reply">Reply after the opening</option>
+     <option value="either">Pledge for either value</option>
+     <option value="only">Pledge for x only</option>
+    </select>
+   </label>
+  </div>
+  <div class="ealine"><span>First reply reaches 0</span><b id="eafirst"></b></div>
+  <ol class="easlots" aria-label="One slot per sender, in example order">${[1,2,3,4,5,6].map(j=>'<li aria-label="Reply from '+j+'">'+j+'</li>').join('')}</ol>
+  <div class="ealine"><span id="eacount"></span><b id="eawork"></b></div>
+  <div class="ealine"><span>Initialization</span><b>+10,000 ns</b></div>
+  <div id="earesult" role="status" aria-atomic="true">
+   <span>Earliest finish for x in this schedule</span>
+   <strong id="eafinish"></strong>
+   <p id="eadelta"></p>
+   <p id="eaqual"></p>
+  </div>
+  <p class="sidenote">Each numbered slot costs 40,000 ns. Assume 0 stays busy from the first reply onward and has already processed any pledge. This clock models one schedule.</p>
+  <details id="eacalc">
+   <summary>How soon can the first reply arrive?</summary>
+   <p>Even an empty opening based on a local input needs a 40,000 ns step, a 50 ms hop and two transfers of 71 bytes at 80 ns per byte. It reaches a follower at <b id="eaopen"></b> or later.</p>
+   <p>The 31 validation events enter the same queue at <b id="eabatch"></b>. A follower handles all 31 and the opening before replying, so it can send at <b id="earelease"></b> at the earliest.</p>
+   <p id="ealink"></p>
+  </details>
+ </section>
+ <h2>What does 6 know?</h2>
+ <p>Imagine a second history where participant 5 leads and wants to return y. Can the same record from 6 count in both histories?</p>
+ <section class="eaevidence" aria-label="What each leader can count">
+  <dl>
+   <div><dt>0 wants x</dt><dd id="eax"></dd></div>
+   <div><dt>5 wants y</dt><dd id="eay"></dd></div>
+  </dl>
+  <div role="status" aria-atomic="true">
+   <strong id="eaverdict"></strong>
+   <p id="eareason"></p>
+  </div>
+ </section>
+ <h2>When the same record is a problem</h2>
+ <p>Let faulty leaders 0 and 5 show x to 1 and 2, and y to 3 and 4. Neither sends anything to 6. Let the five honest participants continue until 6 returns a value v.</p>
+ <p>Now make 3 and 4 faulty instead. They can help 0 return x while reproducing their earlier messages to 6. In a separate execution, make 1 and 2 faulty to help 5 return y. Delay extra leader traffic in both executions. If the history at 6 stays identical, agreement would require v to equal both x and y.</p>
+ <p class="sidenote">The replay assumes each pair can reply without hearing the other pair’s openings. It also needs compatible inputs and oracle results, a fair continuation and the ability to postpone those deliveries. A rule requiring extra evidence needs a fresh analysis.</p>`+
+ actions([link(wiki+'early.md','Replay assumptions and rank examples ↗'),link(base+'early.json','Data and Python check ↗')])+
+ menu([route('#waves','Follow a replay in three executions','Explore another two-wave argument with different fault sets.'),
+       route('#q/symbolic-vote','When can a symbol stand for a vote?','Compare a short reply with an independent pledge.')]);
+}
+
+function bindEarly(){
+ const node=id=>el('ea'+id),timing=data.early;
+ const scenarios={
+  reply:['Reply for x','Reply for y','The replies can differ','6 has heard a proposal. Even an empty reply can depend on what 6 received. This comparison cannot assume the same history at 6.'],
+  either:['Same pledge','Same pledge','Two fast returns would conflict','6 can send the same pledge without hearing either leader. If it lets each leader finish with five replies, the replay below forces two different values for one return.'],
+  only:['Pledge for x','Needs more evidence','Only the x shortcut remains','This pledge cannot justify a fast return for y. A separate check must still rule out an ordinary return for y, including one helped by a later report from 6.']
+ };
+ node('open').textContent=duration(timing.first_opening_at_least_ns);
+ node('batch').textContent=duration(timing.batch_ns);
+ node('release').textContent=duration(timing.response_at_least_ns);
+ function draw(){
+  const mode=node('record').value,prior=mode!=='reply';
+  const payload=Number(document.querySelector('input[name="eabytes"]:checked').value);
+  const frame=71+payload,linkCost=2*frame*80,work=(prior?5:6)*40000;
+  const first=timing.response_at_least_ns+50000000+linkCost;
+  const finish=first+work+10000,delta=finish-timing.six_one_byte_ns;
+  const slot=document.querySelector('.easlots li:last-child');
+  slot.textContent=prior?'–':'6';
+  slot.dataset.prior=String(prior);
+  slot.setAttribute('aria-label',prior?'6 sent a pledge earlier':'Reply from 6');
+  node('first').textContent=duration(first);
+  node('count').textContent=prior?'Handle five replies':'Handle six replies';
+  node('work').textContent='+'+duration(work);
+  node('finish').textContent=duration(finish);
+  node('delta').textContent=delta===0?'Reference case with six one-byte replies':duration(Math.abs(delta))+(delta<0?' earlier':' later')+' than six one-byte replies';
+  node('qual').textContent={reply:'6 can respond to what it heard.',either:'The same pledge could support two conflicting returns.',only:'The pledge names x. A return for y needs more evidence.'}[mode];
+  node('link').textContent='Each reply uses '+frame+' wire bytes including 71 bytes of overhead. The two transfers take '+duration(linkCost)+' in total. Add 50 ms of propagation to reach 0 at '+duration(first)+'. The first handler finishes at '+duration(first+40000)+'.';
+  const info=scenarios[mode];
+  ['x','y','verdict','reason'].forEach((id,i)=>{node(id).textContent=info[i];});
+ }
+ for(const input of document.querySelectorAll('.eacontrols input, #earecord'))input.onchange=draw;
+ draw();
+}
+
+/*end-early-lab*/function rowsLab(){
  return `<div class="eyebrow">Interactive · Quorum families</div>
  <h1>When can one row count twice?</h1>
  <p class="lede">A row names five senders without naming a value. Try letting two senders reuse their rows, first separately and then together.</p>
@@ -891,7 +982,8 @@ function home() {
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
- ...(data.rows?[route('#rows','When can one row count twice?','Combine two permissions that passed separately. Test four more counterexamples.')]:[]),
+/*early-lab*/ ...(data.early?[route('#early','Can the leader skip one reply?','Change the packet size, count the handlers and test what a pledge can tell the leader.')]:[]),
+/*end-early-lab*/ ...(data.rows?[route('#rows','When can one row count twice?','Combine two permissions that passed separately. Test four more counterexamples.')]:[]),
  ...(index.has('p/refined-quorums')?[route('#cover','Can two fault sets cover the overlap?','Change the two fast sets and the recovery set. Browse pairs of possible fault histories.')]:[]),
  ...(data.bounds?[route('#bounds','Can the final vote fit into one byte?','Choose a dictionary size and count the bits that have to arrive earlier.')]:[]),
  ...(data.switches?[route('#switches','Can two backup voters switch sides?','Pick two certificates and two faults. See which honest voter could rule out conflicting decisions.')]:[]),
@@ -956,13 +1048,14 @@ function show() {
  const key=active(),r=index.get(key);
  browse(false);
  const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
- const article=!r ? (key==='home'?home():key==='rows'&&data.rows?rowsLab():key==='cover'&&index.has('p/refined-quorums')?coverLab():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const article=!r ? (key==='home'?home():/*early-lab*/key==='early'&&data.early?earlyLab():/*end-early-lab*/key==='rows'&&data.rows?rowsLab():key==='cover'&&index.has('p/refined-quorums')?coverLab():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
  const extra=data.rows&&['shared-row-budget','switch-ack-binding','federated-quorums','quorum-subsumption','quorum-families'].includes(r?.id)?menu([route('#rows','Test a shared row','Try two permissions together and restore four different guards.')]):index.has('p/refined-quorums')&&['refined-quorums','finwhale','quorum-intersection'].includes(r?.id)?menu([route('#cover','Explore Property 2','Try two fast sets, one recovery set and two possible fault histories.')]):data.bounds&&['binding','covering-design'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#bounds','Count the bits a short vote needs','Change the number of candidates and the length of the final code.')]):data.pairs&&(r?.id==='paired-comparison'||r?.concepts?.includes('paired-comparison'))?menu([route('#pairs','Test two designs on the same workload','Which gains survive a stricter threshold?')]):data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
- el('view').innerHTML=trail+article+extra+foot();
+ el('view').innerHTML=trail+article+extra+/*early-lab*/(data.early&&['symbolic-vote','speculative-replies','communication-depth'].includes(r?.id)?menu([route('#early','Time six replies at the leader','Compare a smaller packet with one fewer reply.')]):'')+/*end-early-lab*/foot();
  if(key==='sets' && data.sets) bindSets();
  if(key==='opening' && data.opening) bindOpening();
- if(key==='rows' && data.rows) bindRows();
+/*early-lab*/ if(key==='early' && data.early) bindEarly();
+/*end-early-lab*/ if(key==='rows' && data.rows) bindRows();
  if(key==='cover' && index.has('p/refined-quorums')) bindCover();
  if(key==='bounds' && data.bounds) bindDictionary();
  if(key==='switches' && data.switches) bindSwitches();
@@ -971,7 +1064,7 @@ function show() {
  if(key==='waves' && data.topics.indistinguishability) bindWaves();
  if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':key==='rows'?'Reusing a row · ':key==='cover'?'Three quorums · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':/*early-lab*/key==='early'?'An early pledge · ':/*end-early-lab*/key==='rows'?'Reusing a row · ':key==='cover'?'Three quorums · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};
