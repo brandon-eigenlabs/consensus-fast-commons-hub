@@ -4,7 +4,7 @@ title: "Optimistic decisions"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["abraham-ren-xiang", "fast-byzantine-consensus", "opt-rbc", "paired-witness-broadcast", "crusader-rounds", "revisiting-recovery", "thelma", "chitu", "dgv-best-case", "fab-paxos", "bosco", "authenticated-good-case", "hydrangea", "hydrozoan", "fast-flexible", "relaxed-paxos", "zyzzyva", "sbft", "hotstuff-one", "finwhale", "kudzu", "asymmetric-bosco", "refined-quorums", "fast-tendermint", "common-case", "simple-it", "signature-free-simplex", "minimmit", "fast-tendermint-repairs", "elastic-quorums", "fast-paxos", "two-step-bounds", "flutter", "frugal", "banyan"]
+cites: ["abraham-ren-xiang", "fast-byzantine-consensus", "opt-rbc", "paired-witness-broadcast", "crusader-rounds", "revisiting-recovery", "thelma", "chitu", "dgv-best-case", "fab-paxos", "bosco", "authenticated-good-case", "hydrangea", "hydrozoan", "fast-flexible", "relaxed-paxos", "zyzzyva", "sbft", "hotstuff-one", "finwhale", "kudzu", "asymmetric-bosco", "refined-quorums", "fast-tendermint", "common-case", "simple-it", "signature-free-simplex", "minimmit", "fast-tendermint-repairs", "elastic-quorums", "fast-paxos", "two-step-bounds", "flutter", "frugal", "banyan", "fast-smr", "orcaella"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -49,6 +49,8 @@ relations:
   - { rel: motivates, target: leads/symbolic-vote.md }
   - { rel: motivates, target: leads/skip-handler.md }
   - { rel: motivates, target: leads/omitted-peer-evidence.md }
+  - { rel: motivates, target: leads/recover-six-from-five.md }
+  - { rel: related, target: negatives/five-report-split.md }
   - { rel: related, target: negatives/predict-sixth.md }
   - { rel: related, target: negatives/early-pledge.md }
 ---
@@ -76,6 +78,7 @@ What must remain visible to a participant who missed the first successful return
 
 ## Counterexamples and limits
 
+- [Five reports can hide incompatible decisions from six voters](../negatives/five-report-split.md)
 - [One favorable prediction rarely covers all 21 runs](../negatives/predict-sixth.md)
 - [Three compatible followers can include a neutral pledger](../negatives/early-pledge.md)
 

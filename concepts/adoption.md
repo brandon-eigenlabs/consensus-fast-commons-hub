@@ -4,7 +4,7 @@ title: "Adopting a preference"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["kudzu", "asymmetric-bosco", "fast-tendermint", "uniform-adopt-commit", "signature-free-simplex", "bolt-dumbo"]
+cites: ["kudzu", "asymmetric-bosco", "fast-tendermint", "uniform-adopt-commit", "signature-free-simplex", "bolt-dumbo", "ckps", "dumbo-mvba"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -23,6 +23,8 @@ relations:
   - { rel: motivates, target: leads/symbolic-vote.md }
   - { rel: motivates, target: leads/neutral-versus-absent.md }
   - { rel: motivates, target: leads/retain-first.md }
+  - { rel: motivates, target: leads/wait-for-validation.md }
+  - { rel: related, target: negatives/missing-validation.md }
   - { rel: related, target: negatives/erased-support.md }
   - { rel: related, target: negatives/silent-report.md }
 ---
@@ -44,9 +46,11 @@ Which value can a voter safely carry into a public lock before it can decide?
 - [What makes an omitted vote recoverable?](../leads/symbolic-vote.md)
 - [When can silence stand in for a neutral report?](../leads/neutral-versus-absent.md)
 - [What must a switching voter remember about its first vote?](../leads/retain-first.md)
+- [When can a party safely wait for validation of a recovered value?](../leads/wait-for-validation.md)
 
 ## Counterexamples and limits
 
+- [A unique possibility need not have an honest validator](../negatives/missing-validation.md)
 - [A single erased vote can hide an entire earlier stage](../negatives/erased-support.md)
 - [One delayed endorsement can look neutral](../negatives/silent-report.md)
 

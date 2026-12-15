@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-15T21:59:28Z",
+  "as_of": "2026-12-15T22:30:08Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "leads": [
     {
@@ -506,7 +506,8 @@
         "communication-depth",
         "recovery-evidence",
         "lower-bounds",
-        "message-adversary"
+        "message-adversary",
+        "silence"
       ]
     },
     {
@@ -1861,6 +1862,86 @@
         "execution-merging",
         "fast-path",
         "recovery-evidence"
+      ]
+    },
+    {
+      "id": "recover-six-from-five",
+      "title": "Can five reports preserve a decision made from six votes?",
+      "state": "proof-obligation",
+      "hypothesis": "A six-vote decision may leave just two visible honest witnesses among five reports. With one fault established outside the five, at least three witnesses remain. That difference controls whether a simple count can distinguish the two values.",
+      "test_protocol": "Let 0 through 4 report y, x, x, y, y. Compare old x voters 012356 with faults 03 against old y voters 013456 with faults 01. Both include faulty 0. Replace 0 with 5 in the recovery group. Check which honest participant must now distinguish the cases.",
+      "proof_or_resource_obligation": "Prove that every honest old voter reports its actual vote, even if a repair or a timeout has intervened. Justify the fault outside the group in each proof branch. Show how to gather five reports without waiting forever in the branch where the excluded party is honest.",
+      "stop_criteria": "Stop if the rule infers a fault from delay, keeps the accused party among the five, or assumes a vote already fixed when a report can precede that vote.",
+      "cites": [
+        "orcaella",
+        "fast-byzantine-consensus",
+        "fast-smr",
+        "banyan"
+      ],
+      "submissions": [
+        "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
+        "82c90169-1fc0-46fc-9785-6b2e23631461",
+        "36d15460-c822-41a4-a07a-3b23262b03d1"
+      ],
+      "concepts": [
+        "recovery-threshold",
+        "excluded-fault",
+        "retained-evidence",
+        "indistinguishability",
+        "fast-path"
+      ]
+    },
+    {
+      "id": "wait-for-validation",
+      "title": "When can a party safely wait for validation of a recovered value?",
+      "state": "proof-obligation",
+      "hypothesis": "Recovery may identify a unique value before a particular receiver validates it. If only Byzantine participants proposed it and no honest participant validated it, the liveness assumptions do not force that event.",
+      "test_protocol": "Delay the last receiver’s validation while another honest participant returns the value. Then try the same recovery rule with a Byzantine proposal and no honest proposal or validation of that value. Identify the precise evidence that differs before waiting becomes mandatory.",
+      "proof_or_resource_obligation": "Prove proposal membership and local validation at each return. To justify a blocking wait, derive an honest proposal or validation from the actual messages, or prove another source of progress. When evidence is incomplete, check that any fallback preserves prior honest returns.",
+      "stop_criteria": "Stop if a local timeout is treated as permanent invalidity, a public predicate substitutes for the receiver’s validation, or one unverified relay is taken as evidence that an honest party validated.",
+      "cites": [
+        "ckps",
+        "dumbo-mvba",
+        "vaba"
+      ],
+      "submissions": [
+        "8621379f-c4bc-4740-9041-2f25a1527ee2",
+        "28602efb-5cf8-4227-88eb-7e34976bbb76",
+        "505094bd-b3fb-4253-8398-f8b06f015c7c"
+      ],
+      "concepts": [
+        "validation-spread",
+        "external-validity",
+        "origin-evidence",
+        "adoption",
+        "probabilistic-liveness"
+      ]
+    },
+    {
+      "id": "silent-witness",
+      "title": "Can a single target finish after two exchanges if two other parties withhold?",
+      "state": "active-lead",
+      "hypothesis": "An observer may receive four replies from peers who all saw seven openings. A silent peer can still be the honest participant whose eventual decision has to survive two other executions.",
+      "test_protocol": "Choose 6 as the target. Hide senders 0 and 1 from it. Change 0’s proposal and let 1 be the eventual witness. In the middle execution 0 and 6 are faulty. Show one pair of responders each opening and see whether 1 can still make progress. Try to replay its finite return with faults at the other pair, then exchange the pairs.",
+      "proof_or_resource_obligation": "Keep each honest opening compatible across the histories in which it occurs. Separate remote transfer depth from elapsed time and prove the middle execution has a fair extension with compatible validation, oracle results and supported choices.",
+      "stop_criteria": "Stop if the sender whose proposal changes is the only eligible witness, a signature or secret cannot be reproduced, or a reply needs a third remote transfer before the target can return.",
+      "cites": [
+        "fast-smr",
+        "fast-byzantine-consensus",
+        "mergeable-executions",
+        "easy-proofs"
+      ],
+      "submissions": [
+        "b94e35c4-e8f5-4d90-a2c5-adb8c146c557",
+        "82c90169-1fc0-46fc-9785-6b2e23631461",
+        "505094bd-b3fb-4253-8398-f8b06f015c7c"
+      ],
+      "concepts": [
+        "execution-merging",
+        "indistinguishability",
+        "communication-depth",
+        "silence",
+        "causal-paths"
       ]
     }
   ]

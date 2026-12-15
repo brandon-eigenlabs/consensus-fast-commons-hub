@@ -11,6 +11,7 @@ relations:
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/leader-election.md }
   - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: motivates, target: leads/wait-for-validation.md }
 ---
 
 # Asymptotically Optimal Validated Asynchronous Byzantine Agreement
@@ -36,6 +37,10 @@ Identify the information a later leader must preserve if some earlier proposal i
 ## Limits of the comparison
 
 Threshold signatures allow a short proof to travel between parties. A forwarded ConsensusFast packet establishes only the identity of its immediate sender.
+
+## Questions using this paper
+
+- [When can a party safely wait for validation of a recovered value?](../leads/wait-for-validation.md)
 
 ## Concepts
 

@@ -13,6 +13,7 @@ relations:
   - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: submissions/3cefc635.md }
   - { rel: related, target: submissions/4629e43b.md }
+  - { rel: related, target: submissions/cec3ed03.md }
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/neutral-report.md }
   - { rel: related, target: concepts/wire-encoding.md }
@@ -64,6 +65,7 @@ What did the sender vote for if it heard a different advertisement from the prim
 - [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
 - [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
 - [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
+- [cec3ed03 · Shorter backup votes and a marked retransmission](../submissions/cec3ed03.md) · rejected
 
 ## Nearby concepts
 

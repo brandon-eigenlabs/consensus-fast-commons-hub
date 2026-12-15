@@ -51,3 +51,7 @@ The same report from 5 and the same five votes can lead 3 and 6 to [different co
 ## Can a peer predict which reply will matter?
 
 [Switch the proposal](../priority.md#try) while keeping the peer’s list unchanged. [Which two histories must be replayable?](../priority.md#premise) With a single eligible leader, the [order comparison](../predict.md#orders) shows how the same success rate for each peer can give a different chance that anyone succeeds at all. The [calculation with seven leaders](../clipped.md) gives an upper estimate under stronger sampling assumptions.
+
+## Which evidence has to survive a return?
+
+A six-vote decision can leave [two conflicting possibilities](../counts.md#threshold) in a later set of five reports. A [direct advertisement](../counts.md#direct) tells the receiver when an additional honest reporter must exist. The [three executions](../two-flights.md#example) ask whether a single receiver can return in two flights while hearing from only four peers. The answer depends on which local observations the other honest parties can repeat. [Compare the guarantees required in earlier work](../recovery-reading.md#delays).

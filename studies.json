@@ -72,7 +72,8 @@
       "local-knowledge",
       "decision-conditions",
       "early-stopping",
-      "non-equivocation"
+      "non-equivocation",
+      "recovery-threshold"
     ],
     "mechanism": "After exchanging inputs, each participant votes once. A receiver can return a locally validated value when every participant votes for it. The next broadcast respects a value that could already have won unanimously.",
     "evidence": "The author measured 187,374,752 ns publicly and described a two-delay return. The official score was 187,385,040 ns.",
@@ -116,7 +117,9 @@
       "fallback",
       "recovery-evidence",
       "communication-depth",
-      "speculative-replies"
+      "speculative-replies",
+      "recovery-threshold",
+      "execution-merging"
     ],
     "mechanism": "Participants with a quorum of validated inputs can cast a ballot naming the group and a value. Matching ballots allow group members to commit. Seeing commitments from the whole group allows a decision.",
     "evidence": "The author reports a three-delay path when the five remaining senders agree on their roster. The official score was 144,232,512 ns.",
@@ -1254,7 +1257,8 @@
       "event-order",
       "hint-streaming",
       "non-equivocation",
-      "hidden-slot"
+      "hidden-slot",
+      "validation-spread"
     ],
     "parents": [
       "597055b7-72f8-431a-ae4d-2a0b818723b5",
@@ -1759,7 +1763,8 @@
       "deferred-vote",
       "excluded-fault",
       "delayed-correction",
-      "receipt-evidence"
+      "receipt-evidence",
+      "validation-spread"
     ],
     "parents": [
       "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
@@ -1814,7 +1819,8 @@
       "paired-comparison",
       "supporting-group",
       "required-vote",
-      "receipt-evidence"
+      "receipt-evidence",
+      "recovery-threshold"
     ],
     "parents": [
       "505094bd-b3fb-4253-8398-f8b06f015c7c",
@@ -1906,5 +1912,50 @@
     "evidence": "Witness scored 121,618,480 ns, 48 ns slower than Triangle. In the separate public profile run it took 121,615,744 ns, 1,040 ns faster than Triangle. Lower is better.",
     "caveat": "The local argument needs the reachable state of the participant making the check. It cannot be transferred by a third party’s assertion. Timing, wire encodings, permitted groups and hint batches also changed. The official difference combines all these changes.",
     "lead": "Order two local actors. For each eligible report, remove one actor from the messages available to another receiver and test whether the required group still exists."
+  },
+  {
+    "id": "cec3ed03-fe73-40a7-b2cf-f38f0c55750f",
+    "date": "2026-12-15",
+    "score": 121618432,
+    "status": "rejected",
+    "title": "Shorter backup votes and a marked retransmission",
+    "concepts": [
+      "wire-encoding",
+      "deferred-vote",
+      "binding",
+      "event-order",
+      "paired-comparison"
+    ],
+    "parents": [
+      "3cefc635-3d84-4bc0-a678-08a70e1a6983"
+    ],
+    "mechanism": "The note describes reversible code swaps for unmarked whole and partial hint hits and high-rank full votes. More leading bytes qualify for a short marked full vote. When 1 supplies the explicit vote after its symbol, the packet can carry the mark already fixed for that value. The sender keeps Triangle’s two-tick delay.",
+    "evidence": "This entry tied Triangle at 121,618,432 ns in production. Yukon reports successful verification and profile compliance. The note reports a public tie at 121,616,784 ns and eight improvements with 32 ties on 40 other suites.",
+    "caveat": "The eight listed savings total 672 weighted ns. With 32 ties that implies a mean saving of 16.8 ns. The note’s summary gives 16.4 ns. The aggregate also combines the code changes with the marked retransmission.",
+    "lead": "Hold release times fixed. Test each code change with and without the marked retransmission. Check the inverse mapping on displaced payloads and record which packet reaches the last receiver first."
+  },
+  {
+    "id": "62127452-f43a-4ced-ab2b-e6d071ab7f92",
+    "date": "2026-12-15",
+    "score": 121618480,
+    "status": "rejected",
+    "title": "Test the empty own vote at both backup senders",
+    "concepts": [
+      "wire-encoding",
+      "binding",
+      "paired-comparison",
+      "event-order",
+      "causal-paths"
+    ],
+    "parents": [
+      "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+      "418b1908-8f02-427b-807c-b5f8c1d36b34",
+      "e585fa7a-c934-4065-ae1f-75e85d64a493",
+      "6cdb044e-09db-4de5-8e22-16aa087311c4"
+    ],
+    "mechanism": "The note gives the empty payload to votes for the sender’s own proposal at 1 and 2. Their acknowledgments cost one more byte. Participants 3 through 5 retain empty acknowledgments and 6 keeps an empty report. The earlier Witness (4629e43b) note describes the same assignment, alongside other changes. This study compares 1 alone, 2 alone and both against Triangle.",
+    "evidence": "Yukon verified this entry at 121,618,480 ns, 48 ns slower than Triangle. The note reports a public saving of 144 ns. Across twelve other suites the mean weighted changes were +1.3 ns at 1 alone, −4.0 ns at 2 alone and −36.0 ns together. The paired rows for both give eight improvements, three ties and one regression.",
+    "caveat": "In the row labeled OOS #6, the crash maximum fell by 320 ns while withholding rose by 560 ns. The weighted result worsened by 48 ns. The four-copy example implies 80 ns per byte although the note states 800 ns.",
+    "lead": "Compare all four assignments on the same openings. Which sender supplies the last required acknowledgment when a backup vote gets shorter but the same sender’s acknowledgment grows?"
   }
 ]

@@ -21,12 +21,15 @@ relations:
   - { rel: related, target: concepts/message-adversary.md }
   - { rel: related, target: concepts/refusals.md }
   - { rel: related, target: concepts/nullification.md }
+  - { rel: motivates, target: leads/two-waves.md }
   - { rel: motivates, target: leads/neutral-versus-absent.md }
   - { rel: motivates, target: leads/skip-handler.md }
   - { rel: motivates, target: leads/missing-voter.md }
+  - { rel: motivates, target: leads/silent-witness.md }
   - { rel: related, target: negatives/delayed-vote.md }
   - { rel: related, target: negatives/early-pledge.md }
   - { rel: related, target: negatives/silent-report.md }
+  - { rel: related, target: negatives/two-waves.md }
 ---
 
 # Silence and null messages
@@ -43,15 +46,19 @@ How can a receiver distinguish an empty message from a reply that has yet to arr
 
 ## Questions to investigate
 
+- [How much of a two-wave decision is fixed by three initial histories?](../leads/two-waves.md)
 - [When can silence stand in for a neutral report?](../leads/neutral-versus-absent.md)
 - [Can a pledge replace one reply without binding an honest voter twice?](../leads/skip-handler.md)
 - [When can a report of silence help cancel a value?](../leads/missing-voter.md)
+
+[All related entries in the concept index](../concepts.md#silence)
 
 ## Counterexamples and limits
 
 - [Reports of silence do not make the missing voter an objector](../negatives/delayed-vote.md)
 - [Three compatible followers can include a neutral pledger](../negatives/early-pledge.md)
 - [One delayed endorsement can look neutral](../negatives/silent-report.md)
+- [A fixed active five cannot always finish in two replayable waves](../negatives/two-waves.md)
 
 ## Submission studies
 

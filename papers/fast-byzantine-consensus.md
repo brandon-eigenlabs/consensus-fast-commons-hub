@@ -13,8 +13,11 @@ relations:
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/indistinguishability.md }
+  - { rel: related, target: concepts/recovery-threshold.md }
   - { rel: motivates, target: leads/fast-rbc.md }
   - { rel: motivates, target: leads/two-waves.md }
+  - { rel: motivates, target: leads/recover-six-from-five.md }
+  - { rel: motivates, target: leads/silent-witness.md }
 ---
 
 # Revisiting Optimal Resilience of Fast Byzantine Consensus
@@ -45,9 +48,11 @@ The construction uses signatures and a partially synchronous leader model. Neith
 
 - [Does the broadcast optimism budget transfer?](../leads/fast-rbc.md)
 - [How much of a two-wave decision is fixed by three initial histories?](../leads/two-waves.md)
+- [Can five reports preserve a decision made from six votes?](../leads/recover-six-from-five.md)
+- [Can a single target finish after two exchanges if two other parties withhold?](../leads/silent-witness.md)
 
 ## Concepts
 
-[Optimistic decisions](../concepts/fast-path.md) · [Lower bounds](../concepts/lower-bounds.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Indistinguishable histories](../concepts/indistinguishability.md)
+[Optimistic decisions](../concepts/fast-path.md) · [Lower bounds](../concepts/lower-bounds.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md)
 
 [Bibliography](../data/bibliography.json) · [BibTeX](../data/bibliography.bib) · [CSL JSON](../data/bibliography.csl.json)

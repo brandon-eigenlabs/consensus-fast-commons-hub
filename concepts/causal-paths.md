@@ -13,6 +13,7 @@ relations:
   - { rel: related, target: submissions/3f2d46fd.md }
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/505094bd.md }
+  - { rel: related, target: submissions/62127452.md }
   - { rel: related, target: concepts/hidden-paths.md }
   - { rel: related, target: concepts/communication-depth.md }
   - { rel: related, target: concepts/local-knowledge.md }
@@ -28,6 +29,7 @@ relations:
   - { rel: motivates, target: leads/launch-margin.md }
   - { rel: motivates, target: leads/cancel-relay.md }
   - { rel: motivates, target: leads/observer-replay.md }
+  - { rel: motivates, target: leads/silent-witness.md }
   - { rel: related, target: negatives/cancel-overlap.md }
   - { rel: related, target: negatives/early-pledge.md }
   - { rel: related, target: negatives/timing-reversal.md }
@@ -68,6 +70,7 @@ Which earlier message changes a vote at the next checkpoint?
 - [3f2d46fd · Let the last two participants report early](../submissions/3f2d46fd.md) · rejected
 - [b5dd9db7 · Stagger the sharing and shorten two different reports](../submissions/b5dd9db7.md) · accepted
 - [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
+- [62127452 · Test the empty own vote at both backup senders](../submissions/62127452.md) · rejected
 
 ## Papers
 

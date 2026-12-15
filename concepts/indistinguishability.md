@@ -32,6 +32,9 @@ relations:
   - { rel: motivates, target: leads/neutral-versus-absent.md }
   - { rel: motivates, target: leads/missing-chain.md }
   - { rel: motivates, target: leads/observer-replay.md }
+  - { rel: motivates, target: leads/recover-six-from-five.md }
+  - { rel: motivates, target: leads/silent-witness.md }
+  - { rel: related, target: negatives/five-report-split.md }
   - { rel: related, target: negatives/silent-report.md }
   - { rel: related, target: negatives/absent-primary.md }
   - { rel: related, target: negatives/four-acks.md }
@@ -63,11 +66,11 @@ Can the same observer return the same value while two other observers see incomp
 
 ## Counterexamples and limits
 
+- [Five reports can hide incompatible decisions from six voters](../negatives/five-report-split.md)
 - [One delayed endorsement can look neutral](../negatives/silent-report.md)
 - [An early backup acknowledgment can conflict with unanimity](../negatives/absent-primary.md)
 - [A fixed missing acknowledgment leaves no universally safe roster](../negatives/four-acks.md)
 - [Two unrestricted switches admit conflicting supports](../negatives/switches.md)
-- [A fixed active five cannot always finish in two replayable waves](../negatives/two-waves.md)
 
 [All related entries in the concept index](../concepts.md#indistinguishability)
 

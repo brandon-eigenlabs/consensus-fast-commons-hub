@@ -30,7 +30,7 @@ Under the note’s majority and progress conditions, all participants learning a
 
 ## Where to check
 
-March 2000 note, `2–3, pp. 3–5, especially the distinction between one learner and all learners on p. 4.
+March 2000 note, §§2–3, pp. 3–5, especially the distinction between one learner and all learners on p. 4.
 
 ## Application to ConsensusFast
 

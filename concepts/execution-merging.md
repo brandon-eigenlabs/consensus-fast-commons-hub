@@ -4,11 +4,12 @@ title: "Merging executions"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["byz-generals", "easy-proofs", "mergeable-executions", "two-step-bounds"]
+cites: ["byz-generals", "easy-proofs", "mergeable-executions", "two-step-bounds", "fast-smr"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
   - { rel: related, target: tentative.md }
+  - { rel: related, target: submissions/82c90169.md }
   - { rel: related, target: concepts/indistinguishability.md }
   - { rel: related, target: concepts/causal-paths.md }
   - { rel: related, target: concepts/fault-sets.md }
@@ -17,6 +18,7 @@ relations:
   - { rel: related, target: concepts/hidden-slot.md }
   - { rel: motivates, target: leads/observer-replay.md }
   - { rel: motivates, target: leads/omitted-peer-evidence.md }
+  - { rel: motivates, target: leads/silent-witness.md }
   - { rel: related, target: negatives/predict-sixth.md }
 ---
 
@@ -36,10 +38,15 @@ Which messages into the group must be replayed before the observer can return?
 
 - [Which event could let 6 distinguish the two histories?](../leads/observer-replay.md)
 - [What evidence replaces the sixth peer’s response?](../leads/omitted-peer-evidence.md)
+- [Can a single target finish after two exchanges if two other parties withhold?](../leads/silent-witness.md)
 
 ## Counterexamples and limits
 
 - [One favorable prediction rarely covers all 21 runs](../negatives/predict-sixth.md)
+
+## Submission studies
+
+- [82c90169 · Decide inside a group when peers are silent](../submissions/82c90169.md) · accepted
 
 ## Papers
 
@@ -47,6 +54,7 @@ Which messages into the group must be replayed before the observer can return?
 - [Easy impossibility proofs for distributed consensus problems](../papers/easy-proofs.md) (1986)
 - [All Byzantine Agreement Problems Are Expensive](../papers/mergeable-executions.md) (2024)
 - [Brief Announcement: Revisiting Lower Bounds for Two-Step Consensus](../papers/two-step-bounds.md) (2025)
+- [Optimality and Trade-Offs in Fast BFT SMR](../papers/fast-smr.md) (2026)
 
 ## Nearby concepts
 

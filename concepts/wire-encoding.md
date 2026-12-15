@@ -44,6 +44,8 @@ relations:
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/e585fa7a.md }
   - { rel: related, target: submissions/505094bd.md }
+  - { rel: related, target: submissions/cec3ed03.md }
+  - { rel: related, target: submissions/62127452.md }
   - { rel: related, target: concepts/hint-streaming.md }
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/rank-ordering.md }

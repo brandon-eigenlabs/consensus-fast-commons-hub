@@ -1,0 +1,122 @@
+{
+  "words_per_case": 243,
+  "cases": [
+    {
+      "old_votes": 7,
+      "excluded_known_faults": 0,
+      "minimum_true": 3,
+      "maximum_rival": 2,
+      "separating_thresholds": [
+        3
+      ],
+      "ambiguous_reports": 0,
+      "first_ambiguous": null
+    },
+    {
+      "old_votes": 7,
+      "excluded_known_faults": 1,
+      "minimum_true": 4,
+      "maximum_rival": 1,
+      "separating_thresholds": [
+        2,
+        3,
+        4
+      ],
+      "ambiguous_reports": 0,
+      "first_ambiguous": null
+    },
+    {
+      "old_votes": 7,
+      "excluded_known_faults": 2,
+      "minimum_true": 5,
+      "maximum_rival": 0,
+      "separating_thresholds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "ambiguous_reports": 0,
+      "first_ambiguous": null
+    },
+    {
+      "old_votes": 6,
+      "excluded_known_faults": 0,
+      "minimum_true": 2,
+      "maximum_rival": 3,
+      "separating_thresholds": [],
+      "ambiguous_reports": 50,
+      "first_ambiguous": "-xxyy"
+    },
+    {
+      "old_votes": 6,
+      "excluded_known_faults": 1,
+      "minimum_true": 3,
+      "maximum_rival": 2,
+      "separating_thresholds": [
+        3
+      ],
+      "ambiguous_reports": 0,
+      "first_ambiguous": null
+    },
+    {
+      "old_votes": 6,
+      "excluded_known_faults": 2,
+      "minimum_true": 4,
+      "maximum_rival": 1,
+      "separating_thresholds": [
+        2,
+        3,
+        4
+      ],
+      "ambiguous_reports": 0,
+      "first_ambiguous": null
+    },
+    {
+      "old_votes": 5,
+      "excluded_known_faults": 0,
+      "minimum_true": 1,
+      "maximum_rival": 4,
+      "separating_thresholds": [],
+      "ambiguous_reports": 180,
+      "first_ambiguous": "---xy"
+    },
+    {
+      "old_votes": 5,
+      "excluded_known_faults": 1,
+      "minimum_true": 2,
+      "maximum_rival": 3,
+      "separating_thresholds": [],
+      "ambiguous_reports": 50,
+      "first_ambiguous": "-xxyy"
+    },
+    {
+      "old_votes": 5,
+      "excluded_known_faults": 2,
+      "minimum_true": 3,
+      "maximum_rival": 2,
+      "separating_thresholds": [
+        3
+      ],
+      "ambiguous_reports": 0,
+      "first_ambiguous": null
+    }
+  ],
+  "same_reports": {
+    "responders": "01234",
+    "reports": "yxxyy",
+    "hypotheses": [
+      {
+        "earlier": "x",
+        "faults": "03",
+        "earlier_voters": "012356"
+      },
+      {
+        "earlier": "y",
+        "faults": "01",
+        "earlier_voters": "013456"
+      }
+    ]
+  }
+}

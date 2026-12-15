@@ -4,7 +4,7 @@ title: "Possible fault sets"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["finwhale", "randomized-round-bound", "refined-quorums", "quorum-subsumption", "silence", "null-messages", "threshold-decomposition", "heterogeneous-paxos", "easy-proofs", "mergeable-executions"]
+cites: ["finwhale", "randomized-round-bound", "refined-quorums", "quorum-subsumption", "silence", "null-messages", "threshold-decomposition", "heterogeneous-paxos", "easy-proofs", "mergeable-executions", "orcaella"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -19,6 +19,7 @@ relations:
   - { rel: related, target: concepts/message-adversary.md }
   - { rel: related, target: concepts/excluded-fault.md }
   - { rel: related, target: concepts/execution-merging.md }
+  - { rel: related, target: concepts/recovery-threshold.md }
   - { rel: motivates, target: leads/two-histories.md }
   - { rel: motivates, target: leads/shared-row-budget.md }
   - { rel: motivates, target: leads/missing-chain.md }
@@ -72,4 +73,4 @@ Can two possible faulty pairs cover all identities shared by two fast sets and o
 
 ## Nearby concepts
 
-[Quorum families](../concepts/quorum-families.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Reusing a group report](../concepts/row-reuse.md) · [Hidden paths](../concepts/hidden-paths.md) · [Message adversaries](../concepts/message-adversary.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Merging executions](../concepts/execution-merging.md)
+[Quorum families](../concepts/quorum-families.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Reusing a group report](../concepts/row-reuse.md) · [Hidden paths](../concepts/hidden-paths.md) · [Message adversaries](../concepts/message-adversary.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Merging executions](../concepts/execution-merging.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md)

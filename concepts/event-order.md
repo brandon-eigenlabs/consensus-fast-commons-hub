@@ -35,6 +35,8 @@ relations:
   - { rel: related, target: submissions/e585fa7a.md }
   - { rel: related, target: submissions/418b1908.md }
   - { rel: related, target: submissions/d956fac3.md }
+  - { rel: related, target: submissions/cec3ed03.md }
+  - { rel: related, target: submissions/62127452.md }
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/progress-estimation.md }
   - { rel: related, target: concepts/input-pacing.md }
@@ -48,6 +50,7 @@ relations:
   - { rel: related, target: concepts/execution-merging.md }
   - { rel: related, target: concepts/delayed-correction.md }
   - { rel: related, target: concepts/receipt-evidence.md }
+  - { rel: related, target: concepts/validation-spread.md }
   - { rel: motivates, target: leads/callback-order.md }
   - { rel: motivates, target: leads/queue-depth.md }
   - { rel: motivates, target: leads/concentration.md }
@@ -115,4 +118,4 @@ Does a shorter upload move a message ahead of another handler, or does it only s
 
 ## Nearby concepts
 
-[Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Message delays](../concepts/communication-depth.md) · [Quorum load](../concepts/quorum-load.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Merging executions](../concepts/execution-merging.md) · [Delayed correction](../concepts/delayed-correction.md) · [Evidence of receipt](../concepts/receipt-evidence.md)
+[Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Message delays](../concepts/communication-depth.md) · [Quorum load](../concepts/quorum-load.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Merging executions](../concepts/execution-merging.md) · [Delayed correction](../concepts/delayed-correction.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Eventual spread of validation](../concepts/validation-spread.md)

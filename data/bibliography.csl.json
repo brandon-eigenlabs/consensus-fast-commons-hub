@@ -4884,5 +4884,144 @@
     "URL": "https://tik-old.ee.ethz.ch/file/2630cf3a7b5f0eafb2d7f4b36c3cb0e7/banyan.pdf#page=7",
     "DOI": "10.1145/3652892.3700788",
     "page": "494-507"
+  },
+  {
+    "id": "fast-smr",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Giridharan",
+        "given": "Neil"
+      },
+      {
+        "family": "Nguyen",
+        "given": "Minh Tung"
+      },
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Clement",
+        "given": "Allen"
+      },
+      {
+        "family": "Crooks",
+        "given": "Natacha"
+      },
+      {
+        "family": "Sutra",
+        "given": "Pierre"
+      }
+    ],
+    "title": "Optimality and Trade-Offs in Fast BFT SMR",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "40th International Symposium on Distributed Computing (DISC 2026)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol397-disc2026/LIPIcs.DISC.2026.6/LIPIcs.DISC.2026.6.pdf#page=12",
+    "DOI": "10.4230/LIPIcs.DISC.2026.6",
+    "page": "6:1-6:21",
+    "volume": "397",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "orcaella",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Kokoris-Kogias",
+        "given": "Lefteris"
+      },
+      {
+        "family": "Sonnino",
+        "given": "Alberto"
+      }
+    ],
+    "title": "Orcaella: Hybrid Fault Tolerance with Client-Selectable Finality Latency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2607.04789v1",
+    "URL": "https://arxiv.org/pdf/2607.04789v1#page=5",
+    "DOI": "10.48550/arXiv.2607.04789"
+  },
+  {
+    "id": "ckps",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Cachin",
+        "given": "Christian"
+      },
+      {
+        "family": "Kursawe",
+        "given": "Klaus"
+      },
+      {
+        "family": "Petzold",
+        "given": "Frank"
+      },
+      {
+        "family": "Shoup",
+        "given": "Victor"
+      }
+    ],
+    "title": "Secure and Efficient Asynchronous Broadcast Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology — CRYPTO 2001",
+    "URL": "https://www.shoup.net/papers/ckps.pdf#page=27",
+    "DOI": "10.1007/3-540-44647-8_31",
+    "page": "524-541",
+    "volume": "2139",
+    "collection-title": "Lecture Notes in Computer Science"
+  },
+  {
+    "id": "dumbo-mvba",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "Yuan"
+      },
+      {
+        "family": "Lu",
+        "given": "Zhenliang"
+      },
+      {
+        "family": "Tang",
+        "given": "Qiang"
+      },
+      {
+        "family": "Wang",
+        "given": "Guiling"
+      }
+    ],
+    "title": "Dumbo-MVBA: Optimal Multi-Valued Validated Asynchronous Byzantine Agreement, Revisited",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 39th Symposium on Principles of Distributed Computing",
+    "URL": "https://opencryptology.org/2020/842/versions/20260428T172000Z.pdf#page=22",
+    "DOI": "10.1145/3382734.3405707",
+    "page": "129-138"
   }
 ]

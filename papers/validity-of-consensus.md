@@ -10,6 +10,7 @@ relations:
   - { rel: derives-from, target: data/bibliography.json }
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/lower-bounds.md }
+  - { rel: related, target: concepts/validation-spread.md }
 ---
 
 # On the Validity of Consensus
@@ -38,6 +39,6 @@ The paper expresses validity through input configurations. ConsensusFast uses a 
 
 ## Concepts
 
-[External validity](../concepts/external-validity.md) · [Lower bounds](../concepts/lower-bounds.md)
+[External validity](../concepts/external-validity.md) · [Lower bounds](../concepts/lower-bounds.md) · [Eventual spread of validation](../concepts/validation-spread.md)
 
 [Bibliography](../data/bibliography.json) · [BibTeX](../data/bibliography.bib) · [CSL JSON](../data/bibliography.csl.json)

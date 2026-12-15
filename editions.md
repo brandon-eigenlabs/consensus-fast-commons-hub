@@ -4,6 +4,14 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 022 · Recovering a possible decision
+
+- [Vary five reports](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/022/#recover) from a possible six-vote decision. Count how many prior values still fit and [why a fault outside matters](counts.md#threshold). With a [direct primary advertisement](counts.md#direct), a conflict can justify waiting. [Without one](counts.md#absent), a sixth report might never arrive.
+- [Compare the fast guarantees](recovery-reading.md#delays) of [Kuznetsov and colleagues](papers.md#fast-byzantine-consensus), [Giridharan and colleagues](papers.md#fast-smr) and [Orcaella](papers.md#orcaella). Separate [proof of a proposal, local validation and eventual spread](recovery-reading.md#validation) using [CKPS](papers.md#ckps) and [Dumbo-MVBA](papers.md#dumbo-mvba).
+- [Can a single receiver finish in two flights?](two-flights.md#example) Change the silent senders’ roles and [enumerate 100,800 comparisons](two-flights.md#repeat). The replay is conditional on the opening and continuation assumptions.
+- [Recompute the changes for two encoding experiments](packet-costs.md). A shorter vote can make an acknowledgment longer. A single suite can improve in one scenario and still lose.
+- The [ledger](index.md) covers 349 submissions through 22:30 UTC on 15 December 2026. The current leader is [3cefc635](index.md#s-3cefc635) at 121,618,432 ns. The exercises establish no new benchmark score.
+
 ## Edition 021 · What can a hint predict?
 
 - [Change the hidden proposal](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/021/#priority) before any peer can respond. [Follow the argument](priority.md#premise) from one receiver to all 21 pairs. The estimate below 400 ns is conditional on the replay and sampling assumptions, and applies only to expected savings in the weighted honest-behaving scenario.

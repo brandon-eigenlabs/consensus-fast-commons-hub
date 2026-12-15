@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-15T21:59:28Z",
+  "as_of": "2026-12-15T22:30:08Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "entries": [
@@ -462,7 +462,8 @@
       "transfer_status": "foundational",
       "concepts": [
         "external-validity",
-        "lower-bounds"
+        "lower-bounds",
+        "validation-spread"
       ],
       "relevance": "Construct two histories with the same local observations and different honest proposals. Determine whether a proposed rule assumes honest origin or unanimity beyond the local validation required here.",
       "limitations": "The paper expresses validity through input configurations. ConsensusFast uses a changing set of validation events and makes an explicit exception for the single honest participant at f = 0.",
@@ -495,7 +496,8 @@
         "lower-bounds",
         "quorum-intersection",
         "recovery-evidence",
-        "indistinguishability"
+        "indistinguishability",
+        "recovery-threshold"
       ],
       "relevance": "Substituting f = 2 gives seven participants for t = 1 and nine for t = 2. Examine how a later leader accounts for evidence that only a subset observed on the fast path.",
       "limitations": "The construction uses signatures and a partially synchronous leader model. Neither the lower bound’s execution class nor the paper’s validity rules coincide with the frozen asynchronous challenge.",
@@ -3562,7 +3564,7 @@
       },
       "locators": [
         {
-          "location": "March 2000 note, `2–3, pp. 3–5, especially the distinction between one learner and all learners on p. 4.",
+          "location": "March 2000 note, §§2–3, pp. 3–5, especially the distinction between one learner and all learners on p. 4.",
           "claim": "Under the note’s majority and progress conditions, all participants learning a decision takes at least two message delays. If every majority has at least three members, even one participant needs two. The argument compares what a sender knows with what a recipient could know in a partition."
         }
       ],
@@ -4291,7 +4293,8 @@
         "recovery-evidence",
         "quorum-families",
         "retained-evidence",
-        "supporting-group"
+        "supporting-group",
+        "recovery-threshold"
       ],
       "relevance": "For each five-sender recovery view, retain every group that could have justified an earlier return. For a pair supporting different values, identify a common participant whose actual evidence would have to conflict. Count a report that can serve either group separately from a vote.",
       "limitations": "The paper permits crash and recovery failures. Its acceptors vote at most once per round. In the Byzantine setting a single shared identity can equivocate, and an honest report can omit the value.",
@@ -4904,6 +4907,143 @@
       ],
       "relevance": "For n = 7, f = 2 and p = 1, the threshold is six votes including the proposer’s vote. This is a concrete way a proposer can reach a threshold with five peer votes. Trace what a lagging replica can verify about the rank-zero proposal and about competing votes before reusing that count.",
       "limitations": "Banyan uses a shared beacon, signed blocks, transferable evidence and partial synchrony. Its rank is assigned to a proposer. The priority model ranks proposals partly hidden among private validations. Six votes in Banyan do not establish that the same reply can be omitted in a signature-free replay.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "fast-smr",
+      "title": "Optimality and Trade-Offs in Fast BFT SMR",
+      "authors": [
+        "Neil Giridharan",
+        "Minh Tung Nguyen",
+        "Ittai Abraham",
+        "Allen Clement",
+        "Natacha Crooks",
+        "Pierre Sutra"
+      ],
+      "year": 2026,
+      "venue": "DISC 2026, LIPIcs 397, article 6",
+      "identifiers": {
+        "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol397-disc2026/LIPIcs.DISC.2026.6/LIPIcs.DISC.2026.6.pdf#page=12",
+        "doi": "10.4230/LIPIcs.DISC.2026.6"
+      },
+      "locators": [
+        {
+          "location": "DISC 2026, pp. 6:1–6:21. See §2 and Definitions 2–4 on pp. 6:3–6:4, then Theorem 7 and Worlds 1, 5 and 3 on pp. 6:12–6:14.",
+          "claim": "After stabilization every correct replica must execute each valid conflict-free command from a correct client within two message delays. For this deterministic replication task Theorem 7 requires at least 5f + 1 replicas. The two outer executions let a faulty group send during the first round before it stops."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "fast-path",
+        "lower-bounds",
+        "execution-merging",
+        "communication-depth",
+        "network-assumptions"
+      ],
+      "relevance": "Draw the first messages from each supposedly silent sender. Then mark the party whose early result has to survive in a second execution. A sender that stops at the first delay can already have influenced every later report.",
+      "limitations": "The argument uses eventual execution and a common order for two conflicting commands. ConsensusFast selects one proposed value. Its safety proof has no timing assumption and its liveness requirement gives no two-delay deadline for every correct party. The proof therefore supplies no eleven-participant minimum here.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "orcaella",
+      "title": "Orcaella: Hybrid Fault Tolerance with Client-Selectable Finality Latency",
+      "authors": [
+        "Lefteris Kokoris-Kogias",
+        "Alberto Sonnino"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint 2607.04789v1",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2607.04789v1#page=5",
+        "doi": "10.48550/arXiv.2607.04789",
+        "arxiv": "2607.04789v1"
+      },
+      "locators": [
+        {
+          "location": "Version 1, §II on PDF p. 2 and §IV on p. 5. See the vote-counting restriction immediately before Theorem 1 and the three inequalities in its proof.",
+          "claim": "In the authors’ template, q matching votes suffice for a fast commit. Recovery collects q reports and must carry forward any digest meeting its threshold k. Combining the liveness, reachability and exclusivity constraints gives n ≥ 5f + 3c + 1 with f Byzantine faults and c additional crash faults."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "fast-path",
+        "recovery-evidence",
+        "quorum-intersection",
+        "fault-sets",
+        "excluded-fault",
+        "lower-bounds",
+        "recovery-threshold"
+      ],
+      "relevance": "Separate two counts at recovery. How many reports must repeat a possible earlier decision, and how many may name its rival? Recompute both when six votes can decide, five reports suffice for recovery and a proven fault lies outside those five.",
+      "limitations": "This result concerns a particular view change under partial synchrony. A participant silent on a measured fast path can still equivocate in a safety execution. Reclassifying two Byzantine faults as two crash-only faults would discard those executions.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "ckps",
+      "title": "Secure and Efficient Asynchronous Broadcast Protocols",
+      "authors": [
+        "Christian Cachin",
+        "Klaus Kursawe",
+        "Frank Petzold",
+        "Victor Shoup"
+      ],
+      "year": 2001,
+      "venue": "CRYPTO 2001, LNCS 2139",
+      "identifiers": {
+        "url": "https://www.shoup.net/papers/ckps.pdf#page=27",
+        "doi": "10.1007/3-540-44647-8_31"
+      },
+      "locators": [
+        {
+          "location": "CRYPTO 2001, pp. 524–541. In the linked full text see §4.1 on PDF pp. 27–28, Protocol VBA on p. 30 and Theorem 8 on p. 31.",
+          "claim": "External validity checks a value and proof against a common predicate. Integrity separately requires that a decided pair came from a proposal when everyone followed the protocol. Theorem 8 builds multivalued agreement for n > 3t using biased binary agreement and verifiable consistent broadcast."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "external-validity",
+        "origin-evidence",
+        "protocol-refinement",
+        "reliable-broadcast",
+        "adoption",
+        "validation-spread"
+      ],
+      "relevance": "For each candidate return, identify the earlier proposal in the abstract history and the returning party’s own validation. A proof that any receiver can check need not establish either event. Conversely, a proposal in this history can come from a Byzantine participant.",
+      "limitations": "The paper allows negligible failure probability and its integrity clause assumes all parties follow the protocol. ConsensusFast requires both history facts for every honest return even with Byzantine behavior. Its probability allowance concerns termination.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "dumbo-mvba",
+      "title": "Dumbo-MVBA: Optimal Multi-Valued Validated Asynchronous Byzantine Agreement, Revisited",
+      "authors": [
+        "Yuan Lu",
+        "Zhenliang Lu",
+        "Qiang Tang",
+        "Guiling Wang"
+      ],
+      "year": 2020,
+      "venue": "ACM PODC 2020",
+      "identifiers": {
+        "url": "https://opencryptology.org/2020/842/versions/20260428T172000Z.pdf#page=22",
+        "doi": "10.1145/3382734.3405707"
+      },
+      "locators": [
+        {
+          "location": "PODC 2020, pp. 129–138. In the linked full version see Definition 1 on PDF p. 8, the recovery guarantee on p. 14, Algorithm 4 lines 5–12 on p. 22 and Lemma 9 on p. 24.",
+          "claim": "The parties elect a dispersal instance and run binary agreement on whether to recover it. Even after they reconstruct a common value, Algorithm 4 checks the external predicate before returning. A lock can support reconstruction without guaranteeing an acceptable value."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "external-validity",
+        "dispersal",
+        "adoption",
+        "probabilistic-liveness",
+        "protocol-refinement",
+        "validation-spread"
+      ],
+      "relevance": "For a fast path that fixes a group or a reference before learning the value, separate reconstruction from permission to return. Identify one honest proposal or validation that triggers eventual validation by all honest parties. A node still needs its own validation at return time.",
+      "limitations": "The algorithm uses a common predicate and allows negligible failure. A failed local test here may mean that a validation event is delayed. Skipping to another candidate on that evidence could split honest parties after one has already returned.",
       "verified_at": "2026-12-15"
     }
   ]

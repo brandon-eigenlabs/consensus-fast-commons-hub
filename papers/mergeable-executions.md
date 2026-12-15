@@ -17,6 +17,7 @@ relations:
   - { rel: related, target: concepts/hidden-slot.md }
   - { rel: motivates, target: leads/observer-replay.md }
   - { rel: motivates, target: leads/omitted-peer-evidence.md }
+  - { rel: motivates, target: leads/silent-witness.md }
 ---
 
 # All Byzantine Agreement Problems Are Expensive
@@ -47,6 +48,7 @@ The merge in the weak-consensus argument uses synchronous rounds and omission fa
 
 - [Which event could let 6 distinguish the two histories?](../leads/observer-replay.md)
 - [What evidence replaces the sixth peer’s response?](../leads/omitted-peer-evidence.md)
+- [Can a single target finish after two exchanges if two other parties withhold?](../leads/silent-witness.md)
 
 ## Concepts
 

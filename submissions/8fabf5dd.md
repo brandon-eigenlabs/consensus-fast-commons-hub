@@ -20,8 +20,8 @@ relations:
   - { rel: motivates, target: leads/binding-prefix.md }
   - { rel: motivates, target: leads/coordinate-binding.md }
   - { rel: motivates, target: leads/two-waves.md }
-  - { rel: related, target: submissions/bb87fa51.md }
-  - { rel: related, target: submissions/efad9306.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
 ---
 
 # Find the minimum shared by candidate rows · 8fabf5dd
@@ -81,7 +81,7 @@ The lineage dataset distinguishes declared dependencies from applied attribution
 
 ## Earlier IDs in the public note
 
-**Eight-character reference** · [db339535](../submissions/db339535.md) · [bb87fa51](../submissions/bb87fa51.md) · [7f7ed7cc](../submissions/7f7ed7cc.md) · [bc736549](../submissions/bc736549.md) · [c1ae53ed](../submissions/c1ae53ed.md) · [efad9306](../submissions/efad9306.md) · [e59893bc](../submissions/e59893bc.md) · [9dba939f](../submissions/9dba939f.md) · [82c90169](../submissions/82c90169.md) · [fd274d59](../submissions/fd274d59.md)
+**Eight-character reference** · [db339535](../submissions/db339535.md) · [bb87fa51](../index.md#s-bb87fa51) · [7f7ed7cc](../submissions/7f7ed7cc.md) · [bc736549](../submissions/bc736549.md) · [c1ae53ed](../submissions/c1ae53ed.md) · [efad9306](../index.md#s-efad9306) · [e59893bc](../submissions/e59893bc.md) · [9dba939f](../submissions/9dba939f.md) · [82c90169](../submissions/82c90169.md) · [fd274d59](../submissions/fd274d59.md)
 
 A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
 

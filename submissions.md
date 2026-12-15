@@ -4,7 +4,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-83 curated case studies from [the 347-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+85 curated case studies from [the 349-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -91,6 +91,8 @@
 | [`d956fac3`](submissions.md#s-d956fac3) | Vary backup delays with the first two or three advertisements | 121,622,384 | rejected |
 | [`3cefc635`](submissions.md#s-3cefc635) | Triangle gives one report three possible groups | 121,618,432 | accepted |
 | [`4629e43b`](submissions.md#s-4629e43b) | Witness lets a designated voter check one report locally | 121,618,480 | rejected |
+| [`cec3ed03`](submissions.md#s-cec3ed03) | Shorter backup votes and a marked retransmission | 121,618,432 | rejected |
+| [`62127452`](submissions.md#s-62127452) | Test the empty own vote at both backup senders | 121,618,480 | rejected |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -158,7 +160,7 @@ Earlier work · [`8621379f`](submissions.md#s-8621379f) · [`f6ff342b`](index.md
 
 **Test** — Can the same votes constrain a fallback choice without another round of messages?
 
-[Communication depth](concepts.md#communication-depth) · [Decision conditions](concepts.md#decision-conditions) · [Early stopping](concepts.md#early-stopping) · [External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Local knowledge](concepts.md#local-knowledge) · [Non equivocation](concepts.md#non-equivocation) · [Recovery evidence](concepts.md#recovery-evidence)
+[Communication depth](concepts.md#communication-depth) · [Decision conditions](concepts.md#decision-conditions) · [Early stopping](concepts.md#early-stopping) · [External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Local knowledge](concepts.md#local-knowledge) · [Non equivocation](concepts.md#non-equivocation) · [Recovery evidence](concepts.md#recovery-evidence) · [Recovery threshold](concepts.md#recovery-threshold)
 
 Earlier work · [`e59893bc`](index.md#s-e59893bc)
 
@@ -196,7 +198,7 @@ Followed by · [`82c90169`](submissions.md#s-82c90169)
 
 **Test** — What should a ballot carry so that different input tables can still support a common value?
 
-[Communication depth](concepts.md#communication-depth) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Speculative replies](concepts.md#speculative-replies)
+[Communication depth](concepts.md#communication-depth) · [Execution merging](concepts.md#execution-merging) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Recovery threshold](concepts.md#recovery-threshold) · [Speculative replies](concepts.md#speculative-replies)
 
 Earlier work · [`fd274d59`](submissions.md#s-fd274d59) · [`ddf5b2f8`](index.md#s-ddf5b2f8)
 
@@ -1127,7 +1129,7 @@ Followed by · [`7922cfab`](submissions.md#s-7922cfab)
 
 **Test** — Use the same sender prefix with and without family recognition. Record whether the second receiver can advance before the next proposal. Compare the actual acknowledgement queue and test the sensitivity to arrival offsets.
 
-[Event order](concepts.md#event-order) · [Hidden slot](concepts.md#hidden-slot) · [Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Non equivocation](concepts.md#non-equivocation) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Timing margin](concepts.md#timing-margin)
+[Event order](concepts.md#event-order) · [Hidden slot](concepts.md#hidden-slot) · [Hint streaming](concepts.md#hint-streaming) · [Intersecting families](concepts.md#intersecting-families) · [Non equivocation](concepts.md#non-equivocation) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Timing margin](concepts.md#timing-margin) · [Validation spread](concepts.md#validation-spread)
 
 Earlier work · [`597055b7`](submissions.md#s-597055b7) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`5be852ee`](submissions.md#s-5be852ee) · [`68086856`](submissions.md#s-68086856) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091) · [`45176d76`](submissions.md#s-45176d76) · [`30d31164`](submissions.md#s-30d31164)
 
@@ -1431,7 +1433,7 @@ Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`ac2d77a2`](submissions.md#s-ac2d77a2)
 
-Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`418b1908`](submissions.md#s-418b1908)
+Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`418b1908`](submissions.md#s-418b1908) · [`62127452`](submissions.md#s-62127452)
 
 <a name="s-3f2d46fd"></a>
 ## Let the last two participants report early
@@ -1505,7 +1507,7 @@ Followed by · [`505094bd`](submissions.md#s-505094bd) · [`418b1908`](submissio
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`28602efb`](submissions.md#s-28602efb) · [`597055b7`](submissions.md#s-597055b7)
 
-Followed by · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissions.md#s-36d15460) · [`4629e43b`](submissions.md#s-4629e43b)
+Followed by · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissions.md#s-36d15460) · [`4629e43b`](submissions.md#s-4629e43b) · [`62127452`](submissions.md#s-62127452)
 
 <a name="s-505094bd"></a>
 ## Defer a vote’s value and repair a possible disagreement
@@ -1520,7 +1522,7 @@ Followed by · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissio
 
 **Test** — Use three cases for a terminal report from another follower. It can be absent, neutral or explicitly marked. Count which pairs still permit recovery of a dissenting value after a shortcut.
 
-[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Deferred vote](concepts.md#deferred-vote) · [Delayed correction](concepts.md#delayed-correction) · [Equivocation](concepts.md#equivocation) · [Excluded fault](concepts.md#excluded-fault) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Silence](concepts.md#silence) · [Wire encoding](concepts.md#wire-encoding)
+[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Deferred vote](concepts.md#deferred-vote) · [Delayed correction](concepts.md#delayed-correction) · [Equivocation](concepts.md#equivocation) · [Excluded fault](concepts.md#excluded-fault) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Silence](concepts.md#silence) · [Validation spread](concepts.md#validation-spread) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`a7704e29`](submissions.md#s-a7704e29) · [`6e19a967`](submissions.md#s-6e19a967)
 
@@ -1543,6 +1545,8 @@ Followed by · [`36d15460`](submissions.md#s-36d15460) · [`3cefc635`](submissio
 
 Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`6cdb044e`](submissions.md#s-6cdb044e)
 
+Followed by · [`62127452`](submissions.md#s-62127452)
+
 <a name="s-36d15460"></a>
 ## Count a deferred vote when the group omits the primary
 
@@ -1556,7 +1560,7 @@ Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissi
 
 **Test** — Try admitting the primary together with the deferred vote. Identify all three shared positions in two groups with faulty 0 and 2. Which honest message could still force the values to match?
 
-[Ack binding](concepts.md#ack-binding) · [Adoption](concepts.md#adoption) · [Deferred vote](concepts.md#deferred-vote) · [Excluded fault](concepts.md#excluded-fault) · [Origin evidence](concepts.md#origin-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Protocol refinement](concepts.md#protocol-refinement) · [Quorum intersection](concepts.md#quorum-intersection) · [Receipt evidence](concepts.md#receipt-evidence) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
+[Ack binding](concepts.md#ack-binding) · [Adoption](concepts.md#adoption) · [Deferred vote](concepts.md#deferred-vote) · [Excluded fault](concepts.md#excluded-fault) · [Origin evidence](concepts.md#origin-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Protocol refinement](concepts.md#protocol-refinement) · [Quorum intersection](concepts.md#quorum-intersection) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery threshold](concepts.md#recovery-threshold) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`505094bd`](submissions.md#s-505094bd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`6e19a967`](submissions.md#s-6e19a967)
 
@@ -1596,7 +1600,7 @@ Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
 Earlier work · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53)
 
-Followed by · [`4629e43b`](submissions.md#s-4629e43b)
+Followed by · [`4629e43b`](submissions.md#s-4629e43b) · [`cec3ed03`](submissions.md#s-cec3ed03) · [`62127452`](submissions.md#s-62127452)
 
 <a name="s-4629e43b"></a>
 ## Witness lets a designated voter check one report locally
@@ -1614,6 +1618,40 @@ Followed by · [`4629e43b`](submissions.md#s-4629e43b)
 [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Local knowledge](concepts.md#local-knowledge) · [Origin evidence](concepts.md#origin-evidence) · [Priority order](concepts.md#priority-order) · [Protocol refinement](concepts.md#protocol-refinement) · [Receipt evidence](concepts.md#receipt-evidence) · [Required vote](concepts.md#required-vote) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd) · [`e585fa7a`](submissions.md#s-e585fa7a)
+
+<a name="s-cec3ed03"></a>
+## Shorter backup votes and a marked retransmission
+
+[cec3ed03-fe73-40a7-b2cf-f38f0c55750f](index.md#s-cec3ed03) · 2026-12-15 · rejected · 121,618,432 ns officially · Source not linked
+
+**Mechanism** — The note describes reversible code swaps for unmarked whole and partial hint hits and high-rank full votes. More leading bytes qualify for a short marked full vote. When 1 supplies the explicit vote after its symbol, the packet can carry the mark already fixed for that value. The sender keeps Triangle’s two-tick delay.
+
+**Evidence** — This entry tied Triangle at 121,618,432 ns in production. Yukon reports successful verification and profile compliance. The note reports a public tie at 121,616,784 ns and eight improvements with 32 ties on 40 other suites.
+
+**Caveat** — The eight listed savings total 672 weighted ns. With 32 ties that implies a mean saving of 16.8 ns. The note’s summary gives 16.4 ns. The aggregate also combines the code changes with the marked retransmission.
+
+**Test** — Hold release times fixed. Test each code change with and without the marked retransmission. Check the inverse mapping on displaced payloads and record which packet reaches the last receiver first.
+
+[Binding](concepts.md#binding) · [Deferred vote](concepts.md#deferred-vote) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`3cefc635`](submissions.md#s-3cefc635)
+
+<a name="s-62127452"></a>
+## Test the empty own vote at both backup senders
+
+[62127452-f43a-4ced-ab2b-e6d071ab7f92](index.md#s-62127452) · 2026-12-15 · rejected · 121,618,480 ns officially · Source not linked
+
+**Mechanism** — The note gives the empty payload to votes for the sender’s own proposal at 1 and 2. Their acknowledgments cost one more byte. Participants 3 through 5 retain empty acknowledgments and 6 keeps an empty report. The earlier Witness (4629e43b) note describes the same assignment, alongside other changes. This study compares 1 alone, 2 alone and both against Triangle.
+
+**Evidence** — Yukon verified this entry at 121,618,480 ns, 48 ns slower than Triangle. The note reports a public saving of 144 ns. Across twelve other suites the mean weighted changes were +1.3 ns at 1 alone, −4.0 ns at 2 alone and −36.0 ns together. The paired rows for both give eight improvements, three ties and one regression.
+
+**Caveat** — In the row labeled OOS #6, the crash maximum fell by 320 ns while withholding rose by 560 ns. The weighted result worsened by 48 ns. The four-copy example implies 80 ns per byte although the note states 800 ns.
+
+**Test** — Compare all four assignments on the same openings. Which sender supplies the last required acknowledgment when a backup vote gets shorter but the same sender’s acknowledgment grows?
+
+[Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`418b1908`](submissions.md#s-418b1908) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`6cdb044e`](submissions.md#s-6cdb044e)
 
 ---
 

@@ -15,6 +15,7 @@ relations:
   - { rel: related, target: concepts/leader-election.md }
   - { rel: related, target: concepts/rank-conditioning.md }
   - { rel: motivates, target: leads/omitted-peer-evidence.md }
+  - { rel: motivates, target: leads/recover-six-from-five.md }
 ---
 
 # Banyan: Fast Rotating Leader BFT
@@ -44,6 +45,7 @@ Banyan uses a shared beacon, signed blocks, transferable evidence and partial sy
 ## Questions using this paper
 
 - [What evidence replaces the sixth peer’s response?](../leads/omitted-peer-evidence.md)
+- [Can five reports preserve a decision made from six votes?](../leads/recover-six-from-five.md)
 
 ## Concepts
 

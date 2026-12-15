@@ -4,7 +4,7 @@ title: "Excluding a known fault"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["threshold-decomposition", "heterogeneous-paxos"]
+cites: ["threshold-decomposition", "heterogeneous-paxos", "orcaella"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -16,7 +16,10 @@ relations:
   - { rel: related, target: concepts/local-knowledge.md }
   - { rel: related, target: concepts/non-equivocation.md }
   - { rel: related, target: concepts/deferred-vote.md }
+  - { rel: related, target: concepts/recovery-threshold.md }
   - { rel: motivates, target: leads/known-outside.md }
+  - { rel: motivates, target: leads/recover-six-from-five.md }
+  - { rel: related, target: negatives/five-report-split.md }
   - { rel: related, target: negatives/inside-primary.md }
 ---
 
@@ -35,9 +38,11 @@ If the disputed vote is genuine and disagrees with the receiver, which other par
 ## Questions to investigate
 
 - [What if the deferred voter heard another primary advertisement?](../leads/known-outside.md)
+- [Can five reports preserve a decision made from six votes?](../leads/recover-six-from-five.md)
 
 ## Counterexamples and limits
 
+- [Five reports can hide incompatible decisions from six voters](../negatives/five-report-split.md)
 - [An unresolved symbol and the primary can use up the entire intersection](../negatives/inside-primary.md)
 
 ## Submission studies
@@ -49,7 +54,8 @@ If the disputed vote is genuine and disagrees with the receiver, which other par
 
 - [Verification of Threshold-Based Distributed Algorithms by Decomposition to Decidable Logics](../papers/threshold-decomposition.md) (2019)
 - [Heterogeneous Paxos: Technical Report](../papers/heterogeneous-paxos.md) (2020)
+- [Orcaella: Hybrid Fault Tolerance with Client-Selectable Finality Latency](../papers/orcaella.md) (2026)
 
 ## Nearby concepts
 
-[Possible fault sets](../concepts/fault-sets.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Local knowledge](../concepts/local-knowledge.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Deferred votes](../concepts/deferred-vote.md)
+[Possible fault sets](../concepts/fault-sets.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Local knowledge](../concepts/local-knowledge.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Deferred votes](../concepts/deferred-vote.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md)

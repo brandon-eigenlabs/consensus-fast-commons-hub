@@ -4,7 +4,7 @@ title: "Message delays"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["paired-witness-broadcast", "dgv-best-case", "fab-paxos", "bosco", "authenticated-good-case", "hydrangea", "hydrozoan", "sbft", "adaptive-mvba", "index-coding", "message-adversary", "cost-deciding", "mbrb-steps", "lifeline", "near-stopping", "black-marlin", "minicast-rounds", "scalable-accountability", "oblivious-adversaries", "two-step-bounds", "flutter"]
+cites: ["paired-witness-broadcast", "dgv-best-case", "fab-paxos", "bosco", "authenticated-good-case", "hydrangea", "hydrozoan", "sbft", "adaptive-mvba", "index-coding", "message-adversary", "cost-deciding", "mbrb-steps", "lifeline", "near-stopping", "black-marlin", "minicast-rounds", "scalable-accountability", "oblivious-adversaries", "two-step-bounds", "flutter", "fast-smr"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -25,6 +25,7 @@ relations:
   - { rel: motivates, target: leads/last-sender.md }
   - { rel: motivates, target: leads/queue-depth.md }
   - { rel: motivates, target: leads/delivery-gap.md }
+  - { rel: motivates, target: leads/silent-witness.md }
   - { rel: related, target: negatives/two-waves.md }
 ---
 
@@ -46,6 +47,8 @@ Does the last reply depend on a remote response or only on an opening message?
 - [Can a receiver finish without a third message from one active sender?](../leads/last-sender.md)
 - [Which earlier receipt changes the slowest receiver?](../leads/queue-depth.md)
 - [Which participant actually sets the time of the last return?](../leads/delivery-gap.md)
+
+[All related entries in the concept index](../concepts.md#communication-depth)
 
 ## Counterexamples and limits
 

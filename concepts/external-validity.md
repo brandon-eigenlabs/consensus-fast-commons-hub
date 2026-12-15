@@ -4,7 +4,7 @@ title: "External validity"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["hash-ext", "vaba", "fin", "asynchronous-core-set", "validity-of-consensus", "reducer", "connected-consensus", "abel", "ocior", "prioritized", "network-agnostic-validity", "lifeline", "asymmetric-bosco", "fast-tendermint", "common-case"]
+cites: ["hash-ext", "vaba", "fin", "asynchronous-core-set", "validity-of-consensus", "reducer", "connected-consensus", "abel", "ocior", "prioritized", "network-agnostic-validity", "lifeline", "asymmetric-bosco", "fast-tendermint", "common-case", "ckps", "dumbo-mvba"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -25,11 +25,14 @@ relations:
   - { rel: related, target: concepts/confusability.md }
   - { rel: related, target: concepts/adoption.md }
   - { rel: related, target: concepts/origin-evidence.md }
+  - { rel: related, target: concepts/validation-spread.md }
   - { rel: motivates, target: leads/collision.md }
   - { rel: motivates, target: leads/priority-coverage.md }
   - { rel: motivates, target: leads/coordinate-binding.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
+  - { rel: motivates, target: leads/wait-for-validation.md }
+  - { rel: related, target: negatives/missing-validation.md }
   - { rel: related, target: negatives/fragments.md }
 ---
 
@@ -56,6 +59,7 @@ Could a voter name a value it has yet to validate? What permits it to return tha
 
 ## Counterexamples and limits
 
+- [A unique possibility need not have an honest validator](../negatives/missing-validation.md)
 - [One common coordinate cannot bind a line](../negatives/fragments.md)
 
 ## Submission studies
@@ -80,4 +84,4 @@ Could a voter name a value it has yet to validate? What permits it to return tha
 
 ## Nearby concepts
 
-[Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Wire encoding](../concepts/wire-encoding.md) · [Confusability](../concepts/confusability.md) · [Adopting a preference](../concepts/adoption.md) · [Evidence of origin](../concepts/origin-evidence.md)
+[Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Wire encoding](../concepts/wire-encoding.md) · [Confusability](../concepts/confusability.md) · [Adopting a preference](../concepts/adoption.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Eventual spread of validation](../concepts/validation-spread.md)

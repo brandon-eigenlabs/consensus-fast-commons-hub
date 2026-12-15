@@ -29,6 +29,8 @@ relations:
   - { rel: related, target: submissions/418b1908.md }
   - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: submissions/d956fac3.md }
+  - { rel: related, target: submissions/cec3ed03.md }
+  - { rel: related, target: submissions/62127452.md }
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/progress-estimation.md }

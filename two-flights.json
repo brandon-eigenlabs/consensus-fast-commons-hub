@@ -1,0 +1,53 @@
+{
+  "counts": {
+    "checked_splits": 100800,
+    "crash_audiences": 21,
+    "crash_observer_choices": 105,
+    "observer_and_proposal_owner_choices": 11760,
+    "observer_partner_witness_choices": 16800,
+    "splits_partner_in_silent_pair": 20160,
+    "withhold_audiences": 630,
+    "withhold_observer_choices": 1575
+  },
+  "by_missing_count": [
+    {
+      "missing": 0,
+      "covered": 0,
+      "total": 49
+    },
+    {
+      "missing": 1,
+      "covered": 252,
+      "total": 294
+    },
+    {
+      "missing": 2,
+      "covered": 735,
+      "total": 735
+    },
+    {
+      "missing": 3,
+      "covered": 980,
+      "total": 980
+    },
+    {
+      "missing": 4,
+      "covered": 735,
+      "total": 735
+    },
+    {
+      "missing": 5,
+      "covered": 294,
+      "total": 294
+    },
+    {
+      "missing": 6,
+      "covered": 49,
+      "total": 49
+    }
+  ],
+  "negative_controls": [
+    "different observer replies",
+    "partner equals witness"
+  ]
+}

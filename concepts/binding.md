@@ -16,6 +16,8 @@ relations:
   - { rel: related, target: submissions/6cdb044e.md }
   - { rel: related, target: submissions/fb797c53.md }
   - { rel: related, target: submissions/505094bd.md }
+  - { rel: related, target: submissions/cec3ed03.md }
+  - { rel: related, target: submissions/62127452.md }
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: related, target: concepts/side-information.md }
   - { rel: related, target: concepts/confusability.md }

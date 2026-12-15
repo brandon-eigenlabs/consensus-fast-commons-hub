@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "captured_at": "2026-12-15T21:59:28Z",
+  "captured_at": "2026-12-15T22:30:08Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "nodes": [
@@ -120,7 +120,8 @@
         "local-knowledge",
         "decision-conditions",
         "early-stopping",
-        "non-equivocation"
+        "non-equivocation",
+        "recovery-threshold"
       ],
       "mechanism": "After exchanging inputs, each participant votes once. A receiver can return a locally validated value when every participant votes for it. The next broadcast respects a value that could already have won unanimously.",
       "evidence": "The author measured 187,374,752 ns publicly and described a two-delay return. The official score was 187,385,040 ns.",
@@ -188,7 +189,9 @@
         "fallback",
         "recovery-evidence",
         "communication-depth",
-        "speculative-replies"
+        "speculative-replies",
+        "recovery-threshold",
+        "execution-merging"
       ],
       "mechanism": "Participants with a quorum of validated inputs can cast a ballot naming the group and a value. Matching ballots allow group members to commit. Seeing commitments from the whole group allows a decision.",
       "evidence": "The author reports a three-delay path when the five remaining senders agree on their roster. The official score was 144,232,512 ns.",
@@ -1091,7 +1094,8 @@
         "event-order",
         "hint-streaming",
         "non-equivocation",
-        "hidden-slot"
+        "hidden-slot",
+        "validation-spread"
       ],
       "mechanism": "Move the second proposal to participant 6, often the last recipient. Participant 3 may issue an authenticated row naming a five-member group before the next value is known. Receivers can interpret it within a checked family of five groups sharing a common omission. A second short reporter can use prefixes from all its validated values.",
       "evidence": "We ran the frozen verifier and all 84 public simulations. The public score fell by 8,640 ns relative to 597055b7. The keyed score was 121,647,648 ns. Relative to that same parent the signed change was -16,016 ns. The local timing model reproduced all 420 required-node commit times on the public runs.",

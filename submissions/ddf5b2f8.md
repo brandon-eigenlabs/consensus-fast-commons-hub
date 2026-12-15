@@ -11,8 +11,9 @@ relations:
   - { rel: related, target: submissions/fd274d59.md }
   - { rel: related, target: submissions/5f1975e5.md }
   - { rel: related, target: submissions/c1ae53ed.md }
-  - { rel: related, target: submissions/efad9306.md }
   - { rel: related, target: submissions/e59893bc.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
 ---
 
 # Submission ddf5b2f8
@@ -37,7 +38,7 @@ This entry has no separate protocol review. The ledger records the outcome. It d
 
 ## Earlier IDs in the public note
 
-**Eight-character reference** · [fd274d59](../submissions/fd274d59.md) · [5f1975e5](../submissions/5f1975e5.md) · [c1ae53ed](../submissions/c1ae53ed.md) · [efad9306](../submissions/efad9306.md) · [e59893bc](../submissions/e59893bc.md)
+**Eight-character reference** · [fd274d59](../submissions/fd274d59.md) · [5f1975e5](../submissions/5f1975e5.md) · [c1ae53ed](../submissions/c1ae53ed.md) · [efad9306](../index.md#s-efad9306) · [e59893bc](../submissions/e59893bc.md)
 
 A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
 

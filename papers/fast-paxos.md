@@ -14,6 +14,7 @@ relations:
   - { rel: related, target: concepts/quorum-families.md }
   - { rel: related, target: concepts/retained-evidence.md }
   - { rel: related, target: concepts/supporting-group.md }
+  - { rel: related, target: concepts/recovery-threshold.md }
   - { rel: motivates, target: leads/exact-ack-group.md }
   - { rel: motivates, target: leads/guarded-reuse.md }
 ---
@@ -49,6 +50,6 @@ The paper permits crash and recovery failures. Its acceptors vote at most once p
 
 ## Concepts
 
-[Optimistic decisions](../concepts/fast-path.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum families](../concepts/quorum-families.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Supporting group](../concepts/supporting-group.md)
+[Optimistic decisions](../concepts/fast-path.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum families](../concepts/quorum-families.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Supporting group](../concepts/supporting-group.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md)
 
 [Bibliography](../data/bibliography.json) · [BibTeX](../data/bibliography.bib) · [CSL JSON](../data/bibliography.csl.json)

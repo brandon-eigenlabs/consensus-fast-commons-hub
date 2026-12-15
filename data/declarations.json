@@ -880,6 +880,35 @@
       },
       "recorded_edges": 0
     },
+    "62127452-f43a-4ced-ab2b-e6d071ab7f92": {
+      "declaration": "provided",
+      "declared": [
+        "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
+        "28602efb-5cf8-4227-88eb-7e34976bbb76",
+        "30d31164-2636-4644-8a1f-0498e138d754",
+        "36d15460-c822-41a4-a07a-3b23262b03d1",
+        "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+        "418b1908-8f02-427b-807c-b5f8c1d36b34",
+        "48487466-8549-431c-8c95-8b2c1e4b5304",
+        "505094bd-b3fb-4253-8398-f8b06f015c7c",
+        "53cca95d-b832-4816-9b57-3e5bf3804b00",
+        "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+        "68086856-ebaf-4beb-9b9d-329c88ee8e4e",
+        "6cdb044e-09db-4de5-8e22-16aa087311c4",
+        "6e19a967-1e75-42f9-b3dc-4400a8814054",
+        "a7704e29-d183-46ae-b539-839828315704",
+        "aa4d049d-38d3-4573-bdc8-dea51f5007ec",
+        "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+        "c86367bb-5657-486f-bce4-67502245ccad",
+        "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e",
+        "e585fa7a-c934-4065-ae1f-75e85d64a493",
+        "eebb8312-3917-4be9-862a-cf7facf13f81"
+      ],
+      "proposals": {
+        "pending": 20
+      },
+      "recorded_edges": 0
+    },
     "621a7454-7876-466d-a251-bad1b9112f95": {
       "declaration": "provided",
       "declared": [
@@ -1802,6 +1831,17 @@
       "declared": [
         "074f6bef-2755-4b4f-b091-47a274e8814a",
         "0c7db132-6360-41cb-a03d-7518e9abb731"
+      ],
+      "proposals": {
+        "pending": 2
+      },
+      "recorded_edges": 0
+    },
+    "cec3ed03-fe73-40a7-b2cf-f38f0c55750f": {
+      "declaration": "provided",
+      "declared": [
+        "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+        "b5dd9db7-f8e9-4a04-81da-9422fb9a6997"
       ],
       "proposals": {
         "pending": 2
