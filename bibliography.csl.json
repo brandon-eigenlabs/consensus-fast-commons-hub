@@ -1,0 +1,255 @@
+[
+  {
+    "id": "das-setup-free",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Das",
+        "given": "Sourav"
+      },
+      {
+        "family": "Duan",
+        "given": "Sisi"
+      },
+      {
+        "family": "Liu",
+        "given": "Shengqi"
+      },
+      {
+        "family": "Momose",
+        "given": "Atsuki"
+      },
+      {
+        "family": "Ren",
+        "given": "Ling"
+      },
+      {
+        "family": "Shoup",
+        "given": "Victor"
+      }
+    ],
+    "title": "Asynchronous Consensus without Trusted Setup or Public-Key Cryptography",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "ACM CCS 2024",
+    "URL": "https://eprint.iacr.org/2024/677",
+    "DOI": "10.1145/3658644.3670327",
+    "page": "3242-3256"
+  },
+  {
+    "id": "canetti-rabin",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Canetti",
+        "given": "Ran"
+      },
+      {
+        "family": "Rabin",
+        "given": "Tal"
+      }
+    ],
+    "title": "Fast Asynchronous Byzantine Agreement with Optimal Resilience",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "container-title": "ACM STOC 1993",
+    "URL": "https://cris.tau.ac.il/en/publications/fast-asynchronous-byzantine-agreement-with-optimal-resilience/",
+    "DOI": "10.1145/167088.167105",
+    "page": "42-51"
+  },
+  {
+    "id": "flp",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Fischer",
+        "given": "Michael J."
+      },
+      {
+        "family": "Lynch",
+        "given": "Nancy A."
+      },
+      {
+        "family": "Paterson",
+        "given": "Michael S."
+      }
+    ],
+    "title": "Impossibility of Distributed Consensus with One Faulty Process",
+    "issued": {
+      "date-parts": [
+        [
+          1985
+        ]
+      ]
+    },
+    "container-title": "Journal of the ACM",
+    "URL": "https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf",
+    "DOI": "10.1145/3149.214121",
+    "page": "374-382",
+    "volume": "32",
+    "issue": "2"
+  },
+  {
+    "id": "bracha",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Bracha",
+        "given": "Gabriel"
+      }
+    ],
+    "title": "Asynchronous Byzantine Agreement Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "container-title": "Information and Computation",
+    "URL": "https://doi.org/10.1016/0890-5401(87)90054-X",
+    "DOI": "10.1016/0890-5401(87)90054-X",
+    "page": "130-143",
+    "volume": "75",
+    "issue": "2"
+  },
+  {
+    "id": "cachin-tessaro-avid",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Cachin",
+        "given": "Christian"
+      },
+      {
+        "family": "Tessaro",
+        "given": "Stefano"
+      }
+    ],
+    "title": "Asynchronous Verifiable Information Dispersal",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "container-title": "IEEE SRDS 2005",
+    "URL": "https://homes.cs.washington.edu/~tessaro/papers/dds.pdf",
+    "DOI": "10.1109/RELDIS.2005.9",
+    "page": "191-202"
+  },
+  {
+    "id": "abraham-ren-xiang",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Ren",
+        "given": "Ling"
+      },
+      {
+        "family": "Xiang",
+        "given": "Zhuolun"
+      }
+    ],
+    "title": "Good-Case and Bad-Case Latency of Unauthenticated Byzantine Broadcast: A Complete Categorization",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "OPODIS 2021, LIPIcs 217",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2021.5",
+    "DOI": "10.4230/LIPIcs.OPODIS.2021.5"
+  },
+  {
+    "id": "hash-ext",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Civit",
+        "given": "Pierre"
+      },
+      {
+        "family": "Dzulfikar",
+        "given": "Muhammad Ayaz"
+      },
+      {
+        "family": "Gilbert",
+        "given": "Seth"
+      },
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Komatovic",
+        "given": "Jovan"
+      },
+      {
+        "family": "Vidigueira",
+        "given": "Manuel"
+      },
+      {
+        "family": "Zablotchi",
+        "given": "Igor"
+      }
+    ],
+    "title": "Efficient Signature-Free Validated Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "DISC 2024, LIPIcs 319",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2024.14",
+    "DOI": "10.4230/LIPIcs.DISC.2024.14"
+  },
+  {
+    "id": "approximate-coin",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Freitas",
+        "given": "Luciano"
+      },
+      {
+        "family": "Kuznetsov",
+        "given": "Petr"
+      },
+      {
+        "family": "Tonkikh",
+        "given": "Andrei"
+      }
+    ],
+    "title": "Distributed Randomness from Approximate Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "DISC 2022, LIPIcs 246",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2022.24",
+    "DOI": "10.4230/LIPIcs.DISC.2022.24"
+  }
+]
