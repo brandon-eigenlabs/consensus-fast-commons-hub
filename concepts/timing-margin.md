@@ -37,6 +37,7 @@ relations:
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/network-assumptions.md }
   - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/causal-paths.md }
   - { rel: motivates, target: leads/trailer-window.md }
   - { rel: motivates, target: leads/callback-order.md }
   - { rel: motivates, target: leads/coded-cost.md }
@@ -45,6 +46,8 @@ relations:
   - { rel: motivates, target: leads/paired-tail.md }
   - { rel: motivates, target: leads/hint-coupling.md }
   - { rel: motivates, target: leads/two-early-rows.md }
+  - { rel: motivates, target: leads/launch-margin.md }
+  - { rel: related, target: negatives/timing-reversal.md }
   - { rel: related, target: negatives/wire-experiments.md }
 ---
 
@@ -71,6 +74,7 @@ How many bytes would move a particular delivery across the next handler boundary
 
 ## Counterexamples and limits
 
+- [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
 - [Two shorter hint schedules can slow each other down](../negatives/wire-experiments.md)
 
 ## Submission studies
@@ -90,4 +94,4 @@ How many bytes would move a particular delivery across the next handler boundary
 
 ## Nearby concepts
 
-[Input pacing](../concepts/input-pacing.md) · [Progress estimation](../concepts/progress-estimation.md) · [Fallback and locks](../concepts/fallback.md) · [Order of local events](../concepts/event-order.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md)
+[Input pacing](../concepts/input-pacing.md) · [Progress estimation](../concepts/progress-estimation.md) · [Fallback and locks](../concepts/fallback.md) · [Order of local events](../concepts/event-order.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md)

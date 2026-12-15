@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "captured_at": "2026-12-15T16:50:42Z",
+  "captured_at": "2026-12-15T17:37:26Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "nodes": [
@@ -1198,7 +1198,8 @@
         "input-pacing",
         "hint-streaming",
         "quorum-families",
-        "row-reuse"
+        "row-reuse",
+        "causal-paths"
       ],
       "mechanism": "Start a value-independent sharing before an ordinary input is ready. Reserve empty messages for different compact reports at 5 and 6. Use four prefix batches at 5, suppress a two-advertisement report at 1, and charge a short pause on a contested pair. Preserve cross-roster support from Bridge.",
       "evidence": "The extracted protocol finished all 84 public executions at a weighted 121,615,568 ns. Against Multi, 18 executions finished earlier, 63 tied and three regressed. The estimated mean gain was 2,129.7 ns on 8,800 synthetic suites. The service reported 121,621,280 ns.",

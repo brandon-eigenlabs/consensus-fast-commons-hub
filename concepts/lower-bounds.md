@@ -4,7 +4,7 @@ title: "Lower bounds"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["flp", "abraham-ren-xiang", "validity-of-consensus", "fast-byzantine-consensus", "opt-rbc", "paired-witness-broadcast", "crusader-rounds", "dgv-best-case", "fab-paxos", "authenticated-good-case", "network-agnostic-validity", "hydrangea", "masking-load", "eventual-knowledge", "cost-deciding", "mbrb-steps", "strong-efficiency", "weak-strong", "promise-equality", "covering-bound", "finite-lossless", "pullcast", "randomized-round-bound", "refined-quorums"]
+cites: ["flp", "abraham-ren-xiang", "validity-of-consensus", "fast-byzantine-consensus", "opt-rbc", "paired-witness-broadcast", "crusader-rounds", "dgv-best-case", "fab-paxos", "authenticated-good-case", "network-agnostic-validity", "hydrangea", "masking-load", "eventual-knowledge", "cost-deciding", "mbrb-steps", "strong-efficiency", "weak-strong", "promise-equality", "covering-bound", "finite-lossless", "pullcast", "randomized-round-bound", "refined-quorums", "lamport-bounds", "oblivious-adversaries"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

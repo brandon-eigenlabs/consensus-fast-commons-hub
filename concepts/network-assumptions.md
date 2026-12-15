@@ -4,7 +4,7 @@ title: "Network assumptions"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["lifeline", "strong-efficiency", "near-stopping", "dynamic-brb", "weak-strong", "compile-neq", "black-marlin"]
+cites: ["lifeline", "strong-efficiency", "near-stopping", "dynamic-brb", "weak-strong", "compile-neq", "black-marlin", "silence"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -16,6 +16,8 @@ relations:
   - { rel: related, target: concepts/lower-bounds.md }
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/non-equivocation.md }
+  - { rel: related, target: concepts/silence.md }
+  - { rel: related, target: concepts/message-adversary.md }
   - { rel: motivates, target: leads/useful-traffic.md }
 ---
 
@@ -52,4 +54,4 @@ If the next packet can be postponed for an arbitrary finite prefix, which proof 
 
 ## Nearby concepts
 
-[Order of local events](../concepts/event-order.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Lower bounds](../concepts/lower-bounds.md) · [Timing margin](../concepts/timing-margin.md) · [Non-equivocation](../concepts/non-equivocation.md)
+[Order of local events](../concepts/event-order.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Lower bounds](../concepts/lower-bounds.md) · [Timing margin](../concepts/timing-margin.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Silence and null messages](../concepts/silence.md) · [Message adversaries](../concepts/message-adversary.md)

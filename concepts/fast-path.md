@@ -4,7 +4,7 @@ title: "Optimistic decisions"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["abraham-ren-xiang", "fast-byzantine-consensus", "opt-rbc", "paired-witness-broadcast", "crusader-rounds", "revisiting-recovery", "thelma", "chitu", "dgv-best-case", "fab-paxos", "bosco", "authenticated-good-case", "hydrangea", "hydrozoan", "fast-flexible", "relaxed-paxos", "zyzzyva", "sbft", "hotstuff-one", "finwhale", "kudzu", "asymmetric-bosco", "refined-quorums", "fast-tendermint"]
+cites: ["abraham-ren-xiang", "fast-byzantine-consensus", "opt-rbc", "paired-witness-broadcast", "crusader-rounds", "revisiting-recovery", "thelma", "chitu", "dgv-best-case", "fab-paxos", "bosco", "authenticated-good-case", "hydrangea", "hydrozoan", "fast-flexible", "relaxed-paxos", "zyzzyva", "sbft", "hotstuff-one", "finwhale", "kudzu", "asymmetric-bosco", "refined-quorums", "fast-tendermint", "common-case"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -46,6 +46,8 @@ relations:
   - { rel: motivates, target: leads/provisional-recovery.md }
   - { rel: motivates, target: leads/last-sender.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
+  - { rel: motivates, target: leads/skip-handler.md }
+  - { rel: related, target: negatives/early-pledge.md }
 ---
 
 # Optimistic decisions
@@ -68,6 +70,10 @@ What must remain visible to a participant who missed the first successful return
 - [How much queue variation can a priority vote tolerate?](../leads/trailer-window.md)
 
 [All related entries in the concept index](../concepts.md#fast-path)
+
+## Counterexamples and limits
+
+- [Three compatible followers can include a neutral pledger](../negatives/early-pledge.md)
 
 ## Submission studies
 

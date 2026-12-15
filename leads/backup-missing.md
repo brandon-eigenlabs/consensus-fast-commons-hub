@@ -12,6 +12,7 @@ relations:
   - { rel: related, target: concepts/speculative-replies.md }
   - { rel: related, target: concepts/indistinguishability.md }
   - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/causal-paths.md }
   - { rel: related, target: negatives/absent-primary.md }
 ---
 
@@ -54,6 +55,6 @@ Stop if the delayed observer sees the same transcript under both forced results.
 
 ## Concepts
 
-[Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum intersection](../concepts/quorum-intersection.md)
+[Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Causal paths](../concepts/causal-paths.md)
 
 [Research question register](../data/leads.json)

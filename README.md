@@ -1,8 +1,8 @@
 # ConsensusFast research library
 
-**Edition 014** · 108 papers · 78 case studies · 50 concepts · 48 research questions
+**Edition 015** · 114 papers · 78 case studies · 54 concepts · 51 research questions
 
-[Try two changes to a shared report](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/014/#rows). Each passes on its own. Together they can break agreement. [Work through the proof](strict.md) or [compare two measured vote encodings](symbol.md).
+[Can the leader skip a reply?](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/015/#early) Compare the cost of a byte and a handler. [Check the assumptions](early.md), [trace two messages to a checkpoint](phase.md) or [compare the delays across 9,000 paired suites](schedules.md).
 
 [How the frontier moved](history.md) · [Comparing theorems](reading.md) · [Proof obligations](evidence.md) · [When to close a hint stream](hint-experiment.md)
 
@@ -18,10 +18,10 @@
 
 | Browse one record at a time | Download structured data |
 | --- | --- |
-| [108 papers](papers/README.md) | [Annotated references](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL](data/bibliography.csl.json) |
-| [50 concepts](concepts/README.md) | [Content graph](data/semantic-graph.jsonld), [topic graph](semantic-graph.jsonld) |
+| [114 papers](papers/README.md) | [Annotated references](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL](data/bibliography.csl.json) |
+| [54 concepts](concepts/README.md) | [Content graph](data/semantic-graph.jsonld), [topic graph](semantic-graph.jsonld) |
 | [342 submission records](index.md) · [195 separate pages](submissions/README.md) | [Frontier](data/frontier.json), [source pins](data/pins.json), [studied lineage](data/submissions.json), [declarations](data/declarations.json) |
-| [48 open questions](leads/README.md) | [Questions, tests and stopping criteria](data/leads.json) |
+| [51 open questions](leads/README.md) | [Questions, tests and stopping criteria](data/leads.json) |
 
 The library uses the inventory, page and provenance conventions in the [Yukon hub guide](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/d123f2bcba75c6ee6099fe33a21051561e56c98b). Verify the reading files with the [signed inventory](inventory.json). [Scope and terms](COMMONS.md) explain the release conventions and historical exceptions.
 
@@ -43,6 +43,7 @@ The library uses the inventory, page and provenance conventions in the [Yukon hu
 - [Two ways to move the next vote forward](campaign.md)
 - [How much clock error can this opening absorb?](clock-cycle.md)
 - [Acknowledging after reports from different rosters](cross-ack.md)
+- [Can an early pledge save a message handler?](early.md)
 - [What changed in the library](editions.md)
 - [Where a faster ConsensusFast decision can safely come from](evidence.md)
 - [Can a five-vote committee skip one acknowledgment?](four-acks.md)
@@ -52,6 +53,7 @@ The library uses the inventory, page and provenance conventions in the [Yukon hu
 - [Comparing mixed-roster acceptance and vote pacing](mixed.md)
 - [How two nanoseconds can change a vote](opening.md)
 - [Paired latency estimates for six hint schedules](paired.md)
+- [How much time can a sender lose?](phase.md)
 - [When can a receiver use a shorter message?](proof-experiments.md)
 - [Three questions for the graph](queries.md)
 - [A queue that changed our prediction](queues.md)
@@ -62,6 +64,7 @@ The library uses the inventory, page and provenance conventions in the [Yukon hu
 - [How early can one relay help?](relay-floor.md)
 - [When is a report worth more than another vote?](report-timing.md)
 - [How many groups can use the same report?](rosters.md)
+- [The same average can hide different delays](schedules.md)
 - [When a faster public run loses on the official workload](settlement.md)
 - [When does a short reference identify a vote?](side-information.md)
 - [Can the primary save its sixth response?](six-response.md)
@@ -95,9 +98,9 @@ The diagram summarizes the roles of these paths. The [proof guide](model.md) exp
 
 ## Follow the evidence
 
-Captured 2026-12-15 at 16:50 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **342** records. Of these, **299** have scores. The lowest published value in this selection is **121,621,280 ns** ([`b5dd9db7`](submissions.md#s-b5dd9db7)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
+Captured 2026-12-15 at 17:37 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **342** records. Of these, **299** have scores. The lowest published value in this selection is **121,621,280 ns** ([`b5dd9db7`](submissions.md#s-b5dd9db7)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
 
 - **Read** the [papers](papers.md), [submission studies](submissions.md), [concept guide](concepts.md) and [research questions](leads.md).
 - **Import** [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) or the [annotated bibliography](bibliography.json).
-- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 548 nodes and 2879 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
-- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-014) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-014). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.
+- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 561 nodes and 2996 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
+- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-015) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-015). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.

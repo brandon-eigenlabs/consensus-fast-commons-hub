@@ -4,7 +4,7 @@ title: "External validity"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["hash-ext", "vaba", "fin", "asynchronous-core-set", "validity-of-consensus", "reducer", "connected-consensus", "abel", "ocior", "prioritized", "network-agnostic-validity", "lifeline", "asymmetric-bosco", "fast-tendermint"]
+cites: ["hash-ext", "vaba", "fin", "asynchronous-core-set", "validity-of-consensus", "reducer", "connected-consensus", "abel", "ocior", "prioritized", "network-agnostic-validity", "lifeline", "asymmetric-bosco", "fast-tendermint", "common-case"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

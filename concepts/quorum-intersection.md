@@ -4,7 +4,7 @@ title: "Quorum intersection"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["bracha", "fast-byzantine-consensus", "paired-witness-broadcast", "crusader-rounds", "finite-counter-verification", "revisiting-recovery", "erdos-ko-rado", "byzantine-quorums", "cool", "modular-brb", "bosco", "hydrozoan", "flexible-paxos", "fast-flexible", "flexible-bft", "asymmetric-trust", "masking-load", "disjoint-belief", "probabilistic-quorums", "minicast-rounds", "finwhale", "refined-quorums", "federated-quorums", "quorum-subsumption"]
+cites: ["bracha", "fast-byzantine-consensus", "paired-witness-broadcast", "crusader-rounds", "finite-counter-verification", "revisiting-recovery", "erdos-ko-rado", "byzantine-quorums", "cool", "modular-brb", "bosco", "hydrozoan", "flexible-paxos", "fast-flexible", "flexible-bft", "asymmetric-trust", "masking-load", "disjoint-belief", "probabilistic-quorums", "minicast-rounds", "finwhale", "refined-quorums", "federated-quorums", "quorum-subsumption", "lamport-bounds"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -45,6 +45,8 @@ relations:
   - { rel: motivates, target: leads/sampling-guard.md }
   - { rel: motivates, target: leads/two-histories.md }
   - { rel: motivates, target: leads/shared-row-budget.md }
+  - { rel: motivates, target: leads/skip-handler.md }
+  - { rel: related, target: negatives/early-pledge.md }
   - { rel: related, target: negatives/two-extensions.md }
   - { rel: related, target: negatives/proof-experiments.md }
   - { rel: related, target: negatives/fragments.md }
@@ -75,11 +77,13 @@ Identify the shared honest voter. Which exact fact about its report forces a uni
 
 ## Counterexamples and limits
 
+- [Three compatible followers can include a neutral pledger](../negatives/early-pledge.md)
 - [Two safe-looking extensions fail together](../negatives/two-extensions.md)
 - [Three votes and two rows can count the same sender twice](../negatives/proof-experiments.md)
 - [One common coordinate cannot bind a line](../negatives/fragments.md)
 - [An early backup acknowledgment can conflict with unanimity](../negatives/absent-primary.md)
-- [Six explicit voters can leave a four-person overlap](../negatives/recovery-sets.md)
+
+[All related entries in the concept index](../concepts.md#quorum-intersection)
 
 ## Submission studies
 

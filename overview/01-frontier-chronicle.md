@@ -25,6 +25,8 @@ One proposed value may already be known to several receivers. [The hint comparis
 
 This milestone table is selective. The [lineage export](../data/submissions.json) separates recorded dependency declarations from editorial comparisons. A pending declaration leaves the credit judgment open. [The complete index](../index.md) retains ties and nonqualifying measurements so that their hypotheses can be tested again.
 
-[Library](../README.md) · [Contract and thresholds](00-contract-and-thresholds.md) · [Provenance and caveats](../COMMONS.md)
-
 [Two domains](../submissions/e585fa7a.md) assign one reporter to groups that include 6 and another to groups that exclude it. Try changing **two** permissions at once in the [row exercise](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/014/#rows). [Symbol](../submissions/505094bd.md) delays the value instead. A single withholding case became 25,040 ns faster while a different pair took over the maximum. [Recompute the 64 ns change](../symbol.md) and compare the production result.
+
+[Skipping one reply](../early.md) could save an entire handler. A pledge that replaces it can also constrain which values survive recovery. [Compare the two costs](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/015/#early), then [check why saving time on thousands of individual executions may leave a maximum unchanged](../schedules.md).
+
+[Library](../README.md) · [Contract and thresholds](00-contract-and-thresholds.md) · [Provenance and caveats](../COMMONS.md)

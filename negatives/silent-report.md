@@ -14,6 +14,7 @@ relations:
   - { rel: related, target: concepts/adoption.md }
   - { rel: related, target: concepts/indistinguishability.md }
   - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/silence.md }
 ---
 
 # One delayed endorsement can look neutral
@@ -46,4 +47,4 @@ The failed implication concerns a proposed shortcut in recovery. The Symbol impl
 
 ## Concepts
 
-[Neutral reports](../concepts/neutral-report.md) · [Equivocation](../concepts/equivocation.md) · [Adopting a preference](../concepts/adoption.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md)
+[Neutral reports](../concepts/neutral-report.md) · [Equivocation](../concepts/equivocation.md) · [Adopting a preference](../concepts/adoption.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Silence and null messages](../concepts/silence.md)

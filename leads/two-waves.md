@@ -12,6 +12,7 @@ relations:
   - { rel: related, target: concepts/communication-depth.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/lower-bounds.md }
+  - { rel: related, target: concepts/message-adversary.md }
   - { rel: related, target: negatives/two-waves.md }
 ---
 
@@ -54,6 +55,6 @@ Stop if a non-replayable oracle observation or dependency on an earlier response
 
 ## Concepts
 
-[Indistinguishable histories](../concepts/indistinguishability.md) · [Message delays](../concepts/communication-depth.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Lower bounds](../concepts/lower-bounds.md)
+[Indistinguishable histories](../concepts/indistinguishability.md) · [Message delays](../concepts/communication-depth.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Lower bounds](../concepts/lower-bounds.md) · [Message adversaries](../concepts/message-adversary.md)
 
 [Research question register](../data/leads.json)

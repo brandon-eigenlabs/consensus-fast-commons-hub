@@ -14,6 +14,8 @@ relations:
   - { rel: related, target: concepts/quorum-load.md }
   - { rel: related, target: concepts/verification.md }
   - { rel: motivates, target: leads/sampling-guard.md }
+  - { rel: motivates, target: leads/launch-margin.md }
+  - { rel: related, target: negatives/timing-reversal.md }
 ---
 
 # Sampling risk
@@ -31,6 +33,11 @@ When one identity is the last possible witness, what happens on a sample that mi
 ## Questions to investigate
 
 - [Can a sample guide timing without weakening the agreement test?](../leads/sampling-guard.md)
+- [Which order changes actually move the last decision?](../leads/launch-margin.md)
+
+## Counterexamples and limits
+
+- [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
 
 ## Papers
 

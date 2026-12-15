@@ -13,6 +13,7 @@ relations:
   - { rel: related, target: concepts/indistinguishability.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/quorum-families.md }
+  - { rel: related, target: concepts/hidden-paths.md }
   - { rel: related, target: negatives/recovery-sets.md }
 ---
 
@@ -54,6 +55,6 @@ Stop if the diagnostic relies on a common role, timing assumption or message int
 
 ## Concepts
 
-[Possible fault sets](../concepts/fault-sets.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Quorum families](../concepts/quorum-families.md)
+[Possible fault sets](../concepts/fault-sets.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Quorum families](../concepts/quorum-families.md) · [Hidden paths](../concepts/hidden-paths.md)
 
 [Research question register](../data/leads.json)

@@ -34,6 +34,8 @@ relations:
   - { rel: motivates, target: leads/delivery-gap.md }
   - { rel: motivates, target: leads/hint-coupling.md }
   - { rel: motivates, target: leads/two-early-rows.md }
+  - { rel: motivates, target: leads/launch-margin.md }
+  - { rel: related, target: negatives/timing-reversal.md }
   - { rel: related, target: negatives/wire-experiments.md }
 ---
 
@@ -60,6 +62,7 @@ On identical workloads, how often does the variant reduce the weighted time and 
 
 ## Counterexamples and limits
 
+- [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
 - [Two shorter hint schedules can slow each other down](../negatives/wire-experiments.md)
 
 ## Submission studies

@@ -4,6 +4,13 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 015 · When can a leader skip a reply?
+
+- [Change the packet size and the number of handlers](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/015/#early). Compare a one-byte saving with a missing response, then [try the same pledge in two histories](early.md). A recovery test that accepts three compatible followers can admit a conflicting value.
+- [Trace the first advertisement to a checkpoint](phase.md). [Recompute the paired changes](schedules.md) from the [histograms](schedules.json). One switch improves 3,797 individual split-brain executions without changing any split-brain maximum.
+- Read [Silence](papers.md#silence) and [Null Messages](papers.md#null-messages) alongside [common-case consensus](papers.md#common-case). Compare [hidden paths](papers.md#unbeatable), [oblivious message adversaries](papers.md#oblivious-adversaries) and [causal depth](papers.md#lamport-bounds) before transferring a lower bound.
+- The [submission index](index.md) covers 342 public records through 17:37 UTC on 15 December 2026. The new questions concern [early pledges](leads.md#skip-handler), [hidden chains](leads.md#missing-chain) and [when a timing margin matters](leads.md#launch-margin).
+
 ## Edition 014 · How many times can you reuse a report?
 
 - [Give two senders more freedom](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/014/#rows). A pair of changes that pass individually can fail together. [Follow the intersection proof](strict.md) or [replay the finite comparison](strict.json).

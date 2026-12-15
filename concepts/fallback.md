@@ -4,7 +4,7 @@ title: "Fallback and locks"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["das-setup-free", "canetti-rabin", "flp", "fin", "round-rigid-verification", "binding-crusader", "connected-consensus", "abel", "random-asynchrony", "revisiting-recovery", "thelma", "ditto", "chitu", "suredistrib", "ocioracool", "bosco", "asymmetric-trust", "pbft-recovery", "asymmetric-bosco", "fast-tendermint", "quorum-subsumption"]
+cites: ["das-setup-free", "canetti-rabin", "flp", "fin", "round-rigid-verification", "binding-crusader", "connected-consensus", "abel", "random-asynchrony", "revisiting-recovery", "thelma", "ditto", "chitu", "suredistrib", "ocioracool", "bosco", "asymmetric-trust", "pbft-recovery", "asymmetric-bosco", "fast-tendermint", "quorum-subsumption", "common-case"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

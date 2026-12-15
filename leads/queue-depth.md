@@ -12,6 +12,7 @@ relations:
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/hint-streaming.md }
   - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/causal-paths.md }
 ---
 
 # Which earlier receipt changes the slowest receiver?
@@ -49,6 +50,6 @@ Stop if the apparent saving depends on one favorable tie order or changes the un
 
 ## Concepts
 
-[Message delays](../concepts/communication-depth.md) · [Order of local events](../concepts/event-order.md) · [Hint streams](../concepts/hint-streaming.md) · [Timing margin](../concepts/timing-margin.md)
+[Message delays](../concepts/communication-depth.md) · [Order of local events](../concepts/event-order.md) · [Hint streams](../concepts/hint-streaming.md) · [Timing margin](../concepts/timing-margin.md) · [Causal paths](../concepts/causal-paths.md)
 
 [Research question register](../data/leads.json)

@@ -500,7 +500,8 @@
       "indistinguishability",
       "communication-depth",
       "recovery-evidence",
-      "lower-bounds"
+      "lower-bounds",
+      "message-adversary"
     ]
   },
   {
@@ -552,7 +553,8 @@
       "communication-depth",
       "event-order",
       "hint-streaming",
-      "timing-margin"
+      "timing-margin",
+      "causal-paths"
     ]
   },
   {
@@ -705,7 +707,8 @@
       "local-knowledge",
       "speculative-replies",
       "indistinguishability",
-      "quorum-intersection"
+      "quorum-intersection",
+      "causal-paths"
     ]
   },
   {
@@ -1094,7 +1097,8 @@
       "recovery-evidence",
       "indistinguishability",
       "quorum-intersection",
-      "quorum-families"
+      "quorum-families",
+      "hidden-paths"
     ]
   },
   {
@@ -1237,7 +1241,87 @@
       "equivocation",
       "adoption",
       "indistinguishability",
-      "recovery-evidence"
+      "recovery-evidence",
+      "silence"
+    ]
+  },
+  {
+    "id": "skip-handler",
+    "title": "Can a pledge replace one reply without binding an honest voter twice?",
+    "state": "Conditional calculation and a failed unrestricted rule",
+    "why": "In a busy queue one fewer reply can save 40,000 ns. A participant that must pledge before observing the opening has limited information. Its later messages can also help another value.",
+    "test": "Let 2 and 3 pledge at most one value each. Let only 0 use a matching pledge, with an ordinary frozen commitment and every other follower’s endorsement. Try giving a neutral pledger a later opportunity to send a report for another group. Compare the two possible returns at a common observer.",
+    "obligation": "Check the restriction on ordinary unanimous returns. Require that a neutral pledger can recover consistently after a shortcut and eventually leave a failed attempt if the primary or another pledger falls silent.",
+    "stop": "two possible leaders can use the same independent transcript to justify distinct returns, or a neutral pledger can block every valid recovery.",
+    "papers": [
+      "silence",
+      "common-case",
+      "lamport-bounds",
+      "null-messages"
+    ],
+    "subs": [
+      "505094bd-b3fb-4253-8398-f8b06f015c7c",
+      "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "3f2d46fd-41f6-42ed-98fc-6ac88bb94727"
+    ],
+    "concepts": [
+      "silence",
+      "causal-paths",
+      "fast-path",
+      "neutral-report",
+      "recovery-evidence",
+      "quorum-intersection"
+    ]
+  },
+  {
+    "id": "missing-chain",
+    "title": "Can the missing reply hide a chain of earlier endorsements?",
+    "state": "Open transfer question",
+    "why": "A receiver with five replies can still be missing information about earlier endorsements. One fault may tell two different stories. Delaying an honest message can leave a similar gap.",
+    "test": "Start with the five delivered replies. Build two causal histories for the omitted sender, one with a prior commitment and one without. Track each participant’s earlier observations and use the same static fault set within each whole history.",
+    "obligation": "Match the observations of the receiver and all genuine intermediaries through the proposed decision. Include their validation order. State which results would change if the model instead allowed a new delivery graph each round.",
+    "stop": "the proposed common history requires a genuine sender to contradict one of its earlier records or violates a bound on distinct faulty identities.",
+    "papers": [
+      "unbeatable",
+      "oblivious-adversaries",
+      "null-messages"
+    ],
+    "subs": [
+      "505094bd-b3fb-4253-8398-f8b06f015c7c",
+      "6e19a967-1e75-42f9-b3dc-4400a8814054"
+    ],
+    "concepts": [
+      "hidden-paths",
+      "message-adversary",
+      "indistinguishability",
+      "local-knowledge",
+      "fault-sets"
+    ]
+  },
+  {
+    "id": "launch-margin",
+    "title": "Which order changes actually move the last decision?",
+    "state": "Tested in a local model",
+    "why": "Two schedules can differ on thousands of arrivals and tie on every maximum in a behavior. A local ordering rule can help even when the larger message is on the winning path.",
+    "test": "Keep validation orders paired. First move the initial sharing launches. Then change the two ordinary advertisement widths. Count which queues cross a checkpoint and which executions set a new maximum. Sweep the interior of the timing intervals as well as the corners.",
+    "obligation": "All choices must be local. Agreement and eventual progress must hold if every preferred order is reversed. Include the extra cost of any charged operation and count the effect on both send and receive queues.",
+    "stop": "the gain requires identifying an evaluation case or a timing observation is doing the work of a missing certificate.",
+    "papers": [
+      "lamport-bounds",
+      "common-case"
+    ],
+    "subs": [
+      "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "0dc2c432-e6cc-4e7b-8587-ff916a1bfc26",
+      "531e11b1-bad0-41b4-888e-9cf5fbbe8d31"
+    ],
+    "concepts": [
+      "timing-margin",
+      "paired-comparison",
+      "event-order",
+      "input-pacing",
+      "causal-paths",
+      "sampling-risk"
     ]
   }
 ]

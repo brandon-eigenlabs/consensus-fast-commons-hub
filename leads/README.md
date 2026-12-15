@@ -6,6 +6,7 @@ Each question has a proposed test and a condition for stopping. The [collected q
 
 - [At which event does a single recovery value become inevitable?](binding-prefix.md)
 - [Can a local event release an already eligible row?](quiet-check.md)
+- [Can a pledge replace one reply without binding an honest voter twice?](skip-handler.md)
 - [Can a receiver finish without a third message from one active sender?](last-sender.md)
 - [Can a reply exclude a rival without hearing the last voter?](backup-missing.md)
 - [Can a revocable preference speed up a binding vote?](provisional-recovery.md)
@@ -17,6 +18,7 @@ Each question has a proposed test and a condition for stopping. The [collected q
 - [Can one positive voter combine reports from two different groups?](row-combination.md)
 - [Can one remote observer return with only four confirmations?](four-replies.md)
 - [Can the explicit roster itself select a safe family?](family-tag.md)
+- [Can the missing reply hide a chain of earlier endorsements?](missing-chain.md)
 - [Can two advertisements stay in the same order under a larger shift?](first-offset.md)
 - [Can two faster hint schedules slow each other down?](hint-coupling.md)
 - [Can two full votes share a short representation?](hint-ambiguity.md)
@@ -48,6 +50,7 @@ Each question has a proposed test and a condition for stopping. The [collected q
 - [Which contested votes are worth delaying?](useful-traffic.md)
 - [Which earlier receipt changes the slowest receiver?](queue-depth.md)
 - [Which events can a local checkpoint order?](callback-order.md)
+- [Which order changes actually move the last decision?](launch-margin.md)
 - [Which participant actually sets the time of the last return?](delivery-gap.md)
 - [Which receiver can use a relay that is one report short?](relay-target.md)
 - [Who supplies the missing bytes after a return?](after-output.md)

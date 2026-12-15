@@ -14,6 +14,7 @@ relations:
   - { rel: related, target: concepts/indistinguishability.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/quorum-families.md }
+  - { rel: related, target: concepts/hidden-paths.md }
 ---
 
 # Six explicit voters can leave a four-person overlap
@@ -47,4 +48,4 @@ The example tests one triple of identity sets. Theorem 5 assumes particular prop
 
 ## Concepts
 
-[Possible fault sets](../concepts/fault-sets.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Quorum families](../concepts/quorum-families.md)
+[Possible fault sets](../concepts/fault-sets.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Quorum families](../concepts/quorum-families.md) · [Hidden paths](../concepts/hidden-paths.md)

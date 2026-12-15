@@ -116,6 +116,12 @@ Each entry has a key that also works in [BibTeX](bibliography.bib), [CSL JSON](b
 | [HotStuff: BFT Consensus with Linearity and Responsiveness](papers.md#basic-hotstuff) | 2019 | [Backup switch](concepts.md#backup-switch) · [Binding](concepts.md#binding) |
 | [BFT Protocol Forensics](papers.md#bft-forensics) | 2021 | [Binding](concepts.md#binding) · [Equivocation](concepts.md#equivocation) |
 | [Scalable Accountable Byzantine Agreement and Beyond](papers.md#scalable-accountability) | 2026 | [Decision conditions](concepts.md#decision-conditions) · [Equivocation](concepts.md#equivocation) |
+| [Silence](papers.md#silence) | 2020 | [Local knowledge](concepts.md#local-knowledge) · [Silence](concepts.md#silence) |
+| [Null Messages, Information and Coordination](papers.md#null-messages) | 2023 | [Causal paths](concepts.md#causal-paths) · [Silence](concepts.md#silence) |
+| [Byzantine Consensus in the Common Case](papers.md#common-case) | 2019 | [Fast path](concepts.md#fast-path) · [Silence](concepts.md#silence) |
+| [Unbeatable consensus](papers.md#unbeatable) | 2022 | [Hidden paths](concepts.md#hidden-paths) · [Indistinguishability](concepts.md#indistinguishability) |
+| [Lower Bounds on Consensus](papers.md#lamport-bounds) | 2000 | [Causal paths](concepts.md#causal-paths) · [Lower bounds](concepts.md#lower-bounds) |
+| [The Time Complexity of Consensus Under Oblivious Message Adversaries](papers.md#oblivious-adversaries) | 2023 | [Hidden paths](concepts.md#hidden-paths) · [Message adversary](concepts.md#message-adversary) |
 
 <a name="das-setup-free"></a>
 ## Asynchronous Consensus without Trusted Setup or Public-Key Cryptography
@@ -1270,9 +1276,9 @@ Roman Kuznets, Laurent Prosperi, Ulrich Schmid, Krisztina Fruzsa. TARK, EPTCS 29
 
 **Where to check** — Section 4 on causal structure and Section 5, Theorem 13 with the example immediately after it. Checked 2026-12-15. Cite as `reliable-cone`.
 
-[Indistinguishability](concepts.md#indistinguishability) · [Local knowledge](concepts.md#local-knowledge) · [Recovery evidence](concepts.md#recovery-evidence)
+[Causal paths](concepts.md#causal-paths) · [Indistinguishability](concepts.md#indistinguishability) · [Local knowledge](concepts.md#local-knowledge) · [Recovery evidence](concepts.md#recovery-evidence)
 
-Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`6b369eea`](submissions.md#s-6b369eea) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`30d31164`](submissions.md#s-30d31164) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`d63ef864`](submissions.md#s-d63ef864) · [`6e19a967`](submissions.md#s-6e19a967) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
+Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`6b369eea`](submissions.md#s-6b369eea) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`30d31164`](submissions.md#s-30d31164) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`d63ef864`](submissions.md#s-d63ef864) · [`6e19a967`](submissions.md#s-6e19a967) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
 
 <a name="disjoint-belief"></a>
 ## A Sufficient Condition for Gaining Belief in Byzantine Fault-Tolerant Distributed Systems
@@ -1287,9 +1293,9 @@ Thomas Schlögl, Ulrich Schmid. TARK, EPTCS 379, pages 487–506, 2023. [Source]
 
 **Where to check** — Definitions around 3.17 and Theorem 3.18. Page range follows the DOI record for the full 20-page paper. Checked 2026-12-15. Cite as `disjoint-belief`.
 
-[Local knowledge](concepts.md#local-knowledge) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+[Causal paths](concepts.md#causal-paths) · [Local knowledge](concepts.md#local-knowledge) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
 
-Studies sharing a concept · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`6b369eea`](submissions.md#s-6b369eea) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`48487466`](submissions.md#s-48487466) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`69b6e091`](submissions.md#s-69b6e091) · [`30d31164`](submissions.md#s-30d31164) · [`799d28ca`](submissions.md#s-799d28ca) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`d63ef864`](submissions.md#s-d63ef864) · [`6e19a967`](submissions.md#s-6e19a967) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd)
+Studies sharing a concept · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`6b369eea`](submissions.md#s-6b369eea) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`48487466`](submissions.md#s-48487466) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`69b6e091`](submissions.md#s-69b6e091) · [`30d31164`](submissions.md#s-30d31164) · [`799d28ca`](submissions.md#s-799d28ca) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`d63ef864`](submissions.md#s-d63ef864) · [`6e19a967`](submissions.md#s-6e19a967) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd)
 
 <a name="adaptive-mvba"></a>
 ## Optimal Adaptive Multi-Valued Byzantine Agreement
@@ -1440,9 +1446,9 @@ Yoram Moses. TARK 2015, EPTCS 215, pages 231–245, 2016. [Source](https://arxiv
 
 **Where to check** — Section 3 on preconditions, with the framework and definition of local state in Section 2. Checked 2026-12-15. Cite as `action-preconditions`.
 
-[Decision conditions](concepts.md#decision-conditions) · [Indistinguishability](concepts.md#indistinguishability) · [Local knowledge](concepts.md#local-knowledge)
+[Causal paths](concepts.md#causal-paths) · [Decision conditions](concepts.md#decision-conditions) · [Indistinguishability](concepts.md#indistinguishability) · [Local knowledge](concepts.md#local-knowledge)
 
-Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`45176d76`](submissions.md#s-45176d76) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`d63ef864`](submissions.md#s-d63ef864) · [`214b77e5`](submissions.md#s-214b77e5)
+Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`45176d76`](submissions.md#s-45176d76) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`d63ef864`](submissions.md#s-d63ef864) · [`214b77e5`](submissions.md#s-214b77e5) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
 
 <a name="cost-deciding"></a>
 ## Early-Deciding Consensus is Expensive
@@ -1457,7 +1463,7 @@ Danny Dolev, Christoph Lenzen. ACM PODC 2013, pages 270–279, 2013. [Source](ht
 
 **Where to check** — Definition 3.1, Theorem 3.2 and the abstract. The theorem treats 1 ≤ f ≤ t/2. Checked 2026-12-15. Cite as `cost-deciding`.
 
-[Communication depth](concepts.md#communication-depth) · [Early stopping](concepts.md#early-stopping) · [Lower bounds](concepts.md#lower-bounds)
+[Communication depth](concepts.md#communication-depth) · [Early stopping](concepts.md#early-stopping) · [Hidden paths](concepts.md#hidden-paths) · [Lower bounds](concepts.md#lower-bounds)
 
 Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`82c90169`](submissions.md#s-82c90169) · [`45176d76`](submissions.md#s-45176d76) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`66b5ac53`](submissions.md#s-66b5ac53)
 
@@ -1953,6 +1959,108 @@ Pierre Civit, Daniel Collins, Vincent Gramoli, Rachid Guerraoui, Jovan Komatovic
 [Ack binding](concepts.md#ack-binding) · [Communication depth](concepts.md#communication-depth) · [Decision conditions](concepts.md#decision-conditions) · [Equivocation](concepts.md#equivocation) · [Recovery evidence](concepts.md#recovery-evidence) · [Sampling risk](concepts.md#sampling-risk)
 
 Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`6b369eea`](submissions.md#s-6b369eea) · [`a7704e29`](submissions.md#s-a7704e29) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`30d31164`](submissions.md#s-30d31164) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`214b77e5`](submissions.md#s-214b77e5) · [`6e19a967`](submissions.md#s-6e19a967) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
+
+<a name="silence"></a>
+## Silence
+
+Guy Goren, Yoram Moses. Journal of the ACM 67(1), article 3, 2020. [Source](https://arxiv.org/pdf/1805.07954v1#page=7) · [DOI 10.1145/3377883](https://doi.org/10.1145/3377883)
+
+**Result** — In the synchronous crash model, suppose a process learns a source bit without a message chain from the source. At the end of the preceding round, count the processes reachable by a chain from the source, together with the processes that fail. The union must exceed the fault budget.
+
+**Application** — Try removing an acknowledgment. List who could have learned the missing fact soon enough to speak if the fact were false. Include the faulty identities when counting the potential witnesses.
+
+**Boundary** — A receiver in ConsensusFast has no synchronous deadline for ruling out a late sender. A delivered zero-byte message still has a sender and costs a handler.
+
+**Where to check** — Authors’ 2018 manuscript, §3.2, Theorem 2, PDF p. 7. The DOI identifies the journal article. Checked 2026-12-15. Cite as `silence`.
+
+[Fault sets](concepts.md#fault-sets) · [Local knowledge](concepts.md#local-knowledge) · [Network assumptions](concepts.md#network-assumptions) · [Neutral report](concepts.md#neutral-report) · [Recovery evidence](concepts.md#recovery-evidence) · [Silence](concepts.md#silence)
+
+Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`6b369eea`](submissions.md#s-6b369eea) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`30d31164`](submissions.md#s-30d31164) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`d63ef864`](submissions.md#s-d63ef864) · [`1bc7fde5`](submissions.md#s-1bc7fde5) · [`214b77e5`](submissions.md#s-214b77e5) · [`6e19a967`](submissions.md#s-6e19a967) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
+
+<a name="null-messages"></a>
+## Null Messages, Information and Coordination
+
+Raïssa Nataf, Guy Goren, Yoram Moses. DISC 2023, LIPIcs 281, article 30, 2023. [Source](https://drops.dagstuhl.de/storage/00lipics/lipics-vol281-disc2023/LIPIcs.DISC.2023.30/LIPIcs.DISC.2023.30.pdf#page=10) · [DOI 10.4230/LIPIcs.DISC.2023.30](https://doi.org/10.4230/LIPIcs.DISC.2023.30)
+
+**Result** — For a receiver to know a source bit, each set of additional suspects consistent with the crash budget must leave a path that uses no null message sent by those suspects. Different suspect sets may leave different paths. For the designated run the authors also give an existence construction from resilient paths.
+
+**Application** — Draw the actual information paths from a proposal to a deciding participant. Label each step with the message or deadline that justifies it. If the justification is silence, ask which senders could suppress the entire set of paths.
+
+**Boundary** — The graph includes synchronous opportunities to send. Authenticated channels in the challenge allow arbitrary finite delays, and Byzantine participants can equivocate.
+
+**Where to check** — Definition 10 and Theorem 11 on pp. 30:10–30:11. Theorem 16 on p. 30:12 gives the converse for a designated failure-free run. Checked 2026-12-15. Cite as `null-messages`.
+
+[Causal paths](concepts.md#causal-paths) · [Fault sets](concepts.md#fault-sets) · [Local knowledge](concepts.md#local-knowledge) · [Silence](concepts.md#silence)
+
+Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`45176d76`](submissions.md#s-45176d76) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`d63ef864`](submissions.md#s-d63ef864) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
+
+<a name="common-case"></a>
+## Byzantine Consensus in the Common Case
+
+Guy Goren, Yoram Moses. arXiv preprint 1905.06087v1, 2019. [Source](https://arxiv.org/pdf/1905.06087v1#page=9) · [DOI 10.48550/arXiv.1905.06087](https://doi.org/10.48550/arXiv.1905.06087)
+
+**Result** — Two short protocols can precede a multivalued Byzantine consensus protocol with n greater than kt for k at least three. They choose a plurality value in the failure-free case after two or three synchronous rounds. The three-round variant halves the stated leading bit bound for that case.
+
+**Application** — When one participant returns early, identify the exact information that forces a participant still running the base protocol to favor the same result. Also check which messages the early participant must continue sending.
+
+**Boundary** — The fast case uses synchrony and the paper’s own validity rule. A plurality need not be a locally validated proposal. The protocol here must also make progress in the face of arbitrary finite delays.
+
+**Where to check** — Version 1, §2.1, pp. 3–4. Theorem 4, p. 9 and proof on pp. 20–21. Theorems 5 and 6, pp. 10–11. Checked 2026-12-15. Cite as `common-case`.
+
+[External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Recovery evidence](concepts.md#recovery-evidence) · [Silence](concepts.md#silence)
+
+Studies sharing a concept · [`8621379f`](submissions.md#s-8621379f) · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`7f439355`](submissions.md#s-7f439355) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`6b369eea`](submissions.md#s-6b369eea) · [`20d24458`](submissions.md#s-20d24458) · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e) · [`a7704e29`](submissions.md#s-a7704e29) · [`f65a6a47`](submissions.md#s-f65a6a47) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`e4fae483`](submissions.md#s-e4fae483) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`eebb8312`](submissions.md#s-eebb8312) · [`30d31164`](submissions.md#s-30d31164) · [`28c427b2`](submissions.md#s-28c427b2) · [`c5b58667`](submissions.md#s-c5b58667) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`3fda565a`](submissions.md#s-3fda565a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`6e19a967`](submissions.md#s-6e19a967) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
+
+<a name="unbeatable"></a>
+## Unbeatable consensus
+
+Armando Castañeda, Yannai A. Gonczarowski, Yoram Moses. Distributed Computing 35, 123–143, 2022. [Source](https://yannai.gonch.name/scientific/papers/2014-consensus-dc.pdf#page=8) · [DOI 10.1007/s00446-021-00417-3](https://doi.org/10.1007/s00446-021-00417-3)
+
+**Result** — For a synchronous full-information crash protocol, a process that has seen no initial zero can determine that no active process knows of a zero precisely when it has a fully revealed time. An unrevealed position at every time can allow a chain carrying a hidden zero.
+
+**Application** — Remove one reply from a proposed return test. At each successive local step, write down whose earlier observation is still unknown. Test whether those observations can convey a value to a second learner.
+
+**Boundary** — Hidden paths in this result rely on synchronous round structure, binary inputs and crashes. A Byzantine sender can also make incompatible claims. Realizability of the guessed path needs its own proof.
+
+**Where to check** — Section 4, Theorems 2 and 3, Lemma 7, and the standard implementation of Opt₀. Journal pp. 129–131, PDF pp. 7–9. Checked 2026-12-15. Cite as `unbeatable`.
+
+[Causal paths](concepts.md#causal-paths) · [Early stopping](concepts.md#early-stopping) · [Hidden paths](concepts.md#hidden-paths) · [Indistinguishability](concepts.md#indistinguishability) · [Local knowledge](concepts.md#local-knowledge)
+
+Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`45176d76`](submissions.md#s-45176d76) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`d63ef864`](submissions.md#s-d63ef864) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd)
+
+<a name="lamport-bounds"></a>
+## Lower Bounds on Consensus
+
+Leslie Lamport. Unpublished note, Compaq Systems Research Center, 13 March 2000, 2000. [Source](https://lamport.azurewebsites.net/pubs/consensus-bounds.pdf#page=4)
+
+**Result** — Under the note’s majority and progress conditions, all participants learning a decision takes at least two message delays. If every majority has at least three members, even one participant needs two. The argument compares what a sender knows with what a recipient could know in a partition.
+
+**Application** — Ask separately whether the first proposer can finish, whether any recipient can finish, and when the last required participant can finish. These quantities need different evidence.
+
+**Boundary** — The note concerns lost messages and majority sets with a complement property. Five-of-seven quorums lack that property. Its argument is a model comparison and gives no bound on the simulated nanoseconds.
+
+**Where to check** — March 2000 note, `2–3, pp. 3–5, especially the distinction between one learner and all learners on p. 4. Checked 2026-12-15. Cite as `lamport-bounds`.
+
+[Causal paths](concepts.md#causal-paths) · [Decision conditions](concepts.md#decision-conditions) · [Lower bounds](concepts.md#lower-bounds) · [Quorum intersection](concepts.md#quorum-intersection)
+
+Studies sharing a concept · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`48487466`](submissions.md#s-48487466) · [`45176d76`](submissions.md#s-45176d76) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`69b6e091`](submissions.md#s-69b6e091) · [`799d28ca`](submissions.md#s-799d28ca) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`214b77e5`](submissions.md#s-214b77e5) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd)
+
+<a name="oblivious-adversaries"></a>
+## The Time Complexity of Consensus Under Oblivious Message Adversaries
+
+Kyrill Winkler, Ami Paz, Hugo Rincon Galeana, Stefan Schmid, Ulrich Schmid. ITCS 2023, LIPIcs 251, article 100, 2023. [Source](https://drops.dagstuhl.de/storage/00lipics/lipics-vol251-itcs2023/LIPIcs.ITCS.2023.100/LIPIcs.ITCS.2023.100.pdf#page=15) · [DOI 10.4230/LIPIcs.ITCS.2023.100](https://doi.org/10.4230/LIPIcs.ITCS.2023.100)
+
+**Result** — An adversary selects a directed communication graph from a fixed set each round. If the authors’ refinement after i iterations leaves a component whose root sets have empty common intersection, some process in some run must still be undecided after i rounds.
+
+**Application** — When two fast histories have no direct conflict, look for intermediate histories. Keep track of which learner sees an identical prefix on each edge and whether one candidate remains possible throughout the connected component.
+
+**Boundary** — A round graph specifies which deliveries occur in that round. An arbitrary fair asynchronous execution lacks those rounds, and the challenge permits inconsistent messages from faulty participants.
+
+**Where to check** — Root compatibility on p. 100:5, Algorithm 1 on p. 100:8 and Theorem 14 on p. 100:15. Theorem 18 on p. 100:19 concerns the decision procedure. Checked 2026-12-15. Cite as `oblivious-adversaries`.
+
+[Communication depth](concepts.md#communication-depth) · [Hidden paths](concepts.md#hidden-paths) · [Indistinguishability](concepts.md#indistinguishability) · [Lower bounds](concepts.md#lower-bounds) · [Message adversary](concepts.md#message-adversary)
+
+Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`45176d76`](submissions.md#s-45176d76) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`dd0de7e3`](submissions.md#s-dd0de7e3)
 
 ---
 

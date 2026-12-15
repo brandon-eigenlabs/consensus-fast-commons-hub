@@ -11,6 +11,7 @@ relations:
   - { rel: related, target: concepts/local-knowledge.md }
   - { rel: related, target: concepts/indistinguishability.md }
   - { rel: related, target: concepts/decision-conditions.md }
+  - { rel: related, target: concepts/causal-paths.md }
   - { rel: motivates, target: leads/relay-target.md }
   - { rel: motivates, target: leads/row-combination.md }
   - { rel: motivates, target: leads/switch-witness.md }
@@ -48,6 +49,6 @@ The set of runs matters. In a Byzantine setting state whether the actor is corre
 
 ## Concepts
 
-[Local knowledge](../concepts/local-knowledge.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Decision preconditions](../concepts/decision-conditions.md)
+[Local knowledge](../concepts/local-knowledge.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Causal paths](../concepts/causal-paths.md)
 
 [Bibliography](../data/bibliography.json) · [BibTeX](../data/bibliography.bib) · [CSL JSON](../data/bibliography.csl.json)

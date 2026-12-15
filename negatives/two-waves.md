@@ -14,6 +14,7 @@ relations:
   - { rel: related, target: concepts/communication-depth.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/lower-bounds.md }
+  - { rel: related, target: concepts/message-adversary.md }
 ---
 
 # A fixed active five cannot always finish in two replayable waves
@@ -48,4 +49,4 @@ The conclusion requires compatible oracle assignments, supported early choices, 
 
 ## Concepts
 
-[Indistinguishable histories](../concepts/indistinguishability.md) · [Message delays](../concepts/communication-depth.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Lower bounds](../concepts/lower-bounds.md)
+[Indistinguishable histories](../concepts/indistinguishability.md) · [Message delays](../concepts/communication-depth.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Lower bounds](../concepts/lower-bounds.md) · [Message adversaries](../concepts/message-adversary.md)

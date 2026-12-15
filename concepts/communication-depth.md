@@ -4,7 +4,7 @@ title: "Message delays"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["paired-witness-broadcast", "dgv-best-case", "fab-paxos", "bosco", "authenticated-good-case", "hydrangea", "hydrozoan", "sbft", "adaptive-mvba", "index-coding", "message-adversary", "cost-deciding", "mbrb-steps", "lifeline", "near-stopping", "black-marlin", "minicast-rounds", "scalable-accountability"]
+cites: ["paired-witness-broadcast", "dgv-best-case", "fab-paxos", "bosco", "authenticated-good-case", "hydrangea", "hydrozoan", "sbft", "adaptive-mvba", "index-coding", "message-adversary", "cost-deciding", "mbrb-steps", "lifeline", "near-stopping", "black-marlin", "minicast-rounds", "scalable-accountability", "oblivious-adversaries"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -19,6 +19,8 @@ relations:
   - { rel: related, target: concepts/fast-path.md }
   - { rel: related, target: concepts/early-stopping.md }
   - { rel: related, target: concepts/totality-delay.md }
+  - { rel: related, target: concepts/causal-paths.md }
+  - { rel: related, target: concepts/message-adversary.md }
   - { rel: motivates, target: leads/two-waves.md }
   - { rel: motivates, target: leads/last-sender.md }
   - { rel: motivates, target: leads/queue-depth.md }
@@ -69,4 +71,4 @@ Does the last reply depend on a remote response or only on an opening message?
 
 ## Nearby concepts
 
-[Order of local events](../concepts/event-order.md) · [Lower bounds](../concepts/lower-bounds.md) · [Optimistic decisions](../concepts/fast-path.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Totality delay](../concepts/totality-delay.md)
+[Order of local events](../concepts/event-order.md) · [Lower bounds](../concepts/lower-bounds.md) · [Optimistic decisions](../concepts/fast-path.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Totality delay](../concepts/totality-delay.md) · [Causal paths](../concepts/causal-paths.md) · [Message adversaries](../concepts/message-adversary.md)

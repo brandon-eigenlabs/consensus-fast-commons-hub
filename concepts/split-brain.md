@@ -20,6 +20,7 @@ relations:
   - { rel: related, target: concepts/fast-path.md }
   - { rel: related, target: concepts/non-equivocation.md }
   - { rel: related, target: concepts/equivocation.md }
+  - { rel: related, target: concepts/message-adversary.md }
   - { rel: motivates, target: leads/binding-prefix.md }
 ---
 
@@ -56,4 +57,4 @@ What information remains common when a faulty sender presents a different propos
 
 ## Nearby concepts
 
-[External validity](../concepts/external-validity.md) · [Optimistic decisions](../concepts/fast-path.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Equivocation](../concepts/equivocation.md)
+[External validity](../concepts/external-validity.md) · [Optimistic decisions](../concepts/fast-path.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Equivocation](../concepts/equivocation.md) · [Message adversaries](../concepts/message-adversary.md)

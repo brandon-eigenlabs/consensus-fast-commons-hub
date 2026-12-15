@@ -4,7 +4,7 @@ title: "Neutral reports"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["finwhale", "kudzu"]
+cites: ["finwhale", "kudzu", "silence"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -15,9 +15,12 @@ relations:
   - { rel: related, target: concepts/backup-switch.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/binding.md }
+  - { rel: related, target: concepts/silence.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
   - { rel: motivates, target: leads/switch-ack-binding.md }
   - { rel: motivates, target: leads/neutral-versus-absent.md }
+  - { rel: motivates, target: leads/skip-handler.md }
+  - { rel: related, target: negatives/early-pledge.md }
   - { rel: related, target: negatives/silent-report.md }
 ---
 
@@ -38,9 +41,11 @@ A peer has yet to reply. Could a delayed vote count against the value you want t
 - [What makes an omitted vote recoverable?](../leads/symbolic-vote.md)
 - [What does a short acknowledgment certify after a switch?](../leads/switch-ack-binding.md)
 - [When can silence stand in for a neutral report?](../leads/neutral-versus-absent.md)
+- [Can a pledge replace one reply without binding an honest voter twice?](../leads/skip-handler.md)
 
 ## Counterexamples and limits
 
+- [Three compatible followers can include a neutral pledger](../negatives/early-pledge.md)
 - [One delayed endorsement can look neutral](../negatives/silent-report.md)
 
 ## Submission studies
@@ -51,7 +56,8 @@ A peer has yet to reply. Could a delayed vote count against the value you want t
 
 - [FinWhale: An Optimally Resilient 2 Rounds Terminating DAG Protocol](../papers/finwhale.md) (2026)
 - [Kudzu: Fast and Simple High-Throughput BFT](../papers/kudzu.md) (2025)
+- [Silence](../papers/silence.md) (2020)
 
 ## Nearby concepts
 
-[Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Binding a vote](../concepts/binding.md)
+[Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Binding a vote](../concepts/binding.md) · [Silence and null messages](../concepts/silence.md)

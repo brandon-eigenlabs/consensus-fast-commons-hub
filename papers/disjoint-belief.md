@@ -11,6 +11,7 @@ relations:
   - { rel: related, target: concepts/local-knowledge.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/causal-paths.md }
   - { rel: motivates, target: leads/backup-missing.md }
   - { rel: motivates, target: leads/four-replies.md }
 ---
@@ -46,6 +47,6 @@ An absent or slow packet alone gives no warrant to subtract its sender from the 
 
 ## Concepts
 
-[Local knowledge](../concepts/local-knowledge.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md)
+[Local knowledge](../concepts/local-knowledge.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Causal paths](../concepts/causal-paths.md)
 
 [Bibliography](../data/bibliography.json) · [BibTeX](../data/bibliography.bib) · [CSL JSON](../data/bibliography.csl.json)

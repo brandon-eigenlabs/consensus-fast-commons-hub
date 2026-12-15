@@ -1384,7 +1384,7 @@ Followed by · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`fb797c53`](submissio
 
 **Test** — Keep every threshold fixed. Swap the two codes at only one participant, then recompute the last honest return in all four classes.
 
-[Binding](concepts.md#binding) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Quorum certificates](concepts.md#quorum-certificates) · [Wire encoding](concepts.md#wire-encoding)
+[Binding](concepts.md#binding) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Quorum certificates](concepts.md#quorum-certificates) · [Silence](concepts.md#silence) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53)
 
@@ -1403,7 +1403,7 @@ Followed by · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissio
 
 **Test** — Model lost opportunities as well as new ones. At the first checkpoint, record how many handlers separate the first advertisement from the selected value in each compatible order.
 
-[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`ac2d77a2`](submissions.md#s-ac2d77a2)
 
@@ -1422,7 +1422,7 @@ Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
 **Test** — Compare the same sender in a run where it votes for itself and one where it acknowledges another proposal. Count packet copies and follow the final receiver, including any queue it inherited.
 
-[Binding](concepts.md#binding) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Wire encoding](concepts.md#wire-encoding)
+[Binding](concepts.md#binding) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Silence](concepts.md#silence) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`ac2d77a2`](submissions.md#s-ac2d77a2)
 
@@ -1441,7 +1441,7 @@ Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissio
 
 **Test** — Distinguish reports obtained from one advertisement plus a flexible exclusion from reports tied to two actual advertisements. Count which become ordinary votes when the send is skipped.
 
-[Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Timing margin](concepts.md#timing-margin)
+[Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Timing margin](concepts.md#timing-margin)
 
 Earlier work · [`531e11b1`](submissions.md#s-531e11b1) · [`66b5ac53`](submissions.md#s-66b5ac53)
 
@@ -1477,7 +1477,7 @@ Earlier work · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`531e11b1`](submissi
 
 **Test** — Track which member first acquires enough evidence for each acknowledgment. Separate link savings, cheaper decoding and a changed certificate. Keep rank order and payload lengths paired.
 
-[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Recovery evidence](concepts.md#recovery-evidence) · [Row reuse](concepts.md#row-reuse) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Recovery evidence](concepts.md#recovery-evidence) · [Row reuse](concepts.md#row-reuse) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e)
 
@@ -1513,7 +1513,7 @@ Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6cdb044e`](submissi
 
 **Test** — Use three cases for a terminal report from another follower. It can be absent, neutral or explicitly marked. Count which pairs still permit recovery of a dissenting value after a shortcut.
 
-[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Equivocation](concepts.md#equivocation) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
+[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Equivocation](concepts.md#equivocation) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Recovery evidence](concepts.md#recovery-evidence) · [Silence](concepts.md#silence) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`a7704e29`](submissions.md#s-a7704e29) · [`6e19a967`](submissions.md#s-6e19a967)
 

@@ -53,6 +53,8 @@ relations:
   - { rel: motivates, target: leads/first-offset.md }
   - { rel: motivates, target: leads/last-hint.md }
   - { rel: motivates, target: leads/useful-traffic.md }
+  - { rel: motivates, target: leads/launch-margin.md }
+  - { rel: related, target: negatives/timing-reversal.md }
 ---
 
 # Input pacing
@@ -75,6 +77,10 @@ Which ordering changes if an announcement is delivered to fewer peers?
 - [Which events can a local checkpoint order?](../leads/callback-order.md)
 
 [All related entries in the concept index](../concepts.md#input-pacing)
+
+## Counterexamples and limits
+
+- [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
 
 ## Submission studies
 

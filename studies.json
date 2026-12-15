@@ -1566,7 +1566,8 @@
       "binding",
       "hint-streaming",
       "quorum-certificates",
-      "paired-comparison"
+      "paired-comparison",
+      "silence"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
@@ -1587,7 +1588,8 @@
       "wire-encoding",
       "event-order",
       "timing-margin",
-      "paired-comparison"
+      "paired-comparison",
+      "causal-paths"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -1608,7 +1610,8 @@
       "wire-encoding",
       "paired-comparison",
       "binding",
-      "event-order"
+      "event-order",
+      "silence"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -1629,7 +1632,8 @@
       "quorum-families",
       "timing-margin",
       "paired-comparison",
-      "event-order"
+      "event-order",
+      "causal-paths"
     ],
     "parents": [
       "531e11b1-bad0-41b4-888e-9cf5fbbe8d31",
@@ -1676,7 +1680,8 @@
       "input-pacing",
       "hint-streaming",
       "quorum-families",
-      "row-reuse"
+      "row-reuse",
+      "causal-paths"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -1732,7 +1737,9 @@
       "recovery-evidence",
       "binding",
       "wire-encoding",
-      "paired-comparison"
+      "paired-comparison",
+      "silence",
+      "causal-paths"
     ],
     "parents": [
       "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",

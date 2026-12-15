@@ -13,6 +13,7 @@ relations:
   - { rel: related, target: concepts/adoption.md }
   - { rel: related, target: concepts/indistinguishability.md }
   - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/silence.md }
   - { rel: related, target: negatives/silent-report.md }
 ---
 
@@ -54,6 +55,6 @@ Stop if the rule lets a single equivocation and one delayed message make y eligi
 
 ## Concepts
 
-[Neutral reports](../concepts/neutral-report.md) · [Equivocation](../concepts/equivocation.md) · [Adopting a preference](../concepts/adoption.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md)
+[Neutral reports](../concepts/neutral-report.md) · [Equivocation](../concepts/equivocation.md) · [Adopting a preference](../concepts/adoption.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Silence and null messages](../concepts/silence.md)
 
 [Research question register](../data/leads.json)

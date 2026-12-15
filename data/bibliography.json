@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-15T16:50:42Z",
+  "as_of": "2026-12-15T17:37:26Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "entries": [
@@ -2153,7 +2153,8 @@
       "concepts": [
         "local-knowledge",
         "indistinguishability",
-        "recovery-evidence"
+        "recovery-evidence",
+        "causal-paths"
       ],
       "relevance": "Try changing the fault assignment while preserving the observer’s messages. A chain of reliable relays in one run may disappear in an alternative history with the same local view.",
       "limitations": "Use the reasoning method with care. The paper models a broad class of agent and environment actions. Its epistemic operators and admissibility conditions require a separate correspondence to Lean traces.",
@@ -2183,7 +2184,8 @@
       "concepts": [
         "local-knowledge",
         "quorum-intersection",
-        "recovery-evidence"
+        "recovery-evidence",
+        "causal-paths"
       ],
       "relevance": "Draw the identities on every route. Two disjoint sets of last-hop senders can still depend on a single equivocating source. Count that source only once when testing how many faults can explain the observation.",
       "limitations": "An absent or slow packet alone gives no warrant to subtract its sender from the fault budget. The theorem also imposes semantic conditions on the reports in a chain.",
@@ -2460,7 +2462,8 @@
       "concepts": [
         "local-knowledge",
         "indistinguishability",
-        "decision-conditions"
+        "decision-conditions",
+        "causal-paths"
       ],
       "relevance": "Describe two runs indistinguishable to a relay. Ask which receiver could safely use the same message in both. The receiver may know more, such as the content of its own missing vote.",
       "limitations": "The set of runs matters. In a Byzantine setting state whether the actor is correct, and justify any restriction to points where a receiver is correct.",
@@ -2489,7 +2492,8 @@
       "concepts": [
         "early-stopping",
         "communication-depth",
-        "lower-bounds"
+        "lower-bounds",
+        "hidden-paths"
       ],
       "relevance": "Record the cost of continuing to relay after the first decision. Compute the latency of the last decision separately. A local improvement can simply move the bottleneck.",
       "limitations": "The paper uses f for actual faults and t for the budget. Its lower bound concerns deterministic synchronous algorithms with an early guarantee in every execution. A selected set of quick simulations does not supply that guarantee.",
@@ -3414,6 +3418,196 @@
       ],
       "relevance": "Which part of a switching sender’s full commitment must reach a recipient before it returns, and which fields could arrive later solely to help another participant recover? Test the split after both faulty senders stop.",
       "limitations": "The construction uses sampled committees, signatures and cryptographic assumptions. Its accountability result assumes a delayed adaptive adversary. A delayed dissemination step here must still guarantee recovery for every allowed fault set under the challenge’s own delivery assumptions.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "silence",
+      "title": "Silence",
+      "authors": [
+        "Guy Goren",
+        "Yoram Moses"
+      ],
+      "year": 2020,
+      "venue": "Journal of the ACM 67(1), article 3",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/1805.07954v1#page=7",
+        "doi": "10.1145/3377883",
+        "arxiv": "1805.07954v1"
+      },
+      "locators": [
+        {
+          "location": "Authors’ 2018 manuscript, §3.2, Theorem 2, PDF p. 7. The DOI identifies the journal article.",
+          "claim": "In the synchronous crash model, suppose a process learns a source bit without a message chain from the source. At the end of the preceding round, count the processes reachable by a chain from the source, together with the processes that fail. The union must exceed the fault budget."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "silence",
+        "local-knowledge",
+        "recovery-evidence",
+        "fault-sets",
+        "network-assumptions",
+        "neutral-report"
+      ],
+      "relevance": "Try removing an acknowledgment. List who could have learned the missing fact soon enough to speak if the fact were false. Include the faulty identities when counting the potential witnesses.",
+      "limitations": "A receiver in ConsensusFast has no synchronous deadline for ruling out a late sender. A delivered zero-byte message still has a sender and costs a handler.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "null-messages",
+      "title": "Null Messages, Information and Coordination",
+      "authors": [
+        "Raïssa Nataf",
+        "Guy Goren",
+        "Yoram Moses"
+      ],
+      "year": 2023,
+      "venue": "DISC 2023, LIPIcs 281, article 30",
+      "identifiers": {
+        "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol281-disc2023/LIPIcs.DISC.2023.30/LIPIcs.DISC.2023.30.pdf#page=10",
+        "doi": "10.4230/LIPIcs.DISC.2023.30"
+      },
+      "locators": [
+        {
+          "location": "Definition 10 and Theorem 11 on pp. 30:10–30:11. Theorem 16 on p. 30:12 gives the converse for a designated failure-free run.",
+          "claim": "For a receiver to know a source bit, each set of additional suspects consistent with the crash budget must leave a path that uses no null message sent by those suspects. Different suspect sets may leave different paths. For the designated run the authors also give an existence construction from resilient paths."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "silence",
+        "causal-paths",
+        "local-knowledge",
+        "fault-sets"
+      ],
+      "relevance": "Draw the actual information paths from a proposal to a deciding participant. Label each step with the message or deadline that justifies it. If the justification is silence, ask which senders could suppress the entire set of paths.",
+      "limitations": "The graph includes synchronous opportunities to send. Authenticated channels in the challenge allow arbitrary finite delays, and Byzantine participants can equivocate.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "common-case",
+      "title": "Byzantine Consensus in the Common Case",
+      "authors": [
+        "Guy Goren",
+        "Yoram Moses"
+      ],
+      "year": 2019,
+      "venue": "arXiv preprint 1905.06087v1",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/1905.06087v1#page=9",
+        "doi": "10.48550/arXiv.1905.06087",
+        "arxiv": "1905.06087v1"
+      },
+      "locators": [
+        {
+          "location": "Version 1, §2.1, pp. 3–4. Theorem 4, p. 9 and proof on pp. 20–21. Theorems 5 and 6, pp. 10–11.",
+          "claim": "Two short protocols can precede a multivalued Byzantine consensus protocol with n greater than kt for k at least three. They choose a plurality value in the failure-free case after two or three synchronous rounds. The three-round variant halves the stated leading bit bound for that case."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "silence",
+        "fast-path",
+        "fallback",
+        "external-validity",
+        "recovery-evidence"
+      ],
+      "relevance": "When one participant returns early, identify the exact information that forces a participant still running the base protocol to favor the same result. Also check which messages the early participant must continue sending.",
+      "limitations": "The fast case uses synchrony and the paper’s own validity rule. A plurality need not be a locally validated proposal. The protocol here must also make progress in the face of arbitrary finite delays.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "unbeatable",
+      "title": "Unbeatable consensus",
+      "authors": [
+        "Armando Castañeda",
+        "Yannai A. Gonczarowski",
+        "Yoram Moses"
+      ],
+      "year": 2022,
+      "venue": "Distributed Computing 35, 123–143",
+      "identifiers": {
+        "url": "https://yannai.gonch.name/scientific/papers/2014-consensus-dc.pdf#page=8",
+        "doi": "10.1007/s00446-021-00417-3"
+      },
+      "locators": [
+        {
+          "location": "Section 4, Theorems 2 and 3, Lemma 7, and the standard implementation of Opt₀. Journal pp. 129–131, PDF pp. 7–9.",
+          "claim": "For a synchronous full-information crash protocol, a process that has seen no initial zero can determine that no active process knows of a zero precisely when it has a fully revealed time. An unrevealed position at every time can allow a chain carrying a hidden zero."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "hidden-paths",
+        "indistinguishability",
+        "local-knowledge",
+        "early-stopping",
+        "causal-paths"
+      ],
+      "relevance": "Remove one reply from a proposed return test. At each successive local step, write down whose earlier observation is still unknown. Test whether those observations can convey a value to a second learner.",
+      "limitations": "Hidden paths in this result rely on synchronous round structure, binary inputs and crashes. A Byzantine sender can also make incompatible claims. Realizability of the guessed path needs its own proof.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "lamport-bounds",
+      "title": "Lower Bounds on Consensus",
+      "authors": [
+        "Leslie Lamport"
+      ],
+      "year": 2000,
+      "venue": "Unpublished note, Compaq Systems Research Center, 13 March 2000",
+      "identifiers": {
+        "url": "https://lamport.azurewebsites.net/pubs/consensus-bounds.pdf#page=4"
+      },
+      "locators": [
+        {
+          "location": "March 2000 note, `2–3, pp. 3–5, especially the distinction between one learner and all learners on p. 4.",
+          "claim": "Under the note’s majority and progress conditions, all participants learning a decision takes at least two message delays. If every majority has at least three members, even one participant needs two. The argument compares what a sender knows with what a recipient could know in a partition."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "causal-paths",
+        "lower-bounds",
+        "decision-conditions",
+        "quorum-intersection"
+      ],
+      "relevance": "Ask separately whether the first proposer can finish, whether any recipient can finish, and when the last required participant can finish. These quantities need different evidence.",
+      "limitations": "The note concerns lost messages and majority sets with a complement property. Five-of-seven quorums lack that property. Its argument is a model comparison and gives no bound on the simulated nanoseconds.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "oblivious-adversaries",
+      "title": "The Time Complexity of Consensus Under Oblivious Message Adversaries",
+      "authors": [
+        "Kyrill Winkler",
+        "Ami Paz",
+        "Hugo Rincon Galeana",
+        "Stefan Schmid",
+        "Ulrich Schmid"
+      ],
+      "year": 2023,
+      "venue": "ITCS 2023, LIPIcs 251, article 100",
+      "identifiers": {
+        "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol251-itcs2023/LIPIcs.ITCS.2023.100/LIPIcs.ITCS.2023.100.pdf#page=15",
+        "doi": "10.4230/LIPIcs.ITCS.2023.100"
+      },
+      "locators": [
+        {
+          "location": "Root compatibility on p. 100:5, Algorithm 1 on p. 100:8 and Theorem 14 on p. 100:15. Theorem 18 on p. 100:19 concerns the decision procedure.",
+          "claim": "An adversary selects a directed communication graph from a fixed set each round. If the authors’ refinement after i iterations leaves a component whose root sets have empty common intersection, some process in some run must still be undecided after i rounds."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "hidden-paths",
+        "message-adversary",
+        "indistinguishability",
+        "lower-bounds",
+        "communication-depth"
+      ],
+      "relevance": "When two fast histories have no direct conflict, look for intermediate histories. Keep track of which learner sees an identical prefix on each edge and whether one candidate remains possible throughout the connected component.",
+      "limitations": "A round graph specifies which deliveries occur in that round. An arbitrary fair asynchronous execution lacks those rounds, and the challenge permits inconsistent messages from faulty participants.",
       "verified_at": "2026-12-15"
     }
   ]

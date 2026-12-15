@@ -3453,5 +3453,182 @@
     "URL": "https://gramoli.github.io/pubs/2026-Scalable-Accountability.pdf#page=10",
     "DOI": "10.1109/SP63933.2026.00029",
     "page": "1215-1234"
+  },
+  {
+    "id": "silence",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Goren",
+        "given": "Guy"
+      },
+      {
+        "family": "Moses",
+        "given": "Yoram"
+      }
+    ],
+    "title": "Silence",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Journal of the ACM",
+    "URL": "https://arxiv.org/pdf/1805.07954v1#page=7",
+    "DOI": "10.1145/3377883",
+    "page": "1-26",
+    "volume": "67",
+    "issue": "1"
+  },
+  {
+    "id": "null-messages",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Nataf",
+        "given": "Raïssa"
+      },
+      {
+        "family": "Goren",
+        "given": "Guy"
+      },
+      {
+        "family": "Moses",
+        "given": "Yoram"
+      }
+    ],
+    "title": "Null Messages, Information and Coordination",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "37th International Symposium on Distributed Computing (DISC 2023)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol281-disc2023/LIPIcs.DISC.2023.30/LIPIcs.DISC.2023.30.pdf#page=10",
+    "DOI": "10.4230/LIPIcs.DISC.2023.30",
+    "page": "30:1-30:21",
+    "volume": "281",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "common-case",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Goren",
+        "given": "Guy"
+      },
+      {
+        "family": "Moses",
+        "given": "Yoram"
+      }
+    ],
+    "title": "Byzantine Consensus in the Common Case",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 1905.06087v1",
+    "URL": "https://arxiv.org/pdf/1905.06087v1#page=9",
+    "DOI": "10.48550/arXiv.1905.06087"
+  },
+  {
+    "id": "unbeatable",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Castañeda",
+        "given": "Armando"
+      },
+      {
+        "family": "Gonczarowski",
+        "given": "Yannai A."
+      },
+      {
+        "family": "Moses",
+        "given": "Yoram"
+      }
+    ],
+    "title": "Unbeatable consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing",
+    "URL": "https://yannai.gonch.name/scientific/papers/2014-consensus-dc.pdf#page=8",
+    "DOI": "10.1007/s00446-021-00417-3",
+    "page": "123-143",
+    "volume": "35",
+    "issue": "2"
+  },
+  {
+    "id": "lamport-bounds",
+    "type": "report",
+    "author": [
+      {
+        "family": "Lamport",
+        "given": "Leslie"
+      }
+    ],
+    "title": "Lower Bounds on Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "container-title": "Unpublished note, Compaq Systems Research Center, 13 March 2000",
+    "URL": "https://lamport.azurewebsites.net/pubs/consensus-bounds.pdf#page=4"
+  },
+  {
+    "id": "oblivious-adversaries",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Winkler",
+        "given": "Kyrill"
+      },
+      {
+        "family": "Paz",
+        "given": "Ami"
+      },
+      {
+        "family": "Rincon Galeana",
+        "given": "Hugo"
+      },
+      {
+        "family": "Schmid",
+        "given": "Stefan"
+      },
+      {
+        "family": "Schmid",
+        "given": "Ulrich"
+      }
+    ],
+    "title": "The Time Complexity of Consensus Under Oblivious Message Adversaries",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "14th Innovations in Theoretical Computer Science Conference (ITCS 2023)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol251-itcs2023/LIPIcs.ITCS.2023.100/LIPIcs.ITCS.2023.100.pdf#page=15",
+    "DOI": "10.4230/LIPIcs.ITCS.2023.100",
+    "page": "100:1-100:28",
+    "volume": "251",
+    "collection-title": "Leibniz International Proceedings in Informatics"
   }
 ]

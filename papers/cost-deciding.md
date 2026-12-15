@@ -11,6 +11,7 @@ relations:
   - { rel: related, target: concepts/early-stopping.md }
   - { rel: related, target: concepts/communication-depth.md }
   - { rel: related, target: concepts/lower-bounds.md }
+  - { rel: related, target: concepts/hidden-paths.md }
   - { rel: motivates, target: leads/paired-tail.md }
   - { rel: motivates, target: leads/delivery-gap.md }
 ---
@@ -46,6 +47,6 @@ The paper uses f for actual faults and t for the budget. Its lower bound concern
 
 ## Concepts
 
-[Early deciding and early stopping](../concepts/early-stopping.md) · [Message delays](../concepts/communication-depth.md) · [Lower bounds](../concepts/lower-bounds.md)
+[Early deciding and early stopping](../concepts/early-stopping.md) · [Message delays](../concepts/communication-depth.md) · [Lower bounds](../concepts/lower-bounds.md) · [Hidden paths](../concepts/hidden-paths.md)
 
 [Bibliography](../data/bibliography.json) · [BibTeX](../data/bibliography.bib) · [CSL JSON](../data/bibliography.csl.json)

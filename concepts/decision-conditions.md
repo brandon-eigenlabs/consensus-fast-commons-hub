@@ -4,7 +4,7 @@ title: "Decision preconditions"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["action-preconditions", "sync-early-rbc", "kudzu", "asymmetric-bosco", "scalable-accountability"]
+cites: ["action-preconditions", "sync-early-rbc", "kudzu", "asymmetric-bosco", "scalable-accountability", "lamport-bounds"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -62,6 +62,8 @@ Which message justifies returning now to a voter who has yet to see the other re
 - [Kudzu: Fast and Simple High-Throughput BFT](../papers/kudzu.md) (2025)
 - [Introduction to Consensus in Weakly Byzantine Asynchronous Environments](../papers/asymmetric-bosco.md) (2023)
 - [Scalable Accountable Byzantine Agreement and Beyond](../papers/scalable-accountability.md) (2026)
+
+[All related entries in the concept index](../concepts.md#decision-conditions)
 
 ## Nearby concepts
 
