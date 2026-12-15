@@ -51,6 +51,31 @@ if ed>=13:
  d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
  assert all(r['id'][:8]in d['notes'] for r in studies)
  d['inventory']=members['inventory.json']
+if ed>=19:
+ assert '3cefc635' in {s['id'][:8] for s in scores['rows']}
+ def guarddata(asset):
+     cases={'skip-vote-1':(49,'PRPP-R-','-BPP-RP','23',5,'12356'),
+            'ignore-priority':(16,'PRP--PR','PR-P-PR','05',1,'12356'),
+            'skip-vote-2':(23,'P-RPPR-','--BPPRP','34',5,'23456'),
+            'relax-single':(610,'PRRPP--','PRRP-P-','03',2,'12345'),
+            'drop-omission':(1986,'PPRPP--','PPR--PP','01',2,'12345')}
+     assert set(asset)==set(cases)|{'triangle','single','priority'}
+     for mode,r in asset.items():
+         b={'triangle':22,'single':44}.get(mode,66)
+         assert r['types']==dict(P=261,U=30,D=55,B=b)
+         n=sum(r['types'].values())
+         assert r['pairs']==n*(n+1)//2
+         if mode not in cases:
+             assert r['example'] is None and r['compatible']==0
+             continue
+         hits,x,y,bad,i,label=cases[mode]
+         e=r['example']
+         assert (r['compatible'],e['x'],e['y'],e['faults'])==(hits,x,y,bad)
+         assert e['advertisement']==('*' if '0' in bad else 'x')
+         assert len(e['actions'])==7 and e['actions'][i]=='row '+label+' x'
+         assert ''.join(str(j) for j,k in enumerate(e['actions']) if k=='fault')==bad
+     return asset
+ d['guard']=guarddata(get('guard.json'))
 if ed>=18:
  assert {'byz-generals','easy-proofs','mergeable-executions'}<={p['id'] for p in research}
  assert '3cefc635' in {s['id'][:8] for s in scores['rows']}
@@ -168,6 +193,7 @@ assert all(x['url'].startswith('https://')for x in research)
 packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u0026').replace('<',r'\u003c').replace('>',r'\u003e')
 def reader_asset(name):
  text=(here/name).read_text()
+ if ed<19:text=re.sub(r'/[*]guard-lab[*]/.*?/[*]end-guard-lab[*]/','',text,flags=re.S)
  if ed<18:text=re.sub(r'/[*]tentative-lab[*]/.*?/[*]end-tentative-lab[*]/','',text,flags=re.S)
  if ed<17:text=re.sub(r'/[*]deferred-lab[*]/.*?/[*]end-deferred-lab[*]/','',text,flags=re.S)
  if ed<16:text=re.sub(r'/[*]refusals-lab[*]/.*?/[*]end-refusals-lab[*]/','',text,flags=re.S)

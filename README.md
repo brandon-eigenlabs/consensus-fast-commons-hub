@@ -28,6 +28,8 @@ From [edition 017](https://brandon-eigenlabs.github.io/consensus-fast-commons-hu
 
 From [edition 018](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/018/#tentative), keep one observer’s view fixed across three executions. Change the fault pair and require all acknowledgments to use the same group. Compare the ordinary vote with the early report.
 
+From [edition 019](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/019/#guard), compare the reports and votes behind two competing claims. Change the required vote or the priority order and check which senders would have to be faulty.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.
