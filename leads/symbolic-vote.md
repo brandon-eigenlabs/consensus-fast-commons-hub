@@ -2,10 +2,10 @@
 id: "symbolic-vote"
 title: "What makes an omitted vote recoverable?"
 role: lead
-status: proof-obligation
+status: active-lead
 licence: LicenseRef-No-Additional-Grant
 cites: ["finwhale", "kudzu", "asymmetric-bosco", "fast-tendermint", "refined-quorums"]
-submissions: ["6e19a967-1e75-42f9-b3dc-4400a8814054", "66b5ac53-2313-4c18-bd79-2cce1374ad2d", "a7704e29-d183-46ae-b539-839828315704"]
+submissions: ["6e19a967-1e75-42f9-b3dc-4400a8814054", "66b5ac53-2313-4c18-bd79-2cce1374ad2d", "a7704e29-d183-46ae-b539-839828315704", "505094bd-b3fb-4253-8398-f8b06f015c7c"]
 relations:
   - { rel: derives-from, target: data/leads.json }
   - { rel: related, target: concepts/adoption.md }
@@ -14,13 +14,14 @@ relations:
   - { rel: related, target: concepts/equivocation.md }
   - { rel: related, target: concepts/fast-path.md }
   - { rel: related, target: concepts/external-validity.md }
+  - { rel: related, target: concepts/neutral-report.md }
 ---
 
 # What makes an omitted vote recoverable?
 
 [Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
 
-**Research status** · Candidate rule and proof obligations
+**Research status** · Tested in a verified submission
 
 An honest primary can interpret a symbolic reference to its own advertisement. A follower that received a different value from a faulty primary cannot infer the original bytes from the symbol.
 
@@ -41,6 +42,7 @@ Stop if two honest voters can justify incompatible results, or progress needs a 
 - [6e19a967 · Four prefixes and a vote across two rosters](../submissions/6e19a967.md) · rejected
 - [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
 - [a7704e29 · Use one advertised value for both hints and votes](../submissions/a7704e29.md) · accepted
+- [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
 
 ## Research to consult
 
@@ -52,6 +54,6 @@ Stop if two honest voters can justify incompatible results, or progress needs a 
 
 ## Concepts
 
-[Adopting a preference](../concepts/adoption.md) · [Binding a vote](../concepts/binding.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Equivocation](../concepts/equivocation.md) · [Optimistic decisions](../concepts/fast-path.md) · [External validity](../concepts/external-validity.md)
+[Adopting a preference](../concepts/adoption.md) · [Binding a vote](../concepts/binding.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Equivocation](../concepts/equivocation.md) · [Optimistic decisions](../concepts/fast-path.md) · [External validity](../concepts/external-validity.md) · [Neutral reports](../concepts/neutral-report.md)
 
 [Research question register](../data/leads.json)

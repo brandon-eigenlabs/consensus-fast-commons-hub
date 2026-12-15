@@ -21,6 +21,7 @@ relations:
   - { rel: related, target: concepts/communication-depth.md }
   - { rel: related, target: concepts/local-knowledge.md }
   - { rel: related, target: concepts/speculative-replies.md }
+  - { rel: related, target: concepts/ack-binding.md }
   - { rel: cites, target: submissions/ee64fa09.md }
   - { rel: cites, target: submissions/8fabf5dd.md }
   - { rel: motivates, target: leads/provisional-recovery.md }
@@ -64,7 +65,7 @@ Deliver the acknowledgement first. Vary the arrival of the vote, row or full sta
 
 ## Concepts
 
-[Wire encoding](../concepts/wire-encoding.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Optimistic decisions](../concepts/fast-path.md) · [Input pacing](../concepts/input-pacing.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Message delays](../concepts/communication-depth.md) · [Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md)
+[Wire encoding](../concepts/wire-encoding.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Optimistic decisions](../concepts/fast-path.md) · [Input pacing](../concepts/input-pacing.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Message delays](../concepts/communication-depth.md) · [Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md) · [What an acknowledgment confirms](../concepts/ack-binding.md)
 
 ## Dependencies recorded by Yukon
 

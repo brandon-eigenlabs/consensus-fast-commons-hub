@@ -26,6 +26,8 @@ relations:
   - { rel: motivates, target: leads/four-replies.md }
   - { rel: motivates, target: leads/switch-witness.md }
   - { rel: motivates, target: leads/two-histories.md }
+  - { rel: motivates, target: leads/neutral-versus-absent.md }
+  - { rel: related, target: negatives/silent-report.md }
   - { rel: related, target: negatives/absent-primary.md }
   - { rel: related, target: negatives/four-acks.md }
   - { rel: related, target: negatives/switches.md }
@@ -56,11 +58,13 @@ Can the same observer return the same value while two other observers see incomp
 
 ## Counterexamples and limits
 
+- [One delayed endorsement can look neutral](../negatives/silent-report.md)
 - [An early backup acknowledgment can conflict with unanimity](../negatives/absent-primary.md)
 - [A fixed missing acknowledgment leaves no universally safe roster](../negatives/four-acks.md)
 - [Two unrestricted switches admit conflicting supports](../negatives/switches.md)
 - [A fixed active five cannot always finish in two replayable waves](../negatives/two-waves.md)
-- [Six explicit voters can leave a four-person overlap](../negatives/recovery-sets.md)
+
+[All related entries in the concept index](../concepts.md#indistinguishability)
 
 ## Submission studies
 

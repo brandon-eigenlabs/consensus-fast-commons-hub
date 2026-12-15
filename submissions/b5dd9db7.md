@@ -19,6 +19,7 @@ relations:
   - { rel: related, target: concepts/input-pacing.md }
   - { rel: related, target: concepts/hint-streaming.md }
   - { rel: related, target: concepts/quorum-families.md }
+  - { rel: related, target: concepts/row-reuse.md }
   - { rel: cites, target: submissions/222424fb.md }
   - { rel: cites, target: submissions/531e11b1.md }
   - { rel: cites, target: submissions/0dc2c432.md }
@@ -68,7 +69,7 @@ Track which member first acquires enough evidence for each acknowledgment. Separ
 
 ## Concepts
 
-[Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Quorum families](../concepts/quorum-families.md)
+[Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Quorum families](../concepts/quorum-families.md) · [Reusing a group report](../concepts/row-reuse.md)
 
 ## Dependencies recorded by Yukon
 

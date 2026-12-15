@@ -13,6 +13,7 @@ relations:
   - { rel: related, target: concepts/quorum-families.md }
   - { rel: motivates, target: leads/roster-release.md }
   - { rel: motivates, target: leads/family-tag.md }
+  - { rel: motivates, target: leads/shared-row-budget.md }
 ---
 
 # Intersection Theorems for Systems of Finite Sets
@@ -43,6 +44,7 @@ The combinatorial bound assumes only a condition on sets. A protocol still has t
 
 - [When does sending a flexible report early pay for its extra byte?](../leads/roster-release.md)
 - [Can the explicit roster itself select a safe family?](../leads/family-tag.md)
+- [Which additional roster can a row safely name?](../leads/shared-row-budget.md)
 
 ## Concepts
 

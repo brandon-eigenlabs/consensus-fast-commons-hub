@@ -23,8 +23,11 @@ relations:
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/quorum-families.md }
   - { rel: related, target: concepts/covering-design.md }
+  - { rel: related, target: concepts/row-reuse.md }
   - { rel: motivates, target: leads/roster-release.md }
   - { rel: motivates, target: leads/family-tag.md }
+  - { rel: motivates, target: leads/shared-row-budget.md }
+  - { rel: related, target: negatives/two-extensions.md }
 ---
 
 # Intersecting families
@@ -43,6 +46,11 @@ After fixing the common reporter, how many honest voters still distinguish two a
 
 - [When does sending a flexible report early pay for its extra byte?](../leads/roster-release.md)
 - [Can the explicit roster itself select a safe family?](../leads/family-tag.md)
+- [Which additional roster can a row safely name?](../leads/shared-row-budget.md)
+
+## Counterexamples and limits
+
+- [Two safe-looking extensions fail together](../negatives/two-extensions.md)
 
 ## Submission studies
 
@@ -63,4 +71,4 @@ After fixing the common reporter, how many honest voters still distinguish two a
 
 ## Nearby concepts
 
-[Quorum intersection](../concepts/quorum-intersection.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum families](../concepts/quorum-families.md) · [Covering design](../concepts/covering-design.md)
+[Quorum intersection](../concepts/quorum-intersection.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum families](../concepts/quorum-families.md) · [Covering design](../concepts/covering-design.md) · [Reusing a group report](../concepts/row-reuse.md)

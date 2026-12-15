@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-15T15:54:37Z",
+  "as_of": "2026-12-15T16:50:42Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "entries": [
@@ -3079,7 +3079,8 @@
         "non-equivocation",
         "quorum-intersection",
         "equivocation",
-        "fault-sets"
+        "fault-sets",
+        "neutral-report"
       ],
       "relevance": "For seven validators, f = 2 and p = 1, six references suffice in this protocol. Which recovery observations would establish that the primary must be faulty if a symbolic voter actually endorsed a different value?",
       "limitations": "FinWhale orders blocks under partial synchrony and verifiable block histories. The two-delay guarantee assumes an honest leader, suitable network timing and enough responsive validators. A report that names no value supplies weaker evidence than a reference to a specific block.",
@@ -3111,7 +3112,8 @@
         "quorum-certificates",
         "decision-conditions",
         "recovery-evidence",
-        "adoption"
+        "adoption",
+        "neutral-report"
       ],
       "relevance": "If a single honest dissenter implies that the primary is faulty, how many explicit contrary reports from the other followers exclude a particular fast result? Count distinct identities and exclude the primary before applying the reduced fault budget.",
       "limitations": "The signed atomic broadcast protocol assumes n ≥ 3f + 2p + 1 and uses synchrony intervals for progress. With seven replicas and f = 2 this parameterization allows p = 0 only. Using p = 1 here would require a different argument.",
@@ -3242,6 +3244,176 @@
       ],
       "relevance": "Which fact about a possible early return must be recorded before the first public lock candidate is sent, and can that fact still be established if the full vote arrives after the recovery reports?",
       "limitations": "The protocol assumes partial synchrony, enough replicas for n > 5f and collision-resistant identifiers. At seven replicas and f = 2 its n − 3f lower bound is only one. A symbol that omits the identifier also loses the equality test used in the proof.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "federated-quorums",
+      "title": "Federated Byzantine Quorum Systems",
+      "authors": [
+        "Álvaro García-Pérez",
+        "Alexey Gotsman"
+      ],
+      "year": 2019,
+      "venue": "OPODIS 2018, LIPIcs 125, article 17, published 2019",
+      "identifiers": {
+        "url": "https://software.imdea.org/~gotsman/papers/stellar-opodis18.pdf#page=13",
+        "doi": "10.4230/LIPIcs.OPODIS.2018.17"
+      },
+      "locators": [
+        {
+          "location": "Section 5, Example 19, Propositions 20–21, Theorem 22 and Lemma 23, pp. 17:12–17:13.",
+          "claim": "The model allows correct servers to disagree about the quorum slices claimed by faulty servers. If every correct view has quorum intersection and at least one server is intact, quorums drawn from different correct views share an intact server. This supports consistency of the READY messages sent by intact servers."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "quorum-families",
+        "equivocation",
+        "quorum-intersection",
+        "reliable-broadcast",
+        "row-reuse"
+      ],
+      "relevance": "Let two recipients see different original labels from a faulty participant. For each honest row in both supports, which interpretations can coexist under a single immutable label, and which other sender binds the value?",
+      "limitations": "The paper derives weakly reliable broadcast from decentralized trust assumptions. An intact server has a specific definition in that model. A shared honest row in a fixed committee can identify a roster without identifying a value.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "quorum-subsumption",
+      "title": "Quorum Subsumption for Heterogeneous Quorum Systems",
+      "authors": [
+        "Xiao Li",
+        "Eric Chan",
+        "Mohsen Lesani"
+      ],
+      "year": 2023,
+      "venue": "DISC 2023, LIPIcs 281, article 28",
+      "identifiers": {
+        "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol281-disc2023/LIPIcs.DISC.2023.28/LIPIcs.DISC.2023.28.pdf#page=5",
+        "doi": "10.4230/LIPIcs.DISC.2023.28"
+      },
+      "locators": [
+        {
+          "location": "Definitions 6–8, pp. 28:5–28:6. Section 3, Axioms 1–3, p. 28:7. Theorems 13–14 and Lemma 15, pp. 28:10–28:12.",
+          "claim": "For deterministic protocols satisfying the authors’ quorum axioms, intersection and weak availability alone can fail to support Byzantine reliable broadcast. Their positive construction uses strong availability. Each protected process has a fault-free quorum within which every member can find a quorum of its own."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "quorum-families",
+        "quorum-intersection",
+        "fault-sets",
+        "fallback",
+        "reliable-broadcast",
+        "row-reuse"
+      ],
+      "relevance": "If a recipient can accept a flexible row in a five-member roster, can each honest member supply the needed follow-up evidence using only that roster? Where this fails, identify the first message that must instead come from fallback.",
+      "limitations": "The impossibility uses heterogeneous trust and explicit necessity, sufficiency and locality axioms. The seven participants share a committee and can leave an incomplete fast path. The result does not set a latency floor for that design.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "basic-hotstuff",
+      "title": "HotStuff: BFT Consensus with Linearity and Responsiveness",
+      "authors": [
+        "Maofan Yin",
+        "Dahlia Malkhi",
+        "Michael K. Reiter",
+        "Guy Golan Gueta",
+        "Ittai Abraham"
+      ],
+      "year": 2019,
+      "venue": "ACM PODC 2019, pp. 347–356",
+      "identifiers": {
+        "url": "https://malkhi.com/files/HotStuff-PODC2019.pdf#page=5",
+        "doi": "10.1145/3293611.3331591"
+      },
+      "locators": [
+        {
+          "location": "Basic HotStuff, Algorithm 1, lines 25–27, and Algorithm 2, PDF p. 5. Lemma 1 and Theorem 2, especially the earliest conflicting prepare certificate, PDF pp. 5–6.",
+          "claim": "In Basic HotStuff a proposal can pass the voting check by extending the current lock or presenting a certificate from a higher view than the lock. The safety proof chooses the first later conflicting prepare certificate and finds a correct voter who could not have passed either check."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "backup-switch",
+        "binding",
+        "quorum-certificates",
+        "recovery-evidence",
+        "ack-binding"
+      ],
+      "relevance": "For the first acknowledgment that differs from its sender’s old vote, what exact evidence would make that change compatible with every earlier commitment? Separate the unchanged vote from the new statement the recipient is allowed to infer.",
+      "limitations": "The argument orders signed certificates by view in a partially synchronous replication protocol with n = 3f + 1. An advertisement mark has no such ordering. A single-round switch needs its own overlap proof.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "bft-forensics",
+      "title": "BFT Protocol Forensics",
+      "authors": [
+        "Peiyao Sheng",
+        "Gerui Wang",
+        "Kartik Nayak",
+        "Sreeram Kannan",
+        "Pramod Viswanath"
+      ],
+      "year": 2021,
+      "venue": "ACM CCS 2021, pp. 1722–1743",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2010.06785v5#page=9",
+        "doi": "10.1145/3460120.3484566",
+        "arxiv": "2010.06785v5"
+      },
+      "locators": [
+        {
+          "location": "Version 5, Definition 3.2 and signature assumptions, PDF p. 4. Section 5, Theorems 5.1–5.2 and the witness construction for HotStuff-hash, PDF pp. 9–10.",
+          "claim": "For n = 3t + 1 with more than t and at most 2t faulty replicas, the authors study two conflicting honest outputs. Their HotStuff-view construction can prove culpability of at least t + 1 replicas with one honest transcript. The HotStuff-hash construction gives the same guarantee with t + 1 honest transcripts by matching the hash to a separate message."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "equivocation",
+        "binding",
+        "recovery-evidence",
+        "wire-encoding",
+        "ack-binding"
+      ],
+      "relevance": "If a compact acknowledgment omits its value, who still has both the acknowledgment and the report that explains it? Test whether different recipients can associate the same bytes with different values after a switch.",
+      "limitations": "The theorems concern transferable evidence after agreement has failed above the assumed fault threshold. They use signed messages and identifiable signers. A normal receiver here has to maintain agreement within the threshold using its own authenticated observations.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "scalable-accountability",
+      "title": "Scalable Accountable Byzantine Agreement and Beyond",
+      "authors": [
+        "Pierre Civit",
+        "Daniel Collins",
+        "Vincent Gramoli",
+        "Rachid Guerraoui",
+        "Jovan Komatovic",
+        "Manuel Vidigueira",
+        "Pouriya Zarbafian"
+      ],
+      "year": 2026,
+      "venue": "IEEE Symposium on Security and Privacy 2026, pp. 1215–1234",
+      "identifiers": {
+        "url": "https://gramoli.github.io/pubs/2026-Scalable-Accountability.pdf#page=10",
+        "doi": "10.1109/SP63933.2026.00029"
+      },
+      "locators": [
+        {
+          "location": "Algorithm 2 and Theorem 2, PDF p. 7. Algorithm 5, lines 5–14, and Theorem 4, PDF pp. 10–11.",
+          "claim": "The ABC++ transformation sends a preliminary agreement result to a ratifier. Confirmation permits a decision. A separate propagator distributes certificates for detection. Under Theorem 4’s parameter conditions the transformation adds one decision round, with a negligible loss in the success probability within the fault threshold."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "equivocation",
+        "decision-conditions",
+        "recovery-evidence",
+        "communication-depth",
+        "sampling-risk",
+        "ack-binding"
+      ],
+      "relevance": "Which part of a switching sender’s full commitment must reach a recipient before it returns, and which fields could arrive later solely to help another participant recover? Test the split after both faulty senders stop.",
+      "limitations": "The construction uses sampled committees, signatures and cryptographic assumptions. Its accountability result assumes a delayed adaptive adversary. A delayed dissemination step here must still guarantee recovery for every allowed fault set under the challenge’s own delivery assumptions.",
       "verified_at": "2026-12-15"
     }
   ]

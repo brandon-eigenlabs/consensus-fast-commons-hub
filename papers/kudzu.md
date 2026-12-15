@@ -13,6 +13,7 @@ relations:
   - { rel: related, target: concepts/decision-conditions.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/adoption.md }
+  - { rel: related, target: concepts/neutral-report.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
   - { rel: motivates, target: leads/two-early-rows.md }
 ---
@@ -48,6 +49,6 @@ The signed atomic broadcast protocol assumes n ≥ 3f + 2p + 1 and uses synchron
 
 ## Concepts
 
-[Optimistic decisions](../concepts/fast-path.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Adopting a preference](../concepts/adoption.md)
+[Optimistic decisions](../concepts/fast-path.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Adopting a preference](../concepts/adoption.md) · [Neutral reports](../concepts/neutral-report.md)
 
 [Bibliography](../data/bibliography.json) · [BibTeX](../data/bibliography.bib) · [CSL JSON](../data/bibliography.csl.json)

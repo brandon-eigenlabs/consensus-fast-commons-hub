@@ -10,12 +10,16 @@ relations:
   - { rel: derives-from, target: concepts.md }
   - { rel: related, target: recovery.md }
   - { rel: related, target: submissions/6e19a967.md }
+  - { rel: related, target: submissions/505094bd.md }
   - { rel: related, target: concepts/fallback.md }
   - { rel: related, target: concepts/fast-path.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/decision-conditions.md }
+  - { rel: related, target: concepts/neutral-report.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
+  - { rel: motivates, target: leads/neutral-versus-absent.md }
+  - { rel: related, target: negatives/silent-report.md }
 ---
 
 # Adopting a preference
@@ -33,10 +37,16 @@ Which value can a voter safely carry into a public lock before it can decide?
 ## Questions to investigate
 
 - [What makes an omitted vote recoverable?](../leads/symbolic-vote.md)
+- [When can silence stand in for a neutral report?](../leads/neutral-versus-absent.md)
+
+## Counterexamples and limits
+
+- [One delayed endorsement can look neutral](../negatives/silent-report.md)
 
 ## Submission studies
 
 - [6e19a967 · Four prefixes and a vote across two rosters](../submissions/6e19a967.md) · rejected
+- [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
 
 ## Papers
 
@@ -46,4 +56,4 @@ Which value can a voter safely carry into a public lock before it can decide?
 
 ## Nearby concepts
 
-[Fallback and locks](../concepts/fallback.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [External validity](../concepts/external-validity.md) · [Decision preconditions](../concepts/decision-conditions.md)
+[Fallback and locks](../concepts/fallback.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [External validity](../concepts/external-validity.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Neutral reports](../concepts/neutral-report.md)

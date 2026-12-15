@@ -1100,7 +1100,7 @@
   {
     "id": "symbolic-vote",
     "title": "What makes an omitted vote recoverable?",
-    "state": "Candidate rule and proof obligations",
+    "state": "Tested in a verified submission",
     "why": "An honest primary can interpret a symbolic reference to its own advertisement. A follower that received a different value from a faulty primary cannot infer the original bytes from the symbol.",
     "test": "Require an explicit positive vote with an advertisement mark from each remaining follower. Let 1 use the symbol. In a run where 1 honestly disagrees with an apparent fast result, count how many honest followers must have marked that result.",
     "obligation": "Prove compatibility of the fast result with every certificate before recovery. Show that late neutral or positive reports enable an honest voter to form a candidate even without any disclosure by the faulty participants.",
@@ -1115,7 +1115,8 @@
     "subs": [
       "6e19a967-1e75-42f9-b3dc-4400a8814054",
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
-      "a7704e29-d183-46ae-b539-839828315704"
+      "a7704e29-d183-46ae-b539-839828315704",
+      "505094bd-b3fb-4253-8398-f8b06f015c7c"
     ],
     "concepts": [
       "adoption",
@@ -1123,7 +1124,8 @@
       "recovery-evidence",
       "equivocation",
       "fast-path",
-      "external-validity"
+      "external-validity",
+      "neutral-report"
     ]
   },
   {
@@ -1150,6 +1152,92 @@
       "timing-margin",
       "paired-comparison",
       "event-order"
+    ]
+  },
+  {
+    "id": "shared-row-budget",
+    "title": "Which additional roster can a row safely name?",
+    "state": "Exact condition and finite check",
+    "why": "For two different five-member rosters, allowing one more sender to reuse its row can consume the last honest positive in their intersection. Choices that work separately can conflict together.",
+    "test": "For every pair of rosters count identities that can use one immutable original row in both. Under independent report choices keep this count below the intersection size minus two. Try adding target 01246 to original 01234 at 1 alone, at 4 alone and at both. Recheck every affected pair before comparing delivery times.",
+    "obligation": "Keep at least three positives per regular support, count only positions inside each roster and preserve a unique value for an honest primary. Check the new rule against switches, symbolic returns and recovery separately.",
+    "stop": "two Byzantine common senders and shared rows can cover the whole intersection, or the predicted gain depends on a row an honest sender could never emit.",
+    "papers": [
+      "federated-quorums",
+      "quorum-subsumption",
+      "byzantine-quorums",
+      "erdos-ko-rado"
+    ],
+    "subs": [
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
+      "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "3f2d46fd-41f6-42ed-98fc-6ac88bb94727",
+      "e585fa7a-c934-4065-ae1f-75e85d64a493"
+    ],
+    "concepts": [
+      "quorum-families",
+      "quorum-intersection",
+      "intersecting-families",
+      "equivocation",
+      "fault-sets",
+      "row-reuse"
+    ]
+  },
+  {
+    "id": "switch-ack-binding",
+    "title": "What does a short acknowledgment certify after a switch?",
+    "state": "Proof obligation and paired controls",
+    "why": "An honest sender can retain its unmarked vote for x while committing to y. A recipient that binds every short acknowledgment to the sender’s old vote can then infer a commitment the sender never made.",
+    "test": "Hold the original votes fixed. Compare a roster-only reply, a reply bound to the new value and an explicit commitment. For each choice delay the full state at one honest receiver, let both faulty participants stop and determine which local facts justify the first value-bearing acknowledgment.",
+    "obligation": "Separate evidence that the sender committed to something from evidence for a particular value. Prove that each usable acknowledgment binds the intended value and that every honest recovery can obtain enough witnesses after a return.",
+    "stop": "the same authenticated history still admits two inferred values, or progress requires another message from a faulty participant.",
+    "papers": [
+      "basic-hotstuff",
+      "bft-forensics",
+      "scalable-accountability",
+      "fast-tendermint"
+    ],
+    "subs": [
+      "fb797c53-a5ef-4f91-bfda-315629822e56",
+      "a7704e29-d183-46ae-b539-839828315704",
+      "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "505094bd-b3fb-4253-8398-f8b06f015c7c"
+    ],
+    "concepts": [
+      "backup-switch",
+      "binding",
+      "recovery-evidence",
+      "wire-encoding",
+      "decision-conditions",
+      "ack-binding",
+      "neutral-report"
+    ]
+  },
+  {
+    "id": "neutral-versus-absent",
+    "title": "When can silence stand in for a neutral report?",
+    "state": "Test of a proposed simplification",
+    "why": "A receiver that has heard nothing from a follower cannot tell a delay from a frozen unmarked vote. A symbolic voter can need two reports compatible with its old vote before carrying that vote into recovery.",
+    "test": "Let 0 send x to four honest followers and y to an honest symbolic voter. Let the other faulty participant endorse y. Delay one honest endorsement of x. Fill in the two compatible positions, first requiring actual reports and then treating silence as neutral.",
+    "obligation": "Require compatibility with every possible shortcut for x and eventual progress if the faulty reporters fall silent. A failure of a local implication still needs a reachable execution to establish a protocol flaw.",
+    "stop": "the rule lets a single equivocation and one delayed message make y eligible even though a shortcut for x remains possible.",
+    "papers": [
+      "finwhale",
+      "basic-hotstuff",
+      "asymmetric-bosco"
+    ],
+    "subs": [
+      "505094bd-b3fb-4253-8398-f8b06f015c7c",
+      "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
+      "6e19a967-1e75-42f9-b3dc-4400a8814054"
+    ],
+    "concepts": [
+      "neutral-report",
+      "equivocation",
+      "adoption",
+      "indistinguishability",
+      "recovery-evidence"
     ]
   }
 ]

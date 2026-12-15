@@ -16,6 +16,7 @@ relations:
   - { rel: related, target: concepts/equivocation.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
   - { rel: motivates, target: leads/two-early-rows.md }
+  - { rel: motivates, target: leads/switch-ack-binding.md }
 ---
 
 # Fast Tendermint: Speeding Up a Foundational Consensus Protocol
@@ -46,6 +47,7 @@ The protocol assumes partial synchrony, enough replicas for n > 5f and collision
 
 - [What makes an omitted vote recoverable?](../leads/symbolic-vote.md)
 - [Is one early report more useful than two?](../leads/two-early-rows.md)
+- [What does a short acknowledgment certify after a switch?](../leads/switch-ack-binding.md)
 
 ## Concepts
 

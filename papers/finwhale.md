@@ -14,7 +14,9 @@ relations:
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/equivocation.md }
   - { rel: related, target: concepts/fault-sets.md }
+  - { rel: related, target: concepts/neutral-report.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
+  - { rel: motivates, target: leads/neutral-versus-absent.md }
 ---
 
 # FinWhale: An Optimally Resilient 2 Rounds Terminating DAG Protocol
@@ -44,9 +46,10 @@ FinWhale orders blocks under partial synchrony and verifiable block histories. T
 ## Questions using this paper
 
 - [What makes an omitted vote recoverable?](../leads/symbolic-vote.md)
+- [When can silence stand in for a neutral report?](../leads/neutral-versus-absent.md)
 
 ## Concepts
 
-[Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Equivocation](../concepts/equivocation.md) · [Possible fault sets](../concepts/fault-sets.md)
+[Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Equivocation](../concepts/equivocation.md) · [Possible fault sets](../concepts/fault-sets.md) · [Neutral reports](../concepts/neutral-report.md)
 
 [Bibliography](../data/bibliography.json) · [BibTeX](../data/bibliography.bib) · [CSL JSON](../data/bibliography.csl.json)

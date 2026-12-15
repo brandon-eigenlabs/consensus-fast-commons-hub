@@ -3271,5 +3271,187 @@
     "container-title": "arXiv preprint, version 2",
     "URL": "https://arxiv.org/abs/2608.13434",
     "DOI": "10.48550/arXiv.2608.13434"
+  },
+  {
+    "id": "federated-quorums",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "García-Pérez",
+        "given": "Álvaro"
+      },
+      {
+        "family": "Gotsman",
+        "given": "Alexey"
+      }
+    ],
+    "title": "Federated Byzantine Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "22nd International Conference on Principles of Distributed Systems (OPODIS 2018)",
+    "URL": "https://software.imdea.org/~gotsman/papers/stellar-opodis18.pdf#page=13",
+    "DOI": "10.4230/LIPIcs.OPODIS.2018.17",
+    "page": "17:1-17:16",
+    "volume": "125",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "quorum-subsumption",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Xiao"
+      },
+      {
+        "family": "Chan",
+        "given": "Eric"
+      },
+      {
+        "family": "Lesani",
+        "given": "Mohsen"
+      }
+    ],
+    "title": "Quorum Subsumption for Heterogeneous Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "37th International Symposium on Distributed Computing (DISC 2023)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol281-disc2023/LIPIcs.DISC.2023.28/LIPIcs.DISC.2023.28.pdf#page=5",
+    "DOI": "10.4230/LIPIcs.DISC.2023.28",
+    "page": "28:1-28:19",
+    "volume": "281",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "basic-hotstuff",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Yin",
+        "given": "Maofan"
+      },
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Reiter",
+        "given": "Michael K."
+      },
+      {
+        "family": "Golan Gueta",
+        "given": "Guy"
+      },
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      }
+    ],
+    "title": "HotStuff: BFT Consensus with Linearity and Responsiveness",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "ACM PODC 2019, pp. 347–356",
+    "URL": "https://malkhi.com/files/HotStuff-PODC2019.pdf#page=5",
+    "DOI": "10.1145/3293611.3331591",
+    "page": "347-356"
+  },
+  {
+    "id": "bft-forensics",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Sheng",
+        "given": "Peiyao"
+      },
+      {
+        "family": "Wang",
+        "given": "Gerui"
+      },
+      {
+        "family": "Nayak",
+        "given": "Kartik"
+      },
+      {
+        "family": "Kannan",
+        "given": "Sreeram"
+      },
+      {
+        "family": "Viswanath",
+        "given": "Pramod"
+      }
+    ],
+    "title": "BFT Protocol Forensics",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "ACM CCS 2021, pp. 1722–1743",
+    "URL": "https://arxiv.org/pdf/2010.06785v5#page=9",
+    "DOI": "10.1145/3460120.3484566",
+    "page": "1722-1743"
+  },
+  {
+    "id": "scalable-accountability",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Civit",
+        "given": "Pierre"
+      },
+      {
+        "family": "Collins",
+        "given": "Daniel"
+      },
+      {
+        "family": "Gramoli",
+        "given": "Vincent"
+      },
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Komatovic",
+        "given": "Jovan"
+      },
+      {
+        "family": "Vidigueira",
+        "given": "Manuel"
+      },
+      {
+        "family": "Zarbafian",
+        "given": "Pouriya"
+      }
+    ],
+    "title": "Scalable Accountable Byzantine Agreement and Beyond",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "IEEE Symposium on Security and Privacy 2026, pp. 1215–1234",
+    "URL": "https://gramoli.github.io/pubs/2026-Scalable-Accountability.pdf#page=10",
+    "DOI": "10.1109/SP63933.2026.00029",
+    "page": "1215-1234"
   }
 ]

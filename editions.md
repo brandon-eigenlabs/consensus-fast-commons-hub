@@ -4,6 +4,13 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 014 · How many times can you reuse a report?
+
+- [Give two senders more freedom](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/014/#rows). A pair of changes that pass individually can fail together. [Follow the intersection proof](strict.md) or [replay the finite comparison](strict.json).
+- Read [two ways to share a report](submissions.md#s-e585fa7a) and [a vote whose value arrives later](submissions.md#s-505094bd). [Compare the public, model and production results](symbol.md), including a case where they favor different candidates.
+- [Federated quorums](papers.md#federated-quorums) and [quorum subsumption](papers.md#quorum-subsumption) explain why the identities in a group matter. [Basic HotStuff](papers.md#basic-hotstuff), [protocol forensics](papers.md#bft-forensics) and [accountable agreement](papers.md#scalable-accountability) address different uses for a message after a participant changes its vote.
+- The [submission index](index.md) covers 342 records through 16:50 UTC on 15 December 2026. The three new questions concern [sharing a row](leads.md#shared-row-budget), [binding an acknowledgment](leads.md#switch-ack-binding) and [missing reports](leads.md#neutral-versus-absent).
+
 ## Edition 013 · What can two possible histories hide?
 
 - This edition introduces [one page per record](submissions/README.md), an [inventory](inventory.json), [schema exports](data/frontier.json), [typed relations](data/semantic-graph.jsonld) and a [review of the changes](COMMONS.md). Earlier tags keep their original file formats.

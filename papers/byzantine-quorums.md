@@ -15,6 +15,7 @@ relations:
   - { rel: related, target: concepts/quorum-families.md }
   - { rel: motivates, target: leads/roster-release.md }
   - { rel: motivates, target: leads/concentration.md }
+  - { rel: motivates, target: leads/shared-row-budget.md }
 ---
 
 # Byzantine Quorum Systems
@@ -45,6 +46,7 @@ A report on a private authenticated channel is not automatically a statement ano
 
 - [When does sending a flexible report early pay for its extra byte?](../leads/roster-release.md)
 - [When does concentrating the short role help?](../leads/concentration.md)
+- [Which additional roster can a row safely name?](../leads/shared-row-budget.md)
 
 ## Concepts
 

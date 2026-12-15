@@ -4,7 +4,7 @@ title: "Decision preconditions"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["action-preconditions", "sync-early-rbc", "kudzu", "asymmetric-bosco"]
+cites: ["action-preconditions", "sync-early-rbc", "kudzu", "asymmetric-bosco", "scalable-accountability"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -20,8 +20,10 @@ relations:
   - { rel: related, target: concepts/backup-switch.md }
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/adoption.md }
+  - { rel: related, target: concepts/ack-binding.md }
   - { rel: motivates, target: leads/relay-target.md }
   - { rel: motivates, target: leads/row-combination.md }
+  - { rel: motivates, target: leads/switch-ack-binding.md }
   - { rel: related, target: negatives/relay-floor.md }
 ---
 
@@ -41,6 +43,7 @@ Which message justifies returning now to a voter who has yet to see the other re
 
 - [Which receiver can use a relay that is one report short?](../leads/relay-target.md)
 - [Can one positive voter combine reports from two different groups?](../leads/row-combination.md)
+- [What does a short acknowledgment certify after a switch?](../leads/switch-ack-binding.md)
 
 ## Counterexamples and limits
 
@@ -58,7 +61,8 @@ Which message justifies returning now to a voter who has yet to see the other re
 - [Good-case Early-Stopping Latency of Synchronous Byzantine Reliable Broadcast: The Deterministic Case (Extended Version)](../papers/sync-early-rbc.md) (2023)
 - [Kudzu: Fast and Simple High-Throughput BFT](../papers/kudzu.md) (2025)
 - [Introduction to Consensus in Weakly Byzantine Asynchronous Environments](../papers/asymmetric-bosco.md) (2023)
+- [Scalable Accountable Byzantine Agreement and Beyond](../papers/scalable-accountability.md) (2026)
 
 ## Nearby concepts
 
-[Local knowledge](../concepts/local-knowledge.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Binding a vote](../concepts/binding.md) · [Adopting a preference](../concepts/adoption.md)
+[Local knowledge](../concepts/local-knowledge.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Binding a vote](../concepts/binding.md) · [Adopting a preference](../concepts/adoption.md) · [What an acknowledgment confirms](../concepts/ack-binding.md)

@@ -1,0 +1,61 @@
+---
+id: "row-reuse"
+title: "Reusing a group report"
+role: concept
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: ["federated-quorums", "quorum-subsumption"]
+submissions: []
+relations:
+  - { rel: derives-from, target: concepts.md }
+  - { rel: related, target: strict.md }
+  - { rel: related, target: submissions/48487466.md }
+  - { rel: related, target: submissions/0b3c1c09.md }
+  - { rel: related, target: submissions/66b5ac53.md }
+  - { rel: related, target: submissions/b5dd9db7.md }
+  - { rel: related, target: submissions/e585fa7a.md }
+  - { rel: related, target: concepts/quorum-families.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/intersecting-families.md }
+  - { rel: related, target: concepts/fault-sets.md }
+  - { rel: motivates, target: leads/shared-row-budget.md }
+  - { rel: related, target: negatives/two-extensions.md }
+---
+
+# Reusing a group report
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+A participant can authorize one report to fill its own position on several five-person rosters. Check two candidate rosters at a time. After accounting for faulty participants, is anyone in their intersection still required to have named a value?
+
+## Check the assumption
+
+In a pair of different groups, how many common honest senders can avoid fixing a value?
+
+[When can two rosters use the same row?](../strict.md)
+
+## Questions to investigate
+
+- [Which additional roster can a row safely name?](../leads/shared-row-budget.md)
+
+## Counterexamples and limits
+
+- [Two safe-looking extensions fail together](../negatives/two-extensions.md)
+
+## Submission studies
+
+- [48487466 · Let two reporters omit the group number](../submissions/48487466.md) · accepted
+- [0b3c1c09 · Certify five participants with a mix of votes and rows](../submissions/0b3c1c09.md) · accepted
+- [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
+- [b5dd9db7 · Stagger the sharing and shorten two different reports](../submissions/b5dd9db7.md) · accepted
+- [e585fa7a · Give 5 and 6 separate domains for a compact report](../submissions/e585fa7a.md) · rejected
+
+## Papers
+
+- [Federated Byzantine Quorum Systems](../papers/federated-quorums.md) (2019)
+- [Quorum Subsumption for Heterogeneous Quorum Systems](../papers/quorum-subsumption.md) (2023)
+
+## Nearby concepts
+
+[Quorum families](../concepts/quorum-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Intersecting families](../concepts/intersecting-families.md) · [Possible fault sets](../concepts/fault-sets.md)

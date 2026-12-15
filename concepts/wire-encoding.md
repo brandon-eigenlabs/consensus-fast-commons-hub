@@ -4,7 +4,7 @@ title: "Wire encoding"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["hash-ext", "locher-broadcast", "graded-dispersal", "abel", "reed-solomon", "cool", "balanced-brb", "coded-brb-benchmark", "sbft", "adaptive-mvba", "zero-error-side", "index-coding", "optimal-exchange", "deterministic-sketch", "promise-equality", "covering-bound", "enumerative", "finite-lossless", "minicast"]
+cites: ["hash-ext", "locher-broadcast", "graded-dispersal", "abel", "reed-solomon", "cool", "balanced-brb", "coded-brb-benchmark", "sbft", "adaptive-mvba", "zero-error-side", "index-coding", "optimal-exchange", "deterministic-sketch", "promise-equality", "covering-bound", "enumerative", "finite-lossless", "minicast", "bft-forensics"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -42,6 +42,8 @@ relations:
   - { rel: related, target: submissions/6cdb044e.md }
   - { rel: related, target: submissions/fb797c53.md }
   - { rel: related, target: submissions/b5dd9db7.md }
+  - { rel: related, target: submissions/e585fa7a.md }
+  - { rel: related, target: submissions/505094bd.md }
   - { rel: related, target: concepts/hint-streaming.md }
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/rank-ordering.md }
@@ -49,6 +51,7 @@ relations:
   - { rel: related, target: concepts/document-exchange.md }
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/covering-design.md }
+  - { rel: related, target: concepts/ack-binding.md }
   - { rel: motivates, target: leads/hint-break-even.md }
   - { rel: motivates, target: leads/one-extra-event.md }
   - { rel: motivates, target: leads/collision.md }
@@ -58,6 +61,7 @@ relations:
   - { rel: motivates, target: leads/row-distance.md }
   - { rel: motivates, target: leads/final-code.md }
   - { rel: motivates, target: leads/hint-coupling.md }
+  - { rel: motivates, target: leads/switch-ack-binding.md }
   - { rel: related, target: negatives/binding.md }
   - { rel: related, target: negatives/wire-experiments.md }
 ---
@@ -110,4 +114,4 @@ If a compact shape is already occupied, how does its original payload round-trip
 
 ## Nearby concepts
 
-[Hint streams](../concepts/hint-streaming.md) · [External validity](../concepts/external-validity.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Side information](../concepts/side-information.md) · [Document exchange](../concepts/document-exchange.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md)
+[Hint streams](../concepts/hint-streaming.md) · [External validity](../concepts/external-validity.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Side information](../concepts/side-information.md) · [Document exchange](../concepts/document-exchange.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [What an acknowledgment confirms](../concepts/ack-binding.md)

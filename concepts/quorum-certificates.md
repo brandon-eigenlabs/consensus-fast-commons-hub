@@ -4,7 +4,7 @@ title: "Decision evidence"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["vaba", "connected-consensus", "supported-broadcast", "thelma", "byzantine-quorums", "modular-brb", "ociorcool", "hydrangea", "flexible-bft", "pbft-recovery", "sbft", "proof-of-execution", "kudzu"]
+cites: ["vaba", "connected-consensus", "supported-broadcast", "thelma", "byzantine-quorums", "modular-brb", "ociorcool", "hydrangea", "flexible-bft", "pbft-recovery", "sbft", "proof-of-execution", "kudzu", "basic-hotstuff"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -34,6 +34,7 @@ relations:
   - { rel: related, target: concepts/fast-path.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/intersecting-families.md }
+  - { rel: related, target: concepts/row-reuse.md }
   - { rel: motivates, target: leads/commit-bridge.md }
   - { rel: motivates, target: leads/sender-mask.md }
   - { rel: motivates, target: leads/binding-prefix.md }
@@ -90,4 +91,4 @@ Can one faulty identity be counted once as a voter and again as a row sender?
 
 ## Nearby concepts
 
-[Quorum intersection](../concepts/quorum-intersection.md) · [External validity](../concepts/external-validity.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Intersecting families](../concepts/intersecting-families.md)
+[Quorum intersection](../concepts/quorum-intersection.md) · [External validity](../concepts/external-validity.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Intersecting families](../concepts/intersecting-families.md) · [Reusing a group report](../concepts/row-reuse.md)

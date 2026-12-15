@@ -55,6 +55,7 @@ Distinguish L₁(x) and L₂(x) immutably. A normal backup may use L₁ when 0 i
 
 If two rosters share a genuine switching L, both omit the same identity dictated by its label. They therefore have a second honest common member. That suffices when one certificate is a single switch. If a backup and a double switch share a genuine L₂, or if two double switches do, the rosters coincide. At least three members are honest, so one genuine ordinary vote lies outside the double switch’s two L₂ positions. The vote fixes the value in the other certificate or rules out the all-row backup. The label needs to be authenticated and recoverable. A local guess about which participant was missing cannot substitute for it.
 
+<a name="switch-recovery"></a>
 ## Four ordinary positives without a separate backup label
 
 A different construction keeps the switch signer’s own positive x. It can acknowledge y on four other genuine-or-faulty positive reports in a five-member support omitting 0. With no further checks, take {1, 2, 3, 4, 5} switching at 1 and {0, 1, 2, 3, 6} supporting x. Faulty 2 and 3 equivocate. Genuine 1 votes x, while 4 and 5 vote y. Genuine 0 and 6 vote x. Both certificates are possible at the evidence level.

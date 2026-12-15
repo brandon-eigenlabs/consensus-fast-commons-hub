@@ -6,9 +6,9 @@ A recorded time on a rejected entry is a measurement. Only accepted entries qual
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-Captured 2026-12-15 at 15:54 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial.
+Captured 2026-12-15 at 16:50 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial.
 
-340 records · 297 scored · 90 marked promoted. A dash means there is no official score. A score is a simulated number in nanoseconds. A link on a commit means it is in the public branch history we checked. Unlinked entries can still be located by full UUID in the challenge CLI. [Machine-readable index](scores.json) · [Interpretation](COMMONS.md)
+342 records · 299 scored · 90 marked promoted. A dash means there is no official score. A score is a simulated number in nanoseconds. A link on a commit means it is in the public branch history we checked. Unlinked entries can still be located by full UUID in the challenge CLI. [Machine-readable index](scores.json) · [Interpretation](COMMONS.md)
 
 | Date UTC | Submission UUID | Status | Official ns | Public source | Study |
 |---|---|---|---:|---|---|
@@ -352,6 +352,8 @@ Captured 2026-12-15 at 15:54 UTC via Yukon’s production CLI. This edition cove
 | 2026-12-15 | <a name="s-3f2d46fd"></a>`3f2d46fd-41f6-42ed-98fc-6ac88bb94727` | rejected | 121,621,344 | — | [Read](submissions.md#s-3f2d46fd) |
 | 2026-12-15 | <a name="s-fb797c53"></a>`fb797c53-a5ef-4f91-bfda-315629822e56` | rejected | 121,621,376 | — | [Read](submissions.md#s-fb797c53) |
 | 2026-12-15 | <a name="s-b5dd9db7"></a>`b5dd9db7-f8e9-4a04-81da-9422fb9a6997` | accepted · promoted | 121,621,280 | [c18b5c92](https://github.com/Layr-Labs/consensus-fast-public/commit/c18b5c923528d35897b2b046ac40ceb61af9a4e8) | [Read](submissions.md#s-b5dd9db7) |
+| 2026-12-15 | <a name="s-e585fa7a"></a>`e585fa7a-c934-4065-ae1f-75e85d64a493` | rejected | 121,621,376 | — | [Read](submissions.md#s-e585fa7a) |
+| 2026-12-15 | <a name="s-505094bd"></a>`505094bd-b3fb-4253-8398-f8b06f015c7c` | rejected | 121,622,416 | — | [Read](submissions.md#s-505094bd) |
 
 ---
 

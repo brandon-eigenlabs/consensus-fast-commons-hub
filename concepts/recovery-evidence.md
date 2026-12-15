@@ -4,7 +4,7 @@ title: "Evidence carried into recovery"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["fast-byzantine-consensus", "binding-crusader", "connected-consensus", "revisiting-recovery", "thelma", "ditto", "byzantine-quorums", "balanced-brb", "modular-brb", "ocioracool", "dgv-best-case", "fab-paxos", "hydrangea", "hydrozoan", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "pbft-recovery", "zyzzyva", "proof-of-execution", "hotstuff-one", "reliable-cone", "disjoint-belief", "minicast", "pullcast", "finwhale", "kudzu"]
+cites: ["fast-byzantine-consensus", "binding-crusader", "connected-consensus", "revisiting-recovery", "thelma", "ditto", "byzantine-quorums", "balanced-brb", "modular-brb", "ocioracool", "dgv-best-case", "fab-paxos", "hydrangea", "hydrozoan", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "pbft-recovery", "zyzzyva", "proof-of-execution", "hotstuff-one", "reliable-cone", "disjoint-belief", "minicast", "pullcast", "finwhale", "kudzu", "basic-hotstuff", "bft-forensics", "scalable-accountability"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -20,6 +20,7 @@ relations:
   - { rel: related, target: submissions/dd0de7e3.md }
   - { rel: related, target: submissions/6e19a967.md }
   - { rel: related, target: submissions/b5dd9db7.md }
+  - { rel: related, target: submissions/505094bd.md }
   - { rel: related, target: concepts/quorum-certificates.md }
   - { rel: related, target: concepts/fast-path.md }
   - { rel: related, target: concepts/fallback.md }
@@ -33,6 +34,8 @@ relations:
   - { rel: related, target: concepts/fault-sets.md }
   - { rel: related, target: concepts/equivocation.md }
   - { rel: related, target: concepts/adoption.md }
+  - { rel: related, target: concepts/neutral-report.md }
+  - { rel: related, target: concepts/ack-binding.md }
   - { rel: motivates, target: leads/provisional-recovery.md }
   - { rel: motivates, target: leads/roster-release.md }
   - { rel: motivates, target: leads/two-waves.md }
@@ -46,6 +49,9 @@ relations:
   - { rel: motivates, target: leads/after-output.md }
   - { rel: motivates, target: leads/two-histories.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
+  - { rel: motivates, target: leads/switch-ack-binding.md }
+  - { rel: motivates, target: leads/neutral-versus-absent.md }
+  - { rel: related, target: negatives/silent-report.md }
   - { rel: related, target: negatives/four-acks.md }
   - { rel: related, target: negatives/switches.md }
   - { rel: related, target: negatives/two-waves.md }
@@ -76,11 +82,13 @@ Can a delayed observer exclude a hidden earlier return from the reports it actua
 
 ## Counterexamples and limits
 
+- [One delayed endorsement can look neutral](../negatives/silent-report.md)
 - [A fixed missing acknowledgment leaves no universally safe roster](../negatives/four-acks.md)
 - [Two unrestricted switches admit conflicting supports](../negatives/switches.md)
 - [A fixed active five cannot always finish in two replayable waves](../negatives/two-waves.md)
 - [An earlier relay can shift the slowest receiver](../negatives/relay-floor.md)
-- [Six explicit voters can leave a four-person overlap](../negatives/recovery-sets.md)
+
+[All related entries in the concept index](../concepts.md#recovery-evidence)
 
 ## Submission studies
 
@@ -104,4 +112,4 @@ Can a delayed observer exclude a hidden earlier return from the reports it actua
 
 ## Nearby concepts
 
-[Decision evidence](../concepts/quorum-certificates.md) · [Optimistic decisions](../concepts/fast-path.md) · [Fallback and locks](../concepts/fallback.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum families](../concepts/quorum-families.md) · [Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Equivocation](../concepts/equivocation.md) · [Adopting a preference](../concepts/adoption.md)
+[Decision evidence](../concepts/quorum-certificates.md) · [Optimistic decisions](../concepts/fast-path.md) · [Fallback and locks](../concepts/fallback.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum families](../concepts/quorum-families.md) · [Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Equivocation](../concepts/equivocation.md) · [Adopting a preference](../concepts/adoption.md) · [Neutral reports](../concepts/neutral-report.md) · [What an acknowledgment confirms](../concepts/ack-binding.md)

@@ -4,7 +4,7 @@ title: "Message delays"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["paired-witness-broadcast", "dgv-best-case", "fab-paxos", "bosco", "authenticated-good-case", "hydrangea", "hydrozoan", "sbft", "adaptive-mvba", "index-coding", "message-adversary", "cost-deciding", "mbrb-steps", "lifeline", "near-stopping", "black-marlin", "minicast-rounds"]
+cites: ["paired-witness-broadcast", "dgv-best-case", "fab-paxos", "bosco", "authenticated-good-case", "hydrangea", "hydrozoan", "sbft", "adaptive-mvba", "index-coding", "message-adversary", "cost-deciding", "mbrb-steps", "lifeline", "near-stopping", "black-marlin", "minicast-rounds", "scalable-accountability"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

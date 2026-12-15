@@ -14,6 +14,7 @@ relations:
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/adoption.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
+  - { rel: motivates, target: leads/neutral-versus-absent.md }
 ---
 
 # Introduction to Consensus in Weakly Byzantine Asynchronous Environments
@@ -43,6 +44,7 @@ Preference for a fixed bit differs from preference for an equivocating sender’
 ## Questions using this paper
 
 - [What makes an omitted vote recoverable?](../leads/symbolic-vote.md)
+- [When can silence stand in for a neutral report?](../leads/neutral-versus-absent.md)
 
 ## Concepts
 

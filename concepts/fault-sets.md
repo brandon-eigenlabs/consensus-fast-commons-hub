@@ -4,7 +4,7 @@ title: "Possible fault sets"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["finwhale", "randomized-round-bound", "refined-quorums"]
+cites: ["finwhale", "randomized-round-bound", "refined-quorums", "quorum-subsumption"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -14,7 +14,10 @@ relations:
   - { rel: related, target: concepts/indistinguishability.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/row-reuse.md }
   - { rel: motivates, target: leads/two-histories.md }
+  - { rel: motivates, target: leads/shared-row-budget.md }
+  - { rel: related, target: negatives/two-extensions.md }
   - { rel: related, target: negatives/recovery-sets.md }
 ---
 
@@ -33,9 +36,11 @@ Can two possible faulty pairs cover all identities shared by two fast sets and o
 ## Questions to investigate
 
 - [Can two possible fault sets cover the common witnesses?](../leads/two-histories.md)
+- [Which additional roster can a row safely name?](../leads/shared-row-budget.md)
 
 ## Counterexamples and limits
 
+- [Two safe-looking extensions fail together](../negatives/two-extensions.md)
 - [Six explicit voters can leave a four-person overlap](../negatives/recovery-sets.md)
 
 ## Submission studies
@@ -47,7 +52,8 @@ Can two possible faulty pairs cover all identities shared by two fast sets and o
 - [FinWhale: An Optimally Resilient 2 Rounds Terminating DAG Protocol](../papers/finwhale.md) (2026)
 - [On the Round Complexity of Randomized Byzantine Agreement](../papers/randomized-round-bound.md) (2019)
 - [Refined Quorum Systems](../papers/refined-quorums.md) (2010)
+- [Quorum Subsumption for Heterogeneous Quorum Systems](../papers/quorum-subsumption.md) (2023)
 
 ## Nearby concepts
 
-[Quorum families](../concepts/quorum-families.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum intersection](../concepts/quorum-intersection.md)
+[Quorum families](../concepts/quorum-families.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Reusing a group report](../concepts/row-reuse.md)

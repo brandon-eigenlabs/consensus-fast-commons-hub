@@ -454,7 +454,8 @@
       "quorum-intersection",
       "wire-encoding",
       "quorum-certificates",
-      "quorum-families"
+      "quorum-families",
+      "row-reuse"
     ],
     "parents": [
       "91b1fcaf-03df-47d0-a415-0b381f65eb72"
@@ -589,7 +590,8 @@
       "recovery-evidence",
       "communication-depth",
       "decision-conditions",
-      "backup-switch"
+      "backup-switch",
+      "row-reuse"
     ],
     "mechanism": "Permit disjoint positive voters and eligible row senders to cover five participants, with at least one qualifying row. Keep the roster overlap checks, remove the four-voter minimum and drop a separate six-member rule that depended on that minimum.",
     "evidence": "The official score improved from 121,774,336 to 121,772,016 ns against the stated base. The author attributes a mean gain of 709.2 ns across 800 additional synthetic sets to faster decisions under withholding.",
@@ -1129,7 +1131,8 @@
       "event-order",
       "communication-depth",
       "local-knowledge",
-      "speculative-replies"
+      "speculative-replies",
+      "ack-binding"
     ],
     "parents": [
       "6dcbb17a-6a17-4aef-a532-6782a6b458e7",
@@ -1278,7 +1281,8 @@
       "paired-comparison",
       "early-stopping",
       "backup-switch",
-      "fault-sets"
+      "fault-sets",
+      "row-reuse"
     ],
     "parents": [
       "597055b7-72f8-431a-ae4d-2a0b818723b5",
@@ -1495,7 +1499,8 @@
       "recovery-evidence",
       "backup-switch",
       "binding",
-      "adoption"
+      "adoption",
+      "ack-binding"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -1670,7 +1675,8 @@
       "event-order",
       "input-pacing",
       "hint-streaming",
-      "quorum-families"
+      "quorum-families",
+      "row-reuse"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -1687,5 +1693,57 @@
     "caveat": "The controls change multiple settings. The public score favors extra packing by 64 ns. That design lost more than three times as often on paired synthetic workloads against their common parent.",
     "lead": "Track which member first acquires enough evidence for each acknowledgment. Separate link savings, cheaper decoding and a changed certificate. Keep rank order and payload lengths paired.",
     "public_commit": "c18b5c923528d35897b2b046ac40ceb61af9a4e8"
+  },
+  {
+    "id": "e585fa7a-c934-4065-ae1f-75e85d64a493",
+    "date": "2026-12-15",
+    "score": 121621376,
+    "status": "rejected",
+    "title": "Give 5 and 6 separate domains for a compact report",
+    "concepts": [
+      "row-reuse",
+      "quorum-families",
+      "quorum-intersection",
+      "event-order",
+      "wire-encoding",
+      "paired-comparison"
+    ],
+    "parents": [
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "6cdb044e-09db-4de5-8e22-16aa087311c4",
+      "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "597055b7-72f8-431a-ae4d-2a0b818723b5"
+    ],
+    "mechanism": "Participant 6 serves groups that contain it. If 6 arrives first at 5, participant 5 can report for groups excluding 6. A single report can then serve several choices of the missing participant. Separately, 2 uses the empty packet for its own vote and an explicit acknowledgment.",
+    "evidence": "The author reports 121,623,328 ns on the public profile, matching the preceding entry. Across twelve additional comparisons against Multi the author counts nine improvements, one tie and two regressions. The mean weighted change was −189.3 ns. Yukon recorded 121,621,376 ns, 32 ns slower than Multi.",
+    "caveat": "The per-run figures are author measurements. Both changes can affect the last message. An improvement for one delayed pair can be invisible when a different pair determines the maximum.",
+    "lead": "Keep the assignment of the empty packet fixed. Compare which pairs of groups share an honest report under one flexible sender and then two. Re-evaluate availability when the first arrival changes."
+  },
+  {
+    "id": "505094bd-b3fb-4253-8398-f8b06f015c7c",
+    "date": "2026-12-15",
+    "score": 121622416,
+    "status": "rejected",
+    "title": "Defer a vote’s value and repair a possible disagreement",
+    "concepts": [
+      "neutral-report",
+      "adoption",
+      "equivocation",
+      "recovery-evidence",
+      "binding",
+      "wire-encoding",
+      "paired-comparison"
+    ],
+    "parents": [
+      "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
+      "a7704e29-d183-46ae-b539-839828315704",
+      "6e19a967-1e75-42f9-b3dc-4400a8814054"
+    ],
+    "mechanism": "Participant 1 can signal that it voted for the primary’s advertisement and send the actual vote later. A follower also needs a matching primary advertisement and vote plus marked positives from every other follower to decide this way. A dissenting honest 1 proves that 0 was faulty. Terminal reports then constrain which value the voter can keep during recovery.",
+    "evidence": "The local verifier replayed 8,234 declarations. The 84 public executions gave 121,615,504 ns, 64 ns faster than Stagger. In 12,480 paired model suites the mean change was −1,163.5 ns. Yukon scored this entry 1,136 ns slower than Stagger.",
+    "caveat": "An observer cannot infer what the primary sent to a different follower. Paired sampling error in a simplified timing model says little about the sign of a single competition comparison.",
+    "lead": "Use three cases for a terminal report from another follower. It can be absent, neutral or explicitly marked. Count which pairs still permit recovery of a dissenting value after a shortcut."
   }
 ]

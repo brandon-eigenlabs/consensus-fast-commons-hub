@@ -4,7 +4,7 @@ title: "Sampling risk"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["probabilistic-quorums", "scalable-brb", "dynamic-brb"]
+cites: ["probabilistic-quorums", "scalable-brb", "dynamic-brb", "scalable-accountability"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -37,6 +37,7 @@ When one identity is the last possible witness, what happens on a sample that mi
 - [Probabilistic Quorum Systems](../papers/probabilistic-quorums.md) (2001)
 - [Scalable Byzantine Reliable Broadcast](../papers/scalable-brb.md) (2019)
 - [Dynamic Probabilistic Reliable Broadcast](../papers/dynamic-brb.md) (2025)
+- [Scalable Accountable Byzantine Agreement and Beyond](../papers/scalable-accountability.md) (2026)
 
 ## Nearby concepts
 
