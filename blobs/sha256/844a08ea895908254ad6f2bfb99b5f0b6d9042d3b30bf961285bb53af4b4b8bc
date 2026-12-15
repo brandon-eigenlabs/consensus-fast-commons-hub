@@ -1,0 +1,93 @@
+[
+  {
+    "id": "commit-bridge",
+    "title": "Can an early decision survive a partial view?",
+    "state": "Proof obligation",
+    "why": "A single receiver may decide while another receiver sees only fragments. Counting a sender once is necessary, yet the sender may be allowed to support different phases with different meanings.",
+    "test": "Enumerate pairs of size-five sender sets. Put both faulty identities in the intersection, delay one honest message to a second receiver and follow the fallback candidates still allowed. Specify the honest transition that excludes a conflicting value.",
+    "obligation": "Preserve local validation, distinct senders and the invariant linking an early commit to every later fallback choice.",
+    "stop": "one reachable honest state supports both a decided value and an incompatible fallback candidate.",
+    "papers": [
+      "bracha",
+      "flp"
+    ],
+    "subs": [
+      "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
+      "fd274d59-d076-4fdf-8eb9-0b1a71598acf",
+      "82c90169-1fc0-46fc-9785-6b2e23631461"
+    ],
+    "concepts": [
+      "fallback",
+      "quorum-intersection",
+      "quorum-certificates"
+    ]
+  },
+  {
+    "id": "hint-break-even",
+    "title": "Does a shorter row justify a separate hint?",
+    "state": "Testable",
+    "why": "The hint can arrive before the row and still delay another message. The fixed cost of handling one message can exceed the transmission cost saved by a short reference.",
+    "test": "Compare explicit rows, a single candidate batch, and incremental batches. Hold the value ordering constant. Measure the last honest commit in each fault pair, messages handled before it, bytes and stalled references. Include reversed, delayed and missing hint deliveries.",
+    "obligation": "Every decoded reference selects the intended value. A missing reference can be repaired by a full row or the general protocol.",
+    "stop": "the change lowers total bytes but increases the weighted maxima, or decoding depends on delivery order that the proof does not require.",
+    "papers": [
+      "cachin-tessaro-avid",
+      "hash-ext"
+    ],
+    "subs": [
+      "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "53cca95d-b832-4816-9b57-3e5bf3804b00",
+      "a7704e29-d183-46ae-b539-839828315704"
+    ],
+    "concepts": [
+      "hint-streaming",
+      "wire-encoding",
+      "dispersal"
+    ]
+  },
+  {
+    "id": "delay-reveal",
+    "title": "What work can precede reconstruction?",
+    "state": "Mechanism supported",
+    "why": "Starting a share earlier can overlap independent work. The same reasoning does not automatically apply to learning the random output.",
+    "test": "Draw the dependencies between dealer selection, share delivery, candidate availability and reconstruction. Move one independent action at a time. Compare statistical progress under delayed honest inputs as well as the public profile.",
+    "obligation": "Maintain the common-candidate argument before the adversary can use any revealed rank to change the eligible set.",
+    "stop": "the success argument depends on the scheduler keeping a revealed rank hidden or following a favorable delivery order.",
+    "papers": [
+      "das-setup-free",
+      "canetti-rabin",
+      "approximate-coin"
+    ],
+    "subs": [
+      "b2902204-06e0-4058-b090-1cb796845d75",
+      "8621379f-c4bc-4740-9041-2f25a1527ee2"
+    ],
+    "concepts": [
+      "secret-sharing",
+      "common-coin",
+      "probabilistic-liveness"
+    ]
+  },
+  {
+    "id": "broadcast-transfer",
+    "title": "When can an optimistic broadcast result help?",
+    "state": "Open reduction",
+    "why": "A broadcast latency theorem counts delays to deliver one sender’s value. ConsensusFast has several possible senders and needs a single valid choice.",
+    "test": "For each proposed shortcut, identify the sender, delivery event and optimistic premise. Construct two executions where different senders satisfy that premise at different recipients. Show exactly where the competing choices are reconciled.",
+    "obligation": "A combined protocol must maintain agreement across sender instances and eventual progress through fallback under the frozen contract.",
+    "stop": "agreement requires a distinguished honest sender or a transferable signature that the contract does not supply.",
+    "papers": [
+      "abraham-ren-xiang",
+      "bracha"
+    ],
+    "subs": [
+      "c1ae53ed-88a6-4616-b670-f41af5822375",
+      "5f1975e5-18bc-4c14-9e00-ecdec7da7751"
+    ],
+    "concepts": [
+      "reliable-broadcast",
+      "lower-bounds",
+      "fast-path"
+    ]
+  }
+]

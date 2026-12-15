@@ -1,0 +1,189 @@
+[
+  {
+    "id": "das-setup-free",
+    "title": "Asynchronous Consensus without Trusted Setup or Public-Key Cryptography",
+    "authors": [
+      "Sourav Das",
+      "Sisi Duan",
+      "Shengqi Liu",
+      "Atsuki Momose",
+      "Ling Ren",
+      "Victor Shoup"
+    ],
+    "year": 2024,
+    "venue": "ACM CCS 2024",
+    "url": "https://eprint.iacr.org/2024/677",
+    "doi": "10.1145/3658644.3670327",
+    "concepts": [
+      "secret-sharing",
+      "cover-gather",
+      "rank-ordering",
+      "leader-election",
+      "fallback"
+    ],
+    "result": "An index agreement protocol combines a common core of eligible proposals with ranks that stay unpredictable until the protocol has advanced far enough. The paper constructs asynchronous secret key sharing and cover gather, then builds an asynchronous common subset protocol.",
+    "relevance": "Trace which proposals must already be eligible when a rank becomes visible. That dependency identifies broadcasts that might run concurrently while preserving the fallback’s chance of selecting a common value.",
+    "limitation": "ConsensusFast measures one decision. The paper’s common subset output, random-oracle construction and expected-round analysis have different obligations from the Lean certificate over ideal ASKS and CRH.",
+    "locator": "Sections 5.1–5.3, Algorithms 5–6 and Lemmas 5.4 and 5.6. Section 7 discusses implementation overlap.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "canetti-rabin",
+    "title": "Fast Asynchronous Byzantine Agreement with Optimal Resilience",
+    "authors": [
+      "Ran Canetti",
+      "Tal Rabin"
+    ],
+    "year": 1993,
+    "venue": "ACM STOC 1993",
+    "url": "https://cris.tau.ac.il/en/publications/fast-asynchronous-byzantine-agreement-with-optimal-resilience/",
+    "doi": "10.1145/167088.167105",
+    "concepts": [
+      "secret-sharing",
+      "common-coin",
+      "fallback"
+    ],
+    "result": "An asynchronous verifiable secret sharing scheme supports agreement with fewer than one third faulty players. Completion has overwhelming probability, with constant expected time conditional on completion.",
+    "relevance": "Use the distinction between committing to a secret and reconstructing it to review when a fast path can safely trigger fallback randomness.",
+    "limitation": "The construction assumes private links between players. ConsensusFast exposes authenticated messages publicly and supplies secrecy only through its specified ideal functionality.",
+    "locator": "Abstract, pages 42–51 of the proceedings.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "flp",
+    "title": "Impossibility of Distributed Consensus with One Faulty Process",
+    "authors": [
+      "Michael J. Fischer",
+      "Nancy A. Lynch",
+      "Michael S. Paterson"
+    ],
+    "year": 1985,
+    "venue": "Journal of the ACM 32(2)",
+    "url": "https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf",
+    "doi": "10.1145/3149.214121",
+    "concepts": [
+      "lower-bounds",
+      "probabilistic-liveness",
+      "fallback"
+    ],
+    "result": "Every deterministic protocol for their nontrivial asynchronous consensus problem admits a nondeciding execution even when at most one process may stop.",
+    "relevance": "Test an optimistic branch by delaying the message that makes it decisive. Identify the randomized step that still allows progress when the branch stays inconclusive.",
+    "limitation": "The theorem concerns deterministic termination and a specific nontriviality condition. ConsensusFast allows randomness and states termination using probabilities at finite logical horizons.",
+    "locator": "Theorem 1, page 377.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "bracha",
+    "title": "Asynchronous Byzantine Agreement Protocols",
+    "authors": [
+      "Gabriel Bracha"
+    ],
+    "year": 1987,
+    "venue": "Information and Computation 75(2)",
+    "url": "https://doi.org/10.1016/0890-5401(87)90054-X",
+    "doi": "10.1016/0890-5401(87)90054-X",
+    "concepts": [
+      "reliable-broadcast",
+      "quorum-intersection"
+    ],
+    "result": "A broadcast protocol filters the messages that can affect a process’s state. Bracha uses this constraint on Byzantine behavior to build randomized agreement for fewer than one third faulty processes.",
+    "relevance": "Separate evidence for relaying a value from evidence for delivering it. When combining a relay with a vote, check that a single delivery still forces eventual delivery to other honest nodes under the required premises.",
+    "limitation": "Agreement on a value broadcast by one sender is one component of multi-valued agreement. It leaves the choice among senders to a separate protocol.",
+    "locator": "Abstract and article, pages 130–143.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "cachin-tessaro-avid",
+    "title": "Asynchronous Verifiable Information Dispersal",
+    "authors": [
+      "Christian Cachin",
+      "Stefano Tessaro"
+    ],
+    "year": 2005,
+    "venue": "IEEE SRDS 2005",
+    "url": "https://homes.cs.washington.edu/~tessaro/papers/dds.pdf",
+    "doi": "10.1109/RELDIS.2005.9",
+    "concepts": [
+      "dispersal",
+      "reliable-broadcast",
+      "hint-streaming"
+    ],
+    "result": "Combining erasure coding with verifiable dispersal lets clients retrieve consistent data even in the presence of faulty servers and clients. An application reduces the communication needed to broadcast large values.",
+    "relevance": "Before sending a reference in place of a proposal, specify which parties can supply sufficient data for reconstruction and when a recipient can verify the reconstructed value.",
+    "limitation": "Fragment metadata and retrieval steps can cost more than a short proposal. Any proposed saving needs a measurement at the benchmark’s 64-byte input size.",
+    "locator": "Author manuscript, abstract and overview on pages 1–2.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "abraham-ren-xiang",
+    "title": "Good-Case and Bad-Case Latency of Unauthenticated Byzantine Broadcast: A Complete Categorization",
+    "authors": [
+      "Ittai Abraham",
+      "Ling Ren",
+      "Zhuolun Xiang"
+    ],
+    "year": 2022,
+    "venue": "OPODIS 2021, LIPIcs 217",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2021.5",
+    "doi": "10.4230/LIPIcs.OPODIS.2021.5",
+    "concepts": [
+      "reliable-broadcast",
+      "lower-bounds",
+      "fast-path"
+    ],
+    "result": "For asynchronous reliable broadcast without signatures, two rounds suffice in the honest-broadcaster good case at n ≥ 4f. The tight good-case bound is three rounds when 3f + 1 ≤ n < 4f.",
+    "relevance": "At n = 7 and f = 2, ask whether a proposed two-step broadcast must succeed for every behavior of the other faulty parties or only under a stricter optimistic condition.",
+    "limitation": "The theorem quantifies over executions of a designated-sender broadcast primitive. It gives no nanosecond bound on one-shot agreement or on the benchmark’s four sampled behaviors.",
+    "locator": "Table 1 and Theorems 9–10 in the proceedings PDF.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "hash-ext",
+    "title": "Efficient Signature-Free Validated Agreement",
+    "authors": [
+      "Pierre Civit",
+      "Muhammad Ayaz Dzulfikar",
+      "Seth Gilbert",
+      "Rachid Guerraoui",
+      "Jovan Komatovic",
+      "Manuel Vidigueira",
+      "Igor Zablotchi"
+    ],
+    "year": 2024,
+    "venue": "DISC 2024, LIPIcs 319",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2024.14",
+    "doi": "10.4230/LIPIcs.DISC.2024.14",
+    "concepts": [
+      "external-validity",
+      "wire-encoding",
+      "dispersal"
+    ],
+    "result": "HashExt and ErrorFreeExt solve synchronous validated agreement without signatures. They trade a hash assumption against the communication cost of an error-free construction.",
+    "relevance": "Follow the chain from a compact representation to a recoverable value. Check where the returning process validates the full value and how another participant can recover it.",
+    "limitation": "These algorithms use synchrony and a predetermined validity predicate. ConsensusFast receives local validation events at different times, with eventual propagation as a liveness premise.",
+    "locator": "Pages 14:2–14:5 of the DISC paper, including the definition of validated agreement and overview of HashExt.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "approximate-coin",
+    "title": "Distributed Randomness from Approximate Agreement",
+    "authors": [
+      "Luciano Freitas",
+      "Petr Kuznetsov",
+      "Andrei Tonkikh"
+    ],
+    "year": 2022,
+    "venue": "DISC 2022, LIPIcs 246",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2022.24",
+    "doi": "10.4230/LIPIcs.DISC.2022.24",
+    "concepts": [
+      "common-coin",
+      "probabilistic-liveness"
+    ],
+    "result": "The authors separate two relaxations of common randomness. One bounds how far outputs can differ. The other permits a small probability that participants fail to obtain the same number.",
+    "relevance": "For a replacement ranking step, identify the exact event needed for progress. A positive chance of a common winner can be useful even when some trials produce different local choices.",
+    "limitation": "ConsensusFast requires agreement for every reachable execution. A failed random trial must leave all choices safe and preserve a route to another trial.",
+    "locator": "Introduction and Sections 3.2–3.5 and 4 of the DISC paper.",
+    "checked": "2026-12-15"
+  }
+]
