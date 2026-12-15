@@ -198,6 +198,56 @@ function bindLab() {
  });
  both.value=position([0,1]);other.value=position(examples.one);draw();
 }
+function opening() {
+ return '<div class="eyebrow">Interactive example · Input pacing</div><h1>Two nanoseconds can change a vote</h1>'+
+ '<p class="lede">At receiver 1 a pair of advertisements can arrive before the primary. An ascending pair allows a vote for the backup. A descending pair makes this receiver wait.</p>'+
+ '<section class="bench onset" aria-label="Change first-wave transmission times">'+
+ '<label for="offset">Shift 4 later and the others earlier by <output for="offset" id="dval">499 ns</output></label>'+
+ '<input id="offset" type="range" min="0" max="1000" step="1" value="499" aria-describedby="offguide">'+
+ '<div class="patterns" id="offguide"><button data-offset="0">No shift</button><button data-offset="499">499 ns</button><button data-offset="500">Tie</button><button data-offset="501">501 ns</button><button data-offset="1000">1 μs</button></div>'+
+ '<div class="axis"><span>Uplink finishes</span><span>Time at receiver 1</span></div><div id="marks"></div>'+
+ '<div class="axis"><span>263 μs</span><span>269 μs</span></div>'+
+ '<div class="pipeTitle">Order on the downlink · 10.88 μs per copy</div><div id="pipe"></div><div id="result" aria-live="polite"></div></section>'+
+ '<p class="sidenote">Move the slider with the arrow keys for 1 ns steps. The displayed times subtract the common propagation time. They describe the first advertisements, before later votes and recovery.</p>'+
+ '<h2>Where the one-microsecond gap comes from</h2><p>Here 3 and 4 both omit receiver 6. Two batches of five 135-byte packets cost each sender 108 μs. Sender 4 can start its advertisement at 242.5 μs, once its queue clears. Sender 3 must wait for local work until 243.5 μs. Each sends its second remote copy to 1. The primary sends its first copy to 1.</p>'+
+ '<p>The order flips when twice the shift exceeds the 1,000 ns gap. A tie leaves both orders possible in this illustration. The full protocol checks votes and certificates before anyone decides. Different first votes can make it slower.</p>'+
+ '<h2>How often did the opening split?</h2><p>In the model, the extreme offsets for every sender give 128 sign assignments for each of 1,282 schedules. The table counts all 164,096 combinations at each radius. The slider illustrates one assignment only.</p>'+
+ '<div class="gridtable"><table><thead><tr><th>Offset</th><th>Misaligned</th><th>Vote split</th></tr></thead><tbody>'+data.opening.corners.map(q=>'<tr><td>±'+q.offset_ns+' ns</td><td>'+format(q.misaligned)+'</td><td>'+format(q.split_votes)+'</td></tr>').join('')+'</tbody></table></div>'+
+ '<p>Misalignment includes missed roster predictions. A vote split counts only disagreements between initial positive votes. Both are distinct from conflicting returns.</p>'+
+ menu([route(wiki+'opening.md','Check the experiment','See the public runs, model limitations and all arithmetic.'),route('#c/timing-margin','How much can timings vary?','Explore related papers, protocols and open questions.'),route('#q/first-offset','Can the gap be widened?','Experiment with different message sizes and callback schedules.')]);
+}
+function bindOpening() {
+ const range=el('offset'), model=data.opening;
+ const us=x=>(x/1000).toFixed(3)+' μs';
+ function draw() {
+   const d=Number(range.value);
+   el('dval').textContent=d+' ns';
+   range.setAttribute('aria-valuetext',d+' nanoseconds');
+   const ads=model.ads.map(a=>({id:a.sender,t:a.start_ns+a.copy*model.transmit_ns+a.sign*d}));
+   el('marks').innerHTML=ads.map(a=>{
+     const x=(a.t-263000)/60;
+     return '<div class="mark"><b>'+a.id+'</b><div><i style="left:'+x+'%"></i></div><span>'+us(a.t)+'</span></div>';
+   }).join('');
+   ads.sort((a,b)=>a.t-b.t||b.id-a.id);
+   const gap=ads[1].t-ads[0].t, tie=!gap, backup=ads[0].id===3;
+   let end=0;
+   el('pipe').innerHTML=ads.map((a,i)=>{
+    end=Math.max(end,a.t)+model.transmit_ns;
+    return '<div class="slot'+(a.id===0?' primary':'')+'"><strong>'+(tie&&i<2?'3 or 4':a.id)+'</strong><span>'+us(end)+'</span></div>';
+   }).join('');
+   const prompt=tie?'The first two uploads finish together':gap+' ns apart · '+(backup?'Vote for 1':'Wait for 0');
+   const detail=tie?'Either advertisement can lead. The two orders yield different first votes.':backup?'The order is 3, 4, 0. The first pair is ascending, so 1 votes for itself.':'The order is 4, 3, 0. The pair is descending, so 1 waits and votes for 0.';
+   const result=el('result');
+   result.className=tie||backup?'problem':'pass';
+   result.dataset.order=tie?'tie':ads.map(a=>a.id).join('');
+   result.dataset.gap=gap;
+   result.innerHTML='<strong>'+prompt+'</strong><p>'+detail+'</p>';
+ }
+ range.oninput=draw;
+ document.querySelectorAll('[data-offset]').forEach(b=>b.onclick=()=>{range.value=b.dataset.offset;draw();});
+ draw();
+}
+
 function sets() {
  const s=data.sets;
  return '<div class="eyebrow">Interactive example · Recovery evidence</div><h1>Who is still a witness at recovery?</h1>'+
@@ -321,6 +371,7 @@ function home() {
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
+ ...(data.opening?[route('#opening','How two nanoseconds change a vote','Shift a sender’s timing and watch which participant speaks first.'),route(wiki+'acknowledgments.md','Can four reports justify an early reply?','Examine the Lean lemmas and a counterexample for a different sender.')]:[]),
  ...(data.topics.indistinguishability?[route('#waves','Replay a two-wave decision','Choose three witnesses and follow one recovery outcome across two possible decisions.')]:[]),
  ...(data.sets?[route('#sets','Would a witness survive recovery?','Compare two interpretations of a short report, then add the next view.')]:[]),
  ...(data.lab?[route('#lab','Compare two groups of five','Change who is absent and count the honest people both groups must share.')]:[]),
@@ -369,15 +420,16 @@ function show() {
  const key=active(),r=index.get(key);
  browse(false);
  const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
- const article=!r ? (key==='home'?home():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const article=!r ? (key==='home'?home():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
- const extra=data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
+ const extra=data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
  el('view').innerHTML=trail+article+extra+foot();
  if(key==='sets' && data.sets) bindSets();
+ if(key==='opening' && data.opening) bindOpening();
  if(key==='waves' && data.topics.indistinguishability) bindWaves();
  if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};

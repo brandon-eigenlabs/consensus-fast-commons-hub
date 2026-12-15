@@ -27,6 +27,11 @@ leads=get('leads.json')
 mentions=get('mentions.json')['edges']
 assert len(scores["rows"])+len(leads)+len(research)+len(topics)==len(graph)
 d=dict(edition=code,approval=approval,digest=edition,snapshot=scores['captured'],papers=research,studies=studies,questions=leads,topics=topics,submissions=scores['rows'],mentions=[[r['from'][:8],r['to'][:8],r['match']] for r in mentions])
+if ed>=8:
+ o=get('opening.json')
+ assert len(o['public']['multi']['behaviours'])==4
+ d['opening']=o['first_wave']
+ assert len(d['opening']['ads'])==3
 if ed>=7:
  d['sets']=get('quorum-counts.json')
  assert d['sets']['reporter']==3 and d['sets']['recovery']['selections']==525
