@@ -23,14 +23,30 @@ cd consensus-fast-commons-hub
 ../commons show fa2fd38881f55a2c2e6140237df7d2a4f99dd11ee4f7d2786d6a4a647433276b
 ```
 
-To check a page, take a file from one wiki tag and compare its digest with the member of the same name in the corresponding edition. For example, for the first edition on macOS or Linux with Perl installed, run the following in the checkout.
+To verify an older page, compare it with the selection in **that edition’s signed approval**. The general resource view also shows the latest membership. In a checkout with multiple editions those two lists can differ. This example uses `jq` and `shasum` to check the first bibliography. Change `n` for another numbered pair.
 
 ```sh
-git show wiki-001:papers.md | shasum -a 256
-git tag -l --format='%(contents)' edition-001
+(
+  set -eu
+  n=001
+  tag="edition-$n"
+  ed=$(git tag -l --format='%(contents)' "$tag" | awk '$1 == "Edition" {print $2}')
+  ap=$(git tag -l --format='%(contents)' "$tag" | awk '$1 == "Approval" {print $2}')
+  ../commons verify "$ed"
+  ../commons verify "$ap"
+  file=papers.md
+  git cat-file -e "wiki-$n:$file"
+  hex=$(git show "wiki-$n:$file" | shasum -a 256 | awk '{print $1}')
+  ../commons show "$ap" --json |
+    jq -e --arg ed "$ed" --arg file "$file" --arg digest "sha256:$hex" '
+      .counted == "counted" and .pinned_edition.edition == $ed and
+      .body.resource == "fa2fd38881f55a2c2e6140237df7d2a4f99dd11ee4f7d2786d6a4a647433276b" and
+      ([.body.contents.members[] | select(.role == $file) | .content] == [$digest])'
+  ../commons verify "sha256:$hex"
+)
 ```
 
-Use the edition ID printed by the tag with `../commons show <edition-id>`. Check the digest and member role against that edition's contents. A signature records what the maintainer published. Evaluating a paper, reproducing the simulator and checking the Lean proof are separate tasks.
+The comparison should print `true`. A bare 64-character hex string identifies a statement or edition. Include `sha256:` for file contents. See the [reader notes](https://github.com/research-common/research-commons/issues/324) and [historical membership example](https://github.com/research-common/research-commons/issues/325). A signature records what the maintainer published. Evaluating a paper, reproducing the simulator and checking the Lean proof are separate tasks.
 
 ## Collection and contributions
 
