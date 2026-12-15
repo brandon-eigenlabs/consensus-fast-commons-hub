@@ -1,0 +1,124 @@
+---
+id: "505094bd"
+title: "Defer a vote’s value and repair a possible disagreement · 505094bd"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/neutral-report.md }
+  - { rel: related, target: concepts/adoption.md }
+  - { rel: related, target: concepts/equivocation.md }
+  - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/binding.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/silence.md }
+  - { rel: related, target: concepts/causal-paths.md }
+  - { rel: related, target: concepts/retained-evidence.md }
+  - { rel: cites, target: submissions/b5dd9db7.md }
+  - { rel: cites, target: submissions/66b5ac53.md }
+  - { rel: cites, target: submissions/5f1975e5.md }
+  - { rel: cites, target: submissions/a7704e29.md }
+  - { rel: cites, target: submissions/6e19a967.md }
+  - { rel: motivates, target: leads/symbolic-vote.md }
+  - { rel: motivates, target: leads/switch-ack-binding.md }
+  - { rel: motivates, target: leads/neutral-versus-absent.md }
+  - { rel: motivates, target: leads/skip-handler.md }
+  - { rel: motivates, target: leads/missing-chain.md }
+  - { rel: motivates, target: leads/cancel-relay.md }
+  - { rel: motivates, target: leads/retain-first.md }
+  - { rel: motivates, target: leads/missing-voter.md }
+  - { rel: related, target: submissions/53cca95d.md }
+  - { rel: related, target: submissions/0b3c1c09.md }
+  - { rel: related, target: submissions/69b6e091.md }
+  - { rel: related, target: submissions/3f2d46fd.md }
+  - { rel: related, target: submissions/597055b7.md }
+  - { rel: related, target: submissions/a9f60be6.md }
+  - { rel: related, target: submissions/8fabf5dd.md }
+  - { rel: related, target: submissions/19dc647e.md }
+  - { rel: related, target: submissions/ee64fa09.md }
+  - { rel: related, target: submissions/c86367bb.md }
+  - { rel: related, target: submissions/222424fb.md }
+  - { rel: related, target: submissions/531e11b1.md }
+  - { rel: related, target: submissions/7922cfab.md }
+  - { rel: related, target: submissions/0dc2c432.md }
+  - { rel: related, target: submissions/ac2d77a2.md }
+  - { rel: related, target: submissions/6cdb044e.md }
+  - { rel: related, target: submissions/fb797c53.md }
+  - { rel: related, target: submissions/e585fa7a.md }
+---
+
+# Defer a vote’s value and repair a possible disagreement · 505094bd
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `505094bd-b3fb-4253-8398-f8b06f015c7c` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,622,416 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-505094bd) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+Participant 1 can signal that it voted for the primary’s advertisement and send the actual vote later. A follower also needs a matching primary advertisement and vote plus marked positives from every other follower to decide this way. A dissenting honest 1 proves that 0 was faulty. Terminal reports then constrain which value the voter can keep during recovery.
+
+## Evidence
+
+The local verifier replayed 8,234 declarations. The 84 public executions gave 121,615,504 ns, 64 ns faster than Stagger. In 12,480 paired model suites the mean change was −1,163.5 ns. Yukon scored this entry 1,136 ns slower than Stagger.
+
+## Limits
+
+An observer cannot infer what the primary sent to a different follower. Paired sampling error in a simplified timing model says little about the sign of a single competition comparison.
+
+## Next test
+
+Use three cases for a terminal report from another follower. It can be absent, neutral or explicitly marked. Count which pairs still permit recovery of a dissenting value after a shortcut.
+
+## Concepts
+
+[Neutral reports](../concepts/neutral-report.md) · [Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Binding a vote](../concepts/binding.md) · [Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md) · [Silence and null messages](../concepts/silence.md) · [Causal paths](../concepts/causal-paths.md) · [Retaining evidence across stages](../concepts/retained-evidence.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [b5dd9db7 · Stagger the sharing and shorten two different reports](../submissions/b5dd9db7.md) · accepted
+- [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
+- [5f1975e5 · Decide on unanimous direct votes](../submissions/5f1975e5.md) · accepted
+- [a7704e29 · Use one advertised value for both hints and votes](../submissions/a7704e29.md) · accepted
+- [6e19a967 · Four prefixes and a vote across two rosters](../submissions/6e19a967.md) · rejected
+
+## Questions drawing on this study
+
+- [What makes an omitted vote recoverable?](../leads/symbolic-vote.md)
+- [What does a short acknowledgment certify after a switch?](../leads/switch-ack-binding.md)
+- [When can silence stand in for a neutral report?](../leads/neutral-versus-absent.md)
+- [Can a pledge replace one reply without binding an honest voter twice?](../leads/skip-handler.md)
+- [Can the missing reply hide a chain of earlier endorsements?](../leads/missing-chain.md)
+- [Which request must precede the first honest cancellation relay?](../leads/cancel-relay.md)
+- [What must a switching voter remember about its first vote?](../leads/retain-first.md)
+- [When can a report of silence help cancel a value?](../leads/missing-voter.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [b5dd9db7](../submissions/b5dd9db7.md)
+
+**Eight-character reference** · [5f1975e5](../submissions/5f1975e5.md) · [a7704e29](../submissions/a7704e29.md) · [53cca95d](../submissions/53cca95d.md) · [0b3c1c09](../submissions/0b3c1c09.md) · [69b6e091](../submissions/69b6e091.md) · [6e19a967](../submissions/6e19a967.md) · [66b5ac53](../submissions/66b5ac53.md) · [3f2d46fd](../submissions/3f2d46fd.md) · [597055b7](../submissions/597055b7.md) · [a9f60be6](../submissions/a9f60be6.md) · [8fabf5dd](../submissions/8fabf5dd.md) · [19dc647e](../submissions/19dc647e.md) · [ee64fa09](../submissions/ee64fa09.md) · [c86367bb](../submissions/c86367bb.md) · [222424fb](../submissions/222424fb.md) · [531e11b1](../submissions/531e11b1.md) · [7922cfab](../submissions/7922cfab.md) · [0dc2c432](../submissions/0dc2c432.md) · [ac2d77a2](../submissions/ac2d77a2.md) · [6cdb044e](../submissions/6cdb044e.md) · [fb797c53](../submissions/fb797c53.md) · [e585fa7a](../submissions/e585fa7a.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

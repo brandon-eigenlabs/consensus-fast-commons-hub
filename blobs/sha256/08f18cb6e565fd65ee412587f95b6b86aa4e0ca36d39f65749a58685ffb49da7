@@ -1,0 +1,87 @@
+---
+id: "3f2d46fd"
+title: "Let the last two participants report early · 3f2d46fd"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/quorum-families.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/causal-paths.md }
+  - { rel: cites, target: submissions/531e11b1.md }
+  - { rel: cites, target: submissions/66b5ac53.md }
+  - { rel: motivates, target: leads/two-early-rows.md }
+  - { rel: motivates, target: leads/shared-row-budget.md }
+  - { rel: motivates, target: leads/skip-handler.md }
+  - { rel: motivates, target: leads/cancel-relay.md }
+  - { rel: related, target: submissions/28602efb.md }
+  - { rel: related, target: submissions/14cb3cd2.md }
+---
+
+# Let the last two participants report early · 3f2d46fd
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `3f2d46fd-41f6-42ed-98fc-6ac88bb94727` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,621,344 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-3f2d46fd) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+When a participant has two advertisements but cannot yet choose a value, only the last two committee members take the early compact report option. Other participants can wait for a vote or for the ordinary report conditions.
+
+## Evidence
+
+The author reports an average gain of 990 ns over [531e11b1](../submissions/531e11b1.md) in 2,400 paired suites. There were 850 gains, 167 regressions and 1,383 ties. Withholding accounted for the entire modeled difference. The production measurement tied Multi at 121,621,344 ns.
+
+## Limits
+
+In a design that gives an early participant a flexible role, the same restriction can also remove a report that would serve several groups. A timing result on one design cannot be transferred unchanged.
+
+## Next test
+
+Distinguish reports obtained from one advertisement plus a flexible exclusion from reports tied to two actual advertisements. Count which become ordinary votes when the send is skipped.
+
+## Concepts
+
+[Quorum families](../concepts/quorum-families.md) · [Timing margin](../concepts/timing-margin.md) · [Paired comparison](../concepts/paired-comparison.md) · [Order of local events](../concepts/event-order.md) · [Causal paths](../concepts/causal-paths.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [531e11b1 · A second pacing search and a second tie](../submissions/531e11b1.md) · rejected
+- [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
+
+## Questions drawing on this study
+
+- [Is one early report more useful than two?](../leads/two-early-rows.md)
+- [Which additional roster can a row safely name?](../leads/shared-row-budget.md)
+- [Can a pledge replace one reply without binding an honest voter twice?](../leads/skip-handler.md)
+- [Which request must precede the first honest cancellation relay?](../leads/cancel-relay.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [531e11b1](../submissions/531e11b1.md) · [66b5ac53](../submissions/66b5ac53.md) · [28602efb](../submissions/28602efb.md) · [14cb3cd2](../submissions/14cb3cd2.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
