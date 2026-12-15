@@ -1,0 +1,39 @@
+"""Create the standalone reader from a pair of already verified tags, without network access."""
+import json,sys,os,re,hashlib,subprocess
+from pathlib import Path
+here=Path(__file__).resolve().parent
+repo=Path(os.environ.get("HUB",here)).resolve()
+ed=int(sys.argv[1]);code=f'{ed:03}';wiki=f'wiki-{code}';store='edition-'+code
+def git(*args):return subprocess.check_output(['git','-C',str(repo),*args])
+def at(ref,file):return git('show',ref+':'+file)
+tag=git('cat-file','-p',store).decode()
+edition=re.search(r'\nEdition ([0-9a-f]{64})\n',tag)[1]
+approval=re.search(r'\nApproval ([0-9a-f]{64})\n',tag)[1]
+sig=[p for p in git('ls-tree','-r','--name-only',store).decode().splitlines()if p.endswith('/'+approval)]
+assert len(sig)==1
+j=json.loads(at(store,sig[0]))['body']
+members={m['role']:m['content']for m in j['contents']['members']}
+def get(f):
+ b=at(wiki,f)
+ assert 'sha256:'+hashlib.sha256(b).hexdigest()==members[f]
+ assert at(store,'blobs/sha256/'+members[f][7:])==b
+ return json.loads(b)
+graph=get('semantic-graph.jsonld')['@graph']
+topics={t['@id'].split('#')[1]:dict(title=t['label'],meaning=t['text'],neighbors=[u.split('#')[1]for u in t['related']])for t in graph if t['@type']=='skos:Concept'}
+scores=get('scores.json')
+research=get('bibliography.json')
+studies=get('studies.json')
+leads=get('leads.json')
+mentions=get('mentions.json')['edges']
+assert len(scores["rows"])+len(leads)+len(research)+len(topics)==len(graph)
+d=dict(edition=code,approval=approval,digest=edition,snapshot=scores['captured'],papers=research,studies=studies,questions=leads,topics=topics,submissions=scores['rows'],mentions=[[r['from'][:8],r['to'][:8],r['match']] for r in mentions])
+assert len(set(x['id'][:8] for x in scores['rows']))==len(scores['rows'])
+assert all(x['url'].startswith('https://')for x in research)
+packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u0026').replace('<',r'\u003c').replace('>',r'\u003e')
+template=(here/'index.tpl').read_text()
+output=template.replace('@@CODE@@',code).replace('@@CSS@@',(here/'library.css').read_text()).replace('@@JS@@',(here/'library.js').read_text()).replace('@@JSON@@',packed)
+assert not re.search(r'/Users/|/private/|PRIVATE KEY|YUKON_API_TOKEN|solverAccountId|solverUsername|@@[A-Z]+@@',output)
+target=Path(os.environ.get('DEST',here/'publish'))
+target.mkdir(parents=True,exist_ok=True)
+(target/'index.html').write_text(output,encoding='utf-8')
+print(code,len(output.encode()),'bytes',len(graph),'records')

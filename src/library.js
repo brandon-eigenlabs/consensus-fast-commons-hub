@@ -1,0 +1,224 @@
+(() => {
+'use strict';
+const el = id => document.getElementById(id);
+const data = JSON.parse(el('data').textContent);
+const code = data.edition;
+const gh = 'https://github.com/brandon-eigenlabs/consensus-fast-commons-hub';
+const wiki = gh + '/blob/wiki-' + code + '/';
+const base = 'https://raw.githubusercontent.com/brandon-eigenlabs/consensus-fast-commons-hub/wiki-' + code + '/';
+const challenge = 'https://www.yukon.org/consensus-fast';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const link = (url,label) => /^(https:\/\/|#)/.test(url) ? '<a href="' + esc(url) + '">' + esc(label) + '</a>' : esc(label);
+const short = id => id.slice(0,8);
+const format = n => Number(n).toLocaleString('en-US');
+const duration = n => n == null ? 'No score' : format(n) + ' ns';
+const ms = n => (n / 1e6).toFixed(6);
+const index = new Map();
+const studies = new Map(data.studies.map(s => [s.id,s]));
+const cats = [['','All records'],['p','Papers'],['review','Studies'],['c','Concepts'],['q','Open questions'],['s','All submissions'],['wins','Promotions']];
+const count = n => n + (n === 1 ? ' record' : ' records');
+const norm = t => t.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+const rtype = r => r.study ? 'Study' : ({s:'Submission',p:'Paper',c:'Concept',q:'Open question'}[r.kind]);
+const tname = id => data.topics[id]?.title || id;
+const record = (kind,id,fields,sub) => {
+ const key = kind + '/' + id;
+ const rec = {kind,key,...fields,sub,concepts:fields.concepts || []};
+ rec.search = norm([key,rtype(rec),...Object.values(fields).flat().filter(Boolean),...rec.concepts.map(tname)].join(' '));
+ index.set(key,rec);
+};
+const latest = data.submissions.slice().reverse();
+const promotions = data.submissions.filter(s => s.promotion === 'promoted' && s.official_ns != null);
+const best = promotions.reduce((a,b) => a.official_ns <= b.official_ns ? a : b);
+for (const s of latest.filter(s => studies.has(s.id))) record('s',short(s.id),{...s,...studies.get(s.id),study:true},short(s.id));
+for (const q of data.questions.slice().reverse()) record('q',q.id,q,'');
+for (const [id,c] of Object.entries(data.topics)) record('c',id,{id,...c,concepts:[id]},'');
+for (const p of data.papers.slice().sort((a,b) => b.year-a.year || a.title.localeCompare(b.title))) record('p',p.id,p,p.year);
+for (const s of latest.filter(s => !studies.has(s.id))) record('s',short(s.id),{...s,title:'Submission ' + short(s.id)},s.date);
+const records = Array.from(index.values());
+const bySub = id => index.get('s/' + short(id));
+const menu = items => items.length ? '<div class="menu">' + items.join('') + '</div>' : '';
+const route = (url,title,desc) => '<a class="route" href="' + esc(url) + '"><span><strong>' + esc(title) + '</strong><span class="muted">' + esc(desc) + '</span></span></a>';
+const brief = r => r.kind === 's' ? (r.study ? short(r.id)+' · ' : '') + duration(r.official_ns)+' · '+r.status+' · '+r.date :
+ r.kind === 'p' ? r.authors.slice(0,3).join(', ') + (r.authors.length>3 ? ' et al.' : '')+' · '+r.year :
+ r.kind === 'q' ? r.state : 'Concept';
+const routes = arr => menu(arr.filter(Boolean).map(r => route('#'+r.key,r.title,brief(r))));
+const para = (title,body) => body ? '<h3>'+esc(title)+'</h3><p>'+esc(body)+'</p>' : '';
+const section = (title,list) => list.length ? '<h2>'+esc(title)+'</h2>' + routes(list) : '';
+const disclosure = (title,list) => list.length ? '<details><summary>'+esc(title)+' ('+list.length+')</summary>' + routes(list) + '</details>' : '';
+const pills = ids => '<div class="pills">' + ids.map(id => '<a class="pill" href="#c/' + esc(id) + '">' + esc(tname(id)) + '</a>').join('') + '</div>';
+const actions = arr => '<div class="actions">' + arr.join('') + '</div>';
+const foot = () => '<footer class="foot"><p>Independent, AI-assisted research notes. Data captured '+esc(data.snapshot)+'. Rankings can change. Check the primary papers and '+link(challenge,'Yukon')+' for current results.</p><p>' +
+ [link(gh+'/tree/wiki-'+code,'Markdown wiki ↗'),link(gh+'/tree/edition-'+code,'Signed edition '+code+' ↗'),link(wiki+'queries.md','Example queries ↗'),link(base+'semantic-graph.jsonld','JSON-LD ↗'),link(base+'bibliography.bib','BibTeX ↗'),link(base+'bibliography.csl.json','CSL JSON ↗')].join(' ') +
+ '</p><details><summary>Verify this snapshot</summary><p>Use the '+link(wiki+'COMMONS.md','verification recipe')+' to check the underlying files. This reader is a separate view of that material.</p><p>Research Commons edition</p><p class="ident">'+esc(data.digest)+'</p><p>Approval</p><p class="ident">'+esc(data.approval)+'</p></details></footer>';
+const option = ([value,name]) => '<option value="'+esc(value)+'">'+esc(name)+'</option>';
+el('kind').innerHTML = cats.map(option).join('');
+el('topic').innerHTML = [['','All concepts'],...Object.entries(data.topics).map(([id,o])=>[id,o.title]).sort((a,b)=>a[1].localeCompare(b[1]))].map(option).join('');
+const active = () => location.hash.slice(1)||'home';
+const matches = (r,k,t,terms) => (!k || r.kind===k || k==='review' && r.study || k==='wins' && r.promotion==='promoted') &&
+ (!t || r.concepts.includes(t)) && terms.every(term => r.search.includes(term));
+function highlight(align=false) {
+ const old = el('list').querySelector('[aria-current]');
+ if(old) old.removeAttribute('aria-current');
+ const r = index.get(active());
+ if(!r) return;
+ const a = el('result-'+r.key);
+ if(a) {
+  a.setAttribute('aria-current','page');
+  if(align) a.scrollIntoView({block:'nearest'});
+ }
+}
+function filter() {
+ const k = el('kind').value, t = el('topic').value, terms=norm(el('search').value).split(/\s+/).filter(Boolean);
+ const hits = records.filter(r => matches(r,k,t,terms));
+ if(k==='s' || k==='wins') hits.sort((a,b) => latestOrder.get(a.id)-latestOrder.get(b.id));
+ el('count').textContent = count(hits.length);
+ el('list').innerHTML = hits.map(r => '<a class="entry" id="result-'+esc(r.key)+'" href="#'+esc(r.key)+'"><span class="meta"><span>'+esc(rtype(r))+'</span><span>'+esc(r.sub)+'</span></span><strong>'+esc(r.title)+'</strong></a>').join('') ||
+ '<div class="empty">No matches. Try a shorter phrase, remove a filter or press Reset.</div>';
+ el('list').scrollTop=0;
+ highlight();
+}
+const latestOrder = new Map(latest.map((s,i)=>[s.id,i]));
+const mobile = matchMedia('(max-width:775px)');
+function browse(open,focus=false) {
+ const shown = open && mobile.matches;
+ document.body.classList.toggle('open',shown);
+ el('libraryBtn').setAttribute('aria-expanded',String(shown));
+ el('libraryBtn').textContent = shown?'Close':'Browse';
+ if(focus) el(open?'search':'article').focus({preventScroll:true});
+}
+function reset(kind='') {
+ el('search').value=''; el('topic').value=''; el('kind').value=kind;
+ filter(); browse(true,true);
+}
+el('clear').onclick = () => reset();
+el('kind').onchange=el('topic').onchange=el('search').oninput=filter;
+el('libraryBtn').onclick=()=>browse(!document.body.classList.contains('open'),true);
+mobile.addEventListener('change',()=>browse(false));
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey || e.metaKey || e.altKey) return;
+ if(e.key==='/' && !e.target.closest('input,select,textarea,[contenteditable]')) {e.preventDefault();browse(true,true);el('search').select();}
+ if(e.key==='Escape' && document.body.classList.contains('open')) browse(false,true);
+ if(e.key==='Enter' && e.target===el('search')) el('list').querySelector('a')?.click();
+});
+document.addEventListener('click',event=>{
+ const a=event.target.closest('a[href^="#"]');
+ if(!a || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+ if(a.getAttribute('href')==='#article'){ event.preventDefault();browse(false,true);return; }
+ browse(false);
+ if(location.hash===a.getAttribute('href')) show();
+});
+let all = false;
+function plot() {
+ const pane=el('drawing');
+ if(!pane || !pane.clientWidth) return;
+ const series = all ? promotions : promotions.slice(-12);
+ const off = promotions.length-series.length;
+ const w=pane.clientWidth,h=w<455?175:188;
+ const l=all?48:69,r=w-9,t=21,b=h-26;
+ const ns=series.map(s=>s.official_ns);
+ const step=all?1e8:2e4;
+ const lower=Math.floor(Math.min(...ns)/step)*step;
+ const upper=Math.ceil(Math.max(...ns)/step)*step;
+ const x=i=>l+(r-l)*i/(series.length-1);
+ const y=n=>b-(n-lower)*(b-t)/Math.max(upper-lower,1);
+ const chart=['<svg viewBox="0 0 '+w+' '+h+'" role="group" aria-label="Promoted scores in milliseconds by submission order. Each point links to its record.">'];
+ for(let i=0;i<=4;i++){
+  const n=lower+(upper-lower)*i/4;
+  chart.push('<path d="M'+l+' '+y(n)+'H'+r+'" stroke="#315a56" stroke-width="1"/><text x="'+(l-9)+'" y="'+(y(n)+4)+'" text-anchor="end">'+(n/1e6).toFixed(all?0:3)+'</text>');
+ }
+ const line=series.map((s,i)=>i===0?'M'+l+' '+y(s.official_ns):'H'+x(i)+'V'+y(s.official_ns)).join(' ');
+ chart.push('<path d="'+line+'V'+b+'H'+l+'Z" fill="#b0f1c3" opacity=".09"/><path d="'+line+'" fill="none" stroke="#a6e5be" stroke-width="2.25" stroke-linejoin="round"/>');
+ const ticks=w<445?3:5;
+ for(let i=0;i<ticks;i++){
+  const j=Math.round(i*(series.length-1)/(ticks-1));
+  chart.push('<text text-anchor="middle" x="'+x(j)+'" y="'+(h-5)+'">#'+(off+j+1)+'</text>');
+ }
+ series.forEach((s,i)=>{
+  const lab = 'Record '+(off+i+1)+', '+short(s.id)+', '+duration(s.official_ns);
+  chart.push('<a href="#s/'+short(s.id)+'" data-row="'+i+'" aria-label="'+esc(lab)+'"><title>'+esc(lab)+'</title><circle class="point" cx="'+x(i)+'" cy="'+y(s.official_ns)+'" r="'+(all?2.7:4.5)+'"/><circle cx="'+x(i)+'" cy="'+y(s.official_ns)+'" r="'+Math.max(2,Math.min(15,.51*(r-l)/(series.length-1)))+'" fill="transparent"/></a>');
+ });
+ pane.innerHTML=chart.join('')+'</svg>';
+ const peek=i=>{
+  const s=series[i];
+  el('peek').innerHTML='#'+(off+i+1)+' &nbsp; '+link('#s/'+short(s.id),short(s.id))+' &nbsp; '+duration(s.official_ns)+' · '+esc(s.date);
+ };
+ for(const a of pane.querySelectorAll('a')) a.onmouseenter=a.onfocus=()=>peek(Number(a.dataset.row));
+ peek(series.length-1);
+ el('latest').setAttribute('aria-pressed',String(!all));
+ el('all').setAttribute('aria-pressed',String(all));
+}
+function home() {
+ const nav = [['p',data.papers.length+' papers'],['review',data.studies.length+' studies'],['c',Object.keys(data.topics).length+' concepts'],['q',data.questions.length+' questions'],['s',latest.length+' submissions']];
+ return '<div class="welcome"><div class="eyebrow">Field notes · Edition '+code+'</div><h1>How fast can seven nodes agree?</h1>'+
+ '<p class="lede">Follow a Byzantine agreement protocol from a paper to a Lean proof and a measured score. Explore what changes when two of the seven participants can behave arbitrarily.</p></div>'+
+ '<div class="navlinks">'+nav.map(([key,label])=>'<button data-kind="'+key+'">'+label+'</button>').join('')+'</div>'+
+ '<section class="plate" aria-label="Promotion chart"><div class="curveHeader"><div><div class="keynum">Best promoted time</div><div class="num">'+ms(best.official_ns)+' <small>ms</small></div></div>'+
+ '<div class="tabs" role="group" aria-label="Number of chart points"><button id="latest">Latest 12</button><button id="all">All '+promotions.length+'</button></div></div>'+
+ '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
+ '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
+ '<h2>Where to start</h2>'+menu([
+ route('#s/'+short(best.id),'Trace the best promoted score',bySub(best.id).title+' · '+short(best.id)),
+ route('#p/das-setup-free','Start with the underlying protocol','How setup-free asynchronous agreement handles Byzantine faults.'),
+ route('#c/recovery-evidence','What must survive a failed fast path?','Follow quorum intersections, conflicting reports and recovery rules.'),
+ route('#q/callback-order','What can a local checkpoint tell a node?','Separate event ordering from a proof of progress.'),
+ route(wiki+'proof-experiments.md','Read the proof experiments','Check the assumptions behind proposed shortcuts.'),
+ route(wiki+'queues.md','Follow a vote through a queue','Compare wire costs with the last receiver’s actual delay.')]) +
+ '<h2>Use the collection</h2><p>Search by a term, author or submission ID. Each study links to its context, evidence and limitations. Use a concept to move between the literature and protocol experiments. Press <kbd>/</kbd> to search.</p>';
+}
+function paper(r) {
+ const cited = records.filter(q=>q.kind==='q'&&q.papers.includes(r.id));
+ return '<p class="lede">'+esc(r.authors.join(', '))+'</p><p class="muted">'+esc(r.venue)+' · '+esc(r.year)+'</p>'+
+ actions([link(r.url,'Read the paper ↗'),r.doi ? link('https://doi.org/'+r.doi,'DOI '+r.doi+' ↗'):''])+pills(r.concepts)+
+ para('Result',r.result)+para('How it applies',r.relevance)+para('Where the analogy ends',r.limitation)+para('Where to look',r.locator)+
+ '<p class="sidenote">Source checked '+esc(r.checked)+'</p>'+section('Questions that cite this paper',cited);
+}
+function concept(r) {
+ const subset = kind=>records.filter(item=>item.kind===kind && item.concepts.includes(r.id));
+ return '<p class="lede">'+esc(r.meaning)+'</p>'+pills(r.neighbors)+section('Open questions',subset('q'))+section('Protocol studies',subset('s'))+section('Literature',subset('p'));
+}
+function question(r) {
+ return '<p class="lede">'+esc(r.why)+'</p>'+pills(r.concepts)+para('What to test',r.test)+para('What to prove',r.obligation)+
+ para('When to stop','Stop if '+r.stop)+section('Related studies and submissions',r.subs.map(bySub))+section('Literature',r.papers.map(id=>index.get('p/'+id)));
+}
+function submission(r) {
+ const s=short(r.id);
+ const links=data.mentions.filter(([from,to])=>from===s||to===s);
+ const linked=(which,match)=>links.filter(pair=>pair[which]===s && pair[2]===match).map(pair=>bySub(pair[1-which]));
+ const cited=records.filter(item=>item.parents?.includes(r.id));
+ const open=records.filter(item=>item.subs?.includes(r.id));
+ const status = [r.status,r.promotion].filter(Boolean).join(' · ');
+ const stat=(field,value)=>'<div><span>'+field+'</span><b>'+esc(value)+'</b></div>';
+ return '<div class="ident">'+esc(r.id)+'</div>'+
+ '<div class="stats">'+stat('Official score',duration(r.official_ns))+stat('Submitted, UTC',r.date)+stat('At capture',status)+'</div>'+
+ actions([link(challenge,'Competition ↗'),r.source_url?link(r.source_url,'Public source · '+short(r.source_commit)+' ↗'):'',link(wiki+(r.study?'submissions.md#s-':'index.md#s-')+s,'Markdown record ↗')])+
+ (r.study ? pills(r.concepts)+para('Mechanism',r.mechanism)+para('Evidence',r.evidence)+para('Limitations',r.caveat)+para('Next test',r.lead) :
+ '<p class="muted">This record includes public metadata and any submission references identified in the snapshot. It has no individual review in this edition.</p>')+
+ section('Earlier work in this study',(r.parents||[]).map(bySub))+section('Studies that build on this record',cited)+section('Research questions',open)+
+ (links.length?'<h2>References in submission text</h2><p class="muted">These are text matches. An author may mention a result to dispute it, compare it or describe related work. A short ID is less certain than a full UUID. '+link(wiki+'cross-references.md','Read the method ↗')+'</p>'+
+ disclosure('Names earlier work by full ID',linked(0,'uuid'))+disclosure('Names earlier work by short ID',linked(0,'short'))+
+ disclosure('Named later by full ID',linked(1,'uuid'))+disclosure('Named later by short ID',linked(1,'short')):'');
+}
+function show() {
+ const key=active(),r=index.get(key);
+ browse(false);
+ const trail=key==='home'?'':actions([link('#home','← Overview'),'<button id="browseType">Browse this category</button>']);
+ const article=!r ? (key==='home'?home():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
+ el('view').innerHTML=trail+article+foot();
+ if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
+ document.title=(r?r.title+' · ':'')+'ConsensusFast research library · '+code;
+ if(key==='home') {
+  el('latest').onclick=()=>{all=false;plot();};
+  el('all').onclick=()=>{all=true;plot();};
+  el('view').querySelectorAll('[data-kind]').forEach(b=>b.onclick=()=>reset(b.dataset.kind));
+  plot();
+ }
+ highlight(true);
+ el('article').scrollTop=0;
+ el('article').focus({preventScroll:true});
+}
+window.addEventListener('resize',plot);
+window.addEventListener('hashchange',show);
+filter();
+show();
+})();
