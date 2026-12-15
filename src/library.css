@@ -697,4 +697,55 @@ summary{cursor:pointer;font-weight:560;color:var(--green)}
  body:has(.vtlab) #libraryBtn{padding-inline:6px;font-size:14px}
  #view:has(.vtlab){padding:20px 11px;overflow-wrap:anywhere}
 }
-/*end-voter-lab*/
+/*end-voter-lab*//*priority-lab*/
+.prlab{container-type:inline-size;overflow-wrap:anywhere}
+.prchoices,.prassume>div{display:grid;grid-template-columns:1fr 1.1fr 1.1fr;gap:8px 12px}
+.prlab fieldset,.prlab legend{margin:0;padding:0;min-width:0;border:0}
+.prlab label,.prlab legend{font-size:14px;font-weight:540;line-height:1.3;min-width:0}
+.prchoices label{display:flex;flex-direction:column}
+.prchoices select{flex:none;margin-top:auto;min-height:44px;padding-inline:10px;width:100%;font-size:16px;font-variant-numeric:tabular-nums}
+.prchoices label::before{content:'';display:block;height:5px;order:1}
+.prchoices select{order:2}
+#prslots,#prswap,#prwhy,.prdetails p{font-size:15px;line-height:1.47}
+#prslots{margin:14px 0 8px}
+.prexample>div,.prassume>div{margin-top:6px}
+.prexample>div{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.prexample label,.prassume label,.prfoot button{display:flex;gap:7px;align-items:center;justify-content:center;cursor:pointer;background:white;border-radius:6px;border:1px solid #b5c8bf;min-height:44px;padding:6px}
+.prexample label{font-size:15px;font-variant-numeric:tabular-nums}
+.prlab input{margin:0;width:16px;height:16px;flex-shrink:0;cursor:pointer;accent-color:var(--green)}
+.prlab label:has(input:checked){background:var(--pale);border-color:var(--green);color:var(--deep)}
+.prlab fieldset label:focus-within,.prlab select:focus-visible,.prdetails summary:focus-visible,.prcompare summary:focus-visible,.prfoot button:focus-visible{outline:3px solid #be602d;outline-offset:2px}
+#prswap{margin:9px 0 15px;padding:4px 0 4px 11px;border-left:3px solid #ad532a;color:#663414}
+#proutput{margin:14px 0 8px}
+.prtiles{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--line);gap:1px}
+.prtiles div{background:#fffefa;padding:14px 16px}
+.prtiles div+div{background:var(--pale);color:var(--deep)}
+#proutput[data-bound=unavailable] .prtiles div{background:#fae8da;color:#643011}
+.prtiles strong{display:block;font:400 28px/1.18 var(--serif);letter-spacing:-.018em;font-variant-numeric:tabular-nums}
+.prtiles span{display:block;max-width:42ch;font-size:14px;line-height:1.42;margin-top:5px}
+#prwhy{margin-top:9px;font-size:14px}
+.prfoot{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.prfoot button{min-width:72px;font-size:14px;color:var(--green);font-weight:540}
+.prdetails{margin:8px 0}
+.prdetails summary,.prcompare summary{cursor:pointer;color:var(--green);min-height:44px;padding:11px 0;font-size:15px;font-weight:540;line-height:1.4}
+.prdetails p+p{margin-top:8px}
+.prdetails p:last-child{padding-bottom:8px}
+@container(max-width:605px){.prchoices{gap:6px}.prchoices label,.prassume label{font-size:13px}.prassume>div{gap:6px}.prassume label{justify-content:flex-start}.prtiles strong{font-size:23px}.prtiles div{padding:11px}}
+@container(max-width:425px){.prchoices,.prassume>div,.prtiles{grid-template-columns:1fr}.prchoices label{flex-direction:row;align-items:center;justify-content:space-between;gap:6px;font-size:14px}.prchoices label::before{display:none}.prchoices select{width:84px}.prassume label{padding-inline:10px;font-size:14px}.prexample label{gap:5px;font-size:13px;padding-inline:4px}.prtiles strong{font-size:24px}#prslots,#prswap{font-size:14px}}
+@container(max-width:231px){.prexample>div{grid-template-columns:1fr}.prfoot{flex-wrap:wrap}.prchoices select{width:69px}.prtiles strong{font-size:21px}}
+@media(max-width:319px){
+ body:has(.prlab) nav{padding-inline:8px;gap:5px}
+ body:has(.prlab) .brand{font-size:clamp(16px,7.5vw,21px)}
+ body:has(.prlab) .brand svg{display:none}
+ body:has(.prlab) #libraryBtn{padding-inline:6px;font-size:14px}
+ #view:has(.prlab){padding:20px 11px;overflow-wrap:anywhere}
+}
+@media(forced-colors:active){.prlab label:has(input:checked){outline:2px solid Highlight}.prtiles div{outline:1px solid CanvasText}}
+.prcompare{margin:0 0 6px}
+.prcompare table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.3;margin:0 0 8px}
+.prcompare th,.prcompare td{font-variant-numeric:tabular-nums;text-align:center;padding:7px 3px;border-bottom:1px solid var(--line)}
+.prcompare th{font-weight:560}
+.prcompare th:first-child{text-align:left}
+@container(max-width:300px){.prcompare table{font-size:13px}.prcompare th,.prcompare td{padding:6px 1px}}
+@container(max-width:225px){.prcompare table{font-size:12px}.prcompare th:first-child{width:31%}}
+/*end-priority-lab*/

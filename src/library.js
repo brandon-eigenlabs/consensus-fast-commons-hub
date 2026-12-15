@@ -200,7 +200,111 @@ function bindLab() {
  both.value=position([0,1]);other.value=position(examples.one);draw();
 }
 // Bits 0 through 6 name voters. The two fault sets are ordered and may overlap.
-/*voter-lab*/function voterLab(){
+/*priority-lab*/function priorityLab(){
+ const d=data.priority;
+ const select=(key,text,choices,value)=>'<label>'+text+'<select id="pr'+key+'">'+choices.map(n=>'<option'+(n===value?' selected':'')+'>'+n+'</option>').join('')+'</select></label>';
+ return `<div class="eyebrow">Interactive · Early replies</div>
+ <h1>Can a hint replace a reply?</h1>
+ <p class="lede">The eligible proposal with the lowest random rank wins. A peer sends a packet before hearing any proposal from another participant. Can the winning leader use that packet and skip waiting for the peer’s later reply?</p>
+ <section class="bench prlab" aria-label="Explore early replies and the assumptions behind a probability bound">
+  <div class="prchoices">
+   ${select('leaders','Eligible leaders',[1,2,3,4,5,6,7],7)}
+   ${select('private','Private values per peer',d.cases.map(c=>c.private),25)}
+   ${select('runs','Runs in the comparison',d.runs,21)}
+  </div>
+  <p id="prslots"></p>
+  <fieldset class="prexample">
+   <legend>Which slot holds the winner’s proposal?</legend>
+   <div>${['A · rank 0.08','B · rank 0.16'].map((s,i)=>'<label><input type="radio" name="prslot" value="'+s[0]+'"'+(i?'':' checked')+'>'+s+'</label>').join('')}</div>
+  </fieldset>
+  <p id="prswap" role="status" aria-atomic="true"></p>
+  <fieldset class="prassume"><legend>Which assumptions hold?</legend>
+   <div><label><input type="checkbox" id="prreplay" checked>Replay applies</label>
+    <label><input type="checkbox" id="prpeers" checked>Independent peer lists</label>
+    <label><input type="checkbox" id="prtrials" checked>Independent runs</label></div>
+  </fieldset>
+  <div id="proutput" role="status" aria-atomic="true">
+   <div class="prtiles">
+    <div><strong id="prmiss"></strong><span>Chance that one run still needs all six replies</span></div>
+    <div><strong id="prall"></strong><span>Chance of skipping a reply in every run where the winner must finish</span></div>
+   </div>
+   <p id="prwhy"></p>
+  </div>
+  <details class="prcompare">
+   <summary>Compare the calculations</summary>
+   <table aria-label="Bounds by method">
+    <thead><tr><th scope="col">Method</th><th scope="col">One run<br>at least</th><th scope="col">All runs<br>at most</th></tr></thead>
+    <tbody id="prtable"></tbody>
+   </table>
+   <p class="sidenote">The average number of hits gives the first estimate. For independent lists, logarithms help combine misses. Clipping limits the effect of guesses that almost always work. Each method is conservative. The two results use the strongest available row.</p>
+  </details>
+  <div class="prfoot"><p class="sidenote" id="prscope"></p><button type="button" id="prreset">Reset</button></div>
+ </section>
+ <h2>What does the example assume?</h2>
+ <p>Each peer has a shuffled list with the other six proposals and its private values. Give it the identities of five known proposals for free. The remaining slots include the winner. In the example, A and B both rank ahead of every other eligible leader. Only the hidden assignment changes when you swap them.</p>
+ <p><strong>Replay</strong> means two different proposals by the same leader cannot both justify skipping this peer with that same early evidence. Otherwise a third history could force an honest witness to return both values. See the ${link(wiki+'six-response.md','three histories')}.</p>
+ <details class="prdetails"><summary>How to read the two bounds</summary>
+  <p>Proposal ranks are independent and uniform from 0 to 1. Each peer’s private ranks follow the same distribution independently of those proposals and of one another within its list. With one eligible leader, set the next rank to 1. With more, the next rank is the runner-up’s. The winner’s rank is uniform below it. A close runner-up narrows the search.</p>
+  <p>Every peer may pick one slot for this leader. The first estimate counts the chance that all six peers miss. Without independence between peer lists, it uses only a bound on the expected number of correct guesses. Each list must still hide the winning slot among exchangeable values.</p>
+  <p>Five of seven participants count toward completion. We give the shortcut full credit when the winning leader is exempt. Imagine an independent uniform exempt pair for each run. The same upper bound covers balanced sets of 21 pairs when the distribution of winners and guesses is the same across pairs.</p>
+  <p id="prformula"></p>
+ </details>
+ <p class="sidenote">These are bounds under a sampling model. A possible skip still needs a safe protocol. Nothing here predicts a particular benchmark run, a crash or a selective broadcast. Read the ${link(wiki+'priority.md','derivation')} or inspect the ${link(base+'priority.json','finite estimates')}.</p>`+
+ menu([route('#early','When can the first reply leave?','Check the queue and the cost of an ordinary response.'),
+       route('#p/mergeable-executions','Why compare three histories?','See which parts of two executions can be combined.'),
+       route('#voter','Who can use 3’s vote?','Distinguish a local check from a message seen by a peer.')]);
+}
+
+function bindPriority(){
+ const d=data.priority,root=document.querySelector('.prlab'),slot=()=>root.querySelector('input[name=prslot]:checked').value;
+ const percent=n=>(n/1000n).toString()+'.'+(n%1000n).toString().padStart(3,'0')+'%';
+ function draw(){
+  const count=Number(el('prleaders').value),b=Number(el('prprivate').value),runs=Number(el('prruns').value);
+  const replay=el('prreplay').checked,peers=el('prpeers').checked,trials=el('prtrials').checked;
+  const e=d.cases.find(c=>c.private===b),result=el('proutput'),x=slot();
+  el('prslots').textContent='Let 0 win. Peer 6 sees '+(b+6)+' values. Reveal the slots of proposals 1 through 5. Now '+(b+1)+' slots remain. Suppose the early packet could cover A.';
+  el('prswap').textContent=!replay?'The hidden proposal is '+x+'. Without replay the two assignments alone give no limit on what the packet covers.':
+   x==='A'?'A is the proposal and B is private. The packet might help here. Keep it fixed and try B.':
+   'B is the proposal and A is private. A packet that covers A cannot also cover B under replay.';
+  el('prscope').textContent=(b===25?'The profile uses 25 private values.':'This private count is hypothetical. The profile uses 25.')+' The slot example illustrates one peer. The bounds average over fresh lists.';
+  const base=BigInt(d.unit),power=trials?runs:1;
+  function pair(key){
+   const miss=BigInt(e[key][count-1]);
+   const n=(7n*base-5n*miss)**BigInt(power),m=(7n*base)**BigInt(power);
+   return [percent(100000n*miss/base),percent((100000n*n+m-1n)/m)];
+  }
+  el('prtable').innerHTML=[['simple','Average hits'],['baseline','Base log'],['clipped','Clipped log']].map(([k,name])=>{
+   const ok=replay&&(k==='simple'||peers);
+   return '<tr data-method="'+k+'"><th scope="row">'+name+'</th>'+(ok?pair(k).map(t=>'<td>'+t+'</td>').join(''):'<td colspan="2">Unavailable</td>')+'</tr>';
+  }).join('');
+  const bound=!replay?'unavailable':!peers?'simple':e.clipped[count-1]>e.baseline[count-1]?'clipped':'baseline';
+  result.dataset.bound=bound;
+  if(!replay){
+   el('prmiss').textContent='Unknown';el('prall').textContent='Unknown';
+   el('prwhy').textContent='The one-slot restriction needs replay. Neither probability follows without it.';
+   el('prformula').textContent='Restore replay to see the calculation.';
+   return;
+  }
+  const [one,all]=pair(bound);
+  el('prmiss').textContent='At least '+one;
+  el('prall').textContent='At most '+all;
+  el('prwhy').textContent=(peers?'With independent lists, the '+(bound==='clipped'?'clipped logarithm':'baseline')+' sets the bound.':'Without independent peer lists, only the average number of hits is used.')+
+   (runs===1?' This is one run.':trials?' Each of the '+runs+' runs must allow the shortcut or exempt the winner.':'The runs could move together. We keep the single-run upper bound.');
+  el('prformula').textContent='Let p be the first lower bound before rounding. The upper bound for one run is 1 − (5/7) × p.'+
+    (power===1?' No power beyond 1 is justified here.':' For independent runs, raise that number to the power '+power+'.')+
+    ' Percentages round outward to three decimals.';
+ }
+ root.addEventListener('change',draw);
+ el('prreset').addEventListener('click',()=>{
+  el('prleaders').value='7';el('prprivate').value='25';el('prruns').value='21';
+  for(const key of ['prreplay','prpeers','prtrials'])el(key).checked=true;
+  root.querySelector('input[name=prslot][value=A]').checked=true;
+  draw();
+ });
+ draw();
+}
+
+/*end-priority-lab*//*voter-lab*/function voterLab(){
  const choose=(key,title,opts)=>'<fieldset><legend>'+title+'</legend><div>'+opts.map(([value,text],i)=>
   '<label><input type="radio" name="vt'+key+'" value="'+value+'"'+(i?'':' checked')+'>'+text+'</label>').join('')+'</div></fieldset>';
  return `<div class="eyebrow">Interactive · Designated voter</div>
@@ -1489,7 +1593,8 @@ function home() {
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
-/*voter-lab*/ ...(data.voter?[route('#voter','Who can use 3’s vote?','Try the same report at the signer and a remote recipient.')]:[]),
+/*priority-lab*/ ...(data.priority?[route('#priority','Can a hint replace a reply?','Swap two hidden assignments, then see how the chance of a shortcut changes over 21 runs.')]:[]),
+/*end-priority-lab*//*voter-lab*/ ...(data.voter?[route('#voter','Who can use 3’s vote?','Try the same report at the signer and a remote recipient.')]:[]),
 /*end-voter-lab*//*guard-lab*/ ...(data.guard?[route('#guard','Which check rules out a second value?','Compare the same two claims with one rule switched off and on.')]:[]),
 /*end-guard-lab*//*tentative-lab*/ ...(data.tentative?[route('#tentative','Can the receiver check later?','Follow one observer through three executions and test a stricter acknowledgment rule.')]:[]),
 /*end-tentative-lab*//*deferred-lab*/ ...(data.deferred?[route('#deferred','Can a symbol stand in for a vote?','Compare two groups of five and see why leaving out the primary matters.')]:[]),
@@ -1560,13 +1665,14 @@ function show() {
  const key=active(),r=index.get(key);
  browse(false);
  const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
- const article=!r ? (key==='home'?home():/*voter-lab*/key==='voter'&&data.voter?voterLab():/*end-voter-lab*//*guard-lab*/key==='guard'&&data.guard?guardLab():/*end-guard-lab*//*tentative-lab*/key==='tentative'&&data.tentative?tentativeLab():/*end-tentative-lab*//*deferred-lab*/key==='deferred'&&data.deferred?deferredLab():/*end-deferred-lab*//*refusals-lab*/key==='refusals'&&data.refusals?refusalsLab():/*end-refusals-lab*//*early-lab*/key==='early'&&data.early?earlyLab():/*end-early-lab*/key==='rows'&&data.rows?rowsLab():key==='cover'&&index.has('p/refined-quorums')?coverLab():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const article=!r ? (key==='home'?home():/*priority-lab*/key==='priority'&&data.priority?priorityLab():/*end-priority-lab*//*voter-lab*/key==='voter'&&data.voter?voterLab():/*end-voter-lab*//*guard-lab*/key==='guard'&&data.guard?guardLab():/*end-guard-lab*//*tentative-lab*/key==='tentative'&&data.tentative?tentativeLab():/*end-tentative-lab*//*deferred-lab*/key==='deferred'&&data.deferred?deferredLab():/*end-deferred-lab*//*refusals-lab*/key==='refusals'&&data.refusals?refusalsLab():/*end-refusals-lab*//*early-lab*/key==='early'&&data.early?earlyLab():/*end-early-lab*/key==='rows'&&data.rows?rowsLab():key==='cover'&&index.has('p/refined-quorums')?coverLab():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
  const extra=data.rows&&['shared-row-budget','switch-ack-binding','federated-quorums','quorum-subsumption','quorum-families'].includes(r?.id)?menu([route('#rows','Test a shared row','Try two permissions together and restore four different guards.')]):index.has('p/refined-quorums')&&['refined-quorums','finwhale','quorum-intersection'].includes(r?.id)?menu([route('#cover','Explore Property 2','Try two fast sets, one recovery set and two possible fault histories.')]):data.bounds&&['binding','covering-design'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#bounds','Count the bits a short vote needs','Change the number of candidates and the length of the final code.')]):data.pairs&&(r?.id==='paired-comparison'||r?.concepts?.includes('paired-comparison'))?menu([route('#pairs','Test two designs on the same workload','Which gains survive a stricter threshold?')]):data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
- el('view').innerHTML=trail+article+extra+/*voter-lab*/(data.voter&&['guard','rows','p/cheap-paxos','s/3cefc635','p/velisarios','p/fire','p/bythos','p/frugal','p/asphalion','c/designated-voter','q/ordered-local-voters','q/vote-before-receipt'].includes(key)?menu([route('#voter','Who can use 3’s vote?','Check a report locally at 3 and remotely at 6.')]):'')+/*end-voter-lab*//*guard-lab*/(data.guard&&['s/3cefc635','rows','deferred'].includes(key)?menu([route('#guard','Which check rules out a second value?','Turn a direct vote requirement or priority rule back on and count the faults.')]):'')+/*end-guard-lab*//*tentative-lab*/(data.tentative&&['p/byz-generals','p/easy-proofs','p/mergeable-executions','s/3cefc635','deferred'].includes(key)?menu([route('#tentative','Can the receiver check later?','Compare the messages at two receivers and follow an observer through three executions.')]):'')+/*end-tentative-lab*//*deferred-lab*/(data.deferred&&['p/threshold-decomposition','p/paxos-epr','s/505094bd','s/36d15460','rows'].includes(key)?menu([route('#deferred','Count a deferred vote','Test how omitting a faulty primary changes the overlap.')]):'')+/*end-deferred-lab*//*refusals-lab*/(data.refusals&&['uniform-adopt-commit','fast-tendermint-repairs','simple-it','signature-free-simplex','neutral-report'].includes(r?.id)?menu([route('#refusals','Compare two receivers','See whether a local split excludes five matching votes elsewhere.')]):'')+/*end-refusals-lab*//*early-lab*/(data.early&&['symbolic-vote','speculative-replies','communication-depth'].includes(r?.id)?menu([route('#early','Time six replies at the leader','Compare a smaller packet with one fewer reply.')]):'')+/*end-early-lab*/foot();
+ el('view').innerHTML=trail+article+extra+/*priority-lab*/(data.priority&&['early','p/mergeable-executions','voter'].includes(key)?menu([route('#priority','Can a hint replace a reply?','Compare one leader with seven and test the independence assumptions.')]):'')+/*end-priority-lab*//*voter-lab*/(data.voter&&['guard','rows','p/cheap-paxos','s/3cefc635','p/velisarios','p/fire','p/bythos','p/frugal','p/asphalion','c/designated-voter','q/ordered-local-voters','q/vote-before-receipt'].includes(key)?menu([route('#voter','Who can use 3’s vote?','Check a report locally at 3 and remotely at 6.')]):'')+/*end-voter-lab*//*guard-lab*/(data.guard&&['s/3cefc635','rows','deferred'].includes(key)?menu([route('#guard','Which check rules out a second value?','Turn a direct vote requirement or priority rule back on and count the faults.')]):'')+/*end-guard-lab*//*tentative-lab*/(data.tentative&&['p/byz-generals','p/easy-proofs','p/mergeable-executions','s/3cefc635','deferred'].includes(key)?menu([route('#tentative','Can the receiver check later?','Compare the messages at two receivers and follow an observer through three executions.')]):'')+/*end-tentative-lab*//*deferred-lab*/(data.deferred&&['p/threshold-decomposition','p/paxos-epr','s/505094bd','s/36d15460','rows'].includes(key)?menu([route('#deferred','Count a deferred vote','Test how omitting a faulty primary changes the overlap.')]):'')+/*end-deferred-lab*//*refusals-lab*/(data.refusals&&['uniform-adopt-commit','fast-tendermint-repairs','simple-it','signature-free-simplex','neutral-report'].includes(r?.id)?menu([route('#refusals','Compare two receivers','See whether a local split excludes five matching votes elsewhere.')]):'')+/*end-refusals-lab*//*early-lab*/(data.early&&['symbolic-vote','speculative-replies','communication-depth'].includes(r?.id)?menu([route('#early','Time six replies at the leader','Compare a smaller packet with one fewer reply.')]):'')+/*end-early-lab*/foot();
  if(key==='sets' && data.sets) bindSets();
  if(key==='opening' && data.opening) bindOpening();
-/*voter-lab*/ if(key==='voter' && data.voter) bindVoter();
+/*priority-lab*/ if(key==='priority' && data.priority) bindPriority();
+/*end-priority-lab*//*voter-lab*/ if(key==='voter' && data.voter) bindVoter();
 /*end-voter-lab*//*guard-lab*/ if(key==='guard' && data.guard) bindGuard();
 /*end-guard-lab*//*tentative-lab*/ if(key==='tentative' && data.tentative) bindTentative();
 /*end-tentative-lab*//*deferred-lab*/ if(key==='deferred' && data.deferred) bindDeferred();
@@ -1581,7 +1687,7 @@ function show() {
  if(key==='waves' && data.topics.indistinguishability) bindWaves();
  if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':/*voter-lab*/key==='voter'?'Designated voter · ':/*end-voter-lab*//*guard-lab*/key==='guard'?'Reports and votes · ':/*end-guard-lab*//*tentative-lab*/key==='tentative'?'Tentative acknowledgments · ':/*end-tentative-lab*//*deferred-lab*/key==='deferred'?'Deferred votes · ':/*end-deferred-lab*//*refusals-lab*/key==='refusals'?'Votes at two receivers · ':/*end-refusals-lab*//*early-lab*/key==='early'?'An early pledge · ':/*end-early-lab*/key==='rows'?'Reusing a row · ':key==='cover'?'Three quorums · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':/*priority-lab*/key==='priority'?'Early replies · ':/*end-priority-lab*//*voter-lab*/key==='voter'?'Designated voter · ':/*end-voter-lab*//*guard-lab*/key==='guard'?'Reports and votes · ':/*end-guard-lab*//*tentative-lab*/key==='tentative'?'Tentative acknowledgments · ':/*end-tentative-lab*//*deferred-lab*/key==='deferred'?'Deferred votes · ':/*end-deferred-lab*//*refusals-lab*/key==='refusals'?'Votes at two receivers · ':/*end-refusals-lab*//*early-lab*/key==='early'?'An early pledge · ':/*end-early-lab*/key==='rows'?'Reusing a row · ':key==='cover'?'Three quorums · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};

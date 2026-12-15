@@ -51,6 +51,15 @@ if ed>=13:
  d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
  assert all(r['id'][:8]in d['notes'] for r in studies)
  d['inventory']=members['inventory.json']
+if ed>=21:
+ def prioritydata(asset):
+     assert asset['version']==2 and asset['unit']==10**9 and asset['mesh']==256
+     assert asset['runs']==[1,7,21,42] and [r['private'] for r in asset['cases']]==[8,12,25,50]
+     assert asset['cases'][2]['baseline'][-1]==213602187
+     canonical=json.dumps(asset,sort_keys=True,separators=(',',':')).encode()
+     assert hashlib.sha256(canonical).hexdigest()=='2bdcfae397592afbdd2d6c6004187987b4583a5ba69ca89a7e851092d077bbd9'
+     return asset
+ d['priority']=prioritydata(get('priority.json'))
 if ed>=20:
  def voterdata(asset):
      cases=[(3,'02456','02346'),(6,'02456','02346'),(3,'02456','0246'),(6,'02356','02346')]
@@ -205,6 +214,7 @@ assert all(x['url'].startswith('https://')for x in research)
 packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u0026').replace('<',r'\u003c').replace('>',r'\u003e')
 def reader_asset(name):
  text=(here/name).read_text()
+ if ed<21:text=re.sub(r'/[*]priority-lab[*]/.*?/[*]end-priority-lab[*]/','',text,flags=re.S)
  if ed<20:text=re.sub(r'/[*]voter-lab[*]/.*?/[*]end-voter-lab[*]/','',text,flags=re.S)
  if ed<19:text=re.sub(r'/[*]guard-lab[*]/.*?/[*]end-guard-lab[*]/','',text,flags=re.S)
  if ed<18:text=re.sub(r'/[*]tentative-lab[*]/.*?/[*]end-tentative-lab[*]/','',text,flags=re.S)

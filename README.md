@@ -32,6 +32,8 @@ From [edition 019](https://brandon-eigenlabs.github.io/consensus-fast-commons-hu
 
 From [edition 020](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/020/#voter), compare the same report and votes at two participants. Check which group a designated voter can use locally and what changes if its own vote is absent.
 
+From [edition 021](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/021/#priority), switch between two hidden proposals, then change the number of eligible leaders. See which assumptions are needed to bound the chance that a peer can skip a reply.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.
