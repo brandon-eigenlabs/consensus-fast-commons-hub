@@ -24,6 +24,8 @@ From [edition 015](https://brandon-eigenlabs.github.io/consensus-fast-commons-hu
 
 From [edition 016](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/016/#refusals), change the votes at one honest receiver and see which five senders could still support the same value at another. The exercise lets up to two senders equivocate.
 
+From [edition 017](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/017/#deferred), move the primary into and out of a group of five. See which positive votes must be genuine when one sender defers its value. Choose a second group to test the overlap argument separately.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.

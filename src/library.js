@@ -200,7 +200,117 @@ function bindLab() {
  both.value=position([0,1]);other.value=position(examples.one);draw();
 }
 // Bits 0 through 6 name voters. The two fault sets are ordered and may overlap.
-/*refusals-lab*/function refusalsLab(){
+/*deferred-lab*/function deferredLab(){
+ const choose=(name,title,options)=>'<fieldset><legend>'+title+'</legend><div>'+
+  options.map(([value,label],i)=>'<label><input type="radio" name="df'+name+'" value="'+value+'"'+(i?'':' checked')+'>'+label+'</label>').join('')+'</div></fieldset>';
+ return `<div class="eyebrow">Interactive · Deferred votes</div>
+ <h1>Can a symbol stand in for a vote?</h1>
+ <p class="lede">You saw primary 0 advertise x. Sender 1’s vote has yet to arrive, but you have its symbol. If 1 is honest, the symbol means “I voted for the first value 0 showed me.” Could that value be y?</p>
+ <section class="bench dflab" aria-label="Test a deferred vote in two groups of five">
+  <p class="sidenote">A needs three positives for x. Can B support y? At most two senders are faulty. Choose 0’s status to explore the proof. The receiver does not know it.</p>
+  <div class="dfchoices">
+   ${choose('first','Group A',[['12356','Omit 0'],['01256','Include 0']])}
+   ${choose('votes','Positives in A',[[3,'Three'],[2,'Two']])}
+   ${choose('primary','Primary 0',[['faulty','Faulty'],['honest','Honest']])}
+   <label>Group B<select id="dfsecond"></select></label>
+  </div>
+  <table aria-label="Evidence in A and membership in B" aria-describedby="dflegend">
+   <thead><tr><th scope="col">Sender</th>${[0,1,2,3,4,5,6].map(i=>'<th scope="col">'+i+'</th>').join('')}</tr></thead>
+   <tbody id="dfbody"></tbody>
+  </table>
+  <p id="dflegend" class="sidenote">S (symbol) and x (vote) are proposed positives. R is a report without a value. ✓ marks each member of B.</p>
+  <div id="dfresult" role="status" aria-atomic="true">
+   <div><strong id="dfverdict"></strong><p id="dfreason"></p></div>
+   <div><strong id="dfshared"></strong><p id="dfcompare"></p></div>
+  </div>
+ </section>
+ <h2>Why does leaving 0 out help?</h2>
+ <p>Each of the five senders in A must contribute its own vote or admissible report. Three must be positive for x. The proposed rule lets 1’s symbol stand in for one vote when A omits 0.</p>
+ <p>In the starting example, suppose honest 1 voted for y. Only a faulty 0 could have advertised two values. The proof can now look for an honest sender among {0, 2, 3} instead of {1, 2, 3}. Every three include an honest sender, so either 2 or 3 voted for x. The packets and the membership of A stay the same.</p>
+ <h2>Could B support y?</h2>
+ <p>An honest sender can cast one vote or issue one report. It cannot do both. For two different groups to support different values, every honest sender they share, apart from a possible exception at 1, would have to reuse the same report.</p>
+ <p>Reusing a report requires a common omission. That leaves four shared senders. In the starting example both groups include 6, so only 6 can reuse a report. If B omits 6, only 5 can do so, and both groups must still omit 4. Try B with senders 0, 1, 2, 3 and 5.</p>
+ <p class="sidenote">This exercise compares two regular groups under the stated report rules. It checks the counting argument. A decision also needs valid messages, a reachable state and a separate recovery argument.</p>`+
+ menu([route('#rows','When can one report serve two groups?','Try changing which senders can reuse a report.'),
+       route('#s/505094bd','Where did the symbol come from?','Compare the earlier shortcut that needs marked votes from the other followers.'),
+       route('#p/threshold-decomposition','Which facts follow from the counts alone?','Separate intersection bounds from the meaning of a vote.'),
+       route('#p/paxos-epr','How can a proof track earlier votes?','See how derived relations can record facts about a protocol’s history.')]);
+}
+
+function bindDeferred(){
+ const root=document.querySelector('.dflab'),pick=el('dfsecond'),ids=[...'0123456'];
+ const answer=name=>root.querySelector('input[name=df'+name+']:checked').value;
+ const groups=ids.flatMap((a,i)=>ids.slice(i+1).map(b=>ids.filter(j=>j!==a&&j!==b).join(''))).sort();
+ function draw(){
+  const a=answer('first'),b=pick.value||'12456',votes=Number(answer('votes')),faulty=answer('primary')==='faulty';
+  const omit=!a.includes('0'),valid=omit&&votes===3;
+  const positives=[...a].filter(j=>j!=='1').slice(0,votes-1);
+  const overlap=g=>[...a].filter(j=>g.includes(j));
+  const common=overlap(b);
+  if(pick.dataset.first!==a){
+   pick.replaceChildren();
+   for(const size of [3,4,5]){
+    const optgroup=document.createElement('optgroup');
+    optgroup.label=size===5?'Same five':size+' shared senders';
+    for(const g of groups)if(overlap(g).length===size)optgroup.append(new Option([...g].join(' '),g));
+    pick.append(optgroup);
+   }
+   pick.dataset.first=a;
+   pick.value=b;
+  }
+  const labels={S:'symbol from 1',x:'explicit vote for x',R:'report without a value','–':'outside','✓':'member of B'};
+  const row=(label,value)=>'<tr><th scope="row">'+label+'</th>'+ids.map(i=>{
+   const v=value(i);
+   return '<td data-role="'+v+'" aria-label="Sender '+i+', '+(labels[v]||'in both groups')+'">'+v+'</td>';
+  }).join('')+'</tr>';
+  el('dfbody').innerHTML=row('A',i=>!a.includes(i)?'–':i==='1'?'S':positives.includes(i)?'x':'R')+
+   row('B',i=>b.includes(i)?'✓':'–')+row('Both',i=>common.includes(i)?i:'–');
+  let title,why;
+  if(!omit){
+   title=votes===3?'A cannot count the symbol with 0 present.':'A includes 0 and lacks a third positive.';
+   why=!faulty?'Honest 0 did vote for x here. The receiver cannot tell that 0 is honest, so the rule still excludes this use of the symbol.':
+    votes===3?'Faulty 0 and 2 could supply both explicit votes for x while an honest 1 saw y. No honest x vote is guaranteed.':
+    'Faulty 0 could supply the only explicit vote for x while an honest 1 saw y.';
+  }else if(votes===2){
+   title='Two positives do not guarantee an honest vote for x.';
+   why=faulty?'Suppose 0 and 2 are faulty. Sender 1 could honestly have voted for y, leaving only faulty 2 to vote for x.':
+    'With 0 honest, both 1 and 2 could be faulty. All three honest members of A could have sent reports.';
+  }else{
+   title='A has at least one honest vote for x.';
+   why=faulty?'Since faulty 0 is outside A, at most one fault remains inside. Even if 1 saw y, at least one of 2 and 3 honestly voted for x.':
+    'Honest 0 advertised only x. If 1 is honest, it already voted for x. At least one of 1, 2 and 3 is honest.';
+  }
+  const budget=faulty&&!common.includes('0')?1:2;
+  const honest=common.length-budget;
+  let compare;
+  if(!valid){
+   compare='This counts shared identities only. Choose three positives and omit 0 from A to test whether B could support y.';
+  }else if(a===b){
+   compare='B includes the honest x voter from A. That sender cannot also vote for y or issue a report. The same five cannot support y.';
+  }else{
+   const reporter=common.length===4?(b.includes('6')?'6':b.includes('5')&&!b.includes('4')?'5':null):null;
+   const skip=faulty&&common.includes('1');
+   const left=common.filter(i=>!(skip&&i==='1')&&i!==reporter);
+   for(const i of common)if(!left.includes(i)){
+    const cell=el('dfbody').rows[2].querySelectorAll('td')[i];
+    cell.dataset.aside='true';
+    cell.setAttribute('aria-label','Sender '+i+', in both groups, set aside for the comparison');
+   }
+   const start=reporter?'Set aside '+(skip?'1 and ':'')+'the only possible shared reporter, '+reporter+'.':
+    (skip?'Set aside 1. ':'')+'No honest report can serve both groups.';
+   compare=start+' At least one of {'+left.join(', ')+'} is honest. That sender cannot support both x and y.';
+  }
+  el('dfresult').dataset.valid=String(valid);
+  el('dfverdict').textContent=title;
+  el('dfreason').textContent=why;
+  el('dfshared').textContent=common.length+' shared senders · At least '+honest+' honest';
+  el('dfcompare').textContent=compare;
+ }
+ root.addEventListener('change',draw);
+ draw();
+}
+
+/*end-deferred-lab*//*refusals-lab*/function refusalsLab(){
  return `<div class="eyebrow">Interactive · Voting evidence</div>
  <h1>Can another receiver still get five votes?</h1>
  <p class="lede">Receiver 0 keeps the first vote from each sender. It starts with two for x, two for y and one for z. Could receiver 6 still collect five votes for x?</p>
@@ -1066,7 +1176,8 @@ function home() {
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
-/*refusals-lab*/ ...(data.refusals?[route('#refusals','Can another receiver still get five votes?','Change a split vote and see which objections must survive at a second receiver.')]:[]),
+/*deferred-lab*/ ...(data.deferred?[route('#deferred','Can a symbol stand in for a vote?','Compare two groups of five and see why leaving out the primary matters.')]:[]),
+/*end-deferred-lab*//*refusals-lab*/ ...(data.refusals?[route('#refusals','Can another receiver still get five votes?','Change a split vote and see which objections must survive at a second receiver.')]:[]),
 /*end-refusals-lab*//*early-lab*/ ...(data.early?[route('#early','Can the leader skip one reply?','Change the packet size, count the handlers and test what a pledge can tell the leader.')]:[]),
 /*end-early-lab*/ ...(data.rows?[route('#rows','When can one row count twice?','Combine two permissions that passed separately. Test four more counterexamples.')]:[]),
  ...(index.has('p/refined-quorums')?[route('#cover','Can two fault sets cover the overlap?','Change the two fast sets and the recovery set. Browse pairs of possible fault histories.')]:[]),
@@ -1133,13 +1244,14 @@ function show() {
  const key=active(),r=index.get(key);
  browse(false);
  const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
- const article=!r ? (key==='home'?home():/*refusals-lab*/key==='refusals'&&data.refusals?refusalsLab():/*end-refusals-lab*//*early-lab*/key==='early'&&data.early?earlyLab():/*end-early-lab*/key==='rows'&&data.rows?rowsLab():key==='cover'&&index.has('p/refined-quorums')?coverLab():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const article=!r ? (key==='home'?home():/*deferred-lab*/key==='deferred'&&data.deferred?deferredLab():/*end-deferred-lab*//*refusals-lab*/key==='refusals'&&data.refusals?refusalsLab():/*end-refusals-lab*//*early-lab*/key==='early'&&data.early?earlyLab():/*end-early-lab*/key==='rows'&&data.rows?rowsLab():key==='cover'&&index.has('p/refined-quorums')?coverLab():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
  const extra=data.rows&&['shared-row-budget','switch-ack-binding','federated-quorums','quorum-subsumption','quorum-families'].includes(r?.id)?menu([route('#rows','Test a shared row','Try two permissions together and restore four different guards.')]):index.has('p/refined-quorums')&&['refined-quorums','finwhale','quorum-intersection'].includes(r?.id)?menu([route('#cover','Explore Property 2','Try two fast sets, one recovery set and two possible fault histories.')]):data.bounds&&['binding','covering-design'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#bounds','Count the bits a short vote needs','Change the number of candidates and the length of the final code.')]):data.pairs&&(r?.id==='paired-comparison'||r?.concepts?.includes('paired-comparison'))?menu([route('#pairs','Test two designs on the same workload','Which gains survive a stricter threshold?')]):data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
- el('view').innerHTML=trail+article+extra+/*refusals-lab*/(data.refusals&&['uniform-adopt-commit','fast-tendermint-repairs','simple-it','signature-free-simplex','neutral-report'].includes(r?.id)?menu([route('#refusals','Compare two receivers','See whether a local split excludes five matching votes elsewhere.')]):'')+/*end-refusals-lab*//*early-lab*/(data.early&&['symbolic-vote','speculative-replies','communication-depth'].includes(r?.id)?menu([route('#early','Time six replies at the leader','Compare a smaller packet with one fewer reply.')]):'')+/*end-early-lab*/foot();
+ el('view').innerHTML=trail+article+extra+/*deferred-lab*/(data.deferred&&['p/threshold-decomposition','p/paxos-epr','s/505094bd','s/36d15460','rows'].includes(key)?menu([route('#deferred','Count a deferred vote','Test how omitting a faulty primary changes the overlap.')]):'')+/*end-deferred-lab*//*refusals-lab*/(data.refusals&&['uniform-adopt-commit','fast-tendermint-repairs','simple-it','signature-free-simplex','neutral-report'].includes(r?.id)?menu([route('#refusals','Compare two receivers','See whether a local split excludes five matching votes elsewhere.')]):'')+/*end-refusals-lab*//*early-lab*/(data.early&&['symbolic-vote','speculative-replies','communication-depth'].includes(r?.id)?menu([route('#early','Time six replies at the leader','Compare a smaller packet with one fewer reply.')]):'')+/*end-early-lab*/foot();
  if(key==='sets' && data.sets) bindSets();
  if(key==='opening' && data.opening) bindOpening();
-/*refusals-lab*/ if(key==='refusals' && data.refusals) bindRefusals();
+/*deferred-lab*/ if(key==='deferred' && data.deferred) bindDeferred();
+/*end-deferred-lab*//*refusals-lab*/ if(key==='refusals' && data.refusals) bindRefusals();
 /*end-refusals-lab*//*early-lab*/ if(key==='early' && data.early) bindEarly();
 /*end-early-lab*/ if(key==='rows' && data.rows) bindRows();
  if(key==='cover' && index.has('p/refined-quorums')) bindCover();
@@ -1150,7 +1262,7 @@ function show() {
  if(key==='waves' && data.topics.indistinguishability) bindWaves();
  if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':/*refusals-lab*/key==='refusals'?'Votes at two receivers · ':/*end-refusals-lab*//*early-lab*/key==='early'?'An early pledge · ':/*end-early-lab*/key==='rows'?'Reusing a row · ':key==='cover'?'Three quorums · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':/*deferred-lab*/key==='deferred'?'Deferred votes · ':/*end-deferred-lab*//*refusals-lab*/key==='refusals'?'Votes at two receivers · ':/*end-refusals-lab*//*early-lab*/key==='early'?'An early pledge · ':/*end-early-lab*/key==='rows'?'Reusing a row · ':key==='cover'?'Three quorums · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};
