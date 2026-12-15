@@ -53,7 +53,8 @@ const foot = () => '<footer class="foot"><p>Independent, AI-assisted research no
 const option = ([value,name]) => '<option value="'+esc(value)+'">'+esc(name)+'</option>';
 el('kind').innerHTML = cats.map(option).join('');
 el('topic').innerHTML = [['','All concepts'],...Object.entries(data.topics).map(([id,o])=>[id,o.title]).sort((a,b)=>a[1].localeCompare(b[1]))].map(option).join('');
-const active = () => location.hash.slice(1)||'home';
+const paperAliases=new Map(data.papers.flatMap(p=>(p.alsoCitedAs||[]).map(key=>['p/'+key,'p/'+p.id])));
+const active = () => paperAliases.get(location.hash.slice(1))||location.hash.slice(1)||'home';
 const matches = (r,k,t,terms) => (!k || r.kind===k || k==='review' && r.study || k==='wins' && r.promotion==='promoted') &&
  (!t || r.concepts.includes(t)) && terms.every(term => r.search.includes(term));
 function highlight(align=false) {
@@ -198,6 +199,66 @@ function bindLab() {
  });
  both.value=position([0,1]);other.value=position(examples.one);draw();
 }
+function dictionaryLab(){
+ return '<div class="eyebrow">Interactive · Exact references</div>'+
+  '<h1>What fits in a one-byte vote?</h1>'+
+  '<p class="lede">A sender announces a dictionary, then selects one candidate. How many bits must the dictionary contain for you to recover that choice?</p>'+
+  '<section class="bench bounds" aria-label="Minimum dictionary information">'+
+   '<div id="bresult" role="status" aria-atomic="true"></div>'+
+   '<div class="boundgrid">'+
+    '<label>Possible choices <output id="bcount" for="bentries">31</output><input id="bentries" type="range" min="1" max="31" value="31" step="1"></label>'+
+    '<label>Final bytes <output id="bwidth" for="blast">1</output><input id="blast" type="range" min="0" max="64" step="1" value="1"></label>'+
+    '<label>What to recover<select id="balpha"><option value="512">64-byte value</option><option value="256">32-byte digest</option></select></label>'+
+    '<label>Final message length<select id="blength"><option value="0">Exactly this length</option><option value="1">Any length up to this</option></select></label>'+
+   '</div>'+
+   '<div class="boundpresets" role="group" aria-label="Examples"><button type="button" data-dict="31,1">Index</button><button type="button" data-dict="31,17">Prefix and suffix</button><button type="button" data-dict="2,0">Empty vote</button><button type="button" data-dict="1,0">One candidate</button></div>'+
+   '<p class="sidenote" id="bexplain"></p>'+
+  '</section>'+
+  '<h2>Why the earlier hints matter</h2>'+
+  '<p>Take all candidate sets of the size you chose. A single hint transcript can serve several sets. It can reveal at most one value per final code, so it can cover only sets drawn from that pool of values. Divide the number of possible sets by the most one transcript could cover. Round up to get a lower bound on the number of transcripts.</p>'+
+  '<p id="bmath" class="sidenote"></p>'+
+  '<h2>What the calculation leaves open</h2>'+
+  '<p>The bound assumes exact recovery from a single sender and an earlier transcript of fixed bit length. A receiver with extra evidence poses a different problem. Recovering a digest still leaves the message to obtain and verify. The chart excludes headers, packet order, computation and the cost of waiting.</p>'+
+  menu([route(wiki+'binding.md','Read the argument and limits','What changes when a possible choice arrives after the last hint?'),route('#decode','Try a short reference','Inspect three candidates with the same opening bytes.')])+
+  '<p class="sidenote">The '+link(base+'binding.json','independent Python calculation')+' covers '+format(data.bounds.ordered_cases)+' settings. See also '+link(wiki+'papers.md#covering-bound','covering designs')+' and '+link(wiki+'papers.md#finite-lossless','coding with a visible length')+'.</p>';
+}
+function dictionaryCount(n,w,b,visible){
+ const M=1n<<BigInt(w);
+ const K=visible?((1n<<BigInt(8*(b+1)))-1n)/255n:1n<<BigInt(8*b);
+ if(K<BigInt(n))return null;
+ if(K>=M)return 0;
+ let worlds=1n,cover=1n;
+ for(let i=0n;i<BigInt(n);i++){worlds*=M-i;cover*=K-i;}
+ // Factorials cancel. A ratio of one needs no earlier bits.
+ const q=(worlds-1n)/cover;
+ return q===0n?0:q.toString(2).length;
+}
+function bindDictionary(){
+ const c=el('bentries'),b=el('blast'),a=el('balpha'),l=el('blength'),r=el('bresult');
+ const plural=(k,s)=>format(k)+' '+s+(k===1?'':'s');
+ function bar(label,n,p,warm=false){
+  return '<div class="bbar"><div><span>'+label+'</span><b>'+plural(n,'byte')+'</b></div><div class="btrack" aria-hidden="true"><span class="'+(warm?'bcopper':'bteal')+'" style="width:'+p+'%"></span></div></div>';
+ }
+ function draw(){
+  const n=+c.value,w=+a.value,bytes=+b.value,visible=l.value==='1',bits=dictionaryCount(n,w,bytes,visible);
+  const unpacked=n*w/8,prior=Math.ceil(bits/8);
+  el('bcount').value=n;el('bwidth').value=bytes;
+  r.dataset.bits=bits===null?'impossible':String(bits);
+  r.innerHTML=bits===null?
+   '<h3>One code for '+format(n)+' choices</h3><p>An empty message can select just one candidate per dictionary. Every candidate here must remain selectable.</p>':
+   '<span class="bintro">Lower bound on earlier information</span><h3>'+plural(bits,'bit')+'</h3>'+
+   bar('Rounded up to whole bytes',prior,prior*100/unpacked)+bar('Send each entry in full',unpacked,100,true);
+  const count=bytes===0?'1':bytes<=4?format(visible?(256**(bytes+1)-1)/255:256**bytes):visible?'1 + 256 + … + 256^'+bytes:'256^'+bytes;
+  el('bexplain').textContent='Final codes available · '+count+'. '+(w===256?'A digest identifies a value only with a binding assumption and the data needed for verification.':(bits===0?'The final message can hold an entire value.':'The earlier information can span more than one hint. No specific packing method is assumed.'));
+  el('bmath').textContent='The universe has 2^'+w+' elements. With K usable codes, a fixed transcript covers at most C(K, '+n+') sets out of C(2^'+w+', '+n+'). K is capped at the size of the universe. C counts unordered subsets.';
+ }
+ for(const q of [c,b,a,l]){q.addEventListener('input',draw);q.addEventListener('change',draw);}
+ document.querySelectorAll('[data-dict]').forEach(btn=>btn.addEventListener('click',()=>{
+  const pair=btn.dataset.dict.split(',');c.value=pair[0];b.value=pair[1];a.value='512';l.value='0';draw();
+ }));
+ draw();
+}
+
 function switchLab(){
  const rules=data.switches.methods;
  const buttons=[['one','One switch'],['free','Up to two'],['tagged','Tagged']].map(([k,label])=>
@@ -635,6 +696,7 @@ function home() {
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
+ ...(data.bounds?[route('#bounds','Can the final vote fit into one byte?','Choose a dictionary size and count the bits that have to arrive earlier.')]:[]),
  ...(data.switches?[route('#switches','Can two backup voters switch sides?','Pick two certificates and two faults. See which honest voter could rule out conflicting decisions.')]:[]),
  ...(data.pairs?[route('#pairs','How often does a change help?','Compare two designs on identical workloads and set the smallest difference that matters.')]:[]),
  ...(data.decoding?[route('#decode','What does a short vote mean?','Compare three encodings as hints arrive or local values change.'),route(wiki+'four-acks.md','Can one remote receiver skip a confirmation?','Test a four-acknowledgment shortcut against two ordinary decisions.')]:[]),
@@ -687,19 +749,20 @@ function show() {
  const key=active(),r=index.get(key);
  browse(false);
  const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
- const article=!r ? (key==='home'?home():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const article=!r ? (key==='home'?home():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
- const extra=data.pairs&&(r?.id==='paired-comparison'||r?.concepts?.includes('paired-comparison'))?menu([route('#pairs','Test two designs on the same workload','Which gains survive a stricter threshold?')]):data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
+ const extra=data.bounds&&['binding','covering-design'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#bounds','Count the bits a short vote needs','Change the number of candidates and the length of the final code.')]):data.pairs&&(r?.id==='paired-comparison'||r?.concepts?.includes('paired-comparison'))?menu([route('#pairs','Test two designs on the same workload','Which gains survive a stricter threshold?')]):data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
  el('view').innerHTML=trail+article+extra+foot();
  if(key==='sets' && data.sets) bindSets();
  if(key==='opening' && data.opening) bindOpening();
+ if(key==='bounds' && data.bounds) bindDictionary();
  if(key==='switches' && data.switches) bindSwitches();
  if(key==='pairs' && data.pairs) bindPairs();
  if(key==='decode' && data.decoding) bindDecode();
  if(key==='waves' && data.topics.indistinguishability) bindWaves();
  if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};

@@ -27,6 +27,11 @@ leads=get('leads.json')
 mentions=get('mentions.json')['edges']
 assert len(scores["rows"])+len(leads)+len(research)+len(topics)==len(graph)
 d=dict(edition=code,approval=approval,digest=edition,snapshot=scores['captured'],papers=research,studies=studies,questions=leads,topics=topics,submissions=scores['rows'],mentions=[[r['from'][:8],r['to'][:8],r['match']] for r in mentions])
+if ed>=12:
+ a=get('binding.json')
+ assert hashlib.sha256(a.pop('source').encode()).hexdigest()==a['sha256']
+ assert a['ordered_cases']==8060 and a['impossible']==120
+ d['bounds']={k:a[k]for k in ('results_sha256','ordered_cases','impossible')}
 if ed>=11:
  e=get('switches.json')
  assert hashlib.sha256(e.pop('source').encode()).hexdigest()==e['sha256']

@@ -14,6 +14,8 @@ From [edition 006](https://brandon-eigenlabs.github.io/consensus-fast-commons-hu
 
 In [edition 010](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/010/#pairs), compare 18 pairs of designs on shared synthetic workloads. Set a minimum difference and count the suites that get faster, stay within that threshold or get slower. The [methods and results](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-010/paired.md) distinguish the timing estimates from public development runs and official scores.
 
+In [edition 012](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/012/#bounds), choose the number of candidates, the size of a word and the final message budget. The dictionary calculator gives the minimum information an earlier transcript must convey under the stated assumptions. Its 8,060 settings are checked against the signed Python reference. Both citation keys for the Polyanskii preprint from edition 011 now lead to a single record.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.
