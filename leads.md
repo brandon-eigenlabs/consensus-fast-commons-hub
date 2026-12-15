@@ -4,7 +4,7 @@
 
 These are experiments, with explicit ways to disprove their usefulness. A score from a model, a public run and an official result answer different questions. Every executable change still needs the full certificate, a frozen public evaluation and a review against the [rules](https://github.com/Layr-Labs/consensus-fast-public/blob/7a4601688c8bc3511b0196e2d10d45011b8b2362/RULES.md).
 
-[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window) · [Can a revocable preference speed up a binding vote?](#provisional-recovery) · [Which events can a local checkpoint order?](#callback-order) · [When does a third sender help?](#priority-coverage) · [When does sending a flexible report early pay for its extra byte?](#roster-release) · [How many correct coordinates must two receivers share?](#coordinate-binding) · [When does a coded broadcast reduce the last receiver’s delay?](#coded-cost) · [How much of a two-wave decision is fixed by three initial histories?](#two-waves) · [Can a receiver finish without a third message from one active sender?](#last-sender) · [Which earlier receipt changes the slowest receiver?](#queue-depth) · [Can the explicit roster itself select a safe family?](#family-tag) · [Does recovery actually need the same honest witness?](#triple-view) · [When does concentrating the short role help?](#concentration) · [Can two advertisements stay in the same order under a larger shift?](#first-offset) · [What does a reply still permit its sender to do?](#frozen-cut) · [Can a reply exclude a rival without hearing the last voter?](#backup-missing) · [Can two full votes share a short representation?](#hint-ambiguity) · [Can a small difference between sets still need a large edit sketch?](#row-distance) · [Can one remote observer return with only four confirmations?](#four-replies) · [Can another batch speed up the last vote?](#last-hint)
+[Can an early decision survive a partial view?](#commit-bridge) · [Does a shorter row justify a separate hint?](#hint-break-even) · [What work can precede reconstruction?](#delay-reveal) · [When can an optimistic broadcast result help?](#broadcast-transfer) · [How much can a delayed close save?](#one-extra-event) · [Can a local event release an already eligible row?](#quiet-check) · [What does a two-byte rank erase?](#collision) · [Does the broadcast optimism budget transfer?](#fast-rbc) · [Can an incremental sender mask preserve every certificate choice?](#sender-mask) · [Would retaining an unresolved nomination save a full vote?](#pending-nomination) · [At which event does a single recovery value become inevitable?](#binding-prefix) · [Does a pacing rule still recover if useful arrival orders disappear?](#pace-counterfactual) · [How much queue variation can a priority vote tolerate?](#trailer-window) · [Can a revocable preference speed up a binding vote?](#provisional-recovery) · [Which events can a local checkpoint order?](#callback-order) · [When does a third sender help?](#priority-coverage) · [When does sending a flexible report early pay for its extra byte?](#roster-release) · [How many correct coordinates must two receivers share?](#coordinate-binding) · [When does a coded broadcast reduce the last receiver’s delay?](#coded-cost) · [How much of a two-wave decision is fixed by three initial histories?](#two-waves) · [Can a receiver finish without a third message from one active sender?](#last-sender) · [Which earlier receipt changes the slowest receiver?](#queue-depth) · [Can the explicit roster itself select a safe family?](#family-tag) · [Does recovery actually need the same honest witness?](#triple-view) · [When does concentrating the short role help?](#concentration) · [Can two advertisements stay in the same order under a larger shift?](#first-offset) · [What does a reply still permit its sender to do?](#frozen-cut) · [Can a reply exclude a rival without hearing the last voter?](#backup-missing) · [Can two full votes share a short representation?](#hint-ambiguity) · [Can a small difference between sets still need a large edit sketch?](#row-distance) · [Can one remote observer return with only four confirmations?](#four-replies) · [Can another batch speed up the last vote?](#last-hint) · [When does a lower mean hide more slow cases?](#paired-tail) · [Which contested votes are worth delaying?](#useful-traffic) · [Which receiver can use a relay that is one report short?](#relay-target) · [Can one positive voter combine reports from two different groups?](#row-combination)
 
 <a name="commit-bridge"></a>
 ## Can an early decision survive a partial view?
@@ -485,6 +485,66 @@ These are experiments, with explicit ways to disprove their usefulness. A score 
 [Albouy et al. 2025](papers.md#message-adversary) · [Bar-Yossef et al. 2011](papers.md#index-coding) · [Gueta et al. 2019](papers.md#sbft) · [`7922cfab`](submissions.md#s-7922cfab) · [`14cb3cd2`](submissions.md#s-14cb3cd2) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`621a7454`](submissions.md#s-621a7454)
 
 [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Side information](concepts.md#side-information)
+
+<a name="paired-tail"></a>
+## When does a lower mean hide more slow cases?
+
+**Reproducible experiment** — The last execution in a group determines its cost. Moving a hint batch can relieve a long delay in a few suites and delay many other suites slightly.
+
+**Experiment** — Run each pair on shared input streams. Count wins and losses at several thresholds and identify which class sets the change. Repeat on a second sample before deciding.
+
+**Keep fixed** — Compute both aggregate scores before subtraction. Preserve the official weights and separate official scores from model estimates.
+
+**Stop if** the measured benefit disappears across samples, or it depends on an unsupported approximation in the queue model.
+
+[Dolev et al. 2013](papers.md#cost-deciding) · [Elsheimy et al. 2026](papers.md#near-stopping) · [`5acab2a0`](submissions.md#s-5acab2a0) · [`b77fe264`](submissions.md#s-b77fe264) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+[Early stopping](concepts.md#early-stopping) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Timing margin](concepts.md#timing-margin)
+
+<a name="useful-traffic"></a>
+## Which contested votes are worth delaying?
+
+**Reproducible experiment** — A backup sees a competing proposal followed by the primary. If its own vote will be useful, a delay may be costly. If its vote will not match, another receiver could use that time.
+
+**Experiment** — Keep the preference and certificates fixed. Compare the delay separately and jointly with mixed reports. Then change local arrival times enough to reverse the first two usable proposals.
+
+**Keep fixed** — Use only the sender’s own current state. Charge every additional request. The choice and all quorum checks must remain safe without a timing assumption.
+
+**Stop if** the queue before the fifth matching report grows in the upper tail, or the apparent advantage depends on knowing who is faulty.
+
+[Efron et al. 2026](papers.md#lifeline) · [Albouy et al. 2022](papers.md#mbrb-steps) · [`1bc7fde5`](submissions.md#s-1bc7fde5) · [`214b77e5`](submissions.md#s-214b77e5) · [`6a1f3ca7`](submissions.md#s-6a1f3ca7) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+[Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Network assumptions](concepts.md#network-assumptions) · [Paired comparison](concepts.md#paired-comparison)
+
+<a name="relay-target"></a>
+## Which receiver can use a relay that is one report short?
+
+**Conditional bound** — The sender of the omitted report knows its own contribution. Another receiver can be missing exactly the fact required for recovery.
+
+**Experiment** — For a five-member roster, let each relay omit one recipient’s vote or wait for everyone. Enumerate all 3,125 choices. Mark where an early message forces an upgrade and another handler.
+
+**Keep fixed** — List the compatible opening histories needed for a different two-wave outcome. Account for each necessary send before treating a queue bound as attainable.
+
+**Stop if** a competing value remains possible at a delayed participant, or a different receiver now sets a later completion time.
+
+[Moses 2016](papers.md#action-preconditions) · [Albouy et al. 2023](papers.md#sync-early-rbc) · [Halpern et al. 2001](papers.md#eventual-knowledge) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+[Decision conditions](concepts.md#decision-conditions) · [Early stopping](concepts.md#early-stopping) · [Local knowledge](concepts.md#local-knowledge) · [Recovery evidence](concepts.md#recovery-evidence)
+
+<a name="row-combination"></a>
+## Can one positive voter combine reports from two different groups?
+
+**Agreement argument and test** — A single roster may lack a fifth voice even when five distinct identities have supplied useful evidence. The signer’s own position in both retained orders may distinguish compatible evidence.
+
+**Experiment** — Take three positives and two ordinary reports naming different groups. Compare the signer’s rank prefix on each group. Repeat against standard, five-report and six-report certificates and against another new certificate.
+
+**Keep fixed** — Count each identity once. Preserve at least one honest positive for recovery. Check what happens if one honest report can be reinterpreted as a different roster.
+
+**Stop if** opposing certificates can share only a row with incompatible interpretations or a full set of recovery disclosures loses the decision.
+
+[Howard et al. 2017](papers.md#flexible-paxos) · [Moses 2016](papers.md#action-preconditions) · [Ducros et al. 2026](papers.md#strong-efficiency) · [`45176d76`](submissions.md#s-45176d76) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53)
+
+[Decision conditions](concepts.md#decision-conditions) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Rank ordering](concepts.md#rank-ordering) · [Recovery evidence](concepts.md#recovery-evidence)
 
 ---
 

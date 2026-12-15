@@ -29,7 +29,7 @@ Two local properties make it possible to filter the collection.
 Run each SPARQL query on the downloaded graph. The local prefix below refers to this edition’s field definitions.
 
 ```sparql
-PREFIX cf: <https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-009/queries.md#>
+PREFIX cf: <https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-010/queries.md#>
 PREFIX schema: <https://schema.org/>
 SELECT ?id ?time WHERE {
   ?s cf:outcome "accepted" ; cf:officialNs ?time ; schema:identifier ?id .

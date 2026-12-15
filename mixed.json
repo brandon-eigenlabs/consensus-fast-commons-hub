@@ -1,0 +1,303 @@
+{
+  "files": {
+    "metadata.json": "{\n  \"benchmark_id\": \"406d22e1-3fcb-4fdf-bb30-eb1df902a546\",\n  \"scope\": \"Independent synthetic latency model\",\n  \"units\": \"nanoseconds\",\n  \"control\": {\n    \"label\": \"quad02\",\n    \"description\": \"48-byte prefix sharing with high-rank exact entries at 3 and unrestricted prefix reports at 5\"\n  },\n  \"seed\": 2857133,\n  \"random_source\": \"std::mt19937 with explicit forward Fisher-Yates and low-bit rejection\",\n  \"suites\": 8000,\n  \"executions_per_suite\": 84,\n  \"mode_order\": [\n    \"H\",\n    \"C\",\n    \"W\",\n    \"S\"\n  ],\n  \"pairs_per_mode\": 21,\n  \"score_weights\": [\n    2,\n    1,\n    1,\n    1\n  ],\n  \"csv_sha256\": \"922c7364afbc097688a59ff28ee28a30cab1d8db82b4f549543b92d385b20609\",\n  \"reference_environment\": \"Apple Clang 21.0.0, arm64, Python 3.15.2\",\n  \"variants\": [\n    \"quad02\",\n    \"cross\",\n    \"pause55\",\n    \"pause55_6\",\n    \"cross55\",\n    \"combined\",\n    \"shifted\",\n    \"combined_late\"\n  ]\n}\n",
+    "model.cpp": "// Independent finite latency estimator. Units are nanoseconds and bytes.\n#include <algorithm>\n#include <array>\n#include <cassert>\n#include <cstdlib>\n#include <fstream>\n#include <iostream>\n#include <random>\n#include <stdexcept>\n#include <tuple>\n#include <unordered_map>\n#include <vector>\nusing namespace std;\n\nconstexpr int all = 127, delay = 50000000, cpu = 40000, step1 = delay + 21600;\nenum Mode { H, C, W, S };\nint count(int x) { return __builtin_popcount(unsigned(x)); }\nint highest(int x) { assert(x); return 31 - __builtin_clz(unsigned(x)); }\nbool has(int mask, int i) { return mask & (1 << i); }\n#define MEMBERS(i,mask) for (int i = 0; i < 7; ++i) if (has((mask),i))\n\n// Fisher-Yates with explicit rejection sampling avoids library-specific shuffles.\nvoid permute(int *first, int *last, mt19937 &g) {\n    for (int n = int(last - first); n > 1; --n, ++first) {\n        unsigned mask = 1;\n        while (mask < unsigned(n - 1)) mask = 2 * mask + 1;\n        int x;\n        do { x = g() & mask; } while (x >= n);\n        swap(*first, first[x]);\n    }\n}\n\nstruct Trial {\n    int mode, pair, scored, live, twin, front, back;\n    int audience[7][2], own[7], stream[7][32];\n\n    Trial(mt19937 &g, int m, int f) : mode(m), pair(f) {\n        scored = all ^ pair;\n        live = mode == C ? scored : all;\n        twin = mode == S ? pair : 0;\n        int k = 1 + g() % 4, subset;\n        do { subset = g() & scored; } while (count(subset) != k);\n        front = subset | pair;\n        back = (subset ^ scored) | pair;\n        for (int i = 0; i < 7; ++i) {\n            audience[i][0] = has(pair,i) && (mode == W || mode == S) ? front : all;\n            audience[i][1] = has(twin,i) ? back : 0;\n            own[i] = g() >> 1;\n        }\n        for (int i = 0; i < 7; ++i) {\n            int *v = stream[i], n = 1;\n            v[0] = own[i];\n            for (int j = 0; j < 7; ++j) if (i != j) v[n++] = own[j];\n            while (n < 32) v[n++] = g() >> 1;\n            permute(v + 1, v + 32, g);\n        }\n    }\n};\n\n// Count the bytes needed for sorted 16-bit ranks and the remaining 62 bytes.\nint encoded(const vector<int> &values, int radix) {\n    double rank = 0;\n    int j = 0;\n    for (int x : values) {\n        int head = (x >> 15) + j++;\n        double coefficient = 1;\n        for (int i = 0; i < j; ++i)\n            coefficient = coefficient * (head - i) / (i + 1);\n        rank += coefficient;\n    }\n    int bytes = 62 * j;\n    while (rank >= radix) { ++bytes; rank /= 256; }\n    return bytes;\n}\n\nstruct Opening {\n    int choice[7]{}, release[7]{}, leading[7]{}, omitted[7]{}, step[7]{}, ownPause[7]{}, laterPause[7]{}, echo[7][7]{};\n};\nint key(int m, int pair, int front) {\n    return (m * 128 + pair) * 128 + front;\n}\nunordered_map<int, Opening> openings;\nvoid load(const char *path) {\n    ifstream input(path);\n    int m, f, a, i, n = 0;\n    while (input >> m >> f >> a >> i) {\n        auto &o = openings[key(m,f,a)];\n        input >> o.choice[i] >> o.release[i] >> o.leading[i] >> o.omitted[i] >> o.step[i] >> o.ownPause[i] >> o.laterPause[i];\n        for (int &x : o.echo[i]) input >> x;\n        ++n;\n    }\n    if (n != 8932 || openings.size() != 1282) throw runtime_error(\"incomplete first wave\");\n}\nconst Opening &opening(const Trial &w) {\n    return openings.at(key(w.mode, w.mode == H ? 0 : w.pair,\n                           w.mode == H ? all : w.mode == C ? 0 : w.front));\n}\n\nstruct Frame {\n    int finish, size, source, launch, value;\n    bool ballot;\n};\nstruct Slot { int previous = 0, recent = 0, room = 0; };\nstruct Design {\n    const char *name;\n    bool cross, pause, later, shift;\n};\nconstexpr Design plans[] = {\n    {\"quad02\",        false, false, false, false},\n    {\"cross\",         true,  false, false, false},\n    {\"pause55\",       false, true,  false, false},\n    {\"pause55_6\",     false, true,  true,  false},\n    {\"cross55\",       true,  true,  false, false},\n    {\"combined\",      true,  true,  true,  false},\n    {\"shifted\",       false, false, false, true },\n    {\"combined_late\", true,  true,  true,  true }\n};\nstruct Estimator {\n    const Trial &w;\n    const Design &plan;\n    int mixed = 0;\n    const Opening &o;\n    int start[7]{}, end[7]{}, rows = 0, prefix = 0, wild6 = 0, wild1 = 0;\n    int ack[7]{}, extra[7]{}, done[7]{}, ready[7][7]{};\n    vector<int> arrived[7];\n    Slot slot[7][7];\n    vector<Frame> queue[7];\n\n    Estimator(const Trial &trial, const Design &params) :\n        w(trial), plan(params), o(opening(w)) {}\n\n    // Both links are serialized in destination order. A queued packet with\n    // enough space can share its 66-byte framing overhead with a later send.\n    void send(int i, int at, int size, int to, int value, bool ballot) {\n        int &up = end[i];\n        up = max(at, up);\n        MEMBERS(j, to) if (j != i) {\n            Slot &s = slot[i][j];\n            int width = size, body = size - 66;\n            if (s.previous > at && s.room >= body) {\n                s.room -= body;\n                width -= 66;\n            } else {\n                s = {s.recent, up, 1448 - body};\n            }\n            up += 80 * width;\n            queue[j].push_back({up, width, i, at, value, ballot});\n        }\n    }\n\n    void order(int j) {\n        sort(queue[j].begin(), queue[j].end(), [](const Frame &x, const Frame &y) {\n            return tie(x.finish,x.launch,x.source) < tie(y.finish,y.launch,y.source);\n        });\n    }\n\n    int priority(int group, int j) const {\n        auto rank = [&](int i) { return !has(group,6) && i == 1 ? 0 : 7 - i; };\n        int n = 0;\n        MEMBERS(i, group) n += rank(i) < rank(j);\n        return n;\n    }\n\n    // An ambiguous pair can trigger a smaller report. The compact wildcard\n    // at 6 has a counterpart at 1 for groups excluding 6.\n    void choose() {\n        MEMBERS(i, w.live) {\n            start[i] = o.release[i];\n            if (o.omitted[i]) {\n                int rank = priority(all ^ o.omitted[i], i);\n                if (rank < 2) {\n                    rows |= 1 << i;\n                    if (rank) prefix |= 1 << i;\n                    start[i] = step1 + (31 + o.step[i]) * cpu;\n                }\n            }\n            if ((i == 6 && o.leading[i]) || (i == 1 && o.leading[i] == 6)) {\n                if (i == 6) wild6 = o.leading[i]; else wild1 = 6;\n                rows |= 1 << i;\n                prefix &= ~(1 << i);\n                start[i] = step1 + 32 * cpu;\n            }\n            if (!has(rows,i)) {\n                if (plan.pause && o.ownPause[i]) start[i] += 55000;\n                if (plan.later && o.laterPause[i]) start[i] += 6000;\n            }\n            int expected = (w.mode == H || w.mode == S || has(w.scored,0))\n                           ? 0 : has(w.scored,1) ? 1 : 2;\n            if (has(w.scored,i) && o.choice[i] != expected)\n                throw runtime_error(\"unresolved first-wave choice\");\n        }\n    }\n\n    int named(int i) const {\n        if (i == 1 && wild1) return 62;\n        if (i == 6 && wild6) return all ^ (1 | (1 << wild6));\n        return all ^ o.omitted[i];\n    }\n    bool represents6(int group) const {\n        if (!wild6 || !has(group,6) || count(group) != 5) return false;\n        if (group == named(6)) return true;\n        if (wild6 == 2) return (group & 120) == 120;\n        if (wild6 == 1) return !(group & 1);\n        return !has(group, wild6);\n    }\n    bool represents1(int group) const {\n        return wild1 && count(group) == 5 && has(group,1) && !has(group,6);\n    }\n\n    struct Out {\n        int at, size, copy;\n        bool vote;\n    };\n\n    // Hint capacities are indexed by sender. In the third regular batch\n    // from 3 and 5, three carriers can represent four 48-byte prefixes.\n    void emit(int i) {\n        static const int first[] = {0,9,8,10,10,10,11};\n        static const int head[] = {0,5,7,8,8,8,8};\n        static const int middle[] = {0,16,15,14,17,16,16};\n        static const int tail[] = {0,7,7,5,7,6,7};\n        vector<Out> output;\n        for (int copy = 0; i && copy <= int(has(w.twin,i)); ++copy) {\n            int step = middle[i] + int(i == 6 && !copy);\n            int cut = 0, total = 0, vote = o.choice[i];\n            bool found = false, partial = false;\n            for (int r = 0; r < 3; ++r) {\n                int at = r == 0 ? first[i] + int(i == 4)\n                               : r == 1 ? step : step + 7;\n                int cap = r == 0 ? (copy ? 3 : i == 1 ? 6\n                                        : i == 4 ? 10 : head[i])\n                                 : r == 1 ? 8 : copy ? (i == 1 ? 1 : 3) : tail[i];\n                if (plan.shift && !copy && r == 2 && (i == 3 || i == 5)) ++at;\n                int from = max(cut, at - (r == 2 ? 8 : cap));\n                vector<int> values(w.stream[i] + from, w.stream[i] + at);\n                // The middle group also picks up entries left out of the first\n                // slice. The third group packs seven values, or eight after\n                // delaying by one validation, in six transmitted carriers.\n                bool mids = !copy && r == 1 && (i == 1 || i == 3 || i == 5);\n                bool tailpack = !copy && r == 2 && (i == 3 || i == 5);\n                if (mids) {\n                    values.push_back(w.stream[i][1]);\n                    if (i == 1) values.push_back(w.stream[i][2]);\n                }\n                cut = at;\n                sort(values.begin(), values.end());\n                if (mids || tailpack) {\n                    int groups = (mids && i == 1) || (tailpack && plan.shift) ? 2 : 1;\n                    int whole = int(values.size()) - 4 * groups;\n                    int left = i == 3 ? 0 : whole;\n                    assert(whole >= 0);\n                    for (int j = 0; j < int(values.size()); ++j) {\n                        if (values[j] != w.own[vote]) continue;\n                        if (left <= j && j < left + 4 * groups) partial = true;\n                        else found = true;\n                    }\n                    total += whole;\n                    values.erase(values.begin()+left+3*groups, values.begin()+left+4*groups);\n                } else {\n                    if (int(values.size()) > cap) values.resize(cap);\n                    total += int(values.size());\n                    found |= find(values.begin(),values.end(),w.own[vote]) != values.end();\n                }\n                int radix = r == 0 ? 6 : r == 1 ? (values.size() == 1 ? 4 : 7)\n                                                  : (values.size() == 1 ? 6 : 43);\n                output.push_back({step1 + (at - 1) * cpu, 72 + encoded(values,radix), copy, false});\n            }\n            int width = (vote == i && !copy) || found ? 72 : partial ? 90\n                                                      : 135 + ((w.own[vote] >> 23) >= 125);\n            if (has(rows,i))\n                width = !has(prefix,i) || (has(named(i),0)) || (i == 5) ? 72 : 72 + 2 * (32 - total);\n            output.push_back({copy ? o.release[i] : start[i], width, copy, true});\n        }\n        for (int j = 1; j < 7; ++j)\n            if (o.echo[i][j]) output.push_back({o.echo[i][j],135,-j,false});\n        sort(output.begin(), output.end(), [](const Out &x, const Out &y) {\n            return tie(x.at,x.copy) < tie(y.at,y.copy);\n        });\n        for (const Out &x : output) {\n            if (x.copy < 0)\n                send(i,x.at,x.size,w.mode == S ? all : w.audience[i][0],x.copy,false);\n            else\n                send(i,x.at,x.size,w.audience[i][x.copy],o.choice[i],x.vote);\n        }\n    }\n\n    int compatible(int g, int r) const {\n        int result = 0;\n        MEMBERS(j,r) if (named(j) == g) result |= 1 << j;\n        if (has(r,6) && represents6(g)) result |= 64;\n        if (has(r,1) && represents1(g)) result |= 2;\n        return result;\n    }\n\n    // Nominal certificate and compact reporter conditions for the finite paths.\n    bool canCommit(int i, int v, int r, int &certificate) {\n        bool self = has(v | r,i);\n        if (count(v) >= 5 && self) { certificate = v; return true; }\n        vector<int> groups;\n        for (int j : arrived[i]) groups.push_back(named(j));\n        if (wild6 && has(r,6)) for (int j = 0; j < 6; ++j) for (int k = j + 1; k < 7; ++k) {\n            int g = all ^ (1 << j) ^ (1 << k);\n            if (represents6(g)) groups.push_back(g);\n        }\n        if (wild1 && has(r,1)) for (int j = 0; j < 6; ++j) if (j != 1)\n            groups.push_back(all ^ (1 << j) ^ 64);\n        for (int g : groups) {\n            int reporters = compatible(g,r), keep = 0;\n            MEMBERS(j,g) if (priority(g,j) >= 1) keep |= 1 << j;\n            int covered = v | reporters;\n            bool standard = self && (!(g & ~covered)\n                         || (!(keep & ~covered) && count(v | keep) >= 5));\n            if (wild6) reporters &= ~64;\n            if (!has(g,6)) reporters &= ~2;\n            covered = v | reporters;\n            auto order = [](int x) { return x == 6 ? 5 : x == 5 ? 6 : x; };\n            int prior = 0;\n            MEMBERS(k,keep) if (order(k) <= order(i)) prior |= 1 << k;\n            int top = (keep & 96) == 96 ? keep & ~32 : keep & ~(1 << highest(keep));\n            bool compact = reporters && count(v) + count(reporters) >= 5 &&\n                ((has(v & keep,i) && !(prior & ~covered)) ||\n                 (self && !(top & ~v)) ||\n                 (self && count(keep & ~v) == 1 && (keep & reporters)));\n            if (standard || compact) { certificate = g; return true; }\n        }\n        // Only after the direct paths have failed, count distinct reports\n        // with a unique roster and a sufficient positive prefix.\n        if (!plan.cross || !has(v,i) || count(v) < 3 || count(r) < 2) return false;\n        int support = v;\n        auto order = [](int x) { return x == 6 ? 5 : x == 5 ? 6 : x; };\n        MEMBERS(j,r) {\n            int group = named(j), keep = 0;\n            MEMBERS(k,group) if (priority(group,k) >= 1) keep |= 1 << k;\n            bool wildcard = count(group) == 5 && has(group,j) && !has(keep,j)\n                            && j == (has(group,6) ? 6 : 1);\n            if (wildcard || !has(keep,i)) continue;\n            bool accepted = true;\n            MEMBERS(k,keep) if (order(k) <= order(i) && !has(v,k)) accepted = false;\n            MEMBERS(k,r) if (k != j && named(k) == group) accepted = false;\n            if (accepted) support |= 1 << j;\n        }\n        if (count(support) < 5) return false;\n        mixed |= 1 << i;\n        certificate = support;\n        return true;\n    }\n\n    void reports(int i) {\n        int seen = 1 << i, matching = 0, t = 0, down = 0;\n        if (has(rows,i)) arrived[i].push_back(i);\n        if (has(w.live,0) && (!has(w.pair,0) || has(w.front,i))) seen |= 1;\n        int goal = has(w.scored,0) ? 0 : has(w.scored,1) ? 1 : 2;\n        MEMBERS(j,w.live & ~rows) if (o.choice[j] == goal) matching |= 1 << j;\n        for (const Frame &x : queue[i]) {\n            down = max(down,x.finish) + 80 * x.size;\n            if (x.value < 0) continue;\n            t = max(t,down) + cpu;\n            if (!x.ballot) continue;\n            seen |= 1 << x.source;\n            if (has(rows,x.source)) arrived[i].push_back(x.source);\n            int v = seen & matching, certificate = 0;\n            if (canCommit(i,v,seen & rows,certificate)) {\n                if (has(w.front,i) && i == 0 && count(seen) < 6 && seen == v) continue;\n                ack[i] = t + delay;\n                extra[i] = has(rows,i) && certificate != named(i);\n                return;\n            }\n        }\n    }\n\n    void direct(int i) {\n        int v = 1 << i, other = 0, t = 0, down = 0;\n        if (has(w.live,0) && (!(w.mode == W && has(w.pair,0)) || has(w.front,i))) {\n            if (o.choice[i] == 0) v |= 1; else other = 1;\n        }\n        bool pending = false;\n        for (const Frame &x : queue[i]) {\n            down = max(down,x.finish) + 80 * x.size;\n            if (pending && down >= ack[i] - delay) { t += cpu; pending = false; }\n            if (x.value < 0) continue;\n            t = max(t,down) + cpu;\n            if (!x.ballot) continue;\n            if (x.value == o.choice[i]) v |= 1 << x.source; else other |= 1 << x.source;\n            if (v == all) {\n                done[i] = t + delay;\n                if (!ack[i]) ack[i] = t + delay;\n                return;\n            }\n            bool complete = w.mode == H || w.mode == S || (w.mode == W && has(w.front,i));\n            bool need = count(v) >= (!other && complete && i == 0 ? 6 : 5);\n            if (w.mode == S && has(w.back,i)) need = false;\n            if (!ack[i] && need) { ack[i] = t + delay; pending = true; }\n        }\n    }\n\n    void followup(int i) {\n        int down = 0, heard[7]{};\n        for (int j = 1; j < 7; ++j) heard[j] = i == j ? 1 : o.echo[i][j] ? 2 : 0;\n        for (const Frame &x : queue[i]) {\n            down = max(down,x.finish) + 80 * x.size;\n            if (x.value < 0 && ++heard[-x.value] == 5) ready[i][-x.value] = down + delay;\n        }\n        queue[i].clear();\n    }\n\n    void lastWave(int i) {\n        vector<pair<int,int>> batch;\n        for (int j = 1; j < 7; ++j) if (ready[i][j]) batch.emplace_back(ready[i][j],-j);\n        if (ack[i]) batch.emplace_back(ack[i],o.choice[i]);\n        sort(batch.begin(),batch.end());\n        for (auto [t,v] : batch) {\n            if (v < 0) send(i,t,135,w.mode == S ? all : w.audience[i][0],v,false);\n            else send(i,t,71 + extra[i],w.audience[i][0],v,true);\n        }\n    }\n\n    bool covers(int group, int v, int r) const {\n        if (count(group) < 5) return false;\n        int keep = group, available = v | compatible(group,r);\n        if (count(group) == 5) {\n            MEMBERS(j,group) if (priority(group,j) == 0) keep ^= 1 << j;\n        } else while (count(keep) > 4) keep ^= keep & -keep;\n        return !(group & ~available) || (!(keep & ~available) && count(v | keep) >= 5);\n    }\n\n    bool enough(int i, int acks) const {\n        if (count(acks) < 5) return false;\n        int reached = w.mode != W || has(w.front,i) ? w.live : w.scored;\n        int voters = 0, r = rows & reached;\n        MEMBERS(j,reached & ~rows) if (o.choice[j] == o.choice[i]) voters |= 1 << j;\n        if (count(acks & voters) >= 3 || covers(acks,voters,r)) return true;\n        MEMBERS(j,r) if (covers(named(j),voters,r)) return true;\n        return false;\n    }\n\n    int finish(int i) {\n        if (done[i]) return done[i];\n        order(i);\n        int acks = ack[i] ? 1 << i : 0, votes = bool(ack[i]), down = 0, t = 0;\n        int shares = bool(ready[i][i]);\n        for (const Frame &x : queue[i]) {\n            down = max(down,x.finish) + 80 * x.size;\n            if (x.value < 0) {\n                if (x.value == -i && ++shares == 5) t = max(t,down) + 20000;\n                continue;\n            }\n            t = max(t,down) + cpu;\n            acks |= 1 << x.source;\n            if (rows ? enough(i,acks) : o.choice[x.source] == o.choice[i] && ++votes == 5)\n                return t + delay;\n        }\n        throw runtime_error(\"no modeled certificate\");\n    }\n\n    int run() {\n        choose();\n        MEMBERS(i,w.live) emit(i);\n        MEMBERS(i,w.live) {\n            order(i);\n            if (rows) reports(i); else direct(i);\n            followup(i);\n        }\n        MEMBERS(i,w.live) lastWave(i);\n        int result = 0;\n        MEMBERS(i,w.scored) result = max(result,finish(i));\n        return result + 10000;\n    }\n};\n\nint main(int argc, char **argv) {\n    if (argc != 4) return 1;\n    load(argv[1]);\n    int suites = stoi(argv[2]);\n    mt19937 g(stoul(argv[3]));\n    cout << \"suite,variant,h,c,w,s,score\\n\";\n    for (int index = 0; index < suites; ++index) {\n        constexpr int designs = sizeof(plans) / sizeof(plans[0]);\n\n        int largest[designs][4]{};\n        for (int m = H; m <= S; ++m)\n            for (int i = 0; i < 6; ++i) for (int j = i + 1; j < 7; ++j) {\n                Trial trial(g,m,(1 << i) | (1 << j));\n                for (int p = 0; p < designs; ++p)\n                    largest[p][m] = max(largest[p][m],Estimator(trial,plans[p]).run());\n            }\n        for (int p = 0; p < designs; ++p) {\n            auto &x = largest[p];\n            cout << index << ',' << plans[p].name;\n            for (int t : x) cout << ',' << t;\n            cout << ',' << (2*x[H] + x[C] + x[W] + x[S])/5 << '\\n';\n        }\n    }\n}\n\n",
+    "opening.py": "\"\"\"Enumerate the nominal seven-member first wave. All clocks use nanoseconds.\"\"\"\nfrom itertools import combinations\nfrom pathlib import Path\n\nALL = 127\nIDS = range(7)\nLAT = 50_000_000\nH, C, W, S = range(4)\nORIGIN = (257_500, 131_500, 132_500, 133_500, 134_500, 134_500, 134_500)\nAFTER_DEAL = (0, 114_000, 112_000, 110_000, 60_000, 60_000, 60_000)\n\n\ndef members(mask):\n    return [i for i in IDS if mask >> i & 1]\n\n\ndef situations():\n    yield H, 0, ALL\n    for x, y in combinations(IDS, 2):\n        pair = (1 << x) | (1 << y)\n        yield C, pair, 0\n        for subset in range(1, ALL):\n            if subset & pair or subset == ALL ^ pair:\n                continue\n            yield W, pair, subset | pair\n            yield S, pair, subset | pair\n\n\ndef deliveries(mode, pair, audience):\n    \"\"\"Subtract one propagation delay. Serialize each outgoing and incoming link.\"\"\"\n    live = ALL ^ pair if mode == C else ALL\n    dual = pair if mode == S else 0\n    inbound = [[] for _ in IDS]\n    for i in members(live):\n        copies = [ALL]\n        if mode in (W, S) and pair >> i & 1:\n            copies = [audience]\n            if mode == S:\n                copies.append((ALL ^ audience) | pair)\n        t = ORIGIN[i]\n        items = []\n        if i == 0:\n            if len(copies) == 2:\n                items.append((80_500, copies[1], 136, \"A\"))\n            items.append((t, copies[0], 136, \"A\"))\n            # The delayed primary ballot follows the advertisements needed here.\n        else:\n            delay = AFTER_DEAL[i]\n            if len(copies) == 2:\n                t += 500\n                delay += 120_000\n            for tag in (\"D\", \"E\"):\n                items.append((t, ALL if len(copies) == 2 else copies[0], 135, tag))\n            items.extend((t + delay, group, 136, \"A\") for group in copies)\n        uplink = 0\n        packet = [[0, 0, 0] for _ in IDS]\n        for at, group, size, tag in items:\n            uplink = max(uplink, at)\n            for j in members(group & ~(1 << i)):\n                width = size\n                before, last, room = packet[j]\n                if at < before and size - 66 <= room:\n                    width -= 66\n                    packet[j][2] -= width\n                else:\n                    packet[j] = [last, uplink, 1448 - (width - 66)]\n                uplink += 80 * width\n                inbound[j].append((uplink, i, tag, width))\n    for j in members(live):\n        stream = []\n        echoes = [0] * 7\n        downlink = 0\n        for t, src, tag, width in sorted(inbound[j]):\n            downlink = max(downlink, t) + 80 * width\n            if tag == \"D\":\n                echoes[src] = LAT + downlink\n            if tag == \"A\":\n                stream.append((downlink, src, tag))\n        if j:\n            step = (0, 9, 8, 10, 11, 10, 11)[j]\n            marker = (21_600 + (step - 1) * 40_000, j, \"H\")\n            stream.append(marker)\n            if dual >> j & 1:\n                stream.append(marker)\n        yield j, sorted(stream), echoes\n\n\ndef choose(j, stream):\n    \"\"\"Local advertisement history and the first possible compact report.\"\"\"\n    if not j:\n        return 0, 850_000, 0, 0, 0, 0, 0\n    leading = stream[0][1] if stream[0][2] == \"A\" and j in (1, 6) else 0\n    leaders = [i for i in range(1, 7) if i != j][:3]\n    heard = []\n    marker = False\n    omitted = step = 0\n    for k, (_, i, tag) in enumerate(stream, 1):\n        if tag == \"A\" and i not in heard:\n            heard.append(i)\n        elif tag == \"H\":\n            marker = True\n        else:\n            continue\n        ascending = (len(heard) == 2 and heard[0] < heard[1]\n                     and all(x in leaders for x in heard))\n        normal = ascending and (heard[1] < j or j < heard[0])\n        target = None\n        if heard[:1] == [0]:\n            target = 0\n        elif len(heard) > 1 and heard[1] == 0:\n            target = 2 if heard[0] == 1 else 1\n        elif (len(heard) >= 3 or normal or (j == 1 and heard == [2])\n              or (j == 2 and marker and heard in ([], [1]))):\n            target = next((v for v in (0, 1, 2) if v == j or v in heard), None)\n        if target == j or target in heard:\n            pair = len(heard) >= 2 and heard[0] != 0 and heard[1] == 0\n            own = pair and j in (1, 2) and j == target\n            later = pair and j == 3 and heard[0] >= 4\n            return (target, LAT + 1_261_600 + k * 40_000, leading, omitted, step,\n                    int(own), int(later))\n        if len(heard) == 2 and not omitted and heard[0] and not ascending:\n            omitted = (1 << heard[0]) | (1 << heard[1])\n            step = k\n    raise ValueError(f\"Unresolved first wave at {j}: {stream}\")\n\n\ndef write(path):\n    with Path(path).open(\"w\", encoding=\"ascii\") as out:\n        for mode, pair, audience in situations():\n            for j, stream, echoes in deliveries(mode, pair, audience):\n                fields = choose(j, stream)\n                print(mode, pair, audience, j, *fields, *echoes, file=out)\n",
+    "run.py": "\"\"\"Compile and reproduce the synthetic paired comparison with no external data.\"\"\"\nimport argparse\nimport csv\nimport hashlib\nimport io\nimport json\nimport os\nfrom pathlib import Path\nfrom statistics import mean, stdev\nfrom math import ceil\nfrom subprocess import run\nfrom tempfile import TemporaryDirectory\n\nfrom opening import write\nfrom triggers import audit\n\nROOT = Path(__file__).resolve().parent\nMETA = json.loads((ROOT / \"metadata.json\").read_text(encoding=\"utf-8\"))\nFIELDS = (\"h\", \"c\", \"w\", \"s\", \"score\")\n\n\ndef digest(data):\n    return hashlib.sha256(data).hexdigest()\n\n\ndef paired(csv_text, expected):\n    by_name = {name: [] for name in META[\"variants\"]}\n    for row in csv.DictReader(io.StringIO(csv_text)):\n        values = tuple(int(row[field]) for field in FIELDS)\n        h, c, w, s, score = values\n        bucket = by_name[row[\"variant\"]]\n        assert int(row[\"suite\"]) == len(bucket)\n        assert (2*h + c + w + s) // 5 == score\n        bucket.append(values)\n    totals = {}\n    for name, values in by_name.items():\n        assert len(values) == expected\n        delta = [a[-1] - b[-1] for a, b in zip(values, by_name[\"quad02\"])]\n        scores = sorted(x[-1] for x in values)\n        totals[name] = {\n            \"mean_ns\": {k: round(mean(x[j] for x in values), 3)\n                        for j, k in enumerate(FIELDS)},\n            \"weighted_quantiles_ns\": {\n                str(q): scores[ceil(expected*q/100) - 1]\n                for q in (5, 25, 50, 75, 95, 99)\n            },\n            \"vs_quad02\": {\n                \"wins\": sum(d < 0 for d in delta),\n                \"ties\": sum(d == 0 for d in delta),\n                \"losses\": sum(d > 0 for d in delta),\n                \"mean_difference_ns\": round(mean(delta), 3),\n                \"normal_95_halfwidth_ns\": round(1.96 * stdev(delta) / expected**0.5, 3),\n            }\n        }\n    pairwise = {}\n    for baseline, test in [(\"cross\", \"combined\"), (\"pause55_6\", \"combined\"),\n                           (\"cross55\", \"combined\"), (\"combined\", \"combined_late\")]:\n        delta = [a[-1] - b[-1] for a, b in zip(by_name[test], by_name[baseline])]\n        pairwise[test + \"_minus_\" + baseline] = {\n            \"wins\": sum(d < 0 for d in delta), \"losses\": sum(d > 0 for d in delta),\n            \"mean_ns\": round(mean(delta), 3),\n            \"normal_95_halfwidth_ns\": round(1.96 * stdev(delta) / expected**0.5, 3)\n        }\n    return {\"suites\": expected, \"variants\": totals, \"pairs\": pairwise}\n\n\ndef main():\n    parser = argparse.ArgumentParser(description=__doc__)\n    parser.add_argument(\"--seed\", type=int, default=META[\"seed\"])\n    parser.add_argument(\"--suites\", type=int, default=META[\"suites\"])\n    parser.add_argument(\"--output\", type=Path, help=\"Optional path for the paired CSV\")\n    opts = parser.parse_args()\n    if opts.suites < 2 or not 0 <= opts.seed < 2**32:\n        parser.error(\"Use at least 2 suites and an unsigned 32-bit seed\")\n    with TemporaryDirectory() as folder:\n        folder = Path(folder)\n        table = folder / \"opening.dat\"\n        binary = folder / \"model\"\n        write(table)\n        run([os.environ.get(\"CXX\", \"c++\"), \"-std=c++17\", \"-O3\", \"-ffp-contract=off\",\n             str(ROOT / \"model.cpp\"), \"-o\", str(binary)], check=True)\n        raw = run([str(binary), str(table), str(opts.suites), str(opts.seed)],\n                  check=True, capture_output=True).stdout.replace(b\"\\r\\n\", b\"\\n\")\n        result = paired(raw.decode(\"ascii\"), opts.suites)\n        result.update(seed=opts.seed, csv_sha256=digest(raw), triggers=audit())\n        if opts.output:\n            opts.output.write_bytes(raw)\n        print(json.dumps(result, indent=2))\n        if opts.suites == META[\"suites\"] and opts.seed == META[\"seed\"]:\n            if result[\"csv_sha256\"] != META[\"csv_sha256\"]:\n                raise SystemExit(\"The paired CSV differs from the reference digest\")\n\n\nif __name__ == \"__main__\":\n    main()\n\n",
+    "triggers.py": "\"\"\"Audit the positive-vote timing predicates over the nominal first wave.\"\"\"\nfrom collections import Counter\nimport json\nfrom opening import ALL, H, S, choose, deliveries, members, situations\n\n\ndef active_sender(i, leading, omitted):\n    \"\"\"Exclude a reporter or wildcard before attempting to pace a vote.\"\"\"\n    if (i == 6 and leading) or (i == 1 and leading == 6):\n        return False\n    if not omitted:\n        return True\n    group = ALL ^ omitted\n    rank = lambda j: 0 if j == 1 and not group & 64 else 7 - j\n    return sum(rank(j) < rank(i) for j in members(group)) >= 2\n\n\ndef audit():\n    scenarios = Counter()\n    by_role = Counter()\n    early = Counter()\n    use = Counter()\n    for mode, pair, front in situations():\n        scenarios[mode] += 1\n        expected = 0 if mode in (H, S) else min(members(ALL ^ pair))\n        for i, stream, _ in deliveries(mode, pair, front):\n            target, release, lead, missing, _, own, later = choose(i, stream)\n            if not i or not active_sender(i, lead, missing):\n                continue\n            # Independently reconstruct the advertised prefix visible at release.\n            count = (release - 51_261_600) // 40_000\n            senders = list(dict.fromkeys(j for _, j, tag in stream[:count] if tag == \"A\"))\n            match = len(senders) >= 2 and senders[0] != 0 and senders[1] == 0\n            assert bool(own) == (match and i in (1, 2) and target == i)\n            assert bool(later) == (match and i == 3 and senders[0] >= 4)\n            if own or later:\n                by_role[i] += 1\n                early[mode] += 1\n                use[i, target == expected] += 1\n    return {\n        \"situations\": dict(scenarios),\n        \"triggers_by_mode\": {m: early[m] for m in scenarios},\n        \"triggers_by_sender\": {\n            i: {\"total\": n, \"matches_common_choice\": use[i, True],\n                \"differs_from_common_choice\": use[i, False]}\n            for i, n in by_role.items()\n        }\n    }\n\n\nif __name__ == \"__main__\":\n    print(json.dumps(audit(), indent=2))\n\n"
+  },
+  "sha256": {
+    "metadata.json": "9234553df05c399ebd55f89a5fd554c7f782e37f1d38b15ec05501665d6f271e",
+    "model.cpp": "dd68e903bd788ed9740cfbbbf2d35b9164a3d8800476b9151f19d3d2dd7454c1",
+    "opening.py": "3fe4e5caad93f72b013394cb2ef9bfa25c5077b9bb5c44ec07dea478c707d161",
+    "run.py": "4ea65817f20b9b42b344b3937ba5382adb98dc4525828dc7ee43ba6d581675f2",
+    "triggers.py": "6be1f57a04c571c75906d8ae26fe0e100189da944656af0f7b40f9a53d9c1e45"
+  },
+  "default": {
+    "suites": 8000,
+    "variants": {
+      "quad02": {
+        "mean_ns": {
+          "h": 101564719.69,
+          "c": 151694958.49,
+          "w": 151725471.45,
+          "s": 101566355.94,
+          "score": 121623245.052
+        },
+        "weighted_quantiles_ns": {
+          "5": 121619072,
+          "25": 121621360,
+          "50": 121622496,
+          "75": 121624208,
+          "95": 121629136,
+          "99": 121633488
+        },
+        "vs_quad02": {
+          "wins": 0,
+          "ties": 8000,
+          "losses": 0,
+          "mean_difference_ns": 0,
+          "normal_95_halfwidth_ns": 0.0
+        }
+      },
+      "cross": {
+        "mean_ns": {
+          "h": 101564719.69,
+          "c": 151694958.49,
+          "w": 151724004.89,
+          "s": 101566355.94,
+          "score": 121622951.74
+        },
+        "weighted_quantiles_ns": {
+          "5": 121619072,
+          "25": 121621344,
+          "50": 121622480,
+          "75": 121623648,
+          "95": 121628560,
+          "99": 121632912
+        },
+        "vs_quad02": {
+          "wins": 798,
+          "ties": 7202,
+          "losses": 0,
+          "mean_difference_ns": -293.312,
+          "normal_95_halfwidth_ns": 22.654
+        }
+      },
+      "pause55": {
+        "mean_ns": {
+          "h": 101564719.69,
+          "c": 151694958.49,
+          "w": 151723959.915,
+          "s": 101566355.94,
+          "score": 121622942.745
+        },
+        "weighted_quantiles_ns": {
+          "5": 121619072,
+          "25": 121621344,
+          "50": 121622480,
+          "75": 121623632,
+          "95": 121628560,
+          "99": 121632976
+        },
+        "vs_quad02": {
+          "wins": 2060,
+          "ties": 4486,
+          "losses": 1454,
+          "mean_difference_ns": -302.307,
+          "normal_95_halfwidth_ns": 32.15
+        }
+      },
+      "pause55_6": {
+        "mean_ns": {
+          "h": 101564719.69,
+          "c": 151694958.49,
+          "w": 151723736.84,
+          "s": 101566355.94,
+          "score": 121622898.13
+        },
+        "weighted_quantiles_ns": {
+          "5": 121619072,
+          "25": 121621344,
+          "50": 121622480,
+          "75": 121623632,
+          "95": 121628560,
+          "99": 121632912
+        },
+        "vs_quad02": {
+          "wins": 2204,
+          "ties": 4299,
+          "losses": 1497,
+          "mean_difference_ns": -346.922,
+          "normal_95_halfwidth_ns": 33.151
+        }
+      },
+      "cross55": {
+        "mean_ns": {
+          "h": 101564719.69,
+          "c": 151694958.49,
+          "w": 151723263.535,
+          "s": 101566355.94,
+          "score": 121622803.469
+        },
+        "weighted_quantiles_ns": {
+          "5": 121619072,
+          "25": 121621344,
+          "50": 121622480,
+          "75": 121623632,
+          "95": 121628464,
+          "99": 121632912
+        },
+        "vs_quad02": {
+          "wins": 2410,
+          "ties": 4136,
+          "losses": 1454,
+          "mean_difference_ns": -441.583,
+          "normal_95_halfwidth_ns": 35.663
+        }
+      },
+      "combined": {
+        "mean_ns": {
+          "h": 101564719.69,
+          "c": 151694958.49,
+          "w": 151723089.31,
+          "s": 101566355.94,
+          "score": 121622768.624
+        },
+        "weighted_quantiles_ns": {
+          "5": 121619072,
+          "25": 121621344,
+          "50": 121622480,
+          "75": 121623632,
+          "95": 121628448,
+          "99": 121632912
+        },
+        "vs_quad02": {
+          "wins": 2525,
+          "ties": 3978,
+          "losses": 1497,
+          "mean_difference_ns": -476.428,
+          "normal_95_halfwidth_ns": 36.347
+        }
+      },
+      "shifted": {
+        "mean_ns": {
+          "h": 101564568.59,
+          "c": 151694886.81,
+          "w": 151725427.78,
+          "s": 101566268.07,
+          "score": 121623143.968
+        },
+        "weighted_quantiles_ns": {
+          "5": 121619072,
+          "25": 121621360,
+          "50": 121622496,
+          "75": 121624208,
+          "95": 121628560,
+          "99": 121633200
+        },
+        "vs_quad02": {
+          "wins": 515,
+          "ties": 6750,
+          "losses": 735,
+          "mean_difference_ns": -101.084,
+          "normal_95_halfwidth_ns": 21.432
+        }
+      },
+      "combined_late": {
+        "mean_ns": {
+          "h": 101564568.59,
+          "c": 151694886.81,
+          "w": 151723032.21,
+          "s": 101566268.07,
+          "score": 121622664.854
+        },
+        "weighted_quantiles_ns": {
+          "5": 121619072,
+          "25": 121621328,
+          "50": 121622480,
+          "75": 121623632,
+          "95": 121627792,
+          "99": 121632352
+        },
+        "vs_quad02": {
+          "wins": 2781,
+          "ties": 3375,
+          "losses": 1844,
+          "mean_difference_ns": -580.198,
+          "normal_95_halfwidth_ns": 42.082
+        }
+      }
+    },
+    "pairs": {
+      "combined_minus_cross": {
+        "wins": 1998,
+        "losses": 1652,
+        "mean_ns": -183.116,
+        "normal_95_halfwidth_ns": 28.043
+      },
+      "combined_minus_pause55_6": {
+        "wins": 431,
+        "losses": 0,
+        "mean_ns": -129.506,
+        "normal_95_halfwidth_ns": 13.757
+      },
+      "combined_minus_cross55": {
+        "wins": 160,
+        "losses": 80,
+        "mean_ns": -34.845,
+        "normal_95_halfwidth_ns": 7.483
+      },
+      "combined_late_minus_combined": {
+        "wins": 520,
+        "losses": 744,
+        "mean_ns": -103.77,
+        "normal_95_halfwidth_ns": 21.135
+      }
+    },
+    "seed": 2857133,
+    "csv_sha256": "922c7364afbc097688a59ff28ee28a30cab1d8db82b4f549543b92d385b20609",
+    "triggers": {
+      "situations": {
+        "0": 1,
+        "1": 21,
+        "2": 630,
+        "3": 630
+      },
+      "triggers_by_mode": {
+        "0": 0,
+        "1": 0,
+        "2": 315,
+        "3": 0
+      },
+      "triggers_by_sender": {
+        "2": {
+          "total": 45,
+          "matches_common_choice": 15,
+          "differs_from_common_choice": 30
+        },
+        "1": {
+          "total": 135,
+          "matches_common_choice": 45,
+          "differs_from_common_choice": 90
+        },
+        "3": {
+          "total": 135,
+          "matches_common_choice": 45,
+          "differs_from_common_choice": 90
+        }
+      }
+    }
+  },
+  "trigger_audit": {
+    "situations": {
+      "0": 1,
+      "1": 21,
+      "2": 630,
+      "3": 630
+    },
+    "triggers_by_mode": {
+      "0": 0,
+      "1": 0,
+      "2": 315,
+      "3": 0
+    },
+    "triggers_by_sender": {
+      "2": {
+        "total": 45,
+        "matches_common_choice": 15,
+        "differs_from_common_choice": 30
+      },
+      "1": {
+        "total": 135,
+        "matches_common_choice": 45,
+        "differs_from_common_choice": 90
+      },
+      "3": {
+        "total": 135,
+        "matches_common_choice": 45,
+        "differs_from_common_choice": 90
+      }
+    }
+  }
+}

@@ -1,8 +1,8 @@
 # ConsensusFast research library
 
-**Edition 009** · 77 papers · 62 case studies · 34 concepts · 32 research questions
+**Edition 010** · 84 papers · 67 case studies · 38 concepts · 36 research questions
 
-[Try decoding a vote](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/009/#decode) when a hint is missing or two prefixes collide. See [the worked example](side-information.md), the [four-acknowledgment challenge](four-acks.md) and a [reserve leader experiment](submissions.md#s-7922cfab).
+[Compare paired runs](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/010/#pairs). Check when a faster mean hides slower individual outcomes. Follow [six hint schedules](paired.md), [mixed reports and pacing](mixed.md) and [a bound for one earlier relay](relay-floor.md).
 
 [How the frontier moved](history.md) · [Comparing theorems](reading.md) · [Proof obligations](evidence.md) · [When to close a hint stream](hint-experiment.md)
 
@@ -27,19 +27,23 @@
 - [Why a backup cannot simply acknowledge four reports](absent-primary.md)
 - [When can the first acknowledgment go out?](acknowledgments.md)
 - [Two ways to move the next vote forward](campaign.md)
+- [Acknowledging after reports from different rosters](cross-ack.md)
 - [What changed in the library](editions.md)
 - [Where a faster ConsensusFast decision can safely come from](evidence.md)
 - [Can a five-vote committee skip one acknowledgment?](four-acks.md)
 - [What one shared voter can prove about a coded value](fragments.md)
 - [When should an empty hint stream close?](hint-experiment.md)
 - [How the ConsensusFast protocols got faster](history.md)
+- [Comparing mixed-roster acceptance and vote pacing](mixed.md)
 - [How two nanoseconds can change a vote](opening.md)
+- [Paired latency estimates for six hint schedules](paired.md)
 - [When can a receiver use a shorter message?](proof-experiments.md)
 - [Three questions for the graph](queries.md)
 - [A queue that changed our prediction](queues.md)
 - [Can a single report stand for two groups?](quorums.md)
 - [Reading the fast path against the agreement contract](reading.md)
 - [What recovery must remember](recovery.md)
+- [How early can one relay help?](relay-floor.md)
 - [How many groups can use the same report?](rosters.md)
 - [When does a short reference identify a vote?](side-information.md)
 - [Testing an acknowledgment shortcut across two active cliques](three-waves.md)
@@ -68,9 +72,9 @@ The diagram summarizes the roles of these paths. The [proof guide](model.md) exp
 
 ## Follow the evidence
 
-Captured 2026-12-15 at 12:42 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **331** records. Of these, **288** have scores. The lowest published value in this selection is **121,621,344 ns** ([`66b5ac53`](submissions.md#s-66b5ac53)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
+Captured 2026-12-15 at 13:22 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **331** records. Of these, **288** have scores. The lowest published value in this selection is **121,621,344 ns** ([`66b5ac53`](submissions.md#s-66b5ac53)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
 
 - **Read** the [papers](papers.md), [submission studies](submissions.md), [concept guide](concepts.md) and [research questions](leads.md).
 - **Import** [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) or the [annotated bibliography](bibliography.json).
-- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 474 nodes and 2167 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
-- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-009) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-009). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.
+- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 489 nodes and 2296 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
+- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-010) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-010). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.

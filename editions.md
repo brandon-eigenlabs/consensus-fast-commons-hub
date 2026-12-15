@@ -4,6 +4,13 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 010 · When is it worth waiting?
+
+- [Inspect a paired comparison](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/010/#pairs) across [six hint schedules](paired.md) and [eight ways of combining evidence and pacing](mixed.md). Change the threshold for a meaningful saving. The [counts](pair-counts.json) and two reproducible models cover all 18 comparisons.
+- [Combine ordinary reports from two different groups](cross-ack.md) or [test what happens if one acknowledgment goes out earlier](relay-floor.md). Those two proposals use different evidence. The latter comes with a [finite calculation](relay-floor.json).
+- Seven papers range from [early decisions](papers.md#cost-deciding) to [link assumptions](papers.md#lifeline) and [local decision preconditions](papers.md#action-preconditions). Four new questions include [a test for delayed votes](leads.md#useful-traffic).
+- The [submission index](index.md) has 331 records at 13:22 UTC on December 15. Five new studies cover [streaming estimates](submissions.md#s-1bc7fde5), [two progress tests](submissions.md#s-214b77e5), [nomination timing](submissions.md#s-5acab2a0), [saturated padding](submissions.md#s-6a1f3ca7) and [the final hint](submissions.md#s-b77fe264).
+
 ## Edition 009 · What does one short vote mean?
 
 - [Try three encodings of the same value](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/009/#decode). The [worked example](side-information.md) and seven papers cover [side information](concepts.md#side-information), [document exchange](concepts.md#document-exchange), and [broadcast under omissions](papers.md#message-adversary).

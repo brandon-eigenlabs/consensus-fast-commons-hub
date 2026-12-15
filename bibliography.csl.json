@@ -2472,5 +2472,213 @@
     "container-title": "arXiv preprint 1511.09229v2",
     "URL": "https://arxiv.org/abs/1511.09229",
     "DOI": "10.48550/arXiv.1511.09229"
+  },
+  {
+    "id": "action-preconditions",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Moses",
+        "given": "Yoram"
+      }
+    ],
+    "title": "Relating Knowledge and Coordinated Action: The Knowledge of Preconditions Principle",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "Theoretical Aspects of Rationality and Knowledge",
+    "URL": "https://arxiv.org/abs/1606.07525",
+    "DOI": "10.4204/EPTCS.215.17",
+    "page": "231-245",
+    "volume": "215",
+    "collection-title": "Electronic Proceedings in Theoretical Computer Science"
+  },
+  {
+    "id": "cost-deciding",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Dolev",
+        "given": "Danny"
+      },
+      {
+        "family": "Lenzen",
+        "given": "Christoph"
+      }
+    ],
+    "title": "Early-Deciding Consensus is Expensive",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 2013 ACM symposium on Principles of distributed computing",
+    "URL": "https://people.csail.mit.edu/clenzen/pubs/DL13early.pdf",
+    "DOI": "10.1145/2484239.2484269",
+    "page": "270-279"
+  },
+  {
+    "id": "sync-early-rbc",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Albouy",
+        "given": "Timothé"
+      },
+      {
+        "family": "Frey",
+        "given": "Davide"
+      },
+      {
+        "family": "Raynal",
+        "given": "Michel"
+      },
+      {
+        "family": "Taïani",
+        "given": "François"
+      }
+    ],
+    "title": "Good-case Early-Stopping Latency of Synchronous Byzantine Reliable Broadcast: The Deterministic Case (Extended Version)",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2303.05152v2",
+    "URL": "https://arxiv.org/abs/2303.05152",
+    "DOI": "10.48550/arXiv.2303.05152"
+  },
+  {
+    "id": "mbrb-steps",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Albouy",
+        "given": "Timothé"
+      },
+      {
+        "family": "Frey",
+        "given": "Davide"
+      },
+      {
+        "family": "Raynal",
+        "given": "Michel"
+      },
+      {
+        "family": "Taïani",
+        "given": "François"
+      }
+    ],
+    "title": "Asynchronous Byzantine Reliable Broadcast With a Message Adversary",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2205.09992v1",
+    "URL": "https://arxiv.org/abs/2205.09992",
+    "DOI": "10.48550/arXiv.2205.09992"
+  },
+  {
+    "id": "lifeline",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Efron",
+        "given": "Yuval"
+      },
+      {
+        "family": "Ren",
+        "given": "Ling"
+      }
+    ],
+    "title": "Lifeline: Optimal Validated Byzantine Agreement Under Minimal Synchrony",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "40th International Symposium on Distributed Computing (DISC 2026)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.11",
+    "DOI": "10.4230/LIPIcs.DISC.2026.11",
+    "page": "11:1-11:22",
+    "volume": "397",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "strong-efficiency",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Ducros",
+        "given": "Clément"
+      },
+      {
+        "family": "Loss",
+        "given": "Julian"
+      },
+      {
+        "family": "Rambaud",
+        "given": "Matthieu"
+      }
+    ],
+    "title": "Strong Efficiency Lower Bounds for Byzantine Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "40th International Symposium on Distributed Computing (DISC 2026)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.41",
+    "DOI": "10.4230/LIPIcs.DISC.2026.41",
+    "page": "41:1-41:17",
+    "volume": "397",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "near-stopping",
+    "type": "report",
+    "author": [
+      {
+        "family": "Elsheimy",
+        "given": "Fatima"
+      },
+      {
+        "family": "Kamp",
+        "given": "Simon Holmgaard"
+      },
+      {
+        "family": "Loss",
+        "given": "Julian"
+      },
+      {
+        "family": "Papamanthou",
+        "given": "Charalampos"
+      }
+    ],
+    "title": "Near-Optimal Early Stopping with Optimal Communication",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "IACR Cryptology ePrint Archive, preprint 2026/2553",
+    "URL": "https://opencryptology.org/2026/2553"
   }
 ]

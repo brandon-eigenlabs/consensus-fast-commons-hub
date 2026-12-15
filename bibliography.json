@@ -1858,5 +1858,165 @@
     "limitation": "The asymptotic result alone gives no byte savings for a five-entry message. A different item order may make the edit distance much larger than the number of missing values.",
     "locator": "Preprint, abstract and Section 1, including the time qualification in footnote 1.",
     "checked": "2026-12-15"
+  },
+  {
+    "id": "action-preconditions",
+    "title": "Relating Knowledge and Coordinated Action: The Knowledge of Preconditions Principle",
+    "authors": [
+      "Yoram Moses"
+    ],
+    "year": 2016,
+    "venue": "TARK 2015, EPTCS 215, pages 231–245",
+    "doi": "10.4204/EPTCS.215.17",
+    "url": "https://arxiv.org/abs/1606.07525",
+    "concepts": [
+      "local-knowledge",
+      "indistinguishability",
+      "decision-conditions"
+    ],
+    "result": "For a decision drawn from local state, a necessary condition for an action must hold at every relevant point that looks the same to the actor. The paper develops implications for coordinated actions.",
+    "relevance": "Describe two runs indistinguishable to a relay. Ask which receiver could safely use the same message in both. The receiver may know more, such as the content of its own missing vote.",
+    "limitation": "The set of runs matters. In a Byzantine setting state whether the actor is correct, and justify any restriction to points where a receiver is correct.",
+    "locator": "Section 3 on preconditions, with the framework and definition of local state in Section 2.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "cost-deciding",
+    "title": "Early-Deciding Consensus is Expensive",
+    "authors": [
+      "Danny Dolev",
+      "Christoph Lenzen"
+    ],
+    "year": 2013,
+    "venue": "ACM PODC 2013, pages 270–279",
+    "doi": "10.1145/2484239.2484269",
+    "url": "https://people.csail.mit.edu/clenzen/pubs/DL13early.pdf",
+    "concepts": [
+      "early-stopping",
+      "communication-depth",
+      "lower-bounds"
+    ],
+    "result": "A fast local decision and the end of all communication create different obligations. Even if decided nodes can still send, a deterministic synchronous binary Byzantine protocol guaranteeing a decision by f + 2 rounds must pay a large worst-case message cost.",
+    "relevance": "Record the cost of continuing to relay after the first decision. Compute the latency of the last decision separately. A local improvement can simply move the bottleneck.",
+    "limitation": "The paper uses f for actual faults and t for the budget. Its lower bound concerns deterministic synchronous algorithms with an early guarantee in every execution. A selected set of quick simulations does not supply that guarantee.",
+    "locator": "Definition 3.1, Theorem 3.2 and the abstract. The theorem treats 1 ≤ f ≤ t/2.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "sync-early-rbc",
+    "title": "Good-case Early-Stopping Latency of Synchronous Byzantine Reliable Broadcast: The Deterministic Case (Extended Version)",
+    "authors": [
+      "Timothé Albouy",
+      "Davide Frey",
+      "Michel Raynal",
+      "François Taïani"
+    ],
+    "year": 2023,
+    "venue": "arXiv preprint 2303.05152v2",
+    "doi": "10.48550/arXiv.2303.05152",
+    "url": "https://arxiv.org/abs/2303.05152",
+    "concepts": [
+      "early-stopping",
+      "reliable-broadcast",
+      "decision-conditions"
+    ],
+    "result": "For an honest broadcaster the authors obtain a round bound of max(2, t + 3 − c) for deterministic synchronous reliable broadcast. Here c counts actual correct participants and t bounds Byzantine faults.",
+    "relevance": "Compare which positive reports justify a local delivery when the sender is honest. Then repeat with two receivers seeing different first messages.",
+    "limitation": "The correct participants cannot in general infer c by counting arrivals. The round guarantees and the authentication model require fresh justification before reusing a predicate in asynchronous agreement.",
+    "locator": "Abstract and Section 1 for the good-case definition, with the weighted predicate developed later in the paper.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "mbrb-steps",
+    "title": "Asynchronous Byzantine Reliable Broadcast With a Message Adversary",
+    "authors": [
+      "Timothé Albouy",
+      "Davide Frey",
+      "Michel Raynal",
+      "François Taïani"
+    ],
+    "year": 2022,
+    "venue": "arXiv preprint 2205.09992v1",
+    "doi": "10.48550/arXiv.2205.09992",
+    "url": "https://arxiv.org/abs/2205.09992",
+    "concepts": [
+      "reliable-broadcast",
+      "communication-depth",
+      "lower-bounds"
+    ],
+    "result": "Besides t faulty senders the network can omit up to d correct recipients per honest broadcast. The signed protocol requires n > 3t + 2d and delivers a correct sender’s message to at least c − d correct peers when c are correct. Without omissions the bound is two steps.",
+    "relevance": "Separate missing messages caused by a faulty sender from loss of a correct sender’s packets. Ask which retransmission proves delivery when one receiver initially lacks a hint.",
+    "limitation": "For seven members with two faults the strict inequality forces d = 0. The two-step statement concerns a correct broadcaster in an authenticated broadcast task. It does not settle the number of waves needed for agreement.",
+    "locator": "Abstract and Theorem 1 on page 8, particularly the two cases for the latency bound.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "lifeline",
+    "title": "Lifeline: Optimal Validated Byzantine Agreement Under Minimal Synchrony",
+    "authors": [
+      "Yuval Efron",
+      "Ling Ren"
+    ],
+    "year": 2026,
+    "venue": "LIPIcs 397, DISC 2026, article 11",
+    "doi": "10.4230/LIPIcs.DISC.2026.11",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.11",
+    "concepts": [
+      "network-assumptions",
+      "external-validity",
+      "communication-depth"
+    ],
+    "result": "In a network with a mix of synchronous and partially synchronous links, the authors show how to obtain deterministic validated agreement in linear rounds and quadratic bits under the feasibility conditions for the stated honest-majority range.",
+    "relevance": "Write down which link assumptions justify a backup’s move. Check whether it would still be safe if a correctly behaving sender were delayed beyond the move.",
+    "limitation": "The paper distinguishes its validated objective from strong unanimity. It also assumes link guarantees absent from the fully asynchronous safety argument here.",
+    "locator": "Theorem 1 on page 11:2, the informal version of Theorem 23, and the paragraph immediately following it.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "strong-efficiency",
+    "title": "Strong Efficiency Lower Bounds for Byzantine Agreement",
+    "authors": [
+      "Clément Ducros",
+      "Julian Loss",
+      "Matthieu Rambaud"
+    ],
+    "year": 2026,
+    "venue": "LIPIcs 397, DISC 2026, article 41",
+    "doi": "10.4230/LIPIcs.DISC.2026.41",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.41",
+    "concepts": [
+      "network-assumptions",
+      "lower-bounds",
+      "quorum-load"
+    ],
+    "result": "The authors give a quadratic-in-t message lower bound for randomized unauthenticated agreement against an adaptive adversary. A separate result treats signature counts in a restricted model without aggregation.",
+    "relevance": "Separate a message count from the number of bytes on the busiest sender, and ask whether an argument lets an adversary choose faulty senders after observing their behavior.",
+    "limitation": "The contest has static faults and a concrete charged model. A worst-case bound with adaptive faults cannot be used directly to reject a candidate’s measured score.",
+    "locator": "Publisher abstract, paragraphs 1–3. This entry covers the stated results and their scope. The proof has not been assessed.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "near-stopping",
+    "title": "Near-Optimal Early Stopping with Optimal Communication",
+    "authors": [
+      "Fatima Elsheimy",
+      "Simon Holmgaard Kamp",
+      "Julian Loss",
+      "Charalampos Papamanthou"
+    ],
+    "year": 2026,
+    "venue": "IACR Cryptology ePrint Archive, preprint 2026/2553",
+    "doi": null,
+    "url": "https://opencryptology.org/2026/2553",
+    "concepts": [
+      "early-stopping",
+      "network-assumptions",
+      "communication-depth"
+    ],
+    "result": "For a synchronous network with fewer than a third Byzantine and no cryptographic setup, the authors report a deterministic protocol with O(nt) communication and an early stopping round count with leading term f and sublinear additive overhead. Here f counts actual faults.",
+    "relevance": "Ask what communication a protocol must budget after the first return. Separate early stopping guarantees as a function of faults from the number of handlers on a particular fast path.",
+    "limitation": "This is a preprint. The abstract assumes synchrony. An asymptotic guarantee does not determine the elapsed time of a seven-node execution.",
+    "locator": "Open Cryptology record 2026/2553, abstract, paragraphs 1–3. Only the public abstract was reviewed.",
+    "checked": "2026-12-15"
   }
 ]

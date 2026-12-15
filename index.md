@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-Captured 2026-12-15 at 12:42 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial.
+Captured 2026-12-15 at 13:22 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial.
 
 331 records · 288 scored · 89 marked promoted. A dash means there is no official score. A score is a simulated number in nanoseconds. A link on a commit means it is in the public branch history we checked. Unlinked entries can still be located by full UUID in the challenge CLI. [Machine-readable index](scores.json) · [Interpretation](COMMONS.md)
 
@@ -307,18 +307,18 @@ Captured 2026-12-15 at 12:42 UTC via Yukon’s production CLI. This edition cove
 | 2026-12-14 | <a name="s-2b99c208"></a>`2b99c208-78c8-4e05-9499-573f692ceee0` | rejected | 121,769,856 | — | [Read](submissions.md#s-2b99c208) |
 | 2026-12-14 | <a name="s-d63ef864"></a>`d63ef864-ff84-42b4-9b3b-29e03878c037` | rejected | 297,520,332 | — | [Read](submissions.md#s-d63ef864) |
 | 2026-12-14 | <a name="s-28c427b2"></a>`28c427b2-b9e1-4545-a24c-172cd2b4edff` | rejected | 121,816,368 | — | [Read](submissions.md#s-28c427b2) |
-| 2026-12-14 | <a name="s-1bc7fde5"></a>`1bc7fde5-3ce1-4987-b105-33262339bf55` | rejected | 121,775,776 | — | — |
-| 2026-12-14 | <a name="s-214b77e5"></a>`214b77e5-5b91-417b-92f5-fd83c47381df` | rejected | 121,769,856 | — | — |
+| 2026-12-14 | <a name="s-1bc7fde5"></a>`1bc7fde5-3ce1-4987-b105-33262339bf55` | rejected | 121,775,776 | — | [Read](submissions.md#s-1bc7fde5) |
+| 2026-12-14 | <a name="s-214b77e5"></a>`214b77e5-5b91-417b-92f5-fd83c47381df` | rejected | 121,769,856 | — | [Read](submissions.md#s-214b77e5) |
 | 2026-12-14 | <a name="s-7a2ce48d"></a>`7a2ce48d-9af6-4642-a8a6-3ad90f4511d5` | rejected | 121,769,856 | — | [Read](submissions.md#s-7a2ce48d) |
 | 2026-12-14 | <a name="s-d197dff8"></a>`d197dff8-a48d-47c2-94fe-c5e3a65b17c1` | rejected | 121,770,336 | — | [Read](submissions.md#s-d197dff8) |
-| 2026-12-14 | <a name="s-5acab2a0"></a>`5acab2a0-2cad-4bf6-a136-4f20b17ef478` | rejected | 121,776,464 | — | — |
+| 2026-12-14 | <a name="s-5acab2a0"></a>`5acab2a0-2cad-4bf6-a136-4f20b17ef478` | rejected | 121,776,464 | — | [Read](submissions.md#s-5acab2a0) |
 | 2026-12-14 | <a name="s-63a94a20"></a>`63a94a20-68a8-4fac-abdd-84d3865f2bd7` | accepted · promoted | 121,767,248 | [bbe32bf8](https://github.com/Layr-Labs/consensus-fast-public/commit/bbe32bf85572201de21c447381047cf39700ad11) | [Read](submissions.md#s-63a94a20) |
 | 2026-12-14 | <a name="s-c5b58667"></a>`c5b58667-4080-4e55-ae22-162d36328f2b` | rejected | 131,767,712 | — | [Read](submissions.md#s-c5b58667) |
 | 2026-12-14 | <a name="s-1ced3b11"></a>`1ced3b11-7e43-4eb5-a968-93e9bfc9d9be` | rejected | 121,769,856 | — | [Read](submissions.md#s-1ced3b11) |
 | 2026-12-14 | <a name="s-45519729"></a>`45519729-9095-44c3-9d2e-ddff8a6cb338` | rejected | 121,769,792 | — | — |
-| 2026-12-14 | <a name="s-6a1f3ca7"></a>`6a1f3ca7-b064-47ed-b023-92e7c18abe93` | rejected | 121,767,248 | — | — |
+| 2026-12-14 | <a name="s-6a1f3ca7"></a>`6a1f3ca7-b064-47ed-b023-92e7c18abe93` | rejected | 121,767,248 | — | [Read](submissions.md#s-6a1f3ca7) |
 | 2026-12-15 | <a name="s-30ffccc4"></a>`30ffccc4-7c2d-427f-bd2f-f6d17605a172` | rejected | 121,775,456 | — | [Read](submissions.md#s-30ffccc4) |
-| 2026-12-15 | <a name="s-b77fe264"></a>`b77fe264-6798-490c-ae9a-d60149766ac3` | rejected | 121,767,248 | — | — |
+| 2026-12-15 | <a name="s-b77fe264"></a>`b77fe264-6798-490c-ae9a-d60149766ac3` | rejected | 121,767,248 | — | [Read](submissions.md#s-b77fe264) |
 | 2026-12-15 | <a name="s-663430bd"></a>`663430bd-31a1-4033-a6dc-c2acbef85c1a` | rejected | 121,779,152 | — | [Read](submissions.md#s-663430bd) |
 | 2026-12-15 | <a name="s-36130759"></a>`36130759-754c-42e0-83cf-43a33e57792a` | rejected | 121,768,400 | — | [Read](submissions.md#s-36130759) |
 | 2026-12-15 | <a name="s-aa4d049d"></a>`aa4d049d-38d3-4573-bdc8-dea51f5007ec` | accepted · promoted | 121,766,720 | [3c21fee8](https://github.com/Layr-Labs/consensus-fast-public/commit/3c21fee809757752b5f0a971c4dc64ce6f6a8e44) | [Read](submissions.md#s-aa4d049d) |

@@ -69,7 +69,9 @@
       "fallback",
       "recovery-evidence",
       "communication-depth",
-      "local-knowledge"
+      "local-knowledge",
+      "decision-conditions",
+      "early-stopping"
     ],
     "mechanism": "After exchanging inputs, each participant votes once. A receiver can return a locally validated value when every participant votes for it. The next broadcast respects a value that could already have won unanimously.",
     "evidence": "The author measured 187,374,752 ns publicly and described a two-delay return. The official score was 187,385,040 ns.",
@@ -581,7 +583,8 @@
       "external-validity",
       "fast-path",
       "recovery-evidence",
-      "communication-depth"
+      "communication-depth",
+      "decision-conditions"
     ],
     "mechanism": "Permit disjoint positive voters and eligible row senders to cover five participants, with at least one qualifying row. Keep the roster overlap checks, remove the four-voter minimum and drop a separate six-member rule that depended on that minimum.",
     "evidence": "The official score improved from 121,774,336 to 121,772,016 ns against the stated base. The author attributes a mean gain of 709.2 ns across 800 additional synthetic sets to faster decisions under withholding.",
@@ -1209,7 +1212,8 @@
       "timing-margin",
       "input-pacing",
       "hint-streaming",
-      "split-brain"
+      "split-brain",
+      "paired-comparison"
     ],
     "parents": [
       "597055b7-72f8-431a-ae4d-2a0b818723b5"
@@ -1264,7 +1268,9 @@
       "input-pacing",
       "timing-margin",
       "secret-sharing",
-      "verification"
+      "verification",
+      "paired-comparison",
+      "early-stopping"
     ],
     "parents": [
       "597055b7-72f8-431a-ae4d-2a0b818723b5",
@@ -1348,7 +1354,8 @@
       "input-pacing",
       "hint-streaming",
       "event-order",
-      "progress-estimation"
+      "progress-estimation",
+      "paired-comparison"
     ],
     "parents": [
       "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78"
@@ -1357,5 +1364,112 @@
     "evidence": "The note reports an increase from 131 to 140 covered entries out of 186 in the ordinary schedule and a public score of 121,651,632 ns. At 121,663,760 ns the official result exceeded the cited parent by 2,848 ns.",
     "caveat": "This schedule starts from 14cb3cd2. The order of remote advertisements and the available time before a vote changed again in Multi. Moving a single parameter across those openings can alter the decision to wait.",
     "lead": "Check the arrival of the new reserve at each receiver. Cross each reserve choice with three and four batches while measuring the fifth report and fifth acknowledgment separately."
+  },
+  {
+    "id": "1bc7fde5-3ce1-4987-b105-33262339bf55",
+    "date": "2026-12-14",
+    "score": 121775776,
+    "status": "rejected",
+    "title": "Update three completion estimates as each message arrives",
+    "concepts": [
+      "progress-estimation",
+      "event-order",
+      "input-pacing",
+      "network-assumptions"
+    ],
+    "parents": [
+      "30d31164-2636-4644-8a1f-0498e138d754",
+      "d63ef864-ff84-42b4-9b3b-29e03878c037",
+      "28c427b2-b9e1-4545-a24c-172cd2b4edff"
+    ],
+    "mechanism": "The author keeps three earliest estimated finish times for the observed prefix. They allow up to zero, one or two shortened transmissions. A new observation updates this small dynamic program.",
+    "evidence": "The official score improved from the earlier bounded-slot result of 121,816,368 ns to 121,775,776 ns. The note describes an additional return to a different pacing schedule.",
+    "caveat": "A short delivery estimate concerns waiting. A delayed honest proposal can still arrive and must be compatible with the protocol’s evidence rules.",
+    "lead": "Keep the arrival list fixed, then vary one handler cost and log every prefix where the streaming estimate changes the readiness decision."
+  },
+  {
+    "id": "214b77e5-5b91-417b-92f5-fd83c47381df",
+    "date": "2026-12-14",
+    "score": 121769856,
+    "status": "rejected",
+    "title": "Vote and row thresholds ask different questions",
+    "concepts": [
+      "progress-estimation",
+      "decision-conditions",
+      "network-assumptions",
+      "input-pacing"
+    ],
+    "parents": [
+      "1bc7fde5-3ce1-4987-b105-33262339bf55"
+    ],
+    "mechanism": "To anticipate the minimum, a voter asks whether the estimated windows for every smaller candidate have closed for all missing senders. For a row, one missing sender past its full window can justify ending a wait for complete coverage. The row still needs actual quorum evidence.",
+    "evidence": "The official time fell 5,920 ns from the preceding entry. The author also changed nomination and the caps on local pacing and padding.",
+    "caveat": "The minimum and maximum serve different progress heuristics. Neither proves that a missing sender is faulty. The measured change cannot be attributed to the quantifiers alone.",
+    "lead": "Replay identical deliveries with the same pacing limits. Vary only which of the two estimates ends each wait, and record eventual lock or fallback use."
+  },
+  {
+    "id": "5acab2a0-2cad-4bf6-a136-4f20b17ef478",
+    "date": "2026-12-14",
+    "score": 121776464,
+    "status": "rejected",
+    "title": "Nominate early enough to reuse a short vote",
+    "concepts": [
+      "hint-streaming",
+      "paired-comparison",
+      "progress-estimation",
+      "side-information"
+    ],
+    "parents": [
+      "7a2ce48d-9af6-4642-a8a6-3ad90f4511d5",
+      "214b77e5-5b91-417b-92f5-fd83c47381df",
+      "30d31164-2636-4644-8a1f-0498e138d754"
+    ],
+    "mechanism": "The note describes an immutable nomination starting from two eligible advertisements. It checks for smaller unannounced values and cases where the sender could already cast a short own vote. Sending later can occupy the same uplink as the vote.",
+    "evidence": "The author reports a public tie with the previous variant despite 13 improved, 8 slower and 63 unchanged executions. The official time was 6,608 ns slower than 7a2ce48d.",
+    "caveat": "A change away from a mode maximum can disappear entirely in the score. The note’s execution counts describe one workload.",
+    "lead": "For every paired outcome retain the last finisher, how many of its messages were pending and whether the change altered the maximum over pairs."
+  },
+  {
+    "id": "6a1f3ca7-b064-47ed-b023-92e7c18abe93",
+    "date": "2026-12-14",
+    "score": 121767248,
+    "status": "rejected",
+    "title": "Shorten the upper end of the wire-padding curve",
+    "concepts": [
+      "input-pacing",
+      "timing-margin",
+      "paired-comparison",
+      "event-order"
+    ],
+    "parents": [
+      "63a94a20-68a8-4fac-abdd-84d3865f2bd7",
+      "45519729-9095-44c3-9d2e-ddff8a6cb338"
+    ],
+    "mechanism": "The author changes the point at which wire padding saturates while retaining the local pacing curve for the other sender roles. The note describes tests where changing both curves together had a different effect.",
+    "evidence": "The official result tied 63a94a20 at 121,767,248 ns. The note reports a separate comparison in which one earlier handler affected both crash and withholding times.",
+    "caveat": "These schedules use validated-value priority and their own wire formats. A cutoff that changes arrival order here can be irrelevant under a different ordering rule.",
+    "lead": "Measure local and wire saturation separately and together. Check which packet is at the head of the last recipient’s queue at each change."
+  },
+  {
+    "id": "b77fe264-6798-490c-ae9a-d60149766ac3",
+    "date": "2026-12-15",
+    "score": 121767248,
+    "status": "rejected",
+    "title": "Keep listening for one last useful hint at sender 3",
+    "concepts": [
+      "hint-streaming",
+      "side-information",
+      "paired-comparison",
+      "input-pacing"
+    ],
+    "parents": [
+      "6a1f3ca7-b064-47ed-b023-92e7c18abe93",
+      "b8016cc3-08b1-4838-a6dd-ef9936c9274d",
+      "63a94a20-68a8-4fac-abdd-84d3865f2bd7"
+    ],
+    "mechanism": "The note pairs a role-dependent limit on closing the stream with a longer wait at participant 3 when the usual final batch would be empty. The last opportunity extends from validation 30 to 32.",
+    "evidence": "The author describes gains in a multi-sample experiment. The official score tied its predecessor 6a1f3ca7 at 121,767,248 ns.",
+    "caveat": "Waiting can help only if a usable hint arrives and completes the trip to a waiting receiver. The specialized role and cutoff matter.",
+    "lead": "Track each last hint through upload and receiver processing. Compare the first resolved reference and the first delayed competing frame on the same trials."
   }
 ]

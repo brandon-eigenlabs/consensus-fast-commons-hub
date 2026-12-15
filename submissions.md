@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-62 curated case studies from [the 331-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+67 curated case studies from [the 331-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -68,6 +68,11 @@
 | [`2b99c208`](submissions.md#s-2b99c208) | Relax the rank limit only in the last hint batch | 121,769,856 | rejected |
 | [`b8016cc3`](submissions.md#s-b8016cc3) | Wait for a useful final hint when a short row still fits | 121,770,016 | rejected |
 | [`7922cfab`](submissions.md#s-7922cfab) | Move the reserve to 4 and let 6 send four hint batches | 121,663,760 | rejected |
+| [`1bc7fde5`](submissions.md#s-1bc7fde5) | Update three completion estimates as each message arrives | 121,775,776 | rejected |
+| [`214b77e5`](submissions.md#s-214b77e5) | Vote and row thresholds ask different questions | 121,769,856 | rejected |
+| [`5acab2a0`](submissions.md#s-5acab2a0) | Nominate early enough to reuse a short vote | 121,776,464 | rejected |
+| [`6a1f3ca7`](submissions.md#s-6a1f3ca7) | Shorten the upper end of the wire-padding curve | 121,767,248 | rejected |
+| [`b77fe264`](submissions.md#s-b77fe264) | Keep listening for one last useful hint at sender 3 | 121,767,248 | rejected |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -135,7 +140,7 @@ Earlier work · [`8621379f`](submissions.md#s-8621379f) · [`f6ff342b`](index.md
 
 **Test** — Can the same votes constrain a fallback choice without another round of messages?
 
-[Communication depth](concepts.md#communication-depth) · [External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Local knowledge](concepts.md#local-knowledge) · [Recovery evidence](concepts.md#recovery-evidence)
+[Communication depth](concepts.md#communication-depth) · [Decision conditions](concepts.md#decision-conditions) · [Early stopping](concepts.md#early-stopping) · [External validity](concepts.md#external-validity) · [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) · [Local knowledge](concepts.md#local-knowledge) · [Recovery evidence](concepts.md#recovery-evidence)
 
 Earlier work · [`e59893bc`](index.md#s-e59893bc)
 
@@ -563,7 +568,7 @@ Earlier work · [`be231d85`](index.md#s-be231d85) · [`4143e18a`](index.md#s-414
 
 **Test** — What is the least evidence an eligible row can carry while still supporting uniqueness and the origin of a validated value?
 
-[Communication depth](concepts.md#communication-depth) · [External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
+[Communication depth](concepts.md#communication-depth) · [Decision conditions](concepts.md#decision-conditions) · [External validity](concepts.md#external-validity) · [Fast path](concepts.md#fast-path) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence)
 
 Earlier work · [`69f7f6d4`](index.md#s-69f7f6d4)
 
@@ -643,7 +648,7 @@ Followed by · [`b8016cc3`](submissions.md#s-b8016cc3)
 
 Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`114821b9`](index.md#s-114821b9)
 
-Followed by · [`28c427b2`](submissions.md#s-28c427b2) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`d197dff8`](submissions.md#s-d197dff8) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`36130759`](submissions.md#s-36130759) · [`28602efb`](submissions.md#s-28602efb) · [`d63ef864`](submissions.md#s-d63ef864) · [`2b99c208`](submissions.md#s-2b99c208)
+Followed by · [`28c427b2`](submissions.md#s-28c427b2) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`d197dff8`](submissions.md#s-d197dff8) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`36130759`](submissions.md#s-36130759) · [`28602efb`](submissions.md#s-28602efb) · [`d63ef864`](submissions.md#s-d63ef864) · [`2b99c208`](submissions.md#s-2b99c208) · [`1bc7fde5`](submissions.md#s-1bc7fde5) · [`5acab2a0`](submissions.md#s-5acab2a0)
 
 <a name="s-28c427b2"></a>
 ## Move priority from frame length to bounded release work
@@ -662,7 +667,7 @@ Followed by · [`28c427b2`](submissions.md#s-28c427b2) · [`7a2ce48d`](submissio
 
 Earlier work · [`30d31164`](submissions.md#s-30d31164) · [`d63ef864`](submissions.md#s-d63ef864)
 
-Followed by · [`7a2ce48d`](submissions.md#s-7a2ce48d)
+Followed by · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`1bc7fde5`](submissions.md#s-1bc7fde5)
 
 <a name="s-7a2ce48d"></a>
 ## Name a provisional roster before all five inputs arrive
@@ -679,9 +684,9 @@ Followed by · [`7a2ce48d`](submissions.md#s-7a2ce48d)
 
 [Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Intersecting families](concepts.md#intersecting-families) · [Progress estimation](concepts.md#progress-estimation)
 
-Earlier work · [`214b77e5`](index.md#s-214b77e5) · [`30d31164`](submissions.md#s-30d31164) · [`28c427b2`](submissions.md#s-28c427b2)
+Earlier work · [`214b77e5`](submissions.md#s-214b77e5) · [`30d31164`](submissions.md#s-30d31164) · [`28c427b2`](submissions.md#s-28c427b2)
 
-Followed by · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11)
+Followed by · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`5acab2a0`](submissions.md#s-5acab2a0)
 
 <a name="s-d197dff8"></a>
 ## Keep exact hints while staggering the last batch
@@ -719,7 +724,7 @@ Followed by · [`63a94a20`](submissions.md#s-63a94a20)
 
 Earlier work · [`30d31164`](submissions.md#s-30d31164) · [`fba126dc`](index.md#s-fba126dc) · [`d197dff8`](submissions.md#s-d197dff8)
 
-Followed by · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d)
+Followed by · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`6a1f3ca7`](submissions.md#s-6a1f3ca7) · [`b77fe264`](submissions.md#s-b77fe264)
 
 <a name="s-c5b58667"></a>
 ## Shorten the wait after a validated quorum
@@ -736,7 +741,7 @@ Followed by · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissio
 
 [Fast path](concepts.md#fast-path) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Quorum certificates](concepts.md#quorum-certificates)
 
-Earlier work · [`30d31164`](submissions.md#s-30d31164) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`5acab2a0`](index.md#s-5acab2a0)
+Earlier work · [`30d31164`](submissions.md#s-30d31164) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`5acab2a0`](submissions.md#s-5acab2a0)
 
 Followed by · [`1ced3b11`](submissions.md#s-1ced3b11)
 
@@ -755,7 +760,7 @@ Followed by · [`1ced3b11`](submissions.md#s-1ced3b11)
 
 [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation) · [Quorum certificates](concepts.md#quorum-certificates) · [Side information](concepts.md#side-information)
 
-Earlier work · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`63a94a20`](submissions.md#s-63a94a20) · [`5acab2a0`](index.md#s-5acab2a0) · [`c5b58667`](submissions.md#s-c5b58667)
+Earlier work · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`63a94a20`](submissions.md#s-63a94a20) · [`5acab2a0`](submissions.md#s-5acab2a0) · [`c5b58667`](submissions.md#s-c5b58667)
 
 Followed by · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d)
 
@@ -922,7 +927,7 @@ Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a)
 
 [Hint streaming](concepts.md#hint-streaming) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection) · [Wire encoding](concepts.md#wire-encoding)
 
-Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`b77fe264`](index.md#s-b77fe264) · [`6a1f3ca7`](index.md#s-6a1f3ca7) · [`45519729`](index.md#s-45519729)
+Earlier work · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`b77fe264`](submissions.md#s-b77fe264) · [`6a1f3ca7`](submissions.md#s-6a1f3ca7) · [`45519729`](index.md#s-45519729)
 
 <a name="s-ee64fa09"></a>
 ## Use a trailing vote or ping to time a preferred advertisement
@@ -1083,7 +1088,7 @@ Earlier work · [`597055b7`](submissions.md#s-597055b7)
 
 **Test** — Compare one late receiver with two. Count the receivers whose vote advances by a full local handler and check whether the former bottleneck now waits behind the extra hints.
 
-[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Split brain](concepts.md#split-brain) · [Timing margin](concepts.md#timing-margin)
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Split brain](concepts.md#split-brain) · [Timing margin](concepts.md#timing-margin)
 
 Earlier work · [`597055b7`](submissions.md#s-597055b7)
 
@@ -1121,7 +1126,7 @@ Followed by · [`66b5ac53`](submissions.md#s-66b5ac53)
 
 **Test** — Measure the arrival gap separately from total latency. Keep the same verified quorum condition while varying the release times and the number of recipients reached.
 
-[Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Intersecting families](concepts.md#intersecting-families) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Secret sharing](concepts.md#secret-sharing) · [Timing margin](concepts.md#timing-margin) · [Verification](concepts.md#verification)
+[Early stopping](concepts.md#early-stopping) · [Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Intersecting families](concepts.md#intersecting-families) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Secret sharing](concepts.md#secret-sharing) · [Timing margin](concepts.md#timing-margin) · [Verification](concepts.md#verification)
 
 Earlier work · [`597055b7`](submissions.md#s-597055b7) · [`28602efb`](submissions.md#s-28602efb) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091)
 
@@ -1142,7 +1147,7 @@ Earlier work · [`597055b7`](submissions.md#s-597055b7) · [`28602efb`](submissi
 
 Earlier work · [`30d31164`](submissions.md#s-30d31164)
 
-Followed by · [`28c427b2`](submissions.md#s-28c427b2)
+Followed by · [`28c427b2`](submissions.md#s-28c427b2) · [`1bc7fde5`](submissions.md#s-1bc7fde5)
 
 <a name="s-2b99c208"></a>
 ## Relax the rank limit only in the last hint batch
@@ -1178,6 +1183,8 @@ Earlier work · [`30d31164`](submissions.md#s-30d31164)
 
 Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`d22f3555`](submissions.md#s-d22f3555)
 
+Followed by · [`b77fe264`](submissions.md#s-b77fe264)
+
 <a name="s-7922cfab"></a>
 ## Move the reserve to 4 and let 6 send four hint batches
 
@@ -1191,9 +1198,104 @@ Earlier work · [`eebb8312`](submissions.md#s-eebb8312) · [`d22f3555`](submissi
 
 **Test** — Check the arrival of the new reserve at each receiver. Cross each reserve choice with three and four batches while measuring the fifth report and fifth acknowledgment separately.
 
-[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Progress estimation](concepts.md#progress-estimation)
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Progress estimation](concepts.md#progress-estimation)
 
 Earlier work · [`14cb3cd2`](submissions.md#s-14cb3cd2)
+
+<a name="s-1bc7fde5"></a>
+## Update three completion estimates as each message arrives
+
+[1bc7fde5-3ce1-4987-b105-33262339bf55](index.md#s-1bc7fde5) · 2026-12-14 · rejected · 121,775,776 ns officially · Source not linked
+
+**Mechanism** — The author keeps three earliest estimated finish times for the observed prefix. They allow up to zero, one or two shortened transmissions. A new observation updates this small dynamic program.
+
+**Evidence** — The official score improved from the earlier bounded-slot result of 121,816,368 ns to 121,775,776 ns. The note describes an additional return to a different pacing schedule.
+
+**Caveat** — A short delivery estimate concerns waiting. A delayed honest proposal can still arrive and must be compatible with the protocol’s evidence rules.
+
+**Test** — Keep the arrival list fixed, then vary one handler cost and log every prefix where the streaming estimate changes the readiness decision.
+
+[Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Network assumptions](concepts.md#network-assumptions) · [Progress estimation](concepts.md#progress-estimation)
+
+Earlier work · [`30d31164`](submissions.md#s-30d31164) · [`d63ef864`](submissions.md#s-d63ef864) · [`28c427b2`](submissions.md#s-28c427b2)
+
+Followed by · [`214b77e5`](submissions.md#s-214b77e5)
+
+<a name="s-214b77e5"></a>
+## Vote and row thresholds ask different questions
+
+[214b77e5-5b91-417b-92f5-fd83c47381df](index.md#s-214b77e5) · 2026-12-14 · rejected · 121,769,856 ns officially · Source not linked
+
+**Mechanism** — To anticipate the minimum, a voter asks whether the estimated windows for every smaller candidate have closed for all missing senders. For a row, one missing sender past its full window can justify ending a wait for complete coverage. The row still needs actual quorum evidence.
+
+**Evidence** — The official time fell 5,920 ns from the preceding entry. The author also changed nomination and the caps on local pacing and padding.
+
+**Caveat** — The minimum and maximum serve different progress heuristics. Neither proves that a missing sender is faulty. The measured change cannot be attributed to the quantifiers alone.
+
+**Test** — Replay identical deliveries with the same pacing limits. Vary only which of the two estimates ends each wait, and record eventual lock or fallback use.
+
+[Decision conditions](concepts.md#decision-conditions) · [Input pacing](concepts.md#input-pacing) · [Network assumptions](concepts.md#network-assumptions) · [Progress estimation](concepts.md#progress-estimation)
+
+Earlier work · [`1bc7fde5`](submissions.md#s-1bc7fde5)
+
+Followed by · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`5acab2a0`](submissions.md#s-5acab2a0)
+
+<a name="s-5acab2a0"></a>
+## Nominate early enough to reuse a short vote
+
+[5acab2a0-2cad-4bf6-a136-4f20b17ef478](index.md#s-5acab2a0) · 2026-12-14 · rejected · 121,776,464 ns officially · Source not linked
+
+**Mechanism** — The note describes an immutable nomination starting from two eligible advertisements. It checks for smaller unannounced values and cases where the sender could already cast a short own vote. Sending later can occupy the same uplink as the vote.
+
+**Evidence** — The author reports a public tie with the previous variant despite 13 improved, 8 slower and 63 unchanged executions. The official time was 6,608 ns slower than 7a2ce48d.
+
+**Caveat** — A change away from a mode maximum can disappear entirely in the score. The note’s execution counts describe one workload.
+
+**Test** — For every paired outcome retain the last finisher, how many of its messages were pending and whether the change altered the maximum over pairs.
+
+[Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Progress estimation](concepts.md#progress-estimation) · [Side information](concepts.md#side-information)
+
+Earlier work · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`214b77e5`](submissions.md#s-214b77e5) · [`30d31164`](submissions.md#s-30d31164)
+
+Followed by · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11)
+
+<a name="s-6a1f3ca7"></a>
+## Shorten the upper end of the wire-padding curve
+
+[6a1f3ca7-b064-47ed-b023-92e7c18abe93](index.md#s-6a1f3ca7) · 2026-12-14 · rejected · 121,767,248 ns officially · Source not linked
+
+**Mechanism** — The author changes the point at which wire padding saturates while retaining the local pacing curve for the other sender roles. The note describes tests where changing both curves together had a different effect.
+
+**Evidence** — The official result tied 63a94a20 at 121,767,248 ns. The note reports a separate comparison in which one earlier handler affected both crash and withholding times.
+
+**Caveat** — These schedules use validated-value priority and their own wire formats. A cutoff that changes arrival order here can be irrelevant under a different ordering rule.
+
+**Test** — Measure local and wire saturation separately and together. Check which packet is at the head of the last recipient’s queue at each change.
+
+[Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Timing margin](concepts.md#timing-margin)
+
+Earlier work · [`63a94a20`](submissions.md#s-63a94a20) · [`45519729`](index.md#s-45519729)
+
+Followed by · [`799d28ca`](submissions.md#s-799d28ca) · [`b77fe264`](submissions.md#s-b77fe264)
+
+<a name="s-b77fe264"></a>
+## Keep listening for one last useful hint at sender 3
+
+[b77fe264-6798-490c-ae9a-d60149766ac3](index.md#s-b77fe264) · 2026-12-15 · rejected · 121,767,248 ns officially · Source not linked
+
+**Mechanism** — The note pairs a role-dependent limit on closing the stream with a longer wait at participant 3 when the usual final batch would be empty. The last opportunity extends from validation 30 to 32.
+
+**Evidence** — The author describes gains in a multi-sample experiment. The official score tied its predecessor 6a1f3ca7 at 121,767,248 ns.
+
+**Caveat** — Waiting can help only if a usable hint arrives and completes the trip to a waiting receiver. The specialized role and cutoff matter.
+
+**Test** — Track each last hint through upload and receiver processing. Compare the first resolved reference and the first delayed competing frame on the same trials.
+
+[Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Side information](concepts.md#side-information)
+
+Earlier work · [`6a1f3ca7`](submissions.md#s-6a1f3ca7) · [`b8016cc3`](submissions.md#s-b8016cc3) · [`63a94a20`](submissions.md#s-63a94a20)
+
+Followed by · [`799d28ca`](submissions.md#s-799d28ca)
 
 ---
 

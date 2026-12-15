@@ -809,5 +809,106 @@
       "hint-streaming",
       "side-information"
     ]
+  },
+  {
+    "id": "paired-tail",
+    "title": "When does a lower mean hide more slow cases?",
+    "state": "Reproducible experiment",
+    "why": "The last execution in a group determines its cost. Moving a hint batch can relieve a long delay in a few suites and delay many other suites slightly.",
+    "test": "Run each pair on shared input streams. Count wins and losses at several thresholds and identify which class sets the change. Repeat on a second sample before deciding.",
+    "obligation": "Compute both aggregate scores before subtraction. Preserve the official weights and separate official scores from model estimates.",
+    "stop": "the measured benefit disappears across samples, or it depends on an unsupported approximation in the queue model.",
+    "papers": [
+      "cost-deciding",
+      "near-stopping"
+    ],
+    "subs": [
+      "5acab2a0-2cad-4bf6-a136-4f20b17ef478",
+      "b77fe264-6798-490c-ae9a-d60149766ac3",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
+    ],
+    "concepts": [
+      "paired-comparison",
+      "event-order",
+      "timing-margin",
+      "early-stopping"
+    ]
+  },
+  {
+    "id": "useful-traffic",
+    "title": "Which contested votes are worth delaying?",
+    "state": "Reproducible experiment",
+    "why": "A backup sees a competing proposal followed by the primary. If its own vote will be useful, a delay may be costly. If its vote will not match, another receiver could use that time.",
+    "test": "Keep the preference and certificates fixed. Compare the delay separately and jointly with mixed reports. Then change local arrival times enough to reverse the first two usable proposals.",
+    "obligation": "Use only the sender’s own current state. Charge every additional request. The choice and all quorum checks must remain safe without a timing assumption.",
+    "stop": "the queue before the fifth matching report grows in the upper tail, or the apparent advantage depends on knowing who is faulty.",
+    "papers": [
+      "lifeline",
+      "mbrb-steps"
+    ],
+    "subs": [
+      "1bc7fde5-3ce1-4987-b105-33262339bf55",
+      "214b77e5-5b91-417b-92f5-fd83c47381df",
+      "6a1f3ca7-b064-47ed-b023-92e7c18abe93",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
+    ],
+    "concepts": [
+      "input-pacing",
+      "paired-comparison",
+      "event-order",
+      "network-assumptions"
+    ]
+  },
+  {
+    "id": "relay-target",
+    "title": "Which receiver can use a relay that is one report short?",
+    "state": "Conditional bound",
+    "why": "The sender of the omitted report knows its own contribution. Another receiver can be missing exactly the fact required for recovery.",
+    "test": "For a five-member roster, let each relay omit one recipient’s vote or wait for everyone. Enumerate all 3,125 choices. Mark where an early message forces an upgrade and another handler.",
+    "obligation": "List the compatible opening histories needed for a different two-wave outcome. Account for each necessary send before treating a queue bound as attainable.",
+    "stop": "a competing value remains possible at a delayed participant, or a different receiver now sets a later completion time.",
+    "papers": [
+      "action-preconditions",
+      "sync-early-rbc",
+      "eventual-knowledge"
+    ],
+    "subs": [
+      "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
+      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
+    ],
+    "concepts": [
+      "decision-conditions",
+      "local-knowledge",
+      "recovery-evidence",
+      "early-stopping"
+    ]
+  },
+  {
+    "id": "row-combination",
+    "title": "Can one positive voter combine reports from two different groups?",
+    "state": "Agreement argument and test",
+    "why": "A single roster may lack a fifth voice even when five distinct identities have supplied useful evidence. The signer’s own position in both retained orders may distinguish compatible evidence.",
+    "test": "Take three positives and two ordinary reports naming different groups. Compare the signer’s rank prefix on each group. Repeat against standard, five-report and six-report certificates and against another new certificate.",
+    "obligation": "Count each identity once. Preserve at least one honest positive for recovery. Check what happens if one honest report can be reinterpreted as a different roster.",
+    "stop": "opposing certificates can share only a row with incompatible interpretations or a full set of recovery disclosures loses the decision.",
+    "papers": [
+      "flexible-paxos",
+      "action-preconditions",
+      "strong-efficiency"
+    ],
+    "subs": [
+      "45176d76-6210-4e0d-9e8c-242f98474049",
+      "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
+      "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
+    ],
+    "concepts": [
+      "decision-conditions",
+      "quorum-intersection",
+      "rank-ordering",
+      "quorum-certificates",
+      "recovery-evidence"
+    ]
   }
 ]
