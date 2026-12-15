@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-15T19:22:41Z",
+  "as_of": "2026-12-15T19:55:14Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "leads": [
     {
@@ -1506,7 +1506,8 @@
         "quorum-intersection",
         "quorum-families",
         "wire-encoding",
-        "supporting-group"
+        "supporting-group",
+        "johnson-graph"
       ]
     },
     {
@@ -1621,7 +1622,7 @@
     {
       "id": "guarded-reuse",
       "title": "Can a vote rule out a second shared report?",
-      "state": "proof-obligation",
+      "state": "active-lead",
       "hypothesis": "Two groups of five with the same omitted sender share at least four positions. With two possible faults, an argument relying on at most one genuine shared report must exclude a second.",
       "test_protocol": "Keep 2 outside both groups. Try reusing reports from 1 and 6. In a group containing 0 and 1, require an explicit positive for the chosen value from 1 whenever 6 reuses its label. Now exchange 1 and 2. Also check exact labels and every allowed alternative.",
       "proof_or_resource_obligation": "Show that when both reporters are honest a required explicit positive rules out a report from that voter. If one is faulty, charge it to the fault budget. Check the cases where a symbol can replace the vote for a different purpose.",
@@ -1629,7 +1630,9 @@
       "cites": [
         "fast-paxos",
         "threshold-decomposition",
-        "aspen"
+        "aspen",
+        "johnson-cliques",
+        "small-bqs"
       ],
       "submissions": [
         "3cefc635-3d84-4bc0-a678-08a70e1a6983",
@@ -1641,7 +1644,9 @@
         "origin-evidence",
         "row-reuse",
         "deferred-vote",
-        "quorum-intersection"
+        "quorum-intersection",
+        "required-vote",
+        "priority-order"
       ]
     },
     {
@@ -1668,6 +1673,79 @@
         "paired-comparison",
         "event-order",
         "wire-encoding"
+      ]
+    },
+    {
+      "id": "replacement-families",
+      "title": "When is it worth replacing a triangle with a star?",
+      "state": "active-lead",
+      "hypothesis": "The three groups missing 05, 06 and 56 are already maximal under pairwise overlap of four. A five-group family with a common omission gains choices but must lose at least one old choice.",
+      "test_protocol": "Fix sender 1. Compare all six stars with the triangle under the same ordered messages. For each receiver, record the first group available, the vote that was last to arrive and the interpretation lost by replacing the triangle.",
+      "proof_or_resource_obligation": "Every shared label must retain a common omission across its competing uses. The rule must also exclude a second honest shared reporter or prove that the pair already determines one value.",
+      "stop_criteria": "Stop if a larger family slows the last required acknowledgment or allows two honest common participants to serve as neutral positions for conflicting values.",
+      "cites": [
+        "johnson-cliques",
+        "quoracle"
+      ],
+      "submissions": [
+        "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+        "48487466-8549-431c-8c95-8b2c1e4b5304",
+        "e585fa7a-c934-4065-ae1f-75e85d64a493"
+      ],
+      "concepts": [
+        "johnson-graph",
+        "intersecting-families",
+        "quorum-families",
+        "row-reuse",
+        "paired-comparison"
+      ]
+    },
+    {
+      "id": "guard-order",
+      "title": "Which missing participant gets priority?",
+      "state": "active-lead",
+      "hypothesis": "Reporter 1 can choose a group by the first omitted member of the list 3, 2, 4. A second reporter needs an explicit vote from 1 just when the two labels could occupy both positions.",
+      "test_protocol": "Try each permutation of 2, 3 and 4. First compare the pairs of evidence words, then compare the time at which an honest signer has the required votes under each message order.",
+      "proof_or_resource_obligation": "The same priority order must govern the conditions at both reporters. Prove that each honest shared label forces a common omission and identifies the sole possible shared reporter.",
+      "stop_criteria": "Stop if a conflicting pair survives the evidence check, or the extra coverage never compensates for waiting for the designated vote.",
+      "cites": [
+        "johnson-cliques",
+        "small-bqs",
+        "quoracle"
+      ],
+      "submissions": [
+        "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+        "36d15460-c822-41a4-a07a-3b23262b03d1",
+        "e585fa7a-c934-4065-ae1f-75e85d64a493"
+      ],
+      "concepts": [
+        "priority-order",
+        "required-vote",
+        "supporting-group",
+        "neutral-report"
+      ]
+    },
+    {
+      "id": "local-signer",
+      "title": "Can the signer’s own vote replace one required remote vote?",
+      "state": "proof-obligation",
+      "hypothesis": "A genuine signer knows its own vote and cannot also send a neutral report. Another observer cannot assume that a signer who forwarded a statement is honest.",
+      "test_protocol": "Choose one signer common to the original and alternate groups for a label. Require that the signer itself supplied a direct vote. Track which facts survive when a different node sees an acknowledgment and starts recovery.",
+      "proof_or_resource_obligation": "Derive the identity and honesty of the local signer from the reachable state. Check both uses of an immutable report. A relayed assertion about another sender’s local state cannot discharge the same obligation.",
+      "stop_criteria": "Stop if the local voter can be outside a competing group, or the proof silently relies on honesty of an arbitrary remote signer.",
+      "cites": [
+        "cheap-paxos",
+        "small-bqs"
+      ],
+      "submissions": [
+        "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+        "36d15460-c822-41a4-a07a-3b23262b03d1"
+      ],
+      "concepts": [
+        "required-vote",
+        "local-knowledge",
+        "retained-evidence",
+        "ack-binding"
       ]
     }
   ]

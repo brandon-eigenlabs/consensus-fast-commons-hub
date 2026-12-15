@@ -25,6 +25,7 @@ relations:
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/guarded-reuse.md }
   - { rel: motivates, target: leads/restore-price.md }
+  - { rel: related, target: negatives/another-voter.md }
   - { rel: related, target: negatives/empty-vote.md }
   - { rel: related, target: negatives/inside-primary.md }
   - { rel: related, target: negatives/unbound-symbol.md }
@@ -51,6 +52,7 @@ What did the sender vote for if it heard a different advertisement from the prim
 
 ## Counterexamples and limits
 
+- [A positive from a different sender can leave the conflict intact](../negatives/another-voter.md)
 - [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
 - [An unresolved symbol and the primary can use up the entire intersection](../negatives/inside-primary.md)
 - [A symbol without an advertisement check can support the wrong value](../negatives/unbound-symbol.md)

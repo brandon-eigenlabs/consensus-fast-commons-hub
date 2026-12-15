@@ -4,7 +4,7 @@ title: "Quorum load"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["quorum-load", "masking-load", "strong-efficiency", "probabilistic-quorums", "scalable-brb"]
+cites: ["quorum-load", "masking-load", "strong-efficiency", "probabilistic-quorums", "scalable-brb", "quoracle"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -39,6 +39,8 @@ Which receiver is asked to participate most often, and when does its queue deter
 - [Strong Efficiency Lower Bounds for Byzantine Agreement](../papers/strong-efficiency.md) (2026)
 - [Probabilistic Quorum Systems](../papers/probabilistic-quorums.md) (2001)
 - [Scalable Byzantine Reliable Broadcast](../papers/scalable-brb.md) (2019)
+
+[All related entries in the concept index](../concepts.md#quorum-load)
 
 ## Nearby concepts
 

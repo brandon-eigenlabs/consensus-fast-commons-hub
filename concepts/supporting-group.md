@@ -4,7 +4,7 @@ title: "Supporting group"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["fast-paxos", "aspen"]
+cites: ["fast-paxos", "aspen", "johnson-cliques"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -18,10 +18,15 @@ relations:
   - { rel: related, target: concepts/origin-evidence.md }
   - { rel: related, target: concepts/row-reuse.md }
   - { rel: related, target: concepts/tentative-ack.md }
+  - { rel: related, target: concepts/johnson-graph.md }
+  - { rel: related, target: concepts/priority-order.md }
   - { rel: motivates, target: leads/three-groups.md }
   - { rel: motivates, target: leads/local-commit.md }
   - { rel: motivates, target: leads/exact-ack-group.md }
   - { rel: motivates, target: leads/guarded-reuse.md }
+  - { rel: motivates, target: leads/guard-order.md }
+  - { rel: related, target: negatives/another-voter.md }
+  - { rel: related, target: negatives/unequal-priority.md }
   - { rel: related, target: negatives/late-check.md }
   - { rel: related, target: negatives/unbound-origin.md }
 ---
@@ -45,8 +50,12 @@ Which five participants supported each of the two acknowledgments?
 - [What does requiring the same five senders rule out?](../leads/exact-ack-group.md)
 - [Can a vote rule out a second shared report?](../leads/guarded-reuse.md)
 
+[All related entries in the concept index](../concepts.md#supporting-group)
+
 ## Counterexamples and limits
 
+- [A positive from a different sender can leave the conflict intact](../negatives/another-voter.md)
+- [Two reporters must agree on which omission has priority](../negatives/unequal-priority.md)
 - [Checking a deferred voter at the receiver can miss a disagreement at the sender](../negatives/late-check.md)
 - [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
 
@@ -61,7 +70,8 @@ Which five participants supported each of the two acknowledgments?
 
 - [Fast Paxos](../papers/fast-paxos.md) (2006)
 - [Aspen: Making Leaderless BFT Fast Paths Practical with Synchronized Clocks](../papers/aspen.md) (2026)
+- [The Clique Structure of Johnson Graphs](../papers/johnson-cliques.md) (2022)
 
 ## Nearby concepts
 
-[What an acknowledgment confirms](../concepts/ack-binding.md) · [Quorum families](../concepts/quorum-families.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Reusing a group report](../concepts/row-reuse.md) · [Tentative acknowledgment](../concepts/tentative-ack.md)
+[What an acknowledgment confirms](../concepts/ack-binding.md) · [Quorum families](../concepts/quorum-families.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Reusing a group report](../concepts/row-reuse.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Johnson graph](../concepts/johnson-graph.md) · [Priority among omissions](../concepts/priority-order.md)

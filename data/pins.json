@@ -1,6 +1,6 @@
 {
   "benchmark": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
-  "captured_at": "2026-12-15T19:22:41Z",
+  "captured_at": "2026-12-15T19:55:14Z",
   "scope": "Source digest reconstructed from the submission subtree of the named revision. The original evaluation commit may be unavailable.",
   "pins": {
     "b2902204-06e0-4058-b090-1cb796845d75": {

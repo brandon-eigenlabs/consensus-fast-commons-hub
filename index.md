@@ -6,7 +6,7 @@ A recorded time on a rejected entry is a measurement. Only accepted entries qual
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-Captured 2026-12-15 at 19:22 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial.
+Captured 2026-12-15 at 19:55 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-15 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial.
 
 346 records · 303 scored · 91 marked promoted. A dash means there is no official score. A score is a simulated number in nanoseconds. A link on a commit means it is in the public branch history we checked. Unlinked entries can still be located by full UUID in the challenge CLI. [Machine-readable index](scores.json) · [Interpretation](COMMONS.md)
 

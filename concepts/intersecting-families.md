@@ -4,7 +4,7 @@ title: "Intersecting families"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["erdos-ko-rado", "byzantine-quorums", "asymmetric-trust", "quorum-load"]
+cites: ["erdos-ko-rado", "byzantine-quorums", "asymmetric-trust", "quorum-load", "johnson-cliques"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -24,9 +24,11 @@ relations:
   - { rel: related, target: concepts/quorum-families.md }
   - { rel: related, target: concepts/covering-design.md }
   - { rel: related, target: concepts/row-reuse.md }
+  - { rel: related, target: concepts/johnson-graph.md }
   - { rel: motivates, target: leads/roster-release.md }
   - { rel: motivates, target: leads/family-tag.md }
   - { rel: motivates, target: leads/shared-row-budget.md }
+  - { rel: motivates, target: leads/replacement-families.md }
   - { rel: related, target: negatives/two-extensions.md }
 ---
 
@@ -47,6 +49,7 @@ After fixing the common reporter, how many honest voters still distinguish two a
 - [When does sending a flexible report early pay for its extra byte?](../leads/roster-release.md)
 - [Can the explicit roster itself select a safe family?](../leads/family-tag.md)
 - [Which additional roster can a row safely name?](../leads/shared-row-budget.md)
+- [When is it worth replacing a triangle with a star?](../leads/replacement-families.md)
 
 ## Counterexamples and limits
 
@@ -68,7 +71,8 @@ After fixing the common reporter, how many honest voters still distinguish two a
 - [Byzantine Quorum Systems](../papers/byzantine-quorums.md) (1998)
 - [Asymmetric distributed trust](../papers/asymmetric-trust.md) (2024)
 - [The Load, Capacity, and Availability of Quorum Systems](../papers/quorum-load.md) (1998)
+- [The Clique Structure of Johnson Graphs](../papers/johnson-cliques.md) (2022)
 
 ## Nearby concepts
 
-[Quorum intersection](../concepts/quorum-intersection.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum families](../concepts/quorum-families.md) · [Covering design](../concepts/covering-design.md) · [Reusing a group report](../concepts/row-reuse.md)
+[Quorum intersection](../concepts/quorum-intersection.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum families](../concepts/quorum-families.md) · [Covering design](../concepts/covering-design.md) · [Reusing a group report](../concepts/row-reuse.md) · [Johnson graph](../concepts/johnson-graph.md)

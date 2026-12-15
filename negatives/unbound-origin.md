@@ -16,6 +16,7 @@ relations:
   - { rel: related, target: concepts/quorum-families.md }
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: related, target: concepts/supporting-group.md }
+  - { rel: related, target: concepts/johnson-graph.md }
 ---
 
 # A reusable report alone cannot supply the last genuine origin
@@ -49,4 +50,4 @@ This finite comparison ignores what packets arrive when and omits the rest of th
 
 ## Concepts
 
-[Reusing a group report](../concepts/row-reuse.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Quorum families](../concepts/quorum-families.md) · [Wire encoding](../concepts/wire-encoding.md) · [Supporting group](../concepts/supporting-group.md)
+[Reusing a group report](../concepts/row-reuse.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Quorum families](../concepts/quorum-families.md) · [Wire encoding](../concepts/wire-encoding.md) · [Supporting group](../concepts/supporting-group.md) · [Johnson graph](../concepts/johnson-graph.md)

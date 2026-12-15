@@ -37,3 +37,7 @@ A [two-receiver exercise](https://brandon-eigenlabs.github.io/consensus-fast-com
 [Triangle](../submissions/3cefc635.md) can put a report from 1 in three different groups. The receiver checks separately whether it also has evidence that 1 supplied the value. Triangle improved the production result by 2,848 ns over Stagger while adding 1,216 ns to the public result. [Follow the observer at 6](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/018/#tentative) to see why a second receiver’s check of a vote might arrive too late. [Compare the three timing experiments](../tentative.md#timing) that motivated the question.
 
 [Library](../README.md) · [Contract and thresholds](00-contract-and-thresholds.md) · [Provenance and caveats](../COMMONS.md)
+
+## Which positive do two groups need?
+
+[Triangle](../submissions/3cefc635.md) uses a report in three groups. The [Johnson graph](../papers/johnson-cliques.md) limits the ways to extend this same family. [Try giving a second participant a choice of groups](../guard.md#priority). The [explicit vote example](../guard.md#vote) uses the same two reports in both groups, with different consequences for which values can be established.

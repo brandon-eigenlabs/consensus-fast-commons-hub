@@ -4,7 +4,7 @@ title: "Quorum families"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["revisiting-recovery", "thelma", "erdos-ko-rado", "byzantine-quorums", "fab-paxos", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "asymmetric-trust", "quorum-load", "masking-load", "dynamic-brb", "refined-quorums", "federated-quorums", "quorum-subsumption", "verified-stellar", "heterogeneous-paxos", "reconfigurable-quorums", "fast-paxos"]
+cites: ["revisiting-recovery", "thelma", "erdos-ko-rado", "byzantine-quorums", "fab-paxos", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "asymmetric-trust", "quorum-load", "masking-load", "dynamic-brb", "refined-quorums", "federated-quorums", "quorum-subsumption", "verified-stellar", "heterogeneous-paxos", "reconfigurable-quorums", "fast-paxos", "johnson-cliques", "quoracle", "small-bqs"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -25,6 +25,8 @@ relations:
   - { rel: related, target: concepts/fault-sets.md }
   - { rel: related, target: concepts/row-reuse.md }
   - { rel: related, target: concepts/supporting-group.md }
+  - { rel: related, target: concepts/johnson-graph.md }
+  - { rel: related, target: concepts/priority-order.md }
   - { rel: motivates, target: leads/family-tag.md }
   - { rel: motivates, target: leads/triple-view.md }
   - { rel: motivates, target: leads/concentration.md }
@@ -32,6 +34,7 @@ relations:
   - { rel: motivates, target: leads/two-early-rows.md }
   - { rel: motivates, target: leads/shared-row-budget.md }
   - { rel: motivates, target: leads/three-groups.md }
+  - { rel: motivates, target: leads/replacement-families.md }
   - { rel: related, target: negatives/unbound-origin.md }
   - { rel: related, target: negatives/two-extensions.md }
   - { rel: related, target: negatives/recovery-sets.md }
@@ -86,4 +89,4 @@ When a short report is reused, which second roster can count it without losing t
 
 ## Nearby concepts
 
-[Quorum intersection](../concepts/quorum-intersection.md) · [Intersecting families](../concepts/intersecting-families.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum load](../concepts/quorum-load.md) · [Possible fault sets](../concepts/fault-sets.md) · [Reusing a group report](../concepts/row-reuse.md) · [Supporting group](../concepts/supporting-group.md)
+[Quorum intersection](../concepts/quorum-intersection.md) · [Intersecting families](../concepts/intersecting-families.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum load](../concepts/quorum-load.md) · [Possible fault sets](../concepts/fault-sets.md) · [Reusing a group report](../concepts/row-reuse.md) · [Supporting group](../concepts/supporting-group.md) · [Johnson graph](../concepts/johnson-graph.md) · [Priority among omissions](../concepts/priority-order.md)

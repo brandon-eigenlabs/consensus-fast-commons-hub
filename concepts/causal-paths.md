@@ -4,7 +4,7 @@ title: "Causal paths"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["reliable-cone", "disjoint-belief", "action-preconditions", "null-messages", "unbeatable", "lamport-bounds", "easy-proofs", "mergeable-executions"]
+cites: ["reliable-cone", "disjoint-belief", "action-preconditions", "null-messages", "unbeatable", "lamport-bounds", "easy-proofs", "mergeable-executions", "cheap-paxos"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

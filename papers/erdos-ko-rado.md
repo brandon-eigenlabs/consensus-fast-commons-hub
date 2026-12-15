@@ -11,6 +11,7 @@ relations:
   - { rel: related, target: concepts/intersecting-families.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/quorum-families.md }
+  - { rel: related, target: concepts/johnson-graph.md }
   - { rel: motivates, target: leads/roster-release.md }
   - { rel: motivates, target: leads/family-tag.md }
   - { rel: motivates, target: leads/shared-row-budget.md }
@@ -48,6 +49,6 @@ The combinatorial bound assumes only a condition on sets. A protocol still has t
 
 ## Concepts
 
-[Intersecting families](../concepts/intersecting-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Quorum families](../concepts/quorum-families.md)
+[Intersecting families](../concepts/intersecting-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Quorum families](../concepts/quorum-families.md) · [Johnson graph](../concepts/johnson-graph.md)
 
 [Bibliography](../data/bibliography.json) · [BibTeX](../data/bibliography.bib) · [CSL JSON](../data/bibliography.csl.json)

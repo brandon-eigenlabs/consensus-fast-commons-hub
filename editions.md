@@ -4,6 +4,13 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 019 · Which vote rules out a conflict?
+
+- [Compare two groups](guard.md). Both can use the same report from 1. Only one choice of explicit voter rules out opposing values when 4 can do the same. [Toggle five different checks](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/019/#guard) or [run the 85,078 comparisons](guard.md#larger).
+- [Johnson graphs](papers.md#johnson-cliques) show why [Triangle](submissions.md#s-3cefc635) cannot add a fourth group without losing an overlap. [Quoracle](papers.md#quoracle) suggests a way to assess the price of waiting for a particular sender.
+- [Small Byzantine Quorum Systems](papers.md#small-bqs) and [Cheap Paxos](papers.md#cheap-paxos) distinguish what a short message can certify from what a later participant may need. [Try using the signer’s own vote](leads.md#local-signer).
+- The [ledger](index.md) covers 346 submissions through 19:55 UTC on 15 December 2026. The priority rules are a local experiment. Triangle’s submitted mechanism and its production score are unchanged.
+
 ## Edition 018 · What does the last receiver know?
 
 - [Triangle](submissions.md#s-3cefc635) gives one report three possible groups. [Compare the public and production results](submissions.md#s-b5dd9db7) before judging the delay. The [ledger](index.md) covers 346 entries through 19:22 UTC on 15 December 2026.

@@ -4,7 +4,7 @@ title: "Retaining evidence across stages"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["it-hotstuff", "fast-tendermint-repairs", "bolt-dumbo", "holistic-verification", "fast-paxos", "abstract-bft", "aspen"]
+cites: ["it-hotstuff", "fast-tendermint-repairs", "bolt-dumbo", "holistic-verification", "fast-paxos", "abstract-bft", "aspen", "cheap-paxos"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -22,6 +22,7 @@ relations:
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/local-commit.md }
   - { rel: motivates, target: leads/late-positive.md }
+  - { rel: motivates, target: leads/local-signer.md }
   - { rel: related, target: negatives/unbound-symbol.md }
   - { rel: related, target: negatives/erased-support.md }
 ---
@@ -44,6 +45,8 @@ After a switch, which honest participant can still tell a second observer about 
 - [Can a short vote count without the receiver checking the advertised value?](../leads/binding-symbol.md)
 - [What can a local commitment establish when the last five acknowledgments arrive?](../leads/local-commit.md)
 - [Can a late vote enable a return after recovery has begun?](../leads/late-positive.md)
+
+[All related entries in the concept index](../concepts.md#retained-evidence)
 
 ## Counterexamples and limits
 

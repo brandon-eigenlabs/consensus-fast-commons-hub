@@ -788,6 +788,32 @@
     "page": "42-51"
   },
   {
+    "id": "cheap-paxos",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Lamport",
+        "given": "Leslie"
+      },
+      {
+        "family": "Massa",
+        "given": "Mike"
+      }
+    ],
+    "title": "Cheap Paxos",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "container-title": "DSN 2004",
+    "URL": "https://lamport.azurewebsites.net/pubs/web-dsn-submission.pdf#page=4",
+    "DOI": "10.1109/DSN.2004.1311900",
+    "page": "307-314"
+  },
+  {
     "id": "chitu",
     "type": "paper-conference",
     "author": [
@@ -2230,6 +2256,31 @@
     "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
+    "id": "johnson-cliques",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Shuldiner",
+        "given": "Pavel"
+      },
+      {
+        "family": "Oldford",
+        "given": "R. Wayne"
+      }
+    ],
+    "title": "The Clique Structure of Johnson Graphs",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2208.12710v1",
+    "URL": "https://arxiv.org/pdf/2208.12710v1#page=3",
+    "DOI": "10.48550/arXiv.2208.12710"
+  },
+  {
     "id": "kudzu",
     "type": "paper-conference",
     "author": [
@@ -3186,6 +3237,44 @@
     "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
+    "id": "quoracle",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Whittaker",
+        "given": "Michael"
+      },
+      {
+        "family": "Charapko",
+        "given": "Aleksey"
+      },
+      {
+        "family": "Hellerstein",
+        "given": "Joseph M."
+      },
+      {
+        "family": "Howard",
+        "given": "Heidi"
+      },
+      {
+        "family": "Stoica",
+        "given": "Ion"
+      }
+    ],
+    "title": "Read-Write Quorum Systems Made Practical",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "PaPoC 2021",
+    "URL": "https://mwhittaker.github.io/publications/quoracle.pdf#page=5",
+    "DOI": "10.1145/3447865.3457962",
+    "page": "1-8"
+  },
+  {
     "id": "quorum-load",
     "type": "article-journal",
     "author": [
@@ -3897,6 +3986,36 @@
     "container-title": "arXiv preprint 2606.14404v2",
     "URL": "https://arxiv.org/pdf/2606.14404v2#page=10",
     "DOI": "10.48550/arXiv.2606.14404"
+  },
+  {
+    "id": "small-bqs",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Martin",
+        "given": "Jean-Philippe"
+      },
+      {
+        "family": "Alvisi",
+        "given": "Lorenzo"
+      },
+      {
+        "family": "Dahlin",
+        "given": "Michael"
+      }
+    ],
+    "title": "Small Byzantine Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "container-title": "DSN 2002",
+    "URL": "https://www.cs.utexas.edu/~lorenzo/papers/smallByz_DSN.pdf#page=4",
+    "DOI": "10.1109/DSN.2002.1028922",
+    "page": "374-383"
   },
   {
     "id": "strong-efficiency",

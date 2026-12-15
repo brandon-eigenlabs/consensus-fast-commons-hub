@@ -146,6 +146,10 @@ Each entry has a key that also works in [BibTeX](bibliography.bib), [CSL JSON](b
 | [The Next 700 BFT Protocols](papers.md#abstract-bft) | 2010 | [Fallback](concepts.md#fallback) · [Recovery evidence](concepts.md#recovery-evidence) |
 | [Fast Byzantine Total Order Broadcast](papers.md#flutter) | 2026 | [Fallback](concepts.md#fallback) · [Fast path](concepts.md#fast-path) |
 | [Aspen: Making Leaderless BFT Fast Paths Practical with Synchronized Clocks](papers.md#aspen) | 2026 | [Ack binding](concepts.md#ack-binding) · [Speculative replies](concepts.md#speculative-replies) |
+| [The Clique Structure of Johnson Graphs](papers.md#johnson-cliques) | 2022 | [Intersecting families](concepts.md#intersecting-families) · [Quorum families](concepts.md#quorum-families) |
+| [Read-Write Quorum Systems Made Practical](papers.md#quoracle) | 2021 | [Quorum families](concepts.md#quorum-families) · [Quorum load](concepts.md#quorum-load) |
+| [Small Byzantine Quorum Systems](papers.md#small-bqs) | 2002 | [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) |
+| [Cheap Paxos](papers.md#cheap-paxos) | 2004 | [Neutral report](concepts.md#neutral-report) · [Retained evidence](concepts.md#retained-evidence) |
 
 <a name="das-setup-free"></a>
 ## Asynchronous Consensus without Trusted Setup or Public-Key Cryptography
@@ -807,9 +811,9 @@ P. Erdős, Chao Ko, R. Rado. The Quarterly Journal of Mathematics, 1961. [Source
 
 **Where to check** — Theorem 1 on page 313 and the sharpness example on page 314, applied with r = 2 and m = 6. Checked 2026-12-15. Cite as `erdos-ko-rado`.
 
-[Intersecting families](concepts.md#intersecting-families) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection)
+[Intersecting families](concepts.md#intersecting-families) · [Johnson graph](concepts.md#johnson-graph) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection)
 
-Studies sharing a concept · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`48487466`](submissions.md#s-48487466) · [`113c5b72`](submissions.md#s-113c5b72) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`69b6e091`](submissions.md#s-69b6e091) · [`d22f3555`](submissions.md#s-d22f3555) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`799d28ca`](submissions.md#s-799d28ca) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`36d15460`](submissions.md#s-36d15460)
+Studies sharing a concept · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`48487466`](submissions.md#s-48487466) · [`113c5b72`](submissions.md#s-113c5b72) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`69b6e091`](submissions.md#s-69b6e091) · [`d22f3555`](submissions.md#s-d22f3555) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`799d28ca`](submissions.md#s-799d28ca) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`36d15460`](submissions.md#s-36d15460) · [`3cefc635`](submissions.md#s-3cefc635)
 
 <a name="byzantine-quorums"></a>
 ## Byzantine Quorum Systems
@@ -2493,6 +2497,74 @@ Daniel Qian, Xiyu Hao, Jinkun Geng, Yuncheng Yao, Aurojit Panda, Jinyang Li, Ani
 [Ack binding](concepts.md#ack-binding) · [Quorum intersection](concepts.md#quorum-intersection) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Speculative replies](concepts.md#speculative-replies) · [Supporting group](concepts.md#supporting-group)
 
 Studies sharing a concept · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`6b369eea`](submissions.md#s-6b369eea) · [`48487466`](submissions.md#s-48487466) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`69b6e091`](submissions.md#s-69b6e091) · [`30d31164`](submissions.md#s-30d31164) · [`799d28ca`](submissions.md#s-799d28ca) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd) · [`36d15460`](submissions.md#s-36d15460) · [`3cefc635`](submissions.md#s-3cefc635)
+
+<a name="johnson-cliques"></a>
+## The Clique Structure of Johnson Graphs
+
+Pavel Shuldiner, R. Wayne Oldford. arXiv preprint 2208.12710v1, 2022. [Source](https://arxiv.org/pdf/2208.12710v1#page=3) · [DOI 10.48550/arXiv.2208.12710](https://doi.org/10.48550/arXiv.2208.12710)
+
+**Result** — On six points, each maximal family of distinct pairwise intersecting pairs consists either of all five pairs through one point or of the three sides of a triangle. Three or more pairwise adjacent vertices of a Johnson graph determine a unique maximal clique.
+
+**Application** — Hold reporter 1 fixed and label a group by the two other senders it omits. Sharing four senders means the two labels intersect. Triangle (3cefc635) uses 05, 06 and 56. These pairs share no single omission, yet no fourth group containing 1 can join them while retaining all three overlaps.
+
+**Boundary** — This classifies the groups for one reporter. Two reporters can each pass this test and together leave every honest common position free of a value. Agreement then depends on which combinations of reports a receiver accepts.
+
+**Where to check** — Lemma 2.2 and Corollary 2.3 on pp. 3–4. Theorem 3.4 on pp. 7–9 and Corollary 4.3 on p. 11. Checked 2026-12-15. Cite as `johnson-cliques`.
+
+[Intersecting families](concepts.md#intersecting-families) · [Johnson graph](concepts.md#johnson-graph) · [Quorum families](concepts.md#quorum-families) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
+
+Studies sharing a concept · [`48487466`](submissions.md#s-48487466) · [`113c5b72`](submissions.md#s-113c5b72) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`69b6e091`](submissions.md#s-69b6e091) · [`d22f3555`](submissions.md#s-d22f3555) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`36d15460`](submissions.md#s-36d15460) · [`3cefc635`](submissions.md#s-3cefc635)
+
+<a name="quoracle"></a>
+## Read-Write Quorum Systems Made Practical
+
+Michael Whittaker, Aleksey Charapko, Joseph M. Hellerstein, Heidi Howard, Ion Stoica. PaPoC 2021, 2021. [Source](https://mwhittaker.github.io/publications/quoracle.pdf#page=5) · [DOI 10.1145/3447865.3457962](https://doi.org/10.1145/3447865.3457962)
+
+**Result** — Every read quorum intersects every write quorum. A strategy can contact extra nodes so that removing any f of them still leaves a quorum. Quoracle weighs time to collect enough replies against expected contact count and capacity. Two examples with equal capacity at f = 0 have different capacities at f = 1.
+
+**Application** — In e585fa7a the groups open to reporter 5 depend on which sender arrived first. List the admissible groups separately for each arrival order. When 1’s row requires 4’s vote, record whether the receiver already has it and which other groups remain available if 4 is late.
+
+**Boundary** — A node dropping out differs from a Byzantine node telling recipients different things. Quoracle measures network load by expected group size. In ConsensusFast, equal sender counts can carry different byte costs, and the slowest pair can determine the score.
+
+**Where to check** — §2.1 on p. 2, §§3.4–3.5 on pp. 4–5, especially Figures 6–7. §3.6 and Figure 8 on pp. 5–6. Checked 2026-12-15. Cite as `quoracle`.
+
+[Event order](concepts.md#event-order) · [Priority order](concepts.md#priority-order) · [Quorum families](concepts.md#quorum-families) · [Quorum load](concepts.md#quorum-load) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse)
+
+Studies sharing a concept · [`ee5b274f`](submissions.md#s-ee5b274f) · [`bbbde05c`](submissions.md#s-bbbde05c) · [`48487466`](submissions.md#s-48487466) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`69b6e091`](submissions.md#s-69b6e091) · [`d22f3555`](submissions.md#s-d22f3555) · [`28c427b2`](submissions.md#s-28c427b2) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`d197dff8`](submissions.md#s-d197dff8) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`c5810572`](submissions.md#s-c5810572) · [`14cb3cd2`](submissions.md#s-14cb3cd2) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`b8016cc3`](submissions.md#s-b8016cc3) · [`7922cfab`](submissions.md#s-7922cfab) · [`1bc7fde5`](submissions.md#s-1bc7fde5) · [`6a1f3ca7`](submissions.md#s-6a1f3ca7) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`fb797c53`](submissions.md#s-fb797c53) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissions.md#s-36d15460) · [`d956fac3`](submissions.md#s-d956fac3) · [`3cefc635`](submissions.md#s-3cefc635)
+
+<a name="small-bqs"></a>
+## Small Byzantine Quorum Systems
+
+Jean-Philippe Martin, Lorenzo Alvisi, Michael Dahlin. DSN 2002, 2002. [Source](https://www.cs.utexas.edu/~lorenzo/papers/smallByz_DSN.pdf#page=4) · [DOI 10.1109/DSN.2002.1028922](https://doi.org/10.1109/DSN.2002.1028922)
+
+**Result** — After collecting timestamps, a writer can send the update and return locally while correct servers still process it. Reliable delivery supports a separate definition of global completion. For generic data a reader looks for a matching pair of timestamp and value backed by enough servers to include a correct one. For self-verifying data it can check the pair directly.
+
+**Application** — For Triangle (3cefc635), ask two questions of the same report from 1. Which groups can it fill? In which of them has the receiver also seen 1 advertise the proposed value? The group 01234 accepts the position but gives the row no credit as an origin.
+
+**Boundary** — The protocols model correct clients and Byzantine servers. They provide safe register semantics for generic data and regular semantics for self-verifying data. Eventual delivery cannot establish that a particular receiver already holds the extra advertisement.
+
+**Where to check** — §3 on PDF p. 3, Figures 1–2 and §3.1.1 on PDF p. 4, §3.2 on PDF p. 5. Table 1 on PDF p. 7. The proceedings article spans pp. 374–383. Checked 2026-12-15. Cite as `small-bqs`.
+
+[Decision conditions](concepts.md#decision-conditions) · [Local knowledge](concepts.md#local-knowledge) · [Neutral report](concepts.md#neutral-report) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Required vote](concepts.md#required-vote)
+
+Studies sharing a concept · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`fd274d59`](submissions.md#s-fd274d59) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`bbb5a798`](submissions.md#s-bbb5a798) · [`5818a4c9`](submissions.md#s-5818a4c9) · [`fe1de47f`](submissions.md#s-fe1de47f) · [`48487466`](submissions.md#s-48487466) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`69b6e091`](submissions.md#s-69b6e091) · [`d22f3555`](submissions.md#s-d22f3555) · [`799d28ca`](submissions.md#s-799d28ca) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`d63ef864`](submissions.md#s-d63ef864) · [`214b77e5`](submissions.md#s-214b77e5) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd) · [`36d15460`](submissions.md#s-36d15460) · [`3cefc635`](submissions.md#s-3cefc635)
+
+<a name="cheap-paxos"></a>
+## Cheap Paxos
+
+Leslie Lamport, Mike Massa. DSN 2004, 2004. [Source](https://lamport.azurewebsites.net/pubs/web-dsn-submission.pdf#page=4) · [DOI 10.1109/DSN.2004.1311900](https://doi.org/10.1109/DSN.2004.1311900)
+
+**Result** — A learner can use a quorum of matching acknowledgments if at least one carries the full command and the others carry its hash. A later leader might know only the hash. To preserve recovery, the leader waits for all working main processors to acknowledge the full command before sending hashes to auxiliaries.
+
+**Application** — In 36d15460 an indication from 1 can precede its explicit vote. For each use, identify which sender already supplied the value and what binds it to this indication. If 1 and 4 could both reuse neutral reports, requiring an explicit vote from 4 excludes the case where both honest senders supply only rows.
+
+**Boundary** — A hash binds a specific command up to collision risk. A roster alone can fit either value. Cheap Paxos treats processor failures as crashes, so its one full copy rule gives no guarantee of an honest positive under two Byzantine faults.
+
+**Where to check** — Observation O4 in §2.1 on author p. 3 (PDF p. 4). The end of §3.1 on author pp. 6–7 (PDF pp. 7–8). The proceedings article spans pp. 307–314. Checked 2026-12-15. Cite as `cheap-paxos`.
+
+[Ack binding](concepts.md#ack-binding) · [Causal paths](concepts.md#causal-paths) · [Neutral report](concepts.md#neutral-report) · [Recovery evidence](concepts.md#recovery-evidence) · [Required vote](concepts.md#required-vote) · [Retained evidence](concepts.md#retained-evidence)
+
+Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`6b369eea`](submissions.md#s-6b369eea) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`30d31164`](submissions.md#s-30d31164) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`6e19a967`](submissions.md#s-6e19a967) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd) · [`36d15460`](submissions.md#s-36d15460) · [`3cefc635`](submissions.md#s-3cefc635)
 
 ---
 

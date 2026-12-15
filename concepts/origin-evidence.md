@@ -20,9 +20,11 @@ relations:
   - { rel: related, target: concepts/deferred-vote.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/supporting-group.md }
+  - { rel: related, target: concepts/required-vote.md }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/three-groups.md }
   - { rel: motivates, target: leads/guarded-reuse.md }
+  - { rel: related, target: negatives/another-voter.md }
   - { rel: related, target: negatives/unbound-symbol.md }
   - { rel: related, target: negatives/unbound-origin.md }
 ---
@@ -47,6 +49,7 @@ Which authentic statement fixes the value of the third origin?
 
 ## Counterexamples and limits
 
+- [A positive from a different sender can leave the conflict intact](../negatives/another-voter.md)
 - [A symbol without an advertisement check can support the wrong value](../negatives/unbound-symbol.md)
 - [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
 
@@ -65,4 +68,4 @@ Which authentic statement fixes the value of the third origin?
 
 ## Nearby concepts
 
-[External validity](../concepts/external-validity.md) · [Reusing a group report](../concepts/row-reuse.md) · [Neutral reports](../concepts/neutral-report.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Deferred votes](../concepts/deferred-vote.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Supporting group](../concepts/supporting-group.md)
+[External validity](../concepts/external-validity.md) · [Reusing a group report](../concepts/row-reuse.md) · [Neutral reports](../concepts/neutral-report.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Deferred votes](../concepts/deferred-vote.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Supporting group](../concepts/supporting-group.md) · [Required explicit vote](../concepts/required-vote.md)

@@ -39,6 +39,7 @@ relations:
   - { rel: motivates, target: leads/two-early-rows.md }
   - { rel: motivates, target: leads/launch-margin.md }
   - { rel: motivates, target: leads/restore-price.md }
+  - { rel: motivates, target: leads/replacement-families.md }
   - { rel: related, target: negatives/empty-vote.md }
   - { rel: related, target: negatives/timing-reversal.md }
   - { rel: related, target: negatives/wire-experiments.md }

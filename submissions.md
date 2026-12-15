@@ -479,7 +479,7 @@ Earlier work · [`733b233d`](index.md#s-733b233d)
 
 **Test** — Retain the message contents and change only the time the designated sender may release its row. Does the extra flexibility unblock a receiver?
 
-[Intersecting families](concepts.md#intersecting-families) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Row reuse](concepts.md#row-reuse) · [Wire encoding](concepts.md#wire-encoding)
+[Intersecting families](concepts.md#intersecting-families) · [Johnson graph](concepts.md#johnson-graph) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Row reuse](concepts.md#row-reuse) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`91b1fcaf`](index.md#s-91b1fcaf)
 
@@ -1500,7 +1500,7 @@ Followed by · [`505094bd`](submissions.md#s-505094bd) · [`418b1908`](submissio
 
 **Test** — Keep the assignment of the empty packet fixed. Compare which pairs of groups share an honest report under one flexible sender and then two. Re-evaluate availability when the first arrival changes.
 
-[Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Row reuse](concepts.md#row-reuse) · [Wire encoding](concepts.md#wire-encoding)
+[Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Priority order](concepts.md#priority-order) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Row reuse](concepts.md#row-reuse) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`28602efb`](submissions.md#s-28602efb) · [`597055b7`](submissions.md#s-597055b7)
 
@@ -1555,7 +1555,7 @@ Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissi
 
 **Test** — Try admitting the primary together with the deferred vote. Identify all three shared positions in two groups with faulty 0 and 2. Which honest message could still force the values to match?
 
-[Ack binding](concepts.md#ack-binding) · [Adoption](concepts.md#adoption) · [Deferred vote](concepts.md#deferred-vote) · [Excluded fault](concepts.md#excluded-fault) · [Origin evidence](concepts.md#origin-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Protocol refinement](concepts.md#protocol-refinement) · [Quorum intersection](concepts.md#quorum-intersection) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
+[Ack binding](concepts.md#ack-binding) · [Adoption](concepts.md#adoption) · [Deferred vote](concepts.md#deferred-vote) · [Excluded fault](concepts.md#excluded-fault) · [Origin evidence](concepts.md#origin-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Protocol refinement](concepts.md#protocol-refinement) · [Quorum intersection](concepts.md#quorum-intersection) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`505094bd`](submissions.md#s-505094bd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`6e19a967`](submissions.md#s-6e19a967)
 
@@ -1591,7 +1591,7 @@ Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
 **Test** — Allow a second participant to report for a family of groups with one common omission. If two reporters could serve both groups, can a required explicit positive from one of them rule out the overlap?
 
-[Ack binding](concepts.md#ack-binding) · [Deferred vote](concepts.md#deferred-vote) · [Origin evidence](concepts.md#origin-evidence) · [Protocol refinement](concepts.md#protocol-refinement) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
+[Ack binding](concepts.md#ack-binding) · [Deferred vote](concepts.md#deferred-vote) · [Johnson graph](concepts.md#johnson-graph) · [Origin evidence](concepts.md#origin-evidence) · [Protocol refinement](concepts.md#protocol-refinement) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53)
 

@@ -4,7 +4,7 @@ title: "Order of local events"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["random-asynchrony", "chitu", "suredistrib", "quorum-trees"]
+cites: ["random-asynchrony", "chitu", "suredistrib", "quorum-trees", "quoracle"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -107,6 +107,7 @@ Does a shorter upload move a message ahead of another handler, or does it only s
 - [Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus](../papers/chitu.md) (2025)
 - [SureDistrib: Verifying Almost-Sure Termination of Composite Asynchronous Byzantine Protocols](../papers/suredistrib.md) (2026)
 - [Quorum Tree Abstractions of Consensus Protocols](../papers/quorum-trees.md) (2023)
+- [Read-Write Quorum Systems Made Practical](../papers/quoracle.md) (2021)
 
 ## Nearby concepts
 

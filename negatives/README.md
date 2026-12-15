@@ -6,6 +6,7 @@ These pages separate counterexamples for one proposed rule from conditional limi
 
 - [A fixed active five cannot always finish in two replayable waves](two-waves.md)
 - [A fixed missing acknowledgment leaves no universally safe roster](four-acks.md)
+- [A positive from a different sender can leave the conflict intact](another-voter.md)
 - [A reusable report alone cannot supply the last genuine origin](unbound-origin.md)
 - [A single erased vote can hide an entire earlier stage](erased-support.md)
 - [A symbol without an advertisement check can support the wrong value](unbound-symbol.md)
@@ -24,6 +25,7 @@ These pages separate counterexamples for one proposed rule from conditional limi
 - [Six explicit voters can leave a four-person overlap](recovery-sets.md)
 - [Three compatible followers can include a neutral pledger](early-pledge.md)
 - [Three votes and two rows can count the same sender twice](proof-experiments.md)
+- [Two reporters must agree on which omission has priority](unequal-priority.md)
 - [Two safe-looking extensions fail together](two-extensions.md)
 - [Two shorter hint schedules can slow each other down](wire-experiments.md)
 - [Two unrestricted switches admit conflicting supports](switches.md)

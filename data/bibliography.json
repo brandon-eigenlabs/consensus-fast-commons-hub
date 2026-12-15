@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-15T19:22:41Z",
+  "as_of": "2026-12-15T19:55:14Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "entries": [
@@ -1232,7 +1232,8 @@
       "concepts": [
         "intersecting-families",
         "quorum-intersection",
-        "quorum-families"
+        "quorum-families",
+        "johnson-graph"
       ],
       "relevance": "Fix one reporter in a seven-person committee and take the complements of the five-person groups containing it. Requiring three common identities other than the reporter makes those omitted pairs intersect. The bound is five pairs on the remaining six points. Omitting the same person in every pair attains it.",
       "limitations": "The combinatorial bound assumes only a condition on sets. A protocol still has to show what the common honest participant actually sent, how a receiver authenticates it and how progress survives a missing sender.",
@@ -4433,6 +4434,138 @@
       ],
       "relevance": "Compare replies that agree on a value with replies that also identify the group used to justify it. For n = 7 and f = 2 the paper’s formula gives p = 0, so its fast quorum would need all seven. Check which proof step fails with only five.",
       "limitations": "Aspen uses signed messages and a replicated log. Its clocks influence speculative ordering, and its progress proof assumes partial synchrony. An exact group label in the acknowledgment experiment would still need a separate proof of what the label certifies.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "johnson-cliques",
+      "title": "The Clique Structure of Johnson Graphs",
+      "authors": [
+        "Pavel Shuldiner",
+        "R. Wayne Oldford"
+      ],
+      "year": 2022,
+      "venue": "arXiv preprint 2208.12710v1",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2208.12710v1#page=3",
+        "doi": "10.48550/arXiv.2208.12710",
+        "arxiv": "2208.12710v1"
+      },
+      "locators": [
+        {
+          "location": "Lemma 2.2 and Corollary 2.3 on pp. 3–4. Theorem 3.4 on pp. 7–9 and Corollary 4.3 on p. 11.",
+          "claim": "On six points, each maximal family of distinct pairwise intersecting pairs consists either of all five pairs through one point or of the three sides of a triangle. Three or more pairwise adjacent vertices of a Johnson graph determine a unique maximal clique."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "intersecting-families",
+        "quorum-families",
+        "row-reuse",
+        "supporting-group",
+        "johnson-graph"
+      ],
+      "relevance": "Hold reporter 1 fixed and label a group by the two other senders it omits. Sharing four senders means the two labels intersect. Triangle (3cefc635) uses 05, 06 and 56. These pairs share no single omission, yet no fourth group containing 1 can join them while retaining all three overlaps.",
+      "limitations": "This classifies the groups for one reporter. Two reporters can each pass this test and together leave every honest common position free of a value. Agreement then depends on which combinations of reports a receiver accepts.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "quoracle",
+      "title": "Read-Write Quorum Systems Made Practical",
+      "authors": [
+        "Michael Whittaker",
+        "Aleksey Charapko",
+        "Joseph M. Hellerstein",
+        "Heidi Howard",
+        "Ion Stoica"
+      ],
+      "year": 2021,
+      "venue": "PaPoC 2021",
+      "identifiers": {
+        "url": "https://mwhittaker.github.io/publications/quoracle.pdf#page=5",
+        "doi": "10.1145/3447865.3457962"
+      },
+      "locators": [
+        {
+          "location": "§2.1 on p. 2, §§3.4–3.5 on pp. 4–5, especially Figures 6–7. §3.6 and Figure 8 on pp. 5–6.",
+          "claim": "Every read quorum intersects every write quorum. A strategy can contact extra nodes so that removing any f of them still leaves a quorum. Quoracle weighs time to collect enough replies against expected contact count and capacity. Two examples with equal capacity at f = 0 have different capacities at f = 1."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "quorum-families",
+        "quorum-load",
+        "row-reuse",
+        "event-order",
+        "required-vote",
+        "priority-order"
+      ],
+      "relevance": "In e585fa7a the groups open to reporter 5 depend on which sender arrived first. List the admissible groups separately for each arrival order. When 1’s row requires 4’s vote, record whether the receiver already has it and which other groups remain available if 4 is late.",
+      "limitations": "A node dropping out differs from a Byzantine node telling recipients different things. Quoracle measures network load by expected group size. In ConsensusFast, equal sender counts can carry different byte costs, and the slowest pair can determine the score.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "small-bqs",
+      "title": "Small Byzantine Quorum Systems",
+      "authors": [
+        "Jean-Philippe Martin",
+        "Lorenzo Alvisi",
+        "Michael Dahlin"
+      ],
+      "year": 2002,
+      "venue": "DSN 2002",
+      "identifiers": {
+        "url": "https://www.cs.utexas.edu/~lorenzo/papers/smallByz_DSN.pdf#page=4",
+        "doi": "10.1109/DSN.2002.1028922"
+      },
+      "locators": [
+        {
+          "location": "§3 on PDF p. 3, Figures 1–2 and §3.1.1 on PDF p. 4, §3.2 on PDF p. 5. Table 1 on PDF p. 7. The proceedings article spans pp. 374–383.",
+          "claim": "After collecting timestamps, a writer can send the update and return locally while correct servers still process it. Reliable delivery supports a separate definition of global completion. For generic data a reader looks for a matching pair of timestamp and value backed by enough servers to include a correct one. For self-verifying data it can check the pair directly."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "quorum-intersection",
+        "quorum-families",
+        "decision-conditions",
+        "local-knowledge",
+        "neutral-report",
+        "required-vote"
+      ],
+      "relevance": "For Triangle (3cefc635), ask two questions of the same report from 1. Which groups can it fill? In which of them has the receiver also seen 1 advertise the proposed value? The group 01234 accepts the position but gives the row no credit as an origin.",
+      "limitations": "The protocols model correct clients and Byzantine servers. They provide safe register semantics for generic data and regular semantics for self-verifying data. Eventual delivery cannot establish that a particular receiver already holds the extra advertisement.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "cheap-paxos",
+      "title": "Cheap Paxos",
+      "authors": [
+        "Leslie Lamport",
+        "Mike Massa"
+      ],
+      "year": 2004,
+      "venue": "DSN 2004",
+      "identifiers": {
+        "url": "https://lamport.azurewebsites.net/pubs/web-dsn-submission.pdf#page=4",
+        "doi": "10.1109/DSN.2004.1311900"
+      },
+      "locators": [
+        {
+          "location": "Observation O4 in §2.1 on author p. 3 (PDF p. 4). The end of §3.1 on author pp. 6–7 (PDF pp. 7–8). The proceedings article spans pp. 307–314.",
+          "claim": "A learner can use a quorum of matching acknowledgments if at least one carries the full command and the others carry its hash. A later leader might know only the hash. To preserve recovery, the leader waits for all working main processors to acknowledge the full command before sending hashes to auxiliaries."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "retained-evidence",
+        "neutral-report",
+        "ack-binding",
+        "recovery-evidence",
+        "causal-paths",
+        "required-vote"
+      ],
+      "relevance": "In 36d15460 an indication from 1 can precede its explicit vote. For each use, identify which sender already supplied the value and what binds it to this indication. If 1 and 4 could both reuse neutral reports, requiring an explicit vote from 4 excludes the case where both honest senders supply only rows.",
+      "limitations": "A hash binds a specific command up to collision risk. A roster alone can fit either value. Cheap Paxos treats processor failures as crashes, so its one full copy rule gives no guarantee of an honest positive under two Byzantine faults.",
       "verified_at": "2026-12-15"
     }
   ]

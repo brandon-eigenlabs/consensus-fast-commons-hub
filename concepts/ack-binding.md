@@ -4,7 +4,7 @@ title: "What an acknowledgment confirms"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["basic-hotstuff", "bft-forensics", "scalable-accountability", "aspen"]
+cites: ["basic-hotstuff", "bft-forensics", "scalable-accountability", "aspen", "cheap-paxos"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -25,6 +25,7 @@ relations:
   - { rel: motivates, target: leads/retain-first.md }
   - { rel: motivates, target: leads/local-commit.md }
   - { rel: motivates, target: leads/exact-ack-group.md }
+  - { rel: motivates, target: leads/local-signer.md }
   - { rel: related, target: negatives/late-check.md }
   - { rel: related, target: negatives/erased-support.md }
 ---
@@ -48,6 +49,8 @@ What does the old vote tell a receiver about an acknowledgment from a voter who 
 - [What can a local commitment establish when the last five acknowledgments arrive?](../leads/local-commit.md)
 - [What does requiring the same five senders rule out?](../leads/exact-ack-group.md)
 
+[All related entries in the concept index](../concepts.md#ack-binding)
+
 ## Counterexamples and limits
 
 - [Checking a deferred voter at the receiver can miss a disagreement at the sender](../negatives/late-check.md)
@@ -66,6 +69,7 @@ What does the old vote tell a receiver about an acknowledgment from a voter who 
 - [BFT Protocol Forensics](../papers/bft-forensics.md) (2021)
 - [Scalable Accountable Byzantine Agreement and Beyond](../papers/scalable-accountability.md) (2026)
 - [Aspen: Making Leaderless BFT Fast Paths Practical with Synchronized Clocks](../papers/aspen.md) (2026)
+- [Cheap Paxos](../papers/cheap-paxos.md) (2004)
 
 ## Nearby concepts
 

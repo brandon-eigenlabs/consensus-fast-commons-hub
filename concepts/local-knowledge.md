@@ -4,7 +4,7 @@ title: "Local knowledge"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["flp", "dgv-best-case", "relaxed-paxos", "eventual-knowledge", "reliable-cone", "disjoint-belief", "action-preconditions", "silence", "null-messages", "unbeatable", "it-hotstuff", "paxos-epr", "byz-generals"]
+cites: ["flp", "dgv-best-case", "relaxed-paxos", "eventual-knowledge", "reliable-cone", "disjoint-belief", "action-preconditions", "silence", "null-messages", "unbeatable", "it-hotstuff", "paxos-epr", "byz-generals", "small-bqs"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -34,6 +34,7 @@ relations:
   - { rel: motivates, target: leads/missing-chain.md }
   - { rel: motivates, target: leads/two-receivers.md }
   - { rel: motivates, target: leads/known-outside.md }
+  - { rel: motivates, target: leads/local-signer.md }
   - { rel: related, target: negatives/inside-primary.md }
   - { rel: related, target: negatives/local-refusal.md }
   - { rel: related, target: negatives/absent-primary.md }

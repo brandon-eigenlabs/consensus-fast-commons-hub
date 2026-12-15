@@ -4,7 +4,7 @@ title: "Reusing a group report"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["federated-quorums", "quorum-subsumption"]
+cites: ["federated-quorums", "quorum-subsumption", "johnson-cliques", "quoracle"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -23,11 +23,15 @@ relations:
   - { rel: related, target: concepts/fault-sets.md }
   - { rel: related, target: concepts/origin-evidence.md }
   - { rel: related, target: concepts/supporting-group.md }
+  - { rel: related, target: concepts/johnson-graph.md }
+  - { rel: related, target: concepts/required-vote.md }
   - { rel: motivates, target: leads/shared-row-budget.md }
   - { rel: motivates, target: leads/two-receivers.md }
   - { rel: motivates, target: leads/three-groups.md }
   - { rel: motivates, target: leads/exact-ack-group.md }
   - { rel: motivates, target: leads/guarded-reuse.md }
+  - { rel: motivates, target: leads/replacement-families.md }
+  - { rel: related, target: negatives/another-voter.md }
   - { rel: related, target: negatives/late-check.md }
   - { rel: related, target: negatives/unbound-origin.md }
   - { rel: related, target: negatives/local-refusal.md }
@@ -57,6 +61,7 @@ In a pair of different groups, how many common honest senders can avoid fixing a
 
 ## Counterexamples and limits
 
+- [A positive from a different sender can leave the conflict intact](../negatives/another-voter.md)
 - [Checking a deferred voter at the receiver can miss a disagreement at the sender](../negatives/late-check.md)
 - [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
 - [Five replies split 2, 2 and 1 can hide five votes for x elsewhere](../negatives/local-refusal.md)
@@ -76,7 +81,9 @@ In a pair of different groups, how many common honest senders can avoid fixing a
 
 - [Federated Byzantine Quorum Systems](../papers/federated-quorums.md) (2019)
 - [Quorum Subsumption for Heterogeneous Quorum Systems](../papers/quorum-subsumption.md) (2023)
+- [The Clique Structure of Johnson Graphs](../papers/johnson-cliques.md) (2022)
+- [Read-Write Quorum Systems Made Practical](../papers/quoracle.md) (2021)
 
 ## Nearby concepts
 
-[Quorum families](../concepts/quorum-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Intersecting families](../concepts/intersecting-families.md) · [Possible fault sets](../concepts/fault-sets.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Supporting group](../concepts/supporting-group.md)
+[Quorum families](../concepts/quorum-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Intersecting families](../concepts/intersecting-families.md) · [Possible fault sets](../concepts/fault-sets.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Supporting group](../concepts/supporting-group.md) · [Johnson graph](../concepts/johnson-graph.md) · [Required explicit vote](../concepts/required-vote.md)

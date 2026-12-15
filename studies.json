@@ -455,7 +455,8 @@
       "wire-encoding",
       "quorum-certificates",
       "quorum-families",
-      "row-reuse"
+      "row-reuse",
+      "johnson-graph"
     ],
     "parents": [
       "91b1fcaf-03df-47d0-a415-0b381f65eb72"
@@ -1720,7 +1721,8 @@
       "quorum-intersection",
       "event-order",
       "wire-encoding",
-      "paired-comparison"
+      "paired-comparison",
+      "priority-order"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -1805,7 +1807,8 @@
       "adoption",
       "protocol-refinement",
       "paired-comparison",
-      "supporting-group"
+      "supporting-group",
+      "required-vote"
     ],
     "parents": [
       "505094bd-b3fb-4253-8398-f8b06f015c7c",
@@ -1852,7 +1855,9 @@
       "deferred-vote",
       "protocol-refinement",
       "ack-binding",
-      "row-reuse"
+      "row-reuse",
+      "johnson-graph",
+      "required-vote"
     ],
     "parents": [
       "36d15460-c822-41a4-a07a-3b23262b03d1",
