@@ -1,0 +1,71 @@
+---
+id: "eebb8312"
+title: "Make room for the remaining votes · eebb8312"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: ["c23cf384-7f10-4df2-9e38-e61815890418", "c86367bb-5657-486f-bce4-67502245ccad"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/quorum-certificates.md }
+---
+
+# Make room for the remaining votes · eebb8312
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `eebb8312-3917-4be9-862a-cf7facf13f81` |
+| Date in UTC | 2026-12-12 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,770,016 ns |
+| Public source commit | [2364968a670c24b00331f353ae17755bb1556aa7](https://github.com/Layr-Labs/consensus-fast-public/commit/2364968a670c24b00331f353ae17755bb1556aa7) |
+
+[Index row](../index.md#s-eebb8312) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+A local acknowledgement competes with incoming votes for processing time. With matching votes and no evidence of a row, a receiver can wait for more votes before emitting its acknowledgement. The entry also uses more of the tag space for compact encodings and gives one sender a zero-length representation of a specific row.
+
+## Evidence
+
+The official result was 121,770,016 ns. The promoted source includes both the delay guard and a change to how the receiver reconstructs certain short rows.
+
+## Limits
+
+This is the most frequently mentioned entry in the fourth edition. Frequency cannot distinguish a new idea, an inherited implementation and a convenient comparison point. Delaying acknowledgements needs an independent route to progress when another vote never arrives.
+
+## Next test
+
+Count a local acknowledgement as a queued message. Under the same input arrivals, measure the time to the last vote with and without the deferral. Repeat with a silent peer.
+
+## Concepts
+
+[Optimistic decisions](../concepts/fast-path.md) · [Input pacing](../concepts/input-pacing.md) · [Wire encoding](../concepts/wire-encoding.md) · [Decision evidence](../concepts/quorum-certificates.md)
+
+## Dependencies recorded by Yukon
+
+The lineage dataset distinguishes declared dependencies from applied attribution. A listed dependency alone establishes no award.
+
+- [c23cf384](../submissions/c23cf384.md) · accepted
+- [c86367bb](../submissions/c86367bb.md) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [c86367bb](../submissions/c86367bb.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

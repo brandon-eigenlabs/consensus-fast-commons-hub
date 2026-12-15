@@ -1,0 +1,79 @@
+---
+id: "214b77e5"
+title: "Vote and row thresholds ask different questions · 214b77e5"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/progress-estimation.md }
+  - { rel: related, target: concepts/decision-conditions.md }
+  - { rel: related, target: concepts/network-assumptions.md }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: cites, target: submissions/1bc7fde5.md }
+  - { rel: motivates, target: leads/useful-traffic.md }
+  - { rel: related, target: submissions/30d31164.md }
+  - { rel: related, target: submissions/d63ef864.md }
+  - { rel: related, target: submissions/28c427b2.md }
+---
+
+# Vote and row thresholds ask different questions · 214b77e5
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `214b77e5-5b91-417b-92f5-fd83c47381df` |
+| Date in UTC | 2026-12-14 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,769,856 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-214b77e5) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+To anticipate the minimum, a voter asks whether the estimated windows for every smaller candidate have closed for all missing senders. For a row, one missing sender past its full window can justify ending a wait for complete coverage. The row still needs actual quorum evidence.
+
+## Evidence
+
+The reported time fell 5,920 ns from the preceding entry. The author also changed nomination and the caps on local pacing and padding.
+
+## Limits
+
+The minimum and maximum serve different progress heuristics. Neither proves that a missing sender is faulty. The measured change cannot be attributed to the quantifiers alone.
+
+## Next test
+
+Replay identical deliveries with the same pacing limits. Vary only which of the two estimates ends each wait, and record eventual lock or fallback use.
+
+## Concepts
+
+[Progress estimation](../concepts/progress-estimation.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Network assumptions](../concepts/network-assumptions.md) · [Input pacing](../concepts/input-pacing.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [1bc7fde5 · Update three completion estimates as each message arrives](../submissions/1bc7fde5.md) · rejected
+
+## Questions drawing on this study
+
+- [Which contested votes are worth delaying?](../leads/useful-traffic.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [1bc7fde5](../submissions/1bc7fde5.md) · [30d31164](../submissions/30d31164.md) · [d63ef864](../submissions/d63ef864.md) · [28c427b2](../submissions/28c427b2.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

@@ -1,0 +1,35 @@
+---
+id: "430e5d7e"
+title: "Submission 430e5d7e"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+---
+
+# Submission 430e5d7e
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `430e5d7e-a722-498f-849c-fd9a0f1f436c` |
+| Date in UTC | 2026-12-08 |
+| Track | full |
+| Yukon status | failed |
+| Promotion status | None recorded |
+| Evaluation time | No time reported |
+| Source revision | No verified commit in this snapshot |
+
+The run has no recorded evaluation time. The failure status alone does not identify which check failed.
+
+[Index row](../index.md#s-430e5d7e) · [Machine-readable ledger](../scores.json)
+
+This entry has no separate protocol review. The ledger records the outcome. It does not explain which changes affected the result.
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

@@ -1,0 +1,42 @@
+---
+id: "0de9404f"
+title: "Submission 0de9404f"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: related, target: submissions/6bf452f6.md }
+---
+
+# Submission 0de9404f
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `0de9404f-6310-41fe-98d5-f90c1e7b60c7` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,799,824 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-0de9404f) · [Machine-readable ledger](../scores.json)
+
+This entry has no separate protocol review. The ledger records the outcome. It does not explain which changes affected the result.
+
+## Earlier IDs in the public note
+
+**Full UUID** · [6bf452f6](../submissions/6bf452f6.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

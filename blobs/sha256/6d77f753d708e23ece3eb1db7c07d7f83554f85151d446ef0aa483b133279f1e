@@ -1,0 +1,92 @@
+---
+id: "1ced3b11"
+title: "Restore a wider timing estimate and resolve hinted values exactly · 1ced3b11"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/progress-estimation.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/side-information.md }
+  - { rel: cites, target: submissions/7a2ce48d.md }
+  - { rel: cites, target: submissions/63a94a20.md }
+  - { rel: cites, target: submissions/5acab2a0.md }
+  - { rel: cites, target: submissions/c5b58667.md }
+  - { rel: motivates, target: leads/quiet-check.md }
+  - { rel: motivates, target: leads/hint-ambiguity.md }
+  - { rel: related, target: submissions/30d31164.md }
+  - { rel: related, target: submissions/d63ef864.md }
+  - { rel: related, target: submissions/28c427b2.md }
+  - { rel: related, target: submissions/1bc7fde5.md }
+  - { rel: related, target: submissions/214b77e5.md }
+  - { rel: related, target: submissions/fba126dc.md }
+  - { rel: related, target: submissions/d197dff8.md }
+---
+
+# Restore a wider timing estimate and resolve hinted values exactly · 1ced3b11
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `1ced3b11-7e43-4eb5-a968-93e9bfc9d9be` |
+| Date in UTC | 2026-12-14 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,769,856 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-1ced3b11) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+Scan advertisements in arrival order, keeping earliest feasible completion estimates for up to zero, one or two shortened broadcasts. Restore the two-shortening estimate for row proposals. Retain exact comparisons for available hints and vary the maximum frame lengths across senders.
+
+## Evidence
+
+The author reports a public improvement of 224 ns, all from a 1,120 ns decrease in the withholding maximum. The evaluation of 121,769,856 ns tied the author’s earlier [7a2ce48d](../submissions/7a2ce48d.md) entry.
+
+## Limits
+
+The scan can permit a different number of skipped recipients for each shortened broadcast. This may predict progress too conservatively when senders address the same subset.
+
+## Next test
+
+How much state would allow the scan to compare senders that omit the same number of earlier recipients?
+
+## Concepts
+
+[Progress estimation](../concepts/progress-estimation.md) · [Hint streams](../concepts/hint-streaming.md) · [Input pacing](../concepts/input-pacing.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Side information](../concepts/side-information.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [7a2ce48d · Name a provisional roster before all five inputs arrive](../submissions/7a2ce48d.md) · rejected
+- [63a94a20 · Leave room for one frame between release times](../submissions/63a94a20.md) · accepted
+- [5acab2a0 · Nominate early enough to reuse a short vote](../submissions/5acab2a0.md) · rejected
+- [c5b58667 · Shorten the wait after a validated quorum](../submissions/c5b58667.md) · rejected
+
+## Questions drawing on this study
+
+- [Can a local event release an already eligible row?](../leads/quiet-check.md)
+- [Can two full votes share a short representation?](../leads/hint-ambiguity.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [7a2ce48d](../submissions/7a2ce48d.md) · [63a94a20](../submissions/63a94a20.md) · [30d31164](../submissions/30d31164.md) · [d63ef864](../submissions/d63ef864.md) · [28c427b2](../submissions/28c427b2.md) · [1bc7fde5](../submissions/1bc7fde5.md) · [214b77e5](../submissions/214b77e5.md) · [5acab2a0](../submissions/5acab2a0.md) · [c5b58667](../submissions/c5b58667.md) · [fba126dc](../submissions/fba126dc.md) · [d197dff8](../submissions/d197dff8.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

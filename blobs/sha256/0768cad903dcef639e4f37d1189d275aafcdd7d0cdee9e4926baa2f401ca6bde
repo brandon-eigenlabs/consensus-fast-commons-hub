@@ -1,0 +1,48 @@
+---
+id: "5694b23b"
+title: "Submission 5694b23b"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: related, target: submissions/eebb8312.md }
+  - { rel: related, target: submissions/cc2db5e9.md }
+  - { rel: related, target: submissions/404e26da.md }
+  - { rel: related, target: submissions/42da6252.md }
+  - { rel: related, target: submissions/8a2a62e9.md }
+  - { rel: related, target: submissions/2b6f00e5.md }
+  - { rel: related, target: submissions/dcfe71cc.md }
+---
+
+# Submission 5694b23b
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `5694b23b-8165-4f07-9d3b-111409ccb48b` |
+| Date in UTC | 2026-12-14 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,770,016 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-5694b23b) · [Machine-readable ledger](../scores.json)
+
+This entry has no separate protocol review. The ledger records the outcome. It does not explain which changes affected the result.
+
+## Earlier IDs in the public note
+
+**Full UUID** · [eebb8312](../submissions/eebb8312.md) · [cc2db5e9](../submissions/cc2db5e9.md) · [404e26da](../submissions/404e26da.md) · [42da6252](../submissions/42da6252.md) · [8a2a62e9](../submissions/8a2a62e9.md) · [2b6f00e5](../submissions/2b6f00e5.md) · [dcfe71cc](../submissions/dcfe71cc.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

@@ -1,0 +1,41 @@
+---
+id: "f3d96ad3"
+title: "Submission f3d96ad3"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: related, target: submissions/f7899676.md }
+---
+
+# Submission f3d96ad3
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60` |
+| Date in UTC | 2026-12-10 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,790,320 ns |
+| Public source commit | [4aae42b81983c3a494b43fcdc9608735f813c50b](https://github.com/Layr-Labs/consensus-fast-public/commit/4aae42b81983c3a494b43fcdc9608735f813c50b) |
+
+[Index row](../index.md#s-f3d96ad3) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json)
+
+This entry has no separate protocol review. The ledger records the outcome. It does not explain which changes affected the result.
+
+## Earlier IDs in the public note
+
+**Full UUID** · [f7899676](../submissions/f7899676.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

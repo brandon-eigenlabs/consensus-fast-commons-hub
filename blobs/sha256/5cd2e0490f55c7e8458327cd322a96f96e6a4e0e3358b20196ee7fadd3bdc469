@@ -1,0 +1,76 @@
+---
+id: "d63ef864"
+title: "Send two batches and wait for a quorum · d63ef864"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/side-information.md }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/local-knowledge.md }
+  - { rel: cites, target: submissions/30d31164.md }
+  - { rel: motivates, target: leads/row-distance.md }
+---
+
+# Send two batches and wait for a quorum · d63ef864
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `d63ef864-ff84-42b4-9b3b-29e03878c037` |
+| Date in UTC | 2026-12-14 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 297,520,332 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-d63ef864) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The early vote uses the node’s validated advertisements, its current minimum and a possible priority gap. The author removes hash calls that paced advertisements and computes two opportunities to send hints from committee size and the rank cap.
+
+## Evidence
+
+The note reports zero functionality requests over the public suite, down from 52,969. Weighted time rose by 34,544 ns to 121,810,016 ns. The evaluation took 297,520,332 ns, a much larger regression.
+
+## Limits
+
+The aggregate scores alone cannot locate the slow execution or establish which change caused it. The fallback still relies on ideal functionalities.
+
+## Next test
+
+Hold the advertisement order fixed while changing the number of batches. Record the first voter to miss a hint, its next action and the time the last honest participant decides.
+
+## Concepts
+
+[Hint streams](../concepts/hint-streaming.md) · [Side information](../concepts/side-information.md) · [Input pacing](../concepts/input-pacing.md) · [Local knowledge](../concepts/local-knowledge.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [30d31164 · Skip a nomination that already has a short reference](../submissions/30d31164.md) · accepted
+
+## Questions drawing on this study
+
+- [Can a small difference between sets still need a large edit sketch?](../leads/row-distance.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [30d31164](../submissions/30d31164.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

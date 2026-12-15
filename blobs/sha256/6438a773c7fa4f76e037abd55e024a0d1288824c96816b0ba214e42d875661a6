@@ -1,0 +1,41 @@
+---
+id: "totality-delay"
+title: "Totality delay"
+role: concept
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: ["paired-witness-broadcast", "black-marlin"]
+submissions: []
+relations:
+  - { rel: derives-from, target: concepts.md }
+  - { rel: related, target: relay-floor.md }
+  - { rel: related, target: concepts/reliable-broadcast.md }
+  - { rel: related, target: concepts/early-stopping.md }
+  - { rel: related, target: concepts/communication-depth.md }
+  - { rel: motivates, target: leads/delivery-gap.md }
+---
+
+# Totality delay
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+The interval from the first honest delivery to the last in a broadcast instance. It differs from the elapsed time since the sender started. The graded metric uses time from the initial input to the last required decision among five participants.
+
+## Check the assumption
+
+Which receiver remains after the first participant can return, and what still holds it up?
+
+[How early can one relay help?](../relay-floor.md)
+
+## Questions to investigate
+
+- [Which participant actually sets the time of the last return?](../leads/delivery-gap.md)
+
+## Papers
+
+- [Optimistic Reliable Broadcast in Three Steps](../papers/paired-witness-broadcast.md) (2026)
+- [DAG It Off: Latency Prefers No Common Coins](../papers/black-marlin.md) (2025)
+
+## Nearby concepts
+
+[Reliable broadcast](../concepts/reliable-broadcast.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Message delays](../concepts/communication-depth.md)

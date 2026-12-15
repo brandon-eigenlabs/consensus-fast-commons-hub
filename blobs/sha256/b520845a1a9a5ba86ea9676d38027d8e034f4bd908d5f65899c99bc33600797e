@@ -1,0 +1,85 @@
+---
+id: "a7704e29"
+title: "Use one advertised value for both hints and votes · a7704e29"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: ["19dc647e-c1fa-41ad-aaec-07ba37a96291", "53cca95d-b832-4816-9b57-3e5bf3804b00"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/external-validity.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/split-brain.md }
+  - { rel: related, target: concepts/side-information.md }
+  - { rel: related, target: concepts/binding.md }
+  - { rel: related, target: concepts/equivocation.md }
+  - { rel: motivates, target: leads/hint-break-even.md }
+  - { rel: motivates, target: leads/hint-ambiguity.md }
+  - { rel: motivates, target: leads/final-code.md }
+  - { rel: motivates, target: leads/symbolic-vote.md }
+---
+
+# Use one advertised value for both hints and votes · a7704e29
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `a7704e29-d183-46ae-b539-839828315704` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,849,840 ns |
+| Public source commit | [93d6dfd3ceed0b07ab1e857b9de3db422ca74c68](https://github.com/Layr-Labs/consensus-fast-public/commit/93d6dfd3ceed0b07ab1e857b9de3db422ca74c68) |
+
+[Index row](../index.md#s-a7704e29) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Combine the validated-advertisement branch with the early-hint branch. Filter hints relative to the advertised value and omit the value in an own-vote reference only when the two possible origins agree.
+
+## Evidence
+
+The author reports 62 faster, four slower and 18 tied public executions against the advertisement branch. The official result was 121,849,840 ns.
+
+## Limits
+
+A sender’s local proposal and its advertisement may differ. Using one as a reference to the other without checking agreement would change what the recipient reconstructs.
+
+## Next test
+
+Audit every short reference against the exact sender state that justified it.
+
+## Concepts
+
+[External validity](../concepts/external-validity.md) · [Hint streams](../concepts/hint-streaming.md) · [Wire encoding](../concepts/wire-encoding.md) · [Split-brain behavior](../concepts/split-brain.md) · [Side information](../concepts/side-information.md) · [Binding a vote](../concepts/binding.md) · [Equivocation](../concepts/equivocation.md)
+
+## Dependencies recorded by Yukon
+
+The lineage dataset distinguishes declared dependencies from applied attribution. A listed dependency alone establishes no award.
+
+- [19dc647e · Bring validated advertisements into the scored protocol](../submissions/19dc647e.md) · accepted
+- [53cca95d · Send candidate hints before the row is due](../submissions/53cca95d.md) · accepted
+
+## Questions drawing on this study
+
+- [Does a shorter row justify a separate hint?](../leads/hint-break-even.md)
+- [Can two full votes share a short representation?](../leads/hint-ambiguity.md)
+- [When can one byte bind a vote?](../leads/final-code.md)
+- [What makes an omitted vote recoverable?](../leads/symbolic-vote.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [19dc647e](../submissions/19dc647e.md) · [53cca95d](../submissions/53cca95d.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

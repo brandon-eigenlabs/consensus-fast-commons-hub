@@ -1,0 +1,85 @@
+---
+id: "ee64fa09"
+title: "Use a trailing vote or ping to time a preferred advertisement · ee64fa09"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/progress-estimation.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: cites, target: submissions/6dcbb17a.md }
+  - { rel: cites, target: submissions/8fabf5dd.md }
+  - { rel: cites, target: submissions/19dc647e.md }
+  - { rel: motivates, target: leads/trailer-window.md }
+  - { rel: motivates, target: leads/priority-coverage.md }
+---
+
+# Use a trailing vote or ping to time a preferred advertisement · ee64fa09
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `ee64fa09-300e-4fbc-ae5b-acf12fe4ac65` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 505,190,888 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-ee64fa09) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+Two preferred senders transmit long opening frames followed by a short vote or ping. A third sender supplies a reserve value. Followers compare the order of locally delivered hints and trailing messages to choose among validated advertisements. The usual vote and group rules still govern decisions.
+
+## Evidence
+
+The author reports a public improvement from 121,759,536 to 121,693,408 ns. The evaluation was 505,190,888 ns and Yukon rejected the entry.
+
+## Limits
+
+An early trailing message can suggest that fewer copies were sent. Queueing can reverse the comparison at one receiver. Conflicting early choices can cost much more than the saved processing step.
+
+## Next test
+
+Record the gap between each trailing message and the local hint. Which small shifts let two honest receivers make different early choices?
+
+## Concepts
+
+[Input pacing](../concepts/input-pacing.md) · [Progress estimation](../concepts/progress-estimation.md) · [Hint streams](../concepts/hint-streaming.md) · [Optimistic decisions](../concepts/fast-path.md) · [Timing margin](../concepts/timing-margin.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [6dcbb17a · Prove the four-case scan and combine it with whole-value ranking](../submissions/6dcbb17a.md) · accepted
+- [8fabf5dd · Find the minimum shared by candidate rows](../submissions/8fabf5dd.md) · accepted
+- [19dc647e · Bring validated advertisements into the scored protocol](../submissions/19dc647e.md) · accepted
+
+## Questions drawing on this study
+
+- [How much queue variation can a priority vote tolerate?](../leads/trailer-window.md)
+- [When does a third sender help?](../leads/priority-coverage.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [6dcbb17a](../submissions/6dcbb17a.md)
+
+**Eight-character reference** · [8fabf5dd](../submissions/8fabf5dd.md) · [19dc647e](../submissions/19dc647e.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

@@ -1,0 +1,101 @@
+---
+id: "5f1975e5"
+title: "Decide on unanimous direct votes · 5f1975e5"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: ["8621379f-c4bc-4740-9041-2f25a1527ee2", "c1ae53ed-88a6-4616-b670-f41af5822375", "e59893bc-9373-4672-a2e0-a7f6a8fbd579"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: related, target: concepts/external-validity.md }
+  - { rel: related, target: concepts/fallback.md }
+  - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/communication-depth.md }
+  - { rel: related, target: concepts/local-knowledge.md }
+  - { rel: related, target: concepts/decision-conditions.md }
+  - { rel: related, target: concepts/early-stopping.md }
+  - { rel: related, target: concepts/non-equivocation.md }
+  - { rel: motivates, target: leads/commit-bridge.md }
+  - { rel: motivates, target: leads/broadcast-transfer.md }
+  - { rel: motivates, target: leads/provisional-recovery.md }
+  - { rel: motivates, target: leads/coordinate-binding.md }
+  - { rel: motivates, target: leads/two-waves.md }
+  - { rel: motivates, target: leads/triple-view.md }
+  - { rel: motivates, target: leads/frozen-cut.md }
+  - { rel: motivates, target: leads/backup-missing.md }
+  - { rel: motivates, target: leads/four-replies.md }
+  - { rel: motivates, target: leads/relay-target.md }
+  - { rel: related, target: submissions/efad9306.md }
+---
+
+# Decide on unanimous direct votes · 5f1975e5
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `5f1975e5-18bc-4c14-9e00-ecdec7da7751` |
+| Date in UTC | 2026-12-08 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 187,385,040 ns |
+| Public source commit | [d9026b49211bdbf63a271ddb3899ddeabce68a94](https://github.com/Layr-Labs/consensus-fast-public/commit/d9026b49211bdbf63a271ddb3899ddeabce68a94) |
+
+[Index row](../index.md#s-5f1975e5) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+After exchanging inputs, each participant votes once. A receiver can return a locally validated value when every participant votes for it. The next broadcast respects a value that could already have won unanimously.
+
+## Evidence
+
+The author measured 187,374,752 ns publicly and described a two-delay return. The official score was 187,385,040 ns.
+
+## Limits
+
+All participants must vote for the same value for this return rule. A missing or conflicting vote leads to a different decision path.
+
+## Next test
+
+Can the same votes constrain a fallback choice without another round of messages?
+
+## Concepts
+
+[Optimistic decisions](../concepts/fast-path.md) · [External validity](../concepts/external-validity.md) · [Fallback and locks](../concepts/fallback.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Message delays](../concepts/communication-depth.md) · [Local knowledge](../concepts/local-knowledge.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Non-equivocation](../concepts/non-equivocation.md)
+
+## Dependencies recorded by Yukon
+
+The lineage dataset distinguishes declared dependencies from applied attribution. A listed dependency alone establishes no award.
+
+- [8621379f · Choose a supported value in round zero](../submissions/8621379f.md) · accepted
+- [c1ae53ed · Deliver after every participant echoes](../submissions/c1ae53ed.md) · accepted
+- [e59893bc](../submissions/e59893bc.md) · accepted
+
+## Questions drawing on this study
+
+- [Can an early decision survive a partial view?](../leads/commit-bridge.md)
+- [When can an optimistic broadcast result help?](../leads/broadcast-transfer.md)
+- [Can a revocable preference speed up a binding vote?](../leads/provisional-recovery.md)
+- [How many correct coordinates must two receivers share?](../leads/coordinate-binding.md)
+- [How much of a two-wave decision is fixed by three initial histories?](../leads/two-waves.md)
+- [Does recovery actually need the same honest witness?](../leads/triple-view.md)
+- [What does a reply still permit its sender to do?](../leads/frozen-cut.md)
+- [Can a reply exclude a rival without hearing the last voter?](../leads/backup-missing.md)
+- [Can one remote observer return with only four confirmations?](../leads/four-replies.md)
+- [Which receiver can use a relay that is one report short?](../leads/relay-target.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [8621379f](../submissions/8621379f.md) · [e59893bc](../submissions/e59893bc.md) · [c1ae53ed](../submissions/c1ae53ed.md) · [efad9306](../submissions/efad9306.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

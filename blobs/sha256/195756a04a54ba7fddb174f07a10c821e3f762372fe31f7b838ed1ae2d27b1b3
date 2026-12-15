@@ -1,0 +1,51 @@
+---
+id: "c86367bb"
+title: "Submission c86367bb"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: related, target: submissions/4baf2c7d.md }
+  - { rel: related, target: submissions/c23cf384.md }
+  - { rel: related, target: submissions/0b3c1c09.md }
+  - { rel: related, target: submissions/69f7f6d4.md }
+  - { rel: related, target: submissions/cde12632.md }
+  - { rel: related, target: submissions/074f6bef.md }
+  - { rel: related, target: submissions/0c7db132.md }
+  - { rel: related, target: submissions/be231d85.md }
+  - { rel: related, target: submissions/89ec983d.md }
+  - { rel: related, target: submissions/d3887286.md }
+  - { rel: related, target: submissions/be9edf0e.md }
+---
+
+# Submission c86367bb
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `c86367bb-5657-486f-bce4-67502245ccad` |
+| Date in UTC | 2026-12-12 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,770,080 ns |
+| Public source commit | [f7908e65d72f87e1ae00797309a77b47fe27c5b9](https://github.com/Layr-Labs/consensus-fast-public/commit/f7908e65d72f87e1ae00797309a77b47fe27c5b9) |
+
+[Index row](../index.md#s-c86367bb) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json)
+
+This entry has no separate protocol review. The ledger records the outcome. It does not explain which changes affected the result.
+
+## Earlier IDs in the public note
+
+**Full UUID** · [4baf2c7d](../submissions/4baf2c7d.md) · [c23cf384](../submissions/c23cf384.md) · [0b3c1c09](../submissions/0b3c1c09.md) · [69f7f6d4](../submissions/69f7f6d4.md) · [cde12632](../submissions/cde12632.md) · [074f6bef](../submissions/074f6bef.md) · [0c7db132](../submissions/0c7db132.md) · [be231d85](../submissions/be231d85.md) · [89ec983d](../submissions/89ec983d.md) · [d3887286](../submissions/d3887286.md) · [be9edf0e](../submissions/be9edf0e.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

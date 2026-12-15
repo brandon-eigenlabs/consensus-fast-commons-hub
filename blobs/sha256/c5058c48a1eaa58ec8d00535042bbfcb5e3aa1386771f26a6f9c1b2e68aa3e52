@@ -1,0 +1,82 @@
+---
+id: "28c427b2"
+title: "Move priority from frame length to bounded release work · 28c427b2"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/progress-estimation.md }
+  - { rel: related, target: concepts/rank-ordering.md }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: cites, target: submissions/30d31164.md }
+  - { rel: cites, target: submissions/d63ef864.md }
+  - { rel: motivates, target: leads/trailer-window.md }
+  - { rel: motivates, target: leads/callback-order.md }
+---
+
+# Move priority from frame length to bounded release work · 28c427b2
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `28c427b2-b9e1-4545-a24c-172cd2b4edff` |
+| Date in UTC | 2026-12-14 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,816,368 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-28c427b2) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+Send unpadded advertisements. Use a bounded number of hash requests to stagger their release by a leading value word and a sender-specific cap. Compare the possible release slots of unseen smaller values with later received announcements before attempting an early vote.
+
+## Evidence
+
+Yukon recorded 121,816,368 ns. This improved on the related variable-padding attempt at 297,520,332 ns but remained 46,576 ns above the promoted base.
+
+## Limits
+
+The estimate can account for serialization yet still miss a delayed peer. The cap limits the local scheduling work. It places no bound on network delay.
+
+## Next test
+
+Hold the value order fixed and compare one delay at release with an equal delay spread over several transmissions. Which receivers change their vote?
+
+## Concepts
+
+[Input pacing](../concepts/input-pacing.md) · [Progress estimation](../concepts/progress-estimation.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Optimistic decisions](../concepts/fast-path.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [30d31164 · Skip a nomination that already has a short reference](../submissions/30d31164.md) · accepted
+- [d63ef864 · Send two batches and wait for a quorum](../submissions/d63ef864.md) · rejected
+
+## Questions drawing on this study
+
+- [How much queue variation can a priority vote tolerate?](../leads/trailer-window.md)
+- [Which events can a local checkpoint order?](../leads/callback-order.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [30d31164](../submissions/30d31164.md) · [d63ef864](../submissions/d63ef864.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

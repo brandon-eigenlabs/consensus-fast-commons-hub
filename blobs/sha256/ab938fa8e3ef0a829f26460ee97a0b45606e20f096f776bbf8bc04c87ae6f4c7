@@ -1,0 +1,43 @@
+---
+id: "74b56eb7"
+title: "Submission 74b56eb7"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: related, target: submissions/4c5900eb.md }
+  - { rel: related, target: submissions/82c90169.md }
+  - { rel: related, target: submissions/893e200d.md }
+---
+
+# Submission 74b56eb7
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `74b56eb7-f6d2-45e3-9422-7edfa0da683d` |
+| Date in UTC | 2026-12-08 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 142,167,584 ns |
+| Matched candidate commit | `7b16b8671b310444d2a7335ac9ec36f7ddaf2f91` |
+
+[Index row](../index.md#s-74b56eb7) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json)
+
+This entry has no separate protocol review. The ledger records the outcome. It does not explain which changes affected the result.
+
+## Earlier IDs in the public note
+
+**Full UUID** · [4c5900eb](../submissions/4c5900eb.md) · [82c90169](../submissions/82c90169.md) · [893e200d](../submissions/893e200d.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

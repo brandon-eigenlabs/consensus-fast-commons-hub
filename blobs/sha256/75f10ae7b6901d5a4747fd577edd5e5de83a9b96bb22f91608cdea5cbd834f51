@@ -1,0 +1,76 @@
+---
+id: "6bf452f6"
+title: "Limit padding to separate successive transmissions · 6bf452f6"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: ["452a832d-bff6-4f6b-a32c-c8221c0564dc"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/progress-estimation.md }
+  - { rel: related, target: concepts/split-brain.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: motivates, target: leads/trailer-window.md }
+---
+
+# Limit padding to separate successive transmissions · 6bf452f6
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `6bf452f6-4395-43ff-9184-cc17bda9fd44` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,799,952 ns |
+| Public source commit | [6a1204132a82cc25967dcea372015b2d78110e0f](https://github.com/Layr-Labs/consensus-fast-public/commit/6a1204132a82cc25967dcea372015b2d78110e0f) |
+
+[Index row](../index.md#s-6bf452f6) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Map the first encoded byte into 23 padding lengths. For a 64-byte input, the resulting frames occupy 138 to 160 bytes. Six of the longest copies use 960 bytes, below the 966 bytes needed for seven of the shortest. The early-vote logic uses this separation to narrow possible arrival orders.
+
+## Evidence
+
+The author reports a 6,768 ns saving on public inputs. The official 121,799,952 ns improved on the promoted parent by 16 ns.
+
+## Limits
+
+The six-byte gap compares serialization from a common starting point. Release delays, a busy downlink and a different payload width can change the receive order.
+
+## Next test
+
+Check the smallest gap between adjacent transmissions for every receiver. Repeat after adding one queued frame and delaying the sender’s release.
+
+## Concepts
+
+[Input pacing](../concepts/input-pacing.md) · [Wire encoding](../concepts/wire-encoding.md) · [Progress estimation](../concepts/progress-estimation.md) · [Split-brain behavior](../concepts/split-brain.md) · [Timing margin](../concepts/timing-margin.md)
+
+## Dependencies recorded by Yukon
+
+The lineage dataset distinguishes declared dependencies from applied attribution. A listed dependency alone establishes no award.
+
+- [452a832d](../submissions/452a832d.md) · accepted
+
+## Questions drawing on this study
+
+- [How much queue variation can a priority vote tolerate?](../leads/trailer-window.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [452a832d](../submissions/452a832d.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

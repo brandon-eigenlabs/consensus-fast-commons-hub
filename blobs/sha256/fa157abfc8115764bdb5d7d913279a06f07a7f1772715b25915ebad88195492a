@@ -1,0 +1,82 @@
+---
+id: "3fda565a"
+title: "Let the nominator vote with two advertisements outstanding · 3fda565a"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: related, target: concepts/progress-estimation.md }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/fallback.md }
+  - { rel: cites, target: submissions/6dcbb17a.md }
+  - { rel: motivates, target: leads/fast-rbc.md }
+  - { rel: motivates, target: leads/pending-nomination.md }
+  - { rel: motivates, target: leads/pace-counterfactual.md }
+  - { rel: related, target: submissions/aa4d049d.md }
+  - { rel: related, target: submissions/9dbbeab7.md }
+---
+
+# Let the nominator vote with two advertisements outstanding · 3fda565a
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `3fda565a-9884-4067-b3b6-6eaacb258068` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 549,448,560 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-3fda565a) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+At a quorum of five validated advertisements, let the earlier nominator vote if its exact nomination still matches the current minimum. Additional rank and timing checks limit when this can happen. The vote can reuse the prior nomination.
+
+## Evidence
+
+The author reports a public score tied at 121,759,536 ns and 154,720 ns saved in summed execution times. Yukon verified the submission and recorded 549,448,560 ns.
+
+## Limits
+
+A stable local minimum can change as validation spreads. The aggregate reported time alone cannot identify which execution slowed down or why.
+
+## Next test
+
+Vary local validation sets independently and deliver a smaller value just after the first vote. Measure how often the remaining senders can still form a fast certificate.
+
+## Concepts
+
+[Optimistic decisions](../concepts/fast-path.md) · [Progress estimation](../concepts/progress-estimation.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Fallback and locks](../concepts/fallback.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [6dcbb17a · Prove the four-case scan and combine it with whole-value ranking](../submissions/6dcbb17a.md) · accepted
+
+## Questions drawing on this study
+
+- [Does the broadcast optimism budget transfer?](../leads/fast-rbc.md)
+- [Would retaining an unresolved nomination save a full vote?](../leads/pending-nomination.md)
+- [Does a pacing rule still recover if useful arrival orders disappear?](../leads/pace-counterfactual.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [6dcbb17a](../submissions/6dcbb17a.md) · [aa4d049d](../submissions/aa4d049d.md) · [9dbbeab7](../submissions/9dbbeab7.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

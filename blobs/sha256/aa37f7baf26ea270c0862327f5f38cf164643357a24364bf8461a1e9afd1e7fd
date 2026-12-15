@@ -1,0 +1,79 @@
+---
+id: "c5810572"
+title: "Wait for one more validation before closing two streams · c5810572"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: cites, target: submissions/597055b7.md }
+  - { rel: motivates, target: leads/queue-depth.md }
+  - { rel: related, target: submissions/dd0de7e3.md }
+  - { rel: related, target: submissions/5be852ee.md }
+  - { rel: related, target: submissions/68086856.md }
+---
+
+# Wait for one more validation before closing two streams · c5810572
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `c5810572-b867-4991-94e4-2e43e2faf67b` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,663,664 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-c5810572) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+Participants 4 and 5 close the last hint at validation 24. The ordinary budget at participant 4 also rises to eight entries. A vote can reference a value learned in the extra interval.
+
+## Evidence
+
+The note reports a public change from 121,650,592 to 121,648,784 ns. In the twelve additional comparisons listed, three scores fell and nine were unchanged. The evaluation tied the promoted parent at 121,663,664 ns.
+
+## Limits
+
+The additional interval can make a vote smaller or put hint traffic ahead of a vote. A decrease of 1,808 ns on the public inputs did not establish a new record.
+
+## Next test
+
+Hold the release rule fixed and vary only the cap. Then hold the cap fixed and vary the release. Measure each effect at the last receiver.
+
+## Concepts
+
+[Hint streams](../concepts/hint-streaming.md) · [Order of local events](../concepts/event-order.md) · [Wire encoding](../concepts/wire-encoding.md) · [Timing margin](../concepts/timing-margin.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [597055b7 · Close a competing hint stream two values sooner](../submissions/597055b7.md) · accepted
+
+## Questions drawing on this study
+
+- [Which earlier receipt changes the slowest receiver?](../leads/queue-depth.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [597055b7](../submissions/597055b7.md) · [dd0de7e3](../submissions/dd0de7e3.md) · [5be852ee](../submissions/5be852ee.md) · [68086856](../submissions/68086856.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
