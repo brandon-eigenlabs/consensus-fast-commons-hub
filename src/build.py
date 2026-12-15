@@ -12,14 +12,29 @@ approval=re.search(r'\nApproval ([0-9a-f]{64})\n',tag)[1]
 sig=[p for p in git('ls-tree','-r','--name-only',store).decode().splitlines()if p.endswith('/'+approval)]
 assert len(sig)==1
 j=json.loads(at(store,sig[0]))['body']
-members={m['role']:m['content']for m in j['contents']['members']}
+def mapfiles(invbytes,signed):
+ from collections import Counter
+ inv=json.loads(invbytes)
+ dig='sha256:'+hashlib.sha256(invbytes).hexdigest()
+ files={m['path']:m['content'] for m in inv['files']}
+ files['inventory.json']=dig
+ want=Counter([(m['role'],m['content'])for m in inv['files']]+[('inventory',dig)])
+ assert len(files)==len(inv['files'])+1==len(signed)
+ assert want==Counter((m['role'],m['content'])for m in signed)
+ return files
+if ed>=13:
+ b=at(wiki,'inventory.json')
+ members=mapfiles(b,j['contents']['members'])
+ assert '\nInventory '+members['inventory.json']+'\n' in tag
+ assert at(store,'blobs/sha256/'+members['inventory.json'][7:])==b
+else:members={m['role']:m['content']for m in j['contents']['members']}
 def get(f):
  b=at(wiki,f)
  assert 'sha256:'+hashlib.sha256(b).hexdigest()==members[f]
  assert at(store,'blobs/sha256/'+members[f][7:])==b
  return json.loads(b)
 graph=get('semantic-graph.jsonld')['@graph']
-topics={t['@id'].split('#')[1]:dict(title=t['label'],meaning=t['text'],neighbors=[u.split('#')[1]for u in t['related']])for t in graph if t['@type']=='skos:Concept'}
+topics={t['@id'].split('#')[-1].rsplit(':',1)[-1]:dict(title=t['label'],meaning=t['text'],neighbors=[u.split('#')[-1].rsplit(':',1)[-1]for u in t['related']])for t in graph if t['@type']=='skos:Concept'}
 scores=get('scores.json')
 research=get('bibliography.json')
 studies=get('studies.json')
@@ -27,6 +42,15 @@ leads=get('leads.json')
 mentions=get('mentions.json')['edges']
 assert len(scores["rows"])+len(leads)+len(research)+len(topics)==len(graph)
 d=dict(edition=code,approval=approval,digest=edition,snapshot=scores['captured'],papers=research,studies=studies,questions=leads,topics=topics,submissions=scores['rows'],mentions=[[r['from'][:8],r['to'][:8],r['match']] for r in mentions])
+if ed>=13:
+ d['declarations']=get('data/declarations.json')['records']
+ assert set(d['declarations'])|{v for m in d['declarations'].values() for v in m['declared']}<={x['id'] for x in scores['rows']}
+ for name,folder in [('papers','papers'),('questions','leads')]:
+  assert all(folder+'/'+(r['id'][:8] if name=='submissions' else r['id'])+'.md' in members for r in d[name])
+ assert all('concepts/'+id+'.md' in members for id in d['topics'])
+ d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
+ assert all(r['id'][:8]in d['notes'] for r in studies)
+ d['inventory']=members['inventory.json']
 if ed>=12:
  a=get('binding.json')
  assert hashlib.sha256(a.pop('source').encode()).hexdigest()==a['sha256']

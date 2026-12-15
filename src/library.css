@@ -402,3 +402,46 @@ summary{cursor:pointer;font-weight:560;color:var(--green)}
 .bcopper{background:#ad542f}
 #bexplain{margin:16px 0 0}
 @container(max-width:475px){.boundgrid{grid-template-columns:minmax(0,1fr);gap:12px}.bbar>div:first-child{font-size:13px}.boundgrid select{font-size:16px}.boundpresets button{min-height:38px}}
+
+.cvlab{container-type:inline-size}
+.cvpresets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:4px;background:#fff;border:1px solid var(--line);border-radius:8px}
+.cvpresets button{padding:5px 3px;font-size:14px;font-weight:600;line-height:1.3;min-height:40px;border-radius:5px;overflow-wrap:anywhere}
+.cvpresets button[aria-pressed=true]{color:#fff;background:var(--deep)}
+#cvhelp{margin:12px 0 7px}
+.cvgrid{table-layout:fixed;border-collapse:separate;width:100%;border-spacing:4px;font:550 15px/1.35 var(--mono);text-align:center;margin-bottom:11px}
+.cvgrid th,.cvgrid td{padding:0}
+.cvgrid th{font-size:14px;color:var(--grey)}
+.cvgrid th:first-child{width:68px;text-align:left;font:600 14px/1.35 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+.cvgrid tbody th:first-child{font:normal 21px/1 var(--serif);color:var(--ink)}
+.cvgrid button{display:block;width:100%;min-height:40px;background:#fff;color:var(--grey);border:1px dashed #8b9f96;border-radius:6px;font-size:17px;font-weight:650}
+.cvgrid button[aria-pressed=true]{background:var(--green);border:1px solid var(--green);color:#fff}
+.cvgrid button:hover{box-shadow:inset 0 0 0 2px var(--deep)}
+.cvgrid button:focus-visible{position:relative;outline-offset:1px;z-index:1}
+.cvgrid tfoot td{height:31px;color:var(--grey);border-radius:5px}
+.cvgrid td[data-member=true]{background:#dcebe3;color:var(--deep);font-weight:700}
+.cvoutput{border-radius:8px;padding:14px 16px;background:#f6e3d7;color:var(--ink)}
+.cvoutput[data-count="0"]{background:var(--pale)}
+.cvoutput strong{display:block;font-size:17px;line-height:1.35}
+#cvcount{margin:3px 0 0;font-size:14px;line-height:1.45}
+.cvsets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 0;border-top:1px solid #173e3830;padding-top:10px}
+.cvsets dt{font-size:13px;line-height:1.35}
+.cvsets dd{margin:3px 0 0;font:550 15px/1.35 var(--mono)}
+.cvnav{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px 0}
+.cvnav button{min-width:42px;min-height:40px;background:#fff;color:var(--green);border-radius:6px;border:1px solid var(--line);font-size:21px}
+.cvnav button:hover{background:var(--pale)}
+#cvposition{font-size:14px;line-height:1.3;font-variant-numeric:tabular-nums;text-align:center;min-width:min(155px,48%)}
+@container(max-width:675px){.cvsets{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container(max-width:555px){.cvpresets{grid-template-columns:repeat(2,minmax(0,1fr))}.cvgrid{border-spacing:3px 4px}.cvgrid th:first-child{width:55px}}
+@container(max-width:340px){
+ .cvgrid{border-spacing:2px 4px}
+ .cvgrid th:first-child{width:45px;font-size:12px}
+ .cvgrid tbody th:first-child{font-size:18px}
+ .cvpresets button{font-size:13px}
+ .cvoutput{padding:12px 10px}
+ .cvoutput strong{font-size:16px}
+ .cvsets dt,.cvsets dd{font-size:12px}
+ .cvsets{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+ .cvnav{gap:6px}
+ #cvposition{font-size:13px}
+}
+@media(forced-colors:active){.cvgrid button[aria-pressed=true],.cvpresets button[aria-pressed=true]{border:2px solid Highlight}}

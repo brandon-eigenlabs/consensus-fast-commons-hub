@@ -199,6 +199,97 @@ function bindLab() {
  });
  both.value=position([0,1]);other.value=position(examples.one);draw();
 }
+// Bits 0 through 6 name voters. The two fault sets are ordered and may overlap.
+function coverAnalyze(fast,other,recovery){
+ const shared=fast&other&recovery;
+ const size=n=>{let k=0;for(;n;n&=n-1)k++;return k;};
+ const faults=[];
+ for(let i=0;i<128;i++)if(size(i)<=2)faults.push(i);
+ const pairs=[];
+ let left=8;
+ for(const a of faults)for(const b of faults){
+  const missing=size(shared&~(a|b));
+  if(missing<left){left=missing;pairs.length=0;}
+  if(missing===left)pairs.push([a,b]);
+ }
+ // Show a minimal, balanced witness first. If none covers, show maximal coverage.
+ const cost=([a,b])=>4*(size(a)+size(b))+Math.abs(size(a)-size(b));
+ pairs.sort((x,y)=>cost(x)-cost(y)||x[0]-y[0]||x[1]-y[1]);
+ return {shared,size:size(shared),left,pairs,total:faults.length**2,count:left===0?pairs.length:0};
+}
+function bindCover(root=document.querySelector('.cvlab')){
+ const get=id=>root.querySelector('#'+id);
+ const presets={all:[127,127,127],five:[127,127,31],six:[125,125,31],split:[125,123,31]};
+ const names=['First fast set','Second fast set','Recovery set'];
+ const labels=['Q₁','Q₁′','Q₃'];
+ const ids=[0,1,2,3,4,5,6];
+ const members=n=>ids.filter(i=>n&(1<<i));
+ const showSet=n=>n?'{'+members(n).join(', ')+'}':'∅';
+ const badge=get('cvresult');
+ let masks,summary,at;
+ const toggles=names.map((name,row)=>{
+  const tr=get('cvrows').insertRow();
+  const header=document.createElement('th');
+  header.scope='row';
+  header.textContent=labels[row];
+  header.setAttribute('aria-label',name);
+  tr.append(header);
+  return ids.map(i=>{
+   const button=document.createElement('button');
+   button.type='button';
+   button.setAttribute('aria-label',name+', voter '+i);
+   button.dataset.cvrow=row;
+   button.dataset.cvid=i;
+   button.onclick=()=>{masks[row]^=1<<i;draw();};
+   tr.insertCell().append(button);
+   return button;
+  });
+ });
+ const sharedCells=ids.map(()=>get('cvshared').insertCell());
+ function witness(){
+  const {size:n,shared,count,pairs,left,total}=summary;
+  const [a,b]=pairs[at],union=a|b,remain=shared&~union;
+  Object.assign(badge.dataset,{shared,a,b,union,left:remain,count,total});
+  const subject=n===1?'1 shared voter':n+' shared voters';
+  get('cvverdict').textContent=n===0?'The intersection is empty.':
+   left===0?'The union covers '+(n===1?'the only shared voter.':'all '+subject+'.'):
+   'At least '+left+' of '+n+' shared voters '+(left===1?'remains.':'remain.');
+  get('cvcount').textContent=count+' of '+total+' ordered pairs cover the intersection. '+
+   (count?'This triple fails Property 2.':'This triple passes the intersection test.');
+  get('cva').textContent=showSet(a);
+  get('cvb').textContent=showSet(b);
+  get('cvunion').textContent=showSet(union);
+  get('cvleft').textContent=showSet(remain);
+  get('cvposition').textContent=(count?'Cover ':'Closest pair ')+(at+1)+' of '+pairs.length;
+ }
+ function draw(){
+  summary=coverAnalyze(...masks);
+  at=0;
+  for(const button of root.querySelectorAll('[data-cvcase]')){
+   const target=presets[button.dataset.cvcase];
+   button.setAttribute('aria-pressed',String(masks.every((m,i)=>m===target[i])));
+  }
+  toggles.forEach((row,r)=>row.forEach((btn,i)=>{
+   const on=Boolean(masks[r]&(1<<i));
+   btn.setAttribute('aria-pressed',String(on));
+   btn.textContent=on?'✓':'–';
+  }));
+  sharedCells.forEach((cell,i)=>{
+   const shared=Boolean(summary.shared&(1<<i));
+   cell.textContent=shared?i:'–';
+   cell.dataset.member=String(shared);
+   cell.setAttribute('aria-label','Voter '+i+(shared?' is in all three sets':' is outside the intersection'));
+  });
+  witness();
+ }
+ const choose=k=>{masks=presets[k].slice();draw();};
+ for(const button of root.querySelectorAll('[data-cvcase]'))button.onclick=()=>choose(button.dataset.cvcase);
+ const move=step=>{const n=summary.pairs.length;at=(at+step+n)%n;witness();};
+ get('cvnext').onclick=()=>move(1);
+ get('cvprev').onclick=()=>move(-1);
+ choose('six');
+}
+function coverLab(){return "<div class=\"eyebrow\">Interactive · Quorum intersection</div>\n<h1>Can two fault sets cover every shared voter?</h1>\n<p class=\"lede\">Compare two fast sets and a recovery set. Each possible history has at most two faulty voters. Could every voter in all three sets be faulty in at least one history?</p>\n<section class=\"bench cvlab\" aria-label=\"Test three quorums\">\n <div class=\"cvpresets\" role=\"group\" aria-label=\"Starting sets\">\n  <button type=\"button\" data-cvcase=\"all\">All seven</button>\n  <button type=\"button\" data-cvcase=\"five\">Seven, seven, five</button>\n  <button type=\"button\" data-cvcase=\"six\">Both omit 1</button>\n  <button type=\"button\" data-cvcase=\"split\">Omit 1 and 2</button>\n </div>\n <p class=\"sidenote\" id=\"cvhelp\">Select a cell to add or remove a voter. Q₁ and Q₁′ are fast sets. Q₃ is the recovery set.</p>\n <table class=\"cvgrid\" aria-label=\"Set membership by voter\" aria-describedby=\"cvhelp\">\n  <thead><tr><th scope=\"col\">Voter</th><th scope=\"col\">0</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th></tr></thead>\n  <tbody id=\"cvrows\"></tbody>\n  <tfoot><tr id=\"cvshared\"><th scope=\"row\">Shared</th></tr></tfoot>\n </table>\n <div class=\"cvoutput\" id=\"cvresult\" role=\"status\" aria-atomic=\"true\">\n  <strong id=\"cvverdict\"></strong>\n  <p id=\"cvcount\"></p>\n  <dl class=\"cvsets\">\n   <div><dt>Faults in A</dt><dd id=\"cva\"></dd></div>\n   <div><dt>Faults in B</dt><dd id=\"cvb\"></dd></div>\n   <div><dt>Union</dt><dd id=\"cvunion\"></dd></div>\n   <div><dt>Uncovered</dt><dd id=\"cvleft\"></dd></div>\n  </dl>\n </div>\n <div class=\"cvnav\" role=\"group\" aria-label=\"Browse fault pairs\">\n  <button type=\"button\" id=\"cvprev\" aria-label=\"Previous pair of fault sets\">←</button>\n  <span id=\"cvposition\"></span>\n  <button type=\"button\" id=\"cvnext\" aria-label=\"Next pair of fault sets\">→</button>\n </div>\n <p class=\"sidenote\">This diagnostic checks voter identities alone. It cannot establish whether a protocol is safe.</p>\n</section>\n<h2>Why consider two histories?</h2>\n<p>A recovering voter may face two possible explanations for the same reports. Each explanation may assign faults to different voters. The union combines those possibilities. There are 29 fault sets of size zero, one or two, giving 841 ordered pairs. Both histories can have the same fault set.</p>\n<p>Property 2 in <a id=\"cvsource\" href=\"#p/refined-quorums\">Refined Quorum Systems</a> requires a shared voter outside every such union for every allowed triple. One covering pair refutes that condition for the selected triple. When no pair covers the intersection, the arrows show pairs that come closest. The remaining voters can change with the pair.</p>\n<h2>What changes for a short vote?</h2>\n<p>Start with both fast sets missing voter 1. Now add voter 1 to both rows. The count changes only if recovery includes that voter too. Before counting a short endorsement, ask what the recovery observer can actually learn about the value it names.</p>\n<p class=\"sidenote\">Theorem 5 assumes at least two proposers and three learners, with eventual synchrony for termination. You may choose any subsets here, including empty ones. Applying the result to ConsensusFast needs a separate argument about allowed quorums, roles and messages.</p>\n<div class=\"menu\">\n <a class=\"route\" href=\"#p/refined-quorums\"><span><strong>Read the assumptions behind Property 2</strong><span class=\"muted\">See Theorem 5 and the scope of the fastest consensus guarantee.</span></span></a>\n <a class=\"route\" href=\"#sets\"><span><strong>Compare recovery groups</strong><span class=\"muted\">See how the identity of the reporter changes which evidence survives.</span></span></a>\n</div>";}
 function dictionaryLab(){
  return '<div class="eyebrow">Interactive · Exact references</div>'+
   '<h1>What fits in a one-byte vote?</h1>'+
@@ -696,6 +787,7 @@ function home() {
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
+ ...(index.has('p/refined-quorums')?[route('#cover','Can two fault sets cover the overlap?','Change the two fast sets and the recovery set. Browse pairs of possible fault histories.')]:[]),
  ...(data.bounds?[route('#bounds','Can the final vote fit into one byte?','Choose a dictionary size and count the bits that have to arrive earlier.')]:[]),
  ...(data.switches?[route('#switches','Can two backup voters switch sides?','Pick two certificates and two faults. See which honest voter could rule out conflicting decisions.')]:[]),
  ...(data.pairs?[route('#pairs','How often does a change help?','Compare two designs on identical workloads and set the smallest difference that matters.')]:[]),
@@ -715,17 +807,27 @@ function home() {
 function paper(r) {
  const cited = records.filter(q=>q.kind==='q'&&q.papers.includes(r.id));
  return '<p class="lede">'+esc(r.authors.join(', '))+'</p><p class="muted">'+esc(r.venue)+' · '+esc(r.year)+'</p>'+
- actions([link(r.url,'Read the paper ↗'),r.doi ? link('https://doi.org/'+r.doi,'DOI '+r.doi+' ↗'):''])+pills(r.concepts)+
+ actions([link(r.url,'Read the paper ↗'),data.inventory?link(wiki+'papers/'+r.id+'.md','Wiki entry ↗'):'',r.doi ? link('https://doi.org/'+r.doi,'DOI '+r.doi+' ↗'):''])+pills(r.concepts)+
  para('Result',r.result)+para('How it applies',r.relevance)+para('Where the analogy ends',r.limitation)+para('Where to look',r.locator)+
  '<p class="sidenote">Source checked '+esc(r.checked)+'</p>'+section('Questions that cite this paper',cited);
 }
 function concept(r) {
  const subset = kind=>records.filter(item=>item.kind===kind && item.concepts.includes(r.id));
- return '<p class="lede">'+esc(r.meaning)+'</p>'+pills(r.neighbors)+section('Open questions',subset('q'))+section('Protocol studies',subset('s'))+section('Literature',subset('p'));
+ return '<p class="lede">'+esc(r.meaning)+'</p>'+(data.inventory?actions([link(wiki+'concepts/'+r.id+'.md','Wiki entry ↗')]):'')+pills(r.neighbors)+section('Open questions',subset('q'))+section('Protocol studies',subset('s'))+section('Literature',subset('p'));
 }
 function question(r) {
- return '<p class="lede">'+esc(r.why)+'</p>'+pills(r.concepts)+para('What to test',r.test)+para('What to prove',r.obligation)+
+ return '<p class="lede">'+esc(r.why)+'</p>'+(data.inventory?actions([link(wiki+'leads/'+r.id+'.md','Wiki entry ↗')]):'')+pills(r.concepts)+para('What to test',r.test)+para('What to prove',r.obligation)+
  para('When to stop','Stop if '+r.stop)+section('Related studies and submissions',r.subs.map(bySub))+section('Literature',r.papers.map(id=>index.get('p/'+id)));
+}
+function declLinks(r) {
+ if (!data.declarations) return '';
+ const d=data.declarations[r.id];
+ const children=Object.entries(data.declarations).filter(([_,e])=>e.declared.includes(r.id)).map(([k])=>bySub(k));
+ if(!d&&!children.length)return '';
+ const summary=!d?'This record was outside the attribution sample.':d.declaration==='not_provided'?'No declaration was supplied.':
+  'Declared parents · '+d.declared.length+' · Pending proposals · '+(d.proposals.pending||0)+' · Recorded edges · '+d.recorded_edges;
+ return '<h2>Attribution on Yukon</h2><p>'+summary+'</p><p class="muted">Authors list parents when they submit. A pending proposal does not establish credit. The study links and text matches below are separate.</p>'+
+ disclosure('Parents declared by the author',(d?.declared||[]).map(bySub))+disclosure('Later declarations naming this entry',children);
 }
 function submission(r) {
  const s=short(r.id);
@@ -737,10 +839,10 @@ function submission(r) {
  const stat=(field,value)=>'<div><span>'+field+'</span><b>'+esc(value)+'</b></div>';
  return '<div class="ident">'+esc(r.id)+'</div>'+
  '<div class="stats">'+stat('Official score',duration(r.official_ns))+stat('Submitted, UTC',r.date)+stat('At capture',status)+'</div>'+
- actions([link(challenge,'Competition ↗'),r.source_url?link(r.source_url,'Public source · '+short(r.source_commit)+' ↗'):'',link(wiki+(r.study?'submissions.md#s-':'index.md#s-')+s,'Markdown record ↗')])+
+ actions([link(challenge,'Competition ↗'),r.source_url?link(r.source_url,'Public source · '+short(r.source_commit)+' ↗'):'',link(wiki+(data.notes?.includes(s)?'submissions/'+s+'.md':(r.study?'submissions.md#s-':'index.md#s-')+s),'Markdown record ↗')])+
  (r.study ? pills(r.concepts)+para('Mechanism',r.mechanism)+para('Evidence',r.evidence)+para('Limitations',r.caveat)+para('Next test',r.lead) :
  '<p class="muted">This record includes public metadata and any submission references identified in the snapshot. It has no individual review in this edition.</p>')+
- section('Earlier work in this study',(r.parents||[]).map(bySub))+section('Studies that build on this record',cited)+section('Research questions',open)+
+ declLinks(r)+section('Earlier work in this study',(r.parents||[]).map(bySub))+section('Studies that build on this record',cited)+section('Research questions',open)+
  (links.length?'<h2>References in submission text</h2><p class="muted">These are text matches. An author may mention a result to dispute it, compare it or describe related work. A short ID is less certain than a full UUID. '+link(wiki+'cross-references.md','Read the method ↗')+'</p>'+
  disclosure('Names earlier work by full ID',linked(0,'uuid'))+disclosure('Names earlier work by short ID',linked(0,'short'))+
  disclosure('Named later by full ID',linked(1,'uuid'))+disclosure('Named later by short ID',linked(1,'short')):'');
@@ -749,12 +851,13 @@ function show() {
  const key=active(),r=index.get(key);
  browse(false);
  const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
- const article=!r ? (key==='home'?home():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const article=!r ? (key==='home'?home():key==='cover'&&index.has('p/refined-quorums')?coverLab():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
- const extra=data.bounds&&['binding','covering-design'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#bounds','Count the bits a short vote needs','Change the number of candidates and the length of the final code.')]):data.pairs&&(r?.id==='paired-comparison'||r?.concepts?.includes('paired-comparison'))?menu([route('#pairs','Test two designs on the same workload','Which gains survive a stricter threshold?')]):data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
+ const extra=index.has('p/refined-quorums')&&['refined-quorums','finwhale','quorum-intersection'].includes(r?.id)?menu([route('#cover','Explore Property 2','Try two fast sets, one recovery set and two possible fault histories.')]):data.bounds&&['binding','covering-design'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#bounds','Count the bits a short vote needs','Change the number of candidates and the length of the final code.')]):data.pairs&&(r?.id==='paired-comparison'||r?.concepts?.includes('paired-comparison'))?menu([route('#pairs','Test two designs on the same workload','Which gains survive a stricter threshold?')]):data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
  el('view').innerHTML=trail+article+extra+foot();
  if(key==='sets' && data.sets) bindSets();
  if(key==='opening' && data.opening) bindOpening();
+ if(key==='cover' && index.has('p/refined-quorums')) bindCover();
  if(key==='bounds' && data.bounds) bindDictionary();
  if(key==='switches' && data.switches) bindSwitches();
  if(key==='pairs' && data.pairs) bindPairs();
@@ -762,7 +865,7 @@ function show() {
  if(key==='waves' && data.topics.indistinguishability) bindWaves();
  if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':key==='cover'?'Three quorums · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};
