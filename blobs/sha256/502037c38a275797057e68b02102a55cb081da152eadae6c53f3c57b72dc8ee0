@@ -1,0 +1,120 @@
+---
+id: "4629e43b"
+title: "Witness lets a designated voter check one report locally · 4629e43b"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/designated-voter.md }
+  - { rel: related, target: concepts/receipt-evidence.md }
+  - { rel: related, target: concepts/local-knowledge.md }
+  - { rel: related, target: concepts/supporting-group.md }
+  - { rel: related, target: concepts/required-vote.md }
+  - { rel: related, target: concepts/origin-evidence.md }
+  - { rel: related, target: concepts/priority-order.md }
+  - { rel: related, target: concepts/deferred-vote.md }
+  - { rel: related, target: concepts/protocol-refinement.md }
+  - { rel: related, target: concepts/implicit-evidence.md }
+  - { rel: cites, target: submissions/3cefc635.md }
+  - { rel: cites, target: submissions/36d15460.md }
+  - { rel: cites, target: submissions/505094bd.md }
+  - { rel: cites, target: submissions/e585fa7a.md }
+  - { rel: motivates, target: leads/guarded-reuse.md }
+  - { rel: motivates, target: leads/guard-order.md }
+  - { rel: motivates, target: leads/local-signer.md }
+  - { rel: motivates, target: leads/ordered-local-voters.md }
+  - { rel: motivates, target: leads/vote-before-receipt.md }
+  - { rel: motivates, target: leads/identify-relay.md }
+  - { rel: motivates, target: leads/usable-vote.md }
+  - { rel: related, target: submissions/b5dd9db7.md }
+  - { rel: related, target: submissions/66b5ac53.md }
+  - { rel: related, target: submissions/28602efb.md }
+  - { rel: related, target: submissions/6e19a967.md }
+  - { rel: related, target: submissions/3f2d46fd.md }
+  - { rel: related, target: submissions/dd0de7e3.md }
+  - { rel: related, target: submissions/48487466.md }
+  - { rel: related, target: submissions/45176d76.md }
+  - { rel: related, target: submissions/69b6e091.md }
+  - { rel: related, target: submissions/418b1908.md }
+  - { rel: related, target: submissions/d956fac3.md }
+  - { rel: related, target: submissions/6dcbb17a.md }
+  - { rel: related, target: submissions/63a94a20.md }
+  - { rel: related, target: submissions/597055b7.md }
+  - { rel: related, target: submissions/a9f60be6.md }
+  - { rel: related, target: submissions/8fabf5dd.md }
+  - { rel: related, target: submissions/19dc647e.md }
+  - { rel: related, target: submissions/ee64fa09.md }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Witness lets a designated voter check one report locally · 4629e43b
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `4629e43b-63c0-4669-bf3b-9926b899825b` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,618,480 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-4629e43b) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+An eligible report and its sender select 3 or 4. Ordinary uses must retain that voter. The voter can instead rely on its own explicit positive for this value. At a shared honest report, competing local uses then require incompatible votes from one actor. In a competing ordinary group the same honest actor could neither vote for the other value nor supply a neutral report.
+
+## Evidence
+
+Witness scored 121,618,480 ns, 48 ns slower than Triangle. In the separate public profile run it took 121,615,744 ns, 1,040 ns faster than Triangle. Lower is better.
+
+## Limits
+
+The local argument needs the reachable state of the participant making the check. It cannot be transferred by a third party’s assertion. Timing, wire encodings, permitted groups and hint batches also changed. The official difference combines all these changes.
+
+## Next test
+
+Order two local actors. For each eligible report, remove one actor from the messages available to another receiver and test whether the required group still exists.
+
+## Concepts
+
+[Designated local voter](../concepts/designated-voter.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Local knowledge](../concepts/local-knowledge.md) · [Supporting group](../concepts/supporting-group.md) · [Required explicit vote](../concepts/required-vote.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Priority among omissions](../concepts/priority-order.md) · [Deferred votes](../concepts/deferred-vote.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
+- [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
+- [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
+- [e585fa7a · Give 5 and 6 separate domains for a compact report](../submissions/e585fa7a.md) · rejected
+
+## Questions drawing on this study
+
+- [Can a vote rule out a second shared report?](../leads/guarded-reuse.md)
+- [Which missing participant gets priority?](../leads/guard-order.md)
+- [Which participant can rely on its own vote?](../leads/local-signer.md)
+- [Which earlier voters must a second local voter retain?](../leads/ordered-local-voters.md)
+- [Which packet arrived before the acknowledgment?](../leads/vote-before-receipt.md)
+- [Must a receiver identify the honest relay?](../leads/identify-relay.md)
+- [Which sender benefits from the shortest representation?](../leads/usable-vote.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [3cefc635](../submissions/3cefc635.md) · [36d15460](../submissions/36d15460.md) · [505094bd](../submissions/505094bd.md) · [b5dd9db7](../submissions/b5dd9db7.md) · [66b5ac53](../submissions/66b5ac53.md) · [28602efb](../submissions/28602efb.md) · [6e19a967](../submissions/6e19a967.md) · [e585fa7a](../submissions/e585fa7a.md) · [3f2d46fd](../submissions/3f2d46fd.md) · [dd0de7e3](../submissions/dd0de7e3.md) · [48487466](../submissions/48487466.md) · [45176d76](../submissions/45176d76.md) · [69b6e091](../submissions/69b6e091.md) · [418b1908](../submissions/418b1908.md) · [d956fac3](../submissions/d956fac3.md) · [6dcbb17a](../submissions/6dcbb17a.md) · [63a94a20](../submissions/63a94a20.md) · [597055b7](../submissions/597055b7.md) · [a9f60be6](../submissions/a9f60be6.md) · [8fabf5dd](../submissions/8fabf5dd.md) · [19dc647e](../submissions/19dc647e.md) · [ee64fa09](../submissions/ee64fa09.md) · [c86367bb](../index.md#s-c86367bb)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
