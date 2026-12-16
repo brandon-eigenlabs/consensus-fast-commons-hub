@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["minimmit", "accountable-monadbft"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-witnesses"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: witnesses.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: concepts/refusals.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/fast-path.md }
@@ -29,7 +30,7 @@ A protocol can admit evidence that a proposal will no longer gather enough endor
 
 Whose promise would turn a report of delay into a binding objection?
 
-[Can five votes at one receiver be impossible at another?](../witnesses.md)
+[Can five votes at one receiver be impossible at another?](../experiments-recovery.md#part-witnesses)
 
 ## Questions to investigate
 

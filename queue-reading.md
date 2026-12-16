@@ -49,7 +49,7 @@ The [interactive comparison](https://brandon-eigenlabs.github.io/consensus-fast-
 
 Competition latency has two further levels. One receiver may gather enough evidence before every peer replies. Yet the last required honest participant can still set the execution time, and one execution can set an entire behavior’s maximum. The model improved 3,605 individual split executions by ending one hint sequence earlier. In this sample that change alone improved **zero** weighted scores.
 
-**Experiment.** Starting at the last return in trial 6,437, work backward to the first acknowledgment entering that receiver’s queue. Then go back one more hop to the vote that released it. Identify one change that only saves transmitted bytes and one that changes the release. A proposed rule to return with fewer replies also needs an argument against conflicting decisions. [Check the recovery evidence](recovery-sets.md) and [compare the three-reply example](relay-facts.md#three).
+**Experiment.** Starting at the last return in trial 6,437, work backward to the first acknowledgment entering that receiver’s queue. Then go back one more hop to the vote that released it. Identify one change that only saves transmitted bytes and one that changes the release. A proposed rule to return with fewer replies also needs an argument against conflicting decisions. [Check the recovery evidence](experiments-recovery.md#part-recovery-sets) and [compare the three-reply example](relay-facts.md#three).
 
 The four papers motivate checks on the models. The [competition ledger](index.md) and [submission studies](submissions.md) record which implementations actually reached the verifier.
 

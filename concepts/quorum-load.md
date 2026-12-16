@@ -13,6 +13,7 @@ relations:
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: related, target: concepts/sampling-risk.md }
+  - { rel: related, target: concepts/incast.md }
   - { rel: motivates, target: leads/concentration.md }
 ---
 
@@ -44,4 +45,4 @@ Which receiver is asked to participate most often, and when does its queue deter
 
 ## Nearby concepts
 
-[Quorum families](../concepts/quorum-families.md) · [Order of local events](../concepts/event-order.md) · [Wire encoding](../concepts/wire-encoding.md) · [Sampling risk](../concepts/sampling-risk.md)
+[Quorum families](../concepts/quorum-families.md) · [Order of local events](../concepts/event-order.md) · [Wire encoding](../concepts/wire-encoding.md) · [Sampling risk](../concepts/sampling-risk.md) · [Incast](../concepts/incast.md)

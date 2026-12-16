@@ -6,8 +6,9 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["finwhale", "basic-hotstuff", "asymmetric-bosco"]
 submissions: []
+report-sections: ["derives-from experiments-recovery.md#part-symbol"]
 relations:
-  - { rel: derives-from, target: symbol.md }
+  - { rel: derives-from, target: experiments-recovery.md }
   - { rel: motivates, target: leads/neutral-versus-absent.md }
   - { rel: related, target: concepts/neutral-report.md }
   - { rel: related, target: concepts/equivocation.md }
@@ -33,7 +34,7 @@ The failed implication concerns a proposed shortcut in recovery. The Symbol impl
 
 ## Check the argument
 
-- [What does a deferred vote cost?](../symbol.md)
+- [What does a deferred vote cost?](../experiments-recovery.md#part-symbol)
 
 ## What to try next
 

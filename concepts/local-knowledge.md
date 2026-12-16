@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["flp", "dgv-best-case", "relaxed-paxos", "eventual-knowledge", "reliable-cone", "disjoint-belief", "action-preconditions", "silence", "null-messages", "unbeatable", "it-hotstuff", "paxos-epr", "byz-generals", "small-bqs", "velisarios", "fire", "bythos", "frugal", "asphalion", "correlated-selection", "sequence", "knowledge-programs", "limited-exchange"]
 submissions: []
+report-sections: ["related experiments-latency.md#part-timing-margin"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: timing-margin.md }
+  - { rel: related, target: experiments-latency.md }
   - { rel: related, target: submissions/5f1975e5.md }
   - { rel: related, target: submissions/fe1de47f.md }
   - { rel: related, target: submissions/45176d76.md }
@@ -60,7 +61,7 @@ Consider all admissible executions that give a participant the same local histor
 
 What could a receiver infer from its first two arrivals if either sender could equivocate?
 
-[How 25 bytes can change a vote](../timing-margin.md)
+[How 25 bytes can change a vote](../experiments-latency.md#part-timing-margin)
 
 ## Questions to investigate
 

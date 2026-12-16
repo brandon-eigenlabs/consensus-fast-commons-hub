@@ -1,0 +1,565 @@
+{
+  "scope": "A synthetic replay of opening queues and fixed perturbations, with two illustrative mixtures. These counts do not estimate the frequency of timing errors. The 154 ms reporting horizon is specific to the experiment.",
+  "tables": {
+    "perturbations": {
+      "26a": {
+        "none": {
+          "histories": 1282,
+          "changed": 0,
+          "unsupported": 0,
+          "horizon": 0,
+          "misses": 0,
+          "H": 0,
+          "C": 0,
+          "W": 0,
+          "S": 0
+        },
+        "header+": {
+          "histories": 1282,
+          "changed": 146,
+          "unsupported": 0,
+          "horizon": 74,
+          "misses": 74,
+          "H": 0,
+          "C": 0,
+          "W": 74,
+          "S": 0
+        },
+        "header-": {
+          "histories": 1282,
+          "changed": 31,
+          "unsupported": 0,
+          "horizon": 3,
+          "misses": 3,
+          "H": 0,
+          "C": 0,
+          "W": 3,
+          "S": 0
+        },
+        "checkpoint": {
+          "histories": 2564,
+          "changed": 16,
+          "unsupported": 0,
+          "horizon": 0,
+          "misses": 0,
+          "H": 0,
+          "C": 0,
+          "W": 0,
+          "S": 0
+        },
+        "width": {
+          "histories": 17948,
+          "changed": 884,
+          "unsupported": 0,
+          "horizon": 307,
+          "misses": 307,
+          "H": 0,
+          "C": 6,
+          "W": 301,
+          "S": 0
+        },
+        "release": {
+          "histories": 33332,
+          "changed": 1399,
+          "unsupported": 0,
+          "horizon": 534,
+          "misses": 534,
+          "H": 0,
+          "C": 6,
+          "W": 528,
+          "S": 0
+        }
+      },
+      "retime": {
+        "none": {
+          "histories": 1282,
+          "changed": 0,
+          "unsupported": 0,
+          "horizon": 0,
+          "misses": 0,
+          "H": 0,
+          "C": 0,
+          "W": 0,
+          "S": 0
+        },
+        "header+": {
+          "histories": 1282,
+          "changed": 53,
+          "unsupported": 0,
+          "horizon": 17,
+          "misses": 17,
+          "H": 0,
+          "C": 0,
+          "W": 17,
+          "S": 0
+        },
+        "header-": {
+          "histories": 1282,
+          "changed": 5,
+          "unsupported": 0,
+          "horizon": 3,
+          "misses": 3,
+          "H": 0,
+          "C": 0,
+          "W": 3,
+          "S": 0
+        },
+        "checkpoint": {
+          "histories": 2564,
+          "changed": 0,
+          "unsupported": 0,
+          "horizon": 0,
+          "misses": 0,
+          "H": 0,
+          "C": 0,
+          "W": 0,
+          "S": 0
+        },
+        "width": {
+          "histories": 17948,
+          "changed": 386,
+          "unsupported": 0,
+          "horizon": 104,
+          "misses": 104,
+          "H": 0,
+          "C": 0,
+          "W": 104,
+          "S": 0
+        },
+        "release": {
+          "histories": 33332,
+          "changed": 1032,
+          "unsupported": 0,
+          "horizon": 349,
+          "misses": 349,
+          "H": 0,
+          "C": 0,
+          "W": 349,
+          "S": 0
+        }
+      },
+      "sharp": {
+        "none": {
+          "histories": 1282,
+          "changed": 0,
+          "unsupported": 0,
+          "horizon": 0,
+          "misses": 0,
+          "H": 0,
+          "C": 0,
+          "W": 0,
+          "S": 0
+        },
+        "header+": {
+          "histories": 1282,
+          "changed": 56,
+          "unsupported": 0,
+          "horizon": 17,
+          "misses": 17,
+          "H": 0,
+          "C": 0,
+          "W": 17,
+          "S": 0
+        },
+        "header-": {
+          "histories": 1282,
+          "changed": 5,
+          "unsupported": 0,
+          "horizon": 3,
+          "misses": 3,
+          "H": 0,
+          "C": 0,
+          "W": 3,
+          "S": 0
+        },
+        "checkpoint": {
+          "histories": 2564,
+          "changed": 0,
+          "unsupported": 0,
+          "horizon": 0,
+          "misses": 0,
+          "H": 0,
+          "C": 0,
+          "W": 0,
+          "S": 0
+        },
+        "width": {
+          "histories": 17948,
+          "changed": 571,
+          "unsupported": 0,
+          "horizon": 119,
+          "misses": 119,
+          "H": 0,
+          "C": 0,
+          "W": 119,
+          "S": 0
+        },
+        "release": {
+          "histories": 33332,
+          "changed": 986,
+          "unsupported": 0,
+          "horizon": 330,
+          "misses": 330,
+          "H": 0,
+          "C": 0,
+          "W": 330,
+          "S": 0
+        }
+      }
+    },
+    "sensitivity": [
+      {
+        "outcome": "misses",
+        "widthDifference": "15/17948",
+        "releaseDifference": "-19/33332",
+        "breakEven": "133/328",
+        "breakEvenPercent": 40.5488,
+        "equalParameters": {
+          "widthWeight": "7/20",
+          "retimeRate": "453/51280",
+          "sharpRate": "449/51280",
+          "sharpMinusRetime": "-1/12820",
+          "prefer": "sharp"
+        },
+        "equalFamilies": {
+          "widthWeight": "1/2",
+          "retimeRate": "3795/466648",
+          "sharpRate": "551/66664",
+          "sharpMinusRetime": "31/233324",
+          "prefer": "retime"
+        }
+      },
+      {
+        "outcome": "changed",
+        "widthDifference": "185/17948",
+        "releaseDifference": "-23/16666",
+        "breakEven": "322/2727",
+        "breakEvenPercent": 11.8078,
+        "equalParameters": {
+          "widthWeight": "7/20",
+          "retimeRate": "709/25640",
+          "sharpRate": "1557/51280",
+          "sharpMinusRetime": "139/51280",
+          "prefer": "retime"
+        },
+        "equalFamilies": {
+          "widthWeight": "1/2",
+          "retimeRate": "6121/233324",
+          "sharpRate": "14325/466648",
+          "sharpMinusRetime": "2083/466648",
+          "prefer": "retime"
+        }
+      }
+    ],
+    "margins": [
+      {
+        "variant": "26a",
+        "lines": [
+          69,
+          98,
+          99
+        ],
+        "actor4": {
+          "2": 288400,
+          "H": 301600,
+          "3": 301840,
+          "6": 313120
+        },
+        "gap3MinusHint": 240,
+        "oppositeShiftForTie": 120,
+        "minimumMove": [
+          240,
+          0,
+          240,
+          1,
+          3,
+          0,
+          4,
+          3,
+          "2H",
+          "23H6",
+          [
+            2,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            4
+          ]
+        ],
+        "minimumActionChange": [
+          1640,
+          1,
+          1640,
+          1,
+          9,
+          0,
+          2,
+          1,
+          "H1",
+          "1",
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            124,
+            1
+          ]
+        ]
+      },
+      {
+        "variant": "retime",
+        "lines": [
+          76,
+          107,
+          108
+        ],
+        "actor4": {
+          "2": 289400,
+          "H": 301600,
+          "3": 303240,
+          "6": 314760
+        },
+        "gap3MinusHint": 1640,
+        "oppositeShiftForTie": 820,
+        "minimumMove": [
+          700,
+          0,
+          -700,
+          2,
+          48,
+          53,
+          2,
+          0,
+          "450",
+          "45H0",
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "minimumActionChange": [
+          1640,
+          1,
+          1640,
+          1,
+          9,
+          0,
+          2,
+          1,
+          "H1",
+          "1",
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            124,
+            1
+          ]
+        ]
+      },
+      {
+        "variant": "sharp",
+        "lines": [
+          83,
+          116,
+          117
+        ],
+        "actor4": {
+          "2": 291300,
+          "H": 301600,
+          "3": 305780,
+          "6": 317620
+        },
+        "gap3MinusHint": 4180,
+        "oppositeShiftForTie": 2090,
+        "minimumMove": [
+          1120,
+          0,
+          -1120,
+          1,
+          5,
+          0,
+          4,
+          3,
+          "13",
+          "1H3",
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        "minimumActionChange": [
+          1900,
+          1,
+          1900,
+          1,
+          3,
+          0,
+          6,
+          5,
+          "H",
+          "5",
+          [
+            0,
+            124,
+            1
+          ],
+          [
+            0,
+            94,
+            1
+          ]
+        ]
+      }
+    ],
+    "interaction": {
+      "lines": [
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12
+      ],
+      "arms": {
+        "26a": {
+          "mean": "-173.89",
+          "H": "0.00",
+          "C": "-10.65",
+          "W": "-893.97",
+          "S": "35.16"
+        },
+        "sharp": {
+          "mean": "-222.30",
+          "H": "0.00",
+          "C": "-10.65",
+          "W": "-1100.86",
+          "S": "0.00"
+        },
+        "hints": {
+          "mean": "-154.90",
+          "H": "0.00",
+          "C": "-10.65",
+          "W": "-1100.86",
+          "S": "337.02"
+        },
+        "pacing": {
+          "mean": "-173.89",
+          "H": "0.00",
+          "C": "-10.65",
+          "W": "-893.97",
+          "S": "35.16"
+        }
+      },
+      "differences": {
+        "mean": "-67.40",
+        "H": "0.00",
+        "C": "0.00",
+        "W": "0.00",
+        "S": "-337.02"
+      },
+      "hintOnlyAgainst26a": "18.99",
+      "combinedAgainst26a": "-48.41"
+    },
+    "split": [
+      {
+        "line": 13,
+        "n": 8000,
+        "wins": 720,
+        "mean": "-2.16"
+      },
+      {
+        "line": 20,
+        "n": 3000,
+        "wins": 294,
+        "mean": "-2.35"
+      },
+      {
+        "line": 27,
+        "n": 3000,
+        "wins": 262,
+        "mean": "-2.10"
+      }
+    ]
+  },
+  "sources": {
+    "README.md": {
+      "text": "# Pacing for an earlier report and an earlier vote\n\nWhen a participant receives its own first hint between two incoming advertisements, the resulting local prefix can justify an earlier choice. The sender shapes those intervals with bounded pacing work and advertisement padding. These experiments look for wider timing margins while preserving the vote and report choices of an earlier implementation.\n\n## How to repeat\n\nRun `sh repeat.sh >check.log` in a fresh directory with Python 3.10 or later and a C++17 compiler called `c++`. The script generates four tables, compiles two programs and runs the comparisons, perturbations, example traces and margin checks. It needs no extra data or network. Compare `check.log` with `replay.log`. Use `shasum -a 256 -c tables.sha256` or `sha256sum -c tables.sha256` to check the tables. The reference host used macOS arm64, Apple clang and libc++. Another standard library may produce different shuffles.\n\nThe files `opening.py` and `paced.py` simulate opening queues and local responses. The C++ implementation in `robust.h` reconstructs the queues independently and checks the tables row by row. The score model in `dropconfirm.h` follows the queues through the last fast decision.\n\n## Local rules\n\nH in a prefix means the participant's first local hint checkpoint. Digits identify authenticated senders of usable advertisements. Ordinary validity, signature and quorum checks still apply. Times in the examples describe the queue. The choices use local messages and prior validation.\n\n* At participant 2, if 1 appears before H, report the group 23456. If H comes first, wait for a remote advertisement. On H,1 support 1. On H,6 support the local proposal. The wait costs a callback when 0 and 1 have both stopped.\n* At 4, an earlier checkpoint can make up that delay. On 2,H support 2. On 1,2,H support 1. Move the first checkpoint from validation 10 to validation 8 and redistribute the remaining references across two later hints.\n* Assign participant 2's empty packet to its acknowledgment. Give 5 the empty prefix report for group 23456. Participant 6 keeps the empty full report for that group. The authenticated sender selects the meaning.\n\nEach rule applies to every observation of that prefix. One callback costs 40,000 ns in the timing model.\n\n## Queue examples\n\nThe times below are in nanoseconds relative to propagation. Each cell gives the beginning of the local delivery order. The final lines of `replay.log` contain these examples with numeric sender masks, callback counts and selected actions.\n\n| Local evidence | ss25d | 26a | retime | sharp |\n| --- | --- | --- | --- | --- |\n| 0 and 1 stopped, receiver 4 | 2 at 286400, 3 at 299840, then 6 | 2 at 288400, H at 301600, 3 at 301840 | 2 at 289400, H at 301600, 3 at 303240 | 2 at 291300, H at 301600, 3 at 305780 |\n| 0 and 3 stopped, receiver 2 | 1 at 261240, H at 261600 | H at 261600, 1 at 263240 | H at 261600, 1 at 263240 | H at 261600, 1 at 264240 |\n| 0 and 1 send to one another and 234, receiver 2 | 1 at 241780, 0 at 253380 | 1 at 243780, 0 at 255380 | 1 at 242780, 0 at 254460 | 1 at 241780, 0 at 253700 |\n\nIn the first example the gap between H and 3 widens from 240 ns in 26a to 1640 ns in retime and 4180 ns in sharp. In the last example 2 can report as soon as it hears 1.\n\n## Pacing and coverage\n\nThe model's opening histories cover one ordinary broadcast, 21 crash pairs, 630 withholding patterns and 630 split patterns. They yield 8932 active participant rows in all. Every vote, group choice and callback count in retime and sharp equals the corresponding choice in 26a. Changes to relay times and later advertisement order can still affect the queues.\n\nThe earlier implementation 26a delayed the ordinary releases of ss25d by 2000 ns and kept the same advertisement widths. The retime and sharp variants also adjust widths. Their parameter files each contain twenty integers. The table groups them by function. Wire lengths include the opening header. Each follower sends its sharing messages first. It starts the advertisement at the listed floor or when the earlier traffic clears, whichever comes later.\n\n| Variant and quantity | 0 | 1 | 2 | 3 | 4 | 5 | 6 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| retime primary release | 196500 | | | | | | |\n| retime sharing release | | 101000 | 95000 | 91500 | 96500 | 96500 | 94500 |\n| retime advertisement floor | | 197000 | 180500 | 178000 | 183500 | 185000 | 185000 |\n| retime advertisement bytes | 146 | 136 | 162 | 173 | 149 | 140 | 144 |\n| sharp primary release | 197000 | | | | | | |\n| sharp sharing release | | 102000 | 94500 | 90500 | 96500 | 95500 | 92000 |\n| sharp advertisement floor | | 197500 | 180000 | 177000 | 183500 | 185500 | 185000 |\n| sharp advertisement bytes | 149 | 136 | 168 | 181 | 152 | 140 | 148 |\n\nParticipant 4 in ss25d covered up to 9, 8 and 6 fresh entries at validation counts 10, 18 and 24. In 26a the corresponding slices cover 7, 8 and 6 at counts 8, 16 and 22. Both later variants restore two exact references by covering 7, 9 and 7 at counts 8, 17 and 24. The fallback schedule stays fixed.\n\n## Paired measurements\n\nEach suite generates all 21 potential fault pairs in each behavior. H, C, W and S in the score output stand for honest, crash, withholding and split. The score weights the first maximum twice and each other maximum once, then divides by five. All changes are in nanoseconds. Negative means faster. The half-width is 1.96 times the paired standard error of the mean. Wins, ties and losses count whole suites.\n\nIn `replay.log`, each named variant uses ss25d as the comparator unless a slash explicitly names a different comparator. The `hints` row adds only the restored coverage to 26a. The `pacing` row adds only the sharp releases and widths to 26a. The wider hint coverage helps withholding, but on its own raises the mean split maximum by 337.02 ns in the shuffled sample. Combining coverage with the sharp pacing restores the ss25d split maximum in every sampled suite.\n\n| Validation order | Suites | 26a | retime | sharp |\n| --- | --- | --- | --- | --- |\n| Shuffled | 8000 | −173.89 ±18.64 | −220.14 ±17.30 | −222.30 ±17.30 |\n| Earlier peers | 3000 | −206.39 ±30.72 | −223.06 ±29.96 | −225.41 ±29.96 |\n| Later peers | 3000 | −134.11 ±30.28 | −214.92 ±25.97 | −217.02 ±25.96 |\n\nIn these 14,000 paired suites, sharp matches retime for honest, crash and withholding. It removes 1276 split losses of 120 ns each. Across the three distributions the improvement over retime averages 2.16, 2.35 and 2.10 weighted ns respectively.\n\nDistribution 0 shuffles six peer proposals among 25 other validation events at each participant. Distributions 1 and 2 then try 18 exchanges per participant, accepting an exchange when it moves a peer proposal earlier or later respectively.\n\n## Sensitivity\n\nFor each modeled opening, start with one generated workload and keep its ranks and validations fixed across variants. Run the full fast path after each perturbation. Count a miss when the local action falls outside the model or the decision does not arrive before 154 ms. All observed misses crossed this horizon. All misses for sharp and retime were withholding histories. The separate `changed` column in the log counts any difference in local choice or callback count from that variant's nominal history.\n\n| One change at a time | Histories including both signs | ss25d misses | 26a misses | retime misses | sharp misses |\n| --- | --- | --- | --- | --- | --- |\n| None | 1282 | 0 | 0 | 0 | 0 |\n| All opening frames ±1 byte | 2564 | 183 | 77 | 20 | 20 |\n| All first local checkpoints ±500 ns | 2564 | 124 | 0 | 0 | 0 |\n| One sender's ordinary advertisement ±1 byte | 17948 | 371 | 307 | 104 | 119 |\n| One pacing step ±500 ns | 33332 | 634 | 534 | 349 | 330 |\n\nA header change affects transmission and reception of the opening frames only. Checkpoint changes alter their local order in the opening. The pacing test changes one of 13 steps, either the primary, a follower's first release together with its floor, or its floor alone. Compared with retime, sharp reduces sensitivity to a pacing step but increases sensitivity to a single advertisement width.\n\nFor the margin check, `margins.py` moves one receiver's local checkpoint just beyond one advertisement at a time. Other messages retain their times. Across all histories, the nearest crossing capable of changing the callback count or the chosen action lies 280 ns away in ss25d, 240 ns in 26a, 700 ns in retime and 1120 ns in sharp. The nearest crossing that changes the actual vote or group lies 280, 1640, 1640 and 1900 ns away respectively. The checkpoint margin does not measure the distance between two remote messages. Those can still be separated by only tens of nanoseconds.\n\nThe model uses bounded histories, nominal wire sizes and approximate rank headers. It omits general recovery and exact cryptographic execution. The perturbation tests deliberately include schedules outside the implemented timing profile. Their counts describe sensitivity and cannot establish correctness. Score intervals describe uncertainty from synthetic sampling and cannot predict a particular official result.\n",
+      "sha256": "6f2f864df22d375702b0d6869c426562bb75545efedf808417bb115eba61f3e0"
+    },
+    "dropconfirm.h": {
+      "text": "#include <algorithm>\n#include <array>\n#include <numeric>\n#include <cmath>\n#include <vector>\n#include <random>\n#include <iostream>\n#include <iomanip>\n#include <string>\n#include <tuple>\n#include <map>\n#include <cstdio>\n#include <chrono>\n#include <cstdint>\n#include <cassert>\nusing namespace std;\nconstexpr int N=7, ALL=127, LAT=50000000, CPU=40000, INIT=10000, T0=LAT+21600;\nint cnt(int x){return __builtin_popcount(x);}\nint low(int x){return __builtin_ctz(x);}\nint high(int x){return 31-__builtin_clz(x);}\n#define EACH(i) for(int i=0;i<7;++i)\n#define FOR(i,mask) for(int i=0;i<7;++i) if((mask)>>i&1)\nenum {H,C,W,S};\nenum Msg {NOM,HINT,VOTE,ROW,ACK};\n#include <fstream>\n#include <cstdlib>\n#include <thread>\n#include <atomic>\n#include <mutex>\nstruct World{\n int m,F,A,B,live,hon,dual,mask[7][2],val[7],votes[7][32];\n World(mt19937 &g,int mm,int faults):m(mm),F(faults){\n  hon=ALL^F;live=m==C?hon:ALL;dual=m==S?F:0;\n  int h=0;int t=1+(g()%4);\n  do{h=g()&hon;}while(cnt(h)!=t);\n  A=h|F; B=(h^hon)|F;\n  EACH(i){mask[i][0]=(F>>i&1)&&(m==S||m==W)?A:ALL; mask[i][1]=(dual>>i&1)?B:0;val[i]=g()>>1;}\n  EACH(i){int *v=votes[i];int n=1;*v=val[i];EACH(j)if(i!=j)v[n++]=val[j];while(n<32)v[n++]=g()>>1;shuffle(v+1,v+32,g);}\n }\n};\nint comb(vector<int> &v,int mod){\n double r=0;\n int j=0;for(int x:v){int y=(x>>15)+j++;double z=1;for(int i=0;i<j;i++)z=z*(y-i)/(i+1);r+=z;}\n int n=0;while(r>=mod){n++;r/=256;}\n return n+62*j;\n}\nvector<World> worlds(int runs,int seed=1){\n mt19937 gen(seed);vector<World>z;\n for(int t=0;t<runs;t++)for(int m=0;m<4;m++)EACH(i)for(int j=i+1;j<7;j++)z.emplace_back(gen,m,(1<<i)|(1<<j));\n return z;\n}\nstruct Stamp{\n  int nextstep[7]{},leads[7]{},dyn[7]{},echo[7][7]{},ads[7][6]{},send[14]{},vote[14]{},stub[14]{},quad[14]{},single[14]{};\n};\nint stkey(int phase,int m,int f,int a,int sz){\n  return (((phase*4+m)*128+f)*128+a)*2+(sz==135);\n}\n#include <unordered_map>\nunordered_map<int,Stamp> stamp;\nvoid load(int phase,string path){\n    ifstream src(path+\".dat\");int m,f,a,i,x,g,k;\n    int rows=0;\n    while(src>>m>>f>>a>>i>>x>>g>>k){\n       int A,B;src>>A>>B;\n       auto&r=stamp[stkey(phase,m,f,a,136)];\n       r.send[i]=r.send[i+7]=i?51261600+k*CPU:850000;\n       r.vote[i]=r.vote[i+7]=x;r.dyn[i]=g;\n       r.ads[i][0]=A;r.ads[i][1]=B;\n       for(int&t:r.echo[i])src>>t;\n       ++rows;\n    }\n    if(rows!=8932)throw runtime_error(\"Missing or incomplete queue table \"+path);\n}\n\nstruct Plan{\n  int n=2,k[4]={10,26,0,0},cap[4]={1,1,0,0};\n  Plan()=default;\n  Plan(int first,int next,int last,int a,int b,int c){\n    k[0]=first;k[1]=next;k[2]=last;cap[0]=a;cap[1]=b;cap[2]=c;n=last?3:2;\n  }\n};\nstruct Cut{\n  int when=0,whole=-1,bytes=0,len=0,old=0;\n};\n\ninline bool useWide(int mode,int first){\n  if(mode==9)return (first==125||(127<=first&&first<244)||(247<=first&&first<254));\n  if(!mode||first<125||first>=253)return false;\n  if(mode==1)return first<232 && first!=126;\n  if(mode==2)return first!=126 && (first<232||first>=247);\n  if(mode==3)return first!=126 && (first<244||first>=247);\n  if(mode==4)return true;\n  if(mode==5)return first!=126 && first<244;\n  if(mode==6)return first>=247||first==125;\n  return false;\n}\nstruct Config{\n  int generalRelay=0, codec=0, splitAt=256, hintmask=126, highmask=126, sparse=0;\n  int clean=0,loosen=0,freeMask=0,freeMode=0,crossOn=0,crossMask=0,defer=0,sponsor=0,sponsor2=0,pick=0,newer=0,singles=0,triangle=0, local=0, promote=1, star0=6, marker5=0, relay=0, upgrade=80000, relayWidth=72, threshold4=73;\n  int dx6=0,d1=0,d2=0;\n\n  int noliteral=0,preload=0,withoutSymbol=0,exactStrict=0;int selfneeded=0;int strict=1,nomination=0;int pairmode=0;int marked=0,lateRestore=0,signcost=0;int holdAt[7]{}, useHold=0, sym=0, delay=120000, symsize=72, markfee=0, backupfee=1, lostswap=1, stage=0;\n  int restore=1, ownfee=0, pread=1, allowHint=0;\n int twoBytes=0,cross=0,extraCost=0,forceForm=0,delta=0,ns=0,compressed4=0;int adHoc[7][4]{};int edge[7][4]{};int altLen[7][4]{};int fault=0;\n  int mix[2][7][4]{};int drop[2][7][4]{};int borrow[7]{}; int moveH1[7]{};int pause1=0,pause2=0,pause3=0,slower=0;int pause[7][7]{};int ownMiddle[7]{};int shortmask=0;int highest[7][4]{};int gap=0, shortAck=0;int preco=0;int blank=0,blankAt=124,zeroAck=0;int ownmask=0;int partials=2;int reverse=0;int turn=0;int swapHits=0;int bits=0;Cut split[2][7][4]{};\n  int wide=0,tiny=-1,tag=0,tail=0;\n  int nalt[7]{},twoat[7]{},twocap[7]{},twohead[7]{},carrier=0,shorten=0,lateCarrier=0,fragBill=1,suffixBill=1,usePrefix=0,fragWire=0;\n\n  Plan h[7]; int stub=0,pref=0,rowtype=0,full0=0,altFirst=0,altSkip=0, alt=0, endStep=0, altMiddle=0,altCap=0,altTail=0;\n  int af[7]{},at[7]{},am[7]{},aid[7]{},top=6,second=5,keep[7]{},mirror=0,half=0,rcap[7]{},altcase=0,late[7]{},clipper[7]{},extra[7]{};\n  int extend=0,wildmask=0,ex=0,exact=0,rol[7]{},dyn=0,dynmask=126,mode=0,expedited=127,minhint=0, maxhint=9, reserve=0,secondary=1;int allowed=127;int tieMode=1;int packetMode=1;int open=0,alt6=0;int clip=0,rotate=0,phase=0,fbCap=0,receiver=0,clock=0,cons=0,eager=120,ack=56,beat=0,direct=0 ;\n  Config(){EACH(i)h[i]=Plan(i==2?10:7,i<=2?15:i<=4?16:17,i<=2?22:i<=5?23:24,6,8,7);}\n};\nConfig control(int phase){\n  Config x;\n  x.phase=phase;x.marked=x.mode=x.exactStrict=x.sym=x.shorten=1;\n  x.blank=64;x.ack=0;x.wide=2;x.blankAt=124;x.shortmask=36;x.dyn=2;\n  x.h[1]=Plan(7,16,23,6,7,7);\n  x.h[2]=Plan(7,15,22,6,8,7);\n  x.h[3]=Plan(9,14,20,8,4,6);\n  x.h[4]=Plan(10,18,24,9,7,6);\n  x.h[5]=Plan(8,16,22,6,6,5);\n  x.h[5].n=4;x.h[5].k[3]=27;x.h[5].cap[3]=4;\n  x.h[6]=Plan(8,17,24,6,8,7);\n  for(int j=0;j<4;j++)x.mix[0][5][j]=j==1?8:4;\n  int first[]={0,9,7,10,11,10,11},middle[]={0,16,15,14,17,16,16};\n  FOR(i,126){\n    x.nalt[i]=3;\n    x.split[1][i][0]={first[i],3};\n    x.split[1][i][1]={middle[i],8};\n    x.split[1][i][2]={middle[i]+7,i==1?1:3};\n  }\n  if(phase>=2){\n    x.star0=3;x.blank=8;\n    x.h[3]=Plan(7,14,20,6,6,6);\n    if(phase>=3){\n      x.marker5=32500;\n      x.h[5].k[0]=7;x.h[5].cap[0]=5;\n      x.h[5].k[1]=15;x.h[5].cap[1]=6;\n      x.h[5].cap[2]=6;\n    }\n  }\n  return x;\n}\n\nvoid addCoverage(Config &p) {\n  p.h[1]=Plan(7,14,21,6,7,7);\n  p.h[3]=Plan(9,16,23,8,7,7);\n  FOR(i,126)p.split[1][i][1].whole=4;\n}\nstruct Link{\n  int send,sz,src;bool vote;int value;int launch;\n  bool operator<(const Link&s)const{return tie(send,src)<tie(s.send,s.src);}\n};\nstruct Slant{\n  const World&w;const Config&p;\n  int voter[7]{},start[14]{},target[14]{},end[7]{},sendtime[7]{},qs[7][7]{},qcount[7]{};\n  int previous[7][7]{},opening[7][7]{},room[7][7]{},joined[7][7]{}; int queued=0;\n  int mask[7]{},vsize[7]{},voters[7]{},ack[7]{},done[7]{};\n  int wire[2][7][4]{};int firstT[2][7]{};int fees[7]{};int fires=0, marks[2]{}, symbols[2]{}, raw[2]{}, fee[2]{}, widths[2][7]{}, shortcut=0, unanimous=0, recoveries=0;\n  int localClaim(int i)const{return (symbols[0] & (1<<i)) || (symbols[1] & (1<<i));}\n  int deliveredMask(const int *arr,int i)const{\n    int result=0;\n    FOR(j,w.live)for(int k=0;k<=((w.dual>>j)&1);k++)if((arr[k]>>j&1)&&(w.mask[j][k]>>i&1))result|=1<<j;\n    return result;\n  }\n  bool advertised(int i)const{return (w.live&1)&&(!((w.m==W)&&(w.F&1))||(w.A>>i&1));}\n  bool dualprefix=false;bool err=false;int x5dual=0;int rows=0,prefix=0,x6=0,x5=0;\n  vector<Link>q[7];\n  Slant(const World&world,const Config&params):w(world),p(params){}\n  int sentBytes=0,sentPackets=0;\n  void send(int i,int t,int size,bool vote,int m,int selected=0){\n    int&upl=end[i];upl=max(t,upl);FOR(j,m)if(j!=i){\n     int billed=size;\n     if(p.packetMode){\n       int body=size-66;\n       if(previous[i][j]>t&&room[i][j]>=body){\n          room[i][j]-=body;billed-=66;joined[i][j]++;queued++;\n       }else{\n          previous[i][j]=opening[i][j];opening[i][j]=upl;room[i][j]=1448-body;\n       }\n     }\n     sentPackets++;sentBytes+=billed;upl+=80*billed;q[j].push_back({upl,billed,i,vote,selected,t});\n    }\n  }\n  const Stamp* traceptr=nullptr;\n  int restricted[7]{},used=0;\n  void decide(){\n    int f=w.m==H?0:w.F,a=w.m==H?127:w.m==C?0:w.A;\n    auto&st=stamp.at(stkey(p.phase,w.m,f,a,136));traceptr=&st;\n    FOR(i,w.live){\n      start[i]=st.send[i]+(i==5?p.marker5:0);target[i]=st.vote[i];\n      if(st.dyn[i]){\n        rows|=1<<i;\n        if(i==4||i==5||(i==2&&(st.dyn[i]&64)&&(st.dyn[i]&2)))prefix|=1<<i;\n      }\n      if(i==6&&start[i]>51301600){\n        if(target[i]==1)start[i]+=p.d1;\n        if(target[i]==2)start[i]+=p.d2;\n      }\n      if(w.dual>>i&1){start[i+7]=start[i];target[i+7]=target[i];}\n    }\n  }\n  struct Out{int t,sz,copy;bool vote;bool symbol=false;};\n  void first(int i){\n    if(!i&&!p.mode)return;\n    vector<Out>out;int dual=(w.dual>>i)&1;\n    for(int k=0;i&&k<=dual;k++){\n      int rec=i+7*k,vote=target[rec];\n      int nh=0,cut=0,part=0,vcover=0;bool found=false;int batch=p.h[i].n-(p.altSkip==2 && dual&&p.h[i].n==4);\n      if(k&&p.nalt[i])batch=p.nalt[i];\n      for(int r=0;r<batch;r++){\n        if(k&&r==3&&p.altSkip)break;int at=p.h[i].k[r],cap=p.h[i].cap[r];\n        if (k){\n         if(r==1 && p.altMiddle)at+=p.altMiddle;\n         if(r==batch-1){at+=p.endStep;if(p.altTail)cap=p.altTail;if(p.receiver==5&&i==5){at=24;cap=4;}}\n         if(r==0 && p.alt6&&i==p.pref) at=p.alt6;if(r==0 && p.altCap) cap=p.altCap;if(r==0 && p.altFirst) at=p.altFirst;\n         if(p.fbCap)cap=min(cap,p.fbCap);\n         if(r==0&&p.af[i])cap=p.af[i];\n         if(r==1&&p.am[i])cap=p.am[i];\n         if(r==2&&p.at[i])cap=p.at[i];\n         if(r==1&&p.aid[i])at=p.aid[i];\n         if(r==2&&p.aid[i])at=p.aid[i]+7;\n        }\n        if(k&&p.nalt[i]==2){\n           if(r==0)cap=p.twohead[i]?p.twohead[i]:p.altCap;\n           if(r==1){at=p.twoat[i];cap=p.twocap[i];}\n        }\n        const Cut&ec=p.split[k][i][r];\n        if(ec.when)at=ec.when;\n        if(ec.whole>=0)cap=ec.whole;\n\n        int nfrag=0;\n        int miss=(p.mix[k][i][r]?max(1,at-max(1,cut)-cap):0);\n        int cap0=cap;\n        cap-=p.drop[k][i][r];\n        int lim=p.mix[k][i][r]?at-max(1,cut):r>=2?8:cap0;\n        if(!k&&p.adHoc[i][r])lim=p.adHoc[i][r];\n        if(k&&p.altLen[i][r])lim=p.altLen[i][r];int a=max(cut,at-lim);\n        vector<int>vals;\n        for(int j=a;j<at;++j)vals.push_back(w.votes[i][j]);\n        if(!k&&r==1&&p.borrow[i]){\n           int limit=p.h[i].k[0]-p.h[i].cap[0];\n           for(int j=1;j<limit&&j<=p.borrow[i];j++)vals.push_back(w.votes[i][j]);\n           cap=at-cut-p.drop[k][i][r];\n        }\n        if(!k&&r==1&&p.ownMiddle[i])cap=p.ownMiddle[i];cut=at;sort(vals.begin(),vals.end());\n        bool use=(p.carrier>>i&1)&&!k&&r==2&&vals.size()==7&&p.partials>=2;\n        int n=p.mix[k][i][r]?min(p.mix[k][i][r],int(vals.size())):use?p.partials:0;\n        int full=vals.size()-n;\n        if(n&&cap<vals.size()){\n          int na=cap-full+(use?1:0);\n          if(na<=0)abort();\n          int base=64*na/n, extra=64*na%n;\n          int pos=0;int skip=p.highest[i][r]?0:full;\n          for(int x:vals){\n             int rank=pos++;\n             if(x==w.val[vote]){\n               if(rank<skip||rank>=skip+n)found=true;else part=base+(rank-skip<extra)-(rank>=skip+na?p.gap:0);\n             }\n          }\n          nh+=full;\n          vals.erase(vals.begin()+skip+na,vals.begin()+skip+n);\n        }else{\n          if(vals.size()>cap)vals.resize(cap);\n          nh+=vals.size();found|=find(vals.begin(),vals.end(),w.val[vote])!=vals.end();\n        }\n        int mod=r==0?6:r==1?(batch==2?(vals.size()==1?2:4):(vals.size()==1?4:7)):(vals.size()==1?6:43);\n        bool bonus=batch==4&&!k&&r>=2;\n        if(bonus&&!p.compressed4)mod=1;\n        int size=72+(bonus&&!p.compressed4)+(bonus?p.extraCost:0)+(p.fragWire&&nfrag?64*int(vals.size()):comb(vals,mod));\n        \n        if(vals.size()==1&&mod==6&&size==135){\n           int rem=(vals[0]>>15)%6;\n           int b=r==0?232+rem:(rem<3?244+rem:rem==5?126:251+rem);\n           if(useWide(p.wide,b))size+=1;\n        }\n        if(k&&batch==2&&r==1&&p.sparse){\n        long long rank=0;int ix=0;\n        for(int x:vals){int h=(x>>15)+ix++;long long c=1;for(int p=1;p<=ix;p++)c=c*(h+1-p)/p;rank+=c;}\n        if(rank%4>=2)size+=p.sparse;\n      }\n        if(nfrag)size+=p.fragBill+ec.bytes*nfrag;\n        int t=T0+(at-1)*CPU+(i==5?p.marker5:0); if(!k&&p.edge[i][r])t+=p.edge[i][r];\n        wire[k][i][r]=size;out.push_back({t,size,k,false});\n      }\n      int vs=(vote==i&&!k)||found||((p.direct>>i)&1)?72:135+((w.val[vote]>>23)>=125);\n      \n      if(vs==136&&useWide(p.wide,w.val[vote]>>23))vs=135;\n      if(vs==135&&((w.val[vote]>>23)==p.tiny)&&((w.val[vote]>>15)&255)<125)vs=134;\n      if(vs==136&&p.wide==7)vs=135;\n      if(vs>=135&&p.wide==8)vs=134;\n      if(part&&vs>72)vs=min(vs,72+(part==48&&!p.twoBytes?0:p.suffixBill)+64-part+p.ns);\n      if(rows>>i&1)vs=((p.dyn?!(prefix>>i&1):p.stub==i||p.open)?72:72+2*(32-nh-(p.usePrefix?vcover:0)));if((rows>>i&1)&&p.forceForm&&(p.forceForm>>i&1)&&!(prefix>>i&1))vs=136;if(p.shorten&&(prefix>>i&1)&&((named(i)&1)||(p.shortmask>>i&1)))vs=72;if(!(rows>>i&1)&&vote==i&&!k&&(p.ownmask>>i&1))vs=71;if((p.blank>>i&1)&&(rows>>i&1)&&!(prefix>>i&1)&&named(i)==p.blankAt)vs=71;if(p.preco>=2&&i==5&&(rows&32)&&(prefix&32)&&named(i)==124)vs=71;bool row=rows>>i&1;\n      bool unmarkedOwn=(vote==i&&!k);\n      bool mark=p.sym&&i&&vote==0&&!row;\n      bool fire=!p.withoutSymbol&&mark&&i==p.sym&&traceptr->ads[i][0]==0&&(vs>90||p.allowHint);\n      if(mark&&!advertised(i))abort();\n      if(!p.marked&&mark&&!k&&i==1&&traceptr->ads[i][0]==0&&start[rec]!=51301600)abort();\n      \n      int flag=1<<i;\n      if(fire){symbols[k]|=flag;++fires;}\n      else if(mark)marks[k]|=flag;\n      else if(!row)raw[k]|=flag;\n      int longwidth=135+((w.val[vote]>>23)>=125);\n      if(!p.lostswap&&longwidth==136&&useWide(p.wide,w.val[vote]>>23))longwidth=135;\n      int b=w.val[vote]>>23;\n      bool available=(b<125||useWide(p.wide,b));\n      bool unmarkShort=(b>=p.splitAt&&available);\n      int marklong=135+!(!unmarkShort&&available);\n      int unmarklong=(p.codec&4)?136-int(unmarkShort):longwidth+p.backupfee;\n      int restored=(p.codec&16)?marklong:unmarklong;\n      if(p.codec&32)restored=min(marklong,unmarklong);\n      int billed=vs;\n      if(p.sym&&!row){\n        if(fire)billed=p.symsize;\n        else if(mark)billed+=p.markfee==2 || (p.markfee==1 && i==1);\n        else if(unmarkedOwn)billed+=p.ownfee;\n        else if(p.backupfee)billed=(vs>=135?longwidth:vs)+p.backupfee;\n        if(!fire&&!mark&&!unmarkedOwn){\n          if(vs>=135&&(p.highmask>>i&1))billed=unmarklong;\n          if(vs==72&&(p.codec&1)&&(p.hintmask>>i&1))billed=vs;\n          if(vs==88&&(p.codec&2))billed=vs;\n        }\n        if(mark&&!fire&&vs>=135)billed=marklong;\n        if(!fire&&billed>vs)fee[k]|=flag;\n      }\n      if(!k&&p.holdAt[i]&&mark&&traceptr->ads[i][0]==0){\n        bool act=p.useHold==0 || (p.useHold==1&&billed>90) || (p.useHold==2&&billed<=72) || (p.useHold==3&&billed>72);\n        if(act){\n          start[i]+=p.holdAt[i];\n          if(dual)start[i+7]+=p.holdAt[i];\n        }\n      }\n      firstT[k][i]=start[rec];widths[k][i]=billed;\n      vsize[i]=billed;\n      out.push_back({start[rec],billed,k,true,fire});\n      if(fire&&p.restore)out.push_back({start[rec]+((!p.lateRestore||(traceptr->ads[i][1]!=2))?p.delay:120000),restored,k,true});\n    }\n    if(p.mode)EACH(j)if(traceptr->echo[i][j])\n      out.push_back({traceptr->echo[i][j]+p.delta,135,-j,false});\n    if(dual||p.mode)sort(out.begin(),out.end(),[](const auto&a,const auto&b){return tie(a.t,a.copy)<tie(b.t,b.copy);});\n    for(auto&o:out)if(o.copy<0)\n      send(i,o.t,o.sz,false,w.m==S?127:w.mask[i][0],o.copy);\n    else send(i,o.t,o.sz,o.vote,w.mask[i][o.copy],o.symbol?7:target[i+7*o.copy]);\n  }\n  void sortFrames(int i) {\n      sort(q[i].begin(),q[i].end(),[&](const Link&a,const Link&b){\n       if(a.send!=b.send)return a.send<b.send;\n       if(p.tieMode&&a.launch!=b.launch)return a.launch<b.launch;\n       return p.tieMode&2 ? a.src>b.src : a.src<b.src;\n      });\n  }\n  int certmask[7]{},extrabyte[7]{},receivedRows[7][7]{},nr[7]{};\n  int named(int i)const{return traceptr->dyn[i];}\n  int swaps=0;int signedChoice[7]{-1,-1,-1,-1,-1,-1,-1}, markcount[7]{};\n  // A candidate roster is credited under exactly one immutable label\n  // per genuine reporter. Order only matters for a self-row ACK byte.\n  int strictKey(int src,int u) const {\n    if(src==6 && !(u&3))return 0;\n    int remain=126&~u;\n    return remain?low(remain):0;\n  }\n  bool prio(int mask,int g)const{\n    if(mask==118)return true;\n    if(mask==122)return g&8;\n    if(mask==110)return (g&12)==12;\n    return false;\n  }\n  bool strictAllowed(int src,int g)const{\n    int u=named(src);if(!src)return false;\n    if(g==u)return true;\n    if(p.newer&&(u==118||u==122||u==110)){\n      if(src==1)return !(g&(126^u))&&prio(u,g);\n      if(src==5||src==6)return !(g&(126^u))&&(src==6||!(g&64));\n    }\n    if(src==1&&u==122)return !(g&4);\n    if(src==6&&u==122)return !(g&4);\n    if(src==5&&u==122)return !(g&4)&&!(g&64);\n    if(src==2&&u==124)return !(g&2);\n    if(src==6&&u==121)return !(g&2); if(src==5&&u==124)return g==61;\n    if(src==6&&u!=124&&!(u&2))return false;\n    if(src==p.star0&&u==124)return !(g&1);\n    if(src==1)return (u==62&&!(g&64)) ||\n      (p.triangle&&u==94&&(g==31||g==62));\n    int key=strictKey(src,u);\n    if((src==5||src==6)&&(key==1||key==2||(p.newer&&(key==3||key==4))))return false;\n    if(src==6)return key&&!((g|u)>>key&1);\n    if(src==5)return key&&key!=6&&!(u&1)&&!(g&64)&&!((g|u)>>key&1);\n    return false;\n  }\n  bool supports(int i,int v,int r,int g,int x,bool unresolved=false)const{\n    int aux=0;\n    if(!(g&1)){\n      int origin=(g&2)?1:2;\n      if(x==origin&&(r&g&(1<<origin))&&(i==origin||(w.mask[origin][0]>>i&1))){\n        int u=named(origin);\n        if(origin==1&&(u==94||u==122||u==118||u==110))aux=1;\n        if(origin==2&&u==124)aux=1;\n      }\n    }\n    if(cnt(g)!=5||cnt(v&g)+aux<3||g&~(v|r))return false;\n    if((g&1)&&(!advertised(i)||x!=0))return false;\n    FOR(j,g&~v){\n      int u=named(j);\n      if(cnt(u)!=5||!j) return false;\n      int t=p.sponsor;\n      if(!(u>>t&1)||t==j)t=p.sponsor2;\n      bool loc=(u>>t&1)&&p.crossOn&&(p.crossMask>>j&1);\n      bool restricted=loc&&(p.freeMask>>j&1);\n      if(j==2&&!(u&2)&&!(p.freeMode&2))restricted=false;\n      if(j==1&&!(u&8))restricted=false;\n      bool freeLocal=restricted&&((g>>t&1)||p.loosen);\n      if((p.freeMode&16)&&u==124&&j==5)restricted=freeLocal=false;\n      if(freeLocal&&t==i&&(v>>t&1)) continue;\n      bool ok=strictAllowed(j,g);\n      if((j==5||j==6)&&prio(u,g)&&(g&3)==3&&!(v&2))ok=false;\n      if(j==6&&u==121&&(g&1)&&(g&4)&&!(v&4))ok=false;\n      if(j==5&&u==124&&g!=124&&!(v&4))ok=false;\n      if(restricted&&!(g>>t&1))return false;\n      if(ok)continue;\n      if(!p.singles||j==1||j==6||(j==2&&(u&1)))return false;\n      int k=high(127^u);\n      if((p.pick>>k&1)&&!(u&2)&&(u&1))k=1;\n      if((p.pick&128)&&!(u&4)&&(u&1)&&(u&2))k=2;\n      if((p.pick&256)&&!(u&8)&&(u&1)&&(u&6)==6)k=3;\n      if(g>>k&1)return false;\n      if(restricted&&!(g>>t&1))return false;\n      if(!unresolved&&(g&~v)==(1<<j))continue;\n      if((p.freeMode&1)&&unresolved)return false;\n      if(p.freeMask)return false;\n      if(!loc || !(v&g&(1<<i)) || (j==2&&!(u&2)) || t!=i) return false;\n    }\n    return true;\n  }\n  int strictRegular(int i,int v,int r,int x)const{\n    if(cnt(v|r)<5||cnt(v)<(p.triangle?2:3)||!(1<<i&(v|r)))return 0;\n    if(cnt(v)>=5){\n       int head=v;while(cnt(head)>5)head^=1<<high(head);\n       if(supports(i,v,r,head,x))return head;\n    }\n    if(cnt(v|r)<=5)return supports(i,v,r,v|r,x)?v|r:0;\n    for(int j=0;j<nr[i];j++){\n      int u=named(receivedRows[i][j]);\n      if(supports(i,v,r,u,x))return u;\n    }\n    // The remaining enumeration can only choose a non-named row,\n    // already charged the one-byte alternative ACK.\n    static const int all[]={31,47,55,59,61,62,79,87,91,93,94,103,107,109,110,115,117,118,121,122,124};\n    for(int g:all)if(supports(i,v,r,g,x))return g;\n    return 0;\n  }\n  int relayReady=0, relayLong=0, viaRelay=0, afterSymbol=0, noClaim=0;\n  int relayVotes[7]{}, relayC[7]{};\n  // Compact ACKs of marked followers require a matching explicit positive\n  // from 0 and either the explicit mark or the deferred endorsement of 1.\n  // A one-byte compact ACK at 2 or 6 is distinct from a one-byte roster.\n  void relayCheck(int i,int matching,int marked,int claimed) {\n    if(!p.generalRelay||i<2||!((marks[0]|marks[1])>>i&1))return;\n    if((matching&1) && ((marked|claimed)&2))relayReady|=1<<i;\n    else {relayLong|=1<<i;extrabyte[i]=1;}\n  }\n  bool relayedReturn(int i, int ackmask) {\n    if(!p.generalRelay||i<2||!relayVotes[i])return false;\n    int k=1<<i;\n    int c=ackmask & relayReady & relayVotes[i];\n    if(cnt(c)<3 || cnt(c|k|1)<5 || cnt(c|k|2)<5)return false;\n    relayC[i]=c;viaRelay|=k;\n    return true;\n  }\n  void markedSecond(int i){\n    int seen=(1<<i), t=0, dl=0;\n    bool selfRow=(rows>>i&1);\n    if(selfRow)receivedRows[i][nr[i]++]=i;\n    if(advertised(i))seen|=1;\n    int votes[3]{};\n    FOR(j,w.live&~rows)votes[target[j]]|=1<<j;\n    sortFrames(i);\n    // A local decision can precede the fifth confirmation. A receiver\n    // which heard every one of seven positives can finish immediately.\n    if (w.m==W&&advertised(i)&&votes[0]==127) {\n      int complete=seen, down=0, reply=0;\n      for (auto &msg:q[i]) {\n        down=max(down,msg.send)+80*msg.sz;\n        if (msg.value<0)continue;\n        reply=max(reply,down)+CPU;\n        if(!msg.vote)continue;\n        if(msg.value!=7||(msg.src==1&&(!i||(marks[0]&124)==124)))\n          complete|=1<<msg.src;\n        if(complete==127){done[i]=reply+LAT;break;}\n      }\n    }\n    // State symbols reach primary as a raw positive; all other\n    // observers require the full vote before using that mark.\n    int seenClaim=0;\n    for(auto &mi:q[i]){\n      dl=max(dl,mi.send)+80*mi.sz;\n      if(mi.value<0)continue;\n      t=max(t,dl)+CPU;\n      if(!mi.vote)continue;\n      if(mi.value==7){\n        seenClaim|=1<<mi.src;\n        if(i&&p.promote==0)continue;\n        if(!i)seen|=2;\n      }\n      if(mi.value!=7)seen|=1<<mi.src;\n      if(mi.src==1&&(symbols[0]&2)&&mi.value!=7&&!(w.dual&2)) {\n        afterSymbol++;\n        if(!(seenClaim&2))noClaim++;\n        if(p.codec&64)seenClaim|=2;\n      }\n      int r=rows&seen;\n      if(r>>mi.src&1)receivedRows[i][nr[i]++]=mi.src;\n      // These flags use only already received messages. A provisional\n      // confirmation omits its sole permitted consumer, participant 6.\n      int result=-1;\n      if((p.relay>>i&1)&&!(seen&64)&&!restricted[i]){\n        if(i==3 && named(3)==124 && (seen&60)==60 &&\n           (votes[2]&20)==20 && named(5)==124 && vsize[4]<=p.threshold4)\n           restricted[3]=t+LAT;\n        if(i==2 && target[2]==1 && (seen&54)==54 && (votes[1]&54)==54)\n           restricted[2]=t+LAT;\n      }\n      for(int m=0;m<3;m++){\n        if(m!=target[i]&&!selfRow)continue;\n        int v=votes[m]&seen;\n        int g=strictRegular(i,v,r,m);\n        if(!g&&p.promote&&i&&m==0&&(seenClaim&2)&&!(v&2)&&advertised(i)&&((r|v)>>i&1)){\n          int pos=v&124;\n          if(cnt(pos)>=2 && cnt((r|pos|2)&126)>=5){\n            for(int b=6;b>=2;b--){\n              int q=126^(1<<b);\n              if((p.promote==1||p.promote==3)&&selfRow&&named(i)!=q) continue;\n              if((p.promote>=3)&&cnt(q&pos)<3) continue;\n              if(supports(i,pos|2,r,q,0,true)){g=q;break;}\n            }\n          }\n        }\n        if(g){\n           if(w.m==W&&(w.A>>i&1)&&!i&&cnt(seen)<6&&seen==v)continue;\n           result=m;certmask[i]=g;break;\n        }\n      }\n      if(result<0&&i!=0&&target[i]!=0&&!selfRow&&!(marks[0]>>i&1)){\n         int v=votes[0]&seen&126&~(1<<i);\n         int peers=v&(marks[0]|seenClaim);\n         if(cnt(peers)>=4){\n            while(cnt(peers)>4)peers^=1<<high(peers);\n            result=0;certmask[i]=peers|(1<<i);\n            extrabyte[i]=1+p.signcost;\n            markcount[i]=cnt(peers);swaps|=1<<i;\n         }\n      }\n      if(result>=0){\n        ack[i]=t+LAT;signedChoice[i]=result;\n        if(p.generalRelay&&i>=2&&!selfRow) {\n          if(result==target[i])\n            relayCheck(i,seen&votes[result],seen&marks[0],seenClaim);\n          // A switch has a frozen, contrary positive. Its own identity\n          // is the only possible k missing from the four explicit marks.\n          int k=1<<i, peers=124&~k;\n          if((swaps&k)&&result!=target[i]&&certmask[i]==124&&\n              (seen&votes[result]&marks[0]&peers)==peers)\n            relayVotes[i]=peers;\n        }\n        if(restricted[i])ack[i]=max(ack[i],restricted[i]+p.upgrade);\n        if(selfRow&&certmask[i]!=named(i))extrabyte[i]=1;\n        return;\n      }\n    }\n  }\n  void second(int i){\n    if(p.marked&&(w.m==C||w.m==W)){markedSecond(i);return;}\n\n    int t=0,dl=0;\n    int v=(1<<i),other=0;\n    if((w.live&1)&&(!((w.m==W)&&(w.F&1))||w.A>>i&1)){\n      if(target[i]==0)v|=1;else other=1;\n    }\n    sortFrames(i);\n    bool callback=false;int symbol=0;\n    int endorsers=p.sym?deliveredMask(marks,i):0;\n    for(auto &mi:q[i]){\n      dl=max(dl,mi.send)+80*mi.sz;\n      if(callback && dl>=ack[i]-LAT+((p.tieMode&4)!=0)){t+=CPU;callback=false;}\n      if(mi.value<0)continue;\n      t=max(t,dl)+CPU;\n      if(!mi.vote)continue;\n      if(mi.value==7&&i)symbol|=1<<mi.src;\n      else if((mi.value==7?0:mi.value)==target[i])v|=1<<mi.src;else other|=1<<mi.src;\n      if(mi.src==1&&(symbols[0]&2)&&(w.mask[1][0]>>i&1)&&!(w.dual&2)&&i&&mi.value!=7){\n        afterSymbol++;\n        if(!(symbol&2))noClaim++;\n        if(p.codec&64)endorsers|=2;\n      }\n      if(symbol&& !target[i] && (v|symbol)==127 && advertised(i) && (endorsers&124)==124){\n        shortcut|=1<<i;done[i]=t+LAT;\n        if(!ack[i]){ack[i]=t+LAT;relayCheck(i,v,v&endorsers,symbol);}\n        break;\n      }\n      if(v==127){unanimous|=1<<i;done[i]=t+LAT;if(!ack[i])ack[i]=t+LAT;break;}\n      bool need=cnt(v)>=5;\n      bool complete=w.m==H||w.m==S||w.m==W&&(w.A>>i&1);\n      if(!other&&complete&&need&&!(p.dyn&&((v|other)&rows)))need=cnt(v)>=(i==0?6:5);\n      if(w.m==S&&((w.F&(p.mode?p.expedited:((1<<p.secondary)|p.alt)))&&((w.B>>i&1))||(w.dual>>i&1)))need=false;\n      \n      if(!ack[i]&&need){ack[i]=t+LAT;callback=true;relayCheck(i,v,v&endorsers,symbol);}\n    }\n  }\n  int pubdone[7]{},ready[7][7]{},echoend[7]{},maxready=0,maxend=0,maxdeal=0,late=0,late2=0;\n  void third(int i){\n    sortFrames(i);\n    int dl=0,heard[7]{};\n    EACH(j)if(j)heard[j]=i==j?1:traceptr->echo[i][j]?2:0;\n    for(auto &m:q[i]){\n      dl=max(dl,m.send)+80*m.sz;\n      if(m.value>=0)continue;\n      echoend[i]=dl+LAT;\n      int d=-m.value;\n      if (++heard[d]==5)ready[i][d]=dl+LAT;\n    }\n  }\n  void finish(){\n    FOR(i,w.live){\n      vector<array<int,2>>msgs;\n      EACH(j)if(ready[i][j])msgs.push_back({ready[i][j],-j});\n      if(ack[i])msgs.push_back({ack[i],target[i]});\n      if(restricted[i])msgs.push_back({restricted[i],7});\n      sort(msgs.begin(),msgs.end());\n      for(auto [t,v]:msgs)if(v<0){\n        maxready=max(maxready,t);\n        send(i,t,135,false,w.m==S?127:w.mask[i][0],v);\n        maxend=max(maxend,end[i]);\n      }else{\n        if(t<end[i])late++;\n        if(v==7){send(i,t,p.relayWidth,true,w.mask[i][0],7);continue;}\n        fees[i]=71+max(extrabyte[i],((p.ack|p.blank|p.ownmask)>>i&1));send(i,t,fees[i],true,w.mask[i][0],v);\n      }\n    }\n  }\n  int run(){\n    decide();\n    if(err)return 500000000;FOR(i,w.live)first(i);\n    FOR(i,w.live)second(i);\n    if(p.marked&&(w.m==C||w.m==W)){\n       FOR(i,w.live)target[i]=signedChoice[i];\n       int dest=target[low(w.hon)];\n       FOR(i,w.hon)if(target[i]!=dest||target[i]<0)err=true;\n       if(err)return 500000000;\n    }\n    if(p.mode)FOR(i,w.live)third(i);\n    EACH(i)q[i].clear();\n    if(p.mode)finish();else FOR(i,w.live)if(ack[i]){send(i,ack[i],71+((p.ack>>i)&1)+int((rows>>i&1)&&p.rowtype&&i==p.stub&&target[i]==p.secondary),true,w.mask[i][0]);}\n    int best=0;\n    FOR(i,w.hon){\n      if(!done[i]){\n        int ackmask=ack[i]?1<<i:0,v=!!ack[i],dl=0,t=0,readycount=ready[i][i]?1:0,callback=0;\n        sortFrames(i);\n        for(auto &m:q[i]){\n         dl=max(dl,m.send)+80*m.sz;\n         if(m.value<0){\n           if(m.value==-i&&++readycount==5){\n             maxdeal=max(maxdeal,dl+LAT);\n             if(t)late2++;\n             t=max(t,dl)+20000;\n           }\n           continue;\n         }\n         t=max(t,dl)+CPU;\n         if(p.marked&&(w.m==C||w.m==W)){\n          if(m.value==7){\n             int g=m.src==2?118:124;\n             if(i!=6 || (rows&64) || !ack[i] || certmask[i]!=g || target[i]!=(m.src==2?1:2))continue;\n             used|=1<<m.src;\n          }\n          assert(target[i]==target[m.src]);ackmask|=1<<m.src;\n          if(relayedReturn(i,ackmask)){done[i]=t+LAT;break;}\n          if(cnt(ackmask)>=5&&((p.local&&ack[i])||cnt(ackmask&~rows&~swaps)>=3)){done[i]=t+LAT;break;}\n         }else if(target[m.src]==target[i]&&++v==5){done[i]=t+LAT;break;}\n        }\n      }\n      if(!done[i])return 500000000;\n      best=max(best,done[i]);\n    }\n    return best+INIT;\n  }\n};\n\nstruct Results {int t[4]{}; int score()const{return (2*t[0]+t[1]+t[2]+t[3])/5;}};\n",
+      "sha256": "d09739824848e6db7bedd1aa2eb0ee4c9aacad34aa44d91a530bc34f57fd6069"
+    },
+    "opening.py": {
+      "text": "\"\"\"Nominal opening schedules and ordinary local decisions for seven actors.\n\nTime is in nanoseconds. The traces describe the packets in this model.\nAll labels are bit masks. The decision function takes a local identity,\nan ordered stream and the protocol variant, never the delivery schedule.\n\"\"\"\nfrom itertools import combinations\nfrom pathlib import Path\n\nP = 194500\nSTEP = (0, 7, 7, 9, 10, 8, 8)\nLATENCY = 50_000_000\nALL = 127\nH,C,W,S = range(4)\nPLANS = {\n    'piv255': (\n        (0, 99000, 94000, 90500, 96000, 95000, 93500),\n        (0, 195000, 179500, 177000, 182500, 183500, 183500),\n        (145, 136, 157, 168, 144, 138, 141), True),\n\n}\n\ndef members(mask):\n    return [i for i in range(7) if mask >> i & 1]\n\ndef schedules():\n    yield H,0,ALL\n    for x,y in combinations(range(7),2):\n        pair=(1<<x)|(1<<y)\n        yield C,pair,0\n        for others in range(1,ALL):\n            if not others & pair and others != ALL ^ pair:\n                yield W,pair,others | pair\n                yield S,pair,others | pair\n\ndef deliveries(mode,pair,audience,D,FLOOR,WIDTH):\n    live=ALL ^ pair if mode==C else ALL\n    inbound=[[] for _ in range(7)]\n    for src in members(live):\n        split=bool(mode==S and pair >> src & 1)\n        regular=audience if mode in (W,S) and pair >> src & 1 else ALL\n        other=(ALL ^ audience) | pair\n        if not src:\n            messages=[(80500,other,136,'A')] if split else []\n            messages.append((P,regular,WIDTH[src],'A'))\n        else:\n            offset=D[src]-40000 if split else 0\n            start=FLOOR[src]+offset+(120000 if split else 0)\n            messages=[(D[src]+offset,ALL if split else regular,135,t) for t in 'DE']\n            messages.append((start,regular,WIDTH[src],'A'))\n            if split:\n                messages.append((start,other,136,'A'))\n        end=0\n        for release,recipients,size,tag in messages:\n            end=max(end,release)\n            for dst in members(recipients & ~(1<<src)):\n                end+=80*size\n                inbound[dst].append((end,src,tag,size))\n    for dst in members(live):\n        stream=[]\n        echoes=[0]*7\n        end=0\n        for arrival,src,tag,size in sorted(inbound[dst]):\n            end=max(end,arrival)+80*size\n            if tag=='D':\n                echoes[src]=end+LATENCY\n            elif tag=='A':\n                stream.append((end,src,tag))\n        if dst:\n            marker=21600+40000*(STEP[dst]-1),dst,'H'\n            stream.append(marker)\n            if mode==S and pair >> dst & 1:\n                stream.append(marker)\n        yield dst,sorted(stream),echoes\n\ndef choice(i,stream,later,rotate):\n    if not i:\n        return 0,0,0\n    order=[]\n    marker=False\n    for k,(_,src,tag) in enumerate(stream,1):\n        if tag=='H':\n            marker=True\n        elif src not in order:\n            order.append(src)\n        if not order:\n            if i in (1,2):\n                return i,0,k\n            if i==6:\n                return 0,124,k\n            continue\n        a=order[0]\n        if a==0:\n            return 0,0,k\n        if len(order)==1:\n            if i==1 and a==6:\n                return 1,0,k\n            if i==1 and 2<=a<=5:\n                return 0,126^(1<<a),k\n            if i in (2,5) and marker and a==1:\n                return 1,0,k\n            if i==6:\n                return 0,121 if a==1 else 126^(1<<a),k\n            if i in ((2,3) if rotate else (2,5)) and a==6:\n                return 0,62,k\n            if i==5 and marker and a in (2,4):\n                return 0,124,k\n            continue\n        b=order[1]\n        if b==0:\n            if i==1:\n                return 1,0,k\n            if a==1 and i in (2,5):\n                return 0,124,k\n            if len(order)>2:\n                z=order[2]\n                if z==1 or (z==2 and (i!=5 or a<=2)):\n                    return z,0,k\n                return 0,0,k\n        elif len(order)>2:\n            ok=[u for u in (0,1,2) if u==i or u in order]\n            if ok:\n                return ok[0],0,k\n        if len(order)!=2:\n            continue\n        g=ALL ^ (1<<a) ^ (1<<b)\n        if later:\n            if i in (3,4) and a==1 and b==i-1:\n                return 1,0,k\n            if marker:\n                if i==2 and (b==6 or (a,b)==(5,1)):\n                    return 0,g,k\n            elif i==2 and a==1 and b in (3,4):\n                return 0,g,k\n            elif i==3 and (a,b) in ((1,4),(5,4)):\n                return 0,g,k\n            elif i==4 and (a,b)==(1,5):\n                return 0,g,k\n        if marker:\n            continue\n        if i==3 and (a,b)==(1,5):\n            return 0,g,k\n        reserve=i==2 and 1 not in order and 6 not in order and b<a\n        fourth=i==4 and 5 in order and (a,b)!=(1,5) and 2 not in order\n        fifth=i==5 and (a,b) not in ((3,2),(4,2)) and (not rotate or (a!=6 and (a,b)!=(2,4)))\n        if reserve or fourth or fifth:\n            top=6 if g&64 else 2 if g&4 else max(members(g))\n            left=g^(1<<top)\n            second=2 if left&6==6 else max(members(left))\n            if i in (top,second):\n                return 0,g,k\n    return -1,0,0\n\ndef main():\n    PLANS['rot22'] = PLANS['piv255']\n    for name,(D,FLOOR,WIDTH,later) in PLANS.items():\n        rows=[]\n        cases=0\n        for mode,pair,audience in schedules():\n            cases+=1\n            for dst,stream,echoes in deliveries(mode,pair,audience,D,FLOOR,WIDTH):\n                first=[j for _,j,tag in stream if tag=='A']+[0,0]\n                fields=[mode,pair,audience,dst,*choice(dst,stream,later,name==\"rot22\"),*first[:2],*echoes]\n                rows.append(' '.join(map(str,fields)))\n        assert cases==1282\n        assert len(rows)==8932\n        Path(name+'.dat').write_text('\\n'.join(rows)+'\\n')\n        print(name,cases,len(rows))\n\nif __name__=='__main__':\n    main()\n",
+      "sha256": "7824fd3a7e771ae2e098ad4708cfcdf79cd5a38acd437aff09668956592f8ab0"
+    },
+    "paced.py": {
+      "text": "\"\"\"Derive four tables using observable local prefixes only.\n\nThis enumeration checks the synthetic model and does not prove correctness,\nwhich needs arbitrary schedules, values, message contents, and committee sizes.\n\"\"\"\nfrom collections import Counter\nfrom itertools import product\nfrom pathlib import Path\nimport opening as q\n\ndef decision(dst, prefix, variant):\n    \"\"\"The first available local action. Mark H counts only the local checkpoint.\"\"\"\n    if dst == 0:\n        return 0, 0\n    checkpoint = any(tag == 'H' for _, _, tag in prefix)\n    remote = list(dict.fromkeys(j for _, j, tag in prefix if tag == 'A'))\n    def vote(v):\n        return v, 0\n    def report(a, b):\n        return 0, 127 ^ (1 << a) ^ (1 << b)\n    if not remote:\n        if checkpoint:\n            if dst == 1:\n                return vote(1)\n            if dst == 6:\n                return report(0, 1)\n        return None\n    a = remote[0]\n    if a == 0:\n        return vote(0)\n    if len(remote) == 1:\n        if dst == 1 and a == 6:\n            return vote(1)\n        if checkpoint:\n            if dst in (2, 5) and a == 1:\n                return vote(1)\n            if dst == 2 and a == 6:\n                return vote(2)\n            if variant == 2 and dst == 4 and a == 2:\n                return vote(2)\n        if dst == 6:\n            return report(1, 2) if a == 1 else report(0, a)\n        if dst == 1 and a in (2, 3, 4, 5):\n            return report(0, a)\n        if dst == 2 and a == 1 and not checkpoint:\n            return report(0, 1)\n        if dst in (2, 3) and a == 6:\n            return report(0, 6)\n        if dst == 5 and checkpoint and a in (2, 4):\n            return report(0, 1)\n        return None\n    b = remote[1]\n    if b == 0:\n        if dst == 1:\n            return vote(1)\n        if dst in (2, 5) and a == 1:\n            return report(0, 1)\n        if len(remote) >= 3:\n            t = remote[2]\n            return vote(t if t == 1 or t == 2 and (dst != 5 or a <= 2) else 0)\n    if len(remote) >= 3:\n        for t in (0, 1, 2):\n            if dst == t or t in remote:\n                return vote(t)\n        return None\n    if a == 1 and b == 2 and (dst == 3 or variant == 2 and dst == 4 and checkpoint):\n        return vote(1)\n    if a == 1 and b == 3 and dst == 4:\n        return vote(1)\n    if checkpoint:\n        if dst == 2 and (b == 6 or (a, b) == (5, 1)):\n            return report(a, b)\n        return None\n    if dst == 2 and a == 1 and b in (3, 4):\n        return report(a, b)\n    if dst == 3 and (a, b) in ((1, 4), (1, 5), (5, 4)):\n        return report(a, b)\n    if dst == 4 and (a, b) == (1, 5):\n        return report(a, b)\n    late = dst == 2 and 1 not in remote and 6 not in remote and b < a\n    late |= dst == 4 and 5 in remote and 2 not in remote\n    late |= dst == 5 and a != 6 and (a, b) not in ((2, 4), (3, 2), (4, 2))\n    if not late:\n        return None\n    group = q.members(report(a, b)[1])\n    high = 6 if 6 in group else 2 if 2 in group else max(group)\n    group.remove(high)\n    other = 2 if {1, 2} <= set(group) else max(group)\n    if dst in (high, other):\n        return report(a, b)\n    return None\n\ndef run(variant):\n    d, floor, width, _ = q.PLANS['piv255']\n    phase = min(variant,2)\n    delta = [0, 500, 2000][phase]\n    q.P = 194500 + delta\n    q.STEP = (0, 7, 7, 9, 8 if phase == 2 else 10, 8, 8)\n    d = [x + delta if i > 0 else 0 for i, x in enumerate(d)]\n    floor = [x + delta if i > 0 else 0 for i, x in enumerate(floor)]\n    if variant >= 3:\n        c = list(map(int, Path(\"retime.in\" if variant == 3 else \"sharp.in\").read_text().split()))\n        assert len(c) == 20\n        q.P, d, floor, width = c[0], [0]+c[1:7], [0]+c[7:13], c[13:20]\n    table, count = [], 0\n    checks = Counter()\n    for mode, pair, audience in q.schedules():\n        count += 1\n        for i, stream, echoes in q.deliveries(mode, pair, audience, d, floor, width):\n            # Only the first checkpoint precedes a decision in this model. A\n            # later duplicate in a split copy cannot precede that first event.\n            if variant == 0:\n                vote, group, n = q.choice(i, stream, True, True)\n            else:\n                for n in range(0, len(stream) + 1):\n                    answer = decision(i, stream[:n], phase)\n                    if answer is not None:\n                        vote, group = answer\n                        break\n                else:\n                    raise ValueError((mode, pair, audience, i, stream))\n            first = [src for _, src, tag in stream if tag == 'A'] + [0, 0]\n            table.append([mode, pair, audience, i, vote, group, n, *first[:2], *echoes])\n            if mode in (q.H, q.S) and i:\n                assert n == 1 and vote == 0 and group == 0\n            word = ''.join('H' if tag == 'H' else str(src) for _, src, tag in stream[:n])\n            checks[i, word, vote, group] += 1\n    assert count == 1282 and len(table) == 8932\n    name = ['base', 'first', 'both', 'retime', 'sharp'][variant]\n    Path(name + '.dat').write_text(''.join(' '.join(map(str, r)) + '\\n' for r in table))\n    print(name, count, 'histories', len(table), 'actors', len(checks), 'different chosen prefixes')\n    return table\n\nif __name__ == '__main__':\n    run(0)\n    a = run(2)\n    b = run(3)\n    c = run(4)\n    assert all(x[:7] == y[:7] == z[:7] for x,y,z in zip(a,b,c))\n",
+      "sha256": "9987adabf747613d5103d4aa5896d96c75e0bae00abfc06113d62ccbbb13ea96"
+    },
+    "pairs.cpp": {
+      "text": "#include \"dropconfirm.h\"\n#include <climits>\nConfig current24(){\n auto x=control(1);x.h[5].cap[3]=5;x.mix[0][5][3]=0;\n x.triangle=1;x.local=1;x.ownmask=6;x.newer=x.singles=1;\n x.h[1]=Plan(7,15,22,6,8,7);x.h[4]=Plan(10,18,24,9,8,6);x.crossOn=1;x.crossMask=127;x.pick=124;x.sponsor=3;x.sponsor2=4;\n x.freeMask=62;x.loosen=1;x.generalRelay=1;addCoverage(x);return x;\n}\nConfig ss25d(){\n auto x=current24(); x.codec=31;x.wide=9;x.hintmask=52;\n FOR(i,126){x.nalt[i]=2;x.split[1][i][1].when+=3;}\n x.sparse=2;return x;\n}\nConfig tune(Config x,int phase){\n x.h[4]=Plan(8,16,22,7,8,6);x.ownmask=2;x.blank=96;x.preco=2;x.phase=phase;return x;\n}\nstruct Summary{\n long long sum=0,sq=0,win=0,loss=0;\n int lo=0,hi=0,n=0;\n void add(int x){sum+=x;sq+=1LL*x*x;win+=x<0;loss+=x>0;n++;lo=min(lo,x);hi=max(hi,x);}\n double mean()const{return sum/double(n);}\n double error()const{return 1.96*sqrt(max(0.,sq/double(n)-mean()*mean())/(n-1));}\n};\nvoid vary(World&w,mt19937&g,int dist){\n if(!dist)return;\n // Pairwise exchanges retain all validations. Other actors' proposals may arrive\n // somewhat earlier or later, but the transformation does not use any election.\n if(dist==1||dist==2){\n    EACH(i)for(int j=0;j<18;++j){\n       int a=1+g()%31,b=1+g()%31;\n       if(a>b)swap(a,b);\n       bool u=find(w.val,w.val+7,w.votes[i][a])!=w.val+7;\n       bool v=find(w.val,w.val+7,w.votes[i][b])!=w.val+7;\n       if(dist==1?!u&&v:u&&!v)swap(w.votes[i][a],w.votes[i][b]);\n    }\n } else if(dist==3){\n    // Permute ranks of all proposals together toward the top half of a 16-bit band.\n    EACH(i)for(int&v:w.votes[i])v=(v>>1)+(1<<30);\n    for(int&v:w.val)v=(v>>1)+(1<<30);\n } else if(dist==4){\n    EACH(i)for(int&v:w.votes[i])v>>=1;\n    for(int&v:w.val)v>>=1;\n }\n}\n\n\nvoid check(const Config &p) {\n    int histories = 0;\n    mt19937 probe(694023);\n    for (const auto &[id, labels] : stamp) {\n        if (id / 131072 != p.phase) continue;\n        int f = (id >> 8) & 127, a = (id >> 1) & 127, m = (id >> 15) & 3;\n        if (m == H) f = 3;\n        World w(probe,m,f);\n        if (m == W || m == S) {\n            w.A = a;\n            w.B = (a ^ 127) | f;\n            EACH(i) {\n                w.mask[i][0] = f >> i & 1 ? a : 127;\n                w.mask[i][1] = w.dual >> i & 1 ? w.B : 0;\n            }\n        }\n        FOR(i,w.live) {\n            assert(labels.vote[i] >= 0);\n            if (i && (m == H || m == S))\n                assert(!labels.dyn[i] && !labels.vote[i] && labels.send[i] == 51301600);\n        }\n        Slant test(w,p);\n        assert(test.run() < 154000000);\n        ++histories;\n    }\n    assert(histories == 1282);\n}\nint main(int argc,char **argv) {\n    if (argc < 4) return 1;\n    int suites = atoi(argv[1]), seed = atoi(argv[2]), dist = atoi(argv[3]);\n    mt19937 gen(seed), order(seed ^ 2013265921);\n    load(1,\"base\"); load(2,\"both\"); load(3,\"sharp\"); load(4,\"retime\");\n    auto old = ss25d(), first = tune(old,2), paced = tune(old,3);\n    auto target = paced, hints = first;\n    target.h[4] = hints.h[4] = Plan(8,17,24,7,9,7);\n    auto retimed = target;\n    retimed.phase = 4;\n    vector<pair<string,Config>> builds{{\"ss25d\",old},{\"26a\",first},{\"sharp\",target},{\"retime\",retimed}};\n    if(argc>4) {\n        builds.push_back({\"hints\",hints});\n        builds.push_back({\"pacing\",paced});\n    }\n    vector<array<Summary,5>> delta(builds.size()+2);\n    for(auto &[name, plan] : builds) check(plan);\n    for (int j=0; j < suites; j++) {\n        vector<Results> maxima(builds.size());\n        for (int m=0; m < 4; m++) EACH(a) for(int b=a+1; b<7; b++) {\n            World world(gen,m,(1<<a)|(1<<b));\n            vary(world,order,dist);\n            for (int k=0; k<builds.size(); k++) {\n                Slant test(world,builds[k].second);\n                int t = test.run();\n                assert(t<154000000);\n                maxima[k].t[m] = max(maxima[k].t[m],t);\n            }\n        }\n        for(int k=1; k<builds.size(); k++) {\n            for(int m=0; m<4; m++)\n                delta[k][m].add(maxima[k].t[m]-maxima[0].t[m]);\n            delta[k][4].add(maxima[k].score()-maxima[0].score());\n        }\n        for(int prior:{1,3}){\n            auto& row=delta[builds.size()+(prior==3)];\n            for(int m=0; m<4; m++)\n                row[m].add(maxima[2].t[m]-maxima[prior].t[m]);\n            row[4].add(maxima[2].score()-maxima[prior].score());\n        }\n    }\n    cout << fixed << setprecision(2);\n    cout << \"suites \" << suites << \" seed \" << seed << \" distribution \" << dist << \"\\n\";\n    cout << \"variant mean half95 wins ties losses min max H C W S Wmin Wmax Smin Smax Wloss Sloss\\n\";\n    builds.push_back({\"sharp/26a\",target});\n    builds.push_back({\"sharp/retime\",target});\n    for(int k=1;k<builds.size();k++) {\n        auto &e=delta[k][4];\n        cout << builds[k].first << \" \" << e.mean() << \" \" << e.error() << \" \"\n             << e.win << \" \" << suites - e.win - e.loss << \" \" << e.loss << \" \" << e.lo << \" \" << e.hi;\n        for(int m=0;m<4;m++)cout << \" \" << delta[k][m].mean();\n        for(int m:{W,S})cout << \" \" << delta[k][m].lo << \" \" << delta[k][m].hi;\n        for(int m:{W,S})cout << \" \" << delta[k][m].loss;\n        cout << \"\\n\";\n    }\n}\n",
+      "sha256": "2349b35013359c68577866d0cc1731e1a0094ccbf0f810b8a403a56e17081e43"
+    },
+    "robust.h": {
+      "text": "#pragma once\n#include \"dropconfirm.h\"\nusing T=int;\nstruct Params{\n T primary=194500;\n int extra=0,mark=0;\n bool control=false;\n T d[7]{0,99000,94000,90500,96000,95000,93500};\n T a[7]{0,195000,179500,177000,182500,183500,183500};\n T z[7]{145,136,157,168,144,138,141};\n bool read(){\n   if(!(cin>>primary))return false;\n   EACH(i)if(i)cin>>d[i];\n   EACH(i)if(i)cin>>a[i];\n   EACH(i)cin>>z[i];\n   return bool(cin);\n }\n};\nstruct Wire{\n int t,src,kind,sz;\n bool operator<(const Wire&o)const{\n  return t==o.t?src<o.src:t<o.t;\n }\n};\nstruct Stream{\n int len=0,src[13]{},at[13]{},echo[7]{};\n void add(int j,int t){src[len]=j;at[len++]=t;}\n string str()const{\n  string s;\n  for(int i=0;i<len;i++)s+=src[i]==7?'H':char('0'+src[i]);\n  return s;\n }\n};\nconst int hintstarts[7]={0,7,7,9,8,8,8};\nstruct Open{\n Wire msgs[7][32];\n int n[7]{};\n void make(const Params&p,int m,int f,int a){\n   int live=m==C?127^f:127;\n   EACH(i)n[i]=0;\n   FOR(i,live){\n    int split=m==S&&(f>>i&1);\n    int regular=m>=W&&(f>>i&1)?a:127;\n    int other=(127^a)|f;\n    int end=0;\n    auto send=[&](int t,int mask,int size,int kind){\n     end=max(end,t);\n     FOR(j,mask&~(1<<i)){\n      end+=80*(size+p.extra);\n      msgs[j][n[j]++]={end,i,kind,size};\n     }\n    };\n    if(i==0){\n     if(split)send(80500,other,136,2);\n     send(p.primary,regular,p.z[0],2);\n    }else{\n     int offset=split?p.d[i]-40000:0;\n     int start=p.a[i]+offset+split*120000;\n     send(p.d[i]+offset,split?127:regular,135,0);\n     send(p.d[i]+offset,split?127:regular,135,1);\n     send(start,regular,p.z[i],2);\n     if(split)send(start,other,136,2);\n    }\n   }\n }\n void process(const Params&p,int m,int f,int i,Stream&out){\n   auto*arr=msgs[i];\n   int end=0,count=i?1+(m==S&&(f>>i&1)):0;\n   int marker=21600+p.mark+40000*((p.control&&i==4?10:hintstarts[i])-1);\n   sort(arr,arr+n[i]);\n   for(int k=0;k<n[i];k++){\n    auto&r=arr[k];\n    end=max(end,r.t)+80*(r.sz+p.extra);\n    if(!r.kind)out.echo[r.src]=end+50000000;\n    if(r.kind!=2)continue;\n    if(count&&(end>marker||(end==marker&&r.src>i))){\n     while(count>0){out.add(7,marker);count--;}\n    }\n    out.add(r.src,end);\n   }\n   while(count>0){out.add(7,marker);count--;}\n }\n};\nstruct Decision{\n int x=0,g=0,k=0;\n bool operator==(const Decision&q)const{return x==q.x&&g==q.g&&k==q.k;}\n};\nDecision response(const Params&p,int i,Stream&s){\n if(!i)return {};\n if(!p.control){\n   if(i==2&&s.src[0]==1)return {0,124,1};\n   if(i==2&&s.src[0]==7&&s.src[1]==1)return {1,0,2};\n   if(i==2&&s.src[0]==7&&s.src[1]==6)return {2,0,2};\n   if(i==4&&s.src[0]==2&&s.src[1]==7)return {2,0,2};\n   if(i==4&&s.src[0]==1&&s.src[1]==2&&s.src[2]==7)return {1,0,3};\n }\n int seen=0,order[7]{},cnt0=0;\n bool marker=false;\n for(int k=1;k<=s.len;++k){\n   int j=s.src[k-1];\n   if(j==7)marker=true;\n   else if(!(seen>>j&1)){order[cnt0++]=j;seen|=1<<j;}\n   if(!cnt0){\n    if(i==1||(p.control&&i==2))return {i,0,k};\n    if(i==6)return {0,124,k};\n    continue;\n   }\n   int a=order[0],b=order[1];\n   if(!a)return {0,0,k};\n   if(cnt0==1){\n    if(i==1&&a==6)return {1,0,k};\n    if(i==1&&a>=2&&a<=5)return {0,126^(1<<a),k};\n    if((i==2||i==5)&&marker&&a==1)return {1,0,k};\n    if(i==6)return {0,a==1?121:126^(1<<a),k};\n    if((i==2||i==3)&&a==6)return {0,62,k};\n    if(i==5&&marker&&(a==2||a==4))return {0,124,k};\n    continue;\n   }\n   if(!b){\n    if(i==1)return {1,0,k};\n    if(a==1&&(i==2||i==5))return {0,124,k};\n    if(cnt0>2){\n      int v=order[2];\n      if(v==1||(v==2&&(i!=5||a<=2)))return {v,0,k};\n      return {0,0,k};\n    }\n   }else if(cnt0>2){\n    int ok=(seen|(1<<i))&7;\n    if(ok)return {low(ok),0,k};\n   }\n   if(cnt0!=2)continue;\n   int g=127^(1<<a)^(1<<b);\n   if((i==3||i==4)&&a==1&&b==i-1)return {1,0,k};\n   if(marker){\n    if(i==2&&(b==6||(a==5&&b==1)))return {0,g,k};\n    continue;\n   }\n   if(i==2&&a==1&&(b==3||b==4))return {0,g,k};\n   if(i==3&&((a==1&&(b==4||b==5))||(a==5&&b==4)))return {0,g,k};\n   if(i==4&&a==1&&b==5)return {0,g,k};\n   bool rst=i==2&&!(seen&66)&&b<a;\n   bool fourth=i==4&&(a==5||b==5)&&!(a==1&&b==5)&&!(seen&4);\n   bool fifth=i==5&&!((a==3||a==4)&&b==2)&&a!=6&&!(a==2&&b==4);\n   if(rst||fourth||fifth){\n    int top=(g&64)?6:(g&4)?2:high(g);\n    int rem=g^(1<<top),second=(rem&6)==6?2:high(rem);\n    if(i==top||i==second)return {0,g,k};\n   }\n }\n return {-1,0,0};\n}\nstruct Scenario{int m,f,a,z;};\nvector<Scenario> allopens(){\n vector<Scenario> a={{H,0,127,0}};\n EACH(i)for(int j=i+1;j<7;j++){\n  int f=(1<<i)|(1<<j);\n  int z=f&1?(f&2?2:1):0;\n  a.push_back({C,f,0,z});\n  for(int k=1;k<127;k++)if(!(k&f)&&k!=(127^f)){\n   a.push_back({W,f,k|f,cnt(k)==4?0:z});\n   a.push_back({S,f,k|f,0});\n  }\n }\n return a;\n}\nvoid checktable(const Params&p,const string&dest=\"\"){\n auto v=allopens();Open o;\n ofstream file;if(dest.size())file.open(dest+\".dat\");\n int diff=0,rows=0;\n for(auto[m,f,a,z]:v){\n  int live=m==C?127^f:127;\n  o.make(p,m,f,a);\n  FOR(i,live){\n   Stream s;\n   o.process(p,m,f,i,s);\n   auto[x,g,k]=response(p,i,s);\n   int u[2]{},nn=0;\n   for(int l=0;l<s.len&&nn<2;l++)if(s.src[l]!=7)u[nn++]=s.src[l];\n   if(dest.size()){\n    file<<m<<\" \"<<f<<\" \"<<a<<\" \"<<i<<\" \"<<x<<\" \"<<g<<\" \"<<k<<\" \"<<u[0]<<\" \"<<u[1];\n    EACH(t)file<<\" \"<<s.echo[t];\n    file<<\"\\n\";\n   }else{\n    auto&r=stamp.at(stkey(1,m,f,a,136));\n    bool ok=x==r.vote[i]&&g==r.dyn[i]&&(i==0||r.send[i]==51261600+40000*k)&&u[0]==r.ads[i][0]&&u[1]==r.ads[i][1];\n    EACH(t)if(s.echo[t]!=r.echo[i][t])ok=false;\n    if(!ok&&++diff<10)cerr<<m<<\" \"<<f<<\" \"<<a<<\" \"<<i<<\" \"<<s.str()<<\" \"<<x<<\" \"<<g<<\" \"<<k<<\"\\n\";\n   }\n   rows++;\n  }\n }\n assert(rows==8932&&diff==0);\n}\n\nParams reference(){\n Params p;\n for(int i=1;i<7;i++){p.d[i]+=2000;p.a[i]+=2000;}\n p.primary+=2000;\n return p;\n}\n",
+      "sha256": "fcc2460456aeff8867b5d81e1d68eb57e98c3b941a95db95543c6333d2f23493"
+    },
+    "stress.cpp": {
+      "text": "#include \"robust.h\"\nConfig ss25d(){\n auto x=control(1);\n x.h[5].cap[3]=5;x.mix[0][5][3]=0;\n x.triangle=1;x.local=1;x.ownmask=6;x.newer=x.singles=1;\n x.h[1]=Plan(7,15,22,6,8,7);x.h[4]=Plan(10,18,24,9,8,6);\n x.crossOn=1;x.crossMask=127;x.pick=124;x.sponsor=3;x.sponsor2=4;\n x.freeMask=62;x.loosen=1;x.generalRelay=1;addCoverage(x);\n x.codec=31;x.wide=9;x.hintmask=52;\n FOR(i,126){x.nalt[i]=2;x.split[1][i][1].when+=3;}\n x.sparse=2;return x;\n}\nstruct Stats{\n int histories=0,changed=0,missing=0,bad=0,total=0,failures[4]{};\n void show(const string&name){\n  cout<<name<<\" \"<<histories<<\" \"<<changed<<\" \"<<missing<<\" \"<<bad<<\" \"<<total;\n  for(int m=0;m<4;m++)cout<<\" \"<<failures[m];\n  cout<<\"\\n\";\n }\n};\nstruct Baseline{\n Scenario s;\n Stamp stamp;\n};\nvector<Baseline> nominal;\nConfig plan;\n// A model miss includes crossing the horizon and any local action which\n// requires evidence the fast path does not model under the changed prefix.\nint miss(const Stamp&t,int m,int f,int a){\n mt19937 probe(694023+f*2397+a);\n if(m==0)f=3;\n World w(probe,m,f);\n if(m>=W){\n  w.A=a;w.B=(a^127)|f;\n  EACH(i){w.mask[i][0]=f>>i&1?a:127;w.mask[i][1]=w.dual>>i&1?w.B:0;}\n }\n Slant c(w,plan);\n FOR(i,w.live){\n   if(t.vote[i]<0)return 1;\n   if((m==S||m==H)&&i&&(t.vote[i]||t.dyn[i]||t.send[i]!=51301600))return 1;\n   if(i&&t.vote[i]==0&&!t.dyn[i]&&!c.advertised(i))return 1;\n }\n return c.run()>=154000000?2:0;\n}\nvoid assess(Stats&r,const Params&p){\n Open o;\n for(auto&item:nominal){\n  auto[m,f,a,z]=item.s;\n  int live=m==C?127^f:127;\n  auto&orig=item.stamp;\n  auto&t=stamp.at(stkey(1,m,f,a,136));t=orig;\n  o.make(p,m,f,a);\n  bool changed=false;\n  FOR(i,live){\n    Stream s;o.process(p,m,f,i,s);\n    auto [x,g,k]=response(p,i,s);\n    if(i){\n      t.vote[i]=t.vote[i+7]=x;t.dyn[i]=g;t.send[i]=t.send[i+7]=51261600+40000*k;\n      if(orig.vote[i]!=x||orig.dyn[i]!=g||orig.send[i]!=t.send[i])changed=true;\n    }\n    int seen=0;\n    for(int l=0;l<s.len&&seen<2;l++)if(s.src[l]!=7)t.ads[i][seen++]=s.src[l];\n    EACH(j)t.echo[i][j]=s.echo[j];\n  }\n  int why=miss(t,m,f,a);\n  r.histories++;r.changed+=changed;r.missing+=why==1;r.bad+=why==2;\n  if(why){r.total++;r.failures[m]++;}\n }\n}\nvoid run(const Params&p,const string&name,Config c){\n stamp.clear();load(1,name);\n checktable(p);\n nominal.clear();\n for(auto s:allopens())nominal.push_back({s,stamp.at(stkey(1,s.m,s.f,s.a,136))});\n plan=c;\n cout<<name<<\"\\n\";\n cout<<\"change histories changed unsupported horizon misses H C W S\\n\";\n Stats nominalCheck,up,down,width,time,marker;\n assess(nominalCheck,p);\n nominalCheck.show(\"none\");\n assert(!nominalCheck.changed&&!nominalCheck.total);\n for(int d:{-1,1}){\n   auto b=p;b.extra=d;assess(d==1?up:down,b);\n   b=p;b.mark=500*d;assess(marker,b);\n   EACH(i){\n    b=p;b.z[i]+=d;assess(width,b);\n    b=p;\n    if(i){b.d[i]+=500*d;b.a[i]+=500*d;}else b.primary+=500*d;\n    assess(time,b);\n    if(i){b=p;b.a[i]+=500*d;assess(time,b);}\n   }\n }\n up.show(\"header+\");down.show(\"header-\");marker.show(\"checkpoint\");width.show(\"width\");time.show(\"release\");\n}\nint main(){\n Params base, retime, sharp;\n base.control=true;\n if(!retime.read()||!sharp.read())return 1;\n auto config=ss25d();\n run(base,\"base\",config);\n config.h[4]=Plan(8,16,22,7,8,6);\n config.blank=96;config.ownmask=2;config.preco=2;\n run(reference(),\"both\",config);\n config.h[4]=Plan(8,17,24,7,9,7);\n run(retime,\"retime\",config);\n run(sharp,\"sharp\",config);\n}\n",
+      "sha256": "f4f6932146d704cda05caf0b9fef190d574649bb83605e73968c4e1a0db37930"
+    },
+    "traces.py": {
+      "text": "\"\"\"Emit examples of local prefixes using only the Python queue.\"\"\"\nfrom pathlib import Path\nimport paced\nimport opening as q\n\ndef trace(variant):\n    d, floor, width, _ = q.PLANS['piv255']\n    q.P = 194500 if variant == 0 else 196500\n    q.STEP = (0,7,7,9,10 if variant == 0 else 8,8,8)\n    if variant == 2:\n        d = [0]+[a+2000 for a in d[1:]]\n        floor = [0]+[a+2000 for a in floor[1:]]\n    if variant >= 3:\n        c = list(map(int, Path('retime.in' if variant==3 else 'sharp.in').read_text().split()))\n        q.P, d, floor, width = c[0], [0]+c[1:7], [0]+c[7:13], c[13:]\n    for mode, pair, audience in [(q.C,3,0), (q.C,9,0), (q.W,3,31)]:\n        for i, stream, _ in q.deliveries(mode, pair, audience, d, floor, width):\n            if i not in (2,4): continue\n            if variant == 0:\n                x,g,k = q.choice(i,stream,True,True)\n            else:\n                for k in range(len(stream)+1):\n                    decision = paced.decision(i,stream[:k],2)\n                    if decision is not None:\n                        x,g = decision\n                        break\n            messages = [str(j if t == 'A' else 'H')+'@'+str(s) for s,j,t in stream[:4]]\n            print('CW'[mode-1], pair, audience, i, x,g,k,*messages)\n\nfor name,variant in [('ss25d',0),('26a',2),('retime',3),('sharp',4)]:\n    print(name, 'mode pair audience actor vote group callbacks first_four')\n    trace(variant)\n",
+      "sha256": "923487262d9124629e521fc847f1d2a5744dbf02c97bac0bad7529f026e324a8"
+    },
+    "margins.py": {
+      "text": "\"\"\"Find the nearest advertisement crossing that can alter a local decision.\nA signed distance is the advertisement time minus the checkpoint time.\nFor each crossing move only that local checkpoint just beyond the advertisement.\n\"\"\"\nfrom pathlib import Path\nfrom paced import q,decision\ndef read(path):return list(map(int,Path(path).read_text().split()))\ndef compare(c,variant):\n q.P,d,floor,width=c[0],[0]+list(c[1:7]),[0]+list(c[7:13]),c[13:20]\n q.STEP=(0,7,7,9,8 if variant else 10,8,8)\n margins=[]\n for m,F,A in q.schedules():\n  for i,s,e in q.deliveries(m,F,A,d,floor,width):\n   if not i:continue\n   def step(stream):\n    if not variant:return q.choice(i,stream,True,True)\n    for k in range(1,len(stream)+1):\n     r=decision(i,stream[:k],2)\n     if r is not None:return (*r,k)\n    return (-1,0,-1)\n   def word(stream,x):\n    return ''.join(str(a) if h=='A' else 'H'for t,a,h in stream[:x[-1]])\n   old=step(s)\n   marker=next(t for t,j,h in s if h=='H')\n   for t,j,label in s:\n    if label!='A':continue\n    changed=sorted((t+(1 if t>marker else -1) if h=='H'else z,u,h)for z,u,h in s)\n    new=step(changed)\n    if old!=new:margins.append((abs(t-marker),int(old[:2]!=new[:2]),t-marker,m,F,A,i,j,word(s,old),word(changed,new),old,new))\n margins.sort()\n print('min move',margins[0]);print('min effect',next(x for x in margins if x[1]))\n for i in range(1,7):\n  print(i,next((x[2] for x in margins if x[6]==i),'-'),next((x[2] for x in margins if x[6]==i and x[1]),'-'))\nif __name__=='__main__':\n base=[194500,99000,94000,90500,96000,95000,93500,195000,179500,177000,182500,183500,183500,145,136,157,168,144,138,141]\n for n,c,v in [('base',base,0),('26a',[d+2000 if i<13 else d for i,d in enumerate(base)],1),('retime',read('retime.in'),1),('sharp',read('sharp.in'),1)]:\n  print(n);compare(c,v)\n",
+      "sha256": "43affbd3c15e4c4fe1e0d833f852c625eafc8e57868eb9889a71411688a69782"
+    },
+    "repeat.sh": {
+      "text": "#!/bin/sh\nset -eu\ncd \"$(dirname \"$0\")\"\nnice -n 18 python3 -B paced.py\nnice -n 18 c++ -std=c++17 -O3 pairs.cpp -o pairs\nnice -n 18 ./pairs 8000 487516922 0 ablations\nnice -n 18 ./pairs 3000 65269743 1\nnice -n 18 ./pairs 3000 1732159622 2\nnice -n 18 c++ -std=c++17 -O3 stress.cpp -o stress\ncat retime.in sharp.in | nice -n 18 ./stress\nnice -n 18 python3 -B traces.py\nnice -n 18 python3 -B margins.py\n",
+      "sha256": "c4d7553841535006a7e9a97610e5f2fdf416f5a36bfe58071b63121a1c468056"
+    },
+    "retime.in": {
+      "text": "196500 101000 95000 91500 96500 96500 94500 197000 180500 178000 183500 185000 185000 146 136 162 173 149 140 144\n",
+      "sha256": "21f20c469f6b336233e570ea112347cf82e78a08e8eb6a8b4e1d6e91f9df837e"
+    },
+    "sharp.in": {
+      "text": "197000 102000 94500 90500 96500 95500 92000 197500 180000 177000 183500 185500 185000 149 136 168 181 152 140 148\n",
+      "sha256": "b520c48ed05aa20a24c88243091142ebedddcab28c1755f4b71b8d570a516ad2"
+    },
+    "tables.sha256": {
+      "text": "b299f0a983ff79610fd1b0e64f2e45dcd579d503393ffd437c9c75e689b79b78  base.dat\na883f8fb3b2c5c0165abcfb9027700b0f746c085e9bf7a3f054b08b8f02c0706  both.dat\n4aedce6b5d9f94db0f3134f501361836d1aa42491ac2ee809e6ffe0da061aac7  retime.dat\n182bfc9196e86aa2ad48fae25473283c3e16dae9b4696c85c1dec51e11b9a935  sharp.dat\n",
+      "sha256": "660b5b200b677be280c105e24d7007b2d7efdf5bd3a28dd2875873c3106fa624"
+    },
+    "replay.log": {
+      "text": "base 1282 histories 8932 actors 124 different chosen prefixes\nboth 1282 histories 8932 actors 119 different chosen prefixes\nretime 1282 histories 8932 actors 119 different chosen prefixes\nsharp 1282 histories 8932 actors 119 different chosen prefixes\nsuites 8000 seed 487516922 distribution 0\nvariant mean half95 wins ties losses min max H C W S Wmin Wmax Smin Smax Wloss Sloss\n26a -173.89 18.64 3057 3257 1686 -5696 4928 0.00 -10.65 -893.97 35.16 -28480 24640 0 10240 1654 55\nsharp -222.30 17.30 3129 3406 1465 -3392 3328 0.00 -10.65 -1100.86 0.00 -16960 16640 0 0 1466 0\nretime -220.14 17.30 3129 3100 1771 -3392 3352 0.00 -10.65 -1100.86 10.80 -16960 16640 0 120 1466 720\nhints -154.90 17.38 2552 1641 3807 -3392 3552 0.00 -10.65 -1100.86 337.02 -16960 16640 0 1120 1466 4086\npacing -173.89 18.64 3057 3257 1686 -5696 4928 0.00 -10.65 -893.97 35.16 -28480 24640 0 10240 1654 55\nsharp/26a -48.41 7.46 377 7606 17 -4928 5696 0.00 0.00 -206.89 -35.16 -24640 28480 -10240 0 17 0\nsharp/retime -2.16 0.15 720 7280 0 -24 0 0.00 0.00 0.00 -10.80 0 0 -120 0 0 0\nsuites 3000 seed 65269743 distribution 1\nvariant mean half95 wins ties losses min max H C W S Wmin Wmax Smin Smax Wloss Sloss\n26a -206.39 30.72 1109 1235 656 -3392 3984 0.00 -3.76 -1038.40 10.19 -16960 19920 0 10080 653 9\nsharp -225.41 29.96 1117 1271 612 -3392 3328 0.00 -3.76 -1123.28 0.00 -16960 16640 0 0 613 0\nretime -223.06 29.96 1117 1129 754 -3392 3352 0.00 -3.76 -1123.28 11.76 -16960 16640 0 120 613 294\nsharp/26a -19.01 6.77 71 2927 2 -3984 1024 0.00 0.00 -84.88 -10.19 -19920 5120 -10080 0 2 0\nsharp/retime -2.35 0.26 294 2706 0 -24 0 0.00 0.00 0.00 -11.76 0 0 -120 0 0 0\nsuites 3000 seed 1732159622 distribution 2\nvariant mean half95 wins ties losses min max H C W S Wmin Wmax Smin Smax Wloss Sloss\n26a -134.11 30.28 1197 1193 610 -4672 4112 0.00 -21.92 -793.31 144.69 -23360 20560 0 10080 572 57\nsharp -217.02 25.96 1257 1261 482 -3440 3328 0.00 -21.92 -1063.17 0.00 -16960 16640 0 0 483 0\nretime -214.92 25.97 1256 1143 601 -3440 3352 0.00 -21.92 -1063.17 10.48 -16960 16640 0 120 483 262\nsharp/26a -82.91 16.48 209 2775 16 -4448 4672 0.00 0.00 -269.87 -144.69 -22240 23360 -10080 0 16 0\nsharp/retime -2.10 0.24 262 2738 0 -24 0 0.00 0.00 0.00 -10.48 0 0 -120 0 0 0\nbase\nchange histories changed unsupported horizon misses H C W S\nnone 1282 0 0 0 0 0 0 0 0\nheader+ 1282 186 0 116 116 0 4 112 0\nheader- 1282 87 0 67 67 0 4 63 0\ncheckpoint 2564 128 0 124 124 0 8 116 0\nwidth 17948 900 0 371 371 0 10 361 0\nrelease 33332 1415 0 634 634 0 14 620 0\nboth\nchange histories changed unsupported horizon misses H C W S\nnone 1282 0 0 0 0 0 0 0 0\nheader+ 1282 146 0 74 74 0 0 74 0\nheader- 1282 31 0 3 3 0 0 3 0\ncheckpoint 2564 16 0 0 0 0 0 0 0\nwidth 17948 884 0 307 307 0 6 301 0\nrelease 33332 1399 0 534 534 0 6 528 0\nretime\nchange histories changed unsupported horizon misses H C W S\nnone 1282 0 0 0 0 0 0 0 0\nheader+ 1282 53 0 17 17 0 0 17 0\nheader- 1282 5 0 3 3 0 0 3 0\ncheckpoint 2564 0 0 0 0 0 0 0 0\nwidth 17948 386 0 104 104 0 0 104 0\nrelease 33332 1032 0 349 349 0 0 349 0\nsharp\nchange histories changed unsupported horizon misses H C W S\nnone 1282 0 0 0 0 0 0 0 0\nheader+ 1282 56 0 17 17 0 0 17 0\nheader- 1282 5 0 3 3 0 0 3 0\ncheckpoint 2564 0 0 0 0 0 0 0 0\nwidth 17948 571 0 119 119 0 0 119 0\nrelease 33332 986 0 330 330 0 0 330 0\nss25d mode pair audience actor vote group callbacks first_four\nC 3 0 2 2 0 1 H@261600 6@268220 5@279260 4@290780\nC 3 0 4 2 0 3 2@286400 3@299840 6@311120 5@322160\nC 9 0 2 1 0 2 1@261240 H@261600 6@272520 5@283560\nC 9 0 4 1 0 3 1@283000 2@295560 6@306840 5@317880\nW 3 31 2 0 124 2 1@241780 0@253380 H@261600 6@268220\nW 3 31 4 2 0 3 1@252580 0@264180 2@286400 3@299840\n26a mode pair audience actor vote group callbacks first_four\nC 3 0 2 2 0 2 H@261600 6@270220 5@281260 4@292780\nC 3 0 4 2 0 2 2@288400 H@301600 3@301840 6@313120\nC 9 0 2 1 0 2 H@261600 1@263240 6@274520 5@285560\nC 9 0 4 1 0 3 1@285000 2@297560 H@301600 6@308840\nW 3 31 2 0 124 1 1@243780 0@255380 H@261600 6@270220\nW 3 31 4 2 0 3 1@254580 0@266180 2@288400 H@301600\nretime mode pair audience actor vote group callbacks first_four\nC 3 0 2 2 0 2 H@261600 6@270180 5@281380 4@293300\nC 3 0 4 2 0 2 2@289400 H@301600 3@303240 6@314760\nC 9 0 2 1 0 2 H@261600 1@263240 6@274760 5@285960\nC 9 0 4 1 0 3 1@285000 2@297960 H@301600 6@309480\nW 3 31 2 0 124 1 1@242780 0@254460 H@261600 6@270180\nW 3 31 4 2 0 3 1@253580 0@265260 2@289400 H@301600\nsharp mode pair audience actor vote group callbacks first_four\nC 3 0 2 2 0 2 H@261600 6@268960 5@280160 4@292320\nC 3 0 4 2 0 2 2@291300 H@301600 3@305780 6@317620\nC 9 0 2 1 0 2 H@261600 1@264240 6@276080 5@287280\nC 9 0 4 1 0 3 1@286000 2@299440 H@301600 6@311280\nW 3 31 2 0 124 1 1@241780 0@253700 H@261600 6@268960\nW 3 31 4 2 0 3 1@253280 0@265200 2@291300 H@301600\nbase\nmin move (280, 1, 280, 1, 3, 0, 6, 5, 'H', '5', (0, 124, 1), (0, 94, 1))\nmin effect (280, 1, 280, 1, 3, 0, 6, 5, 'H', '5', (0, 124, 1), (0, 94, 1))\n1 -3880 -3880\n2 -360 -360\n3 -45440 -84640\n4 -70480 -120280\n5 3800 3800\n6 280 280\n26a\nmin move (240, 0, 240, 1, 3, 0, 4, 3, '2H', '23H6', (2, 0, 2), (2, 0, 4))\nmin effect (1640, 1, 1640, 1, 9, 0, 2, 1, 'H1', '1', (1, 0, 2), (0, 124, 1))\n1 -1880 -1880\n2 -580 1640\n3 -43440 -82640\n4 240 -24920\n5 -5720 5800\n6 2280 2280\nretime\nmin move (700, 0, -700, 2, 48, 53, 2, 0, '450', '45H0', (0, 0, 3), (0, 0, 4))\nmin effect (1640, 1, 1640, 1, 9, 0, 2, 1, 'H1', '1', (1, 0, 2), (0, 124, 1))\n1 -1900 -1900\n2 -700 1640\n3 -42440 -83080\n4 1640 -24440\n5 -5720 6200\n6 2900 2900\nsharp\nmin move (1120, 0, -1120, 1, 5, 0, 4, 3, '13', '1H3', (1, 0, 2), (1, 0, 3))\nmin effect (1900, 1, 1900, 1, 3, 0, 6, 5, 'H', '5', (0, 124, 1), (0, 94, 1))\n1 -2900 -2900\n2 -1220 -2560\n3 -40700 -83340\n4 -1120 -22720\n5 -4720 7440\n6 1900 1900\n",
+      "sha256": "677989f74960c1ea97c921961b886e67b49505f96f3514316c21a35eb6faf7a5"
+    }
+  }
+}

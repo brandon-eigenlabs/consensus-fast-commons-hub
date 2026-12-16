@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["abraham-ren-xiang", "fast-byzantine-consensus", "opt-rbc", "paired-witness-broadcast", "crusader-rounds", "revisiting-recovery", "thelma", "chitu", "dgv-best-case", "fab-paxos", "bosco", "authenticated-good-case", "hydrangea", "hydrozoan", "fast-flexible", "relaxed-paxos", "zyzzyva", "sbft", "hotstuff-one", "finwhale", "kudzu", "asymmetric-bosco", "refined-quorums", "fast-tendermint", "common-case", "simple-it", "signature-free-simplex", "minimmit", "fast-tendermint-repairs", "elastic-quorums", "fast-paxos", "two-step-bounds", "flutter", "frugal", "banyan", "fast-smr", "orcaella"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-evidence"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: evidence.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/8621379f.md }
   - { rel: related, target: submissions/c1ae53ed.md }
   - { rel: related, target: submissions/5f1975e5.md }
@@ -65,7 +66,7 @@ A short exchange can produce evidence of a decision before the general randomize
 
 What must remain visible to a participant who missed the first successful return?
 
-[Where a faster ConsensusFast decision can safely come from](../evidence.md)
+[Where a faster ConsensusFast decision can safely come from](../experiments-recovery.md#part-evidence)
 
 ## Questions to investigate
 

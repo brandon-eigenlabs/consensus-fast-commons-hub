@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-The early leaders changed what a recipient could conclude after each message. Later entries changed when the recipient was ready to send the next one. [68086856](submissions.md#s-68086856) brought the best official score to 121,694,528 ns. It took 71,040 ns off the previous best. [5be852ee](submissions.md#s-5be852ee) then reached 121,666,448 ns by letting the reserve act on the order of two senders’ messages. The [timing walkthrough](timing-margin.md) traces a transition from a rejected entry to that result.
+The early leaders changed what a recipient could conclude after each message. Later entries changed when the recipient was ready to send the next one. [68086856](submissions.md#s-68086856) brought the best official score to 121,694,528 ns. It took 71,040 ns off the previous best. [5be852ee](submissions.md#s-5be852ee) then reached 121,666,448 ns by letting the reserve act on the order of two senders’ messages. The [timing walkthrough](experiments-latency.md#part-timing-margin) traces a transition from a rejected entry to that result.
 
 The earlier analysis below uses the [edition 002 snapshot](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-002/index.md). At that point two entries had reached 121,765,568 ns. The [updated index](index.md) and [new case studies](submissions.md) include the later work.
 
@@ -63,7 +63,7 @@ A [mention in an earlier-work list](cross-references.md#x-dd0de7e3) identifies o
 - Compare per-behavior maxima as well as total bytes and average latency. Record how often a previously omitted hint forces a longer message at the busiest receiver.
 
 
-[Detailed evidence and caveats](submissions.md) · [Results by date](index.md) · [Queue experiment](hint-experiment.md)
+[Detailed evidence and caveats](submissions.md) · [Results by date](index.md) · [Queue experiment](experiments-latency.md#part-hint-experiment)
 
 ---
 

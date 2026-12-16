@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["finwhale", "kudzu", "silence", "uniform-adopt-commit", "simple-it", "minimmit", "fast-tendermint-repairs", "small-bqs", "cheap-paxos"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-symbol"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: symbol.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/505094bd.md }
   - { rel: related, target: concepts/adoption.md }
   - { rel: related, target: concepts/equivocation.md }
@@ -45,7 +46,7 @@ An unmarked final report states that the sender never marked its original vote a
 
 A peer has yet to reply. Could a delayed vote count against the value you want to keep?
 
-[What does a deferred vote cost?](../symbol.md)
+[What does a deferred vote cost?](../experiments-recovery.md#part-symbol)
 
 ## Questions to investigate
 

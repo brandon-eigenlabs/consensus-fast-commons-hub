@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["threshold-decomposition", "heterogeneous-paxos", "orcaella"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-deferred"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: deferred.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/505094bd.md }
   - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: concepts/fault-sets.md }
@@ -33,7 +34,7 @@ If one of two possible faults must lie outside a group, at most one fault can re
 
 If the disputed vote is genuine and disagrees with the receiver, which other participant must be faulty?
 
-[When does a vote with no value count?](../deferred.md)
+[When does a vote with no value count?](../experiments-recovery.md#part-deferred)
 
 ## Questions to investigate
 

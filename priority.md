@@ -10,8 +10,8 @@ This is an estimate for a distribution. It does not bound the score of any fixed
 
 1. [Try two possible hidden proposals](#try) and change the number of leaders.
 2. [Count the necessary replies](#queue) and [bound the chance of skipping one in all 21 runs](#suite). The basic argument gives an expected saving below 571 ns.
-3. [Compare two ways to guess](predict.md#orders). The hit count can stay fixed while coverage changes.
-4. [Tighten the estimate](clipped.md) by considering how often the six misses overlap. [Check the arithmetic](#replay) using just Python.
+3. [Compare two ways to guess](experiments-latency.md#part-predict--orders). The hit count can stay fixed while coverage changes.
+4. [Tighten the estimate](experiments-latency.md#part-clipped) by considering how often the six misses overlap. [Check the arithmetic](#replay) using just Python.
 
 <a name="try"></a>
 ## Try two hidden assignments
@@ -128,8 +128,8 @@ These are independent calculations in Python 3.10 or newer. Save each block unde
 | Script | Output | Question |
 | --- | --- | --- |
 | `race.py` | [First bound](COMMONS.md#file-race.json) | How much can one gain by omitting replies if every successful guess saves a full handler? |
-| [`orders.py`](predict.md#repeat) | [Order comparison](COMMONS.md#file-orders.json) | How much do simultaneous guesses overlap? |
-| [`clipped.py`](clipped.md#repeat) | [Tighter bound](COMMONS.md#file-clipped.json) | What changes when a peer can guess almost surely at a few ranks? |
+| [`orders.py`](experiments-latency.md#part-predict--repeat) | [Order comparison](COMMONS.md#file-orders.json) | How much do simultaneous guesses overlap? |
+| [`clipped.py`](experiments-latency.md#part-clipped--repeat) | [Tighter bound](COMMONS.md#file-clipped.json) | What changes when a peer can guess almost surely at a few ranks? |
 | `priority.py` | [Reader data](COMMONS.md#file-priority.json) | How do these estimates vary with the number of competing proposals? |
 
 ### First bound

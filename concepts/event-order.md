@@ -4,11 +4,12 @@ title: "Order of local events"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["random-asynchrony", "chitu", "suredistrib", "quorum-trees", "quoracle", "bythos", "frugal", "bracha-dolev", "limited-exchange", "rohc-order", "list-schedules", "common-random-numbers"]
+cites: ["random-asynchrony", "chitu", "suredistrib", "quorum-trees", "quoracle", "bythos", "frugal", "bracha-dolev", "limited-exchange", "rohc-order", "list-schedules", "common-random-numbers", "interference-budget", "incast-jitter", "pacing-synchronization"]
 submissions: []
+report-sections: ["related experiments-latency.md#part-timing-margin"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: timing-margin.md }
+  - { rel: related, target: experiments-latency.md }
   - { rel: related, target: submissions/ee5b274f.md }
   - { rel: related, target: submissions/bbbde05c.md }
   - { rel: related, target: submissions/28c427b2.md }
@@ -38,6 +39,7 @@ relations:
   - { rel: related, target: submissions/cec3ed03.md }
   - { rel: related, target: submissions/62127452.md }
   - { rel: related, target: submissions/42bb3623.md }
+  - { rel: related, target: submissions/fdc67f8d.md }
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/progress-estimation.md }
   - { rel: related, target: concepts/input-pacing.md }
@@ -56,6 +58,8 @@ relations:
   - { rel: related, target: concepts/context-synchronization.md }
   - { rel: related, target: concepts/blocked-decoding.md }
   - { rel: related, target: concepts/scheduling-anomaly.md }
+  - { rel: related, target: concepts/queue-headroom.md }
+  - { rel: related, target: concepts/incast.md }
   - { rel: motivates, target: leads/callback-order.md }
   - { rel: motivates, target: leads/queue-depth.md }
   - { rel: motivates, target: leads/concentration.md }
@@ -72,6 +76,9 @@ relations:
   - { rel: motivates, target: leads/send-after-return.md }
   - { rel: motivates, target: leads/usable-vote.md }
   - { rel: motivates, target: leads/packet-order.md }
+  - { rel: motivates, target: leads/sensitivity-mixture.md }
+  - { rel: related, target: negatives/larger-gap.md }
+  - { rel: related, target: negatives/joint-effects.md }
   - { rel: related, target: negatives/service-order.md }
   - { rel: related, target: negatives/shared-code.md }
   - { rel: related, target: negatives/uncorrected-switch.md }
@@ -90,7 +97,7 @@ Upload completion, arrival, queuing and handling are different events. A receive
 
 Does a shorter upload move a message ahead of another handler, or does it only spend longer in the queue?
 
-[How 25 bytes can change a vote](../timing-margin.md)
+[How 25 bytes can change a vote](../experiments-latency.md#part-timing-margin)
 
 ## Questions to investigate
 
@@ -103,11 +110,11 @@ Does a shorter upload move a message ahead of another handler, or does it only s
 
 ## Counterexamples and limits
 
+- [A wider checkpoint margin can still miss the horizon more often](../negatives/larger-gap.md)
+- [Discarding a slower change can hide a faster combination](../negatives/joint-effects.md)
 - [Shortening a vote can delay the required acknowledgment](../negatives/service-order.md)
 - [The most compact uniform code can cost more time](../negatives/shared-code.md)
 - [An old vote may outlive a fast return](../negatives/uncorrected-switch.md)
-- [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
-- [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
 
 [All related entries in the concept index](../concepts.md#event-order)
 
@@ -133,4 +140,4 @@ Does a shorter upload move a message ahead of another handler, or does it only s
 
 ## Nearby concepts
 
-[Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Message delays](../concepts/communication-depth.md) · [Quorum load](../concepts/quorum-load.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Merging executions](../concepts/execution-merging.md) · [Delayed correction](../concepts/delayed-correction.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Eventual spread of validation](../concepts/validation-spread.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md) · [Context synchronization](../concepts/context-synchronization.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md)
+[Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Message delays](../concepts/communication-depth.md) · [Quorum load](../concepts/quorum-load.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Merging executions](../concepts/execution-merging.md) · [Delayed correction](../concepts/delayed-correction.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Eventual spread of validation](../concepts/validation-spread.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md) · [Context synchronization](../concepts/context-synchronization.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Queue headroom](../concepts/queue-headroom.md) · [Incast](../concepts/incast.md)

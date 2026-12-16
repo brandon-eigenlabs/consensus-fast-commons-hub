@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["threshold-decomposition", "paxos-epr", "elastic-quorums", "velisarios", "fire", "asphalion", "ckps", "statistical-equality", "code-core", "every-bit"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-deferred"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: deferred.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/0b3c1c09.md }
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/36d15460.md }
@@ -48,7 +49,7 @@ A vote, an authenticated proposal and a relay of a proposal establish different 
 
 Which authentic statement fixes the value of the third origin?
 
-[When does a vote with no value count?](../deferred.md)
+[When does a vote with no value count?](../experiments-recovery.md#part-deferred)
 
 ## Questions to investigate
 

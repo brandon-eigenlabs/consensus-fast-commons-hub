@@ -19,6 +19,7 @@ relations:
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/deferred-vote.md }
   - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/delayed-replica.md }
   - { rel: motivates, target: leads/context-order.md }
   - { rel: motivates, target: leads/usable-vote.md }
   - { rel: motivates, target: leads/packet-order.md }
@@ -67,4 +68,4 @@ What can the receiver do while a hint is missing, and which later messages still
 
 ## Nearby concepts
 
-[Context synchronization](../concepts/context-synchronization.md) · [Confusability](../concepts/confusability.md) · [Causal paths](../concepts/causal-paths.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Deferred votes](../concepts/deferred-vote.md) · [Order of local events](../concepts/event-order.md)
+[Context synchronization](../concepts/context-synchronization.md) · [Confusability](../concepts/confusability.md) · [Causal paths](../concepts/causal-paths.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Deferred votes](../concepts/deferred-vote.md) · [Order of local events](../concepts/event-order.md) · [Delayed replication](../concepts/delayed-replica.md)

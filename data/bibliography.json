@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-16T00:07:30Z",
+  "as_of": "2026-12-16T00:58:16Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "entries": [
@@ -5621,6 +5621,169 @@
       ],
       "relevance": "Check whether a faster node was the last required node in its execution. Then test whether that execution set the maximum of its behavior. An improvement can disappear at either step.",
       "limitations": "A service percentile concerns repeated requests. Here the score takes a maximum over a specified list of cases, and fault tolerance constrains which commitments can justify a return. Dropping a slow response requires a separate proof.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "interference-budget",
+      "title": "Robust Priority Assignment for Fixed Priority Real-Time Systems",
+      "authors": [
+        "R. I. Davis",
+        "A. Burns"
+      ],
+      "year": 2007,
+      "venue": "IEEE RTSS 2007",
+      "identifiers": {
+        "url": "https://www-users.york.ac.uk/~rd17/papers/Davis-R-RobustPriority.pdf#page=7",
+        "doi": "10.1109/RTSS.2007.11"
+      },
+      "locators": [
+        {
+          "location": "IEEE RTSS 2007, pp. 3–14. In the author manuscript see §§3.1–3.2, Definition 2 and the conditions in §4 on PDF pp. 3–5. The numerical comparison is §5.2, Example 2, Table 3 and Cases 1–3, PDF p. 7.",
+          "claim": "Two task orders meet the original deadlines. When extra work can arrive every 100 time units, placing B first tolerates 10 units of interference and placing A first tolerates 9. At a period of 200, placing A first tolerates 18 and B first tolerates 15. Which order is more robust depends on how the interference arrives."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "sensitivity-analysis",
+        "timing-margin",
+        "scheduling-anomaly",
+        "event-order"
+      ],
+      "relevance": "Test advertisement widths and release changes separately. Two schedules can reverse their ranking as the relative frequency of these perturbations changes. State whether the measured failure is a changed local choice, a delayed callback or a missed horizon.",
+      "limitations": "The algorithm assumes an analyzable fixed-priority system, monotone interference and conditions on how priority changes affect response times. A packet reordering can change which message gets sent. The theorem gives no global robustness guarantee for an opening schedule.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "bandwidth-headroom",
+      "title": "Less Is More: Trading a Little Bandwidth for Ultra-Low Latency in the Data Center",
+      "authors": [
+        "Mohammad Alizadeh",
+        "Abdul Kabbani",
+        "Tom Edsall",
+        "Balaji Prabhakar",
+        "Amin Vahdat",
+        "Masato Yasuda"
+      ],
+      "year": 2012,
+      "venue": "USENIX NSDI 2012",
+      "identifiers": {
+        "url": "https://www.usenix.org/system/files/conference/nsdi12/nsdi12-final187.pdf#page=7"
+      },
+      "locators": [
+        {
+          "location": "USENIX NSDI 2012, pp. 253–266. See §2.1 on PDF p. 3 for the virtual drain rate, then §§4.3–4.4, Figures 5 and 6 on PDF p. 7 for the effects on queueing and round-trip time.",
+          "claim": "A counter tracks the queue a slower output link would have accumulated. Signaling at that threshold leaves spare physical capacity for short traffic. In the two-flow experiment, stronger pacing lowered switch delay but also made packets wait longer before transmission. The two measurements can recommend different settings."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "queue-headroom",
+        "input-pacing",
+        "hint-streaming",
+        "timing-margin"
+      ],
+      "relevance": "Charge for waiting at the sender as well as service at the receiver. When considering a later hint, log the next critical message at both queues and the last required return. Extra space between two arrivals can consume the time available for the sender’s next vote.",
+      "limitations": "The paper uses congestion feedback, switches and sustained flows. The local replay has finite messages and charged callbacks. A virtual link rate or a percentage of spare bandwidth cannot be read off a checkpoint margin.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "delayed-replication",
+      "title": "Efficient Straggler Replication in Large-Scale Parallel Computing",
+      "authors": [
+        "Da Wang",
+        "Gauri Joshi",
+        "Gregory W. Wornell"
+      ],
+      "year": 2019,
+      "venue": "ACM Transactions on Modeling and Performance Evaluation of Computing Systems 4(2)",
+      "identifiers": {
+        "url": "https://sia.mit.edu/wp-content/uploads/2019/07/2019-wang-joshi-wornell-tompecs.pdf#page=6",
+        "doi": "10.1145/3310336"
+      },
+      "locators": [
+        {
+          "location": "ACM TOMPECS 4(2), Article 7. See §§2.2–2.4, Definition 1 and Figures 1–2 on PDF pp. 3–5. In §3.1, Theorem 1 on PDF p. 6 separates work before and after replication, including the conditional survival term after equation (8).",
+          "claim": "Once a chosen fraction of tasks has finished, a scheduler can replicate unfinished tasks and either keep or stop the originals. A kept copy has already survived to the replication time. Its remaining duration follows that conditional distribution. The analysis separates job completion from total machine time."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "delayed-replica",
+        "timing-margin",
+        "deferred-vote",
+        "delayed-correction",
+        "paired-comparison"
+      ],
+      "relevance": "When a symbol is followed by a literal vote, record which receivers are still waiting when the second transmission starts. Among those receivers, count when the literal beats the original route to usable evidence. Count work imposed on other receivers and on the sender’s later traffic too.",
+      "limitations": "The model assumes independent, identically distributed execution times, immediate completion feedback and cancellation of remaining copies. The delayed message can share queues with the original and may carry stronger evidence. Its sender may owe it to recovery even after one receiver has acted.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "incast-jitter",
+      "title": "Data Center TCP (DCTCP)",
+      "authors": [
+        "Mohammad Alizadeh",
+        "Albert Greenberg",
+        "David A. Maltz",
+        "Jitendra Padhye",
+        "Parveen Patel",
+        "Balaji Prabhakar",
+        "Sudipta Sengupta",
+        "Murari Sridharan"
+      ],
+      "year": 2010,
+      "venue": "ACM SIGCOMM 2010",
+      "identifiers": {
+        "url": "https://people.csail.mit.edu/alizadeh/papers/dctcp-sigcomm10.pdf#page=4",
+        "doi": "10.1145/1851182.1851192"
+      },
+      "locators": [
+        {
+          "location": "ACM SIGCOMM 2010, pp. 63–74. In §2.3.2 see Figures 7–8 on PDF p. 4. In §3.1 see the receiver’s delayed acknowledgments and Figure 10 on PDF p. 5.",
+          "claim": "In a production example, removing deliberate staggering of requests reduced the response time at the 95th percentile and below by a factor of ten while doubling it at the 99.9th percentile. Separately, the receiver design changes its acknowledgment behavior when congestion marks change, preserving information across batches."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "incast",
+        "queue-headroom",
+        "event-order",
+        "ack-binding",
+        "paired-comparison"
+      ],
+      "relevance": "Test a proposal to send all replies earlier against the busiest receiver and the final required acknowledgment. Keep ordinary, crash, withholding and split maxima separate. If several acknowledgments are combined, identify exactly which transitions the recipient must still distinguish.",
+      "limitations": "The measured tail involves transport timeouts. ConsensusFast uses a weighted combination of maxima and has its own delivery rules. Congestion marks describe network conditions and carry no evidence of a protocol commitment.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "pacing-synchronization",
+      "title": "Understanding the Performance of TCP Pacing",
+      "authors": [
+        "Amit Aggarwal",
+        "Stefan Savage",
+        "Thomas Anderson"
+      ],
+      "year": 2000,
+      "venue": "IEEE INFOCOM 2000, volume 3",
+      "identifiers": {
+        "url": "https://cseweb.ucsd.edu/~savage/papers/Infocom2000pacing.pdf#page=6",
+        "doi": "10.1109/INFCOM.2000.832483"
+      },
+      "locators": [
+        {
+          "location": "IEEE INFOCOM 2000, vol. 3, pp. 1157–1165. See §VI.B.1 on PDF pp. 5–6 and §VI.B.2 with Figure 8 on PDF p. 6. Compare the opening and steady intervals in the same 50-flow experiment.",
+          "claim": "In the equal-round-trip experiment, paced flows starting together could reach saturation together and reduce their sending rates together. During steady operation the paced flows became less synchronized. The authors distinguish feedback that arrives late in slow start from the mixing of many flows at the bottleneck."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "incast",
+        "input-pacing",
+        "scheduling-anomaly",
+        "event-order"
+      ],
+      "relevance": "Changing all release floors in the same direction can move traffic as a group. Log the relative gaps at the first busy receiver during opening and after the next hint separately. Compare a shared release shift with edits to one sender at a time.",
+      "limitations": "This is a simulation of loss-based TCP with feedback over many round trips. Repeated window reductions are absent from the finite opening model. The paper motivates phase-specific measurements and supplies no consensus latency prediction.",
       "verified_at": "2026-12-15"
     }
   ]

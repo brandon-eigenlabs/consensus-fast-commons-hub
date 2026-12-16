@@ -19,6 +19,7 @@ relations:
   - { rel: related, target: concepts/retained-evidence.md }
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/blocked-decoding.md }
+  - { rel: related, target: concepts/delayed-replica.md }
   - { rel: motivates, target: leads/context-order.md }
   - { rel: motivates, target: leads/usable-vote.md }
   - { rel: related, target: negatives/discarded-reference.md }
@@ -62,4 +63,4 @@ Does the decoder know which earlier data the voter used? Change the previous hin
 
 ## Nearby concepts
 
-[Side information](../concepts/side-information.md) · [Hint streams](../concepts/hint-streaming.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Order of local events](../concepts/event-order.md) · [Blocked decoding](../concepts/blocked-decoding.md)
+[Side information](../concepts/side-information.md) · [Hint streams](../concepts/hint-streaming.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Order of local events](../concepts/event-order.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Delayed replication](../concepts/delayed-replica.md)

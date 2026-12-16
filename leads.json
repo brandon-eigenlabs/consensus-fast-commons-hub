@@ -1054,25 +1054,32 @@
     "title": "Can two faster hint schedules slow each other down?",
     "state": "Measured interaction in a queue model",
     "why": "Two senders can each improve a paired average in isolation and still compete for enough receiver time to delay the first useful ballot.",
-    "test": "Run all four combinations on the same suites. Subtract the two individual changes from the combined change. Trace the first queue where the joint arrival order differs.",
+    "test": "Run all four combinations on the same suites. Subtract the two individual changes from the combined change. Trace the first queue where the joint arrival order differs. In the 8,000 shuffled suites, changing participant 4’s last two hint batches alone cost 18.99 ns on the weighted score relative to 26a. Changing releases and widths alone had the same displayed means as 26a. Together the changes saved 48.41 ns. The estimated interaction is −67.40 ns. Its source is the split maximum, where the interaction is −337.02 ns before dividing by five.",
     "obligation": "Keep the actual selected vote bound to an exact value on every path. For the performance claim, also check the actual wire sizes, callbacks and the required last return in the frozen simulator.",
     "stop": "the joint schedule causes more waiting than it saves or different packet boundaries invalidate the estimate.",
     "papers": [
       "enumerative",
-      "finite-lossless"
+      "finite-lossless",
+      "bandwidth-headroom",
+      "incast-jitter"
     ],
     "subs": [
       "531e11b1-bad0-41b4-888e-9cf5fbbe8d31",
       "0dc2c432-e6cc-4e7b-8587-ff916a1bfc26",
       "222424fb-7f20-4ccd-bf33-64762d0ab476",
-      "6e19a967-1e75-42f9-b3dc-4400a8814054"
+      "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+      "fdc67f8d-b55a-4ccd-8de0-7db47c01f733"
     ],
     "concepts": [
       "hint-streaming",
       "paired-comparison",
       "event-order",
       "timing-margin",
-      "wire-encoding"
+      "wire-encoding",
+      "incast",
+      "queue-headroom",
+      "sensitivity-analysis"
     ]
   },
   {
@@ -2162,6 +2169,64 @@
       "sampling-risk",
       "timing-margin",
       "progress-estimation"
+    ]
+  },
+  {
+    "id": "sensitivity-mixture",
+    "title": "When does a different mix of timing errors reverse the ranking?",
+    "state": "Sensitivity experiment",
+    "why": "One schedule can reduce failures from a shifted release yet increase failures from a changed advertisement width. Counting every parameter equally and counting each family of changes equally can recommend different schedules.",
+    "test": "For each schedule, hold one workload fixed per opening. Change a single ordinary advertisement by one byte or a single release step by 500 ns, in either direction. Divide each count by the number of tests in that family. Vary the weight on widths from zero to one. Find the crossover separately for local action changes and horizon misses.",
+    "obligation": "Specify the perturbations and denominators before comparing the results. Keep changed choices, extra callbacks and horizon misses distinct. For compound changes, run a separate test because one-component counts do not determine the joint effect. Verify correctness for every admissible order.",
+    "stop": "the preferred schedule depends on an unstated distribution, changing a parameter also changes the workload, or an experimental horizon is treated as a protocol deadline.",
+    "papers": [
+      "interference-budget",
+      "bandwidth-headroom",
+      "incast-jitter",
+      "pacing-synchronization"
+    ],
+    "subs": [
+      "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+      "0dc2c432-e6cc-4e7b-8587-ff916a1bfc26",
+      "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "4629e43b-63c0-4669-bf3b-9926b899825b",
+      "fdc67f8d-b55a-4ccd-8de0-7db47c01f733"
+    ],
+    "concepts": [
+      "sensitivity-analysis",
+      "timing-margin",
+      "input-pacing",
+      "event-order",
+      "paired-comparison"
+    ]
+  },
+  {
+    "id": "restoration-residual",
+    "title": "Who still benefits when the full vote is sent?",
+    "state": "Conditional timing experiment",
+    "why": "A later full vote races with a reference or other evidence that may already have resolved the wait. A recipient that was waiting at the start can finish before the full vote reaches it. Extra packets can also delay a different receiver’s critical acknowledgment.",
+    "test": "Try a fixed release after two, three and four local callbacks. At the release event separate recipients already able to proceed from those still waiting. In a paired replay track when each could first count the vote, what other evidence became available, how much queue work the extra packet added and the four behavior maxima. Include recipients outside the waiting set in the final score.",
+    "obligation": "Use receiver state only in offline analysis unless the sender has authenticated feedback. Preserve every terminal disclosure and eventual delivery obligation. A reference and a full marked vote can have different effects, so compare first usable evidence under the same rule before measuring changes to the rule.",
+    "stop": "a proposed cancellation assumes the sender observes a remote completion, the analysis credits every delivered copy as a saved wait, or recovery still requires an omitted packet.",
+    "papers": [
+      "delayed-replication",
+      "bandwidth-headroom",
+      "incast-jitter"
+    ],
+    "subs": [
+      "cec3ed03-fe73-40a7-b2cf-f38f0c55750f",
+      "42bb3623-0ead-41f8-bd32-4a9987f2c884",
+      "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+      "531e11b1-bad0-41b4-888e-9cf5fbbe8d31",
+      "188b4c04-e9fb-437f-b255-2f7a5ff05c86"
+    ],
+    "concepts": [
+      "delayed-replica",
+      "queue-headroom",
+      "incast",
+      "delayed-correction",
+      "deferred-vote",
+      "paired-comparison"
     ]
   }
 ]

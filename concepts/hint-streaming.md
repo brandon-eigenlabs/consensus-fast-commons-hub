@@ -4,11 +4,12 @@ title: "Hint streams"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["cachin-tessaro-avid", "locher-failure", "graded-dispersal", "supported-broadcast", "covering-bound", "enumerative", "qpack"]
+cites: ["cachin-tessaro-avid", "locher-failure", "graded-dispersal", "supported-broadcast", "covering-bound", "enumerative", "qpack", "bandwidth-headroom"]
 submissions: []
+report-sections: ["related experiments-latency.md#part-wire-experiments"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: wire-experiments.md }
+  - { rel: related, target: experiments-latency.md }
   - { rel: related, target: submissions/53cca95d.md }
   - { rel: related, target: submissions/a7704e29.md }
   - { rel: related, target: submissions/e4fae483.md }
@@ -47,6 +48,8 @@ relations:
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/01d52cd0.md }
   - { rel: related, target: submissions/42bb3623.md }
+  - { rel: related, target: submissions/188b4c04.md }
+  - { rel: related, target: submissions/fdc67f8d.md }
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: related, target: concepts/progress-estimation.md }
   - { rel: related, target: concepts/event-order.md }
@@ -54,6 +57,7 @@ relations:
   - { rel: related, target: concepts/covering-design.md }
   - { rel: related, target: concepts/singleton-preimage.md }
   - { rel: related, target: concepts/context-synchronization.md }
+  - { rel: related, target: concepts/queue-headroom.md }
   - { rel: motivates, target: leads/hint-break-even.md }
   - { rel: motivates, target: leads/one-extra-event.md }
   - { rel: motivates, target: leads/pending-nomination.md }
@@ -64,6 +68,7 @@ relations:
   - { rel: motivates, target: leads/hint-coupling.md }
   - { rel: motivates, target: leads/fragment-agreement.md }
   - { rel: motivates, target: leads/context-order.md }
+  - { rel: related, target: negatives/joint-effects.md }
   - { rel: related, target: negatives/discarded-reference.md }
   - { rel: related, target: negatives/two-unbound-symbols.md }
   - { rel: related, target: negatives/wire-experiments.md }
@@ -79,7 +84,7 @@ A sender transmits likely candidates before its final row is ready. A short inde
 
 Does moving the last hint closer to a ballot delay another sender’s ballot at the same receiver?
 
-[When two shorter transmissions slow down the last return](../wire-experiments.md)
+[When two shorter transmissions slow down the last return](../experiments-latency.md#part-wire-experiments)
 
 ## Questions to investigate
 
@@ -92,6 +97,7 @@ Does moving the last hint closer to a ballot delay another sender’s ballot at 
 
 ## Counterexamples and limits
 
+- [Discarding a slower change can hide a faster combination](../negatives/joint-effects.md)
 - [Repeating a packet may leave a vote unusable](../negatives/discarded-reference.md)
 - [Two hidden endorsements can fit different decisions](../negatives/two-unbound-symbols.md)
 - [Two shorter hint schedules can slow each other down](../negatives/wire-experiments.md)
@@ -118,4 +124,4 @@ Does moving the last hint closer to a ballot delay another sender’s ballot at 
 
 ## Nearby concepts
 
-[Wire encoding](../concepts/wire-encoding.md) · [Progress estimation](../concepts/progress-estimation.md) · [Order of local events](../concepts/event-order.md) · [Side information](../concepts/side-information.md) · [Covering design](../concepts/covering-design.md) · [A label with one possible source value](../concepts/singleton-preimage.md) · [Context synchronization](../concepts/context-synchronization.md)
+[Wire encoding](../concepts/wire-encoding.md) · [Progress estimation](../concepts/progress-estimation.md) · [Order of local events](../concepts/event-order.md) · [Side information](../concepts/side-information.md) · [Covering design](../concepts/covering-design.md) · [A label with one possible source value](../concepts/singleton-preimage.md) · [Context synchronization](../concepts/context-synchronization.md) · [Queue headroom](../concepts/queue-headroom.md)

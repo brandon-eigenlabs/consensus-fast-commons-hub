@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["revisiting-recovery", "thelma", "chitu", "zyzzyva", "proof-of-execution", "hotstuff-one", "accountable-monadbft", "abstract-bft", "aspen"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-absent-primary"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: absent-primary.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/82c90169.md }
   - { rel: related, target: submissions/dd0de7e3.md }
   - { rel: related, target: concepts/local-knowledge.md }
@@ -34,7 +35,7 @@ An early reply can describe an action taken before a replica knows the final res
 
 What additional evidence turns a provisional response into a binding acknowledgment?
 
-[Why a backup cannot simply acknowledge four reports](../absent-primary.md)
+[Why a backup cannot simply acknowledge four reports](../experiments-recovery.md#part-absent-primary)
 
 ## Questions to investigate
 

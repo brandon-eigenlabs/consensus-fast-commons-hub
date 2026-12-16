@@ -4,11 +4,12 @@ title: "Deferred votes"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: []
+cites: ["delayed-replication"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-deferred"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: deferred.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/505094bd.md }
   - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: submissions/3cefc635.md }
@@ -26,12 +27,14 @@ relations:
   - { rel: related, target: concepts/tentative-ack.md }
   - { rel: related, target: concepts/joint-binding.md }
   - { rel: related, target: concepts/blocked-decoding.md }
+  - { rel: related, target: concepts/delayed-replica.md }
   - { rel: motivates, target: leads/known-outside.md }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/guarded-reuse.md }
   - { rel: motivates, target: leads/restore-price.md }
   - { rel: motivates, target: leads/fragment-agreement.md }
   - { rel: motivates, target: leads/context-order.md }
+  - { rel: motivates, target: leads/restoration-residual.md }
   - { rel: related, target: negatives/discarded-reference.md }
   - { rel: related, target: negatives/two-unbound-symbols.md }
   - { rel: related, target: negatives/another-voter.md }
@@ -50,7 +53,7 @@ A sender commits to a value and transmits a short indication first. An observer 
 
 What did the sender vote for if it heard a different advertisement from the primary?
 
-[When does a vote with no value count?](../deferred.md)
+[When does a vote with no value count?](../experiments-recovery.md#part-deferred)
 
 ## Questions to investigate
 
@@ -81,6 +84,10 @@ What did the sender vote for if it heard a different advertisement from the prim
 
 [All related entries in the concept index](../concepts.md#deferred-vote)
 
+## Papers
+
+- [Efficient Straggler Replication in Large-Scale Parallel Computing](../papers/delayed-replication.md) (2019)
+
 ## Nearby concepts
 
-[Binding a vote](../concepts/binding.md) · [Neutral reports](../concepts/neutral-report.md) · [Wire encoding](../concepts/wire-encoding.md) · [Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Local knowledge](../concepts/local-knowledge.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Joint binding of vote fragments](../concepts/joint-binding.md) · [Blocked decoding](../concepts/blocked-decoding.md)
+[Binding a vote](../concepts/binding.md) · [Neutral reports](../concepts/neutral-report.md) · [Wire encoding](../concepts/wire-encoding.md) · [Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Local knowledge](../concepts/local-knowledge.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Joint binding of vote fragments](../concepts/joint-binding.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Delayed replication](../concepts/delayed-replica.md)

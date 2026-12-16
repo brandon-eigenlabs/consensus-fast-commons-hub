@@ -4,7 +4,7 @@ title: "Delayed correction"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["abstract-bft", "flutter"]
+cites: ["abstract-bft", "flutter", "delayed-replication"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -14,8 +14,10 @@ relations:
   - { rel: related, target: concepts/retained-evidence.md }
   - { rel: related, target: concepts/tentative-ack.md }
   - { rel: related, target: concepts/network-assumptions.md }
+  - { rel: related, target: concepts/delayed-replica.md }
   - { rel: motivates, target: leads/late-positive.md }
   - { rel: motivates, target: leads/restore-price.md }
+  - { rel: motivates, target: leads/restoration-residual.md }
   - { rel: related, target: negatives/empty-vote.md }
 ---
 
@@ -35,6 +37,7 @@ Which decision could be final by the time a correction arrives?
 
 - [Can a late vote enable a return after recovery has begun?](../leads/late-positive.md)
 - [Does saving a byte now make an explicit vote arrive too late?](../leads/restore-price.md)
+- [Who still benefits when the full vote is sent?](../leads/restoration-residual.md)
 
 ## Counterexamples and limits
 
@@ -48,7 +51,8 @@ Which decision could be final by the time a correction arrives?
 
 - [The Next 700 BFT Protocols](../papers/abstract-bft.md) (2010)
 - [Fast Byzantine Total Order Broadcast](../papers/flutter.md) (2026)
+- [Efficient Straggler Replication in Large-Scale Parallel Computing](../papers/delayed-replication.md) (2019)
 
 ## Nearby concepts
 
-[Order of local events](../concepts/event-order.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Network assumptions](../concepts/network-assumptions.md)
+[Order of local events](../concepts/event-order.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Network assumptions](../concepts/network-assumptions.md) · [Delayed replication](../concepts/delayed-replica.md)

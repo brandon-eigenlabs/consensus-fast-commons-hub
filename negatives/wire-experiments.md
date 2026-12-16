@@ -4,11 +4,11 @@ title: "Two shorter hint schedules can slow each other down"
 role: negative-result
 status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
-cites: ["enumerative", "finite-lossless"]
+cites: ["enumerative", "finite-lossless", "bandwidth-headroom", "incast-jitter"]
 submissions: []
-report-sections: ["derives-from COMMONS.md#file-wire-runs.json"]
+report-sections: ["derives-from experiments-latency.md#part-wire-experiments", "derives-from COMMONS.md#file-wire-runs.json"]
 relations:
-  - { rel: derives-from, target: wire-experiments.md }
+  - { rel: derives-from, target: experiments-latency.md }
   - { rel: derives-from, target: results-runs.json }
   - { rel: motivates, target: leads/hint-coupling.md }
   - { rel: related, target: concepts/hint-streaming.md }
@@ -16,6 +16,9 @@ relations:
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/incast.md }
+  - { rel: related, target: concepts/queue-headroom.md }
+  - { rel: related, target: concepts/sensitivity-analysis.md }
 ---
 
 # Two shorter hint schedules can slow each other down
@@ -34,7 +37,7 @@ These are paired model measurements under seed 173880. The model approximates pa
 
 ## Check the argument
 
-- [When two shorter transmissions slow down the last return](../wire-experiments.md)
+- [When two shorter transmissions slow down the last return](../experiments-latency.md#part-wire-experiments)
 - [Supporting data · wire-runs.json](../COMMONS.md#file-wire-runs.json)
 
 ## What to try next
@@ -45,7 +48,9 @@ These are paired model measurements under seed 173880. The model approximates pa
 
 - [Enumerative Source Encoding](../papers/enumerative.md) (1973)
 - [Optimal Lossless Data Compression: Non-Asymptotics and Asymptotics](../papers/finite-lossless.md) (2014)
+- [Less Is More: Trading a Little Bandwidth for Ultra-Low Latency in the Data Center](../papers/bandwidth-headroom.md) (2012)
+- [Data Center TCP (DCTCP)](../papers/incast-jitter.md) (2010)
 
 ## Concepts
 
-[Hint streams](../concepts/hint-streaming.md) · [Paired comparison](../concepts/paired-comparison.md) · [Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Wire encoding](../concepts/wire-encoding.md)
+[Hint streams](../concepts/hint-streaming.md) · [Paired comparison](../concepts/paired-comparison.md) · [Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Wire encoding](../concepts/wire-encoding.md) · [Incast](../concepts/incast.md) · [Queue headroom](../concepts/queue-headroom.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md)

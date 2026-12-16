@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["bottom-k", "rank-majorization", "banyan"]
 submissions: []
+report-sections: ["related experiments-latency.md#part-predict"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: predict.md }
+  - { rel: related, target: experiments-latency.md }
   - { rel: related, target: concepts/rank-ordering.md }
   - { rel: related, target: concepts/leader-election.md }
   - { rel: related, target: concepts/sampling-risk.md }
@@ -28,7 +29,7 @@ Hold every competing rank fixed before testing a proposal. Its chance of winning
 
 Suppose the other proposals already have fixed ranks. Why does the second-best rank enter the probability of a successful prediction?
 
-[Can a peer predict enough to save a reply?](../predict.md)
+[Can a peer predict enough to save a reply?](../experiments-latency.md#part-predict)
 
 ## Questions to investigate
 

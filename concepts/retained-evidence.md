@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["it-hotstuff", "fast-tendermint-repairs", "bolt-dumbo", "holistic-verification", "fast-paxos", "abstract-bft", "aspen", "cheap-paxos", "qpack"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-witnesses"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: witnesses.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/505094bd.md }
   - { rel: related, target: concepts/recovery-evidence.md }
@@ -47,7 +48,7 @@ A report of progress at a later stage may imply that some earlier vote exists. F
 
 After a switch, which honest participant can still tell a second observer about x?
 
-[Can five votes at one receiver be impossible at another?](../witnesses.md)
+[Can five votes at one receiver be impossible at another?](../experiments-recovery.md#part-witnesses)
 
 ## Questions to investigate
 

@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["das-setup-free", "canetti-rabin", "flp", "fin", "round-rigid-verification", "binding-crusader", "connected-consensus", "abel", "random-asynchrony", "revisiting-recovery", "thelma", "ditto", "chitu", "suredistrib", "ocioracool", "bosco", "asymmetric-trust", "pbft-recovery", "asymmetric-bosco", "fast-tendermint", "quorum-subsumption", "common-case", "uniform-adopt-commit", "signature-free-simplex", "it-hotstuff", "bolt-dumbo", "holistic-verification", "abstract-bft", "flutter"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-recovery"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: recovery.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/8621379f.md }
   - { rel: related, target: submissions/5f1975e5.md }
   - { rel: related, target: submissions/fd274d59.md }
@@ -44,7 +45,7 @@ If optimistic voting stalls, participants move into a path with a general termin
 
 What will an honest voter propose if a peer already returned and the remaining witnesses disagree?
 
-[What recovery must remember](../recovery.md)
+[What recovery must remember](../experiments-recovery.md#part-recovery)
 
 ## Questions to investigate
 

@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["cost-deciding", "sync-early-rbc", "near-stopping", "randomized-round-bound", "unbeatable"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-relay-floor"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: relay-floor.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/5f1975e5.md }
   - { rel: related, target: submissions/66b5ac53.md }
   - { rel: related, target: concepts/communication-depth.md }
@@ -34,7 +35,7 @@ A participant can fix its answer before it stops helping others. An early stoppi
 
 Which later messages must a voter still send after reporting its own decision?
 
-[How early can one relay help?](../relay-floor.md)
+[How early can one relay help?](../experiments-recovery.md#part-relay-floor)
 
 ## Questions to investigate
 

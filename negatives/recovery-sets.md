@@ -6,8 +6,9 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["refined-quorums", "randomized-round-bound", "fast-flexible", "relaxed-paxos"]
 submissions: []
+report-sections: ["derives-from experiments-recovery.md#part-recovery-sets"]
 relations:
-  - { rel: derives-from, target: recovery-sets.md }
+  - { rel: derives-from, target: experiments-recovery.md }
   - { rel: motivates, target: leads/two-histories.md }
   - { rel: related, target: concepts/fault-sets.md }
   - { rel: related, target: concepts/recovery-evidence.md }
@@ -33,7 +34,7 @@ The example tests one triple of identity sets. Theorem 5 assumes particular prop
 
 ## Check the argument
 
-- [Six explicit endorsements and a seventh sender](../recovery-sets.md)
+- [Six explicit endorsements and a seventh sender](../experiments-recovery.md#part-recovery-sets)
 
 ## What to try next
 

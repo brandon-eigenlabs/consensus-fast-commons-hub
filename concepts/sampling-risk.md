@@ -18,6 +18,7 @@ relations:
   - { rel: related, target: concepts/rank-conditioning.md }
   - { rel: related, target: concepts/selector-bound.md }
   - { rel: related, target: concepts/performance-profile.md }
+  - { rel: related, target: concepts/sensitivity-analysis.md }
   - { rel: motivates, target: leads/sampling-guard.md }
   - { rel: motivates, target: leads/launch-margin.md }
   - { rel: motivates, target: leads/rare-losses.md }
@@ -65,4 +66,4 @@ When one identity is the last possible witness, what happens on a sample that mi
 
 ## Nearby concepts
 
-[Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Quorum load](../concepts/quorum-load.md) · [Lean certificate and replay](../concepts/verification.md) · [Conditioning on the competing rank](../concepts/rank-conditioning.md) · [Selection probability bound](../concepts/selector-bound.md) · [Performance profile](../concepts/performance-profile.md)
+[Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Quorum load](../concepts/quorum-load.md) · [Lean certificate and replay](../concepts/verification.md) · [Conditioning on the competing rank](../concepts/rank-conditioning.md) · [Selection probability bound](../concepts/selector-bound.md) · [Performance profile](../concepts/performance-profile.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md)

@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-[Home](README.md) · [Six responses](six-response.md) · [Symbol](symbol.md) · [Rows](strict.md) · [Calculation](COMMONS.md#file-early.json)
+[Home](README.md) · [Six responses](six-response.md) · [Symbol](experiments-recovery.md#part-symbol) · [Rows](strict.md) · [Calculation](COMMONS.md#file-early.json)
 
 In a seven-member unanimous run the leader can finish last. It has six replies to process. A smaller packet can save hundreds of nanoseconds. Processing one fewer reply could save **40,000 ns**. Could one participant send its support before hearing the leader?
 
@@ -20,7 +20,7 @@ An ordinary opening that depends on a local input requires an [input step](https
 | Leader after six reply handlers and initialization, empty first reply | 101,562,960 |
 | Same calculation with one byte in the first reply | 101,563,120 |
 
-An early prefix from the leader still arrives behind the batch in the [ordinary queue](queues.md). A [symbol](symbol.md) can help with bytes, but its sender still waits for an advertisement. The last two rows assume six separate responses to remote openings, 50 ms propagation and a busy receiver once replies begin. This is a floor for that schedule only.
+An early prefix from the leader still arrives behind the batch in the [ordinary queue](queues.md). A [symbol](experiments-recovery.md#part-symbol) can help with bytes, but its sender still waits for an advertisement. The last two rows assume six separate responses to remote openings, 50 ms propagation and a busy receiver once replies begin. This is a floor for that schedule only.
 
 ## Let two different leaders try
 

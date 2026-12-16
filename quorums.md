@@ -16,7 +16,7 @@ Start by fixing its possible meanings. In this example every group contains repo
 
 In the first comparison the remaining witnesses are 1, 2 and 4. Even if two are faulty, at least one is honest. If a proof also needs a witness **in T**, only 4 survives. A fault set containing 4 is admissible. The choice of proof obligation makes a difference.
 
-This example is suggested by the [explicit report in Calm](submissions.md#s-28602efb) and earlier [intersecting families](rosters.md). The [recovery example](recovery.md) explains why a later choice can need a different argument from comparing two returns.
+This example is suggested by the [explicit report in Calm](submissions.md#s-28602efb) and earlier [intersecting families](rosters.md). The [recovery example](experiments-recovery.md#part-recovery) explains why a later choice can need a different argument from comparing two returns.
 
 ## Keep the interpretation tied to the source
 

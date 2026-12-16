@@ -6,9 +6,9 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["threshold-decomposition", "heterogeneous-paxos"]
 submissions: []
-report-sections: ["derives-from COMMONS.md#file-deferred.json"]
+report-sections: ["derives-from experiments-recovery.md#part-deferred", "derives-from COMMONS.md#file-deferred.json"]
 relations:
-  - { rel: derives-from, target: deferred.md }
+  - { rel: derives-from, target: experiments-recovery.md }
   - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/known-outside.md }
   - { rel: related, target: concepts/deferred-vote.md }
@@ -34,7 +34,7 @@ The example tests a proposed change to the five-sender evidence rule. The implem
 
 ## Check the argument
 
-- [When does a vote with no value count?](../deferred.md)
+- [When does a vote with no value count?](../experiments-recovery.md#part-deferred)
 - [Supporting data · deferred.json](../COMMONS.md#file-deferred.json)
 
 ## What to try next

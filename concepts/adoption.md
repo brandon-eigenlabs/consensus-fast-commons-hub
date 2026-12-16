@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["kudzu", "asymmetric-bosco", "fast-tendermint", "uniform-adopt-commit", "signature-free-simplex", "bolt-dumbo", "ckps", "dumbo-mvba"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-recovery"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: recovery.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/6e19a967.md }
   - { rel: related, target: submissions/505094bd.md }
   - { rel: related, target: submissions/36d15460.md }
@@ -39,7 +40,7 @@ A participant can carry a value into a later agreement phase even when it lacks 
 
 Which value can a voter safely carry into a public lock before it can decide?
 
-[What recovery must remember](../recovery.md)
+[What recovery must remember](../experiments-recovery.md#part-recovery)
 
 ## Questions to investigate
 

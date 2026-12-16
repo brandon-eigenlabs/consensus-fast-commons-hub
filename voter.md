@@ -25,7 +25,7 @@ For a case where there are just four votes, give 3 the matching votes of 0123 an
 
 The basic argument compares two regular supports for opposite values. Suppose they share an honest reporter. The reporter sends one fixed label, so both receivers derive the same designated voter. Neither receiver has to know who is honest.
 
-1. **Local use against ordinary use.** The first receiver is the designated voter and has cast its matching vote. The other group must include that voter. The voter cannot have cast an opposite vote or sent a report. Neither designated voter 3 nor 4 is eligible for the [deferred position at 1](deferred.md).
+1. **Local use against ordinary use.** The first receiver is the designated voter and has cast its matching vote. The other group must include that voter. The voter cannot have cast an opposite vote or sent a report. Neither designated voter 3 nor 4 is eligible for the [deferred position at 1](experiments-recovery.md#part-deferred).
 2. **Two local uses.** Both checks are made by the same voter. In the safety argument, the checks come from honest local transitions. The required votes would contradict each other.
 3. **Two ordinary uses.** This case still needs the [overlap and vote tests](guard.md#priority). No one gets the local exception just for hearing a claim from the designated voter.
 
@@ -88,7 +88,7 @@ If ordinary uses must keep both 3 and 4, **no group remains**. Receiver 0 has no
 <a name="limits"></a>
 ## What still needs a protocol proof
 
-[The timing comparison](comparison.md) addresses a different question. In 12,000 synthetic pairs, a change that improved one case sometimes worsened the overall score.
+[The timing comparison](experiments-scoring.md#part-comparison) addresses a different question. In 12,000 synthetic pairs, a change that improved one case sometimes worsened the overall score.
 
 A surviving pair is a reason to check the evidence rule. It may require an impossible schedule. Zero pairs leave other questions open. Which honest step stored a vote? Did the participant process it before sending its acknowledgment? What evidence can another honest participant rely on during recovery? The pair checker has no packet queues or retransmissions. It cannot answer those questions or prove termination.
 

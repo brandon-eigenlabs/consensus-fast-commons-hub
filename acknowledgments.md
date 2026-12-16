@@ -4,7 +4,7 @@
 
 A replica has seen four positive votes out of the five it needs. It can wait for a fifth, consuming one more handler before its reply starts across the network. Or it can reply now, with a condition. If the fifth vote never comes, what may a different replica safely do?
 
-There are two separate results here. We checked a [set of Lean lemmas](COMMONS.md#file-conditional-ack.json) for **one fixed primary**. A superficially similar rule for **a backup when that primary is absent** admits a [conflict with unanimous decisions](absent-primary.md) under explicit scheduling assumptions. Both are research exercises. The competition submission [Multi](submissions.md#s-66b5ac53) retains the ordinary acknowledgment rule.
+There are two separate results here. We checked a [set of Lean lemmas](COMMONS.md#file-conditional-ack.json) for **one fixed primary**. A superficially similar rule for **a backup when that primary is absent** admits a [conflict with unanimous decisions](experiments-recovery.md#part-absent-primary) under explicit scheduling assumptions. Both are research exercises. The competition submission [Multi](submissions.md#s-66b5ac53) retains the ordinary acknowledgment rule.
 
 ## What the early reply means
 
@@ -70,7 +70,7 @@ Use a new work name for a repeat. A successful run checks the additional declara
 
 ## Further reading
 
-[PBFT](papers.md#pbft-recovery) gives the preparation fact behind an ordinary commitment. [Zyzzyva](papers.md#zyzzyva) and the later [view-change analysis](papers.md#revisiting-recovery) illustrate the danger of trusting incomplete evidence after speculation. [Proof-of-Execution](papers.md#proof-of-execution) and [HotStuff-1](papers.md#hotstuff-one) attach distinct conditions to an early reply. To test the limits of an inference, compare [local knowledge](concepts.md#local-knowledge), [chains of reports](papers.md#disjoint-belief) and the [backup counterexample](absent-primary.md).
+[PBFT](papers.md#pbft-recovery) gives the preparation fact behind an ordinary commitment. [Zyzzyva](papers.md#zyzzyva) and the later [view-change analysis](papers.md#revisiting-recovery) illustrate the danger of trusting incomplete evidence after speculation. [Proof-of-Execution](papers.md#proof-of-execution) and [HotStuff-1](papers.md#hotstuff-one) attach distinct conditions to an early reply. To test the limits of an inference, compare [local knowledge](concepts.md#local-knowledge), [chains of reports](papers.md#disjoint-belief) and the [backup counterexample](experiments-recovery.md#part-absent-primary).
 
 ---
 

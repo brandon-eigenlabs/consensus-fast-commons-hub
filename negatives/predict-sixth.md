@@ -6,10 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["banyan", "easy-proofs", "mergeable-executions", "velisarios"]
 submissions: []
-report-sections: ["derives-from COMMONS.md#file-clipped.json", "derives-from COMMONS.md#file-priority.json"]
+report-sections: ["derives-from experiments-latency.md#part-clipped", "derives-from COMMONS.md#file-clipped.json", "derives-from COMMONS.md#file-priority.json"]
 relations:
   - { rel: derives-from, target: priority.md }
-  - { rel: derives-from, target: clipped.md }
+  - { rel: derives-from, target: experiments-latency.md }
   - { rel: derives-from, target: results-evidence.json }
   - { rel: derives-from, target: results-models.json }
   - { rel: motivates, target: leads/omitted-peer-evidence.md }
@@ -37,7 +37,7 @@ The conclusion requires the same-leader replay premise and the stated sampling a
 ## Check the argument
 
 - [Can a hint replace a reply?](../priority.md)
-- [A stronger bound on predicting the winning value](../clipped.md)
+- [A stronger bound on predicting the winning value](../experiments-latency.md#part-clipped)
 - [Supporting data · clipped.json](../COMMONS.md#file-clipped.json)
 - [Supporting data · priority.json](../COMMONS.md#file-priority.json)
 

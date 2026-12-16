@@ -1613,7 +1613,8 @@
       "event-order",
       "timing-margin",
       "paired-comparison",
-      "causal-paths"
+      "causal-paths",
+      "sensitivity-analysis"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -1707,7 +1708,8 @@
       "row-reuse",
       "causal-paths",
       "retained-evidence",
-      "origin-evidence"
+      "origin-evidence",
+      "sensitivity-analysis"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -1884,7 +1886,8 @@
       "required-vote",
       "designated-voter",
       "hidden-slot",
-      "performance-profile"
+      "performance-profile",
+      "sensitivity-analysis"
     ],
     "parents": [
       "36d15460-c822-41a4-a07a-3b23262b03d1",
@@ -1915,7 +1918,8 @@
       "deferred-vote",
       "protocol-refinement",
       "implicit-evidence",
-      "scheduling-anomaly"
+      "scheduling-anomaly",
+      "queue-headroom"
     ],
     "parents": [
       "3cefc635-3d84-4bc0-a678-08a70e1a6983",
@@ -1942,7 +1946,8 @@
       "paired-comparison",
       "context-synchronization",
       "blocked-decoding",
-      "scheduling-anomaly"
+      "scheduling-anomaly",
+      "delayed-replica"
     ],
     "parents": [
       "3cefc635-3d84-4bc0-a678-08a70e1a6983"
@@ -1994,7 +1999,8 @@
       "designated-voter",
       "hint-streaming",
       "paired-comparison",
-      "performance-profile"
+      "performance-profile",
+      "delayed-replica"
     ],
     "parents": [
       "3cefc635-3d84-4bc0-a678-08a70e1a6983",
@@ -2022,7 +2028,9 @@
       "deferred-vote",
       "timing-margin",
       "scheduling-anomaly",
-      "performance-profile"
+      "performance-profile",
+      "delayed-replica",
+      "incast"
     ],
     "parents": [
       "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
@@ -2034,5 +2042,54 @@
     "evidence": "Yukon verified Packed at 121,618,368 ns, exactly level with Relay. The entry did not qualify. The public run was 64 ns faster than Relay. Selective shortening beat uniform shortening by 25.94 ns on the paired mean of 8,000 synthetic suites.",
     "caveat": "The queue model holds initial scheduling choices fixed. It counts no change to the split maximum from closing the stream earlier, despite a reduction of roughly 1,401 modeled bytes per split execution in that separate comparison.",
     "lead": "Move a short vote just across a required reply in a receiver’s queue. Which callback changes position? Check whether the difference reaches the last honest decision, then the maximum over fault pairs."
+  },
+  {
+    "id": "188b4c04-e9fb-437f-b255-2f7a5ff05c86",
+    "date": "2026-12-16",
+    "score": 121618368,
+    "status": "rejected",
+    "title": "Three reversible exchanges and a priority for the sender’s own roster",
+    "concepts": [
+      "wire-encoding",
+      "hint-streaming",
+      "paired-comparison",
+      "delayed-replica",
+      "scheduling-anomaly"
+    ],
+    "parents": [
+      "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+      "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+      "b5dd9db7-f8e9-4a04-81da-9422fb9a6997"
+    ],
+    "mechanism": "The entry reports three reversible exchanges for unmarked backup votes, keeps the mark on an explicit symbolic restoration and tries the sender’s own group first when choosing an acknowledgment.",
+    "evidence": "Yukon verified the entry at 121,618,368 ns, level with Relay and Packed. The author reports a public score 64 ns below Relay and a paired mean 27.20 ns lower on 40 synthetic suites.",
+    "caveat": "The note describes a rise from 85 to 250 short first-byte values. The named source has 125 direct and 112 additional compact cases for 64-byte marked votes. That makes 237. The entry’s source revision is absent from this public record. Separate the official score from the note’s account of the byte savings.",
+    "lead": "With the same vote payloads and arrival order, which sender can actually shorten a reply by changing the first acceptable roster? Count changed roster choices and changed frame sizes separately."
+  },
+  {
+    "id": "fdc67f8d-b55a-4ccd-8de0-7db47c01f733",
+    "date": "2026-12-16",
+    "score": 121618368,
+    "status": "rejected",
+    "title": "Spacing · Make room for an earlier group report",
+    "concepts": [
+      "input-pacing",
+      "timing-margin",
+      "sensitivity-analysis",
+      "event-order",
+      "queue-headroom",
+      "hint-streaming",
+      "paired-comparison",
+      "wire-encoding"
+    ],
+    "parents": [
+      "42bb3623-0ead-41f8-bd32-4a9987f2c884",
+      "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+      "cec3ed03-fe73-40a7-b2cf-f38f0c55750f"
+    ],
+    "mechanism": "At participant 2 an advertisement from 1 before a local checkpoint can justify a neutral report. Participant 4 gets an earlier first hint. Later hints restore two references and the opening releases and padding change. Participant 2 moves its empty packet from a vote to an acknowledgment. Participant 5 can use the empty packet for a report.",
+    "evidence": "Yukon verified this entry at 121,618,368 ns, level with Relay. On the public run it beat Relay by 176 ns. The accompanying model checks 14,000 paired suites across three distributions of validation order.",
+    "caveat": "A wider checkpoint margin does not protect every queue. A separate stress test finds more misses under one-byte width changes and fewer misses under 500 ns release changes than an earlier timing choice. The stress test has a reporting horizon of 154 ms and omits general recovery.",
+    "lead": "Hold the release settings fixed, then vary the weight assigned to packet width changes. Record the first changed vote and the last honest decision separately."
   }
 ]

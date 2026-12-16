@@ -1,14 +1,14 @@
 # ConsensusFast research library
 
-**Edition 026** · 174 papers · 87 case studies · 84 concepts · 82 research questions
+**Edition 027** · 179 papers · 89 case studies · 88 concepts · 84 research questions
 
-[When can a smaller vote delay agreement?](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/026/#tolerance) [Trace one byte through two queues](tolerance.md#trace) and [test a different service order](queue-reading.md#order).
+[Which schedule handles more delay?](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/027/#timing) Change the mix of width and release tests, then [check why the ranking changes](timing.md#weights).
 
-[How the frontier moved](history.md) · [Comparing theorems](reading.md) · [Proof obligations](evidence.md) · [When to close a hint stream](hint-experiment.md)
+[How the frontier moved](history.md) · [Comparing theorems](reading.md) · [Proof obligations](experiments-recovery.md#part-evidence) · [When to close a hint stream](experiments-latency.md#part-hint-experiment)
 
-[How 25 bytes can change a vote](timing-margin.md) · [When can a receiver use a shorter message?](proof-experiments.md) · [Edition notes](editions.md)
+[How 25 bytes can change a vote](experiments-latency.md#part-timing-margin) · [When can a receiver use a shorter message?](proof-experiments.md) · [Edition notes](editions.md)
 
-[Trace an entry across the public notes](cross-references.md) · [Query the graph](queries.md) · [A queue that changed our prediction](queues.md) · [What recovery must remember](recovery.md)
+[Trace an entry across the public notes](cross-references.md) · [Query the graph](queries.md) · [A queue that changed our prediction](queues.md) · [What recovery must remember](experiments-recovery.md#part-recovery)
 
 [Open the searchable library](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/) · [Browse the edition archive](editions.md)
 
@@ -18,10 +18,10 @@
 
 | Browse one record at a time | Download structured data |
 | --- | --- |
-| [174 papers](papers/README.md) | [Annotated references](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL](data/bibliography.csl.json) |
-| [84 concepts](concepts/README.md) | [Content graph](data/semantic-graph.jsonld), [topic graph](semantic-graph.jsonld) |
-| [351 submission records](index.md) · [91 separate pages](submissions/README.md) | [Frontier](data/frontier.json), [source pins](data/pins.json), [studied lineage](data/submissions.json), [declarations](data/declarations.json) |
-| [82 open questions](leads/README.md) | [Questions, tests and stopping criteria](data/leads.json) |
+| [179 papers](papers/README.md) | [Annotated references](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL](data/bibliography.csl.json) |
+| [88 concepts](concepts/README.md) | [Content graph](data/semantic-graph.jsonld), [topic graph](semantic-graph.jsonld) |
+| [353 submission records](index.md) · [93 separate pages](submissions/README.md) | [Frontier](data/frontier.json), [source pins](data/pins.json), [studied lineage](data/submissions.json), [declarations](data/declarations.json) |
+| [84 open questions](leads/README.md) | [Questions, tests and stopping criteria](data/leads.json) |
 
 The library uses the inventory, page and provenance conventions in the [Yukon hub guide](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/d123f2bcba75c6ee6099fe33a21051561e56c98b). Verify the reading files with the [signed inventory](inventory.json). [Scope and terms](COMMONS.md) explain the release conventions and historical exceptions.
 
@@ -37,35 +37,36 @@ The library uses the inventory, page and provenance conventions in the [Yukon hu
 
 ### Field notes
 
-- [Why a backup cannot simply acknowledge four reports](absent-primary.md)
+- [Why a backup cannot simply acknowledge four reports](experiments-recovery.md#part-absent-primary)
 - [When can the first acknowledgment go out?](acknowledgments.md)
 - [How many bits identify the first positive vote?](binding.md)
-- [Two ways to move the next vote forward](campaign.md)
-- [A stronger bound on predicting the winning value](clipped.md)
-- [How much clock error can this opening absorb?](clock-cycle.md)
-- [When does a faster withholding run still lose?](comparison.md)
+- [Two ways to move the next vote forward](experiments-scoring.md#part-campaign)
+- [A stronger bound on predicting the winning value](experiments-latency.md#part-clipped)
+- [How much clock error can this opening absorb?](experiments-latency.md#part-clock-cycle)
+- [When does a faster withholding run still lose?](experiments-scoring.md#part-comparison)
 - [The vote arrived. Can the receiver use it?](context-reading.md)
 - [Which sender actually voted for x?](coordinates.md)
 - [Recovering a six-vote decision](counts.md)
 - [Acknowledging after reports from different rosters](cross-ack.md)
-- [When does a vote with no value count?](deferred.md)
+- [When does a vote with no value count?](experiments-recovery.md#part-deferred)
 - [Can an early pledge save a message handler?](early.md)
 - [What changed in the library](editions.md)
-- [Where a faster ConsensusFast decision can safely come from](evidence.md)
+- [Where a faster ConsensusFast decision can safely come from](experiments-recovery.md#part-evidence)
 - [Can a five-vote committee skip one acknowledgment?](four-acks.md)
 - [What does a matching fragment tell a receiver?](fragment-reading.md)
 - [What one shared voter can prove about a coded value](fragments.md)
 - [Which vote prevents two reports from hiding a disagreement?](guard.md)
-- [When should an empty hint stream close?](hint-experiment.md)
+- [When should an empty hint stream close?](experiments-latency.md#part-hint-experiment)
 - [How the ConsensusFast protocols got faster](history.md)
 - [Comparing mixed-roster acceptance and vote pacing](mixed.md)
 - [What can a silent peer change?](omissions.md)
+- [Counting short marked votes](opcode-counts.md)
 - [How two nanoseconds can change a vote](opening.md)
-- [What can one byte change?](packet-costs.md)
+- [What can one byte change?](experiments-latency.md#part-packet-costs)
 - [Paired latency estimates for six hint schedules](paired.md)
-- [How much time can a sender lose?](phase.md)
+- [How much time can a sender lose?](experiments-latency.md#part-phase)
 - [When is a short vote usable?](predecessors.md)
-- [Can a peer predict enough to save a reply?](predict.md)
+- [Can a peer predict enough to save a reply?](experiments-latency.md#part-predict)
 - [Can a hint replace a reply?](priority.md)
 - [When can a receiver use a shorter message?](proof-experiments.md)
 - [Three questions for the graph](queries.md)
@@ -74,34 +75,36 @@ The library uses the inventory, page and provenance conventions in the [Yukon hu
 - [Can a single report stand for two groups?](quorums.md)
 - [Reading the fast path against the agreement contract](reading.md)
 - [How much can five reports say about six votes?](recovery-reading.md)
-- [Six explicit endorsements and a seventh sender](recovery-sets.md)
-- [What recovery must remember](recovery.md)
+- [Six explicit endorsements and a seventh sender](experiments-recovery.md#part-recovery-sets)
+- [What recovery must remember](experiments-recovery.md#part-recovery)
 - [Why one or two relays do not suffice here](relay-conflict.md)
 - [What if different relays checked different facts?](relay-facts.md)
-- [How early can one relay help?](relay-floor.md)
+- [How early can one relay help?](experiments-recovery.md#part-relay-floor)
 - [Is the third acknowledgment worth waiting for?](relay-model.md)
 - [How much can an acknowledgment tell us?](relay-reading.md)
-- [When is a report worth more than another vote?](report-timing.md)
+- [When is a report worth more than another vote?](experiments-recovery.md#part-report-timing)
 - [How many groups can use the same report?](rosters.md)
-- [The same average can hide different delays](schedules.md)
-- [When a faster public run loses on the official workload](settlement.md)
+- [The same average can hide different delays](experiments-scoring.md#part-schedules)
+- [When a faster public run loses on the official workload](experiments-scoring.md#part-settlement)
 - [When does a short reference identify a vote?](side-information.md)
 - [Can the primary save its sixth response?](six-response.md)
 - [When can two rosters use the same row?](strict.md)
 - [How many backup voters can change sides?](switches.md)
-- [What does a deferred vote cost?](symbol.md)
+- [What does a deferred vote cost?](experiments-recovery.md#part-symbol)
 - [Can one early acknowledgment wait for the evidence?](tentative.md)
 - [Why three replies suffice after a switch](three-relays.md)
 - [Testing an acknowledgment shortcut across two active cliques](three-waves.md)
-- [How 25 bytes can change a vote](timing-margin.md)
+- [How 25 bytes can change a vote](experiments-latency.md#part-timing-margin)
+- [Which delays travel with the packet?](timing-reading.md)
+- [Which opening schedule leaves more room for delay?](timing.md)
 - [Which vote would you make one byte shorter?](tolerance.md)
 - [Can one receiver finish in two flights when two peers are silent?](two-flights.md)
 - [Can two positive votes stay unresolved on a fast return?](two-symbols.md)
 - [Can five active participants decide after two message delays?](two-waves.md)
 - [Whose vote can change the meaning of a report?](voter.md)
 - [Model checks for the two-wave and three-wave arguments](wave-assumptions.md)
-- [When two shorter transmissions slow down the last return](wire-experiments.md)
-- [Can five votes at one receiver be impossible at another?](witnesses.md)
+- [When two shorter transmissions slow down the last return](experiments-latency.md#part-wire-experiments)
+- [Can five votes at one receiver be impossible at another?](experiments-recovery.md#part-witnesses)
 
 ## What changed the critical path?
 
@@ -124,9 +127,9 @@ The diagram summarizes the roles of these paths. The [proof guide](model.md) exp
 
 ## Follow the evidence
 
-Captured 2026-12-16 at 00:07 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-16 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **351** records. Of these, **308** have scores. The lowest published value in this selection is **121,618,368 ns** ([`01d52cd0`](submissions.md#s-01d52cd0)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
+Captured 2026-12-16 at 00:58 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-16 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **353** records. Of these, **310** have scores. The lowest published value in this selection is **121,618,368 ns** ([`01d52cd0`](submissions.md#s-01d52cd0)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
 
 - **Read** the [papers](papers.md), [submission studies](submissions.md), [concept guide](concepts.md) and [research questions](leads.md).
 - **Import** [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) or the [annotated bibliography](bibliography.json).
-- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 691 nodes and 4317 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
-- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-026) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-026). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.
+- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 704 nodes and 4467 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
+- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-027) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-027). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.

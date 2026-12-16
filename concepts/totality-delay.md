@@ -6,14 +6,16 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["paired-witness-broadcast", "black-marlin", "simple-it", "tail-at-scale"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-relay-floor"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: relay-floor.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: concepts/reliable-broadcast.md }
   - { rel: related, target: concepts/early-stopping.md }
   - { rel: related, target: concepts/communication-depth.md }
   - { rel: related, target: concepts/relay-threshold.md }
   - { rel: related, target: concepts/decision-dependent-communication.md }
+  - { rel: related, target: concepts/incast.md }
   - { rel: motivates, target: leads/delivery-gap.md }
 ---
 
@@ -27,7 +29,7 @@ The interval from the first honest delivery to the last in a broadcast instance.
 
 Which receiver remains after the first participant can return, and what still holds it up?
 
-[How early can one relay help?](../relay-floor.md)
+[How early can one relay help?](../experiments-recovery.md#part-relay-floor)
 
 ## Questions to investigate
 
@@ -42,4 +44,4 @@ Which receiver remains after the first participant can return, and what still ho
 
 ## Nearby concepts
 
-[Reliable broadcast](../concepts/reliable-broadcast.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Message delays](../concepts/communication-depth.md) · [Relay thresholds](../concepts/relay-threshold.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md)
+[Reliable broadcast](../concepts/reliable-broadcast.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Message delays](../concepts/communication-depth.md) · [Relay thresholds](../concepts/relay-threshold.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md) · [Incast](../concepts/incast.md)

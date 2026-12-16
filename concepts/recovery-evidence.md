@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["fast-byzantine-consensus", "binding-crusader", "connected-consensus", "revisiting-recovery", "thelma", "ditto", "byzantine-quorums", "balanced-brb", "modular-brb", "ocioracool", "dgv-best-case", "fab-paxos", "hydrangea", "hydrozoan", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "pbft-recovery", "zyzzyva", "proof-of-execution", "hotstuff-one", "reliable-cone", "disjoint-belief", "minicast", "pullcast", "finwhale", "kudzu", "basic-hotstuff", "bft-forensics", "scalable-accountability", "silence", "common-case", "it-hotstuff", "minimmit", "fast-tendermint-repairs", "accountable-monadbft", "bolt-dumbo", "paxos-epr", "verified-stellar", "reconfigurable-quorums", "elastic-quorums", "fast-paxos", "two-step-bounds", "abstract-bft", "aspen", "cheap-paxos", "banyan", "orcaella", "crusader-extension", "burst-recovery"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-recovery-sets"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: recovery-sets.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/5f1975e5.md }
   - { rel: related, target: submissions/82c90169.md }
   - { rel: related, target: submissions/8fabf5dd.md }
@@ -96,7 +97,7 @@ Information an honest node can still rely on when an optimistic step ends withou
 
 Can a delayed observer exclude a hidden earlier return from the reports it actually receives?
 
-[Six explicit endorsements and a seventh sender](../recovery-sets.md)
+[Six explicit endorsements and a seventh sender](../experiments-recovery.md#part-recovery-sets)
 
 ## Questions to investigate
 

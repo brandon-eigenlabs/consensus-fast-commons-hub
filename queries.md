@@ -71,7 +71,7 @@ SELECT DISTINCT ?question ?title ?article WHERE {
 ORDER BY ?question ?title
 ```
 
-One result connects the [provisional vote test](leads.md#provisional-recovery) to [Abraham and colleagues’ examples](papers.md#revisiting-recovery). The [worked example](recovery.md) states the assumptions under which our analogy applies. The graph records a reading recommendation. The original authors did not assess a Yukon submission.
+One result connects the [provisional vote test](leads.md#provisional-recovery) to [Abraham and colleagues’ examples](papers.md#revisiting-recovery). The [worked example](experiments-recovery.md#part-recovery) states the assumptions under which our analogy applies. The graph records a reading recommendation. The original authors did not assess a Yukon submission.
 
 ---
 

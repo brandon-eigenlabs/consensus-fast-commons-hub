@@ -4,11 +4,12 @@ title: "Timing margin"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["random-asynchrony", "coded-brb-benchmark", "list-schedules", "tail-at-scale"]
+cites: ["random-asynchrony", "coded-brb-benchmark", "list-schedules", "tail-at-scale", "interference-budget", "bandwidth-headroom", "delayed-replication"]
 submissions: []
+report-sections: ["related experiments-latency.md#part-timing-margin"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: timing-margin.md }
+  - { rel: related, target: experiments-latency.md }
   - { rel: related, target: submissions/6bf452f6.md }
   - { rel: related, target: submissions/ee5b274f.md }
   - { rel: related, target: submissions/bbbde05c.md }
@@ -34,6 +35,7 @@ relations:
   - { rel: related, target: submissions/418b1908.md }
   - { rel: related, target: submissions/d956fac3.md }
   - { rel: related, target: submissions/42bb3623.md }
+  - { rel: related, target: submissions/fdc67f8d.md }
   - { rel: related, target: concepts/input-pacing.md }
   - { rel: related, target: concepts/progress-estimation.md }
   - { rel: related, target: concepts/fallback.md }
@@ -42,6 +44,9 @@ relations:
   - { rel: related, target: concepts/paired-comparison.md }
   - { rel: related, target: concepts/causal-paths.md }
   - { rel: related, target: concepts/scheduling-anomaly.md }
+  - { rel: related, target: concepts/sensitivity-analysis.md }
+  - { rel: related, target: concepts/queue-headroom.md }
+  - { rel: related, target: concepts/delayed-replica.md }
   - { rel: motivates, target: leads/trailer-window.md }
   - { rel: motivates, target: leads/callback-order.md }
   - { rel: motivates, target: leads/coded-cost.md }
@@ -53,6 +58,9 @@ relations:
   - { rel: motivates, target: leads/launch-margin.md }
   - { rel: motivates, target: leads/packet-order.md }
   - { rel: motivates, target: leads/rare-losses.md }
+  - { rel: motivates, target: leads/sensitivity-mixture.md }
+  - { rel: related, target: negatives/larger-gap.md }
+  - { rel: related, target: negatives/joint-effects.md }
   - { rel: related, target: negatives/service-order.md }
   - { rel: related, target: negatives/wins-or-time.md }
   - { rel: related, target: negatives/timing-reversal.md }
@@ -69,7 +77,7 @@ The margin between two local events measures how much their relative timing can 
 
 How many bytes would move a particular delivery across the next handler boundary?
 
-[How 25 bytes can change a vote](../timing-margin.md)
+[How 25 bytes can change a vote](../experiments-latency.md#part-timing-margin)
 
 ## Questions to investigate
 
@@ -82,10 +90,13 @@ How many bytes would move a particular delivery across the next handler boundary
 
 ## Counterexamples and limits
 
+- [A wider checkpoint margin can still miss the horizon more often](../negatives/larger-gap.md)
+- [Discarding a slower change can hide a faster combination](../negatives/joint-effects.md)
 - [Shortening a vote can delay the required acknowledgment](../negatives/service-order.md)
 - [A higher win count can hide a slower mean](../negatives/wins-or-time.md)
 - [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
-- [Two shorter hint schedules can slow each other down](../negatives/wire-experiments.md)
+
+[All related entries in the concept index](../concepts.md#timing-margin)
 
 ## Submission studies
 
@@ -103,7 +114,10 @@ How many bytes would move a particular delivery across the next handler boundary
 - [From Bracha to Coded MBRB: Benchmarking Byzantine Reliable Broadcast Implementations](../papers/coded-brb-benchmark.md) (2026)
 - [Bounds for Certain Multiprocessing Anomalies](../papers/list-schedules.md) (1966)
 - [The Tail at Scale](../papers/tail-at-scale.md) (2013)
+- [Robust Priority Assignment for Fixed Priority Real-Time Systems](../papers/interference-budget.md) (2007)
+
+[All related entries in the concept index](../concepts.md#timing-margin)
 
 ## Nearby concepts
 
-[Input pacing](../concepts/input-pacing.md) · [Progress estimation](../concepts/progress-estimation.md) · [Fallback and locks](../concepts/fallback.md) · [Order of local events](../concepts/event-order.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md)
+[Input pacing](../concepts/input-pacing.md) · [Progress estimation](../concepts/progress-estimation.md) · [Fallback and locks](../concepts/fallback.md) · [Order of local events](../concepts/event-order.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md) · [Queue headroom](../concepts/queue-headroom.md) · [Delayed replication](../concepts/delayed-replica.md)

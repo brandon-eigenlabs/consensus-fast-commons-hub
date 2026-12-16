@@ -484,6 +484,48 @@
     "page": "399-417"
   },
   {
+    "id": "bandwidth-headroom",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Alizadeh",
+        "given": "Mohammad"
+      },
+      {
+        "family": "Kabbani",
+        "given": "Abdul"
+      },
+      {
+        "family": "Edsall",
+        "given": "Tom"
+      },
+      {
+        "family": "Prabhakar",
+        "given": "Balaji"
+      },
+      {
+        "family": "Vahdat",
+        "given": "Amin"
+      },
+      {
+        "family": "Yasuda",
+        "given": "Masato"
+      }
+    ],
+    "title": "Less Is More: Trading a Little Bandwidth for Ultra-Low Latency in the Data Center",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "container-title": "9th USENIX Symposium on Networked Systems Design and Implementation (NSDI 12)",
+    "URL": "https://www.usenix.org/system/files/conference/nsdi12/nsdi12-final187.pdf#page=7",
+    "page": "253-266",
+    "publisher": "USENIX Association"
+  },
+  {
     "id": "banyan",
     "type": "paper-conference",
     "author": [
@@ -1554,6 +1596,39 @@
     "URL": "https://eprint.iacr.org/2024/677",
     "DOI": "10.1145/3658644.3670327",
     "page": "3242-3256"
+  },
+  {
+    "id": "delayed-replication",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Da"
+      },
+      {
+        "family": "Joshi",
+        "given": "Gauri"
+      },
+      {
+        "family": "Wornell",
+        "given": "Gregory W."
+      }
+    ],
+    "title": "Efficient Straggler Replication in Large-Scale Parallel Computing",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "ACM Transactions on Modeling and Performance Evaluation of Computing Systems",
+    "URL": "https://sia.mit.edu/wp-content/uploads/2019/07/2019-wang-joshi-wornell-tompecs.pdf#page=6",
+    "DOI": "10.1145/3310336",
+    "page": "1-23",
+    "volume": "4",
+    "issue": "2",
+    "number": "7"
   },
   {
     "id": "deterministic-sketch",
@@ -2773,6 +2848,56 @@
     "DOI": "10.48550/arXiv.2609.25918"
   },
   {
+    "id": "incast-jitter",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Alizadeh",
+        "given": "Mohammad"
+      },
+      {
+        "family": "Greenberg",
+        "given": "Albert"
+      },
+      {
+        "family": "Maltz",
+        "given": "David A."
+      },
+      {
+        "family": "Padhye",
+        "given": "Jitendra"
+      },
+      {
+        "family": "Patel",
+        "given": "Parveen"
+      },
+      {
+        "family": "Prabhakar",
+        "given": "Balaji"
+      },
+      {
+        "family": "Sengupta",
+        "given": "Sudipta"
+      },
+      {
+        "family": "Sridharan",
+        "given": "Murari"
+      }
+    ],
+    "title": "Data Center TCP (DCTCP)",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM SIGCOMM 2010 conference",
+    "URL": "https://people.csail.mit.edu/alizadeh/papers/dctcp-sigcomm10.pdf#page=4",
+    "DOI": "10.1145/1851182.1851192",
+    "page": "63-74"
+  },
+  {
     "id": "index-coding",
     "type": "article-journal",
     "author": [
@@ -2869,6 +2994,32 @@
     "page": "6931-6942",
     "volume": "60",
     "issue": "11"
+  },
+  {
+    "id": "interference-budget",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Davis",
+        "given": "R. I."
+      },
+      {
+        "family": "Burns",
+        "given": "A."
+      }
+    ],
+    "title": "Robust Priority Assignment for Fixed Priority Real-Time Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "container-title": "28th IEEE International Real-Time Systems Symposium (RTSS 2007)",
+    "URL": "https://www-users.york.ac.uk/~rd17/papers/Davis-R-RobustPriority.pdf#page=7",
+    "DOI": "10.1109/RTSS.2007.11",
+    "page": "3-14"
   },
   {
     "id": "it-hotstuff",
@@ -3768,6 +3919,37 @@
     "container-title": "arXiv preprint 2607.04789v1",
     "URL": "https://arxiv.org/pdf/2607.04789v1#page=5",
     "DOI": "10.48550/arXiv.2607.04789"
+  },
+  {
+    "id": "pacing-synchronization",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Aggarwal",
+        "given": "Amit"
+      },
+      {
+        "family": "Savage",
+        "given": "Stefan"
+      },
+      {
+        "family": "Anderson",
+        "given": "Thomas"
+      }
+    ],
+    "title": "Understanding the Performance of TCP Pacing",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "container-title": "Proceedings IEEE INFOCOM 2000",
+    "URL": "https://cseweb.ucsd.edu/~savage/papers/Infocom2000pacing.pdf#page=6",
+    "DOI": "10.1109/INFCOM.2000.832483",
+    "page": "1157-1165",
+    "volume": "3"
   },
   {
     "id": "paired-witness-broadcast",

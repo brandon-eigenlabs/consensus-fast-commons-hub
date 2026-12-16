@@ -46,7 +46,7 @@ One experiment would let a designated participant send an **explicit** roster wh
 
 [Calm](submissions.md#s-28602efb) tries this idea in a complete submission. The [next example](quorums.md) examines what can go wrong if the original report does not pin down its family.
 
-**Continue** · [Question about flexible reports](leads.md#roster-release) · [Intersecting families](concepts.md#intersecting-families) · [What recovery must remember](recovery.md)
+**Continue** · [Question about flexible reports](leads.md#roster-release) · [Intersecting families](concepts.md#intersecting-families) · [What recovery must remember](experiments-recovery.md#part-recovery)
 
 ---
 

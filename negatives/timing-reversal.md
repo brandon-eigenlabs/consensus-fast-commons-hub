@@ -6,11 +6,11 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["lamport-bounds", "common-case"]
 submissions: []
-report-sections: ["derives-from COMMONS.md#file-schedules.json", "derives-from COMMONS.md#file-phase.json"]
+report-sections: ["derives-from experiments-scoring.md#part-schedules", "derives-from COMMONS.md#file-schedules.json", "derives-from experiments-latency.md#part-phase", "derives-from COMMONS.md#file-phase.json"]
 relations:
-  - { rel: derives-from, target: schedules.md }
+  - { rel: derives-from, target: experiments-scoring.md }
   - { rel: derives-from, target: results-runs.json }
-  - { rel: derives-from, target: phase.md }
+  - { rel: derives-from, target: experiments-latency.md }
   - { rel: derives-from, target: results-models.json }
   - { rel: motivates, target: leads/launch-margin.md }
   - { rel: related, target: concepts/timing-margin.md }
@@ -37,9 +37,9 @@ The calculation concerns modeled costs and sampled validation ranks. The score u
 
 ## Check the argument
 
-- [The same average can hide different delays](../schedules.md)
+- [The same average can hide different delays](../experiments-scoring.md#part-schedules)
 - [Supporting data · schedules.json](../COMMONS.md#file-schedules.json)
-- [How much time can a sender lose?](../phase.md)
+- [How much time can a sender lose?](../experiments-latency.md#part-phase)
 - [Supporting data · phase.json](../COMMONS.md#file-phase.json)
 
 ## What to try next

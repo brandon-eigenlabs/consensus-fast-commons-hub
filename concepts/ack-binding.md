@@ -4,7 +4,7 @@ title: "What an acknowledgment confirms"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["basic-hotstuff", "bft-forensics", "scalable-accountability", "aspen", "cheap-paxos", "asphalion", "sequence"]
+cites: ["basic-hotstuff", "bft-forensics", "scalable-accountability", "aspen", "cheap-paxos", "asphalion", "sequence", "incast-jitter"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

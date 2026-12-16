@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["reliable-cone", "disjoint-belief", "action-preconditions", "null-messages", "unbeatable", "lamport-bounds", "easy-proofs", "mergeable-executions", "cheap-paxos", "fire", "bythos", "informed-marking", "burst-recovery", "list-schedules"]
 submissions: []
+report-sections: ["related experiments-latency.md#part-phase"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: phase.md }
+  - { rel: related, target: experiments-latency.md }
   - { rel: related, target: submissions/0dc2c432.md }
   - { rel: related, target: submissions/3f2d46fd.md }
   - { rel: related, target: submissions/b5dd9db7.md }
@@ -48,7 +49,7 @@ A chain of local steps, sends and receives lets one event affect a later event. 
 
 Which earlier message changes a vote at the next checkpoint?
 
-[How much time can a sender lose?](../phase.md)
+[How much time can a sender lose?](../experiments-latency.md#part-phase)
 
 ## Questions to investigate
 

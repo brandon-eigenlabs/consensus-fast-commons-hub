@@ -6,9 +6,9 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["action-preconditions", "sync-early-rbc", "eventual-knowledge"]
 submissions: []
-report-sections: ["derives-from COMMONS.md#file-relay-floor.json"]
+report-sections: ["derives-from experiments-recovery.md#part-relay-floor", "derives-from COMMONS.md#file-relay-floor.json"]
 relations:
-  - { rel: derives-from, target: relay-floor.md }
+  - { rel: derives-from, target: experiments-recovery.md }
   - { rel: derives-from, target: results-models.json }
   - { rel: motivates, target: leads/relay-target.md }
   - { rel: related, target: concepts/decision-conditions.md }
@@ -33,7 +33,7 @@ The comparison fixes the earliest distinguishing response at 51,301,600 ns and a
 
 ## Check the argument
 
-- [How early can one relay help?](../relay-floor.md)
+- [How early can one relay help?](../experiments-recovery.md#part-relay-floor)
 - [Supporting data · relay-floor.json](../COMMONS.md#file-relay-floor.json)
 
 ## What to try next

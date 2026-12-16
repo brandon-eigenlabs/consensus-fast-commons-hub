@@ -46,7 +46,7 @@ In particular, a pattern with C(c) = {c} and c outside C(a) cannot select a fres
 Trace every remote send that influences k before a proposed return. Include indirect paths and evidence from ordinary votes, compact references, hint chunks and implicit acknowledgments. When dropping one receiver handler, identify the exact packet whose evidence is no longer present. Check whether the new path really removes its third-wave information or carries it elsewhere. Then test which compatible alternative active set would have to take the slow path. A trade that saves one handler but adds a fourth network delay to another required case may increase the worst completion time.
 
 
-See also [a four-acknowledgement example](evidence.md), [the last-sender test](leads.md#last-sender), and the distinction between [signature evidence](papers.md#hydrozoan) and [direct observations](concepts.md#recovery-evidence).
+See also [a four-acknowledgement example](experiments-recovery.md#part-evidence), [the last-sender test](leads.md#last-sender), and the distinction between [signature evidence](papers.md#hydrozoan) and [direct observations](concepts.md#recovery-evidence).
 
 ---
 

@@ -4,7 +4,7 @@ title: "Input pacing"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["random-asynchrony", "prioritized"]
+cites: ["random-asynchrony", "prioritized", "bandwidth-headroom", "pacing-synchronization"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -43,10 +43,13 @@ relations:
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/418b1908.md }
   - { rel: related, target: submissions/d956fac3.md }
+  - { rel: related, target: submissions/fdc67f8d.md }
   - { rel: related, target: concepts/progress-estimation.md }
   - { rel: related, target: concepts/rank-ordering.md }
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/sensitivity-analysis.md }
+  - { rel: related, target: concepts/queue-headroom.md }
   - { rel: motivates, target: leads/quiet-check.md }
   - { rel: motivates, target: leads/pace-counterfactual.md }
   - { rel: motivates, target: leads/trailer-window.md }
@@ -56,6 +59,8 @@ relations:
   - { rel: motivates, target: leads/last-hint.md }
   - { rel: motivates, target: leads/useful-traffic.md }
   - { rel: motivates, target: leads/launch-margin.md }
+  - { rel: motivates, target: leads/sensitivity-mixture.md }
+  - { rel: related, target: negatives/larger-gap.md }
   - { rel: related, target: negatives/timing-reversal.md }
 ---
 
@@ -82,6 +87,7 @@ Which ordering changes if an announcement is delivered to fewer peers?
 
 ## Counterexamples and limits
 
+- [A wider checkpoint margin can still miss the horizon more often](../negatives/larger-gap.md)
 - [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
 
 ## Submission studies
@@ -98,7 +104,9 @@ Which ordering changes if an announcement is delivered to fewer peers?
 
 - [Byzantine Consensus in the Random Asynchronous Model](../papers/random-asynchrony.md) (2025)
 - [Prioritized-MVBA: A New Approach to Design an Optimal Asynchronous Byzantine Agreement Protocol](../papers/prioritized.md) (2024)
+- [Less Is More: Trading a Little Bandwidth for Ultra-Low Latency in the Data Center](../papers/bandwidth-headroom.md) (2012)
+- [Understanding the Performance of TCP Pacing](../papers/pacing-synchronization.md) (2000)
 
 ## Nearby concepts
 
-[Progress estimation](../concepts/progress-estimation.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md)
+[Progress estimation](../concepts/progress-estimation.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md) · [Queue headroom](../concepts/queue-headroom.md)

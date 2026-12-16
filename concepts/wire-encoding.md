@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["hash-ext", "locher-broadcast", "graded-dispersal", "abel", "reed-solomon", "cool", "balanced-brb", "coded-brb-benchmark", "sbft", "adaptive-mvba", "zero-error-side", "index-coding", "optimal-exchange", "deterministic-sketch", "promise-equality", "covering-bound", "enumerative", "finite-lossless", "minicast", "bft-forensics", "sequence", "bracha-dolev", "statistical-equality", "rohc-order", "informed-marking", "instantaneous-coding"]
 submissions: []
+report-sections: ["related experiments-latency.md#part-wire-experiments"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: wire-experiments.md }
+  - { rel: related, target: experiments-latency.md }
   - { rel: related, target: submissions/7f439355.md }
   - { rel: related, target: submissions/bbb5a798.md }
   - { rel: related, target: submissions/5818a4c9.md }
@@ -47,6 +48,8 @@ relations:
   - { rel: related, target: submissions/cec3ed03.md }
   - { rel: related, target: submissions/62127452.md }
   - { rel: related, target: submissions/42bb3623.md }
+  - { rel: related, target: submissions/188b4c04.md }
+  - { rel: related, target: submissions/fdc67f8d.md }
   - { rel: related, target: concepts/hint-streaming.md }
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/rank-ordering.md }
@@ -72,6 +75,7 @@ relations:
   - { rel: motivates, target: leads/restore-price.md }
   - { rel: motivates, target: leads/usable-vote.md }
   - { rel: motivates, target: leads/packet-order.md }
+  - { rel: related, target: negatives/joint-effects.md }
   - { rel: related, target: negatives/service-order.md }
   - { rel: related, target: negatives/shared-code.md }
   - { rel: related, target: negatives/empty-vote.md }
@@ -90,7 +94,7 @@ A reversible representation can transmit fewer bytes or use shorter message tags
 
 If a compact shape is already occupied, how does its original payload round-trip?
 
-[When two shorter transmissions slow down the last return](../wire-experiments.md)
+[When two shorter transmissions slow down the last return](../experiments-latency.md#part-wire-experiments)
 
 ## Questions to investigate
 
@@ -103,11 +107,11 @@ If a compact shape is already occupied, how does its original payload round-trip
 
 ## Counterexamples and limits
 
+- [Discarding a slower change can hide a faster combination](../negatives/joint-effects.md)
 - [Shortening a vote can delay the required acknowledgment](../negatives/service-order.md)
 - [The most compact uniform code can cost more time](../negatives/shared-code.md)
 - [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
 - [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
-- [One final byte cannot identify every fresh value](../negatives/binding.md)
 
 [All related entries in the concept index](../concepts.md#wire-encoding)
 

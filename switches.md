@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-Consider seven participants with at most two fixed Byzantine identities. The rules below are research proposals separate from [the evaluated protocol](settlement.md). An honest reporter either casts an ordinary positive P(y), a backup report L(x), or a separate roster-bound row. Its report is immutable. A switch means that a participant who sent L(x) acknowledges y after receiving suitable evidence. It keeps the original L(x) report.
+Consider seven participants with at most two fixed Byzantine identities. The rules below are research proposals separate from [the evaluated protocol](experiments-scoring.md#part-settlement). An honest reporter either casts an ordinary positive P(y), a backup report L(x), or a separate roster-bound row. Its report is immutable. A switch means that a participant who sent L(x) acknowledges y after receiving suitable evidence. It keeps the original L(x) report.
 
 The question has two parts. Can two genuine senders commit to different values? If commitments are only tentative, can a delayed participant still recover after another participant returns? A direct intersection argument can answer the first question and leave the second open.
 
@@ -20,7 +20,7 @@ An empty-label L(x) carries the full list [x], hence an honest backup report sup
 
 ### Scope of the local proof experiment
 
-The local verifier replayed 7,959 Lean declarations for a branch extending [Bridge](settlement.md) with the one-switch receiving rule. Its submission source digest was `dc9a15915cc0810eb829fdf93583a160959bf2577ae88f35016b12a978d6ead5`. That version retained the earlier sender. The check covers the new receiving code, invariants and recovery in that version. It leaves open whether an honest sender can usefully and promptly generate the new reports. We have no official timing result for it.
+The local verifier replayed 7,959 Lean declarations for a branch extending [Bridge](experiments-scoring.md#part-settlement) with the one-switch receiving rule. Its submission source digest was `dc9a15915cc0810eb829fdf93583a160959bf2577ae88f35016b12a978d6ead5`. That version retained the earlier sender. The check covers the new receiving code, invariants and recovery in that version. It leaves open whether an honest sender can usefully and promptly generate the new reports. We have no official timing result for it.
 
 ## Two unrestricted switches
 

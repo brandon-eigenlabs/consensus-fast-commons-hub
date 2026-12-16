@@ -4,11 +4,19 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 027 · How much time can a checkpoint move?
+
+- [Move two events at receiver 4](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/027/#timing) and find the shift that reverses their order.
+- [Change the weights](timing.md#weights) on 51,280 tests. [Repeat the experiment](timing.md#repeat) with fourteen self-contained files.
+- [Read five papers with examples](timing-reading.md) and [check a compression claim against its source](opcode-counts.md).
+- [Spacing](submissions.md#s-fdc67f8d) scored 121,618,368 ns, level with Relay. Compare the [two changes that worked together](timing.md#together).
+- The [ledger](index.md) covers 353 submissions through 00:58 UTC on 16 December 2026. The current leader is [01d52cd0](index.md#s-01d52cd0) at 121,618,368 ns.
+
 ## Edition 026 · The price of a rare delay
 
 - [Change the tolerance](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/026/#tolerance) in 8,000 paired trials. One policy wins 431 comparisons, the other 83. Which saves more time?
 - [Trace a 6,944 ns loss](tolerance.md#trace) to an 80 ns change in one delivery. [Reproduce the result](tolerance.md#repeat) from the supplied source and generator.
-- [Read four examples](queue-reading.md) on scheduling, paired experiments, performance profiles and the last required reply. [Compare the two production results](packet-costs.md).
+- [Read four examples](queue-reading.md) on scheduling, paired experiments, performance profiles and the last required reply. [Compare the two production results](experiments-latency.md#part-packet-costs).
 - The [ledger](index.md) covers 351 submissions through 00:07 UTC on 16 December 2026. The current leader is [01d52cd0](index.md#s-01d52cd0) at 121,618,368 ns.
 
 ## Edition 025 · Decoding in a different order
@@ -39,20 +47,20 @@ The `edition-NNN` tag names each signed Research Commons collection. The `wiki-N
 - [Vary five reports](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/022/#recover) from a possible six-vote decision. Count how many prior values still fit and [why a fault outside matters](counts.md#threshold). With a [direct primary advertisement](counts.md#direct), a conflict can justify waiting. [Without one](counts.md#absent), a sixth report might never arrive.
 - [Compare the fast guarantees](recovery-reading.md#delays) of [Kuznetsov and colleagues](papers.md#fast-byzantine-consensus), [Giridharan and colleagues](papers.md#fast-smr) and [Orcaella](papers.md#orcaella). Separate [proof of a proposal, local validation and eventual spread](recovery-reading.md#validation) using [CKPS](papers.md#ckps) and [Dumbo-MVBA](papers.md#dumbo-mvba).
 - [Can a single receiver finish in two flights?](two-flights.md#example) Change the silent senders’ roles and [enumerate 100,800 comparisons](two-flights.md#repeat). The replay is conditional on the opening and continuation assumptions.
-- [Recompute the changes for two encoding experiments](packet-costs.md). A shorter vote can make an acknowledgment longer. A single suite can improve in one scenario and still lose.
+- [Recompute the changes for two encoding experiments](experiments-latency.md#part-packet-costs). A shorter vote can make an acknowledgment longer. A single suite can improve in one scenario and still lose.
 - The [ledger](index.md) covers 349 submissions through 22:30 UTC on 15 December 2026. The current leader is [3cefc635](index.md#s-3cefc635) at 121,618,432 ns. The exercises establish no new benchmark score.
 
 ## Edition 021 · What can a hint predict?
 
 - [Change the hidden proposal](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/021/#priority) before any peer can respond. [Follow the argument](priority.md#premise) from one receiver to all 21 pairs. The estimate below 400 ns is conditional on the replay and sampling assumptions, and applies only to expected savings in the weighted honest-behaving scenario.
-- [Hold the runner-up fixed](papers.md#bottom-k) and [compare two prediction orders](predict.md#orders). [Border](papers.md#border) and [Kleiner, Moldovanu and Strack](papers.md#rank-majorization) supply tools for bounding each peer’s success. [Run the tighter calculation](clipped.md#repeat).
+- [Hold the runner-up fixed](papers.md#bottom-k) and [compare two prediction orders](experiments-latency.md#part-predict--orders). [Border](papers.md#border) and [Kleiner, Moldovanu and Strack](papers.md#rank-majorization) supply tools for bounding each peer’s success. [Run the tighter calculation](experiments-latency.md#part-clipped--repeat).
 - [Correlated sampling](papers.md#correlated-selection) raises a [question about diverse guesses](leads.md#diverse-predictions). [Banyan](papers.md#banyan) shows why a [missing response](leads.md#omitted-peer-evidence) needs an account of what each participant can verify.
 - The [ledger](index.md) covers 347 submissions through 21:59 UTC on 15 December 2026. This is a study of early messages. It reports no new scored protocol.
 
 ## Edition 020 · Whose vote can change a report?
 
 - [Witness](submissions.md#s-4629e43b) gives the voter named by an eligible report one local option. Witness scored 121,618,480 ns, 48 ns slower than Triangle. In the separate public profile run it took 121,615,744 ns, 1,040 ns faster than Triangle. Lower is better.
-- [When does faster withholding still lose?](comparison.md) Inspect an example and [repeat the paired analysis](comparison.md#repeat) of 12,000 fresh synthetic suites.
+- [When does faster withholding still lose?](experiments-scoring.md#part-comparison) Inspect an example and [repeat the paired analysis](experiments-scoring.md#part-comparison--repeat) of 12,000 fresh synthetic suites.
 - [Keep the messages fixed and change the receiver](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/020/#voter). In [the two-voter example](voter.md#ordered), each actor can vote honestly and still support a different value. [Run the five comparisons](voter.md#replay) and see what changes with a fixed order.
 - [Velisarios](papers.md#velisarios), [Asphalion](papers.md#asphalion) and [Fire!](papers.md#fire) help separate a received claim from what a participant checked itself. [Bythos](papers.md#bythos) and [Frugal Byzantine Computing](papers.md#frugal) suggest [a test about receipt order](leads.md#vote-before-receipt).
 - The [ledger](index.md) covers 347 submissions through 21:06 UTC on 15 December 2026. The [selection note](COMMONS.md#selection) explains why some links now lead directly to a row.
@@ -73,29 +81,29 @@ The `edition-NNN` tag names each signed Research Commons collection. The `wiki-N
 
 ## Edition 017 · When can a vote arrive without a value?
 
-- [Choose the group and the status of the primary](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/017/#deferred). [Check 60,031 pairs of evidence descriptions](deferred.md#enumeration), then see why [omitting the primary](deferred.md#example) and binding the value are separate conditions.
+- [Choose the group and the status of the primary](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/017/#deferred). [Check 60,031 pairs of evidence descriptions](experiments-recovery.md#part-deferred--enumeration), then see why [omitting the primary](experiments-recovery.md#part-deferred--example) and binding the value are separate conditions.
 - [Threshold decomposition](papers.md#threshold-decomposition), [Paxos Made EPR](papers.md#paxos-epr), [Stellar verification](papers.md#verified-stellar), [holistic verification](papers.md#holistic-verification) and [quorum trees](papers.md#quorum-trees) suggest ways to separate arithmetic, sender facts and the effects of handlers.
 - [Heterogeneous Paxos](papers.md#heterogeneous-paxos), [reconfiguration](papers.md#reconfigurable-quorums) and [elastic quorums](papers.md#elastic-quorums) give different reasons to distinguish a group that intersects from a group that can reconstruct a value.
-- The [competition index](index.md) covers 345 records through 18:52 UTC on 15 December 2026. Compare [Strict](submissions.md#s-36d15460) with [Symbol](submissions.md#s-505094bd). [Move a backup delay to a different schedule](deferred.md#pacing) and check which participant is still waiting.
+- The [competition index](index.md) covers 345 records through 18:52 UTC on 15 December 2026. Compare [Strict](submissions.md#s-36d15460) with [Symbol](submissions.md#s-505094bd). [Move a backup delay to a different schedule](experiments-recovery.md#part-deferred--pacing) and check which participant is still waiting.
 
 ## Edition 016 · Can another receiver still get five votes?
 
-- [Give two receivers different views of the same voters](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/016/#refusals). With the first five replies split 2, 2 and 1, one honest observer can rule out five matching votes in its own array. The other can still get five. [See the identities](witnesses.md#local) or [run the four checks](COMMONS.md#file-witnesses.json).
-- Compare [Uniform Adopt-Commit](papers.md#uniform-adopt-commit) and [the Fast Tendermint repairs](papers.md#fast-tendermint-repairs). Trace a [cancellation relay](witnesses.md#relay) through [Simple-IT](papers.md#simple-it) and [signature-free view agreement](papers.md#signature-free-simplex).
-- Try [erasing a first-stage vote](witnesses.md#stages). [Information Theoretic HotStuff](papers.md#it-hotstuff) and [Bolt-Dumbo](papers.md#bolt-dumbo) preserve different kinds of evidence across stages. [Minimmit](papers.md#minimmit) and [Accountable MonadBFT](papers.md#accountable-monadbft) motivate the [delayed-vote test](witnesses.md#delays).
+- [Give two receivers different views of the same voters](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/016/#refusals). With the first five replies split 2, 2 and 1, one honest observer can rule out five matching votes in its own array. The other can still get five. [See the identities](experiments-recovery.md#part-witnesses--local) or [run the four checks](COMMONS.md#file-witnesses.json).
+- Compare [Uniform Adopt-Commit](papers.md#uniform-adopt-commit) and [the Fast Tendermint repairs](papers.md#fast-tendermint-repairs). Trace a [cancellation relay](experiments-recovery.md#part-witnesses--relay) through [Simple-IT](papers.md#simple-it) and [signature-free view agreement](papers.md#signature-free-simplex).
+- Try [erasing a first-stage vote](experiments-recovery.md#part-witnesses--stages). [Information Theoretic HotStuff](papers.md#it-hotstuff) and [Bolt-Dumbo](papers.md#bolt-dumbo) preserve different kinds of evidence across stages. [Minimmit](papers.md#minimmit) and [Accountable MonadBFT](papers.md#accountable-monadbft) motivate the [delayed-vote test](experiments-recovery.md#part-witnesses--delays).
 - The [competition index](index.md) covers 342 public records through 18:04 UTC on 15 December 2026. Revisit [four votes plus a report](submissions.md#s-45176d76), [a mixed roster](submissions.md#s-0b3c1c09) and [a deferred vote](submissions.md#s-505094bd).
 
 ## Edition 015 · When can a leader skip a reply?
 
 - [Change the packet size and the number of handlers](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/015/#early). Compare a one-byte saving with a missing response, then [try the same pledge in two histories](early.md). A recovery test that accepts three compatible followers can admit a conflicting value.
-- [Trace the first advertisement to a checkpoint](phase.md). [Recompute the paired changes](schedules.md) from the [histograms](COMMONS.md#file-schedules.json). One switch improves 3,797 individual split-brain executions without changing any split-brain maximum.
+- [Trace the first advertisement to a checkpoint](experiments-latency.md#part-phase). [Recompute the paired changes](experiments-scoring.md#part-schedules) from the [histograms](COMMONS.md#file-schedules.json). One switch improves 3,797 individual split-brain executions without changing any split-brain maximum.
 - Read [Silence](papers.md#silence) and [Null Messages](papers.md#null-messages) alongside [common-case consensus](papers.md#common-case). Compare [hidden paths](papers.md#unbeatable), [oblivious message adversaries](papers.md#oblivious-adversaries) and [causal depth](papers.md#lamport-bounds) before transferring a lower bound.
 - The [submission index](index.md) covers 342 public records through 17:37 UTC on 15 December 2026. The new questions concern [early pledges](leads.md#skip-handler), [hidden chains](leads.md#missing-chain) and [when a timing margin matters](leads.md#launch-margin).
 
 ## Edition 014 · How many times can you reuse a report?
 
 - [Give two senders more freedom](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/014/#rows). A pair of changes that pass individually can fail together. [Follow the intersection proof](strict.md) or [replay the finite comparison](COMMONS.md#file-strict.json).
-- Read [two ways to share a report](submissions.md#s-e585fa7a) and [a vote whose value arrives later](submissions.md#s-505094bd). [Compare the public, model and production results](symbol.md), including a case where they favor different candidates.
+- Read [two ways to share a report](submissions.md#s-e585fa7a) and [a vote whose value arrives later](submissions.md#s-505094bd). [Compare the public, model and production results](experiments-recovery.md#part-symbol), including a case where they favor different candidates.
 - [Federated quorums](papers.md#federated-quorums) and [quorum subsumption](papers.md#quorum-subsumption) explain why the identities in a group matter. [Basic HotStuff](papers.md#basic-hotstuff), [protocol forensics](papers.md#bft-forensics) and [accountable agreement](papers.md#scalable-accountability) address different uses for a message after a participant changes its vote.
 - The [submission index](index.md) covers 342 records through 16:50 UTC on 15 December 2026. The three new questions concern [sharing a row](leads.md#shared-row-budget), [binding an acknowledgment](leads.md#switch-ack-binding) and [missing reports](leads.md#neutral-versus-absent).
 
@@ -103,28 +111,28 @@ The `edition-NNN` tag names each signed Research Commons collection. The `wiki-N
 
 - This edition introduces [one page per record](submissions/README.md), an [inventory](inventory.json), [schema exports](data/frontier.json), [typed relations](data/semantic-graph.jsonld) and a [review of the changes](COMMONS.md). Earlier tags keep their original file formats.
 
-- [Try the quorum explorer](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/013/#cover) and [follow one example with six explicit senders](recovery-sets.md). The [enumeration](COMMONS.md#file-covers.json) includes fault sets of size two and at most two.
+- [Try the quorum explorer](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/013/#cover) and [follow one example with six explicit senders](experiments-recovery.md#part-recovery-sets). The [enumeration](COMMONS.md#file-covers.json) includes fault sets of size two and at most two.
 - Six new papers connect [refined quorum systems](papers.md#refined-quorums), [round complexity](papers.md#randomized-round-bound), [FinWhale](papers.md#finwhale), [Kudzu](papers.md#kudzu), [asymmetric binary agreement](papers.md#asymmetric-bosco) and [Fast Tendermint](papers.md#fast-tendermint). Their assumptions differ on timing, membership and what evidence survives a round transition.
-- [Compare four schedules](report-timing.md) using [336 measured executions](COMMONS.md#file-stagger.json). [Examine seven timing constraints](clock-cycle.md) and a policy that improved one design but slowed another.
+- [Compare four schedules](experiments-recovery.md#part-report-timing) using [336 measured executions](COMMONS.md#file-stagger.json). [Examine seven timing constraints](experiments-latency.md#part-clock-cycle) and a policy that improved one design but slowed another.
 - The [index](index.md) covers 340 records through 15:54 UTC on 15 December 2026. See [the last-two rule](submissions.md#s-3f2d46fd) and [the competing empty messages](submissions.md#s-fb797c53). [Stagger](submissions.md#s-b5dd9db7) takes a different approach to both.
 
 ## Edition 012 · Can one byte bind a vote?
 
 - [Change the size of the final message](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/012/#bounds) and [work through the lower bound](binding.md). Seven additions span [exact equality](papers.md#promise-equality), [enumerative coding](papers.md#enumerative), [dispersal](papers.md#minicast) and [service after delivery](papers.md#pullcast).
-- [Compare three local builds](wire-experiments.md) with the same public maxima and a separate experiment in which the two measured gains disappeared together. New studies cover [a second search](submissions.md#s-531e11b1), [an empty vote](submissions.md#s-ac2d77a2) [a local checkpoint](submissions.md#s-0dc2c432) and [one isolated code change](submissions.md#s-6cdb044e). There are 337 public records at 14:58 UTC on December 15.
+- [Compare three local builds](experiments-latency.md#part-wire-experiments) with the same public maxima and a separate experiment in which the two measured gains disappeared together. New studies cover [a second search](submissions.md#s-531e11b1), [an empty vote](submissions.md#s-ac2d77a2) [a local checkpoint](submissions.md#s-0dc2c432) and [one isolated code change](submissions.md#s-6cdb044e). There are 337 public records at 14:58 UTC on December 15.
 - **Bibliography correction** · Edition 011 included [two annotations](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-011/papers.md#confirm-ack) of the same Polyanskii preprint. Its 91 entries represent 90 works. [One record](papers.md#paired-witness-broadcast) now combines both, keeping the original key from edition 002 and the later anchor `confirm-ack`. The identifier [10.48550/arXiv.2610.05445](https://doi.org/10.48550/arXiv.2610.05445) is unchanged. This edition has 97 distinct works. Both old wiki links still resolve.
 - The [annotation index](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-012/annotations.json) records which signed descriptions accompany the files in this edition. A reader can distinguish corrections to annotations from changes to the pages themselves.
 
 ## Edition 011 · What evidence survives a switch?
 
-- [Compare Bridge and Multi](settlement.md) on public and official workloads. The [submission index](index.md) captures 333 records as of 14:04 UTC on December 15. The new studies cover [our mixed certificate](submissions.md#s-6e19a967) and [a pacing search](submissions.md#s-222424fb).
+- [Compare Bridge and Multi](experiments-scoring.md#part-settlement) on public and official workloads. The [submission index](index.md) captures 333 records as of 14:04 UTC on December 15. The new studies cover [our mixed certificate](submissions.md#s-6e19a967) and [a pacing search](submissions.md#s-222424fb).
 - [Change the reporting rule](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/011/#switches) and inspect the two fixed faults in each potential conflict. [Work through a recovery counterexample](switches.md) and [a missing-response argument](six-response.md).
 - Seven papers extend the reading list. Start with [totality delay](papers.md#confirm-ack), [probabilistic quorums](papers.md#probabilistic-quorums) or [non-equivocation](papers.md#weak-strong). Decide whether [a sample can ever authorize a return](leads.md#sampling-guard).
 
 ## Edition 010 · When is it worth waiting?
 
 - [Inspect a paired comparison](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/010/#pairs) across [six hint schedules](paired.md) and [eight ways of combining evidence and pacing](mixed.md). Change the threshold for a meaningful saving. The [counts](COMMONS.md#file-pair-counts.json) and two reproducible models cover all 18 comparisons.
-- [Combine ordinary reports from two different groups](cross-ack.md) or [test what happens if one acknowledgment goes out earlier](relay-floor.md). Those two proposals use different evidence. The latter comes with a [finite calculation](COMMONS.md#file-relay-floor.json).
+- [Combine ordinary reports from two different groups](cross-ack.md) or [test what happens if one acknowledgment goes out earlier](experiments-recovery.md#part-relay-floor). Those two proposals use different evidence. The latter comes with a [finite calculation](COMMONS.md#file-relay-floor.json).
 - Seven papers range from [early decisions](papers.md#cost-deciding) to [link assumptions](papers.md#lifeline) and [local decision preconditions](papers.md#action-preconditions). Four new questions include [a test for delayed votes](leads.md#useful-traffic).
 - The [submission index](index.md) has 331 records at 13:22 UTC on December 15. Five new studies cover [streaming estimates](submissions.md#s-1bc7fde5), [two progress tests](submissions.md#s-214b77e5), [nomination timing](submissions.md#s-5acab2a0), [saturated padding](submissions.md#s-6a1f3ca7) and [the final hint](submissions.md#s-b77fe264).
 
@@ -139,12 +147,12 @@ The `edition-NNN` tag names each signed Research Commons collection. The `wiki-N
 - [Multi](opening.md) reached 121,621,344 ns officially. Use the [timing slider](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/008/#opening) to see how changing two arrival times changes a vote. The [public data](COMMONS.md#file-opening.json) cover three protocols.
 - Four new studies include [short lookup keys](submissions.md#s-fe1de47f), [a provisional roster](submissions.md#s-7a2ce48d), [staggered hints](submissions.md#s-d197dff8) and [Multi](submissions.md#s-66b5ac53). The [index](index.md) covers 330 entries at 12:23 UTC on December 15.
 - Nine new papers cover [speculative replies](concepts.md#speculative-replies), [local knowledge](concepts.md#local-knowledge), and communication costs. Three [questions](leads.md#first-offset) connect the papers to tests of the implementation.
-- [A proof exercise](acknowledgments.md) includes an executable recovery selector. A separate [counterexample](absent-primary.md) explains why changing the early sender needs a fresh argument.
+- [A proof exercise](acknowledgments.md) includes an executable recovery selector. A separate [counterexample](experiments-recovery.md#part-absent-primary) explains why changing the early sender needs a fresh argument.
 
 ## Edition 007 · Two readings of a report
 
 - [The worked example](quorums.md) compares one family, two families and a recovery view. Its [data](COMMONS.md#file-quorum-counts.json) count every ordered tuple and all 21 fault assignments.
-- [Two branches](campaign.md) compare our Calm submission with a separate promotion from the same parent. The [full index](index.md) has 329 submissions as of December 15 at 11:49 UTC.
+- [Two branches](experiments-scoring.md#part-campaign) compare our Calm submission with a separate promotion from the same parent. The [full index](index.md) has 329 submissions as of December 15 at 11:49 UTC.
 - Seven new [papers](papers.md#flexible-paxos) cover quorum requirements in different phases, previous decisions, Byzantine learners and access costs. The guide adds [quorum families](concepts.md#quorum-families) and [load](concepts.md#quorum-load).
 - Three [research questions](leads.md#family-tag) ask what fixes a report’s meaning, which witness recovery needs, and what it costs to concentrate one role.
 
@@ -166,7 +174,7 @@ The [roster calculation](rosters.md) counts the ways one sender’s report can f
 
 ## Edition 004 · What does recovery have to remember?
 
-[Open edition 004](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-004) or [check its signed collection](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-004). Follow an early endorsement through a [seven-member example](recovery.md), or examine a [timing prediction that broke](queues.md). These are independent tests of the logic and the performance assumptions of an optimization.
+[Open edition 004](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-004) or [check its signed collection](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-004). Follow an early endorsement through a [seven-member example](experiments-recovery.md#part-recovery), or examine a [timing prediction that broke](queues.md). These are independent tests of the logic and the performance assumptions of an optimization.
 
 - This edition adds seven [literature notes](papers.md), six [submission studies](submissions.md) and three [research questions](leads.md). The newest two promoted entries change the meaning of an empty message and the size of the last hint. The [index](index.md) covers 325 submissions as of December 15 at 10:06 UTC.
 - The new [cross-reference table](cross-references.md) connects 986 pairs of entries by textual mentions in public notes. [Graph queries](queries.md) distinguish these from reviewed influences and find papers that address the same question.
@@ -174,12 +182,12 @@ The [roster calculation](rosters.md) counts the ways one sender’s report can f
 
 ## Edition 003 · Two choices for the first vote
 
-[Open the third edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-003) or [inspect its store](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-003). The [priority timing study](timing-margin.md) compares two new submissions. It includes an example where the same sender’s vote can arrive on either side of a checkpoint. [Two exercises on compact messages](proof-experiments.md) explain why reordering and sender identity matter even when a message is one byte long. Neither exercise proves an end-to-end bound.
+[Open the third edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-003) or [inspect its store](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-003). The [priority timing study](experiments-latency.md#part-timing-margin) compares two new submissions. It includes an example where the same sender’s vote can arrive on either side of a checkpoint. [Two exercises on compact messages](proof-experiments.md) explain why reordering and sender identity matter even when a message is one byte long. Neither exercise proves an end-to-end bound.
 
 - The [bibliography](papers.md) adds eight papers on binding, graded agreement, dispersal, lattice agreement, verification and scheduling.
 - The [case studies](submissions.md) add four earlier proposals and three new results, including [the reserve’s early choice](submissions.md#s-5be852ee). The [index](index.md) now covers 322 entries through December 15 at 09:20 UTC.
 - The [timing margin](concepts.md#timing-margin) connects [the proposed experiment](leads.md#trailer-window) with a paper that makes its scheduling model explicit.
-- The [evidence discussion](evidence.md) now points to exact Lean definitions and uses authenticated acknowledgements in the hypothetical quorum examples. A message attributed to a sender on its own channel need not be transferable evidence for a third party.
+- The [evidence discussion](experiments-recovery.md#part-evidence) now points to exact Lean definitions and uses authenticated acknowledgements in the hypothetical quorum examples. A message attributed to a sender on its own channel need not be transferable evidence for a third party.
 
 ## Edition 002 · Queueing and proof obligations
 

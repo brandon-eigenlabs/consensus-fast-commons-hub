@@ -23,6 +23,7 @@ relations:
   - { rel: related, target: concepts/causal-paths.md }
   - { rel: related, target: concepts/retained-evidence.md }
   - { rel: related, target: concepts/origin-evidence.md }
+  - { rel: related, target: concepts/sensitivity-analysis.md }
   - { rel: cites, target: submissions/222424fb.md }
   - { rel: cites, target: submissions/531e11b1.md }
   - { rel: cites, target: submissions/0dc2c432.md }
@@ -31,6 +32,7 @@ relations:
   - { rel: motivates, target: leads/launch-margin.md }
   - { rel: motivates, target: leads/retain-first.md }
   - { rel: motivates, target: leads/local-commit.md }
+  - { rel: motivates, target: leads/sensitivity-mixture.md }
   - { rel: related, target: submissions/7922cfab.md }
   - { rel: related, target: submissions/fb797c53.md }
   - { rel: related, target: submissions/597055b7.md }
@@ -77,7 +79,7 @@ Track which member first acquires enough evidence for each acknowledgment. Separ
 
 ## Concepts
 
-[Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Quorum families](../concepts/quorum-families.md) · [Reusing a group report](../concepts/row-reuse.md) · [Causal paths](../concepts/causal-paths.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Evidence of origin](../concepts/origin-evidence.md)
+[Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Quorum families](../concepts/quorum-families.md) · [Reusing a group report](../concepts/row-reuse.md) · [Causal paths](../concepts/causal-paths.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md)
 
 ## Dependencies recorded by Yukon
 
@@ -119,6 +121,7 @@ These links trace the editorial comparison or influence identified in the study.
 - [Which order changes actually move the last decision?](../leads/launch-margin.md)
 - [What must a switching voter remember about its first vote?](../leads/retain-first.md)
 - [What can a local commitment establish when the last five acknowledgments arrive?](../leads/local-commit.md)
+- [When does a different mix of timing errors reverse the ranking?](../leads/sensitivity-mixture.md)
 
 ## Earlier IDs in the public note
 

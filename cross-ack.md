@@ -37,7 +37,7 @@ There is also a recovery obligation. A quorum Q of genuine-or-faulty backers is 
 
 ## Verification status
 
-We added this alternative to our experimental branch of [Multi](submissions.md#s-66b5ac53). The local verifier replayed 7,894 declarations and accepted the certificate and its identity with the executable protocol. The executable audit covered 4,169 compiled functions. The full submission source digest was `f65b547acb2739688e774412bcb389d91a584f5c13bc37aed2cfc913968c360b`. The proof includes other changes to hint encoding and timing. The service subsequently verified the same submission source. [Bridge lost on score](settlement.md) by 1,136 ns to Multi.
+We added this alternative to our experimental branch of [Multi](submissions.md#s-66b5ac53). The local verifier replayed 7,894 declarations and accepted the certificate and its identity with the executable protocol. The executable audit covered 4,169 compiled functions. The full submission source digest was `f65b547acb2739688e774412bcb389d91a584f5c13bc37aed2cfc913968c360b`. The proof includes other changes to hint encoding and timing. The service subsequently verified the same submission source. [Bridge lost on score](experiments-scoring.md#part-settlement) by 1,136 ns to Multi.
 
 ## Timing experiment
 
@@ -50,7 +50,7 @@ Across 10,000 independently generated suites using seed 634587, the mixed check 
 A flexible stub from j can support several rosters. A possible extension permits at most one such row and requires the new support Q to be in its checked family. If the competitor also relies on the same honest j, the two credited rosters then overlap in at least three members after removing j. A second honest common report can force agreement as above. This direction needs its own proof for every competing rule and every admissible roster. An exploratory model projected a further 55 ns weighted across 2,500 suites. That estimate depends on the timing of the earlier reports.
 
 
-**Continue** · [Try the mixed rule](mixed.md) · [Compare the proof obligations](leads.md#row-combination) · [When a relay lacks a vote](relay-floor.md).
+**Continue** · [Try the mixed rule](mixed.md) · [Compare the proof obligations](leads.md#row-combination) · [When a relay lacks a vote](experiments-recovery.md#part-relay-floor).
 
 ---
 

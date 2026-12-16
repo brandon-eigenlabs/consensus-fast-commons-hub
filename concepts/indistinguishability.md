@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["flp", "fast-byzantine-consensus", "revisiting-recovery", "dgv-best-case", "fab-paxos", "authenticated-good-case", "network-agnostic-validity", "hydrangea", "eventual-knowledge", "reliable-cone", "action-preconditions", "randomized-round-bound", "unbeatable", "oblivious-adversaries", "byz-generals", "easy-proofs", "mergeable-executions"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-absent-primary"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: absent-primary.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/fd274d59.md }
   - { rel: related, target: submissions/8fabf5dd.md }
   - { rel: related, target: submissions/45176d76.md }
@@ -53,7 +54,7 @@ Two executions look the same at a participant when its initial state, incoming e
 
 Can the same observer return the same value while two other observers see incompatible fast paths?
 
-[Why a backup cannot simply acknowledge four reports](../absent-primary.md)
+[Why a backup cannot simply acknowledge four reports](../experiments-recovery.md#part-absent-primary)
 
 ## Questions to investigate
 

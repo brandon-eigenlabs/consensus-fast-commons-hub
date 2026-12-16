@@ -6,7 +6,7 @@ A sender advertises a value and then sends a short reference to it. The [deliver
 
 There are two questions to ask at that point. **Can I parse this packet?** Its sender, length and opcode may give a unique instruction. **Can I recover the vote?** An instruction to use slot 3 can be perfectly clear while slot 3 is still missing.
 
-[Try three codes on four votes](predecessors.md#codes) · [Check what a repeated transmission guarantees](predecessors.md#again) · [Compare the two production entries](packet-costs.md)
+[Try three codes on four votes](predecessors.md#codes) · [Check what a repeated transmission guarantees](predecessors.md#again) · [Compare the two production entries](experiments-latency.md#part-packet-costs)
 
 <a name="context"></a>
 ## Missing, stale or confirmed?

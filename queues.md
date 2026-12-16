@@ -16,7 +16,7 @@ For a concrete interval, use [the first hint threshold](https://github.com/Layr-
 | Local hint | 50.261600 ms | 2 |
 | Primary vote | 50.275220 ms | 3 |
 
-The first and last network times are illustrative calculations for a clear incoming link, with a release at 0.100500 ms. At 80 ns per byte, a 316-byte opening takes 25.28 µs per copy. For the third recipient, three uploads and one download take 101.12 µs. A 72-byte vote behind six opening uploads reaches that same recipient after another four serializations of 5.76 µs each. Other traffic can postpone both events. [The earlier timing study](timing-margin.md) works through a different schedule.
+The first and last network times are illustrative calculations for a clear incoming link, with a release at 0.100500 ms. At 80 ns per byte, a 316-byte opening takes 25.28 µs per copy. For the third recipient, three uploads and one download take 101.12 µs. A 72-byte vote behind six opening uploads reaches that same recipient after another four serializations of 5.76 µs each. Other traffic can postpone both events. [The earlier timing study](experiments-latency.md#part-timing-margin) works through a different schedule.
 
 The hint handler can see the advertisement before the vote. A local [selection rule](https://github.com/Layr-Labs/consensus-fast-public/blob/ebac57528f985cf61fa3c89c4e6b1075e8d0e5fd/submission/ConsensusCandidate/Specs/Das.lean#L3481-L3510) can use that order to choose among validated values.
 

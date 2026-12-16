@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["finwhale", "randomized-round-bound", "refined-quorums", "quorum-subsumption", "silence", "null-messages", "threshold-decomposition", "heterogeneous-paxos", "easy-proofs", "mergeable-executions", "orcaella"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-recovery-sets"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: recovery-sets.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/66b5ac53.md }
   - { rel: related, target: concepts/quorum-families.md }
   - { rel: related, target: concepts/indistinguishability.md }
@@ -40,7 +41,7 @@ A fault set lists the identities faulty in one admissible history. Two sets can 
 
 Can two possible faulty pairs cover all identities shared by two fast sets and one recovery set?
 
-[Six explicit endorsements and a seventh sender](../recovery-sets.md)
+[Six explicit endorsements and a seventh sender](../experiments-recovery.md#part-recovery-sets)
 
 ## Questions to investigate
 

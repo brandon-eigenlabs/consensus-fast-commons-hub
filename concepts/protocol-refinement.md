@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["paxos-epr", "verified-stellar", "holistic-verification", "quorum-trees", "reconfigurable-quorums", "abstract-bft", "velisarios", "bythos", "ckps", "dumbo-mvba", "sequence", "knowledge-programs"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-deferred"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: deferred.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/66b5ac53.md }
   - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: submissions/3cefc635.md }
@@ -35,7 +36,7 @@ Prove that concrete actions implement permitted abstract steps. When one message
 
 What permanent abstract fact follows from the receiver’s last acknowledgment?
 
-[When does a vote with no value count?](../deferred.md)
+[When does a vote with no value count?](../experiments-recovery.md#part-deferred)
 
 ## Questions to investigate
 

@@ -4,7 +4,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-87 curated case studies from [the 351-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+89 curated case studies from [the 353-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -95,6 +95,8 @@
 | [`62127452`](submissions.md#s-62127452) | Test the empty own vote at both backup senders | 121,618,480 | rejected |
 | [`01d52cd0`](submissions.md#s-01d52cd0) | Relay can stop after three compact acknowledgments | 121,618,368 | accepted |
 | [`42bb3623`](submissions.md#s-42bb3623) | Packed · Shorten whole references at three backups | 121,618,368 | rejected |
+| [`188b4c04`](submissions.md#s-188b4c04) | Three reversible exchanges and a priority for the sender’s own roster | 121,618,368 | rejected |
+| [`fdc67f8d`](submissions.md#s-fdc67f8d) | Spacing · Make room for an earlier group report | 121,618,368 | rejected |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -1412,7 +1414,7 @@ Followed by · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissio
 
 **Test** — Model lost opportunities as well as new ones. At the first checkpoint, record how many handlers separate the first advertisement from the selected value in each compatible order.
 
-[Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Sensitivity analysis](concepts.md#sensitivity-analysis) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`ac2d77a2`](submissions.md#s-ac2d77a2)
 
@@ -1486,11 +1488,11 @@ Earlier work · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`531e11b1`](submissi
 
 **Test** — Track which member first acquires enough evidence for each acknowledgment. Separate link savings, cheaper decoding and a changed certificate. Keep rank order and payload lengths paired.
 
-[Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Origin evidence](concepts.md#origin-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Row reuse](concepts.md#row-reuse) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Origin evidence](concepts.md#origin-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Row reuse](concepts.md#row-reuse) · [Sensitivity analysis](concepts.md#sensitivity-analysis) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e)
 
-Followed by · [`505094bd`](submissions.md#s-505094bd) · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissions.md#s-36d15460) · [`d956fac3`](submissions.md#s-d956fac3) · [`3cefc635`](submissions.md#s-3cefc635)
+Followed by · [`505094bd`](submissions.md#s-505094bd) · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissions.md#s-36d15460) · [`d956fac3`](submissions.md#s-d956fac3) · [`3cefc635`](submissions.md#s-3cefc635) · [`188b4c04`](submissions.md#s-188b4c04)
 
 <a name="s-e585fa7a"></a>
 ## Give 5 and 6 separate domains for a compact report
@@ -1598,11 +1600,11 @@ Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
 **Test** — Allow a second participant to report for a family of groups with one common omission. If two reporters could serve both groups, can a required explicit positive from one of them rule out the overlap?
 
-[Ack binding](concepts.md#ack-binding) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Hidden slot](concepts.md#hidden-slot) · [Johnson graph](concepts.md#johnson-graph) · [Origin evidence](concepts.md#origin-evidence) · [Performance profile](concepts.md#performance-profile) · [Protocol refinement](concepts.md#protocol-refinement) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
+[Ack binding](concepts.md#ack-binding) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Hidden slot](concepts.md#hidden-slot) · [Johnson graph](concepts.md#johnson-graph) · [Origin evidence](concepts.md#origin-evidence) · [Performance profile](concepts.md#performance-profile) · [Protocol refinement](concepts.md#protocol-refinement) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Sensitivity analysis](concepts.md#sensitivity-analysis) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53)
 
-Followed by · [`4629e43b`](submissions.md#s-4629e43b) · [`cec3ed03`](submissions.md#s-cec3ed03) · [`62127452`](submissions.md#s-62127452) · [`01d52cd0`](submissions.md#s-01d52cd0)
+Followed by · [`4629e43b`](submissions.md#s-4629e43b) · [`cec3ed03`](submissions.md#s-cec3ed03) · [`62127452`](submissions.md#s-62127452) · [`01d52cd0`](submissions.md#s-01d52cd0) · [`188b4c04`](submissions.md#s-188b4c04)
 
 <a name="s-4629e43b"></a>
 ## Witness lets a designated voter check one report locally
@@ -1617,7 +1619,7 @@ Followed by · [`4629e43b`](submissions.md#s-4629e43b) · [`cec3ed03`](submissio
 
 **Test** — Order two local actors. For each eligible report, remove one actor from the messages available to another receiver and test whether the required group still exists.
 
-[Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Implicit evidence](concepts.md#implicit-evidence) · [Local knowledge](concepts.md#local-knowledge) · [Origin evidence](concepts.md#origin-evidence) · [Priority order](concepts.md#priority-order) · [Protocol refinement](concepts.md#protocol-refinement) · [Receipt evidence](concepts.md#receipt-evidence) · [Required vote](concepts.md#required-vote) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Supporting group](concepts.md#supporting-group)
+[Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Implicit evidence](concepts.md#implicit-evidence) · [Local knowledge](concepts.md#local-knowledge) · [Origin evidence](concepts.md#origin-evidence) · [Priority order](concepts.md#priority-order) · [Protocol refinement](concepts.md#protocol-refinement) · [Queue headroom](concepts.md#queue-headroom) · [Receipt evidence](concepts.md#receipt-evidence) · [Required vote](concepts.md#required-vote) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd) · [`e585fa7a`](submissions.md#s-e585fa7a)
 
@@ -1636,11 +1638,11 @@ Followed by · [`01d52cd0`](submissions.md#s-01d52cd0)
 
 **Test** — Hold release times fixed. Test each code change with and without the marked retransmission. Check the inverse mapping on displaced payloads and record which packet reaches the last receiver first.
 
-[Binding](concepts.md#binding) · [Blocked decoding](concepts.md#blocked-decoding) · [Context synchronization](concepts.md#context-synchronization) · [Deferred vote](concepts.md#deferred-vote) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Wire encoding](concepts.md#wire-encoding)
+[Binding](concepts.md#binding) · [Blocked decoding](concepts.md#blocked-decoding) · [Context synchronization](concepts.md#context-synchronization) · [Deferred vote](concepts.md#deferred-vote) · [Delayed replica](concepts.md#delayed-replica) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635)
 
-Followed by · [`42bb3623`](submissions.md#s-42bb3623)
+Followed by · [`42bb3623`](submissions.md#s-42bb3623) · [`fdc67f8d`](submissions.md#s-fdc67f8d)
 
 <a name="s-62127452"></a>
 ## Test the empty own vote at both backup senders
@@ -1672,11 +1674,11 @@ Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`418b1908`](submissi
 
 **Test** — Compare the case where a different honest sender attests to each of the two observations. Track which conflicting recovery reports force both primary participants to be honest.
 
-[Ack binding](concepts.md#ack-binding) · [Backup switch](concepts.md#backup-switch) · [Designated voter](concepts.md#designated-voter) · [Hint streaming](concepts.md#hint-streaming) · [Implicit evidence](concepts.md#implicit-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Performance profile](concepts.md#performance-profile) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery evidence](concepts.md#recovery-evidence) · [Relay threshold](concepts.md#relay-threshold) · [Supporting group](concepts.md#supporting-group)
+[Ack binding](concepts.md#ack-binding) · [Backup switch](concepts.md#backup-switch) · [Delayed replica](concepts.md#delayed-replica) · [Designated voter](concepts.md#designated-voter) · [Hint streaming](concepts.md#hint-streaming) · [Implicit evidence](concepts.md#implicit-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Performance profile](concepts.md#performance-profile) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery evidence](concepts.md#recovery-evidence) · [Relay threshold](concepts.md#relay-threshold) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`4629e43b`](submissions.md#s-4629e43b) · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd)
 
-Followed by · [`42bb3623`](submissions.md#s-42bb3623)
+Followed by · [`42bb3623`](submissions.md#s-42bb3623) · [`188b4c04`](submissions.md#s-188b4c04) · [`fdc67f8d`](submissions.md#s-fdc67f8d)
 
 <a name="s-42bb3623"></a>
 ## Packed · Shorten whole references at three backups
@@ -1691,9 +1693,45 @@ Followed by · [`42bb3623`](submissions.md#s-42bb3623)
 
 **Test** — Move a short vote just across a required reply in a receiver’s queue. Which callback changes position? Check whether the difference reaches the last honest decision, then the maximum over fault pairs.
 
-[Deferred vote](concepts.md#deferred-vote) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Performance profile](concepts.md#performance-profile) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Deferred vote](concepts.md#deferred-vote) · [Delayed replica](concepts.md#delayed-replica) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Incast](concepts.md#incast) · [Paired comparison](concepts.md#paired-comparison) · [Performance profile](concepts.md#performance-profile) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`01d52cd0`](submissions.md#s-01d52cd0) · [`cec3ed03`](submissions.md#s-cec3ed03) · [`505094bd`](submissions.md#s-505094bd) · [`6e19a967`](submissions.md#s-6e19a967)
+
+Followed by · [`fdc67f8d`](submissions.md#s-fdc67f8d)
+
+<a name="s-188b4c04"></a>
+## Three reversible exchanges and a priority for the sender’s own roster
+
+[188b4c04-e9fb-437f-b255-2f7a5ff05c86](index.md#s-188b4c04) · 2026-12-16 · rejected · 121,618,368 ns officially · Source not linked
+
+**Mechanism** — The entry reports three reversible exchanges for unmarked backup votes, keeps the mark on an explicit symbolic restoration and tries the sender’s own group first when choosing an acknowledgment.
+
+**Evidence** — Yukon verified the entry at 121,618,368 ns, level with Relay and Packed. The author reports a public score 64 ns below Relay and a paired mean 27.20 ns lower on 40 synthetic suites.
+
+**Caveat** — The note describes a rise from 85 to 250 short first-byte values. The named source has 125 direct and 112 additional compact cases for 64-byte marked votes. That makes 237. The entry’s source revision is absent from this public record. Separate the official score from the note’s account of the byte savings.
+
+**Test** — With the same vote payloads and arrival order, which sender can actually shorten a reply by changing the first acceptable roster? Count changed roster choices and changed frame sizes separately.
+
+[Delayed replica](concepts.md#delayed-replica) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`01d52cd0`](submissions.md#s-01d52cd0) · [`3cefc635`](submissions.md#s-3cefc635) · [`b5dd9db7`](submissions.md#s-b5dd9db7)
+
+<a name="s-fdc67f8d"></a>
+## Spacing · Make room for an earlier group report
+
+[fdc67f8d-b55a-4ccd-8de0-7db47c01f733](index.md#s-fdc67f8d) · 2026-12-16 · rejected · 121,618,368 ns officially · Source not linked
+
+**Mechanism** — At participant 2 an advertisement from 1 before a local checkpoint can justify a neutral report. Participant 4 gets an earlier first hint. Later hints restore two references and the opening releases and padding change. Participant 2 moves its empty packet from a vote to an acknowledgment. Participant 5 can use the empty packet for a report.
+
+**Evidence** — Yukon verified this entry at 121,618,368 ns, level with Relay. On the public run it beat Relay by 176 ns. The accompanying model checks 14,000 paired suites across three distributions of validation order.
+
+**Caveat** — A wider checkpoint margin does not protect every queue. A separate stress test finds more misses under one-byte width changes and fewer misses under 500 ns release changes than an earlier timing choice. The stress test has a reporting horizon of 154 ms and omits general recovery.
+
+**Test** — Hold the release settings fixed, then vary the weight assigned to packet width changes. Record the first changed vote and the last honest decision separately.
+
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Queue headroom](concepts.md#queue-headroom) · [Sensitivity analysis](concepts.md#sensitivity-analysis) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`42bb3623`](submissions.md#s-42bb3623) · [`01d52cd0`](submissions.md#s-01d52cd0) · [`cec3ed03`](submissions.md#s-cec3ed03)
 
 ---
 

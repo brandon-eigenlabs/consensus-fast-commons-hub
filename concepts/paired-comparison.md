@@ -4,7 +4,7 @@ title: "Paired comparison"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["common-random-numbers", "performance-profiles"]
+cites: ["common-random-numbers", "performance-profiles", "delayed-replication", "incast-jitter"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -33,11 +33,14 @@ relations:
   - { rel: related, target: submissions/62127452.md }
   - { rel: related, target: submissions/01d52cd0.md }
   - { rel: related, target: submissions/42bb3623.md }
+  - { rel: related, target: submissions/188b4c04.md }
+  - { rel: related, target: submissions/fdc67f8d.md }
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/progress-estimation.md }
   - { rel: related, target: concepts/scheduling-anomaly.md }
   - { rel: related, target: concepts/performance-profile.md }
+  - { rel: related, target: concepts/sensitivity-analysis.md }
   - { rel: motivates, target: leads/paired-tail.md }
   - { rel: motivates, target: leads/useful-traffic.md }
   - { rel: motivates, target: leads/delivery-gap.md }
@@ -48,6 +51,10 @@ relations:
   - { rel: motivates, target: leads/replacement-families.md }
   - { rel: motivates, target: leads/usable-vote.md }
   - { rel: motivates, target: leads/rare-losses.md }
+  - { rel: motivates, target: leads/sensitivity-mixture.md }
+  - { rel: motivates, target: leads/restoration-residual.md }
+  - { rel: related, target: negatives/larger-gap.md }
+  - { rel: related, target: negatives/joint-effects.md }
   - { rel: related, target: negatives/wins-or-time.md }
   - { rel: related, target: negatives/shared-code.md }
   - { rel: related, target: negatives/empty-vote.md }
@@ -78,11 +85,13 @@ On identical workloads, how often does the variant reduce the weighted time and 
 
 ## Counterexamples and limits
 
+- [A wider checkpoint margin can still miss the horizon more often](../negatives/larger-gap.md)
+- [Discarding a slower change can hide a faster combination](../negatives/joint-effects.md)
 - [A higher win count can hide a slower mean](../negatives/wins-or-time.md)
 - [The most compact uniform code can cost more time](../negatives/shared-code.md)
 - [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
-- [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
-- [Two shorter hint schedules can slow each other down](../negatives/wire-experiments.md)
+
+[All related entries in the concept index](../concepts.md#paired-comparison)
 
 ## Submission studies
 
@@ -98,7 +107,9 @@ On identical workloads, how often does the variant reduce the weighted time and 
 
 - [Some Guidelines and Guarantees for Common Random Numbers](../papers/common-random-numbers.md) (1992)
 - [Benchmarking Optimization Software with Performance Profiles](../papers/performance-profiles.md) (2002)
+- [Efficient Straggler Replication in Large-Scale Parallel Computing](../papers/delayed-replication.md) (2019)
+- [Data Center TCP (DCTCP)](../papers/incast-jitter.md) (2010)
 
 ## Nearby concepts
 
-[Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Performance profile](../concepts/performance-profile.md)
+[Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Performance profile](../concepts/performance-profile.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md)

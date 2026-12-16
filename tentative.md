@@ -4,7 +4,7 @@ Before running the examples, [extract the named experiment files](COMMONS.md#exp
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-Participant 1 sends a symbol saying it voted for the value advertised by primary 0. In [Triangle](submissions.md#s-3cefc635) a follower normally [leaves 0 out of the group](deferred.md) when it counts the symbol before receiving the value. Suppose we let **one follower count both 0 and the symbol** and acknowledge early. Can the receiver make this safe by checking 1’s explicit vote before returning?
+Participant 1 sends a symbol saying it voted for the value advertised by primary 0. In [Triangle](submissions.md#s-3cefc635) a follower normally [leaves 0 out of the group](experiments-recovery.md#part-deferred) when it counts the symbol before receiving the value. Suppose we let **one follower count both 0 and the symbol** and acknowledge early. Can the receiver make this safe by checking 1’s explicit vote before returning?
 
 They can hear different things from 1. The following conditional counterexample uses five acknowledgments whose supporting groups may differ. [Try the three executions](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/018/#tentative), then check what must stay the same for the argument to work.
 

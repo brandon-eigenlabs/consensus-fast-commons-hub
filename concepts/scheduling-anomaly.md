@@ -4,7 +4,7 @@ title: "Scheduling anomaly"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["list-schedules", "common-random-numbers"]
+cites: ["list-schedules", "common-random-numbers", "interference-budget", "pacing-synchronization"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -12,12 +12,14 @@ relations:
   - { rel: related, target: submissions/4629e43b.md }
   - { rel: related, target: submissions/cec3ed03.md }
   - { rel: related, target: submissions/42bb3623.md }
+  - { rel: related, target: submissions/188b4c04.md }
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/causal-paths.md }
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: related, target: concepts/paired-comparison.md }
   - { rel: related, target: concepts/performance-profile.md }
+  - { rel: related, target: concepts/sensitivity-analysis.md }
   - { rel: motivates, target: leads/packet-order.md }
   - { rel: motivates, target: leads/rare-losses.md }
   - { rel: related, target: negatives/service-order.md }
@@ -51,12 +53,15 @@ Which event starts earlier when a vote gets shorter, and which message must now 
 - [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
 - [cec3ed03 · Shorter backup votes and a marked retransmission](../submissions/cec3ed03.md) · rejected
 - [42bb3623 · Packed · Shorten whole references at three backups](../submissions/42bb3623.md) · rejected
+- [188b4c04 · Three reversible exchanges and a priority for the sender’s own roster](../submissions/188b4c04.md) · rejected
 
 ## Papers
 
 - [Bounds for Certain Multiprocessing Anomalies](../papers/list-schedules.md) (1966)
 - [Some Guidelines and Guarantees for Common Random Numbers](../papers/common-random-numbers.md) (1992)
+- [Robust Priority Assignment for Fixed Priority Real-Time Systems](../papers/interference-budget.md) (2007)
+- [Understanding the Performance of TCP Pacing](../papers/pacing-synchronization.md) (2000)
 
 ## Nearby concepts
 
-[Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Causal paths](../concepts/causal-paths.md) · [Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md) · [Performance profile](../concepts/performance-profile.md)
+[Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Causal paths](../concepts/causal-paths.md) · [Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md) · [Performance profile](../concepts/performance-profile.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md)

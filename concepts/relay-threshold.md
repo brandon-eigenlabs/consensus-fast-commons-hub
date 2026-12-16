@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["simple-it", "signature-free-simplex", "bracha-dolev", "code-core"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-witnesses"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: witnesses.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/01d52cd0.md }
   - { rel: related, target: concepts/reliable-broadcast.md }
   - { rel: related, target: concepts/quorum-intersection.md }
@@ -33,7 +34,7 @@ Original requests express facts about the senders. A relay can instead state tha
 
 What had to happen before the first honest participant repeated the request?
 
-[Can five votes at one receiver be impossible at another?](../witnesses.md)
+[Can five votes at one receiver be impossible at another?](../experiments-recovery.md#part-witnesses)
 
 ## Questions to investigate
 

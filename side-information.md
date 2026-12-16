@@ -51,7 +51,7 @@ In [zero-error coding](papers.md#zero-error-side) two candidates are confusable 
 
 For longer rows, [document exchange](concepts.md#document-exchange) suggests transmitting just a difference. Compare two lists with identical entries in opposite order. Their set difference is empty. A bytewise edit script can be long. A shared canonical order can help, provided the information it needs is available and its cost fits the queue.
 
-**Continue** · [Test a collision](leads.md#hint-ambiguity) · [Measure edit distance](leads.md#row-distance) · [Decide when to close a stream](hint-experiment.md) · [Follow a fourth batch](submissions.md#s-7922cfab).
+**Continue** · [Test a collision](leads.md#hint-ambiguity) · [Measure edit distance](leads.md#row-distance) · [Decide when to close a stream](experiments-latency.md#part-hint-experiment) · [Follow a fourth batch](submissions.md#s-7922cfab).
 
 ---
 

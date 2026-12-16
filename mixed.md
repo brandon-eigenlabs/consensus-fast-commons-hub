@@ -45,7 +45,7 @@ Take three positive votes for x from 0, 2 and 6. Suppose 4 names the roster {0,2
 
 For two such certificates issued by honest signers, the supports share an honest identity. A positive in the overlap fixes the value because an honest positive voter cannot also issue a row. A shared ordinary row fixes one roster. Both signers belong to its retained set. Compare their ranks. The signer later in the order must have seen a matching vote from the earlier signer. This reasoning covers the two new certificates against each other. A full proof must also handle the older certificates, transitions across steps, fallback, validity and liveness.
 
-The immediate decision in this experiment keeps the same number of acknowledgers. The [relay experiment](relay-floor.md) instead changes the evidence available when one acknowledgment goes out.
+The immediate decision in this experiment keeps the same number of acknowledgers. The [relay experiment](experiments-recovery.md#part-relay-floor) instead changes the evidence available when one acknowledgment goes out.
 
 ## Results
 
@@ -86,7 +86,7 @@ Each row of the [paired counts](COMMONS.md#file-pair-counts.json) identifies its
 The [timing study](submissions.md#s-214b77e5) compares another use of local evidence. Its waiting rule distinguishes direct voting from issuing a row. [Test whether waiting helps](leads.md#useful-traffic) when individual arrivals shift.
 
 
-[How did the combined implementation perform on the two measured workloads?](settlement.md)
+[How did the combined implementation perform on the two measured workloads?](experiments-scoring.md#part-settlement)
 
 ---
 

@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["locher-failure", "random-asynchrony", "finite-counter-verification", "chitu", "tail-at-scale"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-report-timing"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: report-timing.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/f65a6a47.md }
   - { rel: related, target: submissions/6bf452f6.md }
   - { rel: related, target: submissions/6c890c93.md }
@@ -54,7 +55,7 @@ A receiver can make a scheduling prediction from the messages already received. 
 
 If a timing estimate is wrong, which return conditions still protect agreement?
 
-[When is a report worth more than another vote?](../report-timing.md)
+[When is a report worth more than another vote?](../experiments-recovery.md#part-report-timing)
 
 ## Questions to investigate
 

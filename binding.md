@@ -82,7 +82,7 @@ For a [48-byte partial entry](side-information.md), the remaining 16 bytes plus 
 Swapping the families twice restores the input, including any pre-existing ordinary message of the shorter shape. Keep the map confined to one message layer. A second application at a nested layer would undo it. The vote resolution, late confirmation and recovery rules can then stay unchanged. This saves two bytes on the long key’s common shape. It provides no guarantee about a target outside the hint stream.
 
 
-**Continue** · [Try the frame on 444,672 constructed inputs](wire-experiments.md) · [Who supplies missing data after a return?](leads.md#after-output) · [Where the dictionary argument stops](leads.md#final-code)
+**Continue** · [Try the frame on 444,672 constructed inputs](experiments-latency.md#part-wire-experiments) · [Who supplies missing data after a return?](leads.md#after-output) · [Where the dictionary argument stops](leads.md#final-code)
 
 ---
 

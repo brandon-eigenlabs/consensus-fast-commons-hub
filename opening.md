@@ -71,7 +71,7 @@ The queue model matched the public Multi run at all 420 required-node commit tim
 
 The names of these controls in the [frequency data](COMMONS.md#file-opening.json) are `calm`, `noble` and `single`. Each pair in `counts` gives a signed difference in nanoseconds followed by its frequency. Multiplying each difference by its frequency, summing and dividing by 8,192 recovers the mean. The public withholding regression is a reminder to check every component, even when all paired weighted scores improve.
 
-**Continue** · [Widen the gap between the two senders](leads.md#first-offset) · [When can a sender reply early?](acknowledgments.md) · [The previous two promotions](campaign.md)
+**Continue** · [Widen the gap between the two senders](leads.md#first-offset) · [When can a sender reply early?](acknowledgments.md) · [The previous two promotions](experiments-scoring.md#part-campaign)
 
 ---
 

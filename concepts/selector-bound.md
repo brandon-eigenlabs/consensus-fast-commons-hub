@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["border", "rank-majorization"]
 submissions: []
+report-sections: ["related experiments-latency.md#part-clipped"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: clipped.md }
+  - { rel: related, target: experiments-latency.md }
   - { rel: related, target: submissions/621a7454.md }
   - { rel: related, target: concepts/hidden-slot.md }
   - { rel: related, target: concepts/rank-conditioning.md }
@@ -28,7 +29,7 @@ When one hidden slot is uniform among 26 independent candidates, any rule choosi
 
 How many possible guesses from a fixed set of ranks can one peer make when the target label is still hidden?
 
-[A stronger bound on predicting the winning value](../clipped.md)
+[A stronger bound on predicting the winning value](../experiments-latency.md#part-clipped)
 
 ## Questions to investigate
 

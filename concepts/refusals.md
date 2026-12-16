@@ -6,9 +6,10 @@ status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: ["uniform-adopt-commit", "minimmit", "fast-tendermint-repairs"]
 submissions: []
+report-sections: ["related experiments-recovery.md#part-witnesses"]
 relations:
   - { rel: derives-from, target: concepts.md }
-  - { rel: related, target: witnesses.md }
+  - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/45176d76.md }
   - { rel: related, target: submissions/0b3c1c09.md }
   - { rel: related, target: concepts/neutral-report.md }
@@ -34,7 +35,7 @@ A refusal commits a sender to withhold a particular kind of support. A vote for 
 
 Can a refusal at one receiver rule out five matching votes at another?
 
-[Can five votes at one receiver be impossible at another?](../witnesses.md)
+[Can five votes at one receiver be impossible at another?](../experiments-recovery.md#part-witnesses)
 
 ## Questions to investigate
 

@@ -12,7 +12,7 @@ One proposed value may already be known to several receivers. [The hint comparis
 
 ## Can the same report help two groups?
 
-[Calm](../submissions/28602efb.md) and [Multi](../submissions/66b5ac53.md) progressively changed the timing and reuse of group reports. Multi improved on Calm by 26,304 ns on the production profile. [Stagger](../submissions/b5dd9db7.md) changed which roles could use the shortest report and when they did so. It gained another 64 ns in production. Its public improvement against the same parent was 7,824 ns. [A comparison of four implementations](../report-timing.md) shows three regressions among the 84 public executions even though the aggregate improved.
+[Calm](../submissions/28602efb.md) and [Multi](../submissions/66b5ac53.md) progressively changed the timing and reuse of group reports. Multi improved on Calm by 26,304 ns on the production profile. [Stagger](../submissions/b5dd9db7.md) changed which roles could use the shortest report and when they did so. It gained another 64 ns in production. Its public improvement against the same parent was 7,824 ns. [A comparison of four implementations](../experiments-recovery.md#part-report-timing) shows three regressions among the 84 public executions even though the aggregate improved.
 
 | Selected accepted entry | Production ns | What to inspect |
 | --- | ---: | --- |
@@ -26,13 +26,13 @@ One proposed value may already be known to several receivers. [The hint comparis
 
 This milestone table is selective. The [lineage export](../data/submissions.json) separates recorded dependency declarations from editorial comparisons. A pending declaration leaves the credit judgment open. [The complete index](../index.md) retains ties and nonqualifying measurements so that their hypotheses can be tested again.
 
-[Two domains](../submissions/e585fa7a.md) assign one reporter to groups that include 6 and another to groups that exclude it. Try changing **two** permissions at once in the [row exercise](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/014/#rows). [Symbol](../submissions/505094bd.md) delays the value instead. A single withholding case became 25,040 ns faster while a different pair took over the maximum. [Recompute the 64 ns change](../symbol.md) and compare the production result.
+[Two domains](../submissions/e585fa7a.md) assign one reporter to groups that include 6 and another to groups that exclude it. Try changing **two** permissions at once in the [row exercise](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/014/#rows). [Symbol](../submissions/505094bd.md) delays the value instead. A single withholding case became 25,040 ns faster while a different pair took over the maximum. [Recompute the 64 ns change](../experiments-recovery.md#part-symbol) and compare the production result.
 
-[Skipping one reply](../early.md) could save an entire handler. A pledge that replaces it can also constrain which values survive recovery. [Compare the two costs](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/015/#early), then [check why saving time on thousands of individual executions may leave a maximum unchanged](../schedules.md).
+[Skipping one reply](../early.md) could save an entire handler. A pledge that replaces it can also constrain which values survive recovery. [Compare the two costs](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/015/#early), then [check why saving time on thousands of individual executions may leave a maximum unchanged](../experiments-scoring.md#part-schedules).
 
-A [two-receiver exercise](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/016/#refusals) revisits [four votes and a report](../submissions/45176d76.md) and [mixed rosters](../submissions/0b3c1c09.md). An honest receiver can be sure it will never see five votes for x while another can still collect five. The [four evidence checks](../witnesses.md) identify exactly which senders can cause the views to diverge.
+A [two-receiver exercise](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/016/#refusals) revisits [four votes and a report](../submissions/45176d76.md) and [mixed rosters](../submissions/0b3c1c09.md). An honest receiver can be sure it will never see five votes for x while another can still collect five. The [four evidence checks](../experiments-recovery.md#part-witnesses) identify exactly which senders can cause the views to diverge.
 
-[Change the primary’s place in a group](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/017/#deferred). [Strict](../submissions/36d15460.md) can use a vote whose value arrives later. The [two-observer check](../deferred.md) shows why the receiver needs both an omission and an advertisement check. Compare two changes to the time at which [a backup vote](../deferred.md#pacing) is sent.
+[Change the primary’s place in a group](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/017/#deferred). [Strict](../submissions/36d15460.md) can use a vote whose value arrives later. The [two-observer check](../experiments-recovery.md#part-deferred) shows why the receiver needs both an omission and an advertisement check. Compare two changes to the time at which [a backup vote](../experiments-recovery.md#part-deferred--pacing) is sent.
 
 [Triangle](../submissions/3cefc635.md) can put a report from 1 in three different groups. The receiver checks separately whether it also has evidence that 1 supplied the value. Triangle improved the production result by 2,848 ns over Stagger while adding 1,216 ns to the public result. [Follow the observer at 6](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/018/#tentative) to see why a second receiver’s check of a vote might arrive too late. [Compare the three timing experiments](../tentative.md#timing) that motivated the question.
 
@@ -46,11 +46,11 @@ A [two-receiver exercise](https://brandon-eigenlabs.github.io/consensus-fast-com
 
 The same report from 5 and the same five votes can lead 3 and 6 to [different conclusions about one group](../voter.md#example). See [why a competing group has to include 3](../voter.md#ordinary). Use [Velisarios](../papers/velisarios.md) to ask where the vote originated and [Bythos](../papers/bythos.md) to track which messages had already arrived. Then try a second local voter in [two competing groups](../voter.md#ordered).
 
-[Recompute the paired comparison](../comparison.md#repeat) of the two approaches. The model produced 72 instances where a saving on withholding still cost time after accounting for the other behaviors.
+[Recompute the paired comparison](../experiments-scoring.md#part-comparison--repeat) of the two approaches. The model produced 72 instances where a saving on withholding still cost time after accounting for the other behaviors.
 
 ## Can a peer predict which reply will matter?
 
-[Switch the proposal](../priority.md#try) while keeping the peer’s list unchanged. [Which two histories must be replayable?](../priority.md#premise) With a single eligible leader, the [order comparison](../predict.md#orders) shows how the same success rate for each peer can give a different chance that anyone succeeds at all. The [calculation with seven leaders](../clipped.md) gives an upper estimate under stronger sampling assumptions.
+[Switch the proposal](../priority.md#try) while keeping the peer’s list unchanged. [Which two histories must be replayable?](../priority.md#premise) With a single eligible leader, the [order comparison](../experiments-latency.md#part-predict--orders) shows how the same success rate for each peer can give a different chance that anyone succeeds at all. The [calculation with seven leaders](../experiments-latency.md#part-clipped) gives an upper estimate under stronger sampling assumptions.
 
 ## Which evidence has to survive a return?
 
@@ -71,3 +71,7 @@ Two partial reports can [identify a common vote](../two-symbols.md#example) yet 
 ## Why can a shorter vote make a receiver wait?
 
 [Follow a single byte through two queues](../tolerance.md#trace). Keep a record of which participant needed which vote. [Change the time allowance](../tolerance.md#count) and see when the preferred encoding changes. [Four worked examples](../queue-reading.md) separate queue order, shared inputs, close finishes and the last required response.
+
+## Which delays matter to a schedule?
+
+[Shift two arrivals](../timing.md#crossing) at participant 4. [Change the weights](../timing.md#weights) on width and release tests, then [look for effects that appear only together](../timing.md#together). [Five readings](../timing-reading.md) connect the experiment to priority assignment, pacing, spare capacity, incast and delayed replication.

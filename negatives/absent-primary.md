@@ -6,8 +6,9 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["eventual-knowledge", "reliable-cone", "disjoint-belief", "revisiting-recovery"]
 submissions: []
+report-sections: ["derives-from experiments-recovery.md#part-absent-primary"]
 relations:
-  - { rel: derives-from, target: absent-primary.md }
+  - { rel: derives-from, target: experiments-recovery.md }
   - { rel: derives-from, target: wave-assumptions.md }
   - { rel: motivates, target: leads/backup-missing.md }
   - { rel: related, target: concepts/local-knowledge.md }
@@ -33,7 +34,7 @@ The construction requires reproducible initial traffic, compatible oracle outcom
 
 ## Check the argument
 
-- [Why a backup cannot simply acknowledge four reports](../absent-primary.md)
+- [Why a backup cannot simply acknowledge four reports](../experiments-recovery.md#part-absent-primary)
 - [Model checks for the two-wave and three-wave arguments](../wave-assumptions.md)
 
 ## What to try next

@@ -13,6 +13,7 @@ Every [study](../submissions.md) has a current individual page. [Earlier pages](
 - [10cf4c45 · Submission 10cf4c45](10cf4c45.md)
 - [113c5b72 · Add a third family of short reports · 113c5b72](113c5b72.md)
 - [14cb3cd2 · Let two receivers cover the delay before a local checkpoint · 14cb3cd2](14cb3cd2.md)
+- [188b4c04 · Three reversible exchanges and a priority for the sender’s own roster · 188b4c04](188b4c04.md)
 - [19dc647e · Bring validated advertisements into the scored protocol · 19dc647e](19dc647e.md)
 - [1bc7fde5 · Update three completion estimates as each message arrives · 1bc7fde5](1bc7fde5.md)
 - [1ced3b11 · Restore a wider timing estimate and resolve hinted values exactly · 1ced3b11](1ced3b11.md)
@@ -94,6 +95,7 @@ Every [study](../submissions.md) has a current individual page. [Earlier pages](
 - [f65a6a47 · Pace inputs by value to vote one message earlier · f65a6a47](f65a6a47.md)
 - [fb797c53 · Give one empty message to a vote and another to a stub · fb797c53](fb797c53.md)
 - [fd274d59 · Lock a candidate before reliable broadcast · fd274d59](fd274d59.md)
+- [fdc67f8d · Spacing · Make room for an earlier group report · fdc67f8d](fdc67f8d.md)
 - [fe1de47f · Look up a proposal by four bytes and vote for the full value · fe1de47f](fe1de47f.md)
 
 <a name="archive"></a>

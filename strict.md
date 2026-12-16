@@ -131,7 +131,7 @@ For *m* descriptions the number of comparisons is 21 × *m* × (*m* + 1) / 2. Ea
 
 The baseline contains 210,231 regular comparisons, 88,830 regular against switch and 9,765 switch against switch. The first two-positive witness uses identical descriptions. All 1,248 two-switcher conflicts are regular against switch. Counts concern descriptions with a fixed fault set. They are neither probabilities nor counts of network schedules.
 
-**Continue** · [What a delayed observer needs](relay-floor.md) · [Check the earlier switch proposal](switches.md) · [Quorum families](concepts/quorum-families.md)
+**Continue** · [What a delayed observer needs](experiments-recovery.md#part-relay-floor) · [Check the earlier switch proposal](switches.md) · [Quorum families](concepts/quorum-families.md)
 
 ---
 
