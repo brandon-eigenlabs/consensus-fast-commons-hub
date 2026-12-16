@@ -51,6 +51,17 @@ if ed>=13:
  d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
  assert all(r['id'][:8]in d['notes'] for r in studies)
  d['inventory']=members['inventory.json']
+if ed>=24:
+ assert {'statistical-equality','matching-set','code-core','every-bit','crusader-extension'}<={p['id'] for p in research}
+ assert {'coordinates.md','coordinates.json','fragment-reading.md'}<=set(members)
+ def coordinatesdata(record):
+     assert [r['source'] for r in record['label_counts']]==[0,216,15168]
+     assert [r['assignments'] for r in record['label_counts']]==[256,6561,65536]
+     assert isinstance(record['sizes']['required_labels'],str)
+     canonical=json.dumps(record,sort_keys=True,separators=(',',':')).encode()
+     assert hashlib.sha256(canonical).hexdigest()=='47c2a7ea065e14137d53d0d3660a448e6c1786063e6b563093a1b6fa12777eb3'
+     return record
+ d['coordinates']=coordinatesdata(get('coordinates.json'))
 if ed>=23:
  assert {'bracha-dolev','sequence','knowledge-programs','limited-exchange'}<={p['id'] for p in research}
  assert {'relay-facts.md','relay-facts.json'}<=set(members)
@@ -237,6 +248,7 @@ assert all(x['url'].startswith('https://')for x in research)
 packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u0026').replace('<',r'\u003c').replace('>',r'\u003e')
 def reader_asset(name):
  text=(here/name).read_text()
+ if ed<24:text=re.sub(r'/[*]coordinates-lab[*]/.*?/[*]end-coordinates-lab[*]/','',text,flags=re.S)
  if ed<23:text=re.sub(r'/[*]relay-lab[*]/.*?/[*]end-relay-lab[*]/','',text,flags=re.S)
  if ed<22:text=re.sub(r'/[*]recover-lab[*]/.*?/[*]end-recover-lab[*]/','',text,flags=re.S)
  if ed<21:text=re.sub(r'/[*]priority-lab[*]/.*?/[*]end-priority-lab[*]/','',text,flags=re.S)
