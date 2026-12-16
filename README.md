@@ -42,6 +42,8 @@ From [edition 024](https://brandon-eigenlabs.github.io/consensus-fast-commons-hu
 
 In [edition 025](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/025/#predecessors), deliver a vote before its hint. Test which values the receiver can infer now and which must wait.
 
+In [edition 026](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/026/#tolerance), compare how often an encoding wins with how much time it saves. Inspect the receiver queue before and after shortening a single vote.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.

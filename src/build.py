@@ -28,11 +28,38 @@ if ed>=13:
  assert '\nInventory '+members['inventory.json']+'\n' in tag
  assert at(store,'blobs/sha256/'+members['inventory.json'][7:])==b
 else:members={m['role']:m['content']for m in j['contents']['members']}
-def get(f):
+def verified_bytes(f):
  b=at(wiki,f)
  assert 'sha256:'+hashlib.sha256(b).hexdigest()==members[f]
  assert at(store,'blobs/sha256/'+members[f][7:])==b
- return json.loads(b)
+ return b
+result_bytes={};report_parts={}
+for group in ('results-evidence.json','results-models.json','results-runs.json'):
+ if group not in members:continue
+ payload=verified_bytes(group)
+ grouped=json.loads(payload)
+ assert grouped['schema']=='consensusfast-experiment-group/1'
+ assert grouped['origin']['approval']=='c83c0ba473998d12ed710271c82b142628bc707d9d4ff1db6b017cf352c52a40'
+ last=0
+ for name,record in grouped['files'].items():
+  assert re.fullmatch('[a-z0-9-]+[.]json',name) and name not in members and name not in result_bytes
+  begin=record['offset'];size=record['size']
+  assert type(begin) is int and type(size) is int and last<begin and 0<size<=len(payload)-begin
+  file=payload[begin:begin+size]
+  assert hashlib.sha256(file).hexdigest()==record['sha256'] and json.loads(file)==record['value']
+  result_bytes[name]=file
+  last=begin+size
+for book in ('experiments-recovery.md','experiments-latency.md','experiments-scoring.md'):
+ if book not in members:continue
+ text=verified_bytes(book).decode()
+ parts=re.findall(r'^<a name="part-([a-z-]+)"></a>\n## ',text,re.M)
+ assert len(parts)>=2
+ for stem in parts:
+  name=stem+'.md'
+  assert name not in members and name not in report_parts and '--' not in stem
+  report_parts[name]=book+'#part-'+stem
+def get(f):
+ return json.loads(result_bytes[f] if f in result_bytes else verified_bytes(f))
 graph=get('semantic-graph.jsonld')['@graph']
 topics={t['@id'].split('#')[-1].rsplit(':',1)[-1]:dict(title=t['label'],meaning=t['text'],neighbors=[u.split('#')[-1].rsplit(':',1)[-1]for u in t['related']])for t in graph if t['@type']=='skos:Concept'}
 scores=get('scores.json')
@@ -51,6 +78,18 @@ if ed>=13:
  d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
  assert all(r['id'][:8]in d['notes'] for r in studies)
  d['inventory']=members['inventory.json']
+if ed>=26:
+ assert {'list-schedules','common-random-numbers','performance-profiles','tail-at-scale'}<={p['id'] for p in research}
+ assert {'tolerance.md','tolerance.json','queue-reading.md'}<=set(members)
+ def tolerancedata(record):
+     assert record['profile']['comparisons'][0]['cover'][7]==[112,8000,7919]
+     assert record['trace']['uniform']['last_ns']-record['trace']['selective']['last_ns']==34720
+     for item in record['sources'].values():
+         assert hashlib.sha256(item['text'].encode()).hexdigest()==item['sha256']
+     canonical=json.dumps(record,sort_keys=True,separators=(',',':')).encode()
+     assert hashlib.sha256(canonical).hexdigest()=='b886cc0da6cf61b42d5fd0acc0310a98d377aeb601672703f2f1dde12c1c6b08'
+     return {k:record[k] for k in ("profile","trace")}
+ d['tolerance']=tolerancedata(get('tolerance.json'))
 if ed>=25:
  assert {'rohc-order','qpack','informed-marking','instantaneous-coding','burst-recovery'}<={p['id'] for p in research}
  assert {'predecessors.md','predecessors.json','context-reading.md'}<=set(members)
@@ -256,9 +295,16 @@ if ed>=5:
  assert d['lab']['reporter']==5 and d['lab']['n']==7 and len(d['lab']['groups'])==15
 assert len(set(x['id'][:8] for x in scores['rows']))==len(scores['rows'])
 assert all(x['url'].startswith('https://')for x in research)
+if result_bytes:d['resultFiles']=sorted(result_bytes)
+if report_parts:d['reportParts']=report_parts
 packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u0026').replace('<',r'\u003c').replace('>',r'\u003e')
 def reader_asset(name):
  text=(here/name).read_text()
+ if ed<26 and name=='library.js':text=re.sub(r'/[*]archived-studies[*]/.*?/[*]end-archived-studies[*]/',lambda m:'const link = (url,label) => /^(https:\\/\\/|#)/.test(url) ? \'<a href="\' + esc(url) + \'">\' + esc(label) + \'</a>\' : esc(label);',text,flags=re.S)
+ if ed<26:text=re.sub(r'/[*]tolerance-lab[*]/.*?/[*]end-tolerance-lab[*]/','',text,flags=re.S)
+ if ed < 26 and name == 'library.js':
+  text=re.sub(r'/[*]attribution-coverage[*]/.*?/[*]end-attribution-coverage[*]/'," if(!d&&!children.length)return '';",text,flags=re.S)
+  text=re.sub(r'/[*]submission-context[*]/.*?/[*]end-submission-context[*]/','',text,flags=re.S)
  if ed<25:text=re.sub(r'/[*]predecessors-lab[*]/.*?/[*]end-predecessors-lab[*]/','',text,flags=re.S)
  if ed<24:text=re.sub(r'/[*]coordinates-lab[*]/.*?/[*]end-coordinates-lab[*]/','',text,flags=re.S)
  if ed<23:text=re.sub(r'/[*]relay-lab[*]/.*?/[*]end-relay-lab[*]/','',text,flags=re.S)
