@@ -5149,5 +5149,151 @@
     "volume": "39",
     "issue": "3",
     "number": "21"
+  },
+  {
+    "id": "statistical-equality",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Fitzi",
+        "given": "Matthias"
+      },
+      {
+        "family": "Hirt",
+        "given": "Martin"
+      }
+    ],
+    "title": "Optimally Efficient Multi-Valued Byzantine Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "container-title": "PODC 2006",
+    "URL": "https://crypto.ethz.ch/publications/files/FitHir06.pdf#page=4",
+    "DOI": "10.1145/1146381.1146407",
+    "page": "163-168"
+  },
+  {
+    "id": "matching-set",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Liang",
+        "given": "Guanfeng"
+      },
+      {
+        "family": "Vaidya",
+        "given": "Nitin"
+      }
+    ],
+    "title": "Error-Free Multi-Valued Consensus with Byzantine Failures",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "PODC 2011",
+    "URL": "https://arxiv.org/pdf/1101.3520v1#page=9",
+    "DOI": "10.1145/1993806.1993809",
+    "page": "11-20"
+  },
+  {
+    "id": "code-core",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Patra",
+        "given": "Arpita"
+      }
+    ],
+    "title": "Error-free Multi-valued Broadcast and Byzantine Agreement with Optimal Communication Complexity",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "Principles of Distributed Systems",
+    "URL": "https://crypto.ethz.ch/publications/files/Patra11.pdf#page=7",
+    "DOI": "10.1007/978-3-642-25873-2_4",
+    "page": "34-49",
+    "collection-title": "Lecture Notes in Computer Science",
+    "volume": "7109"
+  },
+  {
+    "id": "every-bit",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Civit",
+        "given": "Pierre"
+      },
+      {
+        "family": "Gilbert",
+        "given": "Seth"
+      },
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Komatovic",
+        "given": "Jovan"
+      },
+      {
+        "family": "Monti",
+        "given": "Matteo"
+      },
+      {
+        "family": "Vidigueira",
+        "given": "Manuel"
+      }
+    ],
+    "title": "Every Bit Counts in Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "37th International Symposium on Distributed Computing (DISC 2023)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol281-disc2023/LIPIcs.DISC.2023.13/LIPIcs.DISC.2023.13.pdf#page=16",
+    "DOI": "10.4230/LIPIcs.DISC.2023.13",
+    "page": "13:1-13:26",
+    "volume": "281",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "crusader-extension",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Mizrahi Erbes",
+        "given": "Mose"
+      },
+      {
+        "family": "Wattenhofer",
+        "given": "Roger"
+      }
+    ],
+    "title": "Brief Announcement: Extending Asynchronous Byzantine Agreement with Crusader Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "PODC 2025",
+    "URL": "https://arxiv.org/pdf/2502.02320v3#page=14",
+    "DOI": "10.1145/3732772.3733502",
+    "page": "50-53"
   }
 ]

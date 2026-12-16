@@ -4,7 +4,7 @@ title: "Network assumptions"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["lifeline", "strong-efficiency", "near-stopping", "dynamic-brb", "weak-strong", "compile-neq", "black-marlin", "silence", "simple-it", "heterogeneous-paxos", "reconfigurable-quorums", "byz-generals", "easy-proofs", "fast-smr", "sequence", "limited-exchange"]
+cites: ["lifeline", "strong-efficiency", "near-stopping", "dynamic-brb", "weak-strong", "compile-neq", "black-marlin", "silence", "simple-it", "heterogeneous-paxos", "reconfigurable-quorums", "byz-generals", "easy-proofs", "fast-smr", "sequence", "limited-exchange", "statistical-equality", "matching-set", "every-bit"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

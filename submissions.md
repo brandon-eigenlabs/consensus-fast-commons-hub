@@ -4,7 +4,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-86 curated case studies from [the 350-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+87 curated case studies from [the 351-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -94,6 +94,7 @@
 | [`cec3ed03`](submissions.md#s-cec3ed03) | Shorter backup votes and a marked retransmission | 121,618,432 | rejected |
 | [`62127452`](submissions.md#s-62127452) | Test the empty own vote at both backup senders | 121,618,480 | rejected |
 | [`01d52cd0`](submissions.md#s-01d52cd0) | Relay can stop after three compact acknowledgments | 121,618,368 | accepted |
+| [`42bb3623`](submissions.md#s-42bb3623) | Packed · Shorten whole references at three backups | 121,618,368 | rejected |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -290,7 +291,7 @@ Followed by · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissio
 
 **Test** — For every competing pair of groups, find the common pair of full honest reports required by the decision rule. Test which collisions cause fallback and which would change a choice.
 
-[Erasure coding](concepts.md#erasure-coding) · [Quorum certificates](concepts.md#quorum-certificates) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
+[Erasure coding](concepts.md#erasure-coding) · [Joint binding](concepts.md#joint-binding) · [Quorum certificates](concepts.md#quorum-certificates) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`bbb5a798`](submissions.md#s-bbb5a798) · [`8fabf5dd`](submissions.md#s-8fabf5dd)
 
@@ -324,7 +325,7 @@ Earlier work · [`bbb5a798`](submissions.md#s-bbb5a798)
 
 **Test** — Measure the last useful hint against the next vote at the busiest recipient.
 
-[Fast path](concepts.md#fast-path) · [Hint streaming](concepts.md#hint-streaming) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Side information](concepts.md#side-information) · [Wire encoding](concepts.md#wire-encoding)
+[Fast path](concepts.md#fast-path) · [Hint streaming](concepts.md#hint-streaming) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Side information](concepts.md#side-information) · [Singleton preimage](concepts.md#singleton-preimage) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`5818a4c9`](submissions.md#s-5818a4c9)
 
@@ -432,7 +433,7 @@ Earlier work · [`f7899676`](index.md#s-f7899676)
 
 **Test** — Construct a pair with the same first four bytes. Give observers opposite validation orders and check when full-value evidence resolves the ambiguity.
 
-[Binding](concepts.md#binding) · [Confusability](concepts.md#confusability) · [External validity](concepts.md#external-validity) · [Local knowledge](concepts.md#local-knowledge) · [Rank ordering](concepts.md#rank-ordering) · [Wire encoding](concepts.md#wire-encoding)
+[Binding](concepts.md#binding) · [Confusability](concepts.md#confusability) · [External validity](concepts.md#external-validity) · [Local knowledge](concepts.md#local-knowledge) · [Rank ordering](concepts.md#rank-ordering) · [Singleton preimage](concepts.md#singleton-preimage) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`90900dcc`](index.md#s-90900dcc)
 
@@ -1339,7 +1340,7 @@ Followed by · [`799d28ca`](submissions.md#s-799d28ca)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091) · [`28602efb`](submissions.md#s-28602efb)
 
-Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd) · [`36d15460`](submissions.md#s-36d15460)
+Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd) · [`36d15460`](submissions.md#s-36d15460) · [`42bb3623`](submissions.md#s-42bb3623)
 
 <a name="s-222424fb"></a>
 ## When a pacing search predicts a gain and the service reports a tie
@@ -1523,11 +1524,11 @@ Followed by · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissio
 
 **Test** — Use three cases for a terminal report from another follower. It can be absent, neutral or explicitly marked. Count which pairs still permit recovery of a dissenting value after a shortcut.
 
-[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Decision dependent communication](concepts.md#decision-dependent-communication) · [Deferred vote](concepts.md#deferred-vote) · [Delayed correction](concepts.md#delayed-correction) · [Equivocation](concepts.md#equivocation) · [Excluded fault](concepts.md#excluded-fault) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Silence](concepts.md#silence) · [Validation spread](concepts.md#validation-spread) · [Wire encoding](concepts.md#wire-encoding)
+[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Decision dependent communication](concepts.md#decision-dependent-communication) · [Deferred vote](concepts.md#deferred-vote) · [Delayed correction](concepts.md#delayed-correction) · [Equivocation](concepts.md#equivocation) · [Excluded fault](concepts.md#excluded-fault) · [Joint binding](concepts.md#joint-binding) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Silence](concepts.md#silence) · [Validation spread](concepts.md#validation-spread) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`a7704e29`](submissions.md#s-a7704e29) · [`6e19a967`](submissions.md#s-6e19a967)
 
-Followed by · [`36d15460`](submissions.md#s-36d15460) · [`3cefc635`](submissions.md#s-3cefc635) · [`4629e43b`](submissions.md#s-4629e43b) · [`01d52cd0`](submissions.md#s-01d52cd0)
+Followed by · [`36d15460`](submissions.md#s-36d15460) · [`3cefc635`](submissions.md#s-3cefc635) · [`4629e43b`](submissions.md#s-4629e43b) · [`01d52cd0`](submissions.md#s-01d52cd0) · [`42bb3623`](submissions.md#s-42bb3623)
 
 <a name="s-418b1908"></a>
 ## Hold a backup vote when the primary arrives second
@@ -1639,6 +1640,8 @@ Followed by · [`01d52cd0`](submissions.md#s-01d52cd0)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635)
 
+Followed by · [`42bb3623`](submissions.md#s-42bb3623)
+
 <a name="s-62127452"></a>
 ## Test the empty own vote at both backup senders
 
@@ -1672,6 +1675,25 @@ Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`418b1908`](submissi
 [Ack binding](concepts.md#ack-binding) · [Backup switch](concepts.md#backup-switch) · [Designated voter](concepts.md#designated-voter) · [Hint streaming](concepts.md#hint-streaming) · [Implicit evidence](concepts.md#implicit-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery evidence](concepts.md#recovery-evidence) · [Relay threshold](concepts.md#relay-threshold) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`4629e43b`](submissions.md#s-4629e43b) · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd)
+
+Followed by · [`42bb3623`](submissions.md#s-42bb3623)
+
+<a name="s-42bb3623"></a>
+## Packed · Shorten whole references at three backups
+
+[42bb3623-0ead-41f8-bd32-4a9987f2c884](index.md#s-42bb3623) · 2026-12-15 · rejected · 121,618,368 ns officially · Source not linked
+
+**Mechanism** — A reversible exchange maps a tagged pair to a single byte at senders 2, 4 and 5. The receiver chooses the inverse using the authenticated sender. A matching stored mark survives explicit restoration. While a proposal awaits validation, the second hint batch can also close the stream.
+
+**Evidence** — Yukon verified Packed at 121,618,368 ns, exactly level with Relay. The entry did not qualify. The public run was 64 ns faster than Relay. Selective shortening beat uniform shortening by 25.94 ns on the paired mean of 8,000 synthetic suites.
+
+**Caveat** — The queue model holds initial scheduling choices fixed. It counts no change to the split maximum from closing the stream earlier, despite a reduction of roughly 1,401 modeled bytes per split execution in that separate comparison.
+
+**Test** — Move a short vote just across a required reply in a receiver’s queue. Which callback changes position? Check whether the difference reaches the last honest decision, then the maximum over fault pairs.
+
+[Deferred vote](concepts.md#deferred-vote) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`01d52cd0`](submissions.md#s-01d52cd0) · [`cec3ed03`](submissions.md#s-cec3ed03) · [`505094bd`](submissions.md#s-505094bd) · [`6e19a967`](submissions.md#s-6e19a967)
 
 ---
 

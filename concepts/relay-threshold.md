@@ -4,7 +4,7 @@ title: "Relay thresholds"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["simple-it", "signature-free-simplex", "bracha-dolev"]
+cites: ["simple-it", "signature-free-simplex", "bracha-dolev", "code-core"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -54,6 +54,7 @@ What had to happen before the first honest participant repeated the request?
 - [Simple-IT: Practical Low-Latency Signature-Free BFT Consensus](../papers/simple-it.md) (2026)
 - [Simple and Fast Signature-Free Blockchain Consensus](../papers/signature-free-simplex.md) (2026)
 - [Practical Byzantine Reliable Broadcast on Partially Connected Networks](../papers/bracha-dolev.md) (2021)
+- [Error-free Multi-valued Broadcast and Byzantine Agreement with Optimal Communication Complexity](../papers/code-core.md) (2011)
 
 ## Nearby concepts
 

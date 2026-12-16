@@ -1994,5 +1994,60 @@
       "event-order",
       "probabilistic-liveness"
     ]
+  },
+  {
+    "id": "fragment-agreement",
+    "title": "When do two matching fragments rule out a common dissenting vote?",
+    "state": "Conditional test",
+    "why": "Two honest senders with the same vote can exclude a rival even if neither fragment identifies the vote by itself. Two different votes may still match the same candidate.",
+    "test": "Assign the left and right halves of a fixed encoding to two senders. First let both hold y. Try to return a different x. Then let them hold different values. Repeat with a missing hint, a duplicate index and two values that share a prefix.",
+    "obligation": "Prove that every admissible encoding of a common vote y at those senders that passes both checks for x implies x = y. Trace the proof through authenticated hint receipt, index resolution, lengths and any later restoration. Identify the other votes needed when the two senders disagree.",
+    "stop": "two honest records for the same y could pass both checks for another x, or the proof applies the common-vote condition before establishing that the two votes agree.",
+    "papers": [
+      "matching-set",
+      "code-core",
+      "crusader-extension",
+      "reed-solomon"
+    ],
+    "subs": [
+      "6b369eea-f277-47af-bf38-6f8523b7d8ba",
+      "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "505094bd-b3fb-4253-8398-f8b06f015c7c"
+    ],
+    "concepts": [
+      "joint-binding",
+      "deferred-vote",
+      "erasure-coding",
+      "hint-streaming",
+      "recovery-evidence"
+    ]
+  },
+  {
+    "id": "fragment-origin",
+    "title": "How many matching labels force an honest sender to have voted for x?",
+    "state": "Counting bound",
+    "why": "A candidate can combine a left half from one honest voter and a right half from another. A party waiting for someone to disclose x needs to know what establishes its existence.",
+    "test": "Give each sender a table from possible votes to labels. For each candidate x, count the senders whose label for x occurs nowhere else in their table. Make as many of these senders faulty as the evidence permits. Try to fill every remaining position from a different vote.",
+    "obligation": "For independent sender values, exhibit more uniquely identifying positions for x than possible faults among those positions. With correlated values, show exactly which joint choices are excluded by the earlier messages. Separately prove proposal membership and the receiver’s own validation.",
+    "stop": "the only exact matches can all be faulty, an unverified digest supplies the only link to x, or a receiver must wait for a full value from someone who can remain silent.",
+    "papers": [
+      "statistical-equality",
+      "every-bit",
+      "crusader-extension",
+      "graded-dispersal"
+    ],
+    "subs": [
+      "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "fe1de47f-81c0-4129-987f-11e753afae63",
+      "53cca95d-b832-4816-9b57-3e5bf3804b00",
+      "505094bd-b3fb-4253-8398-f8b06f015c7c"
+    ],
+    "concepts": [
+      "singleton-preimage",
+      "origin-evidence",
+      "binding",
+      "external-validity",
+      "side-information"
+    ]
   }
 ]

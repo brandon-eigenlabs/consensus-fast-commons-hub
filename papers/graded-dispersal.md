@@ -15,6 +15,7 @@ relations:
   - { rel: related, target: concepts/erasure-coding.md }
   - { rel: motivates, target: leads/pending-nomination.md }
   - { rel: motivates, target: leads/coordinate-binding.md }
+  - { rel: motivates, target: leads/fragment-origin.md }
 ---
 
 # Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance
@@ -45,6 +46,7 @@ The two-round cost starts with a specific distribution of matching data. A quoru
 
 - [Would retaining an unresolved nomination save a full vote?](../leads/pending-nomination.md)
 - [How many correct coordinates must two receivers share?](../leads/coordinate-binding.md)
+- [How many matching labels force an honest sender to have voted for x?](../leads/fragment-origin.md)
 
 ## Concepts
 

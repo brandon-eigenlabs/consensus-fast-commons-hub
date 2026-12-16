@@ -30,11 +30,14 @@ relations:
   - { rel: related, target: concepts/covering-design.md }
   - { rel: related, target: concepts/rank-conditioning.md }
   - { rel: related, target: concepts/hidden-slot.md }
+  - { rel: related, target: concepts/singleton-preimage.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
   - { rel: motivates, target: leads/row-distance.md }
   - { rel: motivates, target: leads/last-hint.md }
   - { rel: motivates, target: leads/final-code.md }
   - { rel: motivates, target: leads/diverse-predictions.md }
+  - { rel: motivates, target: leads/fragment-origin.md }
+  - { rel: related, target: negatives/spliced-source.md }
   - { rel: related, target: negatives/overlapping-predictions.md }
   - { rel: related, target: negatives/binding.md }
 ---
@@ -62,6 +65,7 @@ Could the primary resolve a promise that another receiver still cannot interpret
 
 ## Counterexamples and limits
 
+- [The only matching common vote can have no honest source](../negatives/spliced-source.md)
 - [The number of correct predictions does not determine coverage](../negatives/overlapping-predictions.md)
 - [One final byte cannot identify every fresh value](../negatives/binding.md)
 
@@ -87,4 +91,4 @@ Could the primary resolve a promise that another receiver still cannot interpret
 
 ## Nearby concepts
 
-[Confusability](../concepts/confusability.md) · [Document exchange](../concepts/document-exchange.md) · [Hint streams](../concepts/hint-streaming.md) · [Local knowledge](../concepts/local-knowledge.md) · [Wire encoding](../concepts/wire-encoding.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [Conditioning on the competing rank](../concepts/rank-conditioning.md) · [Hidden proposal slot](../concepts/hidden-slot.md)
+[Confusability](../concepts/confusability.md) · [Document exchange](../concepts/document-exchange.md) · [Hint streams](../concepts/hint-streaming.md) · [Local knowledge](../concepts/local-knowledge.md) · [Wire encoding](../concepts/wire-encoding.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [Conditioning on the competing rank](../concepts/rank-conditioning.md) · [Hidden proposal slot](../concepts/hidden-slot.md) · [A label with one possible source value](../concepts/singleton-preimage.md)

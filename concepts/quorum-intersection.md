@@ -4,7 +4,7 @@ title: "Quorum intersection"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["bracha", "fast-byzantine-consensus", "paired-witness-broadcast", "crusader-rounds", "finite-counter-verification", "revisiting-recovery", "erdos-ko-rado", "byzantine-quorums", "cool", "modular-brb", "bosco", "hydrozoan", "flexible-paxos", "fast-flexible", "flexible-bft", "asymmetric-trust", "masking-load", "disjoint-belief", "probabilistic-quorums", "minicast-rounds", "finwhale", "refined-quorums", "federated-quorums", "quorum-subsumption", "lamport-bounds", "uniform-adopt-commit", "signature-free-simplex", "it-hotstuff", "minimmit", "bolt-dumbo", "threshold-decomposition", "paxos-epr", "verified-stellar", "heterogeneous-paxos", "reconfigurable-quorums", "elastic-quorums", "fast-paxos", "flutter", "aspen", "small-bqs", "frugal", "orcaella"]
+cites: ["bracha", "fast-byzantine-consensus", "paired-witness-broadcast", "crusader-rounds", "finite-counter-verification", "revisiting-recovery", "erdos-ko-rado", "byzantine-quorums", "cool", "modular-brb", "bosco", "hydrozoan", "flexible-paxos", "fast-flexible", "flexible-bft", "asymmetric-trust", "masking-load", "disjoint-belief", "probabilistic-quorums", "minicast-rounds", "finwhale", "refined-quorums", "federated-quorums", "quorum-subsumption", "lamport-bounds", "uniform-adopt-commit", "signature-free-simplex", "it-hotstuff", "minimmit", "bolt-dumbo", "threshold-decomposition", "paxos-epr", "verified-stellar", "heterogeneous-paxos", "reconfigurable-quorums", "elastic-quorums", "fast-paxos", "flutter", "aspen", "small-bqs", "frugal", "orcaella", "matching-set", "crusader-extension"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

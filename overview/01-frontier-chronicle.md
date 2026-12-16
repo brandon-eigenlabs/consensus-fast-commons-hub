@@ -59,3 +59,7 @@ A six-vote decision can leave [two conflicting possibilities](../counts.md#thres
 ## When can an acknowledgment stand for two observations?
 
 [Three acknowledgers](../three-relays.md#groups) can leave a switched voter free to return before a fourth reply. Their compact messages have to mean the right thing. Try [which witness is honest](../relay-facts.md#three), [take away one reply](../relay-conflict.md#example), or compare [earlier work on messages interpreted in context](../relay-reading.md#readings). A [paired timing experiment](../relay-model.md#results) measures whether the earlier local choice changes the last honest decision.
+
+## What can a pair of matching fragments prove?
+
+Two partial reports can [identify a common vote](../two-symbols.md#example) yet fail to identify an honest source of that value among independent voters. [Change the four labels](../coordinates.md#tables) and count how many still identify one possible vote. [Five comparisons](../fragment-reading.md#checks) give examples of other assumptions that help a receiver, including shared origins and bounds on the number of possible rivals.

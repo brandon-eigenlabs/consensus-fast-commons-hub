@@ -4,7 +4,7 @@ title: "Erasure coding"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["cachin-tessaro-avid", "graded-dispersal", "abel", "reed-solomon", "cool", "balanced-brb", "ociorcool", "ocioracool", "coded-brb-benchmark", "coded-index", "deterministic-sketch", "elastic-quorums"]
+cites: ["cachin-tessaro-avid", "graded-dispersal", "abel", "reed-solomon", "cool", "balanced-brb", "ociorcool", "ocioracool", "coded-brb-benchmark", "coded-index", "deterministic-sketch", "elastic-quorums", "matching-set", "code-core", "every-bit", "crusader-extension"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -14,8 +14,11 @@ relations:
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/document-exchange.md }
+  - { rel: related, target: concepts/joint-binding.md }
   - { rel: motivates, target: leads/coordinate-binding.md }
   - { rel: motivates, target: leads/coded-cost.md }
+  - { rel: motivates, target: leads/fragment-agreement.md }
+  - { rel: related, target: negatives/two-unbound-symbols.md }
   - { rel: related, target: negatives/fragments.md }
 ---
 
@@ -35,9 +38,11 @@ If two reconstructions share one genuine coordinate, can the decoded values stil
 
 - [How many correct coordinates must two receivers share?](../leads/coordinate-binding.md)
 - [When does a coded broadcast reduce the last receiver’s delay?](../leads/coded-cost.md)
+- [When do two matching fragments rule out a common dissenting vote?](../leads/fragment-agreement.md)
 
 ## Counterexamples and limits
 
+- [Two hidden endorsements can fit different decisions](../negatives/two-unbound-symbols.md)
 - [One common coordinate cannot bind a line](../negatives/fragments.md)
 
 ## Submission studies
@@ -56,4 +61,4 @@ If two reconstructions share one genuine coordinate, can the decoded values stil
 
 ## Nearby concepts
 
-[Information dispersal](../concepts/dispersal.md) · [Wire encoding](../concepts/wire-encoding.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Document exchange](../concepts/document-exchange.md)
+[Information dispersal](../concepts/dispersal.md) · [Wire encoding](../concepts/wire-encoding.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Document exchange](../concepts/document-exchange.md) · [Joint binding of vote fragments](../concepts/joint-binding.md)

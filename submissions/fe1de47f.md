@@ -16,9 +16,11 @@ relations:
   - { rel: related, target: concepts/rank-ordering.md }
   - { rel: related, target: concepts/confusability.md }
   - { rel: related, target: concepts/binding.md }
+  - { rel: related, target: concepts/singleton-preimage.md }
   - { rel: motivates, target: leads/coordinate-binding.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
   - { rel: motivates, target: leads/final-code.md }
+  - { rel: motivates, target: leads/fragment-origin.md }
   - { rel: cites, target: submissions/README.md }
   - { rel: related, target: scores.json }
   - { rel: related, target: index.md }
@@ -61,7 +63,7 @@ Construct a pair with the same first four bytes. Give observers opposite validat
 
 ## Concepts
 
-[Wire encoding](../concepts/wire-encoding.md) · [External validity](../concepts/external-validity.md) · [Local knowledge](../concepts/local-knowledge.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Confusability](../concepts/confusability.md) · [Binding a vote](../concepts/binding.md)
+[Wire encoding](../concepts/wire-encoding.md) · [External validity](../concepts/external-validity.md) · [Local knowledge](../concepts/local-knowledge.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Confusability](../concepts/confusability.md) · [Binding a vote](../concepts/binding.md) · [A label with one possible source value](../concepts/singleton-preimage.md)
 
 ## Earlier work in the study
 
@@ -74,6 +76,7 @@ These links trace the editorial comparison or influence identified in the study.
 - [How many correct coordinates must two receivers share?](../leads/coordinate-binding.md)
 - [Can two full votes share a short representation?](../leads/hint-ambiguity.md)
 - [When can one byte bind a vote?](../leads/final-code.md)
+- [How many matching labels force an honest sender to have voted for x?](../leads/fragment-origin.md)
 
 ## Earlier IDs in the public note
 

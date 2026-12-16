@@ -4,7 +4,7 @@ title: "Sampling risk"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["probabilistic-quorums", "scalable-brb", "dynamic-brb", "scalable-accountability", "bottom-k", "border", "rank-majorization", "correlated-selection"]
+cites: ["probabilistic-quorums", "scalable-brb", "dynamic-brb", "scalable-accountability", "bottom-k", "border", "rank-majorization", "correlated-selection", "statistical-equality"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

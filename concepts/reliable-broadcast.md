@@ -4,7 +4,7 @@ title: "Reliable broadcast"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["bracha", "cachin-tessaro-avid", "abraham-ren-xiang", "fin", "locher-broadcast", "locher-failure", "opt-rbc", "paired-witness-broadcast", "graded-dispersal", "supported-broadcast", "chitu", "balanced-brb", "modular-brb", "ociorcool", "coded-brb-benchmark", "authenticated-good-case", "message-adversary", "sync-early-rbc", "mbrb-steps", "scalable-brb", "dynamic-brb", "minicast", "minicast-rounds", "pullcast", "federated-quorums", "quorum-subsumption", "simple-it", "holistic-verification", "frugal", "ckps", "bracha-dolev"]
+cites: ["bracha", "cachin-tessaro-avid", "abraham-ren-xiang", "fin", "locher-broadcast", "locher-failure", "opt-rbc", "paired-witness-broadcast", "graded-dispersal", "supported-broadcast", "chitu", "balanced-brb", "modular-brb", "ociorcool", "coded-brb-benchmark", "authenticated-good-case", "message-adversary", "sync-early-rbc", "mbrb-steps", "scalable-brb", "dynamic-brb", "minicast", "minicast-rounds", "pullcast", "federated-quorums", "quorum-subsumption", "simple-it", "holistic-verification", "frugal", "ckps", "bracha-dolev", "code-core"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

@@ -4,7 +4,7 @@ title: "Evidence of origin"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["threshold-decomposition", "paxos-epr", "elastic-quorums", "velisarios", "fire", "asphalion", "ckps"]
+cites: ["threshold-decomposition", "paxos-epr", "elastic-quorums", "velisarios", "fire", "asphalion", "ckps", "statistical-equality", "code-core", "every-bit"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -24,10 +24,14 @@ relations:
   - { rel: related, target: concepts/required-vote.md }
   - { rel: related, target: concepts/receipt-evidence.md }
   - { rel: related, target: concepts/validation-spread.md }
+  - { rel: related, target: concepts/joint-binding.md }
+  - { rel: related, target: concepts/singleton-preimage.md }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/three-groups.md }
   - { rel: motivates, target: leads/guarded-reuse.md }
   - { rel: motivates, target: leads/wait-for-validation.md }
+  - { rel: motivates, target: leads/fragment-origin.md }
+  - { rel: related, target: negatives/spliced-source.md }
   - { rel: related, target: negatives/missing-validation.md }
   - { rel: related, target: negatives/another-voter.md }
   - { rel: related, target: negatives/unbound-symbol.md }
@@ -53,8 +57,11 @@ Which authentic statement fixes the value of the third origin?
 - [Can a vote rule out a second shared report?](../leads/guarded-reuse.md)
 - [When can a party safely wait for validation of a recovered value?](../leads/wait-for-validation.md)
 
+[All related entries in the concept index](../concepts.md#origin-evidence)
+
 ## Counterexamples and limits
 
+- [The only matching common vote can have no honest source](../negatives/spliced-source.md)
 - [A unique possibility need not have an honest validator](../negatives/missing-validation.md)
 - [A positive from a different sender can leave the conflict intact](../negatives/another-voter.md)
 - [A symbol without an advertisement check can support the wrong value](../negatives/unbound-symbol.md)
@@ -80,4 +87,4 @@ Which authentic statement fixes the value of the third origin?
 
 ## Nearby concepts
 
-[External validity](../concepts/external-validity.md) · [Reusing a group report](../concepts/row-reuse.md) · [Neutral reports](../concepts/neutral-report.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Deferred votes](../concepts/deferred-vote.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Supporting group](../concepts/supporting-group.md) · [Required explicit vote](../concepts/required-vote.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Eventual spread of validation](../concepts/validation-spread.md)
+[External validity](../concepts/external-validity.md) · [Reusing a group report](../concepts/row-reuse.md) · [Neutral reports](../concepts/neutral-report.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Deferred votes](../concepts/deferred-vote.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Supporting group](../concepts/supporting-group.md) · [Required explicit vote](../concepts/required-vote.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Eventual spread of validation](../concepts/validation-spread.md) · [Joint binding of vote fragments](../concepts/joint-binding.md) · [A label with one possible source value](../concepts/singleton-preimage.md)

@@ -4,7 +4,7 @@ title: "External validity"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["hash-ext", "vaba", "fin", "asynchronous-core-set", "validity-of-consensus", "reducer", "connected-consensus", "abel", "ocior", "prioritized", "network-agnostic-validity", "lifeline", "asymmetric-bosco", "fast-tendermint", "common-case", "ckps", "dumbo-mvba"]
+cites: ["hash-ext", "vaba", "fin", "asynchronous-core-set", "validity-of-consensus", "reducer", "connected-consensus", "abel", "ocior", "prioritized", "network-agnostic-validity", "lifeline", "asymmetric-bosco", "fast-tendermint", "common-case", "ckps", "dumbo-mvba", "every-bit", "crusader-extension"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -32,6 +32,8 @@ relations:
   - { rel: motivates, target: leads/hint-ambiguity.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
   - { rel: motivates, target: leads/wait-for-validation.md }
+  - { rel: motivates, target: leads/fragment-origin.md }
+  - { rel: related, target: negatives/spliced-source.md }
   - { rel: related, target: negatives/missing-validation.md }
   - { rel: related, target: negatives/fragments.md }
 ---
@@ -59,6 +61,7 @@ Could a voter name a value it has yet to validate? What permits it to return tha
 
 ## Counterexamples and limits
 
+- [The only matching common vote can have no honest source](../negatives/spliced-source.md)
 - [A unique possibility need not have an honest validator](../negatives/missing-validation.md)
 - [One common coordinate cannot bind a line](../negatives/fragments.md)
 

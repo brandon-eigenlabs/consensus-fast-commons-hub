@@ -4,7 +4,7 @@ title: "Wire encoding"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["hash-ext", "locher-broadcast", "graded-dispersal", "abel", "reed-solomon", "cool", "balanced-brb", "coded-brb-benchmark", "sbft", "adaptive-mvba", "zero-error-side", "index-coding", "optimal-exchange", "deterministic-sketch", "promise-equality", "covering-bound", "enumerative", "finite-lossless", "minicast", "bft-forensics", "sequence", "bracha-dolev"]
+cites: ["hash-ext", "locher-broadcast", "graded-dispersal", "abel", "reed-solomon", "cool", "balanced-brb", "coded-brb-benchmark", "sbft", "adaptive-mvba", "zero-error-side", "index-coding", "optimal-exchange", "deterministic-sketch", "promise-equality", "covering-bound", "enumerative", "finite-lossless", "minicast", "bft-forensics", "sequence", "bracha-dolev", "statistical-equality"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -46,6 +46,7 @@ relations:
   - { rel: related, target: submissions/505094bd.md }
   - { rel: related, target: submissions/cec3ed03.md }
   - { rel: related, target: submissions/62127452.md }
+  - { rel: related, target: submissions/42bb3623.md }
   - { rel: related, target: concepts/hint-streaming.md }
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/rank-ordering.md }

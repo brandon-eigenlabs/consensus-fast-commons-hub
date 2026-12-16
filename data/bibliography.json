@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-15T23:13:29Z",
+  "as_of": "2026-12-15T23:49:50Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "entries": [
@@ -5177,6 +5177,171 @@
       ],
       "relevance": "Delay one receiver until another has returned. Identify the exact transition that still transmits the full state a slower participant needs. When comparing protocols, check how the early return changes what other participants can learn.",
       "limitations": "The example bounds faulty agents and restricts them to sending omissions. It concerns simultaneous decisions and assumes predictable actions even by faulty agents. Its ordering of decision times gives no latency theorem for asynchronous Byzantine consensus.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "statistical-equality",
+      "title": "Optimally Efficient Multi-Valued Byzantine Agreement",
+      "authors": [
+        "Matthias Fitzi",
+        "Martin Hirt"
+      ],
+      "year": 2006,
+      "venue": "PODC 2006",
+      "identifiers": {
+        "url": "https://crypto.ethz.ch/publications/files/FitHir06.pdf#page=4",
+        "doi": "10.1145/1146381.1146407"
+      },
+      "locators": [
+        {
+          "location": "PODC 2006, pp. 163–168. In the author copy see §§1.2 and 1.4 on PDF p. 2, Protocol Checking and §§3.1–3.2 on PDF p. 4, then Protocol Claiming on PDF p. 5.",
+          "claim": "Each participant broadcasts a random key and the hash of its input under that key. Everyone checks the announced pairs against their own input and broadcasts a vector of answers. The checking stage looks for at least n − t identical vectors. For two different honest inputs, the consistency argument bounds the chance of a hash collision."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "wire-encoding",
+        "binding",
+        "sampling-risk",
+        "network-assumptions",
+        "origin-evidence",
+        "singleton-preimage"
+      ],
+      "relevance": "Distinguish using a short header to find a candidate from using it to conclude equality. For a pair of different values that share the header, identify the exact later check or independent evidence that prevents different honest outputs.",
+      "limitations": "The reduction assumes synchrony and broadcast for short messages. Its statistical comparison allows an error probability. In §1.4 the authors also explain the problem with letting the sender alone choose a universal hash for a proposed broadcast.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "matching-set",
+      "title": "Error-Free Multi-Valued Consensus with Byzantine Failures",
+      "authors": [
+        "Guanfeng Liang",
+        "Nitin Vaidya"
+      ],
+      "year": 2011,
+      "venue": "PODC 2011",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/1101.3520v1#page=9",
+        "doi": "10.1145/1993806.1993809",
+        "arxiv": "1101.3520v1"
+      },
+      "locators": [
+        {
+          "location": "PODC 2011, pp. 11–20. See arXiv v1, PDF pp. 2 and 6–9. Algorithm 1 is on PDF p. 7, printed p. 6. Lemmas 2 and 3 are on PDF p. 9, printed p. 8.",
+          "claim": "In each generation a processor sends its own indexed symbol to trusted peers and broadcasts which incoming symbols match its own codeword. In a mutually matching set of n − t processors, at least n − 2t honest members agree on those honest coordinates. They determine the input for that generation. Other processors check for inconsistencies before decoding."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "erasure-coding",
+        "quorum-intersection",
+        "receipt-evidence",
+        "binding",
+        "network-assumptions",
+        "joint-binding"
+      ],
+      "relevance": "Record exactly which two receivers compared which symbols. A common group whose members checked each other can give a stronger guarantee than two independently assembled groups of the same size.",
+      "limitations": "The algorithm uses a synchronous network, bit broadcast and a diagnosis stage. Lemma 2 establishes equality inside one mutually checked group. Two local counts of matching packets provide different evidence.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "code-core",
+      "title": "Error-free Multi-valued Broadcast and Byzantine Agreement with Optimal Communication Complexity",
+      "authors": [
+        "Arpita Patra"
+      ],
+      "year": 2011,
+      "venue": "OPODIS 2011",
+      "identifiers": {
+        "url": "https://crypto.ethz.ch/publications/files/Patra11.pdf#page=7",
+        "doi": "10.1007/978-3-642-25873-2_4"
+      },
+      "locators": [
+        {
+          "location": "OPODIS 2011, LNCS 7109, pp. 34–49. In the author copy see the graph definition on PDF p. 5, §2.1 on PDF p. 6, Lemma 22 on PDF p. 7 and Figure 1 on PDF p. 8.",
+          "claim": "In the asynchronous broadcast construction, an edge requires reciprocal reports of successful symbol checks. The proof first identifies a group whose honest members have the same message. For the next group it suffices to establish one correct coordinate per honest member. At least t + 1 such coordinates then determine the common message for each honest member of the final group."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "reliable-broadcast",
+        "erasure-coding",
+        "receipt-evidence",
+        "relay-threshold",
+        "origin-evidence",
+        "joint-binding"
+      ],
+      "relevance": "An intermediate sender may know enough to supply one particular correct coordinate. Ask which further observations are needed before a receiver can conclude that sender held the whole candidate.",
+      "limitations": "The graph relies on asynchronous broadcast of the underlying checks and verification of the proposed sets. A direct packet from one peer provides no guarantee that the other endpoint confirmed the comparison.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "every-bit",
+      "title": "Every Bit Counts in Consensus",
+      "authors": [
+        "Pierre Civit",
+        "Seth Gilbert",
+        "Rachid Guerraoui",
+        "Jovan Komatovic",
+        "Matteo Monti",
+        "Manuel Vidigueira"
+      ],
+      "year": 2023,
+      "venue": "DISC 2023",
+      "identifiers": {
+        "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol281-disc2023/LIPIcs.DISC.2023.13/LIPIcs.DISC.2023.13.pdf#page=16",
+        "doi": "10.4230/LIPIcs.DISC.2023.13"
+      },
+      "locators": [
+        {
+          "location": "DISC 2023, LIPIcs 281, article 13, pp. 13:1–13:26. See §3 on p. 13:8, §§6.1–6.2, equation (1) and Theorem 3 on p. 13:16, then Algorithm 3 on p. 13:17.",
+          "claim": "DARE-Stark checks proofs that each indexed symbol and the shared hash come from a valid proposal. Theorem 3 uses proof correctness and collision resistance to tie the witnesses for t + 1 distinct indices to one value. The code can then recover that value."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "dispersal",
+        "erasure-coding",
+        "external-validity",
+        "origin-evidence",
+        "network-assumptions",
+        "singleton-preimage"
+      ],
+      "relevance": "List what connects each received piece to the same valid candidate before invoking a decoder. Separately identify what will cause enough correct holders to send the pieces.",
+      "limitations": "The construction uses partial synchrony, threshold signatures, collision resistance and STARK proofs. Authenticating a sender in ConsensusFast does not establish the computation attested by a STARK or the receiver’s local validation.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "crusader-extension",
+      "title": "Brief Announcement: Extending Asynchronous Byzantine Agreement with Crusader Agreement",
+      "authors": [
+        "Mose Mizrahi Erbes",
+        "Roger Wattenhofer"
+      ],
+      "year": 2025,
+      "venue": "PODC 2025",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2502.02320v3#page=14",
+        "doi": "10.1145/3732772.3733502",
+        "arxiv": "2502.02320v3"
+      },
+      "locators": [
+        {
+          "location": "PODC 2025, pp. 50–53. Use the full version, arXiv v3. See the code and reliable agreement definitions on pp. 4–5, §5.2, Protocol PRA and Theorem 5.4 on pp. 13–14, then Lemma 5.6 on p. 15.",
+          "claim": "In PRA each party counts its own index and matching symbols from other parties. Two sets of n − t matches share at least n − 3t honest indices. Each shared sender sent the same symbol to both receivers. Matching at those indices forces the receivers’ values to agree. The later crusader protocol bounds collisions using a restriction on the number of distinct honest preliminary outputs."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "erasure-coding",
+        "quorum-intersection",
+        "binding",
+        "recovery-evidence",
+        "external-validity",
+        "joint-binding"
+      ],
+      "relevance": "For n = 7 and t = 2 the PRA construction needs a single coordinate to identify the value. To use smaller pieces, prove a stronger overlap, restrict the set of possible votes or show that the particular inference needs less than individual identification.",
+      "limitations": "Reliable agreement only requires progress when the honest parties all acquire a common input. The symbol check by itself cannot guarantee termination on arbitrary proposals. The full extension uses additional protocols and allows a distinguished empty output in its agreement specification.",
       "verified_at": "2026-12-15"
     }
   ]

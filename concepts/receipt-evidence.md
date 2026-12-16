@@ -4,7 +4,7 @@ title: "Evidence of receipt"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["cheap-paxos", "fire", "bythos", "frugal", "sequence", "bracha-dolev"]
+cites: ["cheap-paxos", "fire", "bythos", "frugal", "sequence", "bracha-dolev", "matching-set", "code-core"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

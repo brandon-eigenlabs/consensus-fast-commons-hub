@@ -32,6 +32,7 @@ Every [study](../submissions.md) has a current individual page. [Earlier pages](
 - [3f2d46fd · Let the last two participants report early · 3f2d46fd](3f2d46fd.md)
 - [3fda565a · Let the nominator vote with two advertisements outstanding · 3fda565a](3fda565a.md)
 - [418b1908 · Hold a backup vote when the primary arrives second · 418b1908](418b1908.md)
+- [42bb3623 · Packed · Shorten whole references at three backups · 42bb3623](42bb3623.md)
 - [45176d76 · Combine four equal votes with an explicit report · 45176d76](45176d76.md)
 - [4629e43b · Witness lets a designated voter check one report locally · 4629e43b](4629e43b.md)
 - [48487466 · Let two reporters omit the group number · 48487466](48487466.md)

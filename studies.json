@@ -226,7 +226,8 @@
       "erasure-coding",
       "wire-encoding",
       "recovery-evidence",
-      "quorum-certificates"
+      "quorum-certificates",
+      "joint-binding"
     ],
     "parents": [
       "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
@@ -268,7 +269,8 @@
       "wire-encoding",
       "fast-path",
       "probabilistic-liveness",
-      "side-information"
+      "side-information",
+      "singleton-preimage"
     ],
     "mechanism": "Broadcast batches of candidate values during validation. Later votes can refer to an earlier value by index and rows can reuse a prefix of that sender’s stream. Send complete messages on the recovery path.",
     "evidence": "The author reports 132,004,064 ns for its public base, 131,882,144 ns with hints alone and 131,864,128 ns after additional changes. The official result was 131,875,664 ns.",
@@ -397,7 +399,8 @@
       "local-knowledge",
       "rank-ordering",
       "confusability",
-      "binding"
+      "binding",
+      "singleton-preimage"
     ],
     "parents": [
       "90900dcc-3c50-4c44-821e-c4fb41fcd7ef"
@@ -1766,7 +1769,8 @@
       "delayed-correction",
       "receipt-evidence",
       "validation-spread",
-      "decision-dependent-communication"
+      "decision-dependent-communication",
+      "joint-binding"
     ],
     "parents": [
       "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
@@ -1991,5 +1995,30 @@
     "caveat": "The relay need not save time on the last honest decision. The model assumes nominal arrivals of the primary’s advertisement and vote, and omits general recovery. The proof also needs the acknowledgment issuer’s matching vote and mark.",
     "lead": "Compare the case where a different honest sender attests to each of the two observations. Track which conflicting recovery reports force both primary participants to be honest.",
     "public_commit": "cd346d0fefbed6ef1473267993d69f0ccf7a0024"
+  },
+  {
+    "id": "42bb3623-0ead-41f8-bd32-4a9987f2c884",
+    "date": "2026-12-15",
+    "score": 121618368,
+    "status": "rejected",
+    "title": "Packed · Shorten whole references at three backups",
+    "concepts": [
+      "wire-encoding",
+      "hint-streaming",
+      "paired-comparison",
+      "event-order",
+      "deferred-vote",
+      "timing-margin"
+    ],
+    "parents": [
+      "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+      "cec3ed03-fe73-40a7-b2cf-f38f0c55750f",
+      "505094bd-b3fb-4253-8398-f8b06f015c7c",
+      "6e19a967-1e75-42f9-b3dc-4400a8814054"
+    ],
+    "mechanism": "A reversible exchange maps a tagged pair to a single byte at senders 2, 4 and 5. The receiver chooses the inverse using the authenticated sender. A matching stored mark survives explicit restoration. While a proposal awaits validation, the second hint batch can also close the stream.",
+    "evidence": "Yukon verified Packed at 121,618,368 ns, exactly level with Relay. The entry did not qualify. The public run was 64 ns faster than Relay. Selective shortening beat uniform shortening by 25.94 ns on the paired mean of 8,000 synthetic suites.",
+    "caveat": "The queue model holds initial scheduling choices fixed. It counts no change to the split maximum from closing the stream earlier, despite a reduction of roughly 1,401 modeled bytes per split execution in that separate comparison.",
+    "lead": "Move a short vote just across a required reply in a receiver’s queue. Which callback changes position? Check whether the difference reaches the last honest decision, then the maximum over fault pairs."
   }
 ]

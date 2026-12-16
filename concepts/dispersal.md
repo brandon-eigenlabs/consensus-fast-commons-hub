@@ -4,7 +4,7 @@ title: "Information dispersal"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["cachin-tessaro-avid", "hash-ext", "locher-broadcast", "opt-rbc", "reducer", "graded-dispersal", "abel", "ocior", "reed-solomon", "cool", "balanced-brb", "ociorcool", "ocioracool", "coded-brb-benchmark", "message-adversary", "minicast", "minicast-rounds", "elastic-quorums", "dumbo-mvba"]
+cites: ["cachin-tessaro-avid", "hash-ext", "locher-broadcast", "opt-rbc", "reducer", "graded-dispersal", "abel", "ocior", "reed-solomon", "cool", "balanced-brb", "ociorcool", "ocioracool", "coded-brb-benchmark", "message-adversary", "minicast", "minicast-rounds", "elastic-quorums", "dumbo-mvba", "every-bit"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

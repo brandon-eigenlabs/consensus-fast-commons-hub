@@ -12,6 +12,7 @@ relations:
   - { rel: related, target: concepts/dispersal.md }
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: motivates, target: leads/coordinate-binding.md }
+  - { rel: motivates, target: leads/fragment-agreement.md }
 ---
 
 # Polynomial Codes Over Certain Finite Fields
@@ -41,6 +42,7 @@ A decoder needs conditions on the number and location of errors or erasures. Dec
 ## Questions using this paper
 
 - [How many correct coordinates must two receivers share?](../leads/coordinate-binding.md)
+- [When do two matching fragments rule out a common dissenting vote?](../leads/fragment-agreement.md)
 
 ## Concepts
 

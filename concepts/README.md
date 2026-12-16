@@ -4,6 +4,7 @@ Select a concept for its definition and evidence. The [short glossary](../concep
 
 [Library](../README.md) · [Evidence](../COMMONS.md)
 
+- [A label with one possible source value](singleton-preimage.md)
 - [Adopting a preference](adoption.md)
 - [Asynchronous secret sharing](secret-sharing.md)
 - [Binding a vote](binding.md)
@@ -39,6 +40,7 @@ Select a concept for its definition and evidence. The [short glossary](../concep
 - [Input pacing](input-pacing.md)
 - [Intersecting families](intersecting-families.md)
 - [Johnson graph](johnson-graph.md)
+- [Joint binding of vote fragments](joint-binding.md)
 - [Leader election](leader-election.md)
 - [Lean certificate and replay](verification.md)
 - [Local knowledge](local-knowledge.md)

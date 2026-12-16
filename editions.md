@@ -4,6 +4,13 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 024 · Reading fragments of a vote
+
+- [Change two senders’ labels](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/024/#coordinates) for four possible values. Compare what follows from a common input, two independent inputs and one possible faulty sender.
+- [Reproduce the finite check](coordinates.md#repeat) or [compare five approaches to the coding problem](fragment-reading.md#checks).
+- Try [two unresolved votes](two-symbols.md#example) and see how a joint check [removes 24 ambiguous views](two-symbols.md#repeat).
+- The [ledger](index.md) covers 351 submissions through 23:49 UTC on 15 December 2026. The current leader is [01d52cd0](index.md#s-01d52cd0) at 121,618,368 ns.
+
 ## Edition 023 · What a short acknowledgment proves
 
 - [Try three relays](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/023/#relay) in a seven-participant execution. Exactly one of the three may be honest and the [witness can change](relay-facts.md#three) between histories. [Two quorums](three-relays.md#groups) turn that fact into an argument about a different vote.

@@ -14,6 +14,7 @@ relations:
   - { rel: related, target: submissions/3cefc635.md }
   - { rel: related, target: submissions/4629e43b.md }
   - { rel: related, target: submissions/cec3ed03.md }
+  - { rel: related, target: submissions/42bb3623.md }
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/neutral-report.md }
   - { rel: related, target: concepts/wire-encoding.md }
@@ -23,10 +24,13 @@ relations:
   - { rel: related, target: concepts/excluded-fault.md }
   - { rel: related, target: concepts/origin-evidence.md }
   - { rel: related, target: concepts/tentative-ack.md }
+  - { rel: related, target: concepts/joint-binding.md }
   - { rel: motivates, target: leads/known-outside.md }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/guarded-reuse.md }
   - { rel: motivates, target: leads/restore-price.md }
+  - { rel: motivates, target: leads/fragment-agreement.md }
+  - { rel: related, target: negatives/two-unbound-symbols.md }
   - { rel: related, target: negatives/another-voter.md }
   - { rel: related, target: negatives/empty-vote.md }
   - { rel: related, target: negatives/inside-primary.md }
@@ -52,8 +56,11 @@ What did the sender vote for if it heard a different advertisement from the prim
 - [Can a vote rule out a second shared report?](../leads/guarded-reuse.md)
 - [Does saving a byte now make an explicit vote arrive too late?](../leads/restore-price.md)
 
+[All related entries in the concept index](../concepts.md#deferred-vote)
+
 ## Counterexamples and limits
 
+- [Two hidden endorsements can fit different decisions](../negatives/two-unbound-symbols.md)
 - [A positive from a different sender can leave the conflict intact](../negatives/another-voter.md)
 - [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
 - [An unresolved symbol and the primary can use up the entire intersection](../negatives/inside-primary.md)
@@ -67,6 +74,8 @@ What did the sender vote for if it heard a different advertisement from the prim
 - [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
 - [cec3ed03 · Shorter backup votes and a marked retransmission](../submissions/cec3ed03.md) · rejected
 
+[All related entries in the concept index](../concepts.md#deferred-vote)
+
 ## Nearby concepts
 
-[Binding a vote](../concepts/binding.md) · [Neutral reports](../concepts/neutral-report.md) · [Wire encoding](../concepts/wire-encoding.md) · [Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Local knowledge](../concepts/local-knowledge.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md)
+[Binding a vote](../concepts/binding.md) · [Neutral reports](../concepts/neutral-report.md) · [Wire encoding](../concepts/wire-encoding.md) · [Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Local knowledge](../concepts/local-knowledge.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Joint binding of vote fragments](../concepts/joint-binding.md)

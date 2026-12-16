@@ -1,7 +1,7 @@
 {
   "benchmark": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
-  "captured_at": "2026-12-15T23:13:29Z",
-  "scope": "Source digest reconstructed from the submission subtree of the named revision. The original evaluation commit may be unavailable.",
+  "captured_at": "2026-12-15T23:49:50Z",
+  "scope": "Each source digest matches the submission subtree of a listed candidate revision. Some revisions were available locally for rejected entries. Inclusion here concerns the source only. Consult the frontier for accepted results. A revision used for evaluation may be unavailable.",
   "pins": {
     "b2902204-06e0-4058-b090-1cb796845d75": {
       "commit": "a85ddab680f6cdf9f30dec538291ccb7d56f0a59",
@@ -462,6 +462,11 @@
       "commit": "cd346d0fefbed6ef1473267993d69f0ccf7a0024",
       "source": "submissionCommitSha",
       "submission_sha256": "68ca6a9e458011c023e576e947dc09b680d1d5ef7885f059f792fd637aca02d2"
+    },
+    "42bb3623-0ead-41f8-bd32-4a9987f2c884": {
+      "commit": "d504da180d108234e999ee96aa6b6783bd051874",
+      "source": "submissionCommitSha",
+      "submission_sha256": "b46c603a6175f50a530ab8f73f2d0c3ff6ab04ac0cb19b904be1db635c0b2ed6"
     }
   },
   "excluded_accepted": {
