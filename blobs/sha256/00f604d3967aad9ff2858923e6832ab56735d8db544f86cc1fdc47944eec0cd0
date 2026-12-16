@@ -1,0 +1,76 @@
+---
+id: "5818a4c9"
+title: "Mix full candidate lists with short prefixes · 5818a4c9"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: ["bbb5a798-5e73-422d-bd6b-1e7964af2c72"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: motivates, target: leads/hint-break-even.md }
+  - { rel: motivates, target: leads/fragment-origin.md }
+---
+
+# Mix full candidate lists with short prefixes · 5818a4c9
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `5818a4c9-6ea1-445e-855b-14b8cf0d7e68` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 132,045,760 ns |
+| Public source commit | [6e60dc7dcdc1bb8da6c4f5959dbfefded1783a54](https://github.com/Layr-Labs/consensus-fast-public/commit/6e60dc7dcdc1bb8da6c4f5959dbfefded1783a54) |
+
+[Index row](../index.md#s-5818a4c9) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Replace one list by eight-byte prefixes while retaining f + 1 full-list senders. Reuse the sender’s input to decode matching votes and rows, and compress sorted candidate lists.
+
+## Evidence
+
+The author’s public comparison reports a 40,368 ns reduction for the combined changes. The official score was 132,045,760 ns.
+
+## Limits
+
+A prefix can collide. Safety relies on the joint certificate and full values, and an unresolved reference may need later delivery.
+
+## Next test
+
+Test repeated prefixes and reordered own-input references separately from ordinary random values.
+
+## Concepts
+
+[Decision evidence](../concepts/quorum-certificates.md) · [Wire encoding](../concepts/wire-encoding.md) · [Quorum intersection](../concepts/quorum-intersection.md)
+
+## Dependencies recorded by Yukon
+
+The lineage dataset distinguishes declared dependencies from applied attribution. A listed dependency alone establishes no award.
+
+- [bbb5a798 · Keep two honest lists and send shorter rows](../submissions/bbb5a798.md) · accepted
+
+## Questions drawing on this study
+
+- [Does a shorter row justify a separate hint?](../leads/hint-break-even.md)
+- [How many matching labels force an honest sender to have voted for x?](../leads/fragment-origin.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [bbb5a798](../submissions/bbb5a798.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

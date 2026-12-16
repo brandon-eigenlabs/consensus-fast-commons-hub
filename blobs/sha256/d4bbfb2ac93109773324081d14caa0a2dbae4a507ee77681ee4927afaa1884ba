@@ -1,0 +1,119 @@
+---
+id: "6e19a967"
+title: "Four prefixes and a vote across two rosters · 6e19a967"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/rank-ordering.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/backup-switch.md }
+  - { rel: related, target: concepts/binding.md }
+  - { rel: related, target: concepts/adoption.md }
+  - { rel: related, target: concepts/ack-binding.md }
+  - { rel: cites, target: submissions/66b5ac53.md }
+  - { rel: cites, target: submissions/0b3c1c09.md }
+  - { rel: cites, target: submissions/48487466.md }
+  - { rel: cites, target: submissions/69b6e091.md }
+  - { rel: cites, target: submissions/28602efb.md }
+  - { rel: motivates, target: leads/switch-witness.md }
+  - { rel: motivates, target: leads/delivery-gap.md }
+  - { rel: motivates, target: leads/final-code.md }
+  - { rel: motivates, target: leads/after-output.md }
+  - { rel: motivates, target: leads/hint-coupling.md }
+  - { rel: motivates, target: leads/two-histories.md }
+  - { rel: motivates, target: leads/symbolic-vote.md }
+  - { rel: motivates, target: leads/shared-row-budget.md }
+  - { rel: motivates, target: leads/switch-ack-binding.md }
+  - { rel: motivates, target: leads/neutral-versus-absent.md }
+  - { rel: motivates, target: leads/missing-chain.md }
+  - { rel: motivates, target: leads/fragment-agreement.md }
+  - { rel: related, target: submissions/19dc647e.md }
+  - { rel: related, target: submissions/ee64fa09.md }
+  - { rel: related, target: submissions/7922cfab.md }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Four prefixes and a vote across two rosters · 6e19a967
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `6e19a967-1e75-42f9-b3dc-4400a8814054` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,622,480 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-6e19a967) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+Three carriers hold four 48-byte prefixes. A vote supplies the 16-byte suffix of a partially announced value. A new certificate allows three ordinary positives and two eligible reports on different rosters, subject to rank and compatibility tests.
+
+## Evidence
+
+We developed Bridge. The independent local verifier replayed 7,894 declarations. Public development latency fell by 7,760 ns from Multi. The evaluation was 1,136 ns slower than Multi. Production verified the submission and rejected it on score.
+
+## Limits
+
+Bridge also changes the timing of selected votes. Quad tied Bridge on the public maxima without those changes or the mixed certificate. The two service measurements do not say which changes affected the evaluation maxima.
+
+## Next test
+
+Compare the public execution records under the same designated pair. Identify six shorter withholding executions against Quad and check whether the slowest execution changed.
+
+## Concepts
+
+[Decision evidence](../concepts/quorum-certificates.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Wire encoding](../concepts/wire-encoding.md) · [Hint streams](../concepts/hint-streaming.md) · [Paired comparison](../concepts/paired-comparison.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Binding a vote](../concepts/binding.md) · [Adopting a preference](../concepts/adoption.md) · [What an acknowledgment confirms](../concepts/ack-binding.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
+- [0b3c1c09 · Certify five participants with a mix of votes and rows](../submissions/0b3c1c09.md) · accepted
+- [48487466 · Let two reporters omit the group number](../submissions/48487466.md) · accepted
+- [69b6e091 · Cover five groups with one common omission](../submissions/69b6e091.md) · rejected
+- [28602efb · Calm · Name the group before learning its value](../submissions/28602efb.md) · accepted
+
+## Questions drawing on this study
+
+- [When can a backup voter acknowledge a different proposal?](../leads/switch-witness.md)
+- [Which participant actually sets the time of the last return?](../leads/delivery-gap.md)
+- [When can one byte bind a vote?](../leads/final-code.md)
+- [Who supplies the missing bytes after a return?](../leads/after-output.md)
+- [Can two faster hint schedules slow each other down?](../leads/hint-coupling.md)
+- [Can two possible fault sets cover the common witnesses?](../leads/two-histories.md)
+- [What makes an omitted vote recoverable?](../leads/symbolic-vote.md)
+- [Which additional roster can a row safely name?](../leads/shared-row-budget.md)
+- [What does a short acknowledgment certify after a switch?](../leads/switch-ack-binding.md)
+- [When can silence stand in for a neutral report?](../leads/neutral-versus-absent.md)
+- [Can the missing reply hide a chain of earlier endorsements?](../leads/missing-chain.md)
+- [When do two matching fragments rule out a common dissenting vote?](../leads/fragment-agreement.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [66b5ac53](../submissions/66b5ac53.md)
+
+**Eight-character reference** · [0b3c1c09](../submissions/0b3c1c09.md) · [48487466](../submissions/48487466.md) · [69b6e091](../submissions/69b6e091.md) · [19dc647e](../submissions/19dc647e.md) · [ee64fa09](../submissions/ee64fa09.md) · [c86367bb](../index.md#s-c86367bb) · [7922cfab](../submissions/7922cfab.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
