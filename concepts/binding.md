@@ -4,7 +4,7 @@ title: "Binding a vote"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["promise-equality", "finite-lossless", "minicast", "fast-tendermint", "basic-hotstuff", "bft-forensics", "signature-free-simplex", "it-hotstuff", "quorum-trees", "statistical-equality", "matching-set", "crusader-extension"]
+cites: ["promise-equality", "finite-lossless", "minicast", "fast-tendermint", "basic-hotstuff", "bft-forensics", "signature-free-simplex", "it-hotstuff", "quorum-trees", "statistical-equality", "matching-set", "crusader-extension", "auxiliary-views"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -31,6 +31,7 @@ relations:
   - { rel: related, target: concepts/protocol-refinement.md }
   - { rel: related, target: concepts/joint-binding.md }
   - { rel: related, target: concepts/singleton-preimage.md }
+  - { rel: related, target: concepts/auxiliary-vote.md }
   - { rel: motivates, target: leads/final-code.md }
   - { rel: motivates, target: leads/after-output.md }
   - { rel: motivates, target: leads/symbolic-vote.md }
@@ -97,4 +98,4 @@ Fix the receiver’s earlier messages. Could the same final byte name two differ
 
 ## Nearby concepts
 
-[Wire encoding](../concepts/wire-encoding.md) · [Side information](../concepts/side-information.md) · [Confusability](../concepts/confusability.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Equivocation](../concepts/equivocation.md) · [Neutral reports](../concepts/neutral-report.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Deferred votes](../concepts/deferred-vote.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Joint binding of vote fragments](../concepts/joint-binding.md) · [A label with one possible source value](../concepts/singleton-preimage.md)
+[Wire encoding](../concepts/wire-encoding.md) · [Side information](../concepts/side-information.md) · [Confusability](../concepts/confusability.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Equivocation](../concepts/equivocation.md) · [Neutral reports](../concepts/neutral-report.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Deferred votes](../concepts/deferred-vote.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Joint binding of vote fragments](../concepts/joint-binding.md) · [A label with one possible source value](../concepts/singleton-preimage.md) · [Auxiliary vote](../concepts/auxiliary-vote.md)

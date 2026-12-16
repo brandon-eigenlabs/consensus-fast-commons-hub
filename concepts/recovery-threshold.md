@@ -12,12 +12,15 @@ relations:
   - { rel: related, target: submissions/5f1975e5.md }
   - { rel: related, target: submissions/82c90169.md }
   - { rel: related, target: submissions/36d15460.md }
+  - { rel: related, target: submissions/1f095b44.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/excluded-fault.md }
   - { rel: related, target: concepts/retained-evidence.md }
   - { rel: related, target: concepts/fault-sets.md }
   - { rel: motivates, target: leads/recover-six-from-five.md }
+  - { rel: motivates, target: leads/one-more-backer.md }
+  - { rel: related, target: negatives/witness-count.md }
   - { rel: related, target: negatives/five-report-split.md }
 ---
 
@@ -36,9 +39,11 @@ What does a known fault outside the five reports change about a possible earlier
 ## Questions to investigate
 
 - [Can five reports preserve a decision made from six votes?](../leads/recover-six-from-five.md)
+- [What can a disagreement prove when only two supporters remain?](../leads/one-more-backer.md)
 
 ## Counterexamples and limits
 
+- [A vote for the backup cannot supply a third supporter of the primary](../negatives/witness-count.md)
 - [Five reports can hide incompatible decisions from six voters](../negatives/five-report-split.md)
 
 ## Submission studies
@@ -46,6 +51,7 @@ What does a known fault outside the five reports change about a possible earlier
 - [5f1975e5 · Decide on unanimous direct votes](../submissions/5f1975e5.md) · accepted
 - [82c90169 · Decide inside a group when peers are silent](../submissions/82c90169.md) · accepted
 - [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
+- [1f095b44 · Two rosters for a hidden vote](../submissions/1f095b44.md) · accepted
 
 ## Papers
 

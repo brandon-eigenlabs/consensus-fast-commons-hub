@@ -4,7 +4,7 @@ title: "Evidence from a sender’s choice of message"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["sequence", "knowledge-programs", "bracha-dolev"]
+cites: ["sequence", "knowledge-programs", "bracha-dolev", "paxos-commit"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -18,6 +18,8 @@ relations:
   - { rel: related, target: concepts/local-knowledge.md }
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: related, target: concepts/relay-threshold.md }
+  - { rel: related, target: concepts/distributed-knowledge.md }
+  - { rel: related, target: concepts/value-renaming.md }
   - { rel: motivates, target: leads/identify-relay.md }
   - { rel: related, target: negatives/fixed-relay.md }
 ---
@@ -54,7 +56,8 @@ Which honest code paths can produce the same acknowledgment and what must all th
 - [A Little Knowledge Goes a Long Way: Knowledge-Based Derivations and Correctness Proofs for a Family of Protocols](../papers/sequence.md) (1992)
 - [Knowledge-Based Programs](../papers/knowledge-programs.md) (1997)
 - [Practical Byzantine Reliable Broadcast on Partially Connected Networks](../papers/bracha-dolev.md) (2021)
+- [Consensus on Transaction Commit](../papers/paxos-commit.md) (2006)
 
 ## Nearby concepts
 
-[What an acknowledgment confirms](../concepts/ack-binding.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Local knowledge](../concepts/local-knowledge.md) · [Wire encoding](../concepts/wire-encoding.md) · [Relay thresholds](../concepts/relay-threshold.md)
+[What an acknowledgment confirms](../concepts/ack-binding.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Local knowledge](../concepts/local-knowledge.md) · [Wire encoding](../concepts/wire-encoding.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Distributed knowledge](../concepts/distributed-knowledge.md) · [Value renaming](../concepts/value-renaming.md)

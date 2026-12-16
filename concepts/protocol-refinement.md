@@ -4,7 +4,7 @@ title: "Protocol refinement"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["paxos-epr", "verified-stellar", "holistic-verification", "quorum-trees", "reconfigurable-quorums", "abstract-bft", "velisarios", "bythos", "ckps", "dumbo-mvba", "sequence", "knowledge-programs"]
+cites: ["paxos-epr", "verified-stellar", "holistic-verification", "quorum-trees", "reconfigurable-quorums", "abstract-bft", "velisarios", "bythos", "ckps", "dumbo-mvba", "sequence", "knowledge-programs", "renaming-violations"]
 submissions: []
 report-sections: ["related experiments-recovery.md#part-deferred"]
 relations:
@@ -21,8 +21,11 @@ relations:
   - { rel: related, target: concepts/probabilistic-liveness.md }
   - { rel: related, target: concepts/decision-conditions.md }
   - { rel: related, target: concepts/validation-spread.md }
+  - { rel: related, target: concepts/value-renaming.md }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/local-commit.md }
+  - { rel: motivates, target: leads/two-interpretations.md }
+  - { rel: related, target: negatives/fixed-map.md }
   - { rel: related, target: negatives/unbound-symbol.md }
 ---
 
@@ -42,9 +45,11 @@ What permanent abstract fact follows from the receiver’s last acknowledgment?
 
 - [Can a short vote count without the receiver checking the advertised value?](../leads/binding-symbol.md)
 - [What can a local commitment establish when the last five acknowledgments arrive?](../leads/local-commit.md)
+- [Can two incomplete rosters exclude every rival?](../leads/two-interpretations.md)
 
 ## Counterexamples and limits
 
+- [Preserving the two rivals at once rules out both useful maps](../negatives/fixed-map.md)
 - [A symbol without an advertisement check can support the wrong value](../negatives/unbound-symbol.md)
 
 ## Submission studies
@@ -66,4 +71,4 @@ What permanent abstract fact follows from the receiver’s last acknowledgment?
 
 ## Nearby concepts
 
-[Lean certificate and replay](../concepts/verification.md) · [Order of local events](../concepts/event-order.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Binding a vote](../concepts/binding.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Eventual spread of validation](../concepts/validation-spread.md)
+[Lean certificate and replay](../concepts/verification.md) · [Order of local events](../concepts/event-order.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Binding a vote](../concepts/binding.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Eventual spread of validation](../concepts/validation-spread.md) · [Value renaming](../concepts/value-renaming.md)

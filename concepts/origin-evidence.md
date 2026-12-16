@@ -32,6 +32,8 @@ relations:
   - { rel: motivates, target: leads/guarded-reuse.md }
   - { rel: motivates, target: leads/wait-for-validation.md }
   - { rel: motivates, target: leads/fragment-origin.md }
+  - { rel: motivates, target: leads/two-interpretations.md }
+  - { rel: related, target: negatives/fixed-map.md }
   - { rel: related, target: negatives/spliced-source.md }
   - { rel: related, target: negatives/missing-validation.md }
   - { rel: related, target: negatives/another-voter.md }
@@ -62,11 +64,13 @@ Which authentic statement fixes the value of the third origin?
 
 ## Counterexamples and limits
 
+- [Preserving the two rivals at once rules out both useful maps](../negatives/fixed-map.md)
 - [The only matching common vote can have no honest source](../negatives/spliced-source.md)
 - [A unique possibility need not have an honest validator](../negatives/missing-validation.md)
 - [A positive from a different sender can leave the conflict intact](../negatives/another-voter.md)
 - [A symbol without an advertisement check can support the wrong value](../negatives/unbound-symbol.md)
-- [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
+
+[All related entries in the concept index](../concepts.md#origin-evidence)
 
 ## Submission studies
 

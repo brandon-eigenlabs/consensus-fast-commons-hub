@@ -32,6 +32,7 @@ relations:
   - { rel: motivates, target: leads/vote-before-receipt.md }
   - { rel: motivates, target: leads/identify-relay.md }
   - { rel: motivates, target: leads/usable-vote.md }
+  - { rel: motivates, target: leads/pooled-receipts.md }
   - { rel: related, target: negatives/shared-code.md }
   - { rel: related, target: negatives/fixed-relay.md }
   - { rel: related, target: negatives/omit-voter.md }

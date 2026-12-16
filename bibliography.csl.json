@@ -438,6 +438,27 @@
     "page": "331-341"
   },
   {
+    "id": "auxiliary-views",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Crain",
+        "given": "Tyler"
+      }
+    ],
+    "title": "Two More Algorithms for Randomized Signature-Free Asynchronous Binary Byzantine Consensus with t < n/3 and O(n²) Messages and O(1) Round Expected Termination",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2002.08765",
+    "URL": "https://arxiv.org/pdf/2002.08765#page=13",
+    "DOI": "10.48550/arXiv.2002.08765"
+  },
+  {
     "id": "balanced-brb",
     "type": "paper-conference",
     "author": [
@@ -3075,6 +3096,34 @@
     "DOI": "10.48550/arXiv.2208.12710"
   },
   {
+    "id": "joint-views",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Halpern",
+        "given": "Joseph Y."
+      },
+      {
+        "family": "Moses",
+        "given": "Yoram"
+      }
+    ],
+    "title": "Knowledge and Common Knowledge in a Distributed Environment",
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "container-title": "Journal of the ACM",
+    "URL": "https://groups.csail.mit.edu/tds/papers/Halpern/JACM90.pdf#page=12",
+    "DOI": "10.1145/79147.79161",
+    "page": "549-587",
+    "volume": "37",
+    "issue": "3"
+  },
+  {
     "id": "knowledge-programs",
     "type": "article-journal",
     "author": [
@@ -3973,6 +4022,34 @@
     "DOI": "10.48550/arXiv.2610.05445"
   },
   {
+    "id": "paxos-commit",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Gray",
+        "given": "Jim"
+      },
+      {
+        "family": "Lamport",
+        "given": "Leslie"
+      }
+    ],
+    "title": "Consensus on Transaction Commit",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "container-title": "ACM Transactions on Database Systems",
+    "URL": "https://lamport.azurewebsites.net/video/consensus-on-transaction-commit.pdf#page=15",
+    "DOI": "10.1145/1132863.1132867",
+    "page": "133-160",
+    "volume": "31",
+    "issue": "1"
+  },
+  {
     "id": "paxos-epr",
     "type": "manuscript",
     "author": [
@@ -4668,6 +4745,41 @@
     "page": "293-312",
     "volume": "297",
     "collection-title": "Electronic Proceedings in Theoretical Computer Science"
+  },
+  {
+    "id": "renaming-violations",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Bouajjani",
+        "given": "Ahmed"
+      },
+      {
+        "family": "Emmi",
+        "given": "Michael"
+      },
+      {
+        "family": "Enea",
+        "given": "Constantin"
+      },
+      {
+        "family": "Hamza",
+        "given": "Jad"
+      }
+    ],
+    "title": "On Reducing Linearizability to State Reachability",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "Information and Computation",
+    "URL": "https://www.lix.polytechnique.fr/~cenea/papers/icalp2015-journal.pdf#page=20",
+    "DOI": "10.1016/j.ic.2018.02.014",
+    "page": "383-400",
+    "volume": "261"
   },
   {
     "id": "revisiting-binary-consensus",

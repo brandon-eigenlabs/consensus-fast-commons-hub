@@ -17,6 +17,8 @@ relations:
   - { rel: related, target: concepts/origin-evidence.md }
   - { rel: related, target: concepts/singleton-preimage.md }
   - { rel: motivates, target: leads/fragment-agreement.md }
+  - { rel: motivates, target: leads/two-interpretations.md }
+  - { rel: related, target: negatives/fixed-map.md }
   - { rel: related, target: negatives/two-unbound-symbols.md }
 ---
 
@@ -35,9 +37,11 @@ When do two labels identify a value if the senders voted alike? What changes whe
 ## Questions to investigate
 
 - [When do two matching fragments rule out a common dissenting vote?](../leads/fragment-agreement.md)
+- [Can two incomplete rosters exclude every rival?](../leads/two-interpretations.md)
 
 ## Counterexamples and limits
 
+- [Preserving the two rivals at once rules out both useful maps](../negatives/fixed-map.md)
 - [Two hidden endorsements can fit different decisions](../negatives/two-unbound-symbols.md)
 
 ## Submission studies

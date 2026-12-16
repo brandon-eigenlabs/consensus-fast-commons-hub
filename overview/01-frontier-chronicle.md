@@ -75,3 +75,7 @@ Two partial reports can [identify a common vote](../two-symbols.md#example) yet 
 ## Which delays matter to a schedule?
 
 [Shift two arrivals](../timing.md#crossing) at participant 4. [Change the weights](../timing.md#weights) on width and release tests, then [look for effects that appear only together](../timing.md#together). [Five readings](../timing-reading.md) connect the experiment to priority assignment, pacing, spare capacity, incast and delayed replication.
+
+## Can two views of a vote support one commitment?
+
+[Choose a different comparison for each rival](../hidden.md#maps). [Remove a premise](../hidden.md#drop) and check the remaining assignments, then [count genuine supporters](../hidden.md#recover) in recovery. A [paired timing comparison](../after-symbol.md#weights) separates a shorter vote from the evidence needed to use it.

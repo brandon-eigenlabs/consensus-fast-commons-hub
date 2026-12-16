@@ -32,6 +32,7 @@ relations:
   - { rel: related, target: concepts/hidden-slot.md }
   - { rel: related, target: concepts/singleton-preimage.md }
   - { rel: related, target: concepts/context-synchronization.md }
+  - { rel: related, target: concepts/distributed-knowledge.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
   - { rel: motivates, target: leads/row-distance.md }
   - { rel: motivates, target: leads/last-hint.md }
@@ -92,4 +93,4 @@ Could the primary resolve a promise that another receiver still cannot interpret
 
 ## Nearby concepts
 
-[Confusability](../concepts/confusability.md) · [Document exchange](../concepts/document-exchange.md) · [Hint streams](../concepts/hint-streaming.md) · [Local knowledge](../concepts/local-knowledge.md) · [Wire encoding](../concepts/wire-encoding.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [Conditioning on the competing rank](../concepts/rank-conditioning.md) · [Hidden proposal slot](../concepts/hidden-slot.md) · [A label with one possible source value](../concepts/singleton-preimage.md) · [Context synchronization](../concepts/context-synchronization.md)
+[Confusability](../concepts/confusability.md) · [Document exchange](../concepts/document-exchange.md) · [Hint streams](../concepts/hint-streaming.md) · [Local knowledge](../concepts/local-knowledge.md) · [Wire encoding](../concepts/wire-encoding.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [Conditioning on the competing rank](../concepts/rank-conditioning.md) · [Hidden proposal slot](../concepts/hidden-slot.md) · [A label with one possible source value](../concepts/singleton-preimage.md) · [Context synchronization](../concepts/context-synchronization.md) · [Distributed knowledge](../concepts/distributed-knowledge.md)

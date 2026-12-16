@@ -4,7 +4,7 @@ title: "Lean certificate and replay"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["revisiting-binary-consensus", "round-rigid-verification", "connected-consensus", "finite-counter-verification", "supported-broadcast", "suredistrib", "hydrozoan", "relaxed-paxos", "compile-neq", "threshold-decomposition", "paxos-epr", "verified-stellar", "holistic-verification", "quorum-trees", "velisarios", "bythos", "asphalion", "knowledge-programs"]
+cites: ["revisiting-binary-consensus", "round-rigid-verification", "connected-consensus", "finite-counter-verification", "supported-broadcast", "suredistrib", "hydrozoan", "relaxed-paxos", "compile-neq", "threshold-decomposition", "paxos-epr", "verified-stellar", "holistic-verification", "quorum-trees", "velisarios", "bythos", "asphalion", "knowledge-programs", "renaming-violations"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -17,6 +17,7 @@ relations:
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/sampling-risk.md }
   - { rel: related, target: concepts/protocol-refinement.md }
+  - { rel: related, target: concepts/value-renaming.md }
   - { rel: motivates, target: leads/quiet-check.md }
   - { rel: motivates, target: leads/sender-mask.md }
   - { rel: motivates, target: leads/pending-nomination.md }
@@ -69,4 +70,4 @@ Which claim is checked in Lean and which still depends on the execution model?
 
 ## Nearby concepts
 
-[Probabilistic liveness](../concepts/probabilistic-liveness.md) · [External validity](../concepts/external-validity.md) · [Sampling risk](../concepts/sampling-risk.md) · [Protocol refinement](../concepts/protocol-refinement.md)
+[Probabilistic liveness](../concepts/probabilistic-liveness.md) · [External validity](../concepts/external-validity.md) · [Sampling risk](../concepts/sampling-risk.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Value renaming](../concepts/value-renaming.md)

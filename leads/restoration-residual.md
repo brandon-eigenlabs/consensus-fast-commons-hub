@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: LicenseRef-No-Additional-Grant
 cites: ["delayed-replication", "bandwidth-headroom", "incast-jitter"]
-submissions: ["cec3ed03-fe73-40a7-b2cf-f38f0c55750f", "42bb3623-0ead-41f8-bd32-4a9987f2c884", "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c", "531e11b1-bad0-41b4-888e-9cf5fbbe8d31", "188b4c04-e9fb-437f-b255-2f7a5ff05c86"]
+submissions: ["cec3ed03-fe73-40a7-b2cf-f38f0c55750f", "42bb3623-0ead-41f8-bd32-4a9987f2c884", "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c", "531e11b1-bad0-41b4-888e-9cf5fbbe8d31", "188b4c04-e9fb-437f-b255-2f7a5ff05c86", "1f095b44-7c85-4c4a-8c7f-4e849db045ce"]
 relations:
   - { rel: derives-from, target: data/leads.json }
   - { rel: related, target: concepts/delayed-replica.md }
@@ -43,6 +43,7 @@ Stop if a proposed cancellation assumes the sender observes a remote completion,
 - [01d52cd0 · Relay can stop after three compact acknowledgments](../submissions/01d52cd0.md) · accepted
 - [531e11b1 · A second pacing search and a second tie](../submissions/531e11b1.md) · rejected
 - [188b4c04 · Three reversible exchanges and a priority for the sender’s own roster](../submissions/188b4c04.md) · rejected
+- [1f095b44 · Two rosters for a hidden vote](../submissions/1f095b44.md) · accepted
 
 ## Research to consult
 

@@ -4,7 +4,7 @@ title: "Common randomness"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["canetti-rabin", "approximate-coin", "oblivious-coin", "revisiting-binary-consensus", "fin", "subcubic-coin", "reducer", "binding-crusader", "ditto", "suredistrib", "ocior", "prioritized", "black-marlin"]
+cites: ["canetti-rabin", "approximate-coin", "oblivious-coin", "revisiting-binary-consensus", "fin", "subcubic-coin", "reducer", "binding-crusader", "ditto", "suredistrib", "ocior", "prioritized", "black-marlin", "auxiliary-views"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -12,6 +12,7 @@ relations:
   - { rel: related, target: concepts/secret-sharing.md }
   - { rel: related, target: concepts/probabilistic-liveness.md }
   - { rel: related, target: concepts/leader-election.md }
+  - { rel: related, target: concepts/auxiliary-vote.md }
   - { rel: motivates, target: leads/delay-reveal.md }
 ---
 
@@ -43,4 +44,4 @@ When the first random choice becomes visible, which proposals can still enter th
 
 ## Nearby concepts
 
-[Asynchronous secret sharing](../concepts/secret-sharing.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Leader election](../concepts/leader-election.md)
+[Asynchronous secret sharing](../concepts/secret-sharing.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Leader election](../concepts/leader-election.md) · [Auxiliary vote](../concepts/auxiliary-vote.md)

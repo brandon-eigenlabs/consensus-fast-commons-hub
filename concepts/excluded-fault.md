@@ -20,6 +20,8 @@ relations:
   - { rel: related, target: concepts/recovery-threshold.md }
   - { rel: motivates, target: leads/known-outside.md }
   - { rel: motivates, target: leads/recover-six-from-five.md }
+  - { rel: motivates, target: leads/one-more-backer.md }
+  - { rel: related, target: negatives/witness-count.md }
   - { rel: related, target: negatives/five-report-split.md }
   - { rel: related, target: negatives/inside-primary.md }
 ---
@@ -40,9 +42,11 @@ If the disputed vote is genuine and disagrees with the receiver, which other par
 
 - [What if the deferred voter heard another primary advertisement?](../leads/known-outside.md)
 - [Can five reports preserve a decision made from six votes?](../leads/recover-six-from-five.md)
+- [What can a disagreement prove when only two supporters remain?](../leads/one-more-backer.md)
 
 ## Counterexamples and limits
 
+- [A vote for the backup cannot supply a third supporter of the primary](../negatives/witness-count.md)
 - [Five reports can hide incompatible decisions from six voters](../negatives/five-report-split.md)
 - [An unresolved symbol and the primary can use up the entire intersection](../negatives/inside-primary.md)
 

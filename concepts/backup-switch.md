@@ -21,6 +21,8 @@ relations:
   - { rel: related, target: concepts/ack-binding.md }
   - { rel: motivates, target: leads/switch-witness.md }
   - { rel: motivates, target: leads/switch-ack-binding.md }
+  - { rel: motivates, target: leads/one-more-backer.md }
+  - { rel: related, target: negatives/witness-count.md }
   - { rel: related, target: negatives/switches.md }
 ---
 
@@ -40,9 +42,11 @@ Can two peers keep their backup reports and still acknowledge a different value?
 
 - [When can a backup voter acknowledge a different proposal?](../leads/switch-witness.md)
 - [What does a short acknowledgment certify after a switch?](../leads/switch-ack-binding.md)
+- [What can a disagreement prove when only two supporters remain?](../leads/one-more-backer.md)
 
 ## Counterexamples and limits
 
+- [A vote for the backup cannot supply a third supporter of the primary](../negatives/witness-count.md)
 - [Two unrestricted switches admit conflicting supports](../negatives/switches.md)
 
 ## Submission studies

@@ -17,6 +17,7 @@ relations:
   - { rel: related, target: concepts/tentative-ack.md }
   - { rel: motivates, target: leads/late-positive.md }
   - { rel: motivates, target: leads/restore-price.md }
+  - { rel: motivates, target: leads/two-interpretations.md }
 ---
 
 # The Next 700 BFT Protocols
@@ -47,6 +48,7 @@ The example transfers authenticated histories between replicated services. A sho
 
 - [Can a late vote enable a return after recovery has begun?](../leads/late-positive.md)
 - [Does saving a byte now make an explicit vote arrive too late?](../leads/restore-price.md)
+- [Can two incomplete rosters exclude every rival?](../leads/two-interpretations.md)
 
 ## Concepts
 

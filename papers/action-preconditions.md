@@ -15,6 +15,7 @@ relations:
   - { rel: motivates, target: leads/relay-target.md }
   - { rel: motivates, target: leads/row-combination.md }
   - { rel: motivates, target: leads/switch-witness.md }
+  - { rel: motivates, target: leads/pooled-receipts.md }
 ---
 
 # Relating Knowledge and Coordinated Action: The Knowledge of Preconditions Principle
@@ -46,6 +47,7 @@ The set of runs matters. In a Byzantine setting state whether the actor is corre
 - [Which receiver can use a relay that is one report short?](../leads/relay-target.md)
 - [Can one positive voter combine reports from two different groups?](../leads/row-combination.md)
 - [When can a backup voter acknowledge a different proposal?](../leads/switch-witness.md)
+- [Which facts survive when a sender’s private view is hidden?](../leads/pooled-receipts.md)
 
 ## Concepts
 

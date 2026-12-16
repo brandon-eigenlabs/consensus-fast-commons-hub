@@ -4,6 +4,14 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 028 · Evidence for a vote you cannot see
+
+- [Switch between two possible values](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/028/#hidden) while keeping receiver 5’s observations fixed. Which votes must survive a comparison?
+- [Test a competing roster](hidden.md#drop) and [check the 29 possible fault sets](hidden.md#recover). [Run the finite exercise](hidden.md#repeat) with Python.
+- [Compare three ways of using the symbol](after-symbol.md#decision) in 13,200 paired suites. [Repeat the replay](after-symbol.md#repeat) with the supplied files.
+- [Two rosters](submissions.md#s-1f095b44) scored 121,615,616 ns, 2,752 ns faster than Relay. The [sender-fact exercise](hidden.md#maps) illustrates part of its reasoning.
+- The [ledger](index.md) covers 354 submissions through 01:18 UTC on 16 December 2026. The current leader is [1f095b44](index.md#s-1f095b44) at 121,615,616 ns.
+
 ## Edition 027 · How much time can a checkpoint move?
 
 - [Move two events at receiver 4](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/027/#timing) and find the shift that reverses their order.

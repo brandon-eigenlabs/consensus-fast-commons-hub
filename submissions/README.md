@@ -17,6 +17,7 @@ Every [study](../submissions.md) has a current individual page. [Earlier pages](
 - [19dc647e · Bring validated advertisements into the scored protocol · 19dc647e](19dc647e.md)
 - [1bc7fde5 · Update three completion estimates as each message arrives · 1bc7fde5](1bc7fde5.md)
 - [1ced3b11 · Restore a wider timing estimate and resolve hinted values exactly · 1ced3b11](1ced3b11.md)
+- [1f095b44 · Two rosters for a hidden vote · 1f095b44](1f095b44.md)
 - [20d24458 · Advertise a validated alternative during startup · 20d24458](20d24458.md)
 - [214b77e5 · Vote and row thresholds ask different questions · 214b77e5](214b77e5.md)
 - [218e05be · Start the reserve vote as soon as the backup arrives · 218e05be](218e05be.md)

@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-16T00:58:16Z",
+  "as_of": "2026-12-16T01:18:33Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "entries": [
@@ -5784,6 +5784,128 @@
       ],
       "relevance": "Changing all release floors in the same direction can move traffic as a group. Log the relative gaps at the first busy receiver during opening and after the next hint separately. Compare a shared release shift with edits to one sender at a time.",
       "limitations": "This is a simulation of loss-based TCP with feedback over many round trips. Repeated window reductions are absent from the finite opening model. The paper motivates phase-specific measurements and supplies no consensus latency prediction.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "joint-views",
+      "title": "Knowledge and Common Knowledge in a Distributed Environment",
+      "authors": [
+        "Joseph Y. Halpern",
+        "Yoram Moses"
+      ],
+      "year": 1990,
+      "venue": "Journal of the ACM 37(3)",
+      "identifiers": {
+        "url": "https://groups.csail.mit.edu/tds/papers/Halpern/JACM90.pdf#page=12",
+        "doi": "10.1145/79147.79161"
+      },
+      "locators": [
+        {
+          "location": "Journal of the ACM 37(3), pp. 549–587. See §6, pp. 559–561, especially clauses (d), (e) and (g) and the joint view on p. 560. The scan places p. 560 on PDF p. 12.",
+          "claim": "Fix the system of runs and what each processor can observe. One processor knows a fact when it holds at every point with that processor’s view. For distributed knowledge the test ranges over points that match all the group members’ views at once. This intersection can be smaller than any member’s own set of possibilities."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "distributed-knowledge",
+        "local-knowledge",
+        "indistinguishability",
+        "receipt-evidence"
+      ],
+      "relevance": "A sender can know which value its short endorsement hides. A receiver may be able to rule out a rival commitment while still allowing several hidden values. Check which conclusion holds using only the receiver’s actual evidence at the time it acts.",
+      "limitations": "A group’s pooled view need never reach the receiver. Two abstract assignments with identical packets only test a claim about those packets. A claim about indistinguishable executions also needs admissible runs and the same complete local view, including relevant inputs and choices.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "renaming-violations",
+      "title": "On Reducing Linearizability to State Reachability",
+      "authors": [
+        "Ahmed Bouajjani",
+        "Michael Emmi",
+        "Constantin Enea",
+        "Jad Hamza"
+      ],
+      "year": 2018,
+      "venue": "Information and Computation 261",
+      "identifiers": {
+        "url": "https://www.lix.polytechnique.fr/~cenea/papers/icalp2015-journal.pdf#page=20",
+        "doi": "10.1016/j.ic.2018.02.014"
+      },
+      "locators": [
+        {
+          "location": "Information and Computation 261, pp. 383–400. In the linked author manuscript see §2, Definition 6 on PDF p. 5, then §6.1, Lemma 12 and Figure 2 on PDF pp. 20–21. The reverse direction on p. 21 chooses the renaming.",
+          "claim": "For the queue rule that matches enqueues to dequeues, the proof distinguishes three ways a small history can fail. A missing enqueue or a repeated dequeue needs one distinguished value. Reversing queue order needs two. Each construction maps the remaining values to a common spare label."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "value-renaming",
+        "protocol-refinement",
+        "indistinguishability",
+        "verification"
+      ],
+      "relevance": "Choose the rival value first. If it equals the advertised backup, change only the endorser whose genuine vote is known to differ from that backup. Otherwise the proof can merge backup positives into the target while retaining every rival positive. Check the relevant roster after each change.",
+      "limitations": "The paper assumes data independence and uses a single function on values throughout an execution. Sender-specific maps on abstract vote facts need their own proofs for marks, row exclusions, origin and rival certificates. They provide no general reduction of the executable protocol to three values.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "auxiliary-views",
+      "title": "Two More Algorithms for Randomized Signature-Free Asynchronous Binary Byzantine Consensus with t < n/3 and O(n²) Messages and O(1) Round Expected Termination",
+      "authors": [
+        "Tyler Crain"
+      ],
+      "year": 2020,
+      "venue": "arXiv preprint 2002.08765",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2002.08765#page=13",
+        "doi": "10.48550/arXiv.2002.08765",
+        "arxiv": "2002.08765"
+      },
+      "locators": [
+        {
+          "location": "arXiv:2002.08765v1. See §3.4, Figure 5, lines 10–15 on PDF p. 13 and §3.4.1, Lemma 13 on PDF pp. 14–15. These refer to the algorithm with a strong common coin.",
+          "claim": "A process forms a view from n − t distinct auxiliary senders whose values have local support. A singleton matching the strong coin lets it decide. Any other such set shares at least n − 2t senders, more than t, so a genuine sender carries that bit into the second view. A mixed view supports the coin and can leave its receiver undecided."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "auxiliary-vote",
+        "quorum-intersection",
+        "common-coin",
+        "binding"
+      ],
+      "relevance": "At seven participants and two faults, try two groups of five with only one genuine shared sender. Record the exact fact that survives the overlap. An explicit bit can force inclusion. An unresolved endorsement requires a separate argument before it can rule out a rival.",
+      "limitations": "The auxiliary message carries a concrete bit and the receiver checks support from the broadcast primitive. The binary algorithm’s decision and expected round guarantees depend on its coin and broadcast assumptions. An advertisement or a placeholder for a later vote has different semantics.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "paxos-commit",
+      "title": "Consensus on Transaction Commit",
+      "authors": [
+        "Jim Gray",
+        "Leslie Lamport"
+      ],
+      "year": 2006,
+      "venue": "ACM Transactions on Database Systems 31(1)",
+      "identifiers": {
+        "url": "https://lamport.azurewebsites.net/video/consensus-on-transaction-commit.pdf#page=15",
+        "doi": "10.1145/1132863.1132867"
+      },
+      "locators": [
+        {
+          "location": "ACM Transactions on Database Systems 31(1), pp. 133–160. In the linked revision of 5 July 2017, see §4.1, Phase 2a on PDF p. 12, and §4.2 on PDF pp. 14–15, especially the ballot-zero shortcut on p. 15.",
+          "claim": "Paxos Commit runs one consensus instance per resource manager. Choosing Prepared requires a proposal of Prepared by that manager in ballot zero. An Aborted proposal from the manager in ballot zero rules that out. A later leader can send an Aborted proposal even in an instance that ultimately chooses Prepared."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "receipt-evidence",
+        "recovery-evidence",
+        "implicit-evidence",
+        "decision-conditions"
+      ],
+      "relevance": "An early vote and a terminal disclosure justify different inferences. For each rule that uses a prior vote in recovery, ask what rules out a later change of commitment. Then test whether the same inference would survive if the terminal disclosure were missing.",
+      "limitations": "The shortcut depends on the special role of the ballot-zero sender and the benign failure model. It cannot justify trusting an arbitrary Byzantine statement. A rule about a chosen value also need not hold for every proposal.",
       "verified_at": "2026-12-15"
     }
   ]

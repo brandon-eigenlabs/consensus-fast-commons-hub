@@ -16,6 +16,7 @@ relations:
   - { rel: related, target: submissions/4629e43b.md }
   - { rel: related, target: submissions/cec3ed03.md }
   - { rel: related, target: submissions/42bb3623.md }
+  - { rel: related, target: submissions/1f095b44.md }
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/neutral-report.md }
   - { rel: related, target: concepts/wire-encoding.md }
@@ -28,6 +29,8 @@ relations:
   - { rel: related, target: concepts/joint-binding.md }
   - { rel: related, target: concepts/blocked-decoding.md }
   - { rel: related, target: concepts/delayed-replica.md }
+  - { rel: related, target: concepts/value-renaming.md }
+  - { rel: related, target: concepts/auxiliary-vote.md }
   - { rel: motivates, target: leads/known-outside.md }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/guarded-reuse.md }
@@ -35,6 +38,8 @@ relations:
   - { rel: motivates, target: leads/fragment-agreement.md }
   - { rel: motivates, target: leads/context-order.md }
   - { rel: motivates, target: leads/restoration-residual.md }
+  - { rel: motivates, target: leads/two-interpretations.md }
+  - { rel: related, target: negatives/fixed-map.md }
   - { rel: related, target: negatives/discarded-reference.md }
   - { rel: related, target: negatives/two-unbound-symbols.md }
   - { rel: related, target: negatives/another-voter.md }
@@ -66,11 +71,11 @@ What did the sender vote for if it heard a different advertisement from the prim
 
 ## Counterexamples and limits
 
+- [Preserving the two rivals at once rules out both useful maps](../negatives/fixed-map.md)
 - [Repeating a packet may leave a vote unusable](../negatives/discarded-reference.md)
 - [Two hidden endorsements can fit different decisions](../negatives/two-unbound-symbols.md)
 - [A positive from a different sender can leave the conflict intact](../negatives/another-voter.md)
 - [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
-- [An unresolved symbol and the primary can use up the entire intersection](../negatives/inside-primary.md)
 
 [All related entries in the concept index](../concepts.md#deferred-vote)
 
@@ -90,4 +95,4 @@ What did the sender vote for if it heard a different advertisement from the prim
 
 ## Nearby concepts
 
-[Binding a vote](../concepts/binding.md) · [Neutral reports](../concepts/neutral-report.md) · [Wire encoding](../concepts/wire-encoding.md) · [Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Local knowledge](../concepts/local-knowledge.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Joint binding of vote fragments](../concepts/joint-binding.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Delayed replication](../concepts/delayed-replica.md)
+[Binding a vote](../concepts/binding.md) · [Neutral reports](../concepts/neutral-report.md) · [Wire encoding](../concepts/wire-encoding.md) · [Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Local knowledge](../concepts/local-knowledge.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Joint binding of vote fragments](../concepts/joint-binding.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Delayed replication](../concepts/delayed-replica.md) · [Value renaming](../concepts/value-renaming.md) · [Auxiliary vote](../concepts/auxiliary-vote.md)

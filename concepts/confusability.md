@@ -16,6 +16,7 @@ relations:
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/blocked-decoding.md }
+  - { rel: related, target: concepts/value-renaming.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
   - { rel: motivates, target: leads/final-code.md }
   - { rel: related, target: negatives/binding.md }
@@ -56,4 +57,4 @@ If two possible votes share a prefix, what earlier observation lets this receive
 
 ## Nearby concepts
 
-[Side information](../concepts/side-information.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [External validity](../concepts/external-validity.md) · [Binding a vote](../concepts/binding.md) · [Blocked decoding](../concepts/blocked-decoding.md)
+[Side information](../concepts/side-information.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [External validity](../concepts/external-validity.md) · [Binding a vote](../concepts/binding.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Value renaming](../concepts/value-renaming.md)

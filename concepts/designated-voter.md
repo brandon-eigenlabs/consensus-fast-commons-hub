@@ -12,6 +12,7 @@ relations:
   - { rel: related, target: submissions/3cefc635.md }
   - { rel: related, target: submissions/4629e43b.md }
   - { rel: related, target: submissions/01d52cd0.md }
+  - { rel: related, target: submissions/1f095b44.md }
   - { rel: related, target: concepts/required-vote.md }
   - { rel: related, target: concepts/row-reuse.md }
   - { rel: related, target: concepts/local-knowledge.md }
@@ -58,6 +59,7 @@ What changes when receiver 6 sees exactly the votes receiver 3 used to check the
 - [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
 - [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
 - [01d52cd0 · Relay can stop after three compact acknowledgments](../submissions/01d52cd0.md) · accepted
+- [1f095b44 · Two rosters for a hidden vote](../submissions/1f095b44.md) · accepted
 
 ## Papers
 

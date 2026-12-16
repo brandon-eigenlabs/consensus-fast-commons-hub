@@ -4,7 +4,7 @@ title: "Local knowledge"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["flp", "dgv-best-case", "relaxed-paxos", "eventual-knowledge", "reliable-cone", "disjoint-belief", "action-preconditions", "silence", "null-messages", "unbeatable", "it-hotstuff", "paxos-epr", "byz-generals", "small-bqs", "velisarios", "fire", "bythos", "frugal", "asphalion", "correlated-selection", "sequence", "knowledge-programs", "limited-exchange"]
+cites: ["flp", "dgv-best-case", "relaxed-paxos", "eventual-knowledge", "reliable-cone", "disjoint-belief", "action-preconditions", "silence", "null-messages", "unbeatable", "it-hotstuff", "paxos-epr", "byz-generals", "small-bqs", "velisarios", "fire", "bythos", "frugal", "asphalion", "correlated-selection", "sequence", "knowledge-programs", "limited-exchange", "joint-views"]
 submissions: []
 report-sections: ["related experiments-latency.md#part-timing-margin"]
 relations:
@@ -16,6 +16,7 @@ relations:
   - { rel: related, target: submissions/dd0de7e3.md }
   - { rel: related, target: submissions/d63ef864.md }
   - { rel: related, target: submissions/4629e43b.md }
+  - { rel: related, target: submissions/1f095b44.md }
   - { rel: related, target: concepts/indistinguishability.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/speculative-replies.md }
@@ -31,6 +32,7 @@ relations:
   - { rel: related, target: concepts/designated-voter.md }
   - { rel: related, target: concepts/hidden-slot.md }
   - { rel: related, target: concepts/implicit-evidence.md }
+  - { rel: related, target: concepts/distributed-knowledge.md }
   - { rel: motivates, target: leads/frozen-cut.md }
   - { rel: motivates, target: leads/backup-missing.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
@@ -41,6 +43,7 @@ relations:
   - { rel: motivates, target: leads/known-outside.md }
   - { rel: motivates, target: leads/local-signer.md }
   - { rel: motivates, target: leads/identify-relay.md }
+  - { rel: motivates, target: leads/pooled-receipts.md }
   - { rel: related, target: negatives/fixed-relay.md }
   - { rel: related, target: negatives/omit-voter.md }
   - { rel: related, target: negatives/trust-voter.md }
@@ -104,4 +107,4 @@ What could a receiver infer from its first two arrivals if either sender could e
 
 ## Nearby concepts
 
-[Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Speculative replies](../concepts/speculative-replies.md) · [Lean certificate and replay](../concepts/verification.md) · [Side information](../concepts/side-information.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Equivocation](../concepts/equivocation.md) · [Silence and null messages](../concepts/silence.md) · [Causal paths](../concepts/causal-paths.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Deferred votes](../concepts/deferred-vote.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Designated local voter](../concepts/designated-voter.md) · [Hidden proposal slot](../concepts/hidden-slot.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md)
+[Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Speculative replies](../concepts/speculative-replies.md) · [Lean certificate and replay](../concepts/verification.md) · [Side information](../concepts/side-information.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Equivocation](../concepts/equivocation.md) · [Silence and null messages](../concepts/silence.md) · [Causal paths](../concepts/causal-paths.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Deferred votes](../concepts/deferred-vote.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Designated local voter](../concepts/designated-voter.md) · [Hidden proposal slot](../concepts/hidden-slot.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md) · [Distributed knowledge](../concepts/distributed-knowledge.md)

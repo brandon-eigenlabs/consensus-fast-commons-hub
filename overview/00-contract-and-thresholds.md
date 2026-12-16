@@ -2,7 +2,7 @@
 
 A receiver has five messages from different senders in a committee of seven. At least three are honest. If another receiver uses a different set of five, the sets share at least three senders, including at least one honest sender. Agreement then needs a fact about *what that sender can say*. A vote for one value, a report about a group and an acknowledgment after a check convey different facts.
 
-Try the [quorum explorer](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/027/#cover). Compare the three-way intersection in the explorer with the simpler two-set argument above. [A worked example](../experiments-recovery.md#part-recovery-sets) explains why the tests have different meanings.
+Try the [quorum explorer](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/028/#cover). Compare the three-way intersection in the explorer with the simpler two-set argument above. [A worked example](../experiments-recovery.md#part-recovery-sets) explains why the tests have different meanings.
 
 ## Contract
 

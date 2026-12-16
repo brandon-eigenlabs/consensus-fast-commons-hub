@@ -4,7 +4,7 @@ title: "Evidence carried into recovery"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["fast-byzantine-consensus", "binding-crusader", "connected-consensus", "revisiting-recovery", "thelma", "ditto", "byzantine-quorums", "balanced-brb", "modular-brb", "ocioracool", "dgv-best-case", "fab-paxos", "hydrangea", "hydrozoan", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "pbft-recovery", "zyzzyva", "proof-of-execution", "hotstuff-one", "reliable-cone", "disjoint-belief", "minicast", "pullcast", "finwhale", "kudzu", "basic-hotstuff", "bft-forensics", "scalable-accountability", "silence", "common-case", "it-hotstuff", "minimmit", "fast-tendermint-repairs", "accountable-monadbft", "bolt-dumbo", "paxos-epr", "verified-stellar", "reconfigurable-quorums", "elastic-quorums", "fast-paxos", "two-step-bounds", "abstract-bft", "aspen", "cheap-paxos", "banyan", "orcaella", "crusader-extension", "burst-recovery"]
+cites: ["fast-byzantine-consensus", "binding-crusader", "connected-consensus", "revisiting-recovery", "thelma", "ditto", "byzantine-quorums", "balanced-brb", "modular-brb", "ocioracool", "dgv-best-case", "fab-paxos", "hydrangea", "hydrozoan", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "pbft-recovery", "zyzzyva", "proof-of-execution", "hotstuff-one", "reliable-cone", "disjoint-belief", "minicast", "pullcast", "finwhale", "kudzu", "basic-hotstuff", "bft-forensics", "scalable-accountability", "silence", "common-case", "it-hotstuff", "minimmit", "fast-tendermint-repairs", "accountable-monadbft", "bolt-dumbo", "paxos-epr", "verified-stellar", "reconfigurable-quorums", "elastic-quorums", "fast-paxos", "two-step-bounds", "abstract-bft", "aspen", "cheap-paxos", "banyan", "orcaella", "crusader-extension", "burst-recovery", "paxos-commit"]
 submissions: []
 report-sections: ["related experiments-recovery.md#part-recovery-sets"]
 relations:
@@ -23,6 +23,7 @@ relations:
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/505094bd.md }
   - { rel: related, target: submissions/01d52cd0.md }
+  - { rel: related, target: submissions/1f095b44.md }
   - { rel: related, target: concepts/quorum-certificates.md }
   - { rel: related, target: concepts/fast-path.md }
   - { rel: related, target: concepts/fallback.md }
@@ -71,6 +72,8 @@ relations:
   - { rel: motivates, target: leads/omitted-peer-evidence.md }
   - { rel: motivates, target: leads/send-after-return.md }
   - { rel: motivates, target: leads/fragment-agreement.md }
+  - { rel: motivates, target: leads/one-more-backer.md }
+  - { rel: related, target: negatives/witness-count.md }
   - { rel: related, target: negatives/two-unbound-symbols.md }
   - { rel: related, target: negatives/uncorrected-switch.md }
   - { rel: related, target: negatives/predict-sixth.md }
@@ -110,11 +113,11 @@ Can a delayed observer exclude a hidden earlier return from the reports it actua
 
 ## Counterexamples and limits
 
+- [A vote for the backup cannot supply a third supporter of the primary](../negatives/witness-count.md)
 - [Two hidden endorsements can fit different decisions](../negatives/two-unbound-symbols.md)
 - [An old vote may outlive a fast return](../negatives/uncorrected-switch.md)
 - [One favorable prediction rarely covers all 21 runs](../negatives/predict-sixth.md)
 - [Checking a deferred voter at the receiver can miss a disagreement at the sender](../negatives/late-check.md)
-- [Four cancellation requests can coexist with five endorsements](../negatives/cancel-overlap.md)
 
 [All related entries in the concept index](../concepts.md#recovery-evidence)
 

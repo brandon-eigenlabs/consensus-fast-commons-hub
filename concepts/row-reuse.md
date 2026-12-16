@@ -16,6 +16,7 @@ relations:
   - { rel: related, target: submissions/e585fa7a.md }
   - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: submissions/3cefc635.md }
+  - { rel: related, target: submissions/1f095b44.md }
   - { rel: related, target: concepts/quorum-families.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/quorum-certificates.md }
@@ -33,6 +34,8 @@ relations:
   - { rel: motivates, target: leads/guarded-reuse.md }
   - { rel: motivates, target: leads/replacement-families.md }
   - { rel: motivates, target: leads/ordered-local-voters.md }
+  - { rel: motivates, target: leads/two-interpretations.md }
+  - { rel: related, target: negatives/fixed-map.md }
   - { rel: related, target: negatives/independent-voters.md }
   - { rel: related, target: negatives/another-voter.md }
   - { rel: related, target: negatives/late-check.md }
@@ -64,11 +67,11 @@ In a pair of different groups, how many common honest senders can avoid fixing a
 
 ## Counterexamples and limits
 
+- [Preserving the two rivals at once rules out both useful maps](../negatives/fixed-map.md)
 - [Two local voters cannot act independently](../negatives/independent-voters.md)
 - [A positive from a different sender can leave the conflict intact](../negatives/another-voter.md)
 - [Checking a deferred voter at the receiver can miss a disagreement at the sender](../negatives/late-check.md)
 - [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
-- [Five replies split 2, 2 and 1 can hide five votes for x elsewhere](../negatives/local-refusal.md)
 
 [All related entries in the concept index](../concepts.md#row-reuse)
 
