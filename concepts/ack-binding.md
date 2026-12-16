@@ -31,6 +31,8 @@ relations:
   - { rel: motivates, target: leads/local-signer.md }
   - { rel: motivates, target: leads/vote-before-receipt.md }
   - { rel: motivates, target: leads/identify-relay.md }
+  - { rel: motivates, target: leads/usable-vote.md }
+  - { rel: related, target: negatives/shared-code.md }
   - { rel: related, target: negatives/fixed-relay.md }
   - { rel: related, target: negatives/omit-voter.md }
   - { rel: related, target: negatives/trust-voter.md }
@@ -61,11 +63,13 @@ What does the old vote tell a receiver about an acknowledgment from a voter who 
 
 ## Counterexamples and limits
 
+- [The most compact uniform code can cost more time](../negatives/shared-code.md)
 - [Three relays need not name a particular honest sender](../negatives/fixed-relay.md)
 - [Ordinary use must retain the designated voter](../negatives/omit-voter.md)
 - [Another receiver cannot assume the voter is honest](../negatives/trust-voter.md)
 - [Checking a deferred voter at the receiver can miss a disagreement at the sender](../negatives/late-check.md)
-- [A single erased vote can hide an entire earlier stage](../negatives/erased-support.md)
+
+[All related entries in the concept index](../concepts.md#ack-binding)
 
 ## Submission studies
 

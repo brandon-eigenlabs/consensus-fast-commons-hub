@@ -4,7 +4,7 @@ title: "Retaining evidence across stages"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["it-hotstuff", "fast-tendermint-repairs", "bolt-dumbo", "holistic-verification", "fast-paxos", "abstract-bft", "aspen", "cheap-paxos"]
+cites: ["it-hotstuff", "fast-tendermint-repairs", "bolt-dumbo", "holistic-verification", "fast-paxos", "abstract-bft", "aspen", "cheap-paxos", "qpack"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -21,6 +21,7 @@ relations:
   - { rel: related, target: concepts/receipt-evidence.md }
   - { rel: related, target: concepts/recovery-threshold.md }
   - { rel: related, target: concepts/decision-dependent-communication.md }
+  - { rel: related, target: concepts/context-synchronization.md }
   - { rel: motivates, target: leads/retain-first.md }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/local-commit.md }
@@ -84,4 +85,4 @@ After a switch, which honest participant can still tell a second observer about 
 
 ## Nearby concepts
 
-[Evidence carried into recovery](../concepts/recovery-evidence.md) · [Fallback and locks](../concepts/fallback.md) · [Adopting a preference](../concepts/adoption.md) · [Binding a vote](../concepts/binding.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Delayed correction](../concepts/delayed-correction.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md)
+[Evidence carried into recovery](../concepts/recovery-evidence.md) · [Fallback and locks](../concepts/fallback.md) · [Adopting a preference](../concepts/adoption.md) · [Binding a vote](../concepts/binding.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Delayed correction](../concepts/delayed-correction.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md) · [Context synchronization](../concepts/context-synchronization.md)

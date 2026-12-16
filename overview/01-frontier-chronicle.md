@@ -63,3 +63,7 @@ A six-vote decision can leave [two conflicting possibilities](../counts.md#thres
 ## What can a pair of matching fragments prove?
 
 Two partial reports can [identify a common vote](../two-symbols.md#example) yet fail to identify an honest source of that value among independent voters. [Change the four labels](../coordinates.md#tables) and count how many still identify one possible vote. [Five comparisons](../fragment-reading.md#checks) give examples of other assumptions that help a receiver, including shared origins and bounds on the number of possible rivals.
+
+## When can a receiver use a short vote?
+
+[Give the receiver an empty vote](../predecessors.md#codes). It may already know which value the sender meant. If the receiver needs a missing hint, [compare waiting with sending the same vote again](../predecessors.md#again). [Five readings on context and decoding](../context-reading.md#context) distinguish delay, stale data and a lost dependency.

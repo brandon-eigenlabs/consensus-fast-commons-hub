@@ -4,6 +4,13 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 025 · Decoding in a different order
+
+- [Send a vote before the hint it needs](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/025/#predecessors). Compare a decoder that waits with one that uses an older hint. Does sending the same bytes again require another delivery?
+- [Compare header compression and reliable streams](context-reading.md#context), then ask [when decoding must succeed](context-reading.md#timing). A byte saving can increase the time a receiver has to wait.
+- [Check 2,401 maps](predecessors.md#repeat), including 1,764 that identify the vote with the correct hint. Test [three different codes](predecessors.md#codes) on all four inputs.
+- The [ledger](index.md) covers 351 submissions through 23:49 UTC on 15 December 2026. The current leader is [01d52cd0](index.md#s-01d52cd0) at 121,618,368 ns.
+
 ## Edition 024 · Reading fragments of a vote
 
 - [Change two senders’ labels](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/024/#coordinates) for four possible values. Compare what follows from a common input, two independent inputs and one possible faulty sender.

@@ -25,11 +25,14 @@ relations:
   - { rel: related, target: concepts/origin-evidence.md }
   - { rel: related, target: concepts/tentative-ack.md }
   - { rel: related, target: concepts/joint-binding.md }
+  - { rel: related, target: concepts/blocked-decoding.md }
   - { rel: motivates, target: leads/known-outside.md }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/guarded-reuse.md }
   - { rel: motivates, target: leads/restore-price.md }
   - { rel: motivates, target: leads/fragment-agreement.md }
+  - { rel: motivates, target: leads/context-order.md }
+  - { rel: related, target: negatives/discarded-reference.md }
   - { rel: related, target: negatives/two-unbound-symbols.md }
   - { rel: related, target: negatives/another-voter.md }
   - { rel: related, target: negatives/empty-vote.md }
@@ -60,11 +63,13 @@ What did the sender vote for if it heard a different advertisement from the prim
 
 ## Counterexamples and limits
 
+- [Repeating a packet may leave a vote unusable](../negatives/discarded-reference.md)
 - [Two hidden endorsements can fit different decisions](../negatives/two-unbound-symbols.md)
 - [A positive from a different sender can leave the conflict intact](../negatives/another-voter.md)
 - [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
 - [An unresolved symbol and the primary can use up the entire intersection](../negatives/inside-primary.md)
-- [A symbol without an advertisement check can support the wrong value](../negatives/unbound-symbol.md)
+
+[All related entries in the concept index](../concepts.md#deferred-vote)
 
 ## Submission studies
 
@@ -78,4 +83,4 @@ What did the sender vote for if it heard a different advertisement from the prim
 
 ## Nearby concepts
 
-[Binding a vote](../concepts/binding.md) · [Neutral reports](../concepts/neutral-report.md) · [Wire encoding](../concepts/wire-encoding.md) · [Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Local knowledge](../concepts/local-knowledge.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Joint binding of vote fragments](../concepts/joint-binding.md)
+[Binding a vote](../concepts/binding.md) · [Neutral reports](../concepts/neutral-report.md) · [Wire encoding](../concepts/wire-encoding.md) · [Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Local knowledge](../concepts/local-knowledge.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Joint binding of vote fragments](../concepts/joint-binding.md) · [Blocked decoding](../concepts/blocked-decoding.md)

@@ -347,7 +347,9 @@
         "fast-path",
         "probabilistic-liveness",
         "side-information",
-        "singleton-preimage"
+        "singleton-preimage",
+        "context-synchronization",
+        "blocked-decoding"
       ],
       "mechanism": "Broadcast batches of candidate values during validation. Later votes can refer to an earlier value by index and rows can reuse a prefix of that sender’s stream. Send complete messages on the recovery path.",
       "evidence": "The author reports 132,004,064 ns for its public base, 131,882,144 ns with hints alone and 131,864,128 ns after additional changes. The official result was 131,875,664 ns.",
@@ -409,7 +411,8 @@
         "split-brain",
         "side-information",
         "binding",
-        "equivocation"
+        "equivocation",
+        "context-synchronization"
       ],
       "mechanism": "Combine the validated-advertisement branch with the early-hint branch. Filter hints relative to the advertised value and omit the value in an own-vote reference only when the two possible origins agree.",
       "evidence": "The author reports 62 faster, four slower and 18 tied public executions against the advertisement branch. The official result was 121,849,840 ns.",

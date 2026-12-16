@@ -5295,5 +5295,163 @@
     "URL": "https://arxiv.org/pdf/2502.02320v3#page=14",
     "DOI": "10.1145/3732772.3733502",
     "page": "50-53"
+  },
+  {
+    "id": "rohc-order",
+    "type": "report",
+    "author": [
+      {
+        "family": "Pelletier",
+        "given": "G."
+      },
+      {
+        "family": "Jonsson",
+        "given": "L-E."
+      },
+      {
+        "family": "Sandlund",
+        "given": "K."
+      }
+    ],
+    "title": "RObust Header Compression (ROHC): ROHC over Channels That Can Reorder Packets",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "container-title": "RFC 4224, Informational",
+    "URL": "https://www.rfc-editor.org/rfc/rfc4224.html#section-5.1.2",
+    "DOI": "10.17487/RFC4224",
+    "publisher": "RFC Editor",
+    "number": "4224"
+  },
+  {
+    "id": "qpack",
+    "type": "report",
+    "author": [
+      {
+        "family": "Krasic",
+        "given": "C."
+      },
+      {
+        "family": "Bishop",
+        "given": "M."
+      }
+    ],
+    "title": "QPACK: Field Compression for HTTP/3",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "RFC 9204, Standards Track",
+    "URL": "https://www.rfc-editor.org/rfc/rfc9204.pdf#page=7",
+    "DOI": "10.17487/RFC9204",
+    "publisher": "RFC Editor",
+    "number": "9204",
+    "editor": [
+      {
+        "given": "A.",
+        "family": "Frindell"
+      }
+    ]
+  },
+  {
+    "id": "informed-marking",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Lumezanu",
+        "given": "Cristian"
+      },
+      {
+        "family": "Guo",
+        "given": "Katherine"
+      },
+      {
+        "family": "Spring",
+        "given": "Neil"
+      },
+      {
+        "family": "Bhattacharjee",
+        "given": "Bobby"
+      }
+    ],
+    "title": "The Effect of Packet Loss on Redundancy Elimination in Cellular Wireless Networks",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 10th ACM SIGCOMM conference on Internet measurement",
+    "URL": "https://conferences.sigcomm.org/imc/2010/papers/p294.pdf#page=6",
+    "DOI": "10.1145/1879141.1879179",
+    "page": "294-300"
+  },
+  {
+    "id": "instantaneous-coding",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Kaspi",
+        "given": "Yonatan"
+      },
+      {
+        "family": "Merhav",
+        "given": "Neri"
+      }
+    ],
+    "title": "Zero-Delay and Causal Single-User and Multi-User Lossy Source Coding with Decoder Side Information",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Information Theory",
+    "URL": "https://arxiv.org/pdf/1301.0079v1#page=18",
+    "DOI": "10.1109/TIT.2014.2358238",
+    "page": "6931-6942",
+    "volume": "60",
+    "issue": "11"
+  },
+  {
+    "id": "burst-recovery",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Etezadi",
+        "given": "Farrokh"
+      },
+      {
+        "family": "Khisti",
+        "given": "Ashish"
+      },
+      {
+        "family": "Trott",
+        "given": "Mitchell"
+      }
+    ],
+    "title": "Zero-Delay Sequential Transmission of Markov Sources Over Burst Erasure Channels",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Information Theory",
+    "URL": "https://arxiv.org/pdf/1410.2326v1#page=4",
+    "DOI": "10.1109/TIT.2014.2326661",
+    "page": "4584-4613",
+    "volume": "60",
+    "issue": "8"
   }
 ]

@@ -4,7 +4,7 @@ title: "Confusability"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["zero-error-side", "coded-index", "promise-equality"]
+cites: ["zero-error-side", "coded-index", "promise-equality", "instantaneous-coding"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -15,6 +15,7 @@ relations:
   - { rel: related, target: concepts/indistinguishability.md }
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/binding.md }
+  - { rel: related, target: concepts/blocked-decoding.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
   - { rel: motivates, target: leads/final-code.md }
   - { rel: related, target: negatives/binding.md }
@@ -51,7 +52,8 @@ If two possible votes share a prefix, what earlier observation lets this receive
 - [On Zero-Error Source Coding With Decoder Side Information](../papers/zero-error-side.md) (2003)
 - [Index Coding With Coded Side-Information](../papers/coded-index.md) (2015)
 - [Round Elimination in Exact Communication Complexity](../papers/promise-equality.md) (2015)
+- [Zero-Delay and Causal Single-User and Multi-User Lossy Source Coding with Decoder Side Information](../papers/instantaneous-coding.md) (2014)
 
 ## Nearby concepts
 
-[Side information](../concepts/side-information.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [External validity](../concepts/external-validity.md) · [Binding a vote](../concepts/binding.md)
+[Side information](../concepts/side-information.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [External validity](../concepts/external-validity.md) · [Binding a vote](../concepts/binding.md) · [Blocked decoding](../concepts/blocked-decoding.md)

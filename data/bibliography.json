@@ -5343,6 +5343,166 @@
       "relevance": "For n = 7 and t = 2 the PRA construction needs a single coordinate to identify the value. To use smaller pieces, prove a stronger overlap, restrict the set of possible votes or show that the particular inference needs less than individual identification.",
       "limitations": "Reliable agreement only requires progress when the honest parties all acquire a common input. The symbol check by itself cannot guarantee termination on arbitrary proposals. The full extension uses additional protocols and allows a distinguished empty output in its agreement specification.",
       "verified_at": "2026-12-15"
+    },
+    {
+      "id": "rohc-order",
+      "title": "RObust Header Compression (ROHC): ROHC over Channels That Can Reorder Packets",
+      "authors": [
+        "G. Pelletier",
+        "L-E. Jonsson",
+        "K. Sandlund"
+      ],
+      "year": 2006,
+      "venue": "RFC 4224, Informational",
+      "identifiers": {
+        "url": "https://www.rfc-editor.org/rfc/rfc4224.html#section-5.1.2",
+        "doi": "10.17487/RFC4224"
+      },
+      "locators": [
+        {
+          "location": "RFC 4224, §3.1 on p. 5 and §5.1.2 on pp. 9–10, especially the two cases in §5.1.2.2. See also §6.1.2.1 on pp. 16–17.",
+          "claim": "In reliable mode a late update can move the decompressor back to a reference that the compressor has discarded. An ordinary packet can also arrive after a newer update and be decoded against the wrong reference. Reordering two packets that leave the context unchanged avoids this particular problem."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "context-synchronization",
+        "event-order",
+        "wire-encoding",
+        "network-assumptions"
+      ],
+      "relevance": "Record which earlier packet a compact message uses and which packet may change that association. Try reversing two updates and then reversing an update and a reference. An implementation can handle one order correctly and still fail the other.",
+      "limitations": "This informational analysis concerns specific ROHC profiles and modes. An immutable table indexed by sender and position has different behavior. Nothing in the memo establishes which packet orders are possible in an individual benchmark execution.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "qpack",
+      "title": "QPACK: Field Compression for HTTP/3",
+      "authors": [
+        "C. Krasic",
+        "M. Bishop"
+      ],
+      "year": 2022,
+      "venue": "RFC 9204, Standards Track",
+      "identifiers": {
+        "url": "https://www.rfc-editor.org/rfc/rfc9204.pdf#page=7",
+        "doi": "10.17487/RFC9204"
+      },
+      "locators": [
+        {
+          "location": "RFC 9204, edited by A. Frindell. See §2.1.1 on p. 6, §2.1.2 on pp. 7–8, §2.1.4 on p. 8, §2.2.1 on p. 9 and Appendix B.2 on p. 36.",
+          "claim": "An encoder tracks the insertions acknowledged by its peer. A field section also specifies how many insertions it needs. A decoder that has processed too few waits. The encoder limits the streams that could block and protects entries still needed by outstanding references."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "context-synchronization",
+        "blocked-decoding",
+        "hint-streaming",
+        "receipt-evidence",
+        "retained-evidence"
+      ],
+      "relevance": "For a short vote, compare the entries needed to interpret it with those installed at each recipient and those the sender knows that recipient has installed. Test the time and traffic costs of using only confirmed entries, allowing a pending vote or sending the value directly.",
+      "limitations": "QPACK has an ordered stream for table updates and rules for acknowledgments, cancellations and eviction. A count of individually arriving hints may have gaps. Two recipients of a Byzantine sender can also see different contents at the same position.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "informed-marking",
+      "title": "The Effect of Packet Loss on Redundancy Elimination in Cellular Wireless Networks",
+      "authors": [
+        "Cristian Lumezanu",
+        "Katherine Guo",
+        "Neil Spring",
+        "Bobby Bhattacharjee"
+      ],
+      "year": 2010,
+      "venue": "IMC 2010",
+      "identifiers": {
+        "url": "https://conferences.sigcomm.org/imc/2010/papers/p294.pdf#page=6",
+        "doi": "10.1145/1879141.1879179"
+      },
+      "locators": [
+        {
+          "location": "ACM Internet Measurement Conference 2010, pp. 294–300. See §2.2 on p. 295, §4.1 on pp. 298–299 and §4.2 with Figure 6 on p. 299. These are PDF pp. 2, 5 and 6.",
+          "claim": "The sender substitutes references to previously cached data. If the receiver lacks a packet needed for decoding, it can tell the sender to avoid that packet in future encodings. The paper contrasts immediate feedback in a simulation with a deployment in which further references could already be in flight."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "blocked-decoding",
+        "context-synchronization",
+        "side-information",
+        "causal-paths",
+        "wire-encoding"
+      ],
+      "relevance": "After a report of missing context, count the references that were sent before the report reached the encoder. Track what repairs those outstanding votes separately from any change in how future votes are sent.",
+      "limitations": "The measurements concern cellular packet caches and bandwidth savings. A report can change later compression decisions without fixing an earlier unresolved message. A faulty peer can also remain silent or send inaccurate feedback.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "instantaneous-coding",
+      "title": "Zero-Delay and Causal Single-User and Multi-User Lossy Source Coding with Decoder Side Information",
+      "authors": [
+        "Yonatan Kaspi",
+        "Neri Merhav"
+      ],
+      "year": 2014,
+      "venue": "IEEE Transactions on Information Theory 60(11)",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/1301.0079v1#page=18",
+        "doi": "10.1109/TIT.2014.2358238",
+        "arxiv": "1301.0079v1"
+      },
+      "locators": [
+        {
+          "location": "IEEE Transactions on Information Theory 60(11), pp. 6931–6942. Use arXiv v1, §2 and Figure 1 on pp. 5–6, §3 and Theorem 1 on pp. 8–9, then §3.4.1 and equation (25) on p. 18.",
+          "claim": "In the single-user model, the zero-delay rate at a given average distortion is the lower convex envelope of the scalar coding costs. Codes must avoid a prefix ambiguity for inputs compatible with the same decoder observation. In the lossless example, four representations average 1.4 bits while the minimum three-color scheme averages 1.6."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "side-information",
+        "confusability",
+        "wire-encoding",
+        "blocked-decoding",
+        "lower-bounds"
+      ],
+      "relevance": "For each possible decoder state, list the votes that could yield the same observation. An absent hint can make more pairs confusable. Specify whether a field boundary is already visible before using a result about a stream of bits.",
+      "limitations": "The theorem treats a memoryless source with a known distribution and instantaneous parsing. The example compares expected lengths. A framed empty payload can be distinguished from a nonempty one, and asynchronous safety must cover every allowed order.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "burst-recovery",
+      "title": "Zero-Delay Sequential Transmission of Markov Sources Over Burst Erasure Channels",
+      "authors": [
+        "Farrokh Etezadi",
+        "Ashish Khisti",
+        "Mitchell Trott"
+      ],
+      "year": 2014,
+      "venue": "IEEE Transactions on Information Theory 60(8)",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/1410.2326v1#page=4",
+        "doi": "10.1109/TIT.2014.2326661",
+        "arxiv": "1410.2326v1"
+      },
+      "locators": [
+        {
+          "location": "IEEE Transactions on Information Theory 60(8), pp. 4584–4613. In arXiv v1 see §III, Figure 1, equation (4) and §III-A on pp. 2–3. See §IV-A, Theorem 1 and equations (6)–(7) on p. 4.",
+          "claim": "A causal encoder sends successive source vectors. The receiver can skip the vectors lost in a burst and the next W vectors. For a stationary first-order discrete Markov source, the bounds on the required rate add a recovery cost to the rate with a known previous state. The bounds coincide at W = 0."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "blocked-decoding",
+        "lower-bounds",
+        "causal-paths",
+        "recovery-evidence",
+        "network-assumptions"
+      ],
+      "relevance": "When a predecessor is unavailable, identify the first later message that must be independently usable. Compare the traffic required for immediate resumption with the cost of permitting some votes to wait for a later explicit recovery.",
+      "limitations": "The lossless criterion allows a probability of reconstruction error tending to zero with increasing vector length. The model assumes an initial shared frame and a bounded erasure burst. Arbitrary reordering and Byzantine behavior require separate reasoning.",
+      "verified_at": "2026-12-15"
     }
   ]
 }

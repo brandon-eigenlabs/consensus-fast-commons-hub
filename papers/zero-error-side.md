@@ -13,6 +13,7 @@ relations:
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
   - { rel: motivates, target: leads/final-code.md }
+  - { rel: motivates, target: leads/context-order.md }
 ---
 
 # On Zero-Error Source Coding With Decoder Side Information
@@ -43,6 +44,7 @@ This is a source-coding problem under a specified distribution. A protocol also 
 
 - [Can two full votes share a short representation?](../leads/hint-ambiguity.md)
 - [When can one byte bind a vote?](../leads/final-code.md)
+- [Can an earlier or later hint change which value a reference means?](../leads/context-order.md)
 
 ## Concepts
 

@@ -65,7 +65,7 @@
         "urn:rc:yukon:consensus-fast:concept:implicit-evidence"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:6dd91343c676970d12ccb7fc3d578b59b1f7e52f0de05c36a50a8e3559281479"
+        "@id": "urn:rc:sha256:a9a74581afc74df2b29ef4234632c1b0956876c3f0787adc7ad88e4b7c543b2f"
       }
     },
     {
@@ -129,6 +129,23 @@
       }
     },
     {
+      "@id": "urn:rc:yukon:consensus-fast:concept:blocked-decoding",
+      "@type": "skos:Concept",
+      "label": "Blocked decoding",
+      "text": "An intact packet can arrive while the receiver still lacks the information required to interpret it. Record the time of arrival and the first time a unique interpretation becomes possible. An independent later message may resolve the vote while the original packet is still waiting. Validation and eligibility to count a vote remain separate checks.",
+      "related": [
+        "urn:rc:yukon:consensus-fast:concept:context-synchronization",
+        "urn:rc:yukon:consensus-fast:concept:confusability",
+        "urn:rc:yukon:consensus-fast:concept:causal-paths",
+        "urn:rc:yukon:consensus-fast:concept:recovery-evidence",
+        "urn:rc:yukon:consensus-fast:concept:deferred-vote",
+        "urn:rc:yukon:consensus-fast:concept:event-order"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:1529eebdda16f2daf95b7ed4bba894a43c50437f285865cdb3d44bda0b363ec4"
+      }
+    },
+    {
       "@id": "urn:rc:yukon:consensus-fast:concept:causal-paths",
       "@type": "skos:Concept",
       "label": "Causal paths",
@@ -142,10 +159,11 @@
         "urn:rc:yukon:consensus-fast:concept:silence",
         "urn:rc:yukon:consensus-fast:concept:relay-threshold",
         "urn:rc:yukon:consensus-fast:concept:execution-merging",
-        "urn:rc:yukon:consensus-fast:concept:receipt-evidence"
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence",
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:cd9f2cb71d6b3edfcc111c34dab1b41da1250d9a333095955a1a7123c477aa6b"
+        "@id": "urn:rc:sha256:cbb405e9046e36900723fd7bb31648b7d47ff77276b8f5a09bc18eac2360796c"
       }
     },
     {
@@ -189,10 +207,28 @@
         "urn:rc:yukon:consensus-fast:concept:side-information",
         "urn:rc:yukon:consensus-fast:concept:indistinguishability",
         "urn:rc:yukon:consensus-fast:concept:external-validity",
-        "urn:rc:yukon:consensus-fast:concept:binding"
+        "urn:rc:yukon:consensus-fast:concept:binding",
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:57459b3dedefddd84ee2ee83de19823460de07edbd5dd210f4ce1a29b41e79af"
+        "@id": "urn:rc:sha256:d3fb16dd50e56174fb22d7a5b5401d989bcf54bc3b1f736960c0e1f3b69ce0ad"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:concept:context-synchronization",
+      "@type": "skos:Concept",
+      "label": "Context synchronization",
+      "text": "A sender and receiver must associate a compact reference with the same earlier data. An immutable position in a named stream can preserve that meaning across reordering. For a reusable position, identify which version the sender meant and when it is safe to discard the old one. Count a receipt only for the entries it actually confirms.",
+      "related": [
+        "urn:rc:yukon:consensus-fast:concept:side-information",
+        "urn:rc:yukon:consensus-fast:concept:hint-streaming",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence",
+        "urn:rc:yukon:consensus-fast:concept:retained-evidence",
+        "urn:rc:yukon:consensus-fast:concept:event-order",
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:60591aa7b7043b7d8b6a6a87f6b1f191a80b225af37c6d7c14099927ec060b04"
       }
     },
     {
@@ -280,10 +316,11 @@
         "urn:rc:yukon:consensus-fast:concept:excluded-fault",
         "urn:rc:yukon:consensus-fast:concept:origin-evidence",
         "urn:rc:yukon:consensus-fast:concept:tentative-ack",
-        "urn:rc:yukon:consensus-fast:concept:joint-binding"
+        "urn:rc:yukon:consensus-fast:concept:joint-binding",
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:7ab6022db3667137151bdffa335aa6823ea1a9fb1b1bdad601bd4caa642d1b14"
+        "@id": "urn:rc:sha256:74b2d176d7819b24c26ab35c8728ec4a76cb77a328cd044290916d4bc1e8de05"
       }
     },
     {
@@ -418,10 +455,12 @@
         "urn:rc:yukon:consensus-fast:concept:delayed-correction",
         "urn:rc:yukon:consensus-fast:concept:receipt-evidence",
         "urn:rc:yukon:consensus-fast:concept:validation-spread",
-        "urn:rc:yukon:consensus-fast:concept:decision-dependent-communication"
+        "urn:rc:yukon:consensus-fast:concept:decision-dependent-communication",
+        "urn:rc:yukon:consensus-fast:concept:context-synchronization",
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:b4c953a0ee055239fac2ca79376bb03319e2438ae85dac894191e0dcc7fb211c"
+        "@id": "urn:rc:sha256:99aeb9a22736125234f01a15a94a74285ea431a09842ef328ecd29488e863b01"
       }
     },
     {
@@ -577,10 +616,11 @@
         "urn:rc:yukon:consensus-fast:concept:event-order",
         "urn:rc:yukon:consensus-fast:concept:side-information",
         "urn:rc:yukon:consensus-fast:concept:covering-design",
-        "urn:rc:yukon:consensus-fast:concept:singleton-preimage"
+        "urn:rc:yukon:consensus-fast:concept:singleton-preimage",
+        "urn:rc:yukon:consensus-fast:concept:context-synchronization"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:27307a754831e5409cfeaaeb2c67af3090d26476d7c2ff44419f7ef1ed7533b4"
+        "@id": "urn:rc:sha256:5c0d8d5fee1cc1d3336e39a37c26a06305040d8a68145f5c16fdadd0143477b1"
       }
     },
     {
@@ -740,7 +780,7 @@
         "urn:rc:yukon:consensus-fast:concept:selector-bound"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:3167518e16029e28dabc295f0332c1b32283f5d853838b5546ae87e7d0502807"
+        "@id": "urn:rc:sha256:52d4b24a27ea21b52577a60815ad6325d661bb0e6dd0294172340b1e05aef6e3"
       }
     },
     {
@@ -777,7 +817,7 @@
         "urn:rc:yukon:consensus-fast:concept:delayed-correction"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:b06a7bff79b9fd483c7346aa25a159f834435599f09f3e67e5384c42e42218b5"
+        "@id": "urn:rc:sha256:06dcf22e990d1df42fb6ef1e235e0f754290ef4b9e8cd81de06c5529bf6ec995"
       }
     },
     {
@@ -873,7 +913,7 @@
         "urn:rc:yukon:consensus-fast:concept:progress-estimation"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:21019d89bdef865d30d429c2ab842ba8cbe3eae294941cca626bfc4fddf15ff1"
+        "@id": "urn:rc:sha256:3b55dc1d20cbf39d7993858782ba908a8673db4fbae1e5a094c3b9c38b5aa146"
       }
     },
     {
@@ -1064,10 +1104,11 @@
         "urn:rc:yukon:consensus-fast:concept:ack-binding",
         "urn:rc:yukon:consensus-fast:concept:retained-evidence",
         "urn:rc:yukon:consensus-fast:concept:origin-evidence",
-        "urn:rc:yukon:consensus-fast:concept:implicit-evidence"
+        "urn:rc:yukon:consensus-fast:concept:implicit-evidence",
+        "urn:rc:yukon:consensus-fast:concept:context-synchronization"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:e9382a91ea0787894f4d34dd557cfc1a85346a91f2ca344fbd4099b30aa1b3fc"
+        "@id": "urn:rc:sha256:c9ca6e490bb99ae4d5cf272b7af53a46306c2a09f7a7f6d435c04473efeecc1f"
       }
     },
     {
@@ -1098,10 +1139,11 @@
         "urn:rc:yukon:consensus-fast:concept:origin-evidence",
         "urn:rc:yukon:consensus-fast:concept:tentative-ack",
         "urn:rc:yukon:consensus-fast:concept:recovery-threshold",
-        "urn:rc:yukon:consensus-fast:concept:decision-dependent-communication"
+        "urn:rc:yukon:consensus-fast:concept:decision-dependent-communication",
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:e202d623fd7703f7fa905585e6b57e42942420ed67d48e9214e4b794025c5942"
+        "@id": "urn:rc:sha256:d4634e6eb43513c03cd71cf18173cbc5d984a43f4339d5f3b9cd41a07a32579c"
       }
     },
     {
@@ -1204,10 +1246,11 @@
         "urn:rc:yukon:consensus-fast:concept:delayed-correction",
         "urn:rc:yukon:consensus-fast:concept:receipt-evidence",
         "urn:rc:yukon:consensus-fast:concept:recovery-threshold",
-        "urn:rc:yukon:consensus-fast:concept:decision-dependent-communication"
+        "urn:rc:yukon:consensus-fast:concept:decision-dependent-communication",
+        "urn:rc:yukon:consensus-fast:concept:context-synchronization"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:c15880b28839674dbaed6e558410a2f09ec679119d8832a9db0b1304f10865e3"
+        "@id": "urn:rc:sha256:e035f61ba756e4e294b73b8e4a8af3c7619f61bfdf2919dd3f9cedc7ce26dea8"
       }
     },
     {
@@ -1291,10 +1334,11 @@
         "urn:rc:yukon:consensus-fast:concept:covering-design",
         "urn:rc:yukon:consensus-fast:concept:rank-conditioning",
         "urn:rc:yukon:consensus-fast:concept:hidden-slot",
-        "urn:rc:yukon:consensus-fast:concept:singleton-preimage"
+        "urn:rc:yukon:consensus-fast:concept:singleton-preimage",
+        "urn:rc:yukon:consensus-fast:concept:context-synchronization"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:b0fae378ebde84faa130a096656fadecf14edeba0401ea48e50c0d0c512c1cd7"
+        "@id": "urn:rc:sha256:e8de3ed21807dde849b9b8b7f766085fd7227818b7a9ac3e74f4f765e997d6e3"
       }
     },
     {
@@ -1484,7 +1528,7 @@
         "urn:rc:yukon:consensus-fast:concept:implicit-evidence"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:b4ce12020d57bb467238139ffe9003fe12750fe5e801b1d877370ac30fc08952"
+        "@id": "urn:rc:sha256:74db1d2cd4ebbb959426718e3f9d2037361e870876df227ad3d4168a35e65efd"
       }
     },
     {
@@ -2763,7 +2807,7 @@
         "urn:rc:yukon:consensus-fast:concept:wire-encoding"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:eefa3014578b6c73aec83d05b009362cfaaf5dfe88cf2f8bf04147e1443198a0"
+        "@id": "urn:rc:sha256:6e2351de9ec9e904547573014c32b686854d12efc8c76923c3ca5843010eb0e2"
       }
     },
     {
@@ -4560,6 +4604,100 @@
       ],
       "dcterms:isVersionOf": {
         "@id": "urn:rc:sha256:7b7feb34a34e4891d9f96e9efd7b0b596f5f6690b317cfe7ed13b2f5576c730c"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:paper:rohc-order",
+      "@type": "schema:ScholarlyArticle",
+      "label": "RObust Header Compression (ROHC): ROHC over Channels That Can Reorder Packets",
+      "source": [
+        "https://www.rfc-editor.org/rfc/rfc4224.html#section-5.1.2",
+        "https://doi.org/10.17487/RFC4224"
+      ],
+      "about": [
+        "urn:rc:yukon:consensus-fast:concept:context-synchronization",
+        "urn:rc:yukon:consensus-fast:concept:event-order",
+        "urn:rc:yukon:consensus-fast:concept:wire-encoding",
+        "urn:rc:yukon:consensus-fast:concept:network-assumptions"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:5629a9a9daac6a600977099e8f4c455dbc31e6b51e2b352b6d3054fb3f18cc39"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:paper:qpack",
+      "@type": "schema:ScholarlyArticle",
+      "label": "QPACK: Field Compression for HTTP/3",
+      "source": [
+        "https://www.rfc-editor.org/rfc/rfc9204.pdf#page=7",
+        "https://doi.org/10.17487/RFC9204"
+      ],
+      "about": [
+        "urn:rc:yukon:consensus-fast:concept:context-synchronization",
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding",
+        "urn:rc:yukon:consensus-fast:concept:hint-streaming",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence",
+        "urn:rc:yukon:consensus-fast:concept:retained-evidence"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:b2669159f26b31b37795d1365acad187aca2f384f7f34b5a4485465142cdf84b"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:paper:informed-marking",
+      "@type": "schema:ScholarlyArticle",
+      "label": "The Effect of Packet Loss on Redundancy Elimination in Cellular Wireless Networks",
+      "source": [
+        "https://conferences.sigcomm.org/imc/2010/papers/p294.pdf#page=6",
+        "https://doi.org/10.1145/1879141.1879179"
+      ],
+      "about": [
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding",
+        "urn:rc:yukon:consensus-fast:concept:context-synchronization",
+        "urn:rc:yukon:consensus-fast:concept:side-information",
+        "urn:rc:yukon:consensus-fast:concept:causal-paths",
+        "urn:rc:yukon:consensus-fast:concept:wire-encoding"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:f5981e47bede2b5757e8c06a6f12f1eaf5c7eb1998e1b6f3e3d501dc5c41f26f"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:paper:instantaneous-coding",
+      "@type": "schema:ScholarlyArticle",
+      "label": "Zero-Delay and Causal Single-User and Multi-User Lossy Source Coding with Decoder Side Information",
+      "source": [
+        "https://arxiv.org/pdf/1301.0079v1#page=18",
+        "https://doi.org/10.1109/TIT.2014.2358238"
+      ],
+      "about": [
+        "urn:rc:yukon:consensus-fast:concept:side-information",
+        "urn:rc:yukon:consensus-fast:concept:confusability",
+        "urn:rc:yukon:consensus-fast:concept:wire-encoding",
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding",
+        "urn:rc:yukon:consensus-fast:concept:lower-bounds"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:9eeec495f65f43cce47cae2fa4097604aa49d89d926db3dfc1595d855c75a7e6"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:paper:burst-recovery",
+      "@type": "schema:ScholarlyArticle",
+      "label": "Zero-Delay Sequential Transmission of Markov Sources Over Burst Erasure Channels",
+      "source": [
+        "https://arxiv.org/pdf/1410.2326v1#page=4",
+        "https://doi.org/10.1109/TIT.2014.2326661"
+      ],
+      "about": [
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding",
+        "urn:rc:yukon:consensus-fast:concept:lower-bounds",
+        "urn:rc:yukon:consensus-fast:concept:causal-paths",
+        "urn:rc:yukon:consensus-fast:concept:recovery-evidence",
+        "urn:rc:yukon:consensus-fast:concept:network-assumptions"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:528ce698ef302e1bcb394d746509ba9902dc71546e2bc38b6e39c80b2e882fd9"
       }
     },
     {
@@ -6552,13 +6690,15 @@
         "urn:rc:yukon:consensus-fast:concept:fast-path",
         "urn:rc:yukon:consensus-fast:concept:probabilistic-liveness",
         "urn:rc:yukon:consensus-fast:concept:side-information",
-        "urn:rc:yukon:consensus-fast:concept:singleton-preimage"
+        "urn:rc:yukon:consensus-fast:concept:singleton-preimage",
+        "urn:rc:yukon:consensus-fast:concept:context-synchronization",
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding"
       ],
       "credits": [
         "urn:rc:yukon:consensus-fast:submission:5818a4c9-6ea1-445e-855b-14b8cf0d7e68"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:bccaf2d8256aa4998472ce62b41aca5f3060b2da5882af7074c4c99cd3216a7d"
+        "@id": "urn:rc:sha256:43423bde461949d54c0da616fde83c1ef29b49ca2ee6d95396f61d452deed10f"
       }
     },
     {
@@ -6653,14 +6793,15 @@
         "urn:rc:yukon:consensus-fast:concept:split-brain",
         "urn:rc:yukon:consensus-fast:concept:side-information",
         "urn:rc:yukon:consensus-fast:concept:binding",
-        "urn:rc:yukon:consensus-fast:concept:equivocation"
+        "urn:rc:yukon:consensus-fast:concept:equivocation",
+        "urn:rc:yukon:consensus-fast:concept:context-synchronization"
       ],
       "credits": [
         "urn:rc:yukon:consensus-fast:submission:53cca95d-b832-4816-9b57-3e5bf3804b00",
         "urn:rc:yukon:consensus-fast:submission:19dc647e-c1fa-41ad-aaec-07ba37a96291"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:f17daeff4104787a59e7617dce5d54cc73b0d65a5c6a1352eb27796eccd1ccd6"
+        "@id": "urn:rc:sha256:70f1526d18c2e9cf2d885be43d620bf53b6894b5c0be9827c33816ef94cf2cf0"
       }
     },
     {
@@ -11114,7 +11255,8 @@
         "urn:rc:yukon:consensus-fast:concept:backup-switch",
         "urn:rc:yukon:consensus-fast:concept:binding",
         "urn:rc:yukon:consensus-fast:concept:adoption",
-        "urn:rc:yukon:consensus-fast:concept:ack-binding"
+        "urn:rc:yukon:consensus-fast:concept:ack-binding",
+        "urn:rc:yukon:consensus-fast:concept:context-synchronization"
       ],
       "credits": [
         "urn:rc:yukon:consensus-fast:submission:66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -11124,7 +11266,7 @@
         "urn:rc:yukon:consensus-fast:submission:28602efb-5cf8-4227-88eb-7e34976bbb76"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:d4bbfb2ac93109773324081d14caa0a2dbae4a507ee77681ee4927afaa1884ba"
+        "@id": "urn:rc:sha256:306bd73a98009ea15d11b6aeab1024094841f2f17b8b96a00ad215cfd2c91626"
       }
     },
     {
@@ -11493,7 +11635,8 @@
         "urn:rc:yukon:consensus-fast:concept:receipt-evidence",
         "urn:rc:yukon:consensus-fast:concept:validation-spread",
         "urn:rc:yukon:consensus-fast:concept:decision-dependent-communication",
-        "urn:rc:yukon:consensus-fast:concept:joint-binding"
+        "urn:rc:yukon:consensus-fast:concept:joint-binding",
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding"
       ],
       "credits": [
         "urn:rc:yukon:consensus-fast:submission:b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
@@ -11503,7 +11646,7 @@
         "urn:rc:yukon:consensus-fast:submission:6e19a967-1e75-42f9-b3dc-4400a8814054"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:af41e017ac724a5febd44880212be9f87ab159478e5933b611d55a0e79e50b29"
+        "@id": "urn:rc:sha256:bae305ee6b3fce2cc52cc145b2a0c94c8b993e6cae8a9e2a6a3b1609c7b36deb"
       }
     },
     {
@@ -11743,7 +11886,7 @@
         "urn:rc:yukon:consensus-fast:submission:e585fa7a-c934-4065-ae1f-75e85d64a493"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:54f8b01f04940bc1548acc7807ea8244c299b71cc1d520c171d95a451b93ffe6"
+        "@id": "urn:rc:sha256:502037c38a275797057e68b02102a55cb081da152eadae6c53f3c57b72dc8ee0"
       }
     },
     {
@@ -11762,13 +11905,15 @@
         "urn:rc:yukon:consensus-fast:concept:deferred-vote",
         "urn:rc:yukon:consensus-fast:concept:binding",
         "urn:rc:yukon:consensus-fast:concept:event-order",
-        "urn:rc:yukon:consensus-fast:concept:paired-comparison"
+        "urn:rc:yukon:consensus-fast:concept:paired-comparison",
+        "urn:rc:yukon:consensus-fast:concept:context-synchronization",
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding"
       ],
       "credits": [
         "urn:rc:yukon:consensus-fast:submission:3cefc635-3d84-4bc0-a678-08a70e1a6983"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:02c02535d6542d6fdb4bc0f109ae3e13001a6bc600ed3ce72b7aa93ceebe56f2"
+        "@id": "urn:rc:sha256:e723d5f4c1739b23d05232aeffcc38e7879e9436def4c7e567b986cf55c460bb"
       }
     },
     {
@@ -11806,7 +11951,8 @@
         "urn:rc:yukon:consensus-fast:concept:binding",
         "urn:rc:yukon:consensus-fast:concept:paired-comparison",
         "urn:rc:yukon:consensus-fast:concept:event-order",
-        "urn:rc:yukon:consensus-fast:concept:causal-paths"
+        "urn:rc:yukon:consensus-fast:concept:causal-paths",
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding"
       ],
       "credits": [
         "urn:rc:yukon:consensus-fast:submission:3cefc635-3d84-4bc0-a678-08a70e1a6983",
@@ -11815,7 +11961,7 @@
         "urn:rc:yukon:consensus-fast:submission:6cdb044e-09db-4de5-8e22-16aa087311c4"
       ],
       "dcterms:isVersionOf": {
-        "@id": "urn:rc:sha256:bdab392605dc50ca83cf91c76a59bca05c52d3c0e13faaa7a49b8046cf320253"
+        "@id": "urn:rc:sha256:77b6d48459d32d2fed82d7738c73bfb33adc50d7ceaf4ee1181598eb5bb83c5c"
       }
     },
     {
@@ -13827,6 +13973,59 @@
       ],
       "dcterms:isVersionOf": {
         "@id": "urn:rc:sha256:ad703c416583d0dc2c72e588e0a4c8f14040b4a420f45180ea23d02c7c3cb3d9"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:lead:context-order",
+      "@type": "schema:Question",
+      "label": "Can an earlier or later hint change which value a reference means?",
+      "text": "At one receiver reverse two updates, then reverse an update and a reference. Keep the previous instance’s entry present. Deliver an independent restore first, last and without the referenced hint. Resend identical bytes after a failed lookup. Check which earlier delivery already satisfies fairness. Repeat with different gaps at another receiver.",
+      "about": [
+        "urn:rc:yukon:consensus-fast:concept:context-synchronization",
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding",
+        "urn:rc:yukon:consensus-fast:concept:hint-streaming",
+        "urn:rc:yukon:consensus-fast:concept:deferred-vote",
+        "urn:rc:yukon:consensus-fast:concept:receipt-evidence"
+      ],
+      "cites": [
+        "urn:rc:yukon:consensus-fast:paper:rohc-order",
+        "urn:rc:yukon:consensus-fast:paper:qpack",
+        "urn:rc:yukon:consensus-fast:paper:informed-marking",
+        "urn:rc:yukon:consensus-fast:paper:zero-error-side",
+        "urn:rc:yukon:consensus-fast:submission:a7704e29-d183-46ae-b539-839828315704",
+        "urn:rc:yukon:consensus-fast:submission:53cca95d-b832-4816-9b57-3e5bf3804b00",
+        "urn:rc:yukon:consensus-fast:submission:505094bd-b3fb-4253-8398-f8b06f015c7c",
+        "urn:rc:yukon:consensus-fast:submission:cec3ed03-fe73-40a7-b2cf-f38f0c55750f"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:4bf08f96c497fa676f1664bcf5a83fb6264f0de4b371c01e77edfb90f5a6c664"
+      }
+    },
+    {
+      "@id": "urn:rc:yukon:consensus-fast:lead:usable-vote",
+      "@type": "schema:Question",
+      "label": "Which sender benefits from the shortest representation?",
+      "text": "For each sender, compare the same openings under unchanged encoding, a reversible opcode exchange and an independently decodable vote. Hold the mark fixed. Repeat with the mark changed at the same width. Log the previous entry, vote, restore and acknowledgment at every receiver. Recompute the maximum after each change.",
+      "about": [
+        "urn:rc:yukon:consensus-fast:concept:blocked-decoding",
+        "urn:rc:yukon:consensus-fast:concept:context-synchronization",
+        "urn:rc:yukon:consensus-fast:concept:wire-encoding",
+        "urn:rc:yukon:consensus-fast:concept:paired-comparison",
+        "urn:rc:yukon:consensus-fast:concept:event-order",
+        "urn:rc:yukon:consensus-fast:concept:ack-binding"
+      ],
+      "cites": [
+        "urn:rc:yukon:consensus-fast:paper:qpack",
+        "urn:rc:yukon:consensus-fast:paper:instantaneous-coding",
+        "urn:rc:yukon:consensus-fast:paper:burst-recovery",
+        "urn:rc:yukon:consensus-fast:paper:informed-marking",
+        "urn:rc:yukon:consensus-fast:submission:cec3ed03-fe73-40a7-b2cf-f38f0c55750f",
+        "urn:rc:yukon:consensus-fast:submission:62127452-f43a-4ced-ab2b-e6d071ab7f92",
+        "urn:rc:yukon:consensus-fast:submission:4629e43b-63c0-4669-bf3b-9926b899825b",
+        "urn:rc:yukon:consensus-fast:submission:6e19a967-1e75-42f9-b3dc-4400a8814054"
+      ],
+      "dcterms:isVersionOf": {
+        "@id": "urn:rc:sha256:18315ce20a7a705500bdca95dd94047fbe3f8adc168f68b6688adee6198a701c"
       }
     }
   ]

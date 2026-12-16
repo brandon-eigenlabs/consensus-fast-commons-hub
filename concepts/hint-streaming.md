@@ -4,7 +4,7 @@ title: "Hint streams"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["cachin-tessaro-avid", "locher-failure", "graded-dispersal", "supported-broadcast", "covering-bound", "enumerative"]
+cites: ["cachin-tessaro-avid", "locher-failure", "graded-dispersal", "supported-broadcast", "covering-bound", "enumerative", "qpack"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -53,6 +53,7 @@ relations:
   - { rel: related, target: concepts/side-information.md }
   - { rel: related, target: concepts/covering-design.md }
   - { rel: related, target: concepts/singleton-preimage.md }
+  - { rel: related, target: concepts/context-synchronization.md }
   - { rel: motivates, target: leads/hint-break-even.md }
   - { rel: motivates, target: leads/one-extra-event.md }
   - { rel: motivates, target: leads/pending-nomination.md }
@@ -62,6 +63,8 @@ relations:
   - { rel: motivates, target: leads/sampling-guard.md }
   - { rel: motivates, target: leads/hint-coupling.md }
   - { rel: motivates, target: leads/fragment-agreement.md }
+  - { rel: motivates, target: leads/context-order.md }
+  - { rel: related, target: negatives/discarded-reference.md }
   - { rel: related, target: negatives/two-unbound-symbols.md }
   - { rel: related, target: negatives/wire-experiments.md }
 ---
@@ -89,6 +92,7 @@ Does moving the last hint closer to a ballot delay another sender’s ballot at 
 
 ## Counterexamples and limits
 
+- [Repeating a packet may leave a vote unusable](../negatives/discarded-reference.md)
 - [Two hidden endorsements can fit different decisions](../negatives/two-unbound-symbols.md)
 - [Two shorter hint schedules can slow each other down](../negatives/wire-experiments.md)
 
@@ -114,4 +118,4 @@ Does moving the last hint closer to a ballot delay another sender’s ballot at 
 
 ## Nearby concepts
 
-[Wire encoding](../concepts/wire-encoding.md) · [Progress estimation](../concepts/progress-estimation.md) · [Order of local events](../concepts/event-order.md) · [Side information](../concepts/side-information.md) · [Covering design](../concepts/covering-design.md) · [A label with one possible source value](../concepts/singleton-preimage.md)
+[Wire encoding](../concepts/wire-encoding.md) · [Progress estimation](../concepts/progress-estimation.md) · [Order of local events](../concepts/event-order.md) · [Side information](../concepts/side-information.md) · [Covering design](../concepts/covering-design.md) · [A label with one possible source value](../concepts/singleton-preimage.md) · [Context synchronization](../concepts/context-synchronization.md)

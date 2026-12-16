@@ -44,6 +44,8 @@ relations:
   - { rel: motivates, target: leads/launch-margin.md }
   - { rel: motivates, target: leads/restore-price.md }
   - { rel: motivates, target: leads/replacement-families.md }
+  - { rel: motivates, target: leads/usable-vote.md }
+  - { rel: related, target: negatives/shared-code.md }
   - { rel: related, target: negatives/empty-vote.md }
   - { rel: related, target: negatives/timing-reversal.md }
   - { rel: related, target: negatives/wire-experiments.md }
@@ -72,6 +74,7 @@ On identical workloads, how often does the variant reduce the weighted time and 
 
 ## Counterexamples and limits
 
+- [The most compact uniform code can cost more time](../negatives/shared-code.md)
 - [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
 - [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
 - [Two shorter hint schedules can slow each other down](../negatives/wire-experiments.md)

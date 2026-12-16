@@ -1,0 +1,245 @@
+{
+  "assignments": 2401,
+  "best_by_time": [
+    {
+      "bits": [
+        2
+      ],
+      "cost": 6,
+      "count": 16,
+      "direct": [
+        0,
+        2
+      ]
+    },
+    {
+      "bits": [
+        3
+      ],
+      "cost": 7,
+      "count": 16,
+      "direct": [
+        2
+      ]
+    },
+    {
+      "bits": [
+        4
+      ],
+      "cost": 8,
+      "count": 96,
+      "direct": [
+        4
+      ]
+    }
+  ],
+  "best_fixed": {
+    "bits": [
+      4
+    ],
+    "cost": 24,
+    "count": 96,
+    "direct": [
+      4
+    ]
+  },
+  "best_separate": 21,
+  "best_total_by_direct": {
+    "0": 30,
+    "2": 25,
+    "4": 24
+  },
+  "by_direct": {
+    "0": 84,
+    "2": 840,
+    "4": 840
+  },
+  "delivery": {
+    "dropped_reference": [
+      "VH",
+      "VHH",
+      "VVH",
+      "VHHH",
+      "VVHH",
+      "VVVH"
+    ],
+    "explicit_restore_misses": 0,
+    "orders": [
+      "HV",
+      "VH",
+      "HHV",
+      "HVH",
+      "HVV",
+      "VHH",
+      "VHV",
+      "VVH",
+      "HHHV",
+      "HHVH",
+      "HHVV",
+      "HVHH",
+      "HVHV",
+      "HVVH",
+      "HVVV",
+      "VHHH",
+      "VHHV",
+      "VHVH",
+      "VHVV",
+      "VVHH",
+      "VVHV",
+      "VVVH"
+    ],
+    "pending_reference_misses": 0
+  },
+  "examples": {
+    "A": {
+      "bits": 2,
+      "code": [
+        "",
+        "0",
+        "",
+        "1"
+      ],
+      "direct": 2,
+      "stale_errors": [
+        0,
+        2,
+        2
+      ],
+      "times": [
+        [
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          2,
+          4,
+          2
+        ]
+      ],
+      "total": 26,
+      "totals": [
+        6,
+        8,
+        12
+      ]
+    },
+    "B": {
+      "bits": 3,
+      "code": [
+        "",
+        "0",
+        "0",
+        "1"
+      ],
+      "direct": 2,
+      "stale_errors": [
+        0,
+        0,
+        2
+      ],
+      "times": [
+        [
+          1,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          4,
+          4,
+          2
+        ]
+      ],
+      "total": 25,
+      "totals": [
+        7,
+        7,
+        11
+      ]
+    },
+    "C": {
+      "bits": 4,
+      "code": [
+        "",
+        "0",
+        "1",
+        "00"
+      ],
+      "direct": 4,
+      "stale_errors": [
+        0,
+        0,
+        0
+      ],
+      "times": [
+        [
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          3
+        ]
+      ],
+      "total": 24,
+      "totals": [
+        8,
+        8,
+        8
+      ]
+    }
+  },
+  "hint_times": [
+    1,
+    2,
+    4
+  ],
+  "labels": [
+    "",
+    "0",
+    "1",
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "stale_errors_by_time": [
+    0,
+    288,
+    2016
+  ],
+  "stale_trials_per_time": 14112,
+  "valid": 1764,
+  "values": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ]
+}

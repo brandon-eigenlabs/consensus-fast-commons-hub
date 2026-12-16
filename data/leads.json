@@ -2054,6 +2054,63 @@
         "external-validity",
         "side-information"
       ]
+    },
+    {
+      "id": "context-order",
+      "title": "Can an earlier or later hint change which value a reference means?",
+      "state": "active-lead",
+      "hypothesis": "An index into an ordered stream has a stable meaning once its position is filled. Reusing a slot, counting arrivals across a gap or choosing the latest available hint can make the same reference appear to support different votes.",
+      "test_protocol": "At one receiver reverse two updates, then reverse an update and a reference. Keep the previous instance’s entry present. Deliver an independent restore first, last and without the referenced hint. Resend identical bytes after a failed lookup. Check which earlier delivery already satisfies fairness. Repeat with different gaps at another receiver.",
+      "proof_or_resource_obligation": "Name the authenticated sender, instance, table and entry that each honest reference denotes. Prove that every successful decoding recovers the fixed vote, that a later update cannot reinterpret counted evidence and that a repeated restore adds no second voter. Explain how the protocol progresses if a faulty sender withholds an entry.",
+      "stop_criteria": "Stop if an old slot can satisfy a new reference, a receipt count can skip an entry, the proof needs a fresh delivery of identical bytes or a faulty sender must complete a table.",
+      "cites": [
+        "rohc-order",
+        "qpack",
+        "informed-marking",
+        "zero-error-side"
+      ],
+      "submissions": [
+        "a7704e29-d183-46ae-b539-839828315704",
+        "53cca95d-b832-4816-9b57-3e5bf3804b00",
+        "505094bd-b3fb-4253-8398-f8b06f015c7c",
+        "cec3ed03-fe73-40a7-b2cf-f38f0c55750f"
+      ],
+      "concepts": [
+        "context-synchronization",
+        "blocked-decoding",
+        "hint-streaming",
+        "deferred-vote",
+        "receipt-evidence"
+      ]
+    },
+    {
+      "id": "usable-vote",
+      "title": "Which sender benefits from the shortest representation?",
+      "state": "active-lead",
+      "hypothesis": "Making one message shorter can help a different receiver, leave a reference waiting for the same entry or increase the length of another message. The time when the vote becomes usable can differ from its arrival time.",
+      "test_protocol": "For each sender, compare the same openings under unchanged encoding, a reversible opcode exchange and an independently decodable vote. Hold the mark fixed. Repeat with the mark changed at the same width. Log the previous entry, vote, restore and acknowledgment at every receiver. Recompute the maximum after each change.",
+      "proof_or_resource_obligation": "Show that every displaced opcode still has an inverse chosen from authenticated information. State exactly which variant changes the need for earlier context. Compare transmitted bytes, installation times, first usable votes and last returns separately, including losses as well as gains.",
+      "stop_criteria": "Stop if the apparent saving relies on a noninvertible code, counts an unresolved vote, changes two variables without controls or measures only a sender’s upload completion.",
+      "cites": [
+        "qpack",
+        "instantaneous-coding",
+        "burst-recovery",
+        "informed-marking"
+      ],
+      "submissions": [
+        "cec3ed03-fe73-40a7-b2cf-f38f0c55750f",
+        "62127452-f43a-4ced-ab2b-e6d071ab7f92",
+        "4629e43b-63c0-4669-bf3b-9926b899825b",
+        "6e19a967-1e75-42f9-b3dc-4400a8814054"
+      ],
+      "concepts": [
+        "blocked-decoding",
+        "context-synchronization",
+        "wire-encoding",
+        "paired-comparison",
+        "event-order",
+        "ack-binding"
+      ]
     }
   ]
 }

@@ -325,7 +325,7 @@ Earlier work · [`bbb5a798`](submissions.md#s-bbb5a798)
 
 **Test** — Measure the last useful hint against the next vote at the busiest recipient.
 
-[Fast path](concepts.md#fast-path) · [Hint streaming](concepts.md#hint-streaming) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Side information](concepts.md#side-information) · [Singleton preimage](concepts.md#singleton-preimage) · [Wire encoding](concepts.md#wire-encoding)
+[Blocked decoding](concepts.md#blocked-decoding) · [Context synchronization](concepts.md#context-synchronization) · [Fast path](concepts.md#fast-path) · [Hint streaming](concepts.md#hint-streaming) · [Probabilistic liveness](concepts.md#probabilistic-liveness) · [Side information](concepts.md#side-information) · [Singleton preimage](concepts.md#singleton-preimage) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`5818a4c9`](submissions.md#s-5818a4c9)
 
@@ -363,7 +363,7 @@ Followed by · [`a7704e29`](submissions.md#s-a7704e29) · [`ee64fa09`](submissio
 
 **Test** — Audit every short reference against the exact sender state that justified it.
 
-[Binding](concepts.md#binding) · [Equivocation](concepts.md#equivocation) · [External validity](concepts.md#external-validity) · [Hint streaming](concepts.md#hint-streaming) · [Side information](concepts.md#side-information) · [Split brain](concepts.md#split-brain) · [Wire encoding](concepts.md#wire-encoding)
+[Binding](concepts.md#binding) · [Context synchronization](concepts.md#context-synchronization) · [Equivocation](concepts.md#equivocation) · [External validity](concepts.md#external-validity) · [Hint streaming](concepts.md#hint-streaming) · [Side information](concepts.md#side-information) · [Split brain](concepts.md#split-brain) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`53cca95d`](submissions.md#s-53cca95d) · [`19dc647e`](submissions.md#s-19dc647e)
 
@@ -1336,7 +1336,7 @@ Followed by · [`799d28ca`](submissions.md#s-799d28ca)
 
 **Test** — Compare the public execution records under the same designated pair. Identify six shorter withholding executions against Quad and check whether the slowest execution changed.
 
-[Ack binding](concepts.md#ack-binding) · [Adoption](concepts.md#adoption) · [Backup switch](concepts.md#backup-switch) · [Binding](concepts.md#binding) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Quorum certificates](concepts.md#quorum-certificates) · [Rank ordering](concepts.md#rank-ordering) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
+[Ack binding](concepts.md#ack-binding) · [Adoption](concepts.md#adoption) · [Backup switch](concepts.md#backup-switch) · [Binding](concepts.md#binding) · [Context synchronization](concepts.md#context-synchronization) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Quorum certificates](concepts.md#quorum-certificates) · [Rank ordering](concepts.md#rank-ordering) · [Recovery evidence](concepts.md#recovery-evidence) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`48487466`](submissions.md#s-48487466) · [`69b6e091`](submissions.md#s-69b6e091) · [`28602efb`](submissions.md#s-28602efb)
 
@@ -1524,7 +1524,7 @@ Followed by · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissio
 
 **Test** — Use three cases for a terminal report from another follower. It can be absent, neutral or explicitly marked. Count which pairs still permit recovery of a dissenting value after a shortcut.
 
-[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Decision dependent communication](concepts.md#decision-dependent-communication) · [Deferred vote](concepts.md#deferred-vote) · [Delayed correction](concepts.md#delayed-correction) · [Equivocation](concepts.md#equivocation) · [Excluded fault](concepts.md#excluded-fault) · [Joint binding](concepts.md#joint-binding) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Silence](concepts.md#silence) · [Validation spread](concepts.md#validation-spread) · [Wire encoding](concepts.md#wire-encoding)
+[Adoption](concepts.md#adoption) · [Binding](concepts.md#binding) · [Blocked decoding](concepts.md#blocked-decoding) · [Causal paths](concepts.md#causal-paths) · [Decision dependent communication](concepts.md#decision-dependent-communication) · [Deferred vote](concepts.md#deferred-vote) · [Delayed correction](concepts.md#delayed-correction) · [Equivocation](concepts.md#equivocation) · [Excluded fault](concepts.md#excluded-fault) · [Joint binding](concepts.md#joint-binding) · [Neutral report](concepts.md#neutral-report) · [Paired comparison](concepts.md#paired-comparison) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Silence](concepts.md#silence) · [Validation spread](concepts.md#validation-spread) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`5f1975e5`](submissions.md#s-5f1975e5) · [`a7704e29`](submissions.md#s-a7704e29) · [`6e19a967`](submissions.md#s-6e19a967)
 
@@ -1636,7 +1636,7 @@ Followed by · [`01d52cd0`](submissions.md#s-01d52cd0)
 
 **Test** — Hold release times fixed. Test each code change with and without the marked retransmission. Check the inverse mapping on displaced payloads and record which packet reaches the last receiver first.
 
-[Binding](concepts.md#binding) · [Deferred vote](concepts.md#deferred-vote) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Wire encoding](concepts.md#wire-encoding)
+[Binding](concepts.md#binding) · [Blocked decoding](concepts.md#blocked-decoding) · [Context synchronization](concepts.md#context-synchronization) · [Deferred vote](concepts.md#deferred-vote) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635)
 
@@ -1655,7 +1655,7 @@ Followed by · [`42bb3623`](submissions.md#s-42bb3623)
 
 **Test** — Compare all four assignments on the same openings. Which sender supplies the last required acknowledgment when a backup vote gets shorter but the same sender’s acknowledgment grows?
 
-[Binding](concepts.md#binding) · [Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Wire encoding](concepts.md#wire-encoding)
+[Binding](concepts.md#binding) · [Blocked decoding](concepts.md#blocked-decoding) · [Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`418b1908`](submissions.md#s-418b1908) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`6cdb044e`](submissions.md#s-6cdb044e)
 

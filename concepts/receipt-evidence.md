@@ -4,7 +4,7 @@ title: "Evidence of receipt"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["cheap-paxos", "fire", "bythos", "frugal", "sequence", "bracha-dolev", "matching-set", "code-core"]
+cites: ["cheap-paxos", "fire", "bythos", "frugal", "sequence", "bracha-dolev", "matching-set", "code-core", "qpack"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -19,10 +19,13 @@ relations:
   - { rel: related, target: concepts/retained-evidence.md }
   - { rel: related, target: concepts/origin-evidence.md }
   - { rel: related, target: concepts/implicit-evidence.md }
+  - { rel: related, target: concepts/context-synchronization.md }
   - { rel: motivates, target: leads/local-signer.md }
   - { rel: motivates, target: leads/vote-before-receipt.md }
   - { rel: motivates, target: leads/omitted-peer-evidence.md }
   - { rel: motivates, target: leads/identify-relay.md }
+  - { rel: motivates, target: leads/context-order.md }
+  - { rel: related, target: negatives/discarded-reference.md }
   - { rel: related, target: negatives/fixed-relay.md }
   - { rel: related, target: negatives/predict-sixth.md }
   - { rel: related, target: negatives/omit-voter.md }
@@ -48,8 +51,11 @@ If the same vote and acknowledgment arrive at 6 either way, how can 6 tell which
 - [What evidence replaces the sixth peer’s response?](../leads/omitted-peer-evidence.md)
 - [Must a receiver identify the honest relay?](../leads/identify-relay.md)
 
+[All related entries in the concept index](../concepts.md#receipt-evidence)
+
 ## Counterexamples and limits
 
+- [Repeating a packet may leave a vote unusable](../negatives/discarded-reference.md)
 - [Three relays need not name a particular honest sender](../negatives/fixed-relay.md)
 - [One favorable prediction rarely covers all 21 runs](../negatives/predict-sixth.md)
 - [Ordinary use must retain the designated voter](../negatives/omit-voter.md)
@@ -74,4 +80,4 @@ If the same vote and acknowledgment arrive at 6 either way, how can 6 tell which
 
 ## Nearby concepts
 
-[Order of local events](../concepts/event-order.md) · [Causal paths](../concepts/causal-paths.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md)
+[Order of local events](../concepts/event-order.md) · [Causal paths](../concepts/causal-paths.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md) · [Context synchronization](../concepts/context-synchronization.md)

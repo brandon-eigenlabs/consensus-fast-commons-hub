@@ -4,7 +4,7 @@ title: "Wire encoding"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["hash-ext", "locher-broadcast", "graded-dispersal", "abel", "reed-solomon", "cool", "balanced-brb", "coded-brb-benchmark", "sbft", "adaptive-mvba", "zero-error-side", "index-coding", "optimal-exchange", "deterministic-sketch", "promise-equality", "covering-bound", "enumerative", "finite-lossless", "minicast", "bft-forensics", "sequence", "bracha-dolev", "statistical-equality"]
+cites: ["hash-ext", "locher-broadcast", "graded-dispersal", "abel", "reed-solomon", "cool", "balanced-brb", "coded-brb-benchmark", "sbft", "adaptive-mvba", "zero-error-side", "index-coding", "optimal-exchange", "deterministic-sketch", "promise-equality", "covering-bound", "enumerative", "finite-lossless", "minicast", "bft-forensics", "sequence", "bracha-dolev", "statistical-equality", "rohc-order", "informed-marking", "instantaneous-coding"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -69,6 +69,8 @@ relations:
   - { rel: motivates, target: leads/switch-ack-binding.md }
   - { rel: motivates, target: leads/three-groups.md }
   - { rel: motivates, target: leads/restore-price.md }
+  - { rel: motivates, target: leads/usable-vote.md }
+  - { rel: related, target: negatives/shared-code.md }
   - { rel: related, target: negatives/empty-vote.md }
   - { rel: related, target: negatives/unbound-origin.md }
   - { rel: related, target: negatives/binding.md }
@@ -98,6 +100,7 @@ If a compact shape is already occupied, how does its original payload round-trip
 
 ## Counterexamples and limits
 
+- [The most compact uniform code can cost more time](../negatives/shared-code.md)
 - [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
 - [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
 - [One final byte cannot identify every fresh value](../negatives/binding.md)

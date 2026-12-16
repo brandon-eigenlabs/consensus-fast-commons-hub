@@ -4,7 +4,7 @@ title: "Causal paths"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["reliable-cone", "disjoint-belief", "action-preconditions", "null-messages", "unbeatable", "lamport-bounds", "easy-proofs", "mergeable-executions", "cheap-paxos", "fire", "bythos"]
+cites: ["reliable-cone", "disjoint-belief", "action-preconditions", "null-messages", "unbeatable", "lamport-bounds", "easy-proofs", "mergeable-executions", "cheap-paxos", "fire", "bythos", "informed-marking", "burst-recovery"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -23,6 +23,7 @@ relations:
   - { rel: related, target: concepts/relay-threshold.md }
   - { rel: related, target: concepts/execution-merging.md }
   - { rel: related, target: concepts/receipt-evidence.md }
+  - { rel: related, target: concepts/blocked-decoding.md }
   - { rel: motivates, target: leads/queue-depth.md }
   - { rel: motivates, target: leads/backup-missing.md }
   - { rel: motivates, target: leads/skip-handler.md }
@@ -84,4 +85,4 @@ Which earlier message changes a vote at the next checkpoint?
 
 ## Nearby concepts
 
-[Hidden paths](../concepts/hidden-paths.md) · [Message delays](../concepts/communication-depth.md) · [Local knowledge](../concepts/local-knowledge.md) · [Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Silence and null messages](../concepts/silence.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Merging executions](../concepts/execution-merging.md) · [Evidence of receipt](../concepts/receipt-evidence.md)
+[Hidden paths](../concepts/hidden-paths.md) · [Message delays](../concepts/communication-depth.md) · [Local knowledge](../concepts/local-knowledge.md) · [Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Silence and null messages](../concepts/silence.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Merging executions](../concepts/execution-merging.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Blocked decoding](../concepts/blocked-decoding.md)
