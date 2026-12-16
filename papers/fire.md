@@ -16,6 +16,7 @@ relations:
   - { rel: related, target: concepts/receipt-evidence.md }
   - { rel: motivates, target: leads/local-signer.md }
   - { rel: motivates, target: leads/vote-before-receipt.md }
+  - { rel: motivates, target: leads/identify-relay.md }
 ---
 
 # Fire!
@@ -46,6 +47,7 @@ The paper allows faults that corrupt an agent’s perception and defines belief 
 
 - [Which participant can rely on its own vote?](../leads/local-signer.md)
 - [Which packet arrived before the acknowledgment?](../leads/vote-before-receipt.md)
+- [Must a receiver identify the honest relay?](../leads/identify-relay.md)
 
 ## Concepts
 

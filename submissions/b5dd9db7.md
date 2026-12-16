@@ -39,7 +39,8 @@ relations:
   - { rel: related, target: submissions/5f1975e5.md }
   - { rel: related, target: submissions/19dc647e.md }
   - { rel: related, target: submissions/ee64fa09.md }
-  - { rel: related, target: submissions/c86367bb.md }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
 ---
 
 # Stagger the sharing and shorten two different reports · b5dd9db7
@@ -123,7 +124,7 @@ These links trace the editorial comparison or influence identified in the study.
 
 **Full UUID** · [66b5ac53](../submissions/66b5ac53.md)
 
-**Eight-character reference** · [6e19a967](../submissions/6e19a967.md) · [48487466](../submissions/48487466.md) · [69b6e091](../submissions/69b6e091.md) · [0b3c1c09](../submissions/0b3c1c09.md) · [7922cfab](../submissions/7922cfab.md) · [222424fb](../submissions/222424fb.md) · [531e11b1](../submissions/531e11b1.md) · [0dc2c432](../submissions/0dc2c432.md) · [ac2d77a2](../submissions/ac2d77a2.md) · [6cdb044e](../submissions/6cdb044e.md) · [3f2d46fd](../submissions/3f2d46fd.md) · [fb797c53](../submissions/fb797c53.md) · [597055b7](../submissions/597055b7.md) · [a9f60be6](../submissions/a9f60be6.md) · [8fabf5dd](../submissions/8fabf5dd.md) · [5f1975e5](../submissions/5f1975e5.md) · [19dc647e](../submissions/19dc647e.md) · [ee64fa09](../submissions/ee64fa09.md) · [c86367bb](../submissions/c86367bb.md)
+**Eight-character reference** · [6e19a967](../submissions/6e19a967.md) · [48487466](../submissions/48487466.md) · [69b6e091](../submissions/69b6e091.md) · [0b3c1c09](../submissions/0b3c1c09.md) · [7922cfab](../submissions/7922cfab.md) · [222424fb](../submissions/222424fb.md) · [531e11b1](../submissions/531e11b1.md) · [0dc2c432](../submissions/0dc2c432.md) · [ac2d77a2](../submissions/ac2d77a2.md) · [6cdb044e](../submissions/6cdb044e.md) · [3f2d46fd](../submissions/3f2d46fd.md) · [fb797c53](../submissions/fb797c53.md) · [597055b7](../submissions/597055b7.md) · [a9f60be6](../submissions/a9f60be6.md) · [8fabf5dd](../submissions/8fabf5dd.md) · [5f1975e5](../submissions/5f1975e5.md) · [19dc647e](../submissions/19dc647e.md) · [ee64fa09](../submissions/ee64fa09.md) · [c86367bb](../index.md#s-c86367bb)
 
 A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
 

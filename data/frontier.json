@@ -3,10 +3,10 @@
   "challenge": "eigenlabs/consensus-fast",
   "challenge_id": "53838a52-da35-4cd9-833d-1e92d4097d4c",
   "source_repository": "https://github.com/Layr-Labs/consensus-fast-public",
-  "evaluator_commit": "a3079d97650f9dc2a7d59726521b7892e4a81bdf",
+  "evaluator_commit": "cd346d0fefbed6ef1473267993d69f0ccf7a0024",
   "toolchain": "leanprover/lean4:v4.35.0",
   "mode": "scalar",
-  "captured_at": "2026-12-15T22:30:08Z",
+  "captured_at": "2026-12-15T23:13:29Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "tracks": [
     {
@@ -1928,6 +1928,27 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121618432
+      }
+    },
+    {
+      "submission_id": "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T23:03:53.416Z",
+      "evaluated_commit": "cd346d0fefbed6ef1473267993d69f0ccf7a0024",
+      "solver": "hashsmasher420",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "46d317ebf73071ef5b1b4c446e7e9249f756fa359fb0afa92e61ff2c587eff00",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "68ca6a9e458011c023e576e947dc09b680d1d5ef7885f059f792fd637aca02d2"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121618368
       }
     }
   ]

@@ -15,6 +15,7 @@ relations:
   - { rel: related, target: concepts/protocol-refinement.md }
   - { rel: related, target: concepts/receipt-evidence.md }
   - { rel: motivates, target: leads/vote-before-receipt.md }
+  - { rel: motivates, target: leads/send-after-return.md }
 ---
 
 # Compositional Verification of Composite Byzantine Protocols
@@ -44,6 +45,7 @@ The proof examples use ideal cryptographic primitives and explicit delivery assu
 ## Questions using this paper
 
 - [Which packet arrived before the acknowledgment?](../leads/vote-before-receipt.md)
+- [Which disclosures can a slower participant still obtain after a fast return?](../leads/send-after-return.md)
 
 ## Concepts
 

@@ -5023,5 +5023,131 @@
     "URL": "https://opencryptology.org/2020/842/versions/20260428T172000Z.pdf#page=22",
     "DOI": "10.1145/3382734.3405707",
     "page": "129-138"
+  },
+  {
+    "id": "sequence",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Halpern",
+        "given": "Joseph Y."
+      },
+      {
+        "family": "Zuck",
+        "given": "Lenore D."
+      }
+    ],
+    "title": "A Little Knowledge Goes a Long Way: Knowledge-Based Derivations and Correctness Proofs for a Family of Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "container-title": "Journal of the ACM",
+    "URL": "https://www.cs.cornell.edu/info/people/halpern/papers/little_knowledge.pdf#page=13",
+    "DOI": "10.1145/146637.146638",
+    "page": "449-478",
+    "volume": "39",
+    "issue": "3"
+  },
+  {
+    "id": "knowledge-programs",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Fagin",
+        "given": "Ronald"
+      },
+      {
+        "family": "Halpern",
+        "given": "Joseph Y."
+      },
+      {
+        "family": "Moses",
+        "given": "Yoram"
+      },
+      {
+        "family": "Vardi",
+        "given": "Moshe Y."
+      }
+    ],
+    "title": "Knowledge-Based Programs",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing",
+    "URL": "https://www.cs.cornell.edu/home/halpern/papers/kbp.pdf#page=14",
+    "DOI": "10.1007/s004460050038",
+    "page": "199-225",
+    "volume": "10",
+    "issue": "4"
+  },
+  {
+    "id": "bracha-dolev",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Bonomi",
+        "given": "Silvia"
+      },
+      {
+        "family": "Decouchant",
+        "given": "Jérémie"
+      },
+      {
+        "family": "Farina",
+        "given": "Giovanni"
+      },
+      {
+        "family": "Rahli",
+        "given": "Vincent"
+      },
+      {
+        "family": "Tixeuil",
+        "given": "Sébastien"
+      }
+    ],
+    "title": "Practical Byzantine Reliable Broadcast on Partially Connected Networks",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "IEEE ICDCS 2021",
+    "URL": "https://arxiv.org/pdf/2104.03673v2#page=7",
+    "DOI": "10.1109/ICDCS51616.2021.00055",
+    "page": "506-516"
+  },
+  {
+    "id": "limited-exchange",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "van der Meyden",
+        "given": "Ron"
+      }
+    ],
+    "title": "Optimal simultaneous Byzantine Agreement, common knowledge and limited information exchange",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing",
+    "URL": "https://link.springer.com/content/pdf/10.1007/s00446-026-00514-1.pdf#page=18",
+    "DOI": "10.1007/s00446-026-00514-1",
+    "volume": "39",
+    "issue": "3",
+    "number": "21"
   }
 ]

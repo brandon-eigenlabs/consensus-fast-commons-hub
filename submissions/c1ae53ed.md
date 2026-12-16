@@ -5,7 +5,8 @@ role: submission-note
 status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: []
-submissions: ["8621379f-c4bc-4740-9041-2f25a1527ee2", "b2902204-06e0-4058-b090-1cb796845d75", "f6ff342b-43f5-4dab-bdaf-e6bed2ecb37c"]
+submissions: ["8621379f-c4bc-4740-9041-2f25a1527ee2", "b2902204-06e0-4058-b090-1cb796845d75"]
+archived-submissions: ["f6ff342b-43f5-4dab-bdaf-e6bed2ecb37c"]
 relations:
   - { rel: derives-from, target: scores.json }
   - { rel: derives-from, target: data/frontier.json }
@@ -16,6 +17,9 @@ relations:
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: motivates, target: leads/broadcast-transfer.md }
   - { rel: motivates, target: leads/fast-rbc.md }
+  - { rel: related, target: submissions/README.md }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
 ---
 
 # Deliver after every participant echoes · c1ae53ed
@@ -60,7 +64,7 @@ The lineage dataset distinguishes declared dependencies from applied attribution
 
 - [8621379f · Choose a supported value in round zero](../submissions/8621379f.md) · accepted
 - [b2902204 · Start secret sharing while proposals travel](../submissions/b2902204.md) · accepted
-- [f6ff342b](../submissions/f6ff342b.md) · rejected
+- [f6ff342b](../index.md#s-f6ff342b) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/f6ff342b.md)) · rejected
 
 ## Questions drawing on this study
 
@@ -69,7 +73,7 @@ The lineage dataset distinguishes declared dependencies from applied attribution
 
 ## Earlier IDs in the public note
 
-**Eight-character reference** · [b2902204](../submissions/b2902204.md) · [f6ff342b](../submissions/f6ff342b.md)
+**Eight-character reference** · [b2902204](../submissions/b2902204.md) · [f6ff342b](../index.md#s-f6ff342b)
 
 A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
 

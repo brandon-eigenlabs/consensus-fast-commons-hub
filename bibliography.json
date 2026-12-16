@@ -3893,5 +3893,109 @@
     "relevance": "For a fast path that fixes a group or a reference before learning the value, separate reconstruction from permission to return. Identify one honest proposal or validation that triggers eventual validation by all honest parties. A node still needs its own validation at return time.",
     "limitation": "The algorithm uses a common predicate and allows negligible failure. A failed local test here may mean that a validation event is delayed. Skipping to another candidate on that evidence could split honest parties after one has already returned.",
     "checked": "2026-12-15"
+  },
+  {
+    "id": "sequence",
+    "title": "A Little Knowledge Goes a Long Way: Knowledge-Based Derivations and Correctness Proofs for a Family of Protocols",
+    "authors": [
+      "Joseph Y. Halpern",
+      "Lenore D. Zuck"
+    ],
+    "year": 1992,
+    "venue": "Journal of the ACM 39(3)",
+    "doi": "10.1145/146637.146638",
+    "url": "https://www.cs.cornell.edu/info/people/halpern/papers/little_knowledge.pdf#page=13",
+    "concepts": [
+      "wire-encoding",
+      "local-knowledge",
+      "receipt-evidence",
+      "ack-binding",
+      "protocol-refinement",
+      "network-assumptions",
+      "implicit-evidence"
+    ],
+    "locator": "Journal of the ACM 39(3), pp. 449–478. In the author copy see Figures 2 and 3 and Theorems 3.2 and 3.3 on PDF pp. 12–14, then §4.3 and Lemmas 4.7–4.9 on PDF pp. 19–21.",
+    "result": "In one protocol the receiver sends the index of the next item it needs. Another version uses parity. The indexed version allows reordering. The proof for the parity version uses preserved message order to match each finite run prefix to the corresponding indexed behavior. Progress requires fairness.",
+    "relevance": "For a compact acknowledgment, list which honest send actions it can represent. Delay the corresponding positive vote, mark or row until after the acknowledgment. Which other facts let the receiver interpret the short payload without relying on arrival order?",
+    "limitation": "The paper studies a sequence on a channel with loss, duplication and detectable corruption. The protocol endpoints follow their programs. Neither its ordering assumption nor its conclusions about the number of message types for an unbounded stream apply directly to one-shot Byzantine consensus.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "knowledge-programs",
+    "title": "Knowledge-Based Programs",
+    "authors": [
+      "Ronald Fagin",
+      "Joseph Y. Halpern",
+      "Yoram Moses",
+      "Moshe Y. Vardi"
+    ],
+    "year": 1997,
+    "venue": "Distributed Computing 10(4)",
+    "doi": "10.1007/s004460050038",
+    "url": "https://www.cs.cornell.edu/home/halpern/papers/kbp.pdf#page=14",
+    "concepts": [
+      "local-knowledge",
+      "decision-conditions",
+      "protocol-refinement",
+      "verification",
+      "implicit-evidence"
+    ],
+    "locator": "Distributed Computing 10(4), pp. 199–225. See §3 on PDF pp. 13–14 of the author copy and Example 4.1 on PDF pp. 15–16.",
+    "result": "An interpreted system represents a knowledge-based program if evaluating its knowledge tests in that system produces a protocol that generates the same system. In Example 4.1 an agent sets a bit if it knows the bit will eventually be set. Both immediate action and perpetual inaction can satisfy that program.",
+    "relevance": "Replace “acknowledge when the rest will recover” by an explicit test of received messages. Prove what follows every time the test succeeds. Give recovery a separate progress proof that does not presuppose the acknowledgment being justified.",
+    "limitation": "The example uses one agent and a future condition. It gives no fault threshold. Proving a local test sufficient for a safe action leaves open whether some other state also permits that action.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "bracha-dolev",
+    "title": "Practical Byzantine Reliable Broadcast on Partially Connected Networks",
+    "authors": [
+      "Silvia Bonomi",
+      "Jérémie Decouchant",
+      "Giovanni Farina",
+      "Vincent Rahli",
+      "Sébastien Tixeuil"
+    ],
+    "year": 2021,
+    "venue": "IEEE ICDCS 2021",
+    "doi": "10.1109/ICDCS51616.2021.00055",
+    "url": "https://arxiv.org/pdf/2104.03673v2#page=7",
+    "concepts": [
+      "reliable-broadcast",
+      "receipt-evidence",
+      "event-order",
+      "wire-encoding",
+      "relay-threshold",
+      "implicit-evidence"
+    ],
+    "locator": "ICDCS 2021, pp. 506–516. In the extended version v2 see §3 on p. 3, MD.2 on p. 4, MBD.3 and MBD.4 on pp. 6–7 and Algorithm 3, lines 1–15, on p. 7.",
+    "result": "Delivering an ECHO can trigger a participant’s own READY. The sender can combine the forwarded ECHO and its READY in one packet. Algorithm 3 updates the two path records separately and tests delivery separately before acting on either message.",
+    "relevance": "For one compact reply, distinguish the sender’s own commitment from an assertion about what that sender received. Identify exactly which earlier message, local check and honesty assumption support each inference. The receiver may be able to use one inference before the other.",
+    "limitation": "The combined packet names both roles and supports routing on a partially connected network. ConsensusFast authenticates the immediate sender. A report about a third party can supply evidence only through the protocol’s own checks and fault assumptions.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "limited-exchange",
+    "title": "Optimal simultaneous Byzantine Agreement, common knowledge and limited information exchange",
+    "authors": [
+      "Ron van der Meyden"
+    ],
+    "year": 2026,
+    "venue": "Distributed Computing 39(3), article 21",
+    "doi": "10.1007/s00446-026-00514-1",
+    "url": "https://link.springer.com/content/pdf/10.1007/s00446-026-00514-1.pdf#page=18",
+    "concepts": [
+      "event-order",
+      "local-knowledge",
+      "decision-conditions",
+      "network-assumptions",
+      "probabilistic-liveness",
+      "decision-dependent-communication"
+    ],
+    "locator": "Distributed Computing 39(3), article 21. See Definitions 1 and 2 on p. 14, Theorems 15 and 18 on pp. 15 and 17, the §8 counterexample on pp. 18–21 and the discussion on p. 23.",
+    "result": "In a synchronous example with four agents and up to three agents with sending omissions, a deciding agent sends only a heartbeat. When agent 1 instead waits and shares what it knows about faults, the sole nonfaulty agent decides in round 3. With the earlier decision at 1, the nonfaulty agent decides later.",
+    "relevance": "Delay one receiver until another has returned. Identify the exact transition that still transmits the full state a slower participant needs. When comparing protocols, check how the early return changes what other participants can learn.",
+    "limitation": "The example bounds faulty agents and restricts them to sending omissions. It concerns simultaneous decisions and assumes predictable actions even by faulty agents. Its ordering of decision times gives no latency theorem for asynchronous Byzantine consensus.",
+    "checked": "2026-12-15"
   }
 ]

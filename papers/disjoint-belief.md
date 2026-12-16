@@ -14,6 +14,7 @@ relations:
   - { rel: related, target: concepts/causal-paths.md }
   - { rel: motivates, target: leads/backup-missing.md }
   - { rel: motivates, target: leads/four-replies.md }
+  - { rel: motivates, target: leads/identify-relay.md }
 ---
 
 # A Sufficient Condition for Gaining Belief in Byzantine Fault-Tolerant Distributed Systems
@@ -44,6 +45,7 @@ An absent or slow packet alone gives no warrant to subtract its sender from the 
 
 - [Can a reply exclude a rival without hearing the last voter?](../leads/backup-missing.md)
 - [Can one remote observer return with only four confirmations?](../leads/four-replies.md)
+- [Must a receiver identify the honest relay?](../leads/identify-relay.md)
 
 ## Concepts
 

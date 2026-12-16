@@ -4,7 +4,7 @@ title: "Wire encoding"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["hash-ext", "locher-broadcast", "graded-dispersal", "abel", "reed-solomon", "cool", "balanced-brb", "coded-brb-benchmark", "sbft", "adaptive-mvba", "zero-error-side", "index-coding", "optimal-exchange", "deterministic-sketch", "promise-equality", "covering-bound", "enumerative", "finite-lossless", "minicast", "bft-forensics"]
+cites: ["hash-ext", "locher-broadcast", "graded-dispersal", "abel", "reed-solomon", "cool", "balanced-brb", "coded-brb-benchmark", "sbft", "adaptive-mvba", "zero-error-side", "index-coding", "optimal-exchange", "deterministic-sketch", "promise-equality", "covering-bound", "enumerative", "finite-lossless", "minicast", "bft-forensics", "sequence", "bracha-dolev"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -55,6 +55,7 @@ relations:
   - { rel: related, target: concepts/covering-design.md }
   - { rel: related, target: concepts/ack-binding.md }
   - { rel: related, target: concepts/deferred-vote.md }
+  - { rel: related, target: concepts/implicit-evidence.md }
   - { rel: motivates, target: leads/hint-break-even.md }
   - { rel: motivates, target: leads/one-extra-event.md }
   - { rel: motivates, target: leads/collision.md }
@@ -123,4 +124,4 @@ If a compact shape is already occupied, how does its original payload round-trip
 
 ## Nearby concepts
 
-[Hint streams](../concepts/hint-streaming.md) · [External validity](../concepts/external-validity.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Side information](../concepts/side-information.md) · [Document exchange](../concepts/document-exchange.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Deferred votes](../concepts/deferred-vote.md)
+[Hint streams](../concepts/hint-streaming.md) · [External validity](../concepts/external-validity.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Side information](../concepts/side-information.md) · [Document exchange](../concepts/document-exchange.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Deferred votes](../concepts/deferred-vote.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md)

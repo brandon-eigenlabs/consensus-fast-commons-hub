@@ -1,6 +1,6 @@
 {
   "benchmark": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
-  "captured_at": "2026-12-15T22:30:08Z",
+  "captured_at": "2026-12-15T23:13:29Z",
   "scope": "Source digest reconstructed from the submission subtree of the named revision. The original evaluation commit may be unavailable.",
   "pins": {
     "b2902204-06e0-4058-b090-1cb796845d75": {
@@ -457,6 +457,11 @@
       "commit": "a3079d97650f9dc2a7d59726521b7892e4a81bdf",
       "source": "submissionCommitSha",
       "submission_sha256": "26f77b9ecab71ae93c3612caa224834d9024be2386de442510dbb6f25b3b8521"
+    },
+    "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c": {
+      "commit": "cd346d0fefbed6ef1473267993d69f0ccf7a0024",
+      "source": "submissionCommitSha",
+      "submission_sha256": "68ca6a9e458011c023e576e947dc09b680d1d5ef7885f059f792fd637aca02d2"
     }
   },
   "excluded_accepted": {

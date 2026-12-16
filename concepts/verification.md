@@ -4,7 +4,7 @@ title: "Lean certificate and replay"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["revisiting-binary-consensus", "round-rigid-verification", "connected-consensus", "finite-counter-verification", "supported-broadcast", "suredistrib", "hydrozoan", "relaxed-paxos", "compile-neq", "threshold-decomposition", "paxos-epr", "verified-stellar", "holistic-verification", "quorum-trees", "velisarios", "bythos", "asphalion"]
+cites: ["revisiting-binary-consensus", "round-rigid-verification", "connected-consensus", "finite-counter-verification", "supported-broadcast", "suredistrib", "hydrozoan", "relaxed-paxos", "compile-neq", "threshold-decomposition", "paxos-epr", "verified-stellar", "holistic-verification", "quorum-trees", "velisarios", "bythos", "asphalion", "knowledge-programs"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

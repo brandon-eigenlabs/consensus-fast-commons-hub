@@ -12,6 +12,7 @@ relations:
   - { rel: related, target: submissions/0b3c1c09.md }
   - { rel: related, target: submissions/66b5ac53.md }
   - { rel: related, target: submissions/6e19a967.md }
+  - { rel: related, target: submissions/01d52cd0.md }
   - { rel: related, target: concepts/decision-conditions.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/recovery-evidence.md }
@@ -49,6 +50,7 @@ Can two peers keep their backup reports and still acknowledge a different value?
 - [0b3c1c09 · Certify five participants with a mix of votes and rows](../submissions/0b3c1c09.md) · accepted
 - [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
 - [6e19a967 · Four prefixes and a vote across two rosters](../submissions/6e19a967.md) · rejected
+- [01d52cd0 · Relay can stop after three compact acknowledgments](../submissions/01d52cd0.md) · accepted
 
 ## Papers
 

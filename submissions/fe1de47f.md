@@ -6,6 +6,7 @@ status: unaccepted-lead
 licence: LicenseRef-No-Additional-Grant
 cites: []
 submissions: []
+archived-cites: ["90900dcc"]
 relations:
   - { rel: derives-from, target: scores.json }
   - { rel: derives-from, target: studies.json }
@@ -15,10 +16,13 @@ relations:
   - { rel: related, target: concepts/rank-ordering.md }
   - { rel: related, target: concepts/confusability.md }
   - { rel: related, target: concepts/binding.md }
-  - { rel: cites, target: submissions/90900dcc.md }
   - { rel: motivates, target: leads/coordinate-binding.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
   - { rel: motivates, target: leads/final-code.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
 ---
 
 # Look up a proposal by four bytes and vote for the full value · fe1de47f
@@ -63,7 +67,7 @@ Construct a pair with the same first four bytes. Give observers opposite validat
 
 These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
 
-- [90900dcc](../submissions/90900dcc.md) · accepted
+- [90900dcc](../index.md#s-90900dcc) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/90900dcc.md)) · accepted
 
 ## Questions drawing on this study
 
@@ -73,7 +77,7 @@ These links trace the editorial comparison or influence identified in the study.
 
 ## Earlier IDs in the public note
 
-**Full UUID** · [90900dcc](../submissions/90900dcc.md)
+**Full UUID** · [90900dcc](../index.md#s-90900dcc)
 
 A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
 

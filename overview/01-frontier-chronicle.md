@@ -55,3 +55,7 @@ The same report from 5 and the same five votes can lead 3 and 6 to [different co
 ## Which evidence has to survive a return?
 
 A six-vote decision can leave [two conflicting possibilities](../counts.md#threshold) in a later set of five reports. A [direct advertisement](../counts.md#direct) tells the receiver when an additional honest reporter must exist. The [three executions](../two-flights.md#example) ask whether a single receiver can return in two flights while hearing from only four peers. The answer depends on which local observations the other honest parties can repeat. [Compare the guarantees required in earlier work](../recovery-reading.md#delays).
+
+## When can an acknowledgment stand for two observations?
+
+[Three acknowledgers](../three-relays.md#groups) can leave a switched voter free to return before a fourth reply. Their compact messages have to mean the right thing. Try [which witness is honest](../relay-facts.md#three), [take away one reply](../relay-conflict.md#example), or compare [earlier work on messages interpreted in context](../relay-reading.md#readings). A [paired timing experiment](../relay-model.md#results) measures whether the earlier local choice changes the last honest decision.

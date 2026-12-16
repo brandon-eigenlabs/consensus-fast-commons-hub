@@ -4,6 +4,15 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 023 · What a short acknowledgment proves
+
+- [Try three relays](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/023/#relay) in a seven-participant execution. Exactly one of the three may be honest and the [witness can change](relay-facts.md#three) between histories. [Two quorums](three-relays.md#groups) turn that fact into an argument about a different vote.
+- [Check the sender’s branch](relay-reading.md#sender) against work on [knowledge](papers.md#knowledge-programs), [sequence numbers](papers.md#sequence), [partial exchanges](papers.md#limited-exchange) and [reliable broadcast](papers.md#bracha-dolev). A different honest branch producing the same packet could invalidate the inference.
+- [Take away one confirmation](relay-conflict.md#example), [replay a stale vote](relay-conflict.md#stale) or [omit a mark](omissions.md#marks). Each affects a different step of the argument.
+- [Reproduce nine timing comparisons](relay-model.md#repeat) using the supplied source and logs. A fast local return affects the score only when it changes a maximum.
+- [Relay](submissions.md#s-01d52cd0) scored 121,618,368 ns, 64 ns faster than Triangle. The official score measures the combined changes.
+- The [ledger](index.md) covers 350 submissions through 23:13 UTC on 15 December 2026. The current leader is [01d52cd0](index.md#s-01d52cd0) at 121,618,368 ns.
+
 ## Edition 022 · Recovering a possible decision
 
 - [Vary five reports](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/022/#recover) from a possible six-vote decision. Count how many prior values still fit and [why a fault outside matters](counts.md#threshold). With a [direct primary advertisement](counts.md#direct), a conflict can justify waiting. [Without one](counts.md#absent), a sixth report might never arrive.

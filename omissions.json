@@ -1,0 +1,18 @@
+{
+  "outside_votes": {
+    "direct_or_relayed_patterns": 3360,
+    "disclosure_cases": 64680,
+    "possible_contrary_sets": 420
+  },
+  "three_marks": {
+    "honest_primary_binds": 960,
+    "new_guard_applies": 496,
+    "ordinary_comparisons": 1848,
+    "shared_honest_mark": 392
+  },
+  "exact_groups": {
+    "compatible_disagreements": 0,
+    "paired_assignments": 50460,
+    "support_and_cut_triples": 4410
+  }
+}

@@ -4,7 +4,7 @@ title: "Evidence of receipt"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["cheap-paxos", "fire", "bythos", "frugal"]
+cites: ["cheap-paxos", "fire", "bythos", "frugal", "sequence", "bracha-dolev"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -12,14 +12,18 @@ relations:
   - { rel: related, target: submissions/505094bd.md }
   - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: submissions/4629e43b.md }
+  - { rel: related, target: submissions/01d52cd0.md }
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/causal-paths.md }
   - { rel: related, target: concepts/ack-binding.md }
   - { rel: related, target: concepts/retained-evidence.md }
   - { rel: related, target: concepts/origin-evidence.md }
+  - { rel: related, target: concepts/implicit-evidence.md }
   - { rel: motivates, target: leads/local-signer.md }
   - { rel: motivates, target: leads/vote-before-receipt.md }
   - { rel: motivates, target: leads/omitted-peer-evidence.md }
+  - { rel: motivates, target: leads/identify-relay.md }
+  - { rel: related, target: negatives/fixed-relay.md }
   - { rel: related, target: negatives/predict-sixth.md }
   - { rel: related, target: negatives/omit-voter.md }
   - { rel: related, target: negatives/trust-voter.md }
@@ -42,9 +46,11 @@ If the same vote and acknowledgment arrive at 6 either way, how can 6 tell which
 - [Which participant can rely on its own vote?](../leads/local-signer.md)
 - [Which packet arrived before the acknowledgment?](../leads/vote-before-receipt.md)
 - [What evidence replaces the sixth peer’s response?](../leads/omitted-peer-evidence.md)
+- [Must a receiver identify the honest relay?](../leads/identify-relay.md)
 
 ## Counterexamples and limits
 
+- [Three relays need not name a particular honest sender](../negatives/fixed-relay.md)
 - [One favorable prediction rarely covers all 21 runs](../negatives/predict-sixth.md)
 - [Ordinary use must retain the designated voter](../negatives/omit-voter.md)
 - [Another receiver cannot assume the voter is honest](../negatives/trust-voter.md)
@@ -54,6 +60,7 @@ If the same vote and acknowledgment arrive at 6 either way, how can 6 tell which
 - [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
 - [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
 - [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
+- [01d52cd0 · Relay can stop after three compact acknowledgments](../submissions/01d52cd0.md) · accepted
 
 ## Papers
 
@@ -61,7 +68,10 @@ If the same vote and acknowledgment arrive at 6 either way, how can 6 tell which
 - [Fire!](../papers/fire.md) (2021)
 - [Compositional Verification of Composite Byzantine Protocols](../papers/bythos.md) (2024)
 - [Frugal Byzantine Computing](../papers/frugal.md) (2021)
+- [A Little Knowledge Goes a Long Way: Knowledge-Based Derivations and Correctness Proofs for a Family of Protocols](../papers/sequence.md) (1992)
+
+[All related entries in the concept index](../concepts.md#receipt-evidence)
 
 ## Nearby concepts
 
-[Order of local events](../concepts/event-order.md) · [Causal paths](../concepts/causal-paths.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Evidence of origin](../concepts/origin-evidence.md)
+[Order of local events](../concepts/event-order.md) · [Causal paths](../concepts/causal-paths.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md)

@@ -4,7 +4,7 @@ title: "Protocol refinement"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["paxos-epr", "verified-stellar", "holistic-verification", "quorum-trees", "reconfigurable-quorums", "abstract-bft", "velisarios", "bythos", "ckps", "dumbo-mvba"]
+cites: ["paxos-epr", "verified-stellar", "holistic-verification", "quorum-trees", "reconfigurable-quorums", "abstract-bft", "velisarios", "bythos", "ckps", "dumbo-mvba", "sequence", "knowledge-programs"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }

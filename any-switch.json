@@ -1,0 +1,13 @@
+{
+  "safety": {
+    "admissible_choices": 550,
+    "alternative_support_checks": 2100,
+    "correction_checks": 600,
+    "possible_dead_witnesses": 60,
+    "state_sets": 11550
+  },
+  "progress": {
+    "patterns_needing_commit_instead_of_raw": 19320,
+    "witness_patterns": 28728
+  }
+}

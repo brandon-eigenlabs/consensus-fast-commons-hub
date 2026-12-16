@@ -21,6 +21,7 @@ relations:
   - { rel: related, target: submissions/6e19a967.md }
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/505094bd.md }
+  - { rel: related, target: submissions/01d52cd0.md }
   - { rel: related, target: concepts/quorum-certificates.md }
   - { rel: related, target: concepts/fast-path.md }
   - { rel: related, target: concepts/fallback.md }
@@ -43,6 +44,7 @@ relations:
   - { rel: related, target: concepts/origin-evidence.md }
   - { rel: related, target: concepts/tentative-ack.md }
   - { rel: related, target: concepts/recovery-threshold.md }
+  - { rel: related, target: concepts/decision-dependent-communication.md }
   - { rel: motivates, target: leads/provisional-recovery.md }
   - { rel: motivates, target: leads/roster-release.md }
   - { rel: motivates, target: leads/two-waves.md }
@@ -65,6 +67,8 @@ relations:
   - { rel: motivates, target: leads/exact-ack-group.md }
   - { rel: motivates, target: leads/vote-before-receipt.md }
   - { rel: motivates, target: leads/omitted-peer-evidence.md }
+  - { rel: motivates, target: leads/send-after-return.md }
+  - { rel: related, target: negatives/uncorrected-switch.md }
   - { rel: related, target: negatives/predict-sixth.md }
   - { rel: related, target: negatives/late-check.md }
   - { rel: related, target: negatives/cancel-overlap.md }
@@ -102,11 +106,11 @@ Can a delayed observer exclude a hidden earlier return from the reports it actua
 
 ## Counterexamples and limits
 
+- [An old vote may outlive a fast return](../negatives/uncorrected-switch.md)
 - [One favorable prediction rarely covers all 21 runs](../negatives/predict-sixth.md)
 - [Checking a deferred voter at the receiver can miss a disagreement at the sender](../negatives/late-check.md)
 - [Four cancellation requests can coexist with five endorsements](../negatives/cancel-overlap.md)
 - [A single erased vote can hide an entire earlier stage](../negatives/erased-support.md)
-- [Reports of silence do not make the missing voter an objector](../negatives/delayed-vote.md)
 
 [All related entries in the concept index](../concepts.md#recovery-evidence)
 
@@ -132,4 +136,4 @@ Can a delayed observer exclude a hidden earlier return from the reports it actua
 
 ## Nearby concepts
 
-[Decision evidence](../concepts/quorum-certificates.md) · [Optimistic decisions](../concepts/fast-path.md) · [Fallback and locks](../concepts/fallback.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum families](../concepts/quorum-families.md) · [Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Equivocation](../concepts/equivocation.md) · [Adopting a preference](../concepts/adoption.md) · [Neutral reports](../concepts/neutral-report.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Silence and null messages](../concepts/silence.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Nullification](../concepts/nullification.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md)
+[Decision evidence](../concepts/quorum-certificates.md) · [Optimistic decisions](../concepts/fast-path.md) · [Fallback and locks](../concepts/fallback.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum families](../concepts/quorum-families.md) · [Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Equivocation](../concepts/equivocation.md) · [Adopting a preference](../concepts/adoption.md) · [Neutral reports](../concepts/neutral-report.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Silence and null messages](../concepts/silence.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Nullification](../concepts/nullification.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md)

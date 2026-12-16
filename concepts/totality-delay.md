@@ -13,6 +13,7 @@ relations:
   - { rel: related, target: concepts/early-stopping.md }
   - { rel: related, target: concepts/communication-depth.md }
   - { rel: related, target: concepts/relay-threshold.md }
+  - { rel: related, target: concepts/decision-dependent-communication.md }
   - { rel: motivates, target: leads/delivery-gap.md }
 ---
 
@@ -40,4 +41,4 @@ Which receiver remains after the first participant can return, and what still ho
 
 ## Nearby concepts
 
-[Reliable broadcast](../concepts/reliable-broadcast.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Message delays](../concepts/communication-depth.md) · [Relay thresholds](../concepts/relay-threshold.md)
+[Reliable broadcast](../concepts/reliable-broadcast.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Message delays](../concepts/communication-depth.md) · [Relay thresholds](../concepts/relay-threshold.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md)

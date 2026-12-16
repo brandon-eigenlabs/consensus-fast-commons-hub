@@ -14,6 +14,7 @@ relations:
   - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: submissions/3cefc635.md }
   - { rel: related, target: submissions/4629e43b.md }
+  - { rel: related, target: submissions/01d52cd0.md }
   - { rel: related, target: concepts/ack-binding.md }
   - { rel: related, target: concepts/quorum-families.md }
   - { rel: related, target: concepts/origin-evidence.md }
@@ -68,6 +69,8 @@ Which five participants supported each of the two acknowledgments?
 - [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
 - [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
 - [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
+
+[All related entries in the concept index](../concepts.md#supporting-group)
 
 ## Papers
 

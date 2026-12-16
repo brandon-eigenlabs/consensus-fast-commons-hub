@@ -20,12 +20,15 @@ relations:
   - { rel: related, target: concepts/delayed-correction.md }
   - { rel: related, target: concepts/receipt-evidence.md }
   - { rel: related, target: concepts/recovery-threshold.md }
+  - { rel: related, target: concepts/decision-dependent-communication.md }
   - { rel: motivates, target: leads/retain-first.md }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/local-commit.md }
   - { rel: motivates, target: leads/late-positive.md }
   - { rel: motivates, target: leads/local-signer.md }
   - { rel: motivates, target: leads/recover-six-from-five.md }
+  - { rel: motivates, target: leads/send-after-return.md }
+  - { rel: related, target: negatives/uncorrected-switch.md }
   - { rel: related, target: negatives/five-report-split.md }
   - { rel: related, target: negatives/omit-voter.md }
   - { rel: related, target: negatives/trust-voter.md }
@@ -56,11 +59,13 @@ After a switch, which honest participant can still tell a second observer about 
 
 ## Counterexamples and limits
 
+- [An old vote may outlive a fast return](../negatives/uncorrected-switch.md)
 - [Five reports can hide incompatible decisions from six voters](../negatives/five-report-split.md)
 - [Ordinary use must retain the designated voter](../negatives/omit-voter.md)
 - [Another receiver cannot assume the voter is honest](../negatives/trust-voter.md)
 - [A symbol without an advertisement check can support the wrong value](../negatives/unbound-symbol.md)
-- [A single erased vote can hide an entire earlier stage](../negatives/erased-support.md)
+
+[All related entries in the concept index](../concepts.md#retained-evidence)
 
 ## Submission studies
 
@@ -79,4 +84,4 @@ After a switch, which honest participant can still tell a second observer about 
 
 ## Nearby concepts
 
-[Evidence carried into recovery](../concepts/recovery-evidence.md) · [Fallback and locks](../concepts/fallback.md) · [Adopting a preference](../concepts/adoption.md) · [Binding a vote](../concepts/binding.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Delayed correction](../concepts/delayed-correction.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md)
+[Evidence carried into recovery](../concepts/recovery-evidence.md) · [Fallback and locks](../concepts/fallback.md) · [Adopting a preference](../concepts/adoption.md) · [Binding a vote](../concepts/binding.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Delayed correction](../concepts/delayed-correction.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md)

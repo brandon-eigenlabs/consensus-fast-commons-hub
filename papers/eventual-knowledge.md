@@ -14,6 +14,7 @@ relations:
   - { rel: motivates, target: leads/backup-missing.md }
   - { rel: motivates, target: leads/four-replies.md }
   - { rel: motivates, target: leads/relay-target.md }
+  - { rel: motivates, target: leads/send-after-return.md }
 ---
 
 # A Characterization of Eventual Byzantine Agreement
@@ -45,6 +46,7 @@ The failure modes here rule out arbitrary Byzantine equivocation. Recheck even a
 - [Can a reply exclude a rival without hearing the last voter?](../leads/backup-missing.md)
 - [Can one remote observer return with only four confirmations?](../leads/four-replies.md)
 - [Which receiver can use a relay that is one report short?](../leads/relay-target.md)
+- [Which disclosures can a slower participant still obtain after a fast return?](../leads/send-after-return.md)
 
 ## Concepts
 
