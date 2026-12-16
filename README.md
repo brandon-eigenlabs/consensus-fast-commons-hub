@@ -36,6 +36,8 @@ From [edition 021](https://brandon-eigenlabs.github.io/consensus-fast-commons-hu
 
 From [edition 022](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/022/#recover), change the reports left by a possible six-vote decision. Add or remove a direct advertisement and compare the explanations.
 
+From [edition 023](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/023/#relay), choose which acknowledgments arrived at a voter who switched. Inspect each possible witness and see why an honest relay can be enough without knowing its identity.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.

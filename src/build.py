@@ -51,6 +51,16 @@ if ed>=13:
  d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
  assert all(r['id'][:8]in d['notes'] for r in studies)
  d['inventory']=members['inventory.json']
+if ed>=23:
+ assert {'bracha-dolev','sequence','knowledge-programs','limited-exchange'}<={p['id'] for p in research}
+ assert {'relay-facts.md','relay-facts.json'}<=set(members)
+ def relaydata(record):
+     assert len(record['seven'])==3 and [r['honest'] for r in record['seven']]==[[5],[4],[3]]
+     assert [r['one_source'] for r in record['counts']]==[1,16,211]
+     canonical=json.dumps(record,sort_keys=True,separators=(',',':')).encode()
+     assert hashlib.sha256(canonical).hexdigest()=='92f686c861123faf25d6e7dd59d0ee0141b1b1db0386bdf82fc21f80dd2b8b71'
+     return record
+ d['relay']=relaydata(get('relay-facts.json'))
 if ed>=22:
  assert {'fast-smr','orcaella','ckps','dumbo-mvba'}<={p['id'] for p in research}
  assert {'counts.md','recovery-reading.md','two-flights.md'}<=set(members)
@@ -227,6 +237,7 @@ assert all(x['url'].startswith('https://')for x in research)
 packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u0026').replace('<',r'\u003c').replace('>',r'\u003e')
 def reader_asset(name):
  text=(here/name).read_text()
+ if ed<23:text=re.sub(r'/[*]relay-lab[*]/.*?/[*]end-relay-lab[*]/','',text,flags=re.S)
  if ed<22:text=re.sub(r'/[*]recover-lab[*]/.*?/[*]end-recover-lab[*]/','',text,flags=re.S)
  if ed<21:text=re.sub(r'/[*]priority-lab[*]/.*?/[*]end-priority-lab[*]/','',text,flags=re.S)
  if ed<20:text=re.sub(r'/[*]voter-lab[*]/.*?/[*]end-voter-lab[*]/','',text,flags=re.S)

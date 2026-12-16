@@ -851,4 +851,85 @@ summary{cursor:pointer;font-weight:560;color:var(--green)}
  #rcpicks label::after{border-color:CanvasText}
  #rcpicks select{color:CanvasText}
 }
-/*end-recover-lab*/
+/*end-recover-lab*//*relay-lab*/
+.rylab{container-type:inline-size;overflow-wrap:anywhere;font-size:15px;line-height:1.45;margin-top:20px}
+.rylab p:not(.sidenote){line-height:1.45}
+.rylab table{width:100%;table-layout:fixed;font-size:14px;line-height:1.28;font-variant-numeric:tabular-nums}
+.rylab th{font-weight:580}
+.ryinputs{border-spacing:5px 4px;width:100%;margin:10px 0 5px}
+.ryinputs td,.ryinputs th{text-align:center;padding:0}
+.ryinputs th:first-child{width:26%;text-align:left}
+.ryinputs thead th:not(:first-child){font:560 16px/1.35 var(--mono)}
+.ryinputs label,.rybuttons button{display:flex;align-items:center;justify-content:center;cursor:pointer;min-height:44px;border:1px solid #96aea7;background:white;border-radius:6px}
+.ryinputs label:has(input:checked){background:var(--pale);border-color:#71a196}
+.ryinputs tbody tr:first-child label:has(input:checked){background:var(--deep);border-color:var(--deep)}
+.ryinputs input{margin:0;cursor:pointer;width:19px;height:19px;accent-color:var(--green)}
+.ryinputs tbody tr:first-child input{accent-color:#f5e5bc}
+.ryinputs label:has(input:disabled){background:transparent;border-color:#bdc8c1;cursor:default;border-style:dashed}
+.ryinputs input:disabled{cursor:default}
+.rysr{position:absolute;clip-path:inset(50%);width:1px;height:1px;white-space:nowrap;overflow:hidden}
+.ryinputs label:focus-within,.rylab :is(button,summary):focus-visible{outline:3px solid #b4552a;outline-offset:1px}
+.rybuttons{display:grid;grid-template-columns:repeat(3,auto) minmax(72px,1fr);gap:7px;margin:12px 0}
+.rybuttons button{padding:6px 11px;line-height:1.25;color:var(--green);font-size:14px;font-weight:550}
+.rybuttons button:last-child{justify-self:end;background:transparent;min-width:72px}
+.rybuttons button:hover,.ryinputs label:has(:enabled):hover{border-color:var(--green);box-shadow:0 0 0 1px var(--green)}
+#ryanswer{border-radius:8px;background:#fbecdf;border:1px solid #e6c6a9;color:#673415;padding:13px 15px}
+#ryanswer[data-result=both]{background:var(--pale);color:var(--deep);border-color:#bfd3ca}
+#ryanswer>div{display:flex;gap:0 10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#rycount{font-weight:560;line-height:1.25}
+#ryminimum{font:400 29px/1.13 var(--serif);letter-spacing:-.015em}
+#ryseen,.rynote,.rymore p{margin-top:8px}
+.rylab h3{margin:18px 0 7px;line-height:1.25}
+#ryresult{margin:6px 0;font-weight:530}
+#ryworlds{border-collapse:collapse;margin:9px 0 5px}
+#ryworlds th,#ryworlds td{padding:6px 3px;text-align:left;border-bottom:1px solid var(--line)}
+#ryworlds th:first-child{width:18%}
+#ryworlds th:nth-child(2){width:35%}
+#ryworlds th:nth-child(3),#ryworlds td:nth-child(3){text-align:center}
+#ryworlds th:last-child,#ryworlds td:last-child{text-align:right}
+#ryworlds td:not(:last-child){font-family:var(--mono)}
+#ryworlds .rygap td:last-child{color:#843b18;font-weight:610}
+.rymore{margin:5px 0 0}
+.rymore summary{min-height:44px;line-height:1.35;padding:12px 0 8px;font-size:14px}
+.rymore[open] summary{border-bottom:1px solid var(--line)}
+@container(max-width:510px){
+ .rylab p:not(.sidenote){font-size:14px}
+ .rylab table,.rybuttons button,.rymore summary{font-size:13px}
+ .rybuttons{grid-template-columns:1fr 1fr;gap:5px}
+ .rybuttons button{padding-inline:6px}
+ .rybuttons button:last-child{width:100%}
+ .ryinputs{border-spacing:3px 4px}
+ .ryinputs th:first-child{width:30%}
+ #ryanswer{padding:11px}
+ #ryminimum{font-size:25px}
+ #ryworlds th,#ryworlds td{padding:6px 2px}
+ #ryworlds th:first-child{width:18%}
+ #ryworlds th:nth-child(2){width:32%}
+}
+@container(max-width:315px){
+ .rylab table{font-size:12px}
+ .ryinputs th:first-child{width:29%}
+ #ryanswer>div{display:block}
+ #ryminimum{display:block;margin-top:3px}
+ #ryworlds th,#ryworlds td{padding:6px 1px}
+}
+@container(max-width:247px){
+ .ryinputs{border-spacing:2px 4px}
+ .ryinputs input{width:16px;height:16px}
+ #ryworlds th:first-child{width:22.5%}
+ #ryworlds th:nth-child(2){width:25%}
+ #ryworlds th:last-child{width:26.5%}
+ .rybuttons button{padding-inline:4px}
+}
+@media(max-width:319px){
+ body:has(.rylab) nav{padding-inline:8px;gap:5px}
+ body:has(.rylab) .brand{font-size:clamp(16px,7.5vw,21px)}
+ body:has(.rylab) .brand svg{display:none}
+ body:has(.rylab) #libraryBtn{padding-inline:6px;font-size:14px}
+ #view:has(.rylab){padding:20px 11px;overflow-wrap:anywhere}
+}
+@media(forced-colors:active){
+ .ryinputs label:has(input:disabled){border-color:GrayText}
+ .ryinputs label:focus-within,.rylab :is(button,summary):focus-visible{outline-color:Highlight}
+}
+/*end-relay-lab*/
