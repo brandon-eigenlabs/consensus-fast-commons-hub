@@ -1188,4 +1188,31 @@ summary{cursor:pointer;font-weight:560;color:var(--green)}
  :is(.tltabs,#tlquick) button[aria-pressed=true]{border:3px solid Highlight;text-decoration:underline}
  #tlorder [data-sender="5"]{border:3px solid Highlight}
 }
-/*end-tolerance-lab*/
+/*end-tolerance-lab*//*timing-lab*/
+.tmx{padding:clamp(14px,2.4vw,26px);background:#fff;color:var(--ink);font-variant-numeric:tabular-nums;min-width:0}
+.tmrow,.tmchoice{display:flex;flex-wrap:wrap;gap:7px 12px;align-items:center;justify-content:space-between}
+.tmrow h3,.tmx .tmrow h3{margin:0;font-size:1rem}
+.tmrow label,.tmrow output{font-weight:700;line-height:1.35}
+.tmrow output{font-size:1.1rem;color:var(--deep)}
+.tmx input[type=range]{display:block;width:100%;min-width:0;padding:0;accent-color:var(--deep);height:36px;margin:4px 0 0;cursor:pointer}
+.tmsub,.tmx .sidenote,#tmnote{font-size:.88rem;color:#485e55;line-height:1.45}
+.tmchoice{margin:16px 0;gap:8px;justify-content:flex-start}
+.tmchoice button{font:inherit;font-size:.91rem;font-weight:600;line-height:1.3;color:var(--deep);padding:8px 12px;min-height:44px;max-width:100%;white-space:normal;border:1px solid #80a296;background:#fff;cursor:pointer;border-radius:6px}
+.tmchoice button:hover{border-color:var(--deep);background:#edf6f1}
+.tmchoice button[aria-pressed=true]{color:white;background:var(--deep);border-color:var(--deep)}
+.tmx :focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+.tmresult,.tmevent{border-top:1px solid var(--line);padding:17px 0 12px}
+.tmoutcome{color:#754020;font-weight:600;font-size:.92rem}
+.tmbar{display:grid;grid-template-columns:3.7rem minmax(16px,1fr) 5.9rem;gap:10px;align-items:center;font-size:1rem;margin:8px 0}
+.tmbar strong{text-align:right}
+.tmbar span{display:block;height:17px;border-radius:4px;background:#ebefeb;overflow:hidden}
+.tmbar i{display:block;height:100%;background:#086758}
+.tmbar+.tmbar i{background:repeating-linear-gradient(-45deg,#a55524,#a55524 5px,#be6d38 5px,#be6d38 9px)}
+#tmdecision{background:#eef6f2;border-left:3px solid #08715d;padding:14px 16px;font-weight:600}
+.tmresult .sidenote,#tmnote{margin:4px 0 0}
+.tmline{margin:3px 15px;position:relative;height:60px;background:linear-gradient(transparent 29px,#b1c3b8 29px,#b1c3b8 31px,transparent 31px)}
+.tmline i{position:absolute;transform:translateX(-50%);border-radius:4px;background:#086758;color:#fff;top:3px;text-align:center;font-style:normal;font-size:.9rem;font-weight:bold;line-height:24px;width:26px}
+.tmline i+i{background:#954518;top:33px}
+@media(max-width:480px){.tmbar{font-size:.88rem;grid-template-columns:3rem minmax(12px,1fr) 5rem;gap:6px}.tmchoice button{flex:1 1 110px}.tmsub{font-size:.83rem}}
+@media(forced-colors:active){.tmbar span,.tmline,.tmline i{border:1px solid CanvasText}.tmbar i{border:5px solid Highlight}.tmchoice button[aria-pressed=true]{outline:2px solid Highlight}}
+/*end-timing-lab*/

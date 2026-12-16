@@ -78,6 +78,19 @@ if ed>=13:
  d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
  assert all(r['id'][:8]in d['notes'] for r in studies)
  d['inventory']=members['inventory.json']
+if ed>=27:
+ assert {'interference-budget','incast-jitter','pacing-synchronization','delayed-replication','bandwidth-headroom'}<={p['id'] for p in research}
+ assert {'timing.md','timing.json','timing-reading.md'}<=set(members)
+ def timingdata(record):
+     assert record['tables']['margins'][2]['gap3MinusHint']==4180
+     assert record['tables']['sensitivity'][0]['breakEven']=='133/328'
+     assert record['tables']['sensitivity'][1]['breakEven']=='322/2727'
+     for item in record['sources'].values():
+         assert hashlib.sha256(item['text'].encode()).hexdigest()==item['sha256']
+     canonical=json.dumps(record,sort_keys=True,separators=(',',':')).encode()
+     assert hashlib.sha256(canonical).hexdigest()=='c75b3c24ccba321b51d90fd4511a68bf93164184f682345b3067223f0bddde31'
+     return record['tables']
+ d['timing']=timingdata(get('timing.json'))
 if ed>=26:
  assert {'list-schedules','common-random-numbers','performance-profiles','tail-at-scale'}<={p['id'] for p in research}
  assert {'tolerance.md','tolerance.json','queue-reading.md'}<=set(members)
@@ -301,6 +314,7 @@ packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u002
 def reader_asset(name):
  text=(here/name).read_text()
  if ed<26 and name=='library.js':text=re.sub(r'/[*]archived-studies[*]/.*?/[*]end-archived-studies[*]/',lambda m:'const link = (url,label) => /^(https:\\/\\/|#)/.test(url) ? \'<a href="\' + esc(url) + \'">\' + esc(label) + \'</a>\' : esc(label);',text,flags=re.S)
+ if ed<27:text=re.sub(r'/[*]timing-lab[*]/.*?/[*]end-timing-lab[*]/','',text,flags=re.S)
  if ed<26:text=re.sub(r'/[*]tolerance-lab[*]/.*?/[*]end-tolerance-lab[*]/','',text,flags=re.S)
  if ed < 26 and name == 'library.js':
   text=re.sub(r'/[*]attribution-coverage[*]/.*?/[*]end-attribution-coverage[*]/'," if(!d&&!children.length)return '';",text,flags=re.S)

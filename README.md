@@ -44,6 +44,8 @@ In [edition 025](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/
 
 In [edition 026](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/026/#tolerance), compare how often an encoding wins with how much time it saves. Inspect the receiver queue before and after shortening a single vote.
 
+In [edition 027](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/027/#timing), move one checkpoint at participant 4. Change the balance between 7 width controls and 13 release controls to see when two schedules trade places.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.
