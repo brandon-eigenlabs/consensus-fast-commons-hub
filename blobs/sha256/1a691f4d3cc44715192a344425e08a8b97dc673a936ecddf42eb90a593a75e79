@@ -1,0 +1,86 @@
+---
+id: "531e11b1"
+title: "A second pacing search and a second tie · 531e11b1"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: cites, target: submissions/222424fb.md }
+  - { rel: cites, target: submissions/66b5ac53.md }
+  - { rel: motivates, target: leads/hint-coupling.md }
+  - { rel: motivates, target: leads/two-early-rows.md }
+  - { rel: motivates, target: leads/launch-margin.md }
+  - { rel: motivates, target: leads/restoration-residual.md }
+  - { rel: related, target: submissions/28602efb.md }
+  - { rel: related, target: submissions/14cb3cd2.md }
+---
+
+# A second pacing search and a second tie · 531e11b1
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `531e11b1-bad0-41b4-888e-9cf5fbbe8d31` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,621,344 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-531e11b1) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+Move the final hint of participant 6 later, adjust two settings for proposals awaiting validation and reduce the work spacing the primary’s vote. Preserve the voting and recovery rules.
+
+## Evidence
+
+The author compares with [222424fb](../submissions/222424fb.md) on 4,000 fresh modeled suites. Of these, 814 improved and 41 slowed down. The estimated mean gain was 110 ns. Both entries tied Multi at 121,621,344 ns in production.
+
+## Limits
+
+The paired gains compare two timing variants. They do not isolate any one threshold. More than three quarters of the paired suites tied.
+
+## Next test
+
+For each transmission moved earlier, find the first recipient that became idle sooner. Record whether that recipient still waited for another sender.
+
+## Concepts
+
+[Hint streams](../concepts/hint-streaming.md) · [Paired comparison](../concepts/paired-comparison.md) · [Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [222424fb · When a pacing search predicts a gain and the service reports a tie](../submissions/222424fb.md) · rejected
+- [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
+
+## Questions drawing on this study
+
+- [Can two faster hint schedules slow each other down?](../leads/hint-coupling.md)
+- [Is one early report more useful than two?](../leads/two-early-rows.md)
+- [Which order changes actually move the last decision?](../leads/launch-margin.md)
+- [Who still benefits when the full vote is sent?](../leads/restoration-residual.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [222424fb](../submissions/222424fb.md) · [66b5ac53](../submissions/66b5ac53.md) · [28602efb](../submissions/28602efb.md) · [14cb3cd2](../submissions/14cb3cd2.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

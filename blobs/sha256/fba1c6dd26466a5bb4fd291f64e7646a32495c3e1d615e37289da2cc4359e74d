@@ -1,0 +1,81 @@
+---
+id: "0dc2c432"
+title: "A checkpoint and a different use of the empty code · 0dc2c432"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/causal-paths.md }
+  - { rel: related, target: concepts/sensitivity-analysis.md }
+  - { rel: cites, target: submissions/66b5ac53.md }
+  - { rel: cites, target: submissions/ac2d77a2.md }
+  - { rel: motivates, target: leads/after-output.md }
+  - { rel: motivates, target: leads/hint-coupling.md }
+  - { rel: motivates, target: leads/launch-margin.md }
+  - { rel: motivates, target: leads/sensitivity-mixture.md }
+---
+
+# A checkpoint and a different use of the empty code · 0dc2c432
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `0dc2c432-e6cc-4e7b-8587-ff916a1bfc26` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,621,344 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-0dc2c432) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+Retain the compact report at 6 and restore the ordinary own-vote tag at 2. A local hint can trigger a choice at 1 before any remote advertisement. A changed release order and a mix of two and three hint batches affect several recipients.
+
+## Evidence
+
+The author reports a public score of 121,616,784 ns and a mean improvement of 998.2 ns across 16 other suites. Production matched Multi exactly.
+
+## Limits
+
+The public gain was 6,608 ns against Multi. The checkpoint, release order and hint sizes changed together. Even a compatible vote rule can depend on different queue timing in a new implementation.
+
+## Next test
+
+Model lost opportunities as well as new ones. At the first checkpoint, record how many handlers separate the first advertisement from the selected value in each compatible order.
+
+## Concepts
+
+[Hint streams](../concepts/hint-streaming.md) · [Wire encoding](../concepts/wire-encoding.md) · [Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
+- [ac2d77a2 · Who should use the empty message?](../submissions/ac2d77a2.md) · rejected
+
+## Questions drawing on this study
+
+- [Who supplies the missing bytes after a return?](../leads/after-output.md)
+- [Can two faster hint schedules slow each other down?](../leads/hint-coupling.md)
+- [Which order changes actually move the last decision?](../leads/launch-margin.md)
+- [When does a different mix of timing errors reverse the ranking?](../leads/sensitivity-mixture.md)
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
