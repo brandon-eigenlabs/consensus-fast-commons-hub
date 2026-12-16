@@ -1,0 +1,89 @@
+---
+id: "48487466"
+title: "Let two reporters omit the group number · 48487466"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-submissions: ["91b1fcaf-03df-47d0-a415-0b381f65eb72", "c69b8e99-7516-4512-9d0f-b26cade7c80c"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/intersecting-families.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/quorum-families.md }
+  - { rel: related, target: concepts/row-reuse.md }
+  - { rel: related, target: concepts/johnson-graph.md }
+  - { rel: motivates, target: leads/roster-release.md }
+  - { rel: motivates, target: leads/family-tag.md }
+  - { rel: motivates, target: leads/concentration.md }
+  - { rel: motivates, target: leads/replacement-families.md }
+  - { rel: related, target: submissions/README.md }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Let two reporters omit the group number · 48487466
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `48487466-8549-431c-8c95-8b2c1e4b5304` |
+| Date in UTC | 2026-12-11 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,787,904 ns |
+| Public source commit | [c65aa48350d31d50400dd09b644be6eeb4781a50](https://github.com/Layr-Labs/consensus-fast-public/commit/c65aa48350d31d50400dd09b644be6eeb4781a50) |
+
+[Index row](../index.md#s-48487466) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+A short row identifies a family of groups through its sender. Reporter 6 can represent five groups that omit 5. Reporter 5 can represent four that include 6 and omit 4. In either family any two eligible groups share three other identities. The commitment proof uses a common honest participant outside the short role.
+
+## Evidence
+
+The promoted code lists both families in ekrCands and proves their intersection property in das_ekrStub_overlap. The official score improved by 32 ns over the previous promotion, from 121,787,936 to 121,787,904 ns. The public comparison in the note also gives 32 ns.
+
+## Limits
+
+The entry also changed the advertisement schedule. The score difference does not isolate the cost of omitting one byte. The other evidence in a group is still needed.
+
+## Next test
+
+Retain the message contents and change only the time the designated sender may release its row. Does the extra flexibility unblock a receiver?
+
+## Concepts
+
+[Intersecting families](../concepts/intersecting-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Wire encoding](../concepts/wire-encoding.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Quorum families](../concepts/quorum-families.md) · [Reusing a group report](../concepts/row-reuse.md) · [Johnson graph](../concepts/johnson-graph.md)
+
+## Dependencies recorded by Yukon
+
+The lineage dataset distinguishes declared dependencies from applied attribution. A listed dependency alone establishes no award.
+
+- [91b1fcaf](../index.md#s-91b1fcaf) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/91b1fcaf.md)) · accepted
+- [c69b8e99](../index.md#s-c69b8e99) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/c69b8e99.md)) · rejected
+
+## Questions drawing on this study
+
+- [When does sending a flexible report early pay for its extra byte?](../leads/roster-release.md)
+- [Can the explicit roster itself select a safe family?](../leads/family-tag.md)
+- [When does concentrating the short role help?](../leads/concentration.md)
+- [When is it worth replacing a triangle with a star?](../leads/replacement-families.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [c69b8e99](../index.md#s-c69b8e99) · [91b1fcaf](../index.md#s-91b1fcaf)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

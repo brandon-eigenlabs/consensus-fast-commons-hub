@@ -1,0 +1,391 @@
+{
+  "replay": [
+    {
+      "relays": [
+        3
+      ],
+      "M": [
+        2,
+        5
+      ],
+      "X": [
+        3,
+        6
+      ],
+      "Y": [
+        0,
+        1
+      ],
+      "witness": 4,
+      "backup": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "genuine_x_relay": null
+    },
+    {
+      "relays": [
+        4
+      ],
+      "M": [
+        2,
+        5
+      ],
+      "X": [
+        4,
+        6
+      ],
+      "Y": [
+        0,
+        1
+      ],
+      "witness": 3,
+      "backup": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "genuine_x_relay": null
+    },
+    {
+      "relays": [
+        5
+      ],
+      "M": [
+        2,
+        4
+      ],
+      "X": [
+        5,
+        6
+      ],
+      "Y": [
+        0,
+        1
+      ],
+      "witness": 3,
+      "backup": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "genuine_x_relay": null
+    },
+    {
+      "relays": [
+        6
+      ],
+      "M": [
+        2,
+        4
+      ],
+      "X": [
+        5,
+        6
+      ],
+      "Y": [
+        0,
+        1
+      ],
+      "witness": 3,
+      "backup": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "genuine_x_relay": null
+    },
+    {
+      "relays": [
+        3,
+        4
+      ],
+      "M": [
+        2,
+        6
+      ],
+      "X": [
+        3,
+        4
+      ],
+      "Y": [
+        0,
+        1
+      ],
+      "witness": 5,
+      "backup": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "genuine_x_relay": null
+    },
+    {
+      "relays": [
+        3,
+        5
+      ],
+      "M": [
+        2,
+        6
+      ],
+      "X": [
+        3,
+        5
+      ],
+      "Y": [
+        0,
+        1
+      ],
+      "witness": 4,
+      "backup": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "genuine_x_relay": null
+    },
+    {
+      "relays": [
+        3,
+        6
+      ],
+      "M": [
+        2,
+        5
+      ],
+      "X": [
+        3,
+        6
+      ],
+      "Y": [
+        0,
+        1
+      ],
+      "witness": 4,
+      "backup": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "genuine_x_relay": null
+    },
+    {
+      "relays": [
+        4,
+        5
+      ],
+      "M": [
+        2,
+        6
+      ],
+      "X": [
+        4,
+        5
+      ],
+      "Y": [
+        0,
+        1
+      ],
+      "witness": 3,
+      "backup": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "genuine_x_relay": null
+    },
+    {
+      "relays": [
+        4,
+        6
+      ],
+      "M": [
+        2,
+        5
+      ],
+      "X": [
+        4,
+        6
+      ],
+      "Y": [
+        0,
+        1
+      ],
+      "witness": 3,
+      "backup": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "genuine_x_relay": null
+    },
+    {
+      "relays": [
+        5,
+        6
+      ],
+      "M": [
+        2,
+        4
+      ],
+      "X": [
+        5,
+        6
+      ],
+      "Y": [
+        0,
+        1
+      ],
+      "witness": 3,
+      "backup": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "genuine_x_relay": null
+    },
+    {
+      "relays": [
+        3,
+        4,
+        5
+      ],
+      "M": [
+        2,
+        3
+      ],
+      "X": [
+        4,
+        5
+      ],
+      "Y": [
+        0,
+        1
+      ],
+      "witness": 6,
+      "backup": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "genuine_x_relay": 3
+    },
+    {
+      "relays": [
+        3,
+        4,
+        6
+      ],
+      "M": [
+        2,
+        3
+      ],
+      "X": [
+        4,
+        6
+      ],
+      "Y": [
+        0,
+        1
+      ],
+      "witness": 5,
+      "backup": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "genuine_x_relay": 3
+    },
+    {
+      "relays": [
+        3,
+        5,
+        6
+      ],
+      "M": [
+        2,
+        3
+      ],
+      "X": [
+        5,
+        6
+      ],
+      "Y": [
+        0,
+        1
+      ],
+      "witness": 4,
+      "backup": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "genuine_x_relay": 3
+    },
+    {
+      "relays": [
+        4,
+        5,
+        6
+      ],
+      "M": [
+        2,
+        4
+      ],
+      "X": [
+        5,
+        6
+      ],
+      "Y": [
+        0,
+        1
+      ],
+      "witness": 3,
+      "backup": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "genuine_x_relay": 4
+    }
+  ],
+  "dead": {
+    "contrary_weak_quorums_ruled_out": 1260,
+    "correction_triples_checked": 360,
+    "possible_state_quorums": 1260,
+    "quorums_not_excluded_by_known_commits": 12,
+    "relay_and_fault_pairs": 60,
+    "stale_raw_counterexamples_without_guard": 36,
+    "tested_evidence_modes": 36
+  }
+}

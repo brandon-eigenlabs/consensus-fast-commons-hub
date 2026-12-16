@@ -1,0 +1,91 @@
+---
+id: "45176d76"
+title: "Combine four equal votes with an explicit report · 45176d76"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: ["48487466-8549-431c-8c95-8b2c1e4b5304", "6c890c93-917a-4e73-a84e-17a1591b184b"]
+archived-submissions: ["431f2c2b-4896-4150-9f47-ace9773829c5", "dced80e6-de13-4169-a4a5-a4c12c987c64"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/intersecting-families.md }
+  - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/communication-depth.md }
+  - { rel: related, target: concepts/indistinguishability.md }
+  - { rel: related, target: concepts/local-knowledge.md }
+  - { rel: related, target: concepts/refusals.md }
+  - { rel: related, target: concepts/supporting-group.md }
+  - { rel: motivates, target: leads/roster-release.md }
+  - { rel: motivates, target: leads/triple-view.md }
+  - { rel: motivates, target: leads/row-combination.md }
+  - { rel: motivates, target: leads/two-receivers.md }
+  - { rel: related, target: submissions/README.md }
+---
+
+# Combine four equal votes with an explicit report · 45176d76
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `45176d76-6210-4e0d-9e8c-242f98474049` |
+| Date in UTC | 2026-12-11 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,779,728 ns |
+| Public source commit | [06a61826b15a9cb49b61ec6567a5316d1dff8c57](https://github.com/Layr-Labs/consensus-fast-public/commit/06a61826b15a9cb49b61ec6567a5316d1dff8c57) |
+
+[Index row](../index.md#s-45176d76) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+A receiver with at least four matching votes can use a report from a different sender about a five-person group. The fast test excludes ambiguous rows in that role and checks which retained members have voted. Available lists and prefixes still constrain the candidate.
+
+## Evidence
+
+The public source adds a cert5 branch to Fast.certifiesFor. The author reports 112 ns of public improvement over [6c890c93](../submissions/6c890c93.md). The official difference was 5,456 ns, from 121,785,184 to 121,779,728 ns.
+
+## Limits
+
+This test includes sender membership and ordering conditions. Four votes plus an arbitrary outside message would not establish the same result. The entry also adjusts hint timing and the acknowledgement encoding.
+
+## Next test
+
+Hold the four votes fixed. Move the explicit reporter through the possible positions in the retained group and record which proof rule applies.
+
+## Concepts
+
+[Decision evidence](../concepts/quorum-certificates.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Intersecting families](../concepts/intersecting-families.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Message delays](../concepts/communication-depth.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Local knowledge](../concepts/local-knowledge.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Supporting group](../concepts/supporting-group.md)
+
+## Dependencies recorded by Yukon
+
+The lineage dataset distinguishes declared dependencies from applied attribution. A listed dependency alone establishes no award.
+
+- [431f2c2b](../index.md#s-431f2c2b) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/431f2c2b.md)) · rejected
+- [48487466 · Let two reporters omit the group number](../submissions/48487466.md) · accepted
+- [6c890c93 · Separate the release time from the cost per recipient](../submissions/6c890c93.md) · accepted
+- [dced80e6](../index.md#s-dced80e6) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/dced80e6.md)) · rejected
+
+## Questions drawing on this study
+
+- [When does sending a flexible report early pay for its extra byte?](../leads/roster-release.md)
+- [Does recovery actually need the same honest witness?](../leads/triple-view.md)
+- [Can one positive voter combine reports from two different groups?](../leads/row-combination.md)
+- [Can a mixed vote set justify a permanent refusal?](../leads/two-receivers.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [6c890c93](../submissions/6c890c93.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

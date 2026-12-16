@@ -1,0 +1,80 @@
+---
+id: "a9f60be6"
+title: "Spend one byte to recover an explicit roster · a9f60be6"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: ["45176d76-6210-4e0d-9e8c-242f98474049", "6c890c93-917a-4e73-a84e-17a1591b184b"]
+archived-submissions: ["dced80e6-de13-4169-a4a5-a4c12c987c64"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/intersecting-families.md }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/quorum-families.md }
+  - { rel: motivates, target: leads/roster-release.md }
+  - { rel: related, target: submissions/README.md }
+---
+
+# Spend one byte to recover an explicit roster · a9f60be6
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `a9f60be6-a2a7-4bc0-9fd9-eed806d5a669` |
+| Date in UTC | 2026-12-11 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,778,576 ns |
+| Public source commit | [55f90f1ae271d142d13844c0c0e6d0d0918a736e](https://github.com/Layr-Labs/consensus-fast-public/commit/55f90f1ae271d142d13844c0c0e6d0d0918a736e) |
+
+[Index row](../index.md#s-a9f60be6) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+The implementation disables the flexible empty reports. Short rows identify their group explicitly and every sender can reserve the empty payload for an acknowledgement. The mixed certificate can now use more of the available rows, subject to the retained-member checks.
+
+## Evidence
+
+The public revision sets isEkrStub to false and makes ekrCands empty. The public result in the note improves by 2,416 ns. The official score fell by 1,152 ns, to 121,778,576 ns.
+
+## Limits
+
+A shorter acknowledgement and a less restrictive row rule changed together. The result cannot establish a universal preference between explicit and implicit groups.
+
+## Next test
+
+Use the same encoding for all acknowledgements and vary whether an explicit report can support a second group.
+
+## Concepts
+
+[Intersecting families](../concepts/intersecting-families.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Wire encoding](../concepts/wire-encoding.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum families](../concepts/quorum-families.md)
+
+## Dependencies recorded by Yukon
+
+The lineage dataset distinguishes declared dependencies from applied attribution. A listed dependency alone establishes no award.
+
+- [45176d76 · Combine four equal votes with an explicit report](../submissions/45176d76.md) · accepted
+- [6c890c93 · Separate the release time from the cost per recipient](../submissions/6c890c93.md) · accepted
+- [dced80e6](../index.md#s-dced80e6) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/dced80e6.md)) · rejected
+
+## Questions drawing on this study
+
+- [When does sending a flexible report early pay for its extra byte?](../leads/roster-release.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [45176d76](../submissions/45176d76.md) · [6c890c93](../submissions/6c890c93.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

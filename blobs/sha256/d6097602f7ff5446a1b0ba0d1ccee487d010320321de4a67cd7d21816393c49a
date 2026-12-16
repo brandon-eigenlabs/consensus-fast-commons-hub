@@ -1,0 +1,79 @@
+---
+id: "ee5b274f"
+title: "Let a pending vote go ahead of a short row · ee5b274f"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["f7899676"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: motivates, target: leads/queue-depth.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+---
+
+# Let a pending vote go ahead of a short row · ee5b274f
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `ee5b274f-6800-436b-99ba-316be343a101` |
+| Date in UTC | 2026-12-10 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,790,352 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-ee5b274f) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+For a non-stub row of at most two payload bytes, wait for the second local hint delivery where the gate allows it. A vote can then enter the receiver queue ahead of the row. Long rows and several other paths keep their old schedule.
+
+## Evidence
+
+The public score remained at 121,789,440 ns. The author reports a mean reduction of 1,055 ns across a separate sample of schedules. The reported time tied the parent at 121,790,352 ns.
+
+## Limits
+
+A receiver that already saw the votes gains nothing from moving a short row back. A per-pair improvement can leave the maximum intact.
+
+## Next test
+
+Count how often the first message after the last vote is a delayed row. Recheck the result after changing the short reference format.
+
+## Concepts
+
+[Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Wire encoding](../concepts/wire-encoding.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [f7899676](../index.md#s-f7899676) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/f7899676.md)) · accepted
+
+## Questions drawing on this study
+
+- [Which earlier receipt changes the slowest receiver?](../leads/queue-depth.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [f7899676](../index.md#s-f7899676) · [ceccb392](../index.md#s-ceccb392)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

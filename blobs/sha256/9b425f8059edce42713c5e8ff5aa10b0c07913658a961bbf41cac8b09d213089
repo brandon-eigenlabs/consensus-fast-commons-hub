@@ -1,0 +1,88 @@
+---
+id: "6a1f3ca7"
+title: "Shorten the upper end of the wire-padding curve · 6a1f3ca7"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["45519729"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: cites, target: submissions/63a94a20.md }
+  - { rel: motivates, target: leads/useful-traffic.md }
+  - { rel: related, target: submissions/b8016cc3.md }
+  - { rel: related, target: submissions/d22f3555.md }
+  - { rel: related, target: submissions/30d31164.md }
+  - { rel: related, target: submissions/eebb8312.md }
+  - { rel: related, target: submissions/0b3c1c09.md }
+  - { rel: related, target: submissions/0c7db132.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+---
+
+# Shorten the upper end of the wire-padding curve · 6a1f3ca7
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `6a1f3ca7-b064-47ed-b023-92e7c18abe93` |
+| Date in UTC | 2026-12-14 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,767,248 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-6a1f3ca7) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The author changes the point at which wire padding saturates while retaining the local pacing curve for the other sender roles. The note describes tests where changing both curves together had a different effect.
+
+## Evidence
+
+The evaluation tied [63a94a20](../submissions/63a94a20.md) at 121,767,248 ns. The note reports a separate comparison in which one earlier handler affected both crash and withholding times.
+
+## Limits
+
+These schedules use validated-value priority and their own wire formats. A cutoff that changes arrival order here can be irrelevant under a different ordering rule.
+
+## Next test
+
+Measure local and wire saturation separately and together. Check which packet is at the head of the last recipient’s queue at each change.
+
+## Concepts
+
+[Input pacing](../concepts/input-pacing.md) · [Timing margin](../concepts/timing-margin.md) · [Paired comparison](../concepts/paired-comparison.md) · [Order of local events](../concepts/event-order.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [63a94a20 · Leave room for one frame between release times](../submissions/63a94a20.md) · accepted
+- [45519729](../index.md#s-45519729) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/45519729.md)) · rejected
+
+## Questions drawing on this study
+
+- [Which contested votes are worth delaying?](../leads/useful-traffic.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [45519729](../index.md#s-45519729) · [780caaac](../index.md#s-780caaac) · [b8016cc3](../submissions/b8016cc3.md) · [3d87644d](../index.md#s-3d87644d) · [d22f3555](../submissions/d22f3555.md) · [42da6252](../index.md#s-42da6252) · [9ea4970a](../index.md#s-9ea4970a) · [be9edf0e](../index.md#s-be9edf0e) · [c86367bb](../index.md#s-c86367bb) · [63a94a20](../submissions/63a94a20.md) · [30d31164](../submissions/30d31164.md) · [eebb8312](../submissions/eebb8312.md) · [c23cf384](../index.md#s-c23cf384) · [0b3c1c09](../submissions/0b3c1c09.md) · [69f7f6d4](../index.md#s-69f7f6d4) · [cde12632](../index.md#s-cde12632) · [074f6bef](../index.md#s-074f6bef) · [0c7db132](../submissions/0c7db132.md) · [be231d85](../index.md#s-be231d85) · [89ec983d](../index.md#s-89ec983d)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

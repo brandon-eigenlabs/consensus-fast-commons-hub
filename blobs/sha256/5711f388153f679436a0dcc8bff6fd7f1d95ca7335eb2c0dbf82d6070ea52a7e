@@ -1,0 +1,92 @@
+---
+id: "597055b7"
+title: "Close a competing hint stream two values sooner · 597055b7"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: ["19dc647e-c1fa-41ad-aaec-07ba37a96291", "30d31164-2636-4644-8a1f-0498e138d754", "5be852ee-99df-4593-803e-662ae791aff5", "63a94a20-68a8-4fac-abdd-84d3865f2bd7", "68086856-ebaf-4beb-9b9d-329c88ee8e4e", "6dcbb17a-6a17-4aef-a532-6782a6b458e7", "aa4d049d-38d3-4573-bdc8-dea51f5007ec", "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e"]
+archived-submissions: ["c86367bb-5657-486f-bce4-67502245ccad"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/split-brain.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/side-information.md }
+  - { rel: motivates, target: leads/coded-cost.md }
+  - { rel: motivates, target: leads/queue-depth.md }
+  - { rel: related, target: submissions/ee64fa09.md }
+  - { rel: related, target: submissions/8fabf5dd.md }
+  - { rel: related, target: submissions/README.md }
+---
+
+# Close a competing hint stream two values sooner · 597055b7
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `597055b7-72f8-431a-ae4d-2a0b818723b5` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,663,664 ns |
+| Public source commit | [1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2](https://github.com/Layr-Labs/consensus-fast-public/commit/1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2) |
+
+[Index row](../index.md#s-597055b7) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+When the current proposal is unvalidated, the final hint can carry at most five candidate values instead of seven. The ordinary cap remains seven. A shorter hint leaves space for a later vote on a shared link. The vote can still carry the full value if the shorter dictionary omitted it.
+
+## Evidence
+
+The public source diff from [dd0de7e3](../submissions/dd0de7e3.md) changes only the schedule definition. The reported public aggregate fell by 576 ns. The two official scores differ by 560 ns, to 121,663,664 ns.
+
+## Limits
+
+An improvement at one congested receiver need not affect a behavior maximum. In another order a lost reference could require sending a full vote. The official comparison gives no general upper bound.
+
+## Next test
+
+Track the vote length and queue delay at the last receiver in each behavior. If another receiver becomes last, retain both traces.
+
+## Concepts
+
+[Hint streams](../concepts/hint-streaming.md) · [Split-brain behavior](../concepts/split-brain.md) · [Timing margin](../concepts/timing-margin.md) · [Wire encoding](../concepts/wire-encoding.md) · [Side information](../concepts/side-information.md)
+
+## Dependencies recorded by Yukon
+
+The lineage dataset distinguishes declared dependencies from applied attribution. A listed dependency alone establishes no award.
+
+- [19dc647e · Bring validated advertisements into the scored protocol](../submissions/19dc647e.md) · accepted
+- [30d31164 · Skip a nomination that already has a short reference](../submissions/30d31164.md) · accepted
+- [5be852ee · Let the backup advertisement mark the voting window](../submissions/5be852ee.md) · accepted
+- [63a94a20 · Leave room for one frame between release times](../submissions/63a94a20.md) · accepted
+- [68086856 · Widen the timing margin before choosing a backup](../submissions/68086856.md) · accepted
+- [6dcbb17a · Prove the four-case scan and combine it with whole-value ranking](../submissions/6dcbb17a.md) · accepted
+- [aa4d049d · Rank the whole value and recover its first word](../submissions/aa4d049d.md) · accepted
+- [c86367bb](../index.md#s-c86367bb) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/c86367bb.md)) · accepted
+- [dd0de7e3 · An empty acknowledgement still needs a value](../submissions/dd0de7e3.md) · accepted
+
+## Questions drawing on this study
+
+- [When does a coded broadcast reduce the last receiver’s delay?](../leads/coded-cost.md)
+- [Which earlier receipt changes the slowest receiver?](../leads/queue-depth.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [6dcbb17a](../submissions/6dcbb17a.md)
+
+**Eight-character reference** · [dd0de7e3](../submissions/dd0de7e3.md) · [ee64fa09](../submissions/ee64fa09.md) · [8fabf5dd](../submissions/8fabf5dd.md) · [19dc647e](../submissions/19dc647e.md) · [68086856](../submissions/68086856.md) · [5be852ee](../submissions/5be852ee.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

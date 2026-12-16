@@ -1,0 +1,5153 @@
+[
+  {
+    "id": "das-setup-free",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Das",
+        "given": "Sourav"
+      },
+      {
+        "family": "Duan",
+        "given": "Sisi"
+      },
+      {
+        "family": "Liu",
+        "given": "Shengqi"
+      },
+      {
+        "family": "Momose",
+        "given": "Atsuki"
+      },
+      {
+        "family": "Ren",
+        "given": "Ling"
+      },
+      {
+        "family": "Shoup",
+        "given": "Victor"
+      }
+    ],
+    "title": "Asynchronous Consensus without Trusted Setup or Public-Key Cryptography",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "ACM CCS 2024",
+    "URL": "https://eprint.iacr.org/2024/677",
+    "DOI": "10.1145/3658644.3670327",
+    "page": "3242-3256"
+  },
+  {
+    "id": "canetti-rabin",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Canetti",
+        "given": "Ran"
+      },
+      {
+        "family": "Rabin",
+        "given": "Tal"
+      }
+    ],
+    "title": "Fast Asynchronous Byzantine Agreement with Optimal Resilience",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "container-title": "ACM STOC 1993",
+    "URL": "https://cris.tau.ac.il/en/publications/fast-asynchronous-byzantine-agreement-with-optimal-resilience/",
+    "DOI": "10.1145/167088.167105",
+    "page": "42-51"
+  },
+  {
+    "id": "flp",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Fischer",
+        "given": "Michael J."
+      },
+      {
+        "family": "Lynch",
+        "given": "Nancy A."
+      },
+      {
+        "family": "Paterson",
+        "given": "Michael S."
+      }
+    ],
+    "title": "Impossibility of Distributed Consensus with One Faulty Process",
+    "issued": {
+      "date-parts": [
+        [
+          1985
+        ]
+      ]
+    },
+    "container-title": "Journal of the ACM",
+    "URL": "https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf",
+    "DOI": "10.1145/3149.214121",
+    "page": "374-382",
+    "volume": "32",
+    "issue": "2"
+  },
+  {
+    "id": "bracha",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Bracha",
+        "given": "Gabriel"
+      }
+    ],
+    "title": "Asynchronous Byzantine Agreement Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "container-title": "Information and Computation",
+    "URL": "https://doi.org/10.1016/0890-5401(87)90054-X",
+    "DOI": "10.1016/0890-5401(87)90054-X",
+    "page": "130-143",
+    "volume": "75",
+    "issue": "2"
+  },
+  {
+    "id": "cachin-tessaro-avid",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Cachin",
+        "given": "Christian"
+      },
+      {
+        "family": "Tessaro",
+        "given": "Stefano"
+      }
+    ],
+    "title": "Asynchronous Verifiable Information Dispersal",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "container-title": "IEEE SRDS 2005",
+    "URL": "https://homes.cs.washington.edu/~tessaro/papers/dds.pdf",
+    "DOI": "10.1109/RELDIS.2005.9",
+    "page": "191-202"
+  },
+  {
+    "id": "abraham-ren-xiang",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Ren",
+        "given": "Ling"
+      },
+      {
+        "family": "Xiang",
+        "given": "Zhuolun"
+      }
+    ],
+    "title": "Good-Case and Bad-Case Latency of Unauthenticated Byzantine Broadcast: A Complete Categorization",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "25th International Conference on Principles of Distributed Systems (OPODIS 2021)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2021.5",
+    "DOI": "10.4230/LIPIcs.OPODIS.2021.5",
+    "page": "5:1-5:20",
+    "volume": "217",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "hash-ext",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Civit",
+        "given": "Pierre"
+      },
+      {
+        "family": "Dzulfikar",
+        "given": "Muhammad Ayaz"
+      },
+      {
+        "family": "Gilbert",
+        "given": "Seth"
+      },
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Komatovic",
+        "given": "Jovan"
+      },
+      {
+        "family": "Vidigueira",
+        "given": "Manuel"
+      },
+      {
+        "family": "Zablotchi",
+        "given": "Igor"
+      }
+    ],
+    "title": "Efficient Signature-Free Validated Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "38th International Symposium on Distributed Computing (DISC 2024)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2024.14",
+    "DOI": "10.4230/LIPIcs.DISC.2024.14",
+    "page": "14:1-14:23",
+    "volume": "319",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "approximate-coin",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Freitas",
+        "given": "Luciano"
+      },
+      {
+        "family": "Kuznetsov",
+        "given": "Petr"
+      },
+      {
+        "family": "Tonkikh",
+        "given": "Andrei"
+      }
+    ],
+    "title": "Distributed Randomness from Approximate Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "36th International Symposium on Distributed Computing (DISC 2022)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2022.24",
+    "DOI": "10.4230/LIPIcs.DISC.2022.24",
+    "page": "24:1-24:21",
+    "volume": "246",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "shoup-smart-avss",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Shoup",
+        "given": "Victor"
+      },
+      {
+        "family": "Smart",
+        "given": "Nigel P."
+      }
+    ],
+    "title": "Lightweight Asynchronous Verifiable Secret Sharing with Optimal Resilience",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Journal of Cryptology",
+    "URL": "https://link.springer.com/article/10.1007/s00145-024-09505-6",
+    "DOI": "10.1007/s00145-024-09505-6",
+    "volume": "37",
+    "issue": "3",
+    "number": "27"
+  },
+  {
+    "id": "oblivious-coin",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Cohen",
+        "given": "Ran"
+      },
+      {
+        "family": "Forghani",
+        "given": "Pouyan"
+      },
+      {
+        "family": "Garay",
+        "given": "Juan"
+      },
+      {
+        "family": "Patel",
+        "given": "Rutvik"
+      },
+      {
+        "family": "Zikas",
+        "given": "Vassilis"
+      }
+    ],
+    "title": "Concurrent Asynchronous Byzantine Agreement in Expected-Constant Rounds, Revisited",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "TCC 2023",
+    "URL": "https://arxiv.org/abs/2312.14506",
+    "DOI": "10.1007/978-3-031-48624-1_16",
+    "page": "422-451"
+  },
+  {
+    "id": "revisiting-binary-consensus",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Cachin",
+        "given": "Christian"
+      },
+      {
+        "family": "Zanolini",
+        "given": "Luca"
+      }
+    ],
+    "title": "Brief Announcement: Revisiting Signature-Free Asynchronous Byzantine Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "35th International Symposium on Distributed Computing (DISC 2021)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2021.51",
+    "DOI": "10.4230/LIPIcs.DISC.2021.51",
+    "page": "51:1-51:4",
+    "volume": "209",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "vaba",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Spiegelman",
+        "given": "Alexander"
+      }
+    ],
+    "title": "Asymptotically Optimal Validated Asynchronous Byzantine Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "ACM PODC 2019",
+    "URL": "https://malkhi.com/files/VABA-PODC2019.pdf",
+    "DOI": "10.1145/3293611.3331612",
+    "page": "337-346"
+  },
+  {
+    "id": "fin",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Duan",
+        "given": "Sisi"
+      },
+      {
+        "family": "Wang",
+        "given": "Xin"
+      },
+      {
+        "family": "Zhang",
+        "given": "Haibin"
+      }
+    ],
+    "title": "FIN: Practical Signature-Free Asynchronous Common Subset in Constant Time",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "ACM CCS 2023",
+    "URL": "https://eprint.iacr.org/2023/154",
+    "DOI": "10.1145/3576915.3616633",
+    "page": "815-829"
+  },
+  {
+    "id": "asynchronous-core-set",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Asharov",
+        "given": "Gilad"
+      },
+      {
+        "family": "Patra",
+        "given": "Arpita"
+      },
+      {
+        "family": "Stern",
+        "given": "Gilad"
+      }
+    ],
+    "title": "Asynchronous Agreement on a Core Set in Constant Expected Time and More Efficient Asynchronous VSS and MPC",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Theory of Cryptography",
+    "URL": "https://eprint.iacr.org/2023/1130",
+    "DOI": "10.1007/978-3-031-78023-3_15",
+    "page": "451-482",
+    "collection-title": "Lecture Notes in Computer Science",
+    "volume": "15367"
+  },
+  {
+    "id": "validity-of-consensus",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Civit",
+        "given": "Pierre"
+      },
+      {
+        "family": "Gilbert",
+        "given": "Seth"
+      },
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Komatovic",
+        "given": "Jovan"
+      },
+      {
+        "family": "Vidigueira",
+        "given": "Manuel"
+      }
+    ],
+    "title": "On the Validity of Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "ACM PODC 2023",
+    "URL": "https://arxiv.org/abs/2301.04920",
+    "DOI": "10.1145/3583668.3594567",
+    "page": "332-343"
+  },
+  {
+    "id": "fast-byzantine-consensus",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Kuznetsov",
+        "given": "Petr"
+      },
+      {
+        "family": "Tonkikh",
+        "given": "Andrei"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yan X."
+      }
+    ],
+    "title": "Revisiting Optimal Resilience of Fast Byzantine Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "ACM PODC 2021",
+    "URL": "https://arxiv.org/abs/2102.12825",
+    "DOI": "10.1145/3465084.3467924",
+    "page": "343-353"
+  },
+  {
+    "id": "locher-broadcast",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Locher",
+        "given": "Thomas"
+      }
+    ],
+    "title": "Byzantine Reliable Broadcast with Low Communication and Time Complexity",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "28th International Conference on Principles of Distributed Systems (OPODIS 2024)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2024.16",
+    "DOI": "10.4230/LIPIcs.OPODIS.2024.16",
+    "page": "16:1-16:17",
+    "volume": "324",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "locher-failure",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Locher",
+        "given": "Thomas"
+      }
+    ],
+    "title": "Efficient Byzantine Reliable Broadcast in the Failure Case",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "29th International Conference on Principles of Distributed Systems (OPODIS 2025)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2025.12",
+    "DOI": "10.4230/LIPIcs.OPODIS.2025.12",
+    "page": "12:1-12:20",
+    "volume": "361",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "opt-rbc",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Shrestha",
+        "given": "Nibesh"
+      },
+      {
+        "family": "Yu",
+        "given": "Qianyu"
+      },
+      {
+        "family": "Kate",
+        "given": "Aniket"
+      },
+      {
+        "family": "Losa",
+        "given": "Giuliano"
+      },
+      {
+        "family": "Nayak",
+        "given": "Kartik"
+      },
+      {
+        "family": "Wang",
+        "given": "Xuechao"
+      }
+    ],
+    "title": "Optimistic, Signature-Free Reliable Broadcast and Its Applications",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "ACM CCS 2025",
+    "URL": "https://arxiv.org/abs/2505.02761",
+    "DOI": "10.1145/3719027.3765220",
+    "page": "3780-3794"
+  },
+  {
+    "id": "paired-witness-broadcast",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Polyanskii",
+        "given": "Nikita"
+      }
+    ],
+    "title": "Optimistic Reliable Broadcast in Three Steps",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2610.05445",
+    "URL": "https://arxiv.org/abs/2610.05445",
+    "DOI": "10.48550/arXiv.2610.05445"
+  },
+  {
+    "id": "subcubic-coin",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Mizrahi",
+        "given": "Mose"
+      },
+      {
+        "family": "Wattenhofer",
+        "given": "Roger"
+      }
+    ],
+    "title": "Subcubic Coin Tossing in Asynchrony Without PKI",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "40th International Symposium on Distributed Computing (DISC 2026)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.39",
+    "DOI": "10.4230/LIPIcs.DISC.2026.39",
+    "page": "39:1-39:24",
+    "volume": "397",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "reducer",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Komatovic",
+        "given": "Jovan"
+      },
+      {
+        "family": "Neu",
+        "given": "Joachim"
+      },
+      {
+        "family": "Roughgarden",
+        "given": "Tim"
+      }
+    ],
+    "title": "Hash-Based Asynchronous MVBA with Optimal Complexity and Near-Optimal Resilience",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "IEEE ICDCS 2026",
+    "URL": "https://arxiv.org/abs/2410.12755",
+    "DOI": "10.1109/2575-8411.2026.00017",
+    "page": "98-108"
+  },
+  {
+    "id": "round-rigid-verification",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Bertrand",
+        "given": "Nathalie"
+      },
+      {
+        "family": "Konnov",
+        "given": "Igor"
+      },
+      {
+        "family": "Lazić",
+        "given": "Marijana"
+      },
+      {
+        "family": "Widder",
+        "given": "Josef"
+      }
+    ],
+    "title": "Verification of Randomized Consensus Algorithms Under Round-Rigid Adversaries",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "30th International Conference on Concurrency Theory (CONCUR 2019)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CONCUR.2019.33",
+    "DOI": "10.4230/LIPIcs.CONCUR.2019.33",
+    "page": "33:1-33:15",
+    "volume": "140",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "binding-crusader",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Ben-David",
+        "given": "Naama"
+      },
+      {
+        "family": "Yandamuri",
+        "given": "Sravya"
+      }
+    ],
+    "title": "Efficient and Adaptively Secure Asynchronous Binary Agreement via Binding Crusader Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "ACM PODC 2022",
+    "URL": "https://opencryptology.org/2022/711",
+    "DOI": "10.1145/3519270.3538426",
+    "page": "381-391"
+  },
+  {
+    "id": "crusader-rounds",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Ben-David",
+        "given": "Naama"
+      },
+      {
+        "family": "Stern",
+        "given": "Gilad"
+      },
+      {
+        "family": "Yandamuri",
+        "given": "Sravya"
+      }
+    ],
+    "title": "On the Round Complexity of Asynchronous Crusader Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "27th International Conference on Principles of Distributed Systems (OPODIS 2023)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2023.29",
+    "DOI": "10.4230/LIPIcs.OPODIS.2023.29",
+    "page": "29:1-29:21",
+    "volume": "286",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "connected-consensus",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Attiya",
+        "given": "Hagit"
+      },
+      {
+        "family": "Welch",
+        "given": "Jennifer L."
+      }
+    ],
+    "title": "Multi-Valued Connected Consensus: A New Perspective on Crusader Agreement and Adopt-Commit",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "27th International Conference on Principles of Distributed Systems (OPODIS 2023)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2023.6",
+    "DOI": "10.4230/LIPIcs.OPODIS.2023.6",
+    "page": "6:1-6:23",
+    "volume": "286",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "graded-dispersal",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Asharov",
+        "given": "Gilad"
+      },
+      {
+        "family": "Chandramouli",
+        "given": "Anirudh"
+      }
+    ],
+    "title": "Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "16th Innovations in Theoretical Computer Science Conference (ITCS 2025)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ITCS.2025.1",
+    "DOI": "10.4230/LIPIcs.ITCS.2025.1",
+    "page": "1:1-1:20",
+    "volume": "325",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "abel",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Asharov",
+        "given": "Gilad"
+      }
+    ],
+    "title": "ABEL: Perfect Asynchronous Byzantine Extension from List-Decoding",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "39th International Symposium on Distributed Computing (DISC 2025)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.1",
+    "DOI": "10.4230/LIPIcs.DISC.2025.1",
+    "page": "1:1-1:20",
+    "volume": "356",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "random-asynchrony",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Danezis",
+        "given": "George"
+      },
+      {
+        "family": "Komatovic",
+        "given": "Jovan"
+      },
+      {
+        "family": "Kokoris-Kogias",
+        "given": "Lefteris"
+      },
+      {
+        "family": "Sonnino",
+        "given": "Alberto"
+      },
+      {
+        "family": "Zablotchi",
+        "given": "Igor"
+      }
+    ],
+    "title": "Byzantine Consensus in the Random Asynchronous Model",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "39th International Symposium on Distributed Computing (DISC 2025)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.28",
+    "DOI": "10.4230/LIPIcs.DISC.2025.28",
+    "page": "28:1-28:22",
+    "volume": "356",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "finite-counter-verification",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Bertrand",
+        "given": "Nathalie"
+      },
+      {
+        "family": "Ghorpade",
+        "given": "Pranav"
+      },
+      {
+        "family": "Rubin",
+        "given": "Sasha"
+      }
+    ],
+    "title": "Parameterized Verification of Asynchronous Round-Based Distributed Algorithms via Reduction to Finite-Counter Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "37th International Conference on Concurrency Theory (CONCUR 2026)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CONCUR.2026.20",
+    "DOI": "10.4230/LIPIcs.CONCUR.2026.20",
+    "page": "20:1-20:23",
+    "volume": "391",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "supported-broadcast",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Attiya",
+        "given": "Hagit"
+      },
+      {
+        "family": "Kolegain",
+        "given": "Yao David"
+      },
+      {
+        "family": "Labourel",
+        "given": "Arnaud"
+      },
+      {
+        "family": "Milani",
+        "given": "Alessia"
+      }
+    ],
+    "title": "Asynchronous Byzantine Lattice Agreement with Logarithmic Response Time and Optimal Resilience",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2611.27663",
+    "URL": "https://arxiv.org/abs/2611.27663",
+    "DOI": "10.48550/arXiv.2611.27663"
+  },
+  {
+    "id": "revisiting-recovery",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Gueta",
+        "given": "Guy"
+      },
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Alvisi",
+        "given": "Lorenzo"
+      },
+      {
+        "family": "Kotla",
+        "given": "Rama"
+      },
+      {
+        "family": "Martin",
+        "given": "Jean-Philippe"
+      }
+    ],
+    "title": "Revisiting Fast Practical Byzantine Fault Tolerance",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 1712.01367",
+    "URL": "https://arxiv.org/abs/1712.01367",
+    "DOI": "10.48550/arXiv.1712.01367"
+  },
+  {
+    "id": "thelma",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Gueta",
+        "given": "Guy"
+      },
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Martin",
+        "given": "Jean-Philippe"
+      }
+    ],
+    "title": "Revisiting Fast Practical Byzantine Fault Tolerance: Thelma, Velma, and Zelma",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 1801.10022",
+    "URL": "https://arxiv.org/abs/1801.10022",
+    "DOI": "10.48550/arXiv.1801.10022"
+  },
+  {
+    "id": "ditto",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Gelashvili",
+        "given": "Rati"
+      },
+      {
+        "family": "Kokoris-Kogias",
+        "given": "Lefteris"
+      },
+      {
+        "family": "Sonnino",
+        "given": "Alberto"
+      },
+      {
+        "family": "Spiegelman",
+        "given": "Alexander"
+      },
+      {
+        "family": "Xiang",
+        "given": "Zhuolun"
+      }
+    ],
+    "title": "Jolteon and Ditto: Network-Adaptive Efficient Consensus with Asynchronous Fallback",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Financial Cryptography and Data Security",
+    "URL": "https://fc22.ifca.ai/preproceedings/35.pdf",
+    "DOI": "10.1007/978-3-031-18283-9_14",
+    "page": "296-315",
+    "collection-title": "Lecture Notes in Computer Science",
+    "volume": "13411"
+  },
+  {
+    "id": "chitu",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Huang",
+        "given": "Rongji"
+      },
+      {
+        "family": "Wang",
+        "given": "Xiangzhe"
+      },
+      {
+        "family": "Yan",
+        "given": "Xiaofeng"
+      },
+      {
+        "family": "Fan",
+        "given": "Lei"
+      },
+      {
+        "family": "Xue",
+        "given": "Guangtao"
+      },
+      {
+        "family": "Liu",
+        "given": "Shengyun"
+      }
+    ],
+    "title": "Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX ATC 2025",
+    "URL": "https://www.usenix.org/conference/atc25/presentation/huang-rongji",
+    "page": "923-942"
+  },
+  {
+    "id": "suredistrib",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Qiu",
+        "given": "Longfei"
+      },
+      {
+        "family": "Xiao",
+        "given": "Jingqi"
+      },
+      {
+        "family": "Shin",
+        "given": "Ji-Yong"
+      },
+      {
+        "family": "Shao",
+        "given": "Zhong"
+      }
+    ],
+    "title": "SureDistrib: Verifying Almost-Sure Termination of Composite Asynchronous Byzantine Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM on Programming Languages",
+    "URL": "https://flint.cs.yale.edu/flint/publications/suredistrib.pdf",
+    "DOI": "10.1145/3808293",
+    "page": "1152-1177",
+    "volume": "10",
+    "issue": "PLDI",
+    "number": "215"
+  },
+  {
+    "id": "ocior",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Jinyuan"
+      }
+    ],
+    "title": "OciorMVBA: Near-Optimal Error-Free Asynchronous MVBA",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2501.00214",
+    "URL": "https://arxiv.org/abs/2501.00214",
+    "DOI": "10.48550/arXiv.2501.00214"
+  },
+  {
+    "id": "prioritized",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Sony",
+        "given": "Nasit S"
+      },
+      {
+        "family": "Ding",
+        "given": "Xianzhong"
+      }
+    ],
+    "title": "Prioritized-MVBA: A New Approach to Design an Optimal Asynchronous Byzantine Agreement Protocol",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2406.03739",
+    "URL": "https://arxiv.org/abs/2406.03739",
+    "DOI": "10.48550/arXiv.2406.03739"
+  },
+  {
+    "id": "erdos-ko-rado",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Erdős",
+        "given": "P."
+      },
+      {
+        "family": "Ko",
+        "given": "Chao"
+      },
+      {
+        "family": "Rado",
+        "given": "R."
+      }
+    ],
+    "title": "Intersection Theorems for Systems of Finite Sets",
+    "issued": {
+      "date-parts": [
+        [
+          1961
+        ]
+      ]
+    },
+    "container-title": "The Quarterly Journal of Mathematics",
+    "URL": "https://www.renyi.hu/~p_erdos/1961-07.pdf",
+    "DOI": "10.1093/qmath/12.1.313",
+    "page": "313-320",
+    "volume": "12",
+    "issue": "1"
+  },
+  {
+    "id": "byzantine-quorums",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Reiter",
+        "given": "Michael"
+      }
+    ],
+    "title": "Byzantine Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing",
+    "URL": "https://users.ece.cmu.edu/~reiter/papers/1998/DC.pdf",
+    "DOI": "10.1007/s004460050050",
+    "page": "203-213",
+    "volume": "11",
+    "issue": "4"
+  },
+  {
+    "id": "reed-solomon",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Reed",
+        "given": "I. S."
+      },
+      {
+        "family": "Solomon",
+        "given": "G."
+      }
+    ],
+    "title": "Polynomial Codes Over Certain Finite Fields",
+    "issued": {
+      "date-parts": [
+        [
+          1960
+        ]
+      ]
+    },
+    "container-title": "Journal of the Society for Industrial and Applied Mathematics",
+    "URL": "https://sites.math.rutgers.edu/~zeilberg/akherim/ReedS1960.pdf",
+    "DOI": "10.1137/0108018",
+    "page": "300-304",
+    "volume": "8",
+    "issue": "2"
+  },
+  {
+    "id": "cool",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Jinyuan"
+      }
+    ],
+    "title": "Optimal Error-Free Multi-Valued Byzantine Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "35th International Symposium on Distributed Computing (DISC 2021)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2021.17",
+    "DOI": "10.4230/LIPIcs.DISC.2021.17",
+    "page": "17:1-17:19",
+    "volume": "209",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "balanced-brb",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Alhaddad",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Das",
+        "given": "Sourav"
+      },
+      {
+        "family": "Duan",
+        "given": "Sisi"
+      },
+      {
+        "family": "Ren",
+        "given": "Ling"
+      },
+      {
+        "family": "Varia",
+        "given": "Mayank"
+      },
+      {
+        "family": "Xiang",
+        "given": "Zhuolun"
+      },
+      {
+        "family": "Zhang",
+        "given": "Haibin"
+      }
+    ],
+    "title": "Balanced Byzantine Reliable Broadcast with Near-Optimal Communication and Improved Computation",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 2022 ACM Symposium on Principles of Distributed Computing",
+    "URL": "https://bchainzhang.github.io/files/podcbrb.pdf",
+    "DOI": "10.1145/3519270.3538475",
+    "page": "399-417"
+  },
+  {
+    "id": "modular-brb",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Albouy",
+        "given": "Timothé"
+      },
+      {
+        "family": "Frey",
+        "given": "Davide"
+      },
+      {
+        "family": "Raynal",
+        "given": "Michel"
+      },
+      {
+        "family": "Taïani",
+        "given": "François"
+      }
+    ],
+    "title": "A Modular Approach to Construct Signature-Free BRB Algorithms Under a Message Adversary",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "26th International Conference on Principles of Distributed Systems (OPODIS 2022)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2022.26",
+    "DOI": "10.4230/LIPIcs.OPODIS.2022.26",
+    "page": "26:1-26:23",
+    "volume": "253",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "ociorcool",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Jinyuan"
+      }
+    ],
+    "title": "OciorCOOL: Faster Byzantine Agreement and Reliable Broadcast",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2409.06008",
+    "URL": "https://arxiv.org/abs/2409.06008",
+    "DOI": "10.48550/arXiv.2409.06008"
+  },
+  {
+    "id": "ocioracool",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Jinyuan"
+      }
+    ],
+    "title": "COOL Is Optimal in Error-Free Asynchronous Byzantine Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2511.00263",
+    "URL": "https://arxiv.org/abs/2511.00263",
+    "DOI": "10.48550/arXiv.2511.00263"
+  },
+  {
+    "id": "coded-brb-benchmark",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Yenan"
+      },
+      {
+        "family": "Kullberg",
+        "given": "Jesper"
+      },
+      {
+        "family": "Persson",
+        "given": "Fabian Paglianno"
+      },
+      {
+        "family": "Schiller",
+        "given": "Elad Michael"
+      },
+      {
+        "family": "Albouy",
+        "given": "Timothé"
+      }
+    ],
+    "title": "From Bracha to Coded MBRB: Benchmarking Byzantine Reliable Broadcast Implementations",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2609.07521",
+    "URL": "https://arxiv.org/abs/2609.07521",
+    "DOI": "10.48550/arXiv.2609.07521"
+  },
+  {
+    "id": "dgv-best-case",
+    "type": "report",
+    "author": [
+      {
+        "family": "Dutta",
+        "given": "Partha"
+      },
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Vukolić",
+        "given": "Marko"
+      }
+    ],
+    "title": "Best-Case Complexity of Asynchronous Byzantine Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "container-title": "EPFL I&C Technical Report 200499, February 2005 revision",
+    "URL": "https://lpdwww.epfl.ch/upload/documents/publications/567931850DGV-feb-05.pdf"
+  },
+  {
+    "id": "fab-paxos",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Martin",
+        "given": "Jean-Philippe"
+      },
+      {
+        "family": "Alvisi",
+        "given": "Lorenzo"
+      }
+    ],
+    "title": "Fast Byzantine Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Dependable and Secure Computing",
+    "URL": "https://www.cs.cornell.edu/lorenzo/papers/Martin06Fast.pdf",
+    "DOI": "10.1109/TDSC.2006.35",
+    "page": "202-215",
+    "volume": "3",
+    "issue": "3"
+  },
+  {
+    "id": "bosco",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Song",
+        "given": "Yee Jiun"
+      },
+      {
+        "family": "van Renesse",
+        "given": "Robbert"
+      }
+    ],
+    "title": "Bosco: One-Step Byzantine Asynchronous Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing, 22nd International Symposium",
+    "URL": "https://research.cs.cornell.edu/Quicksilver/public_pdfs/52180438.pdf",
+    "DOI": "10.1007/978-3-540-87779-0_30",
+    "page": "438-450",
+    "collection-title": "Lecture Notes in Computer Science",
+    "volume": "5218"
+  },
+  {
+    "id": "authenticated-good-case",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Nayak",
+        "given": "Kartik"
+      },
+      {
+        "family": "Ren",
+        "given": "Ling"
+      },
+      {
+        "family": "Xiang",
+        "given": "Zhuolun"
+      }
+    ],
+    "title": "Good-case Latency of Byzantine Broadcast: A Complete Categorization",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 2021 ACM Symposium on Principles of Distributed Computing",
+    "URL": "https://arxiv.org/abs/2102.07240",
+    "DOI": "10.1145/3465084.3467899",
+    "page": "331-341"
+  },
+  {
+    "id": "network-agnostic-validity",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Constantinescu",
+        "given": "Andrei"
+      },
+      {
+        "family": "Dufay",
+        "given": "Marc"
+      },
+      {
+        "family": "Ghinea",
+        "given": "Diana"
+      },
+      {
+        "family": "Wattenhofer",
+        "given": "Roger"
+      }
+    ],
+    "title": "Validity in Network-Agnostic Byzantine Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "39th International Symposium on Distributed Computing (DISC 2025)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.24",
+    "DOI": "10.4230/LIPIcs.DISC.2025.24",
+    "page": "24:1-24:23",
+    "volume": "356",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "hydrangea",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Shrestha",
+        "given": "Nibesh"
+      },
+      {
+        "family": "Kate",
+        "given": "Aniket"
+      },
+      {
+        "family": "Nayak",
+        "given": "Kartik"
+      }
+    ],
+    "title": "Hydrangea: Optimistic Two-Round Partial Synchrony with Improved Fault Resilience",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "35th USENIX Security Symposium",
+    "URL": "https://www.usenix.org/conference/usenixsecurity26/presentation/shrestha",
+    "page": "3677-3694"
+  },
+  {
+    "id": "hydrozoan",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Yu",
+        "given": "Qianyu"
+      },
+      {
+        "family": "Kokoris-Kogias",
+        "given": "Lefteris"
+      },
+      {
+        "family": "Sonnino",
+        "given": "Alberto"
+      }
+    ],
+    "title": "Hydrozoan: Latency-Adaptive DAG Consensus under Mixed Byzantine and Crash Faults",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2609.25918",
+    "URL": "https://arxiv.org/abs/2609.25918",
+    "DOI": "10.48550/arXiv.2609.25918"
+  },
+  {
+    "id": "flexible-paxos",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Howard",
+        "given": "Heidi"
+      },
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Spiegelman",
+        "given": "Alexander"
+      }
+    ],
+    "title": "Flexible Paxos: Quorum Intersection Revisited",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "20th International Conference on Principles of Distributed Systems (OPODIS 2016)",
+    "URL": "https://arxiv.org/pdf/1608.06696",
+    "DOI": "10.4230/LIPIcs.OPODIS.2016.25",
+    "page": "25:1-25:14",
+    "volume": "70",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "fast-flexible",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Howard",
+        "given": "Heidi"
+      },
+      {
+        "family": "Charapko",
+        "given": "Aleksey"
+      },
+      {
+        "family": "Mortier",
+        "given": "Richard"
+      }
+    ],
+    "title": "Fast Flexible Paxos: Relaxing Quorum Intersection for Fast Paxos",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 22nd International Conference on Distributed Computing and Networking",
+    "URL": "https://arxiv.org/pdf/2008.02671",
+    "DOI": "10.1145/3427796.3427815",
+    "page": "186-190"
+  },
+  {
+    "id": "relaxed-paxos",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Howard",
+        "given": "Heidi"
+      },
+      {
+        "family": "Mortier",
+        "given": "Richard"
+      }
+    ],
+    "title": "Relaxed Paxos: Quorum Intersection Revisited (Again)",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "9th Workshop on Principles and Practice of Consistency for Distributed Data, pages 16–23",
+    "URL": "https://arxiv.org/pdf/2203.03058",
+    "DOI": "10.1145/3517209.3524040",
+    "page": "16-23"
+  },
+  {
+    "id": "flexible-bft",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Nayak",
+        "given": "Kartik"
+      },
+      {
+        "family": "Ren",
+        "given": "Ling"
+      }
+    ],
+    "title": "Flexible Byzantine Fault Tolerance",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "ACM CCS 2019, pages 1041–1053",
+    "URL": "https://malkhi.com/files/Flex-BFT-CCS19.pdf",
+    "DOI": "10.1145/3319535.3354225",
+    "page": "1041-1053"
+  },
+  {
+    "id": "asymmetric-trust",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Alpos",
+        "given": "Orestis"
+      },
+      {
+        "family": "Cachin",
+        "given": "Christian"
+      },
+      {
+        "family": "Tackmann",
+        "given": "Björn"
+      },
+      {
+        "family": "Zanolini",
+        "given": "Luca"
+      }
+    ],
+    "title": "Asymmetric distributed trust",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing",
+    "URL": "https://arxiv.org/pdf/1906.09314",
+    "DOI": "10.1007/s00446-024-00469-1",
+    "page": "247-277",
+    "volume": "37",
+    "issue": "3"
+  },
+  {
+    "id": "quorum-load",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Naor",
+        "given": "Moni"
+      },
+      {
+        "family": "Wool",
+        "given": "Avishai"
+      }
+    ],
+    "title": "The Load, Capacity, and Availability of Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "container-title": "SIAM Journal on Computing",
+    "URL": "https://www.wisdom.weizmann.ac.il/~naor/PAPERS/quor.pdf",
+    "DOI": "10.1137/S0097539795281232",
+    "page": "423-447",
+    "volume": "27",
+    "issue": "2"
+  },
+  {
+    "id": "masking-load",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Reiter",
+        "given": "Michael K."
+      },
+      {
+        "family": "Wool",
+        "given": "Avishai"
+      }
+    ],
+    "title": "The Load and Availability of Byzantine Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "container-title": "SIAM Journal on Computing",
+    "URL": "https://users.ece.cmu.edu/~reiter/papers/2000/JoC.pdf",
+    "DOI": "10.1137/S0097539797325235",
+    "page": "1889-1906",
+    "volume": "29",
+    "issue": "6"
+  },
+  {
+    "id": "pbft-recovery",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Castro",
+        "given": "Miguel"
+      },
+      {
+        "family": "Liskov",
+        "given": "Barbara"
+      }
+    ],
+    "title": "Practical Byzantine Fault Tolerance and Proactive Recovery",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "container-title": "ACM Transactions on Computer Systems",
+    "URL": "https://pages.cs.wisc.edu/~remzi/Classes/739/Fall2018/Papers/p398-castro.pdf",
+    "DOI": "10.1145/571637.571640",
+    "page": "398-461",
+    "volume": "20",
+    "issue": "4"
+  },
+  {
+    "id": "zyzzyva",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Kotla",
+        "given": "Ramakrishna"
+      },
+      {
+        "family": "Alvisi",
+        "given": "Lorenzo"
+      },
+      {
+        "family": "Dahlin",
+        "given": "Mike"
+      },
+      {
+        "family": "Clement",
+        "given": "Allen"
+      },
+      {
+        "family": "Wong",
+        "given": "Edmund"
+      }
+    ],
+    "title": "Zyzzyva: Speculative Byzantine Fault Tolerance",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "ACM Transactions on Computer Systems",
+    "URL": "https://www.cs.utexas.edu/~lorenzo/papers/a7-kotla.pdf",
+    "DOI": "10.1145/1658357.1658358",
+    "page": "1-39",
+    "volume": "27",
+    "issue": "4",
+    "number": "7"
+  },
+  {
+    "id": "sbft",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Golan Gueta",
+        "given": "Guy"
+      },
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Grossman",
+        "given": "Shelly"
+      },
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Pinkas",
+        "given": "Benny"
+      },
+      {
+        "family": "Reiter",
+        "given": "Michael K."
+      },
+      {
+        "family": "Seredinschi",
+        "given": "Dragos-Adrian"
+      },
+      {
+        "family": "Tamir",
+        "given": "Orr"
+      },
+      {
+        "family": "Tomescu",
+        "given": "Alin"
+      }
+    ],
+    "title": "SBFT: A Scalable and Decentralized Trust Infrastructure",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "49th Annual IEEE/IFIP International Conference on Dependable Systems and Networks",
+    "URL": "https://arxiv.org/abs/1804.01626",
+    "DOI": "10.1109/DSN.2019.00063",
+    "page": "568-580"
+  },
+  {
+    "id": "proof-of-execution",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Gupta",
+        "given": "Suyash"
+      },
+      {
+        "family": "Hellings",
+        "given": "Jelle"
+      },
+      {
+        "family": "Rahnama",
+        "given": "Sajjad"
+      },
+      {
+        "family": "Sadoghi",
+        "given": "Mohammad"
+      }
+    ],
+    "title": "Proof-of-Execution: Reaching Consensus through Fault-Tolerant Speculation",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 24th International Conference on Extending Database Technology",
+    "URL": "https://openproceedings.org/2021/conf/edbt/p111.pdf",
+    "DOI": "10.5441/002/edbt.2021.27",
+    "page": "301-312"
+  },
+  {
+    "id": "hotstuff-one",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Kang",
+        "given": "Dakai"
+      },
+      {
+        "family": "Gupta",
+        "given": "Suyash"
+      },
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Sadoghi",
+        "given": "Mohammad"
+      }
+    ],
+    "title": "HotStuff-1: Linear Consensus with One-Phase Speculation",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM on Management of Data",
+    "URL": "https://arxiv.org/abs/2408.04728",
+    "DOI": "10.1145/3725308",
+    "page": "1-29",
+    "volume": "3",
+    "issue": "3",
+    "number": "171"
+  },
+  {
+    "id": "eventual-knowledge",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Halpern",
+        "given": "Joseph Y."
+      },
+      {
+        "family": "Moses",
+        "given": "Yoram"
+      },
+      {
+        "family": "Waarts",
+        "given": "Orli"
+      }
+    ],
+    "title": "A Characterization of Eventual Byzantine Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "container-title": "SIAM Journal on Computing",
+    "URL": "https://epubs.siam.org/doi/abs/10.1137/S0097539798340217",
+    "DOI": "10.1137/S0097539798340217",
+    "page": "838-865",
+    "volume": "31",
+    "issue": "3"
+  },
+  {
+    "id": "reliable-cone",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Kuznets",
+        "given": "Roman"
+      },
+      {
+        "family": "Prosperi",
+        "given": "Laurent"
+      },
+      {
+        "family": "Schmid",
+        "given": "Ulrich"
+      },
+      {
+        "family": "Fruzsa",
+        "given": "Krisztina"
+      }
+    ],
+    "title": "Causality and Epistemic Reasoning in Byzantine Multi-Agent Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Theoretical Aspects of Rationality and Knowledge",
+    "URL": "https://arxiv.org/abs/1907.09112",
+    "DOI": "10.4204/EPTCS.297.19",
+    "page": "293-312",
+    "volume": "297",
+    "collection-title": "Electronic Proceedings in Theoretical Computer Science"
+  },
+  {
+    "id": "disjoint-belief",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Schlögl",
+        "given": "Thomas"
+      },
+      {
+        "family": "Schmid",
+        "given": "Ulrich"
+      }
+    ],
+    "title": "A Sufficient Condition for Gaining Belief in Byzantine Fault-Tolerant Distributed Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Theoretical Aspects of Rationality and Knowledge",
+    "URL": "https://arxiv.org/abs/2304.00389",
+    "DOI": "10.4204/EPTCS.379.37",
+    "page": "487-506",
+    "volume": "379",
+    "collection-title": "Electronic Proceedings in Theoretical Computer Science"
+  },
+  {
+    "id": "adaptive-mvba",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Dufay",
+        "given": "Marc"
+      },
+      {
+        "family": "Paramonov",
+        "given": "Anton"
+      },
+      {
+        "family": "Wattenhofer",
+        "given": "Roger"
+      }
+    ],
+    "title": "Optimal Adaptive Multi-Valued Byzantine Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2608.17552",
+    "URL": "https://arxiv.org/abs/2608.17552",
+    "DOI": "10.48550/arXiv.2608.17552"
+  },
+  {
+    "id": "zero-error-side",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Koulgi",
+        "given": "Prashant"
+      },
+      {
+        "family": "Tuncel",
+        "given": "Ertem"
+      },
+      {
+        "family": "Regunathan",
+        "given": "Shankar L."
+      },
+      {
+        "family": "Rose",
+        "given": "Kenneth"
+      }
+    ],
+    "title": "On Zero-Error Source Coding With Decoder Side Information",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Information Theory",
+    "URL": "https://scl.ece.ucsb.edu/sites/default/files/publications/d03_3_0.pdf",
+    "DOI": "10.1109/TIT.2002.806154",
+    "page": "99-111",
+    "volume": "49",
+    "issue": "1"
+  },
+  {
+    "id": "index-coding",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Bar-Yossef",
+        "given": "Ziv"
+      },
+      {
+        "family": "Birk",
+        "given": "Yitzhak"
+      },
+      {
+        "family": "Jayram",
+        "given": "T. S."
+      },
+      {
+        "family": "Kol",
+        "given": "Tomer"
+      }
+    ],
+    "title": "Index Coding With Side Information",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Information Theory",
+    "URL": "https://webee.technion.ac.il/people/zivby/papers/indexing/indexing.full.pdf",
+    "DOI": "10.1109/TIT.2010.2103753",
+    "page": "1479-1494",
+    "volume": "57",
+    "issue": "3"
+  },
+  {
+    "id": "coded-index",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "Namyoon"
+      },
+      {
+        "family": "Dimakis",
+        "given": "Alexandros G."
+      },
+      {
+        "family": "Heath",
+        "given": "Robert W.",
+        "suffix": "Jr."
+      }
+    ],
+    "title": "Index Coding With Coded Side-Information",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "IEEE Communications Letters",
+    "URL": "https://arxiv.org/abs/1501.00077",
+    "DOI": "10.1109/LCOMM.2015.2388477",
+    "page": "319-322",
+    "volume": "19",
+    "issue": "3"
+  },
+  {
+    "id": "optimal-exchange",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Haeupler",
+        "given": "Bernhard"
+      }
+    ],
+    "title": "Optimal Document Exchange and New Codes for Insertions and Deletions",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "2019 IEEE 60th Annual Symposium on Foundations of Computer Science (FOCS)",
+    "URL": "https://arxiv.org/abs/1804.03604",
+    "DOI": "10.1109/FOCS.2019.00029",
+    "page": "334-347"
+  },
+  {
+    "id": "deterministic-sketch",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Cheng",
+        "given": "Kuan"
+      },
+      {
+        "family": "Jin",
+        "given": "Zhengzhong"
+      },
+      {
+        "family": "Li",
+        "given": "Xin"
+      },
+      {
+        "family": "Wu",
+        "given": "Ke"
+      }
+    ],
+    "title": "Deterministic Document Exchange Protocols, and Almost Optimal Binary Codes for Edit Errors",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "2018 IEEE 59th Annual Symposium on Foundations of Computer Science (FOCS)",
+    "URL": "https://arxiv.org/abs/1804.05776",
+    "DOI": "10.1109/FOCS.2018.00028",
+    "page": "200-211"
+  },
+  {
+    "id": "message-adversary",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Albouy",
+        "given": "Timothé"
+      },
+      {
+        "family": "Frey",
+        "given": "Davide"
+      },
+      {
+        "family": "Gelles",
+        "given": "Ran"
+      },
+      {
+        "family": "Hazay",
+        "given": "Carmit"
+      },
+      {
+        "family": "Raynal",
+        "given": "Michel"
+      },
+      {
+        "family": "Schiller",
+        "given": "Elad Michael"
+      },
+      {
+        "family": "Taïani",
+        "given": "François"
+      },
+      {
+        "family": "Zikas",
+        "given": "Vassilis"
+      }
+    ],
+    "title": "Near-Optimal Communication Byzantine Reliable Broadcast Under a Message Adversary",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "28th International Conference on Principles of Distributed Systems (OPODIS 2024)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2024.14",
+    "DOI": "10.4230/LIPIcs.OPODIS.2024.14",
+    "page": "14:1-14:29",
+    "volume": "324",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "early-exchange",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Belazzougui",
+        "given": "Djamal"
+      }
+    ],
+    "title": "Efficient Deterministic Single Round Document Exchange for Edit Distance",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 1511.09229v2",
+    "URL": "https://arxiv.org/abs/1511.09229",
+    "DOI": "10.48550/arXiv.1511.09229"
+  },
+  {
+    "id": "action-preconditions",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Moses",
+        "given": "Yoram"
+      }
+    ],
+    "title": "Relating Knowledge and Coordinated Action: The Knowledge of Preconditions Principle",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "Theoretical Aspects of Rationality and Knowledge",
+    "URL": "https://arxiv.org/abs/1606.07525",
+    "DOI": "10.4204/EPTCS.215.17",
+    "page": "231-245",
+    "volume": "215",
+    "collection-title": "Electronic Proceedings in Theoretical Computer Science"
+  },
+  {
+    "id": "cost-deciding",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Dolev",
+        "given": "Danny"
+      },
+      {
+        "family": "Lenzen",
+        "given": "Christoph"
+      }
+    ],
+    "title": "Early-Deciding Consensus is Expensive",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 2013 ACM symposium on Principles of distributed computing",
+    "URL": "https://people.csail.mit.edu/clenzen/pubs/DL13early.pdf",
+    "DOI": "10.1145/2484239.2484269",
+    "page": "270-279"
+  },
+  {
+    "id": "sync-early-rbc",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Albouy",
+        "given": "Timothé"
+      },
+      {
+        "family": "Frey",
+        "given": "Davide"
+      },
+      {
+        "family": "Raynal",
+        "given": "Michel"
+      },
+      {
+        "family": "Taïani",
+        "given": "François"
+      }
+    ],
+    "title": "Good-case Early-Stopping Latency of Synchronous Byzantine Reliable Broadcast: The Deterministic Case (Extended Version)",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2303.05152v2",
+    "URL": "https://arxiv.org/abs/2303.05152",
+    "DOI": "10.48550/arXiv.2303.05152"
+  },
+  {
+    "id": "mbrb-steps",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Albouy",
+        "given": "Timothé"
+      },
+      {
+        "family": "Frey",
+        "given": "Davide"
+      },
+      {
+        "family": "Raynal",
+        "given": "Michel"
+      },
+      {
+        "family": "Taïani",
+        "given": "François"
+      }
+    ],
+    "title": "Asynchronous Byzantine Reliable Broadcast With a Message Adversary",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2205.09992v1",
+    "URL": "https://arxiv.org/abs/2205.09992",
+    "DOI": "10.48550/arXiv.2205.09992"
+  },
+  {
+    "id": "lifeline",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Efron",
+        "given": "Yuval"
+      },
+      {
+        "family": "Ren",
+        "given": "Ling"
+      }
+    ],
+    "title": "Lifeline: Optimal Validated Byzantine Agreement Under Minimal Synchrony",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "40th International Symposium on Distributed Computing (DISC 2026)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.11",
+    "DOI": "10.4230/LIPIcs.DISC.2026.11",
+    "page": "11:1-11:22",
+    "volume": "397",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "strong-efficiency",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Ducros",
+        "given": "Clément"
+      },
+      {
+        "family": "Loss",
+        "given": "Julian"
+      },
+      {
+        "family": "Rambaud",
+        "given": "Matthieu"
+      }
+    ],
+    "title": "Strong Efficiency Lower Bounds for Byzantine Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "40th International Symposium on Distributed Computing (DISC 2026)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.41",
+    "DOI": "10.4230/LIPIcs.DISC.2026.41",
+    "page": "41:1-41:17",
+    "volume": "397",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "near-stopping",
+    "type": "report",
+    "author": [
+      {
+        "family": "Elsheimy",
+        "given": "Fatima"
+      },
+      {
+        "family": "Kamp",
+        "given": "Simon Holmgaard"
+      },
+      {
+        "family": "Loss",
+        "given": "Julian"
+      },
+      {
+        "family": "Papamanthou",
+        "given": "Charalampos"
+      }
+    ],
+    "title": "Near-Optimal Early Stopping with Optimal Communication",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "IACR Cryptology ePrint Archive, preprint 2026/2553",
+    "URL": "https://opencryptology.org/2026/2553"
+  },
+  {
+    "id": "probabilistic-quorums",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Reiter",
+        "given": "Michael K"
+      },
+      {
+        "family": "Wool",
+        "given": "Avishai"
+      },
+      {
+        "family": "Wright",
+        "given": "Rebecca N"
+      }
+    ],
+    "title": "Probabilistic Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "container-title": "Information and Computation",
+    "URL": "https://users.ece.cmu.edu/~reiter/papers/2001/IC.pdf",
+    "DOI": "10.1006/inco.2001.3054",
+    "page": "184-206",
+    "volume": "170",
+    "issue": "2"
+  },
+  {
+    "id": "scalable-brb",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Kuznetsov",
+        "given": "Petr"
+      },
+      {
+        "family": "Monti",
+        "given": "Matteo"
+      },
+      {
+        "family": "Pavlovic",
+        "given": "Matej"
+      },
+      {
+        "family": "Seredinschi",
+        "given": "Dragos-Adrian"
+      }
+    ],
+    "title": "Scalable Byzantine Reliable Broadcast",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "33rd International Symposium on Distributed Computing (DISC 2019)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2019.22",
+    "DOI": "10.4230/LIPIcs.DISC.2019.22",
+    "page": "22:1-22:16",
+    "volume": "146",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "dynamic-brb",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Bezerra",
+        "given": "João Paulo"
+      },
+      {
+        "family": "Anikina",
+        "given": "Veronika"
+      },
+      {
+        "family": "Kuznetsov",
+        "given": "Petr"
+      },
+      {
+        "family": "Schiff",
+        "given": "Liron"
+      },
+      {
+        "family": "Schmid",
+        "given": "Stefan"
+      }
+    ],
+    "title": "Dynamic Probabilistic Reliable Broadcast",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "28th International Conference on Principles of Distributed Systems (OPODIS 2024)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2024.31",
+    "DOI": "10.4230/LIPIcs.OPODIS.2024.31",
+    "page": "31:1-31:30",
+    "volume": "324",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "weak-strong",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Madsen",
+        "given": "Mads Frederik"
+      },
+      {
+        "family": "Debois",
+        "given": "Søren"
+      }
+    ],
+    "title": "On the Subject of Non-Equivocation: Defining Non-Equivocation in Synchronous Agreement Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "PODC 2020, pages 159–168",
+    "URL": "https://doi.org/10.1145/3382734.3405731",
+    "DOI": "10.1145/3382734.3405731",
+    "page": "159-168"
+  },
+  {
+    "id": "compile-neq",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Ben-David",
+        "given": "Naama"
+      },
+      {
+        "family": "Chan",
+        "given": "Benjamin Y."
+      },
+      {
+        "family": "Shi",
+        "given": "Elaine"
+      }
+    ],
+    "title": "Revisiting the Power of Non-Equivocation in Distributed Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "PODC 2022, pages 450–459",
+    "URL": "https://doi.org/10.1145/3519270.3538427",
+    "DOI": "10.1145/3519270.3538427",
+    "page": "450-459"
+  },
+  {
+    "id": "black-marlin",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Amores-Sesar",
+        "given": "Ignacio"
+      },
+      {
+        "family": "Grøndal",
+        "given": "Viktor"
+      },
+      {
+        "family": "Holmgård",
+        "given": "Adam"
+      },
+      {
+        "family": "Ottendal",
+        "given": "Mads"
+      }
+    ],
+    "title": "DAG It Off: Latency Prefers No Common Coins",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "39th International Symposium on Distributed Computing (DISC 2025)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.5",
+    "DOI": "10.4230/LIPIcs.DISC.2025.5",
+    "page": "5:1-5:17",
+    "volume": "356",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "promise-equality",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Briët",
+        "given": "Jop"
+      },
+      {
+        "family": "Buhrman",
+        "given": "Harry"
+      },
+      {
+        "family": "Leung",
+        "given": "Debbie"
+      },
+      {
+        "family": "Piovesan",
+        "given": "Teresa"
+      },
+      {
+        "family": "Speelman",
+        "given": "Florian"
+      }
+    ],
+    "title": "Round Elimination in Exact Communication Complexity",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "10th Conference on the Theory of Quantum Computation, Communication and Cryptography (TQC 2015)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.TQC.2015.206",
+    "DOI": "10.4230/LIPIcs.TQC.2015.206",
+    "page": "206-225",
+    "volume": "44",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "covering-bound",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Gordon",
+        "given": "Daniel M."
+      },
+      {
+        "family": "Patashnik",
+        "given": "Oren"
+      },
+      {
+        "family": "Kuperberg",
+        "given": "Greg"
+      },
+      {
+        "family": "Spencer",
+        "given": "Joel H."
+      }
+    ],
+    "title": "Asymptotically Optimal Covering Designs",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "container-title": "Journal of Combinatorial Theory, Series A",
+    "URL": "https://arxiv.org/abs/math/9511224",
+    "DOI": "10.1006/jcta.1996.0077",
+    "page": "270-280",
+    "volume": "75",
+    "issue": "2"
+  },
+  {
+    "id": "enumerative",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Cover",
+        "given": "Thomas M."
+      }
+    ],
+    "title": "Enumerative Source Encoding",
+    "issued": {
+      "date-parts": [
+        [
+          1973
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Information Theory",
+    "URL": "https://isl.stanford.edu/~cover/papers/transIT/0073cove.pdf#page=2",
+    "DOI": "10.1109/TIT.1973.1054929",
+    "page": "73-77",
+    "volume": "19",
+    "issue": "1"
+  },
+  {
+    "id": "finite-lossless",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Kontoyiannis",
+        "given": "Ioannis"
+      },
+      {
+        "family": "Verdú",
+        "given": "Sergio"
+      }
+    ],
+    "title": "Optimal Lossless Data Compression: Non-Asymptotics and Asymptotics",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Information Theory",
+    "URL": "https://www.dpmms.cam.ac.uk/~ik355/PAPERS/SVYK-J.pdf#page=2",
+    "DOI": "10.1109/TIT.2013.2291007",
+    "page": "777-795",
+    "volume": "60",
+    "issue": "2"
+  },
+  {
+    "id": "minicast",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Locher",
+        "given": "Thomas"
+      },
+      {
+        "family": "Shoup",
+        "given": "Victor"
+      }
+    ],
+    "title": "MiniCast: Minimizing the Communication Complexity of Reliable Broadcast",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology – EUROCRYPT 2025",
+    "URL": "https://opencryptology.org/2024/571.pdf#page=8",
+    "DOI": "10.1007/978-3-031-91092-0_4",
+    "page": "96-115",
+    "volume": "15605",
+    "collection-title": "Lecture Notes in Computer Science"
+  },
+  {
+    "id": "minicast-rounds",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Locher",
+        "given": "Thomas"
+      },
+      {
+        "family": "Shoup",
+        "given": "Victor"
+      }
+    ],
+    "title": "Towards Reliable Broadcast with Optimal Communication and Round Complexity",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 38th ACM Symposium on Parallelism in Algorithms and Architectures",
+    "URL": "https://opencryptology.org/2025/779/versions/20260428T172000Z.pdf#page=9",
+    "DOI": "10.1145/3816782.3819206",
+    "page": "155-166"
+  },
+  {
+    "id": "pullcast",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Mizrahi",
+        "given": "Mose"
+      },
+      {
+        "family": "Wattenhofer",
+        "given": "Roger"
+      }
+    ],
+    "title": "Multivalued Consensus: General Adversaries Require More Communication",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "40th International Symposium on Distributed Computing (DISC 2026)",
+    "URL": "https://arxiv.org/pdf/2608.17998#page=15",
+    "DOI": "10.4230/LIPIcs.DISC.2026.43",
+    "page": "43:1-43:23",
+    "volume": "397",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "finwhale",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Ladelsky",
+        "given": "Razya"
+      },
+      {
+        "family": "Friedman",
+        "given": "Roy"
+      }
+    ],
+    "title": "FinWhale: An Optimally Resilient 2 Rounds Terminating DAG Protocol",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "40th International Symposium on Distributed Computing (DISC 2026)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.2",
+    "DOI": "10.4230/LIPIcs.DISC.2026.2",
+    "page": "2:1-2:22",
+    "volume": "397",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "kudzu",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Shoup",
+        "given": "Victor"
+      },
+      {
+        "family": "Sliwinski",
+        "given": "Jakub"
+      },
+      {
+        "family": "Vonlanthen",
+        "given": "Yann"
+      }
+    ],
+    "title": "Kudzu: Fast and Simple High-Throughput BFT",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "39th International Symposium on Distributed Computing (DISC 2025)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.42",
+    "DOI": "10.4230/LIPIcs.DISC.2025.42",
+    "page": "42:1-42:19",
+    "volume": "356",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "asymmetric-bosco",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Kampa",
+        "given": "Aleksander"
+      }
+    ],
+    "title": "Introduction to Consensus in Weakly Byzantine Asynchronous Environments",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "5th Distributed Ledger Technology Workshop, CEUR Workshop Proceedings 3460",
+    "URL": "https://ceur-ws.org/Vol-3460/papers/DLT_2023_paper_18.pdf"
+  },
+  {
+    "id": "randomized-round-bound",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Cohen",
+        "given": "Ran"
+      },
+      {
+        "family": "Haitner",
+        "given": "Iftach"
+      },
+      {
+        "family": "Makriyannis",
+        "given": "Nikolaos"
+      },
+      {
+        "family": "Orland",
+        "given": "Matan"
+      },
+      {
+        "family": "Samorodnitsky",
+        "given": "Alex"
+      }
+    ],
+    "title": "On the Round Complexity of Randomized Byzantine Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "33rd International Symposium on Distributed Computing (DISC 2019)",
+    "URL": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2019.12",
+    "DOI": "10.4230/LIPIcs.DISC.2019.12",
+    "page": "12:1-12:17",
+    "volume": "146",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "refined-quorums",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Vukolić",
+        "given": "Marko"
+      }
+    ],
+    "title": "Refined Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing",
+    "URL": "https://vukolic.com/RQS-DC.pdf#page=33",
+    "DOI": "10.1007/s00446-010-0103-7",
+    "page": "1-42",
+    "volume": "23",
+    "issue": "1"
+  },
+  {
+    "id": "fast-tendermint",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Vos",
+        "given": "Preston Vander"
+      },
+      {
+        "family": "Cason",
+        "given": "Daniel"
+      }
+    ],
+    "title": "Fast Tendermint: Speeding Up a Foundational Consensus Protocol",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint, version 2",
+    "URL": "https://arxiv.org/abs/2608.13434",
+    "DOI": "10.48550/arXiv.2608.13434"
+  },
+  {
+    "id": "federated-quorums",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "García-Pérez",
+        "given": "Álvaro"
+      },
+      {
+        "family": "Gotsman",
+        "given": "Alexey"
+      }
+    ],
+    "title": "Federated Byzantine Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "22nd International Conference on Principles of Distributed Systems (OPODIS 2018)",
+    "URL": "https://software.imdea.org/~gotsman/papers/stellar-opodis18.pdf#page=13",
+    "DOI": "10.4230/LIPIcs.OPODIS.2018.17",
+    "page": "17:1-17:16",
+    "volume": "125",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "quorum-subsumption",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Xiao"
+      },
+      {
+        "family": "Chan",
+        "given": "Eric"
+      },
+      {
+        "family": "Lesani",
+        "given": "Mohsen"
+      }
+    ],
+    "title": "Quorum Subsumption for Heterogeneous Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "37th International Symposium on Distributed Computing (DISC 2023)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol281-disc2023/LIPIcs.DISC.2023.28/LIPIcs.DISC.2023.28.pdf#page=5",
+    "DOI": "10.4230/LIPIcs.DISC.2023.28",
+    "page": "28:1-28:19",
+    "volume": "281",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "basic-hotstuff",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Yin",
+        "given": "Maofan"
+      },
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Reiter",
+        "given": "Michael K."
+      },
+      {
+        "family": "Golan Gueta",
+        "given": "Guy"
+      },
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      }
+    ],
+    "title": "HotStuff: BFT Consensus with Linearity and Responsiveness",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "ACM PODC 2019, pp. 347–356",
+    "URL": "https://malkhi.com/files/HotStuff-PODC2019.pdf#page=5",
+    "DOI": "10.1145/3293611.3331591",
+    "page": "347-356"
+  },
+  {
+    "id": "bft-forensics",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Sheng",
+        "given": "Peiyao"
+      },
+      {
+        "family": "Wang",
+        "given": "Gerui"
+      },
+      {
+        "family": "Nayak",
+        "given": "Kartik"
+      },
+      {
+        "family": "Kannan",
+        "given": "Sreeram"
+      },
+      {
+        "family": "Viswanath",
+        "given": "Pramod"
+      }
+    ],
+    "title": "BFT Protocol Forensics",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "ACM CCS 2021, pp. 1722–1743",
+    "URL": "https://arxiv.org/pdf/2010.06785v5#page=9",
+    "DOI": "10.1145/3460120.3484566",
+    "page": "1722-1743"
+  },
+  {
+    "id": "scalable-accountability",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Civit",
+        "given": "Pierre"
+      },
+      {
+        "family": "Collins",
+        "given": "Daniel"
+      },
+      {
+        "family": "Gramoli",
+        "given": "Vincent"
+      },
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Komatovic",
+        "given": "Jovan"
+      },
+      {
+        "family": "Vidigueira",
+        "given": "Manuel"
+      },
+      {
+        "family": "Zarbafian",
+        "given": "Pouriya"
+      }
+    ],
+    "title": "Scalable Accountable Byzantine Agreement and Beyond",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "IEEE Symposium on Security and Privacy 2026, pp. 1215–1234",
+    "URL": "https://gramoli.github.io/pubs/2026-Scalable-Accountability.pdf#page=10",
+    "DOI": "10.1109/SP63933.2026.00029",
+    "page": "1215-1234"
+  },
+  {
+    "id": "silence",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Goren",
+        "given": "Guy"
+      },
+      {
+        "family": "Moses",
+        "given": "Yoram"
+      }
+    ],
+    "title": "Silence",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Journal of the ACM",
+    "URL": "https://arxiv.org/pdf/1805.07954v1#page=7",
+    "DOI": "10.1145/3377883",
+    "page": "1-26",
+    "volume": "67",
+    "issue": "1"
+  },
+  {
+    "id": "null-messages",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Nataf",
+        "given": "Raïssa"
+      },
+      {
+        "family": "Goren",
+        "given": "Guy"
+      },
+      {
+        "family": "Moses",
+        "given": "Yoram"
+      }
+    ],
+    "title": "Null Messages, Information and Coordination",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "37th International Symposium on Distributed Computing (DISC 2023)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol281-disc2023/LIPIcs.DISC.2023.30/LIPIcs.DISC.2023.30.pdf#page=10",
+    "DOI": "10.4230/LIPIcs.DISC.2023.30",
+    "page": "30:1-30:21",
+    "volume": "281",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "common-case",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Goren",
+        "given": "Guy"
+      },
+      {
+        "family": "Moses",
+        "given": "Yoram"
+      }
+    ],
+    "title": "Byzantine Consensus in the Common Case",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 1905.06087v1",
+    "URL": "https://arxiv.org/pdf/1905.06087v1#page=9",
+    "DOI": "10.48550/arXiv.1905.06087"
+  },
+  {
+    "id": "unbeatable",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Castañeda",
+        "given": "Armando"
+      },
+      {
+        "family": "Gonczarowski",
+        "given": "Yannai A."
+      },
+      {
+        "family": "Moses",
+        "given": "Yoram"
+      }
+    ],
+    "title": "Unbeatable consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing",
+    "URL": "https://yannai.gonch.name/scientific/papers/2014-consensus-dc.pdf#page=8",
+    "DOI": "10.1007/s00446-021-00417-3",
+    "page": "123-143",
+    "volume": "35",
+    "issue": "2"
+  },
+  {
+    "id": "lamport-bounds",
+    "type": "report",
+    "author": [
+      {
+        "family": "Lamport",
+        "given": "Leslie"
+      }
+    ],
+    "title": "Lower Bounds on Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "container-title": "Unpublished note, Compaq Systems Research Center, 13 March 2000",
+    "URL": "https://lamport.azurewebsites.net/pubs/consensus-bounds.pdf#page=4"
+  },
+  {
+    "id": "oblivious-adversaries",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Winkler",
+        "given": "Kyrill"
+      },
+      {
+        "family": "Paz",
+        "given": "Ami"
+      },
+      {
+        "family": "Rincon Galeana",
+        "given": "Hugo"
+      },
+      {
+        "family": "Schmid",
+        "given": "Stefan"
+      },
+      {
+        "family": "Schmid",
+        "given": "Ulrich"
+      }
+    ],
+    "title": "The Time Complexity of Consensus Under Oblivious Message Adversaries",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "14th Innovations in Theoretical Computer Science Conference (ITCS 2023)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol251-itcs2023/LIPIcs.ITCS.2023.100/LIPIcs.ITCS.2023.100.pdf#page=15",
+    "DOI": "10.4230/LIPIcs.ITCS.2023.100",
+    "page": "100:1-100:28",
+    "volume": "251",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "uniform-adopt-commit",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Fernández-Pinto",
+        "given": "Antonio J."
+      },
+      {
+        "family": "Bravo",
+        "given": "Manuel"
+      },
+      {
+        "family": "Chockler",
+        "given": "Gregory"
+      },
+      {
+        "family": "Gotsman",
+        "given": "Alexey"
+      }
+    ],
+    "title": "Optimal Signature-Free Consensus Made Simple",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2611.41761v1, extended version for OPODIS 2026",
+    "URL": "https://arxiv.org/pdf/2611.41761v1#page=10",
+    "DOI": "10.48550/arXiv.2611.41761"
+  },
+  {
+    "id": "simple-it",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Yu",
+        "given": "Qianyu"
+      },
+      {
+        "family": "Villacis",
+        "given": "Juan"
+      },
+      {
+        "family": "Losa",
+        "given": "Giuliano"
+      },
+      {
+        "family": "Xiang",
+        "given": "Zhuolun"
+      },
+      {
+        "family": "Wang",
+        "given": "Xuechao"
+      }
+    ],
+    "title": "Simple-IT: Practical Low-Latency Signature-Free BFT Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2606.14404v2",
+    "URL": "https://arxiv.org/pdf/2606.14404v2#page=10",
+    "DOI": "10.48550/arXiv.2606.14404"
+  },
+  {
+    "id": "signature-free-simplex",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Losa",
+        "given": "Giuliano"
+      },
+      {
+        "family": "Wang",
+        "given": "Xuechao"
+      },
+      {
+        "family": "Xiang",
+        "given": "Zhuolun"
+      },
+      {
+        "family": "Yu",
+        "given": "Qianyu"
+      }
+    ],
+    "title": "Simple and Fast Signature-Free Blockchain Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2609.32985v1",
+    "URL": "https://arxiv.org/pdf/2609.32985v1#page=13",
+    "DOI": "10.48550/arXiv.2609.32985"
+  },
+  {
+    "id": "it-hotstuff",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Stern",
+        "given": "Gilad"
+      }
+    ],
+    "title": "Information Theoretic HotStuff",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "24th International Conference on Principles of Distributed Systems (OPODIS 2020)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol184-opodis2020/LIPIcs.OPODIS.2020.11/LIPIcs.OPODIS.2020.11.pdf#page=11",
+    "DOI": "10.4230/LIPIcs.OPODIS.2020.11",
+    "page": "11:1-11:16",
+    "volume": "184",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "minimmit",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Chou",
+        "given": "Brendan Kobayashi"
+      },
+      {
+        "family": "Lewis-Pye",
+        "given": "Andrew"
+      },
+      {
+        "family": "O’Grady",
+        "given": "Patrick"
+      }
+    ],
+    "title": "Minimmit: Fast Finality with Even Faster Blocks",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Financial Cryptography 2026, authors’ arXiv version 7",
+    "URL": "https://arxiv.org/pdf/2508.10862v7#page=11",
+    "DOI": "10.48550/arXiv.2508.10862"
+  },
+  {
+    "id": "fast-tendermint-repairs",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Ranchal-Pedrosa",
+        "given": "Alejandro"
+      }
+    ],
+    "title": "Revisiting Fast Tendermint: An Agreement Violation and Two Repairs",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2610.16442v2",
+    "URL": "https://arxiv.org/pdf/2610.16442v2#page=3",
+    "DOI": "10.48550/arXiv.2610.16442"
+  },
+  {
+    "id": "accountable-monadbft",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Jalalzai",
+        "given": "Mohammad Mussadiq"
+      },
+      {
+        "family": "Babel",
+        "given": "Kushal"
+      },
+      {
+        "family": "Komatovic",
+        "given": "Jovan"
+      },
+      {
+        "family": "Klenze",
+        "given": "Tobias"
+      },
+      {
+        "family": "Das",
+        "given": "Sourav"
+      },
+      {
+        "family": "Elsheimy",
+        "given": "Fatima"
+      },
+      {
+        "family": "Setrin",
+        "given": "Mike"
+      },
+      {
+        "family": "Bergschneider",
+        "given": "John"
+      },
+      {
+        "family": "Gilkalaye",
+        "given": "Babak Poorebrahim"
+      }
+    ],
+    "title": "Accountable MonadBFT: Fast, Responsive, Fork-Resistant Consensus with Speculation Accountability",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "40th International Symposium on Distributed Computing (DISC 2026)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol397-disc2026/LIPIcs.DISC.2026.47/LIPIcs.DISC.2026.47.pdf#page=14",
+    "DOI": "10.4230/LIPIcs.DISC.2026.47",
+    "page": "47:1-47:24",
+    "volume": "397",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "bolt-dumbo",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "Yuan"
+      },
+      {
+        "family": "Lu",
+        "given": "Zhenliang"
+      },
+      {
+        "family": "Tang",
+        "given": "Qiang"
+      }
+    ],
+    "title": "Bolt-Dumbo Transformer: Asynchronous Consensus As Fast As the Pipelined BFT",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "ACM CCS 2022, pp. 2159–2173",
+    "URL": "https://arxiv.org/pdf/2103.09425v4#page=16",
+    "DOI": "10.1145/3548606.3559346",
+    "page": "2159-2173"
+  },
+  {
+    "id": "threshold-decomposition",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Berkovits",
+        "given": "Idan"
+      },
+      {
+        "family": "Lazić",
+        "given": "Marijana"
+      },
+      {
+        "family": "Losa",
+        "given": "Giuliano"
+      },
+      {
+        "family": "Padon",
+        "given": "Oded"
+      },
+      {
+        "family": "Shoham",
+        "given": "Sharon"
+      }
+    ],
+    "title": "Verification of Threshold-Based Distributed Algorithms by Decomposition to Decidable Logics",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 1905.07805v1",
+    "URL": "https://arxiv.org/pdf/1905.07805v1#page=12",
+    "DOI": "10.48550/arXiv.1905.07805"
+  },
+  {
+    "id": "paxos-epr",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Padon",
+        "given": "Oded"
+      },
+      {
+        "family": "Losa",
+        "given": "Giuliano"
+      },
+      {
+        "family": "Sagiv",
+        "given": "Mooly"
+      },
+      {
+        "family": "Shoham",
+        "given": "Sharon"
+      }
+    ],
+    "title": "Paxos Made EPR: Decidable Reasoning about Distributed Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 1710.07191v1",
+    "URL": "https://arxiv.org/pdf/1710.07191v1#page=24",
+    "DOI": "10.48550/arXiv.1710.07191"
+  },
+  {
+    "id": "verified-stellar",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Losa",
+        "given": "Giuliano"
+      },
+      {
+        "family": "Dodds",
+        "given": "Mike"
+      }
+    ],
+    "title": "On the Formal Verification of the Stellar Consensus Protocol",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "2nd Workshop on Formal Methods for Blockchains (FMBC 2020)",
+    "URL": "https://drops.dagstuhl.de/storage/01oasics/oasics-vol084-fmbc2020/OASIcs.FMBC.2020.9/OASIcs.FMBC.2020.9.pdf#page=7",
+    "DOI": "10.4230/OASIcs.FMBC.2020.9",
+    "page": "9:1-9:9",
+    "volume": "84",
+    "collection-title": "Open Access Series in Informatics"
+  },
+  {
+    "id": "holistic-verification",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Bertrand",
+        "given": "Nathalie"
+      },
+      {
+        "family": "Gramoli",
+        "given": "Vincent"
+      },
+      {
+        "family": "Konnov",
+        "given": "Igor"
+      },
+      {
+        "family": "Lazić",
+        "given": "Marijana"
+      },
+      {
+        "family": "Tholoniat",
+        "given": "Pierre"
+      },
+      {
+        "family": "Widder",
+        "given": "Josef"
+      }
+    ],
+    "title": "Holistic Verification of Blockchain Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "36th International Symposium on Distributed Computing (DISC 2022)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol246-disc2022/LIPIcs.DISC.2022.10/LIPIcs.DISC.2022.10.pdf#page=14",
+    "DOI": "10.4230/LIPIcs.DISC.2022.10",
+    "page": "10:1-10:24",
+    "volume": "246",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "quorum-trees",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Cirisci",
+        "given": "Berk"
+      },
+      {
+        "family": "Enea",
+        "given": "Constantin"
+      },
+      {
+        "family": "Mutluergil",
+        "given": "Suha Orhun"
+      }
+    ],
+    "title": "Quorum Tree Abstractions of Consensus Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2301.09946v1",
+    "URL": "https://arxiv.org/pdf/2301.09946v1#page=10",
+    "DOI": "10.48550/arXiv.2301.09946"
+  },
+  {
+    "id": "heterogeneous-paxos",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Sheff",
+        "given": "Isaac"
+      },
+      {
+        "family": "Wang",
+        "given": "Xinwen"
+      },
+      {
+        "family": "van Renesse",
+        "given": "Robbert"
+      },
+      {
+        "family": "Myers",
+        "given": "Andrew C."
+      }
+    ],
+    "title": "Heterogeneous Paxos: Technical Report",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2011.08253v2",
+    "URL": "https://arxiv.org/pdf/2011.08253v2#page=5",
+    "DOI": "10.48550/arXiv.2011.08253"
+  },
+  {
+    "id": "reconfigurable-quorums",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Xiao"
+      },
+      {
+        "family": "Lesani",
+        "given": "Mohsen"
+      }
+    ],
+    "title": "Reconfigurable Heterogeneous Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2304.02156v2",
+    "URL": "https://arxiv.org/pdf/2304.02156v2#page=6",
+    "DOI": "10.48550/arXiv.2304.02156"
+  },
+  {
+    "id": "elastic-quorums",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Kerur",
+        "given": "Rithwik"
+      },
+      {
+        "family": "Malkhi",
+        "given": "Dahlia"
+      },
+      {
+        "family": "Wieder",
+        "given": "Amit"
+      }
+    ],
+    "title": "Fast Paxos meets Erasure-Codes and Elastic Quorums",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2612.12481v1",
+    "URL": "https://arxiv.org/pdf/2612.12481v1#page=10",
+    "DOI": "10.48550/arXiv.2612.12481"
+  },
+  {
+    "id": "byz-generals",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Lamport",
+        "given": "Leslie"
+      },
+      {
+        "family": "Shostak",
+        "given": "Robert"
+      },
+      {
+        "family": "Pease",
+        "given": "Marshall"
+      }
+    ],
+    "title": "The Byzantine Generals Problem",
+    "issued": {
+      "date-parts": [
+        [
+          1982
+        ]
+      ]
+    },
+    "container-title": "ACM Transactions on Programming Languages and Systems",
+    "URL": "https://lamport.azurewebsites.net/pubs/byz.pdf#page=4",
+    "DOI": "10.1145/357172.357176",
+    "page": "382-401",
+    "volume": "4",
+    "issue": "3"
+  },
+  {
+    "id": "easy-proofs",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Fischer",
+        "given": "Michael J."
+      },
+      {
+        "family": "Lynch",
+        "given": "Nancy A."
+      },
+      {
+        "family": "Merritt",
+        "given": "Michael"
+      }
+    ],
+    "title": "Easy impossibility proofs for distributed consensus problems",
+    "issued": {
+      "date-parts": [
+        [
+          1986
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing",
+    "URL": "https://groups.csail.mit.edu/tds/papers/Lynch/FischerLynchMerritt-dc.pdf#page=3",
+    "DOI": "10.1007/BF01843568",
+    "page": "26-39",
+    "volume": "1",
+    "issue": "1"
+  },
+  {
+    "id": "mergeable-executions",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Civit",
+        "given": "Pierre"
+      },
+      {
+        "family": "Gilbert",
+        "given": "Seth"
+      },
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Komatovic",
+        "given": "Jovan"
+      },
+      {
+        "family": "Paramonov",
+        "given": "Anton"
+      },
+      {
+        "family": "Vidigueira",
+        "given": "Manuel"
+      }
+    ],
+    "title": "All Byzantine Agreement Problems Are Expensive",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 43rd ACM Symposium on Principles of Distributed Computing",
+    "URL": "https://arxiv.org/pdf/2311.08060v2#page=7",
+    "DOI": "10.1145/3662158.3662780",
+    "page": "157-169"
+  },
+  {
+    "id": "fast-paxos",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Lamport",
+        "given": "Leslie"
+      }
+    ],
+    "title": "Fast Paxos",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing",
+    "URL": "https://web.eecs.umich.edu/~manosk/assets/papers/fast_paxos.pdf#page=9",
+    "DOI": "10.1007/s00446-006-0005-x",
+    "page": "79-103",
+    "volume": "19",
+    "issue": "2"
+  },
+  {
+    "id": "two-step-bounds",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Ryabinin",
+        "given": "Fedor"
+      },
+      {
+        "family": "Gotsman",
+        "given": "Alexey"
+      },
+      {
+        "family": "Sutra",
+        "given": "Pierre"
+      }
+    ],
+    "title": "Brief Announcement: Revisiting Lower Bounds for Two-Step Consensus",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM Symposium on Principles of Distributed Computing",
+    "URL": "https://arxiv.org/pdf/2505.03627v2#page=2",
+    "DOI": "10.1145/3732772.3733541",
+    "page": "58-61"
+  },
+  {
+    "id": "abstract-bft",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Knežević",
+        "given": "Nikola"
+      },
+      {
+        "family": "Quéma",
+        "given": "Vivien"
+      },
+      {
+        "family": "Vukolić",
+        "given": "Marko"
+      }
+    ],
+    "title": "The Next 700 BFT Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "container-title": "5th European Conference on Computer Systems (EuroSys 2010)",
+    "URL": "https://www.vukolic.com/700-Eurosys.pdf#page=5",
+    "DOI": "10.1145/1755913.1755950",
+    "page": "363-376"
+  },
+  {
+    "id": "flutter",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Monti",
+        "given": "Matteo"
+      },
+      {
+        "family": "Camaioni",
+        "given": "Martina"
+      },
+      {
+        "family": "Roman",
+        "given": "Pierre-Louis"
+      }
+    ],
+    "title": "Fast Byzantine Total Order Broadcast",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM Symposium on Principles of Distributed Computing",
+    "URL": "https://arxiv.org/pdf/2412.14061v2#page=4",
+    "DOI": "10.1145/3796701.3815946",
+    "page": "500-511"
+  },
+  {
+    "id": "aspen",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Qian",
+        "given": "Daniel"
+      },
+      {
+        "family": "Hao",
+        "given": "Xiyu"
+      },
+      {
+        "family": "Geng",
+        "given": "Jinkun"
+      },
+      {
+        "family": "Yao",
+        "given": "Yuncheng"
+      },
+      {
+        "family": "Panda",
+        "given": "Aurojit"
+      },
+      {
+        "family": "Li",
+        "given": "Jinyang"
+      },
+      {
+        "family": "Sivaraman",
+        "given": "Anirudh"
+      }
+    ],
+    "title": "Aspen: Making Leaderless BFT Fast Paths Practical with Synchronized Clocks",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2601.03390v3",
+    "URL": "https://arxiv.org/pdf/2601.03390v3#page=7",
+    "DOI": "10.48550/arXiv.2601.03390"
+  },
+  {
+    "id": "johnson-cliques",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Shuldiner",
+        "given": "Pavel"
+      },
+      {
+        "family": "Oldford",
+        "given": "R. Wayne"
+      }
+    ],
+    "title": "The Clique Structure of Johnson Graphs",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2208.12710v1",
+    "URL": "https://arxiv.org/pdf/2208.12710v1#page=3",
+    "DOI": "10.48550/arXiv.2208.12710"
+  },
+  {
+    "id": "quoracle",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Whittaker",
+        "given": "Michael"
+      },
+      {
+        "family": "Charapko",
+        "given": "Aleksey"
+      },
+      {
+        "family": "Hellerstein",
+        "given": "Joseph M."
+      },
+      {
+        "family": "Howard",
+        "given": "Heidi"
+      },
+      {
+        "family": "Stoica",
+        "given": "Ion"
+      }
+    ],
+    "title": "Read-Write Quorum Systems Made Practical",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "PaPoC 2021",
+    "URL": "https://mwhittaker.github.io/publications/quoracle.pdf#page=5",
+    "DOI": "10.1145/3447865.3457962",
+    "page": "1-8"
+  },
+  {
+    "id": "small-bqs",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Martin",
+        "given": "Jean-Philippe"
+      },
+      {
+        "family": "Alvisi",
+        "given": "Lorenzo"
+      },
+      {
+        "family": "Dahlin",
+        "given": "Michael"
+      }
+    ],
+    "title": "Small Byzantine Quorum Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "container-title": "DSN 2002",
+    "URL": "https://www.cs.utexas.edu/~lorenzo/papers/smallByz_DSN.pdf#page=4",
+    "DOI": "10.1109/DSN.2002.1028922",
+    "page": "374-383"
+  },
+  {
+    "id": "cheap-paxos",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Lamport",
+        "given": "Leslie"
+      },
+      {
+        "family": "Massa",
+        "given": "Mike"
+      }
+    ],
+    "title": "Cheap Paxos",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "container-title": "DSN 2004",
+    "URL": "https://lamport.azurewebsites.net/pubs/web-dsn-submission.pdf#page=4",
+    "DOI": "10.1109/DSN.2004.1311900",
+    "page": "307-314"
+  },
+  {
+    "id": "velisarios",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Rahli",
+        "given": "Vincent"
+      },
+      {
+        "family": "Vukotic",
+        "given": "Ivana"
+      },
+      {
+        "family": "Völp",
+        "given": "Marcus"
+      },
+      {
+        "family": "Esteves-Verissimo",
+        "given": "Paulo"
+      }
+    ],
+    "title": "Velisarios: Byzantine Fault-Tolerant Protocols Powered by Coq",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "ESOP 2018, LNCS 10801",
+    "URL": "https://pure-oai.bham.ac.uk/ws/files/71149303/Pages_from_2018_Book_ProgrammingLanguagesAndSystems_Chapter.pdf#page=21",
+    "DOI": "10.1007/978-3-319-89884-1_22",
+    "page": "619-650"
+  },
+  {
+    "id": "fire",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Fruzsa",
+        "given": "Krisztina"
+      },
+      {
+        "family": "Kuznets",
+        "given": "Roman"
+      },
+      {
+        "family": "Schmid",
+        "given": "Ulrich"
+      }
+    ],
+    "title": "Fire!",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Electronic Proceedings in Theoretical Computer Science",
+    "URL": "https://arxiv.org/pdf/2106.11499v1#page=7",
+    "DOI": "10.4204/EPTCS.335.13",
+    "page": "139-153",
+    "volume": "335"
+  },
+  {
+    "id": "bythos",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Zhao",
+        "given": "Qiyuan"
+      },
+      {
+        "family": "Pîrlea",
+        "given": "George"
+      },
+      {
+        "family": "Grzeszkiewicz",
+        "given": "Karolina"
+      },
+      {
+        "family": "Gilbert",
+        "given": "Seth"
+      },
+      {
+        "family": "Sergey",
+        "given": "Ilya"
+      }
+    ],
+    "title": "Compositional Verification of Composite Byzantine Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "ACM CCS 2024",
+    "URL": "https://pirlea.net/papers/bythos-ccs24.pdf#page=5",
+    "DOI": "10.1145/3658644.3690355",
+    "page": "34-48"
+  },
+  {
+    "id": "frugal",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Aguilera",
+        "given": "Marcos K."
+      },
+      {
+        "family": "Ben-David",
+        "given": "Naama"
+      },
+      {
+        "family": "Guerraoui",
+        "given": "Rachid"
+      },
+      {
+        "family": "Papuc",
+        "given": "Dalia"
+      },
+      {
+        "family": "Xygkis",
+        "given": "Athanasios"
+      },
+      {
+        "family": "Zablotchi",
+        "given": "Igor"
+      }
+    ],
+    "title": "Frugal Byzantine Computing",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "35th International Symposium on Distributed Computing (DISC 2021)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol209-disc2021/LIPIcs.DISC.2021.3/LIPIcs.DISC.2021.3.pdf#page=11",
+    "DOI": "10.4230/LIPIcs.DISC.2021.3",
+    "page": "3:1-3:19",
+    "volume": "209",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "asphalion",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Vukotic",
+        "given": "Ivana"
+      },
+      {
+        "family": "Rahli",
+        "given": "Vincent"
+      },
+      {
+        "family": "Esteves-Veríssimo",
+        "given": "Paulo"
+      }
+    ],
+    "title": "Asphalion: Trustworthy Shielding against Byzantine Faults",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM on Programming Languages",
+    "URL": "https://ilyasergey.net/CS6213/_static/papers/asphalion.pdf#page=21",
+    "DOI": "10.1145/3360564",
+    "page": "1-32",
+    "volume": "3",
+    "issue": "OOPSLA"
+  },
+  {
+    "id": "bottom-k",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Cohen",
+        "given": "Edith"
+      },
+      {
+        "family": "Kaplan",
+        "given": "Haim"
+      }
+    ],
+    "title": "Tighter Estimation using Bottom-k Sketches",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the VLDB Endowment",
+    "URL": "https://www.vldb.org/pvldb/vol1/1453884.pdf#page=5",
+    "DOI": "10.14778/1453856.1453884",
+    "page": "213-224",
+    "volume": "1",
+    "issue": "1"
+  },
+  {
+    "id": "border",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Border",
+        "given": "Kim C."
+      }
+    ],
+    "title": "Implementation of Reduced Form Auctions: A Geometric Approach",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "container-title": "Econometrica",
+    "URL": "https://kylewoodward.com/blog-data/pdfs/references/border-econometrica-journal-of-the-econometric-society-1991A.pdf#page=4",
+    "DOI": "10.2307/2938181",
+    "page": "1175-1187",
+    "volume": "59",
+    "issue": "4"
+  },
+  {
+    "id": "rank-majorization",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Kleiner",
+        "given": "Andreas"
+      },
+      {
+        "family": "Moldovanu",
+        "given": "Benny"
+      },
+      {
+        "family": "Strack",
+        "given": "Philipp"
+      }
+    ],
+    "title": "Extreme Points and Majorization: Economic Applications",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Econometrica",
+    "URL": "https://www.econometricsociety.org/publications/econometrica/2021/07/01/extreme-points-and-majorization-economic-applications/file/ecta200309.pdf#page=9",
+    "DOI": "10.3982/ECTA18312",
+    "page": "1557-1593",
+    "volume": "89",
+    "issue": "4"
+  },
+  {
+    "id": "correlated-selection",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Bavarian",
+        "given": "Mohammad"
+      },
+      {
+        "family": "Ghazi",
+        "given": "Badih"
+      },
+      {
+        "family": "Haramaty",
+        "given": "Elad"
+      },
+      {
+        "family": "Kamath",
+        "given": "Pritish"
+      },
+      {
+        "family": "Rivest",
+        "given": "Ronald L."
+      },
+      {
+        "family": "Sudan",
+        "given": "Madhu"
+      }
+    ],
+    "title": "Optimality of Correlated Sampling Strategies",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Theory of Computing",
+    "URL": "https://people.csail.mit.edu/rivest/pubs/BGHKX20.pdf#page=4",
+    "DOI": "10.4086/toc.2020.v016a012",
+    "page": "1-18",
+    "volume": "16",
+    "issue": "12"
+  },
+  {
+    "id": "banyan",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Vonlanthen",
+        "given": "Yann"
+      },
+      {
+        "family": "Sliwinski",
+        "given": "Jakub"
+      },
+      {
+        "family": "Albarello",
+        "given": "Massimo"
+      },
+      {
+        "family": "Wattenhofer",
+        "given": "Roger"
+      }
+    ],
+    "title": "Banyan: Fast Rotating Leader BFT",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 25th International Middleware Conference",
+    "URL": "https://tik-old.ee.ethz.ch/file/2630cf3a7b5f0eafb2d7f4b36c3cb0e7/banyan.pdf#page=7",
+    "DOI": "10.1145/3652892.3700788",
+    "page": "494-507"
+  },
+  {
+    "id": "fast-smr",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Giridharan",
+        "given": "Neil"
+      },
+      {
+        "family": "Nguyen",
+        "given": "Minh Tung"
+      },
+      {
+        "family": "Abraham",
+        "given": "Ittai"
+      },
+      {
+        "family": "Clement",
+        "given": "Allen"
+      },
+      {
+        "family": "Crooks",
+        "given": "Natacha"
+      },
+      {
+        "family": "Sutra",
+        "given": "Pierre"
+      }
+    ],
+    "title": "Optimality and Trade-Offs in Fast BFT SMR",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "40th International Symposium on Distributed Computing (DISC 2026)",
+    "URL": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol397-disc2026/LIPIcs.DISC.2026.6/LIPIcs.DISC.2026.6.pdf#page=12",
+    "DOI": "10.4230/LIPIcs.DISC.2026.6",
+    "page": "6:1-6:21",
+    "volume": "397",
+    "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "orcaella",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Kokoris-Kogias",
+        "given": "Lefteris"
+      },
+      {
+        "family": "Sonnino",
+        "given": "Alberto"
+      }
+    ],
+    "title": "Orcaella: Hybrid Fault Tolerance with Client-Selectable Finality Latency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2607.04789v1",
+    "URL": "https://arxiv.org/pdf/2607.04789v1#page=5",
+    "DOI": "10.48550/arXiv.2607.04789"
+  },
+  {
+    "id": "ckps",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Cachin",
+        "given": "Christian"
+      },
+      {
+        "family": "Kursawe",
+        "given": "Klaus"
+      },
+      {
+        "family": "Petzold",
+        "given": "Frank"
+      },
+      {
+        "family": "Shoup",
+        "given": "Victor"
+      }
+    ],
+    "title": "Secure and Efficient Asynchronous Broadcast Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology — CRYPTO 2001",
+    "URL": "https://www.shoup.net/papers/ckps.pdf#page=27",
+    "DOI": "10.1007/3-540-44647-8_31",
+    "page": "524-541",
+    "volume": "2139",
+    "collection-title": "Lecture Notes in Computer Science"
+  },
+  {
+    "id": "dumbo-mvba",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "Yuan"
+      },
+      {
+        "family": "Lu",
+        "given": "Zhenliang"
+      },
+      {
+        "family": "Tang",
+        "given": "Qiang"
+      },
+      {
+        "family": "Wang",
+        "given": "Guiling"
+      }
+    ],
+    "title": "Dumbo-MVBA: Optimal Multi-Valued Validated Asynchronous Byzantine Agreement, Revisited",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 39th Symposium on Principles of Distributed Computing",
+    "URL": "https://opencryptology.org/2020/842/versions/20260428T172000Z.pdf#page=22",
+    "DOI": "10.1145/3382734.3405707",
+    "page": "129-138"
+  },
+  {
+    "id": "sequence",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Halpern",
+        "given": "Joseph Y."
+      },
+      {
+        "family": "Zuck",
+        "given": "Lenore D."
+      }
+    ],
+    "title": "A Little Knowledge Goes a Long Way: Knowledge-Based Derivations and Correctness Proofs for a Family of Protocols",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "container-title": "Journal of the ACM",
+    "URL": "https://www.cs.cornell.edu/info/people/halpern/papers/little_knowledge.pdf#page=13",
+    "DOI": "10.1145/146637.146638",
+    "page": "449-478",
+    "volume": "39",
+    "issue": "3"
+  },
+  {
+    "id": "knowledge-programs",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Fagin",
+        "given": "Ronald"
+      },
+      {
+        "family": "Halpern",
+        "given": "Joseph Y."
+      },
+      {
+        "family": "Moses",
+        "given": "Yoram"
+      },
+      {
+        "family": "Vardi",
+        "given": "Moshe Y."
+      }
+    ],
+    "title": "Knowledge-Based Programs",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing",
+    "URL": "https://www.cs.cornell.edu/home/halpern/papers/kbp.pdf#page=14",
+    "DOI": "10.1007/s004460050038",
+    "page": "199-225",
+    "volume": "10",
+    "issue": "4"
+  },
+  {
+    "id": "bracha-dolev",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Bonomi",
+        "given": "Silvia"
+      },
+      {
+        "family": "Decouchant",
+        "given": "Jérémie"
+      },
+      {
+        "family": "Farina",
+        "given": "Giovanni"
+      },
+      {
+        "family": "Rahli",
+        "given": "Vincent"
+      },
+      {
+        "family": "Tixeuil",
+        "given": "Sébastien"
+      }
+    ],
+    "title": "Practical Byzantine Reliable Broadcast on Partially Connected Networks",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "IEEE ICDCS 2021",
+    "URL": "https://arxiv.org/pdf/2104.03673v2#page=7",
+    "DOI": "10.1109/ICDCS51616.2021.00055",
+    "page": "506-516"
+  },
+  {
+    "id": "limited-exchange",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "van der Meyden",
+        "given": "Ron"
+      }
+    ],
+    "title": "Optimal simultaneous Byzantine Agreement, common knowledge and limited information exchange",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Distributed Computing",
+    "URL": "https://link.springer.com/content/pdf/10.1007/s00446-026-00514-1.pdf#page=18",
+    "DOI": "10.1007/s00446-026-00514-1",
+    "volume": "39",
+    "issue": "3",
+    "number": "21"
+  }
+]

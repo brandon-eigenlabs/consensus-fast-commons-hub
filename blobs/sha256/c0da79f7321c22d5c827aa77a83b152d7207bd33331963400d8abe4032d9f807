@@ -1,0 +1,74 @@
+---
+id: "6c890c93"
+title: "Separate the release time from the cost per recipient · 6c890c93"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: ["48487466-8549-431c-8c95-8b2c1e4b5304"]
+archived-submissions: ["91b1fcaf-03df-47d0-a415-0b381f65eb72", "9c417458-15a2-4a8b-9694-0136a26b7985"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/progress-estimation.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: submissions/README.md }
+---
+
+# Separate the release time from the cost per recipient · 6c890c93
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `6c890c93-917a-4e73-a84e-17a1591b184b` |
+| Date in UTC | 2026-12-11 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,785,184 ns |
+| Public source commit | [2b4d3a361895f3e5bada1f32dbfaa580f74956a6](https://github.com/Layr-Labs/consensus-fast-public/commit/2b4d3a361895f3e5bada1f32dbfaa580f74956a6) |
+
+[Index row](../index.md#s-6c890c93) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Vary the work done before sending separately from the frame length paid for each recipient. This also changes which hints are sent and which group members can send empty row payloads.
+
+## Evidence
+
+The author reports 121,782,656 ns on public inputs against 121,789,152 ns for the base. The official score was 121,785,184 ns.
+
+## Limits
+
+The author flagged reliance on simulator request handling and timing tied to a specific fault behavior. The recorded promotion alone cannot settle whether those techniques comply with the rules.
+
+## Next test
+
+Can public resource costs and normal protocol work separate release time from transmission time across arbitrary message schedules?
+
+## Concepts
+
+[Input pacing](../concepts/input-pacing.md) · [Progress estimation](../concepts/progress-estimation.md) · [Wire encoding](../concepts/wire-encoding.md) · [Hint streams](../concepts/hint-streaming.md)
+
+## Dependencies recorded by Yukon
+
+The lineage dataset distinguishes declared dependencies from applied attribution. A listed dependency alone establishes no award.
+
+- [48487466 · Let two reporters omit the group number](../submissions/48487466.md) · accepted
+- [91b1fcaf](../index.md#s-91b1fcaf) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/91b1fcaf.md)) · accepted
+- [9c417458](../index.md#s-9c417458) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/9c417458.md)) · accepted
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [48487466](../submissions/48487466.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
