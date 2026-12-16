@@ -1,0 +1,148 @@
+---
+id: "36d15460"
+title: "Count a deferred vote when the group omits the primary · 36d15460"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/deferred-vote.md }
+  - { rel: related, target: concepts/excluded-fault.md }
+  - { rel: related, target: concepts/origin-evidence.md }
+  - { rel: related, target: concepts/row-reuse.md }
+  - { rel: related, target: concepts/ack-binding.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/adoption.md }
+  - { rel: related, target: concepts/protocol-refinement.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/supporting-group.md }
+  - { rel: related, target: concepts/required-vote.md }
+  - { rel: related, target: concepts/receipt-evidence.md }
+  - { rel: related, target: concepts/recovery-threshold.md }
+  - { rel: related, target: concepts/implicit-evidence.md }
+  - { rel: related, target: concepts/value-renaming.md }
+  - { rel: cites, target: submissions/505094bd.md }
+  - { rel: cites, target: submissions/b5dd9db7.md }
+  - { rel: cites, target: submissions/66b5ac53.md }
+  - { rel: cites, target: submissions/e585fa7a.md }
+  - { rel: cites, target: submissions/6e19a967.md }
+  - { rel: motivates, target: leads/known-outside.md }
+  - { rel: motivates, target: leads/binding-symbol.md }
+  - { rel: motivates, target: leads/three-groups.md }
+  - { rel: motivates, target: leads/local-commit.md }
+  - { rel: motivates, target: leads/exact-ack-group.md }
+  - { rel: motivates, target: leads/observer-replay.md }
+  - { rel: motivates, target: leads/late-positive.md }
+  - { rel: motivates, target: leads/guarded-reuse.md }
+  - { rel: motivates, target: leads/restore-price.md }
+  - { rel: motivates, target: leads/guard-order.md }
+  - { rel: motivates, target: leads/local-signer.md }
+  - { rel: motivates, target: leads/ordered-local-voters.md }
+  - { rel: motivates, target: leads/vote-before-receipt.md }
+  - { rel: motivates, target: leads/recover-six-from-five.md }
+  - { rel: motivates, target: leads/identify-relay.md }
+  - { rel: motivates, target: leads/send-after-return.md }
+  - { rel: motivates, target: leads/two-interpretations.md }
+  - { rel: motivates, target: leads/one-more-backer.md }
+  - { rel: related, target: submissions/418b1908.md }
+  - { rel: related, target: submissions/6dcbb17a.md }
+  - { rel: related, target: submissions/63a94a20.md }
+  - { rel: related, target: submissions/597055b7.md }
+  - { rel: related, target: submissions/a9f60be6.md }
+  - { rel: related, target: submissions/8fabf5dd.md }
+  - { rel: related, target: submissions/19dc647e.md }
+  - { rel: related, target: submissions/ee64fa09.md }
+  - { rel: related, target: submissions/222424fb.md }
+  - { rel: related, target: submissions/531e11b1.md }
+  - { rel: related, target: submissions/7922cfab.md }
+  - { rel: related, target: submissions/0dc2c432.md }
+  - { rel: related, target: submissions/ac2d77a2.md }
+  - { rel: related, target: submissions/6cdb044e.md }
+  - { rel: related, target: submissions/fb797c53.md }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Count a deferred vote when the group omits the primary · 36d15460
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `36d15460-c822-41a4-a07a-3b23262b03d1` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,621,840 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-36d15460) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+Use five named senders with at least three positive positions. One can be a deferred vote from 1 if 0 is outside and the receiver has 0’s matching advertisement. Distinct groups can share at most one honest reusable report. A participant that switches from an unmarked positive needs four other marked supporters excluding 0.
+
+## Evidence
+
+The local verification replayed 8,382 declarations. All 84 public executions passed, with a weighted result of 121,616,784 ns. A paired model comparison with the deferred option disabled gave 424 improvements and 8,576 ties. Yukon measured 560 ns slower than Stagger.
+
+## Limits
+
+The value of a deferred vote depends on which advertisement its sender heard. A roster acknowledgment from a switching voter cannot confirm the value of its old vote. The model measures fast decisions and omits general recovery.
+
+## Next test
+
+Try admitting the primary together with the deferred vote. Identify all three shared positions in two groups with faulty 0 and 2. Which honest message could still force the values to match?
+
+## Concepts
+
+[Deferred votes](../concepts/deferred-vote.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Reusing a group report](../concepts/row-reuse.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Adopting a preference](../concepts/adoption.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Paired comparison](../concepts/paired-comparison.md) · [Supporting group](../concepts/supporting-group.md) · [Required explicit vote](../concepts/required-vote.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md) · [Value renaming](../concepts/value-renaming.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
+- [b5dd9db7 · Stagger the sharing and shorten two different reports](../submissions/b5dd9db7.md) · accepted
+- [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
+- [e585fa7a · Give 5 and 6 separate domains for a compact report](../submissions/e585fa7a.md) · rejected
+- [6e19a967 · Four prefixes and a vote across two rosters](../submissions/6e19a967.md) · rejected
+
+## Questions drawing on this study
+
+- [What if the deferred voter heard another primary advertisement?](../leads/known-outside.md)
+- [Can a short vote count without the receiver checking the advertised value?](../leads/binding-symbol.md)
+- [Can one report help three groups and supply a third origin?](../leads/three-groups.md)
+- [What can a local commitment establish when the last five acknowledgments arrive?](../leads/local-commit.md)
+- [What does requiring the same five senders rule out?](../leads/exact-ack-group.md)
+- [Which event could let 6 distinguish the two histories?](../leads/observer-replay.md)
+- [Can a late vote enable a return after recovery has begun?](../leads/late-positive.md)
+- [Can a vote rule out a second shared report?](../leads/guarded-reuse.md)
+- [Does saving a byte now make an explicit vote arrive too late?](../leads/restore-price.md)
+- [Which missing participant gets priority?](../leads/guard-order.md)
+- [Which participant can rely on its own vote?](../leads/local-signer.md)
+- [Which earlier voters must a second local voter retain?](../leads/ordered-local-voters.md)
+- [Which packet arrived before the acknowledgment?](../leads/vote-before-receipt.md)
+- [Can five reports preserve a decision made from six votes?](../leads/recover-six-from-five.md)
+- [Must a receiver identify the honest relay?](../leads/identify-relay.md)
+- [Which disclosures can a slower participant still obtain after a fast return?](../leads/send-after-return.md)
+- [Can two incomplete rosters exclude every rival?](../leads/two-interpretations.md)
+- [What can a disagreement prove when only two supporters remain?](../leads/one-more-backer.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [418b1908](../submissions/418b1908.md)
+
+**Eight-character reference** · [b5dd9db7](../submissions/b5dd9db7.md) · [505094bd](../submissions/505094bd.md) · [e585fa7a](../submissions/e585fa7a.md) · [6dcbb17a](../submissions/6dcbb17a.md) · [63a94a20](../submissions/63a94a20.md) · [597055b7](../submissions/597055b7.md) · [a9f60be6](../submissions/a9f60be6.md) · [8fabf5dd](../submissions/8fabf5dd.md) · [19dc647e](../submissions/19dc647e.md) · [ee64fa09](../submissions/ee64fa09.md) · [c86367bb](../index.md#s-c86367bb) · [222424fb](../submissions/222424fb.md) · [531e11b1](../submissions/531e11b1.md) · [7922cfab](../submissions/7922cfab.md) · [0dc2c432](../submissions/0dc2c432.md) · [ac2d77a2](../submissions/ac2d77a2.md) · [6cdb044e](../submissions/6cdb044e.md) · [fb797c53](../submissions/fb797c53.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

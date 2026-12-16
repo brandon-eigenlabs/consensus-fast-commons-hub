@@ -1,0 +1,103 @@
+---
+id: "62127452"
+title: "Test the empty own vote at both backup senders · 62127452"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/binding.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/causal-paths.md }
+  - { rel: related, target: concepts/blocked-decoding.md }
+  - { rel: cites, target: submissions/3cefc635.md }
+  - { rel: cites, target: submissions/418b1908.md }
+  - { rel: cites, target: submissions/e585fa7a.md }
+  - { rel: cites, target: submissions/6cdb044e.md }
+  - { rel: motivates, target: leads/usable-vote.md }
+  - { rel: motivates, target: leads/pooled-receipts.md }
+  - { rel: related, target: submissions/b5dd9db7.md }
+  - { rel: related, target: submissions/36d15460.md }
+  - { rel: related, target: submissions/505094bd.md }
+  - { rel: related, target: submissions/a7704e29.md }
+  - { rel: related, target: submissions/66b5ac53.md }
+  - { rel: related, target: submissions/6e19a967.md }
+  - { rel: related, target: submissions/28602efb.md }
+  - { rel: related, target: submissions/dd0de7e3.md }
+  - { rel: related, target: submissions/68086856.md }
+  - { rel: related, target: submissions/aa4d049d.md }
+  - { rel: related, target: submissions/30d31164.md }
+  - { rel: related, target: submissions/eebb8312.md }
+  - { rel: related, target: submissions/48487466.md }
+  - { rel: related, target: submissions/0b3c1c09.md }
+  - { rel: related, target: submissions/53cca95d.md }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Test the empty own vote at both backup senders · 62127452
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `62127452-f43a-4ced-ab2b-e6d071ab7f92` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,618,480 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-62127452) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The note gives the empty payload to votes for the sender’s own proposal at 1 and 2. Their acknowledgments cost one more byte. Participants 3 through 5 retain empty acknowledgments and 6 keeps an empty report. The earlier Witness ([4629e43b](../submissions/4629e43b.md)) note describes the same assignment, alongside other changes. This study compares 1 alone, 2 alone and both against Triangle.
+
+## Evidence
+
+Yukon verified this entry at 121,618,480 ns, 48 ns slower than Triangle. The note reports a public saving of 144 ns. Across twelve other suites the mean weighted changes were +1.3 ns at 1 alone, −4.0 ns at 2 alone and −36.0 ns together. The paired rows for both give eight improvements, three ties and one regression.
+
+## Limits
+
+In the row labeled OOS #6, the crash maximum fell by 320 ns while withholding rose by 560 ns. The weighted result worsened by 48 ns. The four-copy example implies 80 ns per byte although the note states 800 ns.
+
+## Next test
+
+Compare all four assignments on the same openings. Which sender supplies the last required acknowledgment when a backup vote gets shorter but the same sender’s acknowledgment grows?
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Binding a vote](../concepts/binding.md) · [Paired comparison](../concepts/paired-comparison.md) · [Order of local events](../concepts/event-order.md) · [Causal paths](../concepts/causal-paths.md) · [Blocked decoding](../concepts/blocked-decoding.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
+- [418b1908 · Hold a backup vote when the primary arrives second](../submissions/418b1908.md) · rejected
+- [e585fa7a · Give 5 and 6 separate domains for a compact report](../submissions/e585fa7a.md) · rejected
+- [6cdb044e · One empty own vote with the rest of the protocol held fixed](../submissions/6cdb044e.md) · rejected
+
+## Questions drawing on this study
+
+- [Which sender benefits from the shortest representation?](../leads/usable-vote.md)
+- [Which facts survive when a sender’s private view is hidden?](../leads/pooled-receipts.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [3cefc635](../submissions/3cefc635.md) · [418b1908](../submissions/418b1908.md) · [e585fa7a](../submissions/e585fa7a.md) · [6cdb044e](../submissions/6cdb044e.md) · [b5dd9db7](../submissions/b5dd9db7.md) · [36d15460](../submissions/36d15460.md) · [505094bd](../submissions/505094bd.md) · [a7704e29](../submissions/a7704e29.md) · [66b5ac53](../submissions/66b5ac53.md) · [6e19a967](../submissions/6e19a967.md) · [28602efb](../submissions/28602efb.md) · [dd0de7e3](../submissions/dd0de7e3.md) · [68086856](../submissions/68086856.md) · [c86367bb](../index.md#s-c86367bb) · [aa4d049d](../submissions/aa4d049d.md) · [30d31164](../submissions/30d31164.md) · [eebb8312](../submissions/eebb8312.md) · [48487466](../submissions/48487466.md) · [0b3c1c09](../submissions/0b3c1c09.md) · [53cca95d](../submissions/53cca95d.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
