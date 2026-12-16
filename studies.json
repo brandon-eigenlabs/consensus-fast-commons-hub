@@ -1883,7 +1883,8 @@
       "johnson-graph",
       "required-vote",
       "designated-voter",
-      "hidden-slot"
+      "hidden-slot",
+      "performance-profile"
     ],
     "parents": [
       "36d15460-c822-41a4-a07a-3b23262b03d1",
@@ -1913,7 +1914,8 @@
       "priority-order",
       "deferred-vote",
       "protocol-refinement",
-      "implicit-evidence"
+      "implicit-evidence",
+      "scheduling-anomaly"
     ],
     "parents": [
       "3cefc635-3d84-4bc0-a678-08a70e1a6983",
@@ -1939,7 +1941,8 @@
       "event-order",
       "paired-comparison",
       "context-synchronization",
-      "blocked-decoding"
+      "blocked-decoding",
+      "scheduling-anomaly"
     ],
     "parents": [
       "3cefc635-3d84-4bc0-a678-08a70e1a6983"
@@ -1990,7 +1993,8 @@
       "receipt-evidence",
       "designated-voter",
       "hint-streaming",
-      "paired-comparison"
+      "paired-comparison",
+      "performance-profile"
     ],
     "parents": [
       "3cefc635-3d84-4bc0-a678-08a70e1a6983",
@@ -2016,7 +2020,9 @@
       "paired-comparison",
       "event-order",
       "deferred-vote",
-      "timing-margin"
+      "timing-margin",
+      "scheduling-anomaly",
+      "performance-profile"
     ],
     "parents": [
       "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",

@@ -1598,7 +1598,7 @@ Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
 **Test** — Allow a second participant to report for a family of groups with one common omission. If two reporters could serve both groups, can a required explicit positive from one of them rule out the overlap?
 
-[Ack binding](concepts.md#ack-binding) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Hidden slot](concepts.md#hidden-slot) · [Johnson graph](concepts.md#johnson-graph) · [Origin evidence](concepts.md#origin-evidence) · [Protocol refinement](concepts.md#protocol-refinement) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
+[Ack binding](concepts.md#ack-binding) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Hidden slot](concepts.md#hidden-slot) · [Johnson graph](concepts.md#johnson-graph) · [Origin evidence](concepts.md#origin-evidence) · [Performance profile](concepts.md#performance-profile) · [Protocol refinement](concepts.md#protocol-refinement) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53)
 
@@ -1617,7 +1617,7 @@ Followed by · [`4629e43b`](submissions.md#s-4629e43b) · [`cec3ed03`](submissio
 
 **Test** — Order two local actors. For each eligible report, remove one actor from the messages available to another receiver and test whether the required group still exists.
 
-[Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Implicit evidence](concepts.md#implicit-evidence) · [Local knowledge](concepts.md#local-knowledge) · [Origin evidence](concepts.md#origin-evidence) · [Priority order](concepts.md#priority-order) · [Protocol refinement](concepts.md#protocol-refinement) · [Receipt evidence](concepts.md#receipt-evidence) · [Required vote](concepts.md#required-vote) · [Supporting group](concepts.md#supporting-group)
+[Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Implicit evidence](concepts.md#implicit-evidence) · [Local knowledge](concepts.md#local-knowledge) · [Origin evidence](concepts.md#origin-evidence) · [Priority order](concepts.md#priority-order) · [Protocol refinement](concepts.md#protocol-refinement) · [Receipt evidence](concepts.md#receipt-evidence) · [Required vote](concepts.md#required-vote) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd) · [`e585fa7a`](submissions.md#s-e585fa7a)
 
@@ -1636,7 +1636,7 @@ Followed by · [`01d52cd0`](submissions.md#s-01d52cd0)
 
 **Test** — Hold release times fixed. Test each code change with and without the marked retransmission. Check the inverse mapping on displaced payloads and record which packet reaches the last receiver first.
 
-[Binding](concepts.md#binding) · [Blocked decoding](concepts.md#blocked-decoding) · [Context synchronization](concepts.md#context-synchronization) · [Deferred vote](concepts.md#deferred-vote) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Wire encoding](concepts.md#wire-encoding)
+[Binding](concepts.md#binding) · [Blocked decoding](concepts.md#blocked-decoding) · [Context synchronization](concepts.md#context-synchronization) · [Deferred vote](concepts.md#deferred-vote) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635)
 
@@ -1672,7 +1672,7 @@ Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`418b1908`](submissi
 
 **Test** — Compare the case where a different honest sender attests to each of the two observations. Track which conflicting recovery reports force both primary participants to be honest.
 
-[Ack binding](concepts.md#ack-binding) · [Backup switch](concepts.md#backup-switch) · [Designated voter](concepts.md#designated-voter) · [Hint streaming](concepts.md#hint-streaming) · [Implicit evidence](concepts.md#implicit-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery evidence](concepts.md#recovery-evidence) · [Relay threshold](concepts.md#relay-threshold) · [Supporting group](concepts.md#supporting-group)
+[Ack binding](concepts.md#ack-binding) · [Backup switch](concepts.md#backup-switch) · [Designated voter](concepts.md#designated-voter) · [Hint streaming](concepts.md#hint-streaming) · [Implicit evidence](concepts.md#implicit-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Performance profile](concepts.md#performance-profile) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery evidence](concepts.md#recovery-evidence) · [Relay threshold](concepts.md#relay-threshold) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`4629e43b`](submissions.md#s-4629e43b) · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd)
 
@@ -1691,7 +1691,7 @@ Followed by · [`42bb3623`](submissions.md#s-42bb3623)
 
 **Test** — Move a short vote just across a required reply in a receiver’s queue. Which callback changes position? Check whether the difference reaches the last honest decision, then the maximum over fault pairs.
 
-[Deferred vote](concepts.md#deferred-vote) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Deferred vote](concepts.md#deferred-vote) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Performance profile](concepts.md#performance-profile) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`01d52cd0`](submissions.md#s-01d52cd0) · [`cec3ed03`](submissions.md#s-cec3ed03) · [`505094bd`](submissions.md#s-505094bd) · [`6e19a967`](submissions.md#s-6e19a967)
 

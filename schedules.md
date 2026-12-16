@@ -1,8 +1,10 @@
 # The same average can hide different delays
 
+Before running the examples, [extract the named experiment files](COMMONS.md#experiment-files) from the signed collections.
+
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-[Library](README.md) · [The timing calculation](phase.md) · [The paired counts](schedules.json) · [Public versus production](symbol.md)
+[Library](README.md) · [The timing calculation](phase.md) · [The paired counts](COMMONS.md#file-schedules.json) · [Public versus production](symbol.md)
 
 Two ways of spacing the first messages differ by **0.06 ns** in the average score of 9,000 paired suites. Look at individual decisions and the choice matters. In the split-brain runs, the first adjustment makes 593 executions slower than the reference. The spaced version makes none slower. In the withholding runs the first adjustment has no regressions and the spaced version has 128.
 
@@ -34,7 +36,7 @@ A choice depends on what must stay stable. First adjustment protects every obser
 
 ## Check the arithmetic
 
-The [data](schedules.json) include the histogram of paired changes for each comparison. Download the file alongside this snippet to recompute each mean, count the regressions and estimate the sampling error with Python 3.
+The [data](COMMONS.md#file-schedules.json) include the histogram of paired changes for each comparison. Download the file alongside this snippet to recompute each mean, count the regressions and estimate the sampling error with Python 3.
 
 ```python
 import json

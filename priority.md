@@ -20,7 +20,7 @@ Open [Can a hint replace a reply?](https://brandon-eigenlabs.github.io/consensus
 
 The exercise counts the chance of missing every guess for one run and the chance of allowing a skip at every required winner over several runs. With all seven leaders and 25 private values, the clipped estimate gives **at least 23.658%** for the first and **at most 2.050%** for the second over 21 independent runs. Switch off independence between peers to keep only the average-hit estimate. Switch off independence between runs to see why the calculation then uses just one run. Without replay, the argument gives neither percentage.
 
-The [finite estimates](priority.json) store each lower bound rounded down to billionths. For `K` eligible leaders and `b` private values, the average-hit calculation gives `max(0, 1 − 6/(b+1))^K`. The logarithm calculation uses 256 left endpoints and an upper estimate for six times the log integral. It sums through 20 terms, adds `1/(20b)` before multiplying by six, then rounds up to a multiple of 0.001. It retains the stronger of this calculation and the average-hit bound.
+The [finite estimates](COMMONS.md#file-priority.json) store each lower bound rounded down to billionths. For `K` eligible leaders and `b` private values, the average-hit calculation gives `max(0, 1 − 6/(b+1))^K`. The logarithm calculation uses 256 left endpoints and an upper estimate for six times the log integral. It sums through 20 terms, adds `1/(20b)` before multiplying by six, then rounds up to a multiple of 0.001. It retains the stronger of this calculation and the average-hit bound.
 
 The clipped calculation uses 64 bins and 128 terms. Replace the exponent 25 in the one-hit calculation with `b`. For `K ≥ 2` the runner-up density is `K(K−1)m(1−m)^(K−2)`. After factoring out `m`, a bin `[1−x, 1−y]` has weight `w = K(x^(K−1) − y^(K−1))` and mean `m = 1 − (K−1)(x^K − y^K)/w`. For `K = 1` take `m = 1`. Set `z = mb/25` and take `a = mz²/(6z² + z + 1/2 + 1/(4000z³))` rounded down to a multiple of 10⁻¹⁵. For `b = 25` this is the original choice of `a`.
 
@@ -116,7 +116,7 @@ Give the strategy 160 ns for free and an additional 40,000 ns for every one of t
 
 ## Scope and reproduction
 
-The [first calculation](race.json) is reproduced below. The program checks the finite arithmetic with exact fractions. It does not synthesize a protocol or verify a replay in Lean.
+The [first calculation](COMMONS.md#file-race.json) is reproduced below. The program checks the finite arithmetic with exact fractions. It does not synthesize a protocol or verify a replay in Lean.
 
 This estimate leaves open a value selected using several participants’ private evidence, a response that requires incompatible first-wave histories, and other sources of binding information. A split execution gives two different copies to two audiences. The independence and replay premises need a fresh argument there. The bound gives no direct estimate for withholding or crash behavior. A legitimate redesign might improve those cases without beating the validation queue at all.
 
@@ -127,10 +127,10 @@ These are independent calculations in Python 3.10 or newer. Save each block unde
 
 | Script | Output | Question |
 | --- | --- | --- |
-| `race.py` | [First bound](race.json) | How much can one gain by omitting replies if every successful guess saves a full handler? |
-| [`orders.py`](predict.md#repeat) | [Order comparison](orders.json) | How much do simultaneous guesses overlap? |
-| [`clipped.py`](clipped.md#repeat) | [Tighter bound](clipped.json) | What changes when a peer can guess almost surely at a few ranks? |
-| `priority.py` | [Reader data](priority.json) | How do these estimates vary with the number of competing proposals? |
+| `race.py` | [First bound](COMMONS.md#file-race.json) | How much can one gain by omitting replies if every successful guess saves a full handler? |
+| [`orders.py`](predict.md#repeat) | [Order comparison](COMMONS.md#file-orders.json) | How much do simultaneous guesses overlap? |
+| [`clipped.py`](clipped.md#repeat) | [Tighter bound](COMMONS.md#file-clipped.json) | What changes when a peer can guess almost surely at a few ranks? |
+| `priority.py` | [Reader data](COMMONS.md#file-priority.json) | How do these estimates vary with the number of competing proposals? |
 
 ### First bound
 

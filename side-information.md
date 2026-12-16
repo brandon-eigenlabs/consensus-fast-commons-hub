@@ -4,7 +4,7 @@
 
 A sender wants to vote for **B**. A receiver has validated A, B and C. All three start with the same four bytes. If the sender sends only those bytes, which value should the receiver count?
 
-[Try the example](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/009/#decode) · [Inspect every byte](reference-example.json) · [Read about zero-error decoding](papers.md#zero-error-side)
+[Try the example](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/009/#decode) · [Inspect every byte](COMMONS.md#file-reference-example.json) · [Read about zero-error decoding](papers.md#zero-error-side)
 
 ## Try a collision
 

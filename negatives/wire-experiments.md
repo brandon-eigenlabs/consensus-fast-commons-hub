@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["enumerative", "finite-lossless"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-wire-runs.json"]
 relations:
   - { rel: derives-from, target: wire-experiments.md }
-  - { rel: derives-from, target: wire-runs.json }
+  - { rel: derives-from, target: results-runs.json }
   - { rel: motivates, target: leads/hint-coupling.md }
   - { rel: related, target: concepts/hint-streaming.md }
   - { rel: related, target: concepts/paired-comparison.md }
@@ -34,7 +35,7 @@ These are paired model measurements under seed 173880. The model approximates pa
 ## Check the argument
 
 - [When two shorter transmissions slow down the last return](../wire-experiments.md)
-- [Supporting data · wire-runs.json](../wire-runs.json)
+- [Supporting data · wire-runs.json](../COMMONS.md#file-wire-runs.json)
 
 ## What to try next
 

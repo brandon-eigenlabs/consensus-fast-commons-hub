@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["simple-it", "signature-free-simplex"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-witnesses.json"]
 relations:
   - { rel: derives-from, target: witnesses.md }
-  - { rel: derives-from, target: witnesses.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/cancel-relay.md }
   - { rel: related, target: concepts/relay-threshold.md }
   - { rel: related, target: concepts/reliable-broadcast.md }
@@ -35,7 +36,7 @@ A relay can have different preconditions. To infer anything from a relay thresho
 ## Check the argument
 
 - [Can five votes at one receiver be impossible at another?](../witnesses.md)
-- [Supporting data · witnesses.json](../witnesses.json)
+- [Supporting data · witnesses.json](../COMMONS.md#file-witnesses.json)
 
 ## What to try next
 

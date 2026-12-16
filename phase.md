@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-[Home](README.md) · [Shared rows](strict.md) · [Timing assumptions and checks](phase.json)
+[Home](README.md) · [Shared rows](strict.md) · [Timing assumptions and checks](COMMONS.md#file-phase.json)
 
 At receiver 1, advertisements from 3 and 4 can keep the incoming link busy just long enough to delay the primary. A local checkpoint then consumes a 40,000 ns handler before the vote. Changing when senders begin sharing moves the primary ahead of that checkpoint. The same votes become available one handler earlier in ten of the 1,282 schedules examined.
 
@@ -51,7 +51,7 @@ The copy comparisons use equal preceding sharing time. They screen for separatio
 
 ## What the search checks
 
-The [grid data](phase.json) give the inclusive ranges, gaps, factors and counts. There are 402,810,408 combinations of four starts and four widths. An initial screen retains 190,953 with minimum margin at least 700 ns. The reference scores −1,250 ns on these preferences and the first adjustment scores 140 ns. The spaced design reaches **750 ns**.
+The [grid data](COMMONS.md#file-phase.json) give the inclusive ranges, gaps, factors and counts. There are 402,810,408 combinations of four starts and four widths. An initial screen retains 190,953 with minimum margin at least 700 ns. The reference scores −1,250 ns on these preferences and the first adjustment scores 140 ns. The spaced design reaches **750 ns**.
 
 All 74,702 candidates scoring strictly above 750 ns failed a further queue filter. It requires no later nominal handler and retention of the first adjustment’s positive votes for the required participants. It also checks first-wave compatibility, the ten earlier votes, and the preference for 5 over 2 at receiver 6 under the selected launch shifts. An option that sacrifices a local preference could still reduce the final latency.
 

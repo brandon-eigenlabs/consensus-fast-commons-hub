@@ -1,0 +1,62 @@
+---
+id: "scheduling-anomaly"
+title: "Scheduling anomaly"
+role: concept
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: ["list-schedules", "common-random-numbers"]
+submissions: []
+relations:
+  - { rel: derives-from, target: concepts.md }
+  - { rel: related, target: queue-reading.md }
+  - { rel: related, target: submissions/4629e43b.md }
+  - { rel: related, target: submissions/cec3ed03.md }
+  - { rel: related, target: submissions/42bb3623.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/causal-paths.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/performance-profile.md }
+  - { rel: motivates, target: leads/packet-order.md }
+  - { rel: motivates, target: leads/rare-losses.md }
+  - { rel: related, target: negatives/service-order.md }
+  - { rel: related, target: negatives/wins-or-time.md }
+---
+
+# Scheduling anomaly
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+An earlier arrival or a shorter task can change which item is served next. The final required item can then finish later, even with less work. Identify the first change in service order, which item moved ahead and whether the difference survived subsequent waits.
+
+## Check the assumption
+
+Which event starts earlier when a vote gets shorter, and which message must now wait behind it?
+
+[Does saving a byte save time?](../queue-reading.md)
+
+## Questions to investigate
+
+- [When can a shorter vote delay agreement?](../leads/packet-order.md)
+- [How much can a higher win count hide?](../leads/rare-losses.md)
+
+## Counterexamples and limits
+
+- [Shortening a vote can delay the required acknowledgment](../negatives/service-order.md)
+- [A higher win count can hide a slower mean](../negatives/wins-or-time.md)
+
+## Submission studies
+
+- [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
+- [cec3ed03 · Shorter backup votes and a marked retransmission](../submissions/cec3ed03.md) · rejected
+- [42bb3623 · Packed · Shorten whole references at three backups](../submissions/42bb3623.md) · rejected
+
+## Papers
+
+- [Bounds for Certain Multiprocessing Anomalies](../papers/list-schedules.md) (1966)
+- [Some Guidelines and Guarantees for Common Random Numbers](../papers/common-random-numbers.md) (1992)
+
+## Nearby concepts
+
+[Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Causal paths](../concepts/causal-paths.md) · [Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md) · [Performance profile](../concepts/performance-profile.md)

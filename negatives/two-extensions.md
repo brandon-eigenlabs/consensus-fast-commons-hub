@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["federated-quorums", "quorum-subsumption", "byzantine-quorums", "erdos-ko-rado"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-strict.json"]
 relations:
   - { rel: derives-from, target: strict.md }
-  - { rel: derives-from, target: strict.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/shared-row-budget.md }
   - { rel: related, target: concepts/quorum-families.md }
   - { rel: related, target: concepts/quorum-intersection.md }
@@ -35,7 +36,7 @@ This is a counterexample for the comparison of supports. The regular rule in the
 ## Check the argument
 
 - [When can two rosters use the same row?](../strict.md)
-- [Supporting data · strict.json](../strict.json)
+- [Supporting data · strict.json](../COMMONS.md#file-strict.json)
 
 ## What to try next
 

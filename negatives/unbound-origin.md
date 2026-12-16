@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["elastic-quorums", "reconfigurable-quorums", "heterogeneous-paxos"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-deferred.json"]
 relations:
   - { rel: derives-from, target: deferred.md }
-  - { rel: derives-from, target: deferred.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/three-groups.md }
   - { rel: related, target: concepts/row-reuse.md }
   - { rel: related, target: concepts/origin-evidence.md }
@@ -36,7 +37,7 @@ This finite comparison ignores what packets arrive when and omits the rest of th
 ## Check the argument
 
 - [When does a vote with no value count?](../deferred.md)
-- [Supporting data · deferred.json](../deferred.json)
+- [Supporting data · deferred.json](../COMMONS.md#file-deferred.json)
 
 ## What to try next
 

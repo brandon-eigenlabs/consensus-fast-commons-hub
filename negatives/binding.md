@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["promise-equality", "covering-bound", "finite-lossless", "enumerative", "zero-error-side"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-binding.json"]
 relations:
   - { rel: derives-from, target: binding.md }
-  - { rel: derives-from, target: binding.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/final-code.md }
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/covering-design.md }
@@ -35,7 +36,7 @@ This argument excludes a relevant prior oracle result. The finite ideal hash bin
 ## Check the argument
 
 - [How many bits identify the first positive vote?](../binding.md)
-- [Supporting data · binding.json](../binding.json)
+- [Supporting data · binding.json](../COMMONS.md#file-binding.json)
 
 ## What to try next
 

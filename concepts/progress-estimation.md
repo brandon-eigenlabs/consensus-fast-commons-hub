@@ -4,7 +4,7 @@ title: "Progress estimation"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["locher-failure", "random-asynchrony", "finite-counter-verification", "chitu"]
+cites: ["locher-failure", "random-asynchrony", "finite-counter-verification", "chitu", "tail-at-scale"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -35,10 +35,13 @@ relations:
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/performance-profile.md }
   - { rel: motivates, target: leads/quiet-check.md }
   - { rel: motivates, target: leads/pace-counterfactual.md }
   - { rel: motivates, target: leads/trailer-window.md }
   - { rel: motivates, target: leads/callback-order.md }
+  - { rel: motivates, target: leads/rare-losses.md }
+  - { rel: related, target: negatives/wins-or-time.md }
 ---
 
 # Progress estimation
@@ -60,6 +63,12 @@ If a timing estimate is wrong, which return conditions still protect agreement?
 - [How much queue variation can a priority vote tolerate?](../leads/trailer-window.md)
 - [Which events can a local checkpoint order?](../leads/callback-order.md)
 
+[All related entries in the concept index](../concepts.md#progress-estimation)
+
+## Counterexamples and limits
+
+- [A higher win count can hide a slower mean](../negatives/wins-or-time.md)
+
 ## Submission studies
 
 - [f65a6a47 · Pace inputs by value to vote one message earlier](../submissions/f65a6a47.md) · accepted
@@ -76,7 +85,8 @@ If a timing estimate is wrong, which return conditions still protect agreement?
 - [Byzantine Consensus in the Random Asynchronous Model](../papers/random-asynchrony.md) (2025)
 - [Parameterized Verification of Asynchronous Round-Based Distributed Algorithms via Reduction to Finite-Counter Systems](../papers/finite-counter-verification.md) (2026)
 - [Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus](../papers/chitu.md) (2025)
+- [The Tail at Scale](../papers/tail-at-scale.md) (2013)
 
 ## Nearby concepts
 
-[Input pacing](../concepts/input-pacing.md) · [Optimistic decisions](../concepts/fast-path.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Paired comparison](../concepts/paired-comparison.md)
+[Input pacing](../concepts/input-pacing.md) · [Optimistic decisions](../concepts/fast-path.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Paired comparison](../concepts/paired-comparison.md) · [Performance profile](../concepts/performance-profile.md)

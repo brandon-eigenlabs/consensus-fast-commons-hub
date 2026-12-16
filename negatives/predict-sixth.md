@@ -6,11 +6,12 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["banyan", "easy-proofs", "mergeable-executions", "velisarios"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-clipped.json", "derives-from COMMONS.md#file-priority.json"]
 relations:
   - { rel: derives-from, target: priority.md }
   - { rel: derives-from, target: clipped.md }
-  - { rel: derives-from, target: clipped.json }
-  - { rel: derives-from, target: priority.json }
+  - { rel: derives-from, target: results-evidence.json }
+  - { rel: derives-from, target: results-models.json }
   - { rel: motivates, target: leads/omitted-peer-evidence.md }
   - { rel: related, target: concepts/hidden-slot.md }
   - { rel: related, target: concepts/receipt-evidence.md }
@@ -37,8 +38,8 @@ The conclusion requires the same-leader replay premise and the stated sampling a
 
 - [Can a hint replace a reply?](../priority.md)
 - [A stronger bound on predicting the winning value](../clipped.md)
-- [Supporting data · clipped.json](../clipped.json)
-- [Supporting data · priority.json](../priority.json)
+- [Supporting data · clipped.json](../COMMONS.md#file-clipped.json)
+- [Supporting data · priority.json](../COMMONS.md#file-priority.json)
 
 ## What to try next
 

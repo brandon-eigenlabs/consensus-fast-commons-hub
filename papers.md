@@ -178,6 +178,10 @@ Each entry has a key that also works in [BibTeX](bibliography.bib), [CSL JSON](b
 | [The Effect of Packet Loss on Redundancy Elimination in Cellular Wireless Networks](papers.md#informed-marking) | 2010 | [Blocked decoding](concepts.md#blocked-decoding) · [Context synchronization](concepts.md#context-synchronization) |
 | [Zero-Delay and Causal Single-User and Multi-User Lossy Source Coding with Decoder Side Information](papers.md#instantaneous-coding) | 2014 | [Confusability](concepts.md#confusability) · [Side information](concepts.md#side-information) |
 | [Zero-Delay Sequential Transmission of Markov Sources Over Burst Erasure Channels](papers.md#burst-recovery) | 2014 | [Blocked decoding](concepts.md#blocked-decoding) · [Lower bounds](concepts.md#lower-bounds) |
+| [Bounds for Certain Multiprocessing Anomalies](papers.md#list-schedules) | 1966 | [Event order](concepts.md#event-order) · [Scheduling anomaly](concepts.md#scheduling-anomaly) |
+| [Some Guidelines and Guarantees for Common Random Numbers](papers.md#common-random-numbers) | 1992 | [Paired comparison](concepts.md#paired-comparison) · [Sampling risk](concepts.md#sampling-risk) |
+| [Benchmarking Optimization Software with Performance Profiles](papers.md#performance-profiles) | 2002 | [Paired comparison](concepts.md#paired-comparison) · [Performance profile](concepts.md#performance-profile) |
+| [The Tail at Scale](papers.md#tail-at-scale) | 2013 | [Progress estimation](concepts.md#progress-estimation) · [Timing margin](concepts.md#timing-margin) |
 
 <a name="das-setup-free"></a>
 ## Asynchronous Consensus without Trusted Setup or Public-Key Cryptography
@@ -3069,6 +3073,74 @@ Farrokh Etezadi, Ashish Khisti, Mitchell Trott. IEEE Transactions on Information
 [Blocked decoding](concepts.md#blocked-decoding) · [Causal paths](concepts.md#causal-paths) · [Lower bounds](concepts.md#lower-bounds) · [Network assumptions](concepts.md#network-assumptions) · [Recovery evidence](concepts.md#recovery-evidence)
 
 Studies sharing a concept · [`5f1975e5`](submissions.md#s-5f1975e5) · [`82c90169`](submissions.md#s-82c90169) · [`8fabf5dd`](submissions.md#s-8fabf5dd) · [`6b369eea`](submissions.md#s-6b369eea) · [`53cca95d`](submissions.md#s-53cca95d) · [`45176d76`](submissions.md#s-45176d76) · [`a9f60be6`](submissions.md#s-a9f60be6) · [`0b3c1c09`](submissions.md#s-0b3c1c09) · [`30d31164`](submissions.md#s-30d31164) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`1bc7fde5`](submissions.md#s-1bc7fde5) · [`214b77e5`](submissions.md#s-214b77e5) · [`6e19a967`](submissions.md#s-6e19a967) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissions.md#s-505094bd) · [`cec3ed03`](submissions.md#s-cec3ed03) · [`62127452`](submissions.md#s-62127452) · [`01d52cd0`](submissions.md#s-01d52cd0)
+
+<a name="list-schedules"></a>
+## Bounds for Certain Multiprocessing Anomalies
+
+R. L. Graham. Bell System Technical Journal 45(9), 1966. [Source](https://mathweb.ucsd.edu/~ronspubs/66_04_multiprocessing.pdf#page=11) · [DOI 10.1002/j.1538-7305.1966.tb01709.x](https://doi.org/10.1002/j.1538-7305.1966.tb01709.x)
+
+**Result** — On identical processors each newly free processor takes the first available task in a fixed list. In Example 6, shortening some initial tasks lets their processors start other work before a common prerequisite finishes. Work on the last dependency chain now finishes later.
+
+**Application** — Write down which packet enters the receiver queue first before and after shortening one vote. If a different callback starts first, the last required report can be processed later even though every sender has at most as many bytes to send.
+
+**Boundary** — The paper schedules tasks with fixed precedence constraints. Here senders can change their next messages after receiving a vote. The paper’s ratio bound for list scheduling cannot be used to bound a consensus execution.
+
+**Where to check** — Bell System Technical Journal 45(9), pp. 1563–1581. See the scheduling rule on p. 1564 and Example 6 on pp. 1573–1575. The two diagrams occupy PDF pp. 12 and 13. Checked 2026-12-15. Cite as `list-schedules`.
+
+[Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Timing margin](concepts.md#timing-margin)
+
+Studies sharing a concept · [`6bf452f6`](submissions.md#s-6bf452f6) · [`ee5b274f`](submissions.md#s-ee5b274f) · [`bbbde05c`](submissions.md#s-bbbde05c) · [`0c7db132`](submissions.md#s-0c7db132) · [`d22f3555`](submissions.md#s-d22f3555) · [`28c427b2`](submissions.md#s-28c427b2) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`d197dff8`](submissions.md#s-d197dff8) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`621a7454`](submissions.md#s-621a7454) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`597055b7`](submissions.md#s-597055b7) · [`218e05be`](submissions.md#s-218e05be) · [`c5810572`](submissions.md#s-c5810572) · [`14cb3cd2`](submissions.md#s-14cb3cd2) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`b8016cc3`](submissions.md#s-b8016cc3) · [`7922cfab`](submissions.md#s-7922cfab) · [`1bc7fde5`](submissions.md#s-1bc7fde5) · [`6a1f3ca7`](submissions.md#s-6a1f3ca7) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`fb797c53`](submissions.md#s-fb797c53) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd) · [`418b1908`](submissions.md#s-418b1908) · [`d956fac3`](submissions.md#s-d956fac3) · [`4629e43b`](submissions.md#s-4629e43b) · [`cec3ed03`](submissions.md#s-cec3ed03) · [`62127452`](submissions.md#s-62127452) · [`42bb3623`](submissions.md#s-42bb3623)
+
+<a name="common-random-numbers"></a>
+## Some Guidelines and Guarantees for Common Random Numbers
+
+Paul Glasserman, David D. Yao. Management Science 38(6), 1992. [Source](https://business.columbia.edu/sites/default/files-efs/pubfiles/4261/glasserman_yao_guidelines.pdf#page=2) · [DOI 10.1287/mnsc.38.6.884](https://doi.org/10.1287/mnsc.38.6.884)
+
+**Result** — Using the same random inputs to simulate two systems can reduce the variance of a difference by increasing covariance. The paper gives sufficient conditions for several types of comparisons and explains why the correspondence between random inputs matters.
+
+**Application** — Generate one set of proposals, orders and audiences for a paired suite, then reuse it across all policies. Measure the covariance of their completed scores and check that a divergent branch cannot consume another sender’s draw.
+
+**Boundary** — A fixed seed alone can produce different input alignments in different programs. Changes in event order can also be discontinuous. Check the empirical paired variance separately from the error introduced by the simulator.
+
+**Where to check** — Management Science 38(6), pp. 884–908. Start with the variance identity and the discussion of structural comparisons and synchronization on pp. 884–885. See the conclusions on p. 904. Checked 2026-12-15. Cite as `common-random-numbers`.
+
+[Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Sampling risk](concepts.md#sampling-risk) · [Scheduling anomaly](concepts.md#scheduling-anomaly)
+
+Studies sharing a concept · [`ee5b274f`](submissions.md#s-ee5b274f) · [`bbbde05c`](submissions.md#s-bbbde05c) · [`28c427b2`](submissions.md#s-28c427b2) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`d197dff8`](submissions.md#s-d197dff8) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`c5810572`](submissions.md#s-c5810572) · [`14cb3cd2`](submissions.md#s-14cb3cd2) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`b8016cc3`](submissions.md#s-b8016cc3) · [`7922cfab`](submissions.md#s-7922cfab) · [`1bc7fde5`](submissions.md#s-1bc7fde5) · [`5acab2a0`](submissions.md#s-5acab2a0) · [`6a1f3ca7`](submissions.md#s-6a1f3ca7) · [`b77fe264`](submissions.md#s-b77fe264) · [`6e19a967`](submissions.md#s-6e19a967) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`fb797c53`](submissions.md#s-fb797c53) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd) · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissions.md#s-36d15460) · [`d956fac3`](submissions.md#s-d956fac3) · [`4629e43b`](submissions.md#s-4629e43b) · [`cec3ed03`](submissions.md#s-cec3ed03) · [`62127452`](submissions.md#s-62127452) · [`01d52cd0`](submissions.md#s-01d52cd0) · [`42bb3623`](submissions.md#s-42bb3623)
+
+<a name="performance-profiles"></a>
+## Benchmarking Optimization Software with Performance Profiles
+
+Elizabeth D. Dolan, Jorge J. Moré. Mathematical Programming 91(2), 2002. [Source](https://arxiv.org/pdf/cs/0102001#page=3) · [DOI 10.1007/s101070100263](https://doi.org/10.1007/s101070100263)
+
+**Result** — The authors compare solvers against the fastest observed solver on each problem. The profile at a factor of one counts how often a solver attained the minimum, including ties. Larger factors show how often it was within that factor of the best.
+
+**Application** — For two vote encodings, first count exact ties and unique wins. Then vary the tolerance and count the workloads close to the minimum. Compare that curve with the mean paired score difference and its largest contributions.
+
+**Boundary** — Changing the competitors can change the denominator. A profile over sampled suites and a distribution of absolute gaps in nanoseconds are different summaries. Neither replaces the official weighted score.
+
+**Where to check** — Mathematical Programming 91(2), pp. 201–213. In the author preprint see §2, especially the performance ratio and cumulative distribution on PDF p. 3. Checked 2026-12-15. Cite as `performance-profiles`.
+
+[Paired comparison](concepts.md#paired-comparison) · [Performance profile](concepts.md#performance-profile) · [Sampling risk](concepts.md#sampling-risk)
+
+Studies sharing a concept · [`14cb3cd2`](submissions.md#s-14cb3cd2) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`7922cfab`](submissions.md#s-7922cfab) · [`5acab2a0`](submissions.md#s-5acab2a0) · [`6a1f3ca7`](submissions.md#s-6a1f3ca7) · [`b77fe264`](submissions.md#s-b77fe264) · [`6e19a967`](submissions.md#s-6e19a967) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`fb797c53`](submissions.md#s-fb797c53) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`e585fa7a`](submissions.md#s-e585fa7a) · [`505094bd`](submissions.md#s-505094bd) · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissions.md#s-36d15460) · [`d956fac3`](submissions.md#s-d956fac3) · [`3cefc635`](submissions.md#s-3cefc635) · [`cec3ed03`](submissions.md#s-cec3ed03) · [`62127452`](submissions.md#s-62127452) · [`01d52cd0`](submissions.md#s-01d52cd0) · [`42bb3623`](submissions.md#s-42bb3623)
+
+<a name="tail-at-scale"></a>
+## The Tail at Scale
+
+Jeffrey Dean, Luiz André Barroso. Communications of the ACM 56(2), 2013. [Source](https://cs.brown.edu/courses/csci2950-u/s18/papers/p74-dean.pdf#page=3) · [DOI 10.1145/2408776.2408794](https://doi.org/10.1145/2408776.2408794)
+
+**Result** — A request depending on many completions can be slow even when one component usually finishes quickly. The authors compare one subrequest, completion of nearly all subrequests and the wait for the final one. The last fraction can contribute heavily to tail latency.
+
+**Application** — Check whether a faster node was the last required node in its execution. Then test whether that execution set the maximum of its behavior. An improvement can disappear at either step.
+
+**Boundary** — A service percentile concerns repeated requests. Here the score takes a maximum over a specified list of cases, and fault tolerance constrains which commitments can justify a return. Dropping a slow response requires a separate proof.
+
+**Where to check** — Communications of the ACM 56(2), pp. 74–80. On p. 76 see the fan-out calculation and discussion of Table 1, then the distinction between waiting for all replies and waiting for most of them. Checked 2026-12-15. Cite as `tail-at-scale`.
+
+[Progress estimation](concepts.md#progress-estimation) · [Sampling risk](concepts.md#sampling-risk) · [Timing margin](concepts.md#timing-margin) · [Totality delay](concepts.md#totality-delay)
+
+Studies sharing a concept · [`f65a6a47`](submissions.md#s-f65a6a47) · [`6bf452f6`](submissions.md#s-6bf452f6) · [`ee5b274f`](submissions.md#s-ee5b274f) · [`bbbde05c`](submissions.md#s-bbbde05c) · [`6c890c93`](submissions.md#s-6c890c93) · [`0c7db132`](submissions.md#s-0c7db132) · [`d22f3555`](submissions.md#s-d22f3555) · [`28c427b2`](submissions.md#s-28c427b2) · [`7a2ce48d`](submissions.md#s-7a2ce48d) · [`d197dff8`](submissions.md#s-d197dff8) · [`63a94a20`](submissions.md#s-63a94a20) · [`c5b58667`](submissions.md#s-c5b58667) · [`1ced3b11`](submissions.md#s-1ced3b11) · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissions.md#s-663430bd) · [`36130759`](submissions.md#s-36130759) · [`aa4d049d`](submissions.md#s-aa4d049d) · [`6dcbb17a`](submissions.md#s-6dcbb17a) · [`3fda565a`](submissions.md#s-3fda565a) · [`ee64fa09`](submissions.md#s-ee64fa09) · [`68086856`](submissions.md#s-68086856) · [`5be852ee`](submissions.md#s-5be852ee) · [`621a7454`](submissions.md#s-621a7454) · [`dd0de7e3`](submissions.md#s-dd0de7e3) · [`597055b7`](submissions.md#s-597055b7) · [`218e05be`](submissions.md#s-218e05be) · [`c5810572`](submissions.md#s-c5810572) · [`14cb3cd2`](submissions.md#s-14cb3cd2) · [`28602efb`](submissions.md#s-28602efb) · [`66b5ac53`](submissions.md#s-66b5ac53) · [`7922cfab`](submissions.md#s-7922cfab) · [`1bc7fde5`](submissions.md#s-1bc7fde5) · [`214b77e5`](submissions.md#s-214b77e5) · [`5acab2a0`](submissions.md#s-5acab2a0) · [`6a1f3ca7`](submissions.md#s-6a1f3ca7) · [`531e11b1`](submissions.md#s-531e11b1) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`418b1908`](submissions.md#s-418b1908) · [`d956fac3`](submissions.md#s-d956fac3) · [`42bb3623`](submissions.md#s-42bb3623)
 
 ---
 

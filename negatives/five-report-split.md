@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["orcaella", "fast-byzantine-consensus", "fast-smr", "banyan"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-counts.json"]
 relations:
   - { rel: derives-from, target: counts.md }
-  - { rel: derives-from, target: counts.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/recover-six-from-five.md }
   - { rel: related, target: concepts/recovery-threshold.md }
   - { rel: related, target: concepts/excluded-fault.md }
@@ -34,7 +35,7 @@ This example tests what can be learned from five reports alone. Direct evidence 
 ## Check the argument
 
 - [Recovering a six-vote decision](../counts.md)
-- [Supporting data · counts.json](../counts.json)
+- [Supporting data · counts.json](../COMMONS.md#file-counts.json)
 
 ## What to try next
 

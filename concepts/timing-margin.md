@@ -4,7 +4,7 @@ title: "Timing margin"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["random-asynchrony", "coded-brb-benchmark"]
+cites: ["random-asynchrony", "coded-brb-benchmark", "list-schedules", "tail-at-scale"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -41,6 +41,7 @@ relations:
   - { rel: related, target: concepts/network-assumptions.md }
   - { rel: related, target: concepts/paired-comparison.md }
   - { rel: related, target: concepts/causal-paths.md }
+  - { rel: related, target: concepts/scheduling-anomaly.md }
   - { rel: motivates, target: leads/trailer-window.md }
   - { rel: motivates, target: leads/callback-order.md }
   - { rel: motivates, target: leads/coded-cost.md }
@@ -50,6 +51,10 @@ relations:
   - { rel: motivates, target: leads/hint-coupling.md }
   - { rel: motivates, target: leads/two-early-rows.md }
   - { rel: motivates, target: leads/launch-margin.md }
+  - { rel: motivates, target: leads/packet-order.md }
+  - { rel: motivates, target: leads/rare-losses.md }
+  - { rel: related, target: negatives/service-order.md }
+  - { rel: related, target: negatives/wins-or-time.md }
   - { rel: related, target: negatives/timing-reversal.md }
   - { rel: related, target: negatives/wire-experiments.md }
 ---
@@ -77,6 +82,8 @@ How many bytes would move a particular delivery across the next handler boundary
 
 ## Counterexamples and limits
 
+- [Shortening a vote can delay the required acknowledgment](../negatives/service-order.md)
+- [A higher win count can hide a slower mean](../negatives/wins-or-time.md)
 - [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
 - [Two shorter hint schedules can slow each other down](../negatives/wire-experiments.md)
 
@@ -94,7 +101,9 @@ How many bytes would move a particular delivery across the next handler boundary
 
 - [Byzantine Consensus in the Random Asynchronous Model](../papers/random-asynchrony.md) (2025)
 - [From Bracha to Coded MBRB: Benchmarking Byzantine Reliable Broadcast Implementations](../papers/coded-brb-benchmark.md) (2026)
+- [Bounds for Certain Multiprocessing Anomalies](../papers/list-schedules.md) (1966)
+- [The Tail at Scale](../papers/tail-at-scale.md) (2013)
 
 ## Nearby concepts
 
-[Input pacing](../concepts/input-pacing.md) · [Progress estimation](../concepts/progress-estimation.md) · [Fallback and locks](../concepts/fallback.md) · [Order of local events](../concepts/event-order.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md)
+[Input pacing](../concepts/input-pacing.md) · [Progress estimation](../concepts/progress-estimation.md) · [Fallback and locks](../concepts/fallback.md) · [Order of local events](../concepts/event-order.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md)

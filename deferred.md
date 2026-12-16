@@ -1,5 +1,7 @@
 # When does a vote with no value count?
 
+Before running the examples, [extract the named experiment files](COMMONS.md#experiment-files) from the signed collections.
+
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
 Suppose 1 sends a short message saying it voted for the value advertised by primary 0. The receiver saw 0 advertise x. Does 1’s message count as a vote for x?
@@ -36,7 +38,7 @@ An honest 1 heard x. The right observer heard y from 0. Counting 1 as a substitu
 <a name="enumeration"></a>
 ## Compare all position patterns
 
-Each string in the [data file](deferred.json) has seven positions. `P` is an explicit positive and `D` is a deferred vote. `R` is an admissible report with one immutable group label. A switching participant `U` supplies an unmarked vote and needs four other marked positives `M` outside the primary. A separate experiment uses `B`, a report accompanied by its sender’s authenticated input. An absent participant imposes no constraint on that side.
+Each string in the [data file](COMMONS.md#file-deferred.json) has seven positions. `P` is an explicit positive and `D` is a deferred vote. `R` is an admissible report with one immutable group label. A switching participant `U` supplies an unmarked vote and needs four other marked positives `M` outside the primary. A separate experiment uses `B`, a report accompanied by its sender’s authenticated input. An absent participant imposes no constraint on that side.
 
 For each unordered pair with repetition the left candidate is x and the right candidate is y. The test considers an honest primary advertising x, an honest primary advertising y, and a faulty primary. It intersects the possible honest actions for each person. Empty intersections force faults. Participants forced faulty on either side count toward the same limit of two. A case with honest 0 cannot force 0 faulty. An unconstrained third value can be renamed to x without losing a witness under these rules.
 
@@ -65,7 +67,7 @@ For a broader view of the proof, [threshold decomposition](papers.md#threshold-d
 
 In 9,000 paired model suites, adding just the deferred option improved 424 scores, tied 8,576 and worsened none. The mean change in the weighted maximum was −141.38 ns. Comparing the entire Strict design against [Stagger](submissions.md#s-b5dd9db7) gave 7,466 improvements, 50 ties and 1,484 regressions, with a mean change of −3,282.95 ns. The public execution of Strict took 121,616,784 ns and Stagger took 121,615,568 ns.
 
-Each model suite uses matched simulated inputs. Scores aggregate the maxima of four behaviors, giving twice the weight to honest behavior. A negative difference favors Strict. The table of differences in [deferred.json](deferred.json) records results from a queue and validation model that approximates early decisions. It omits general recovery. The same model supported schedule selection. These counts do not give a prediction interval for an official score. [Compare earlier paired experiments](schedules.md) and the [new pacing study](submissions.md#s-418b1908).
+Each model suite uses matched simulated inputs. Scores aggregate the maxima of four behaviors, giving twice the weight to honest behavior. A negative difference favors Strict. The table of differences in [deferred.json](COMMONS.md#file-deferred.json) records results from a queue and validation model that approximates early decisions. It omits general recovery. The same model supported schedule selection. These counts do not give a prediction interval for an official score. [Compare earlier paired experiments](schedules.md) and the [new pacing study](submissions.md#s-418b1908).
 
 <a name="pacing"></a>
 ## Does a backup delay transfer from one design to another?
@@ -85,7 +87,7 @@ These are 2,000 additional paired withholding suites from a synthetic model, ini
 <a name="reproduce"></a>
 ## Reproduce the checks
 
-Save [deferred.json](deferred.json) in a clean directory. With Python 3.9 or later, extract and inspect the program.
+Save [deferred.json](COMMONS.md#file-deferred.json) in a clean directory. With Python 3.9 or later, extract and inspect the program.
 
 ```sh
 python3 - <<'PY'

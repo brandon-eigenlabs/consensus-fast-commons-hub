@@ -114,7 +114,7 @@ The [reading notes](recovery-reading.md) explain which assumptions come from ear
 
 ### Five reports alone
 
-Save this block as `counts.py`. Compare `python3 -B counts.py` with [the exact results](counts.json).
+Save this block as `counts.py`. Compare `python3 -B counts.py` with [the exact results](COMMONS.md#file-counts.json).
 
 
 ~~~python
@@ -170,7 +170,7 @@ if __name__=='__main__':print(json.dumps(main(),indent=2))
 
 ### Direct and missing advertisements
 
-Save this block as `primary.py`. Compare `python3 -B primary.py` with [the second table of results](primary.json). This check includes possible old quorums and static fault assignments. It leaves out ordering and message delivery.
+Save this block as `primary.py`. Compare `python3 -B primary.py` with [the second table of results](COMMONS.md#file-primary.json). This check includes possible old quorums and static fault assignments. It leaves out ordering and message delivery.
 
 
 ~~~python

@@ -28,7 +28,7 @@ The theorem concerns a particular fast consensus guarantee with distinct roles, 
 
 Open the [three-quorum explorer](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/013/#cover). Keep five participants in the recovery set and all seven in both fast sets. Then drop a participant in the recovery set from one fast set. Restore that participant and drop a participant outside the recovery set. Only one of the two changes reduces the intersection.
 
-The explorer counts ordered pairs of possible fault sets of size zero, one or two. There are 29 such sets and 841 ordered pairs. For each intersection, count the common participants that the union of a pair misses. The [full table](covers.json) also restricts both sets to exactly two participants, as in the benchmark. There are 441 such pairs.
+The explorer counts ordered pairs of possible fault sets of size zero, one or two. There are 29 such sets and 841 ordered pairs. For each intersection, count the common participants that the union of a pair misses. The [full table](COMMONS.md#file-covers.json) also restricts both sets to exactly two participants, as in the benchmark. There are 441 such pairs.
 
 | Size of the shared set | Covers allowing up to two faults in each history | Covers with exactly two in each | Smallest number missed |
 | ---: | ---: | ---: | ---: |

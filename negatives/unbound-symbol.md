@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["paxos-epr", "verified-stellar"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-deferred.json"]
 relations:
   - { rel: derives-from, target: deferred.md }
-  - { rel: derives-from, target: deferred.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: related, target: concepts/deferred-vote.md }
   - { rel: related, target: concepts/binding.md }
@@ -34,7 +35,7 @@ The receiver must connect the symbol to the candidate. A separate check might en
 ## Check the argument
 
 - [When does a vote with no value count?](../deferred.md)
-- [Supporting data · deferred.json](../deferred.json)
+- [Supporting data · deferred.json](../COMMONS.md#file-deferred.json)
 
 ## What to try next
 

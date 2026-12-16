@@ -1,5 +1,7 @@
 # What can one byte change?
 
+Before running the examples, [extract the named experiment files](COMMONS.md#experiment-files) from the signed collections.
+
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
 Two experiments start from [Triangle](submissions.md#s-3cefc635). They test different changes to a small packet on its way to one or more receivers. The production results belong to the full benchmark. The additional samples below come from the authors’ public notes. This page checks the arithmetic in those notes, without independently simulating their code.
@@ -39,7 +41,7 @@ For both senders, the twelve additional comparisons yield eight wins, three ties
 <a name="repeat"></a>
 ## Recheck the arithmetic
 
-The [input and recorded summaries](packet-costs.json) contain the differences above. For a general score calculation, apply the weighted ceiling separately to each set of four original maxima before subtracting. In these particular rows the numerator difference is divisible by five, so subtracting first yields the same change.
+The [input and recorded summaries](COMMONS.md#file-packet-costs.json) contain the differences above. For a general score calculation, apply the weighted ceiling separately to each set of four original maxima before subtracting. In these particular rows the numerator difference is divisible by five, so subtracting first yields the same change.
 
 ~~~python
 import json

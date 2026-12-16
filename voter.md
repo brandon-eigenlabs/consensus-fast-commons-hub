@@ -16,7 +16,7 @@ A report names five people. Suppose two receivers see that same report and the s
 | 3 | 02456 | 0246 | No. Receiver 3 lacks the matching vote. |
 | 6 | 02356 | 02346 | Yes. The ordinary check retains 3 and a common omission. |
 
-The first group leaves 3 outside. Its vote gives 3 a way to **check** a report. It adds no sixth position and contributes nothing to the count of origins inside that group. Five votes are already visible in three rows, so another group could give a certificate without this report. [The four records](voter.json) isolate one eligibility test.
+The first group leaves 3 outside. Its vote gives 3 a way to **check** a report. It adds no sixth position and contributes nothing to the count of origins inside that group. Five votes are already visible in three rows, so another group could give a certificate without this report. [The four records](COMMONS.md#file-voter.json) isolate one eligibility test.
 
 For a case where there are just four votes, give 3 the matching votes of 0123 and the same report. Try group 01235. This time 3 belongs to the group, but 1 also belongs. The ordinary four-vote extension would require 1 to be absent. Voter 3’s local check can still succeed.
 
@@ -99,7 +99,7 @@ A surviving pair is a reason to check the evidence rule. It may require an impos
 <a name="replay"></a>
 ## Repeat the comparisons
 
-Use Python 3.10 or newer with no external packages. Save the [larger checker](guard.md#larger) as `roles.py` and the code below as `voters.py` in the same empty directory. Run `python3 -B voters.py > result.json` and compare it with [the recorded results](voters.json). Each nonzero result includes a first pair, the primary advertisement and the forced faults. An asterisk allows a faulty primary to equivocate.
+Use Python 3.10 or newer with no external packages. Save the [larger checker](guard.md#larger) as `roles.py` and the code below as `voters.py` in the same empty directory. Run `python3 -B voters.py > result.json` and compare it with [the recorded results](COMMONS.md#file-voters.json). Each nonzero result includes a first pair, the primary advertisement and the forced faults. An asterisk allows a faulty primary to equivocate.
 
 
 ```python

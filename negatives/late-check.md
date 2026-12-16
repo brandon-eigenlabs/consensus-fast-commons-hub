@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["fast-paxos", "aspen", "two-step-bounds"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-tentative.json"]
 relations:
   - { rel: derives-from, target: tentative.md }
-  - { rel: derives-from, target: tentative.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/exact-ack-group.md }
   - { rel: related, target: concepts/tentative-ack.md }
   - { rel: related, target: concepts/ack-binding.md }
@@ -35,7 +36,7 @@ This is a conditional comparison of evidence for a proposed rule change. The fin
 ## Check the argument
 
 - [Can one early acknowledgment wait for the evidence?](../tentative.md)
-- [Supporting data · tentative.json](../tentative.json)
+- [Supporting data · tentative.json](../COMMONS.md#file-tentative.json)
 
 ## What to try next
 

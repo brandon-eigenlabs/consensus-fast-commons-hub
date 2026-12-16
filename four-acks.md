@@ -63,7 +63,7 @@ These counts are upper bounds. Passing the test supplies no agreement proof. A s
 
 ## Reproduce the finite checks
 
-The [data file](four-acks.json) contains Python source and reference output as strings. To reproduce, review the `source` field, save its decoded text as `four_ack_witnesses.py` and run `python3 four_ack_witnesses.py` with assertions enabled on Python 3.8 or newer. It uses the standard library. Compare with `output` for both examples, 6,300 choices of d, A, k, p and v, and all 448 pairs of d with a family P.
+The [data file](COMMONS.md#file-four-acks.json) contains Python source and reference output as strings. To reproduce, review the `source` field, save its decoded text as `four_ack_witnesses.py` and run `python3 four_ack_witnesses.py` with assertions enabled on Python 3.8 or newer. It uses the standard library. Compare with `output` for both examples, 6,300 choices of d, A, k, p and v, and all 448 pairs of d with a family P.
 
 The checker builds a graph of required sends and deliveries. It gives each action every permitted earlier incoming dependency in the abstract model and verifies that the retained honest observers acquire exactly the same early actions and deliveries on each side. It treats shared first packets as identical by assumption. It separately enumerates the eligible inputs in the counting argument. These checks cover finite identities and causal dependencies. They do not generate concrete protocol traces or establish probabilistic liveness.
 

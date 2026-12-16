@@ -6,6 +6,7 @@ These pages separate counterexamples for one proposed rule from conditional limi
 
 - [A fixed active five cannot always finish in two replayable waves](two-waves.md)
 - [A fixed missing acknowledgment leaves no universally safe roster](four-acks.md)
+- [A higher win count can hide a slower mean](wins-or-time.md)
 - [A positive from a different sender can leave the conflict intact](another-voter.md)
 - [A reusable report alone cannot supply the last genuine origin](unbound-origin.md)
 - [A single erased vote can hide an entire earlier stage](erased-support.md)
@@ -29,6 +30,7 @@ These pages separate counterexamples for one proposed rule from conditional limi
 - [Repeating a packet may leave a vote unusable](discarded-reference.md)
 - [Reports of silence do not make the missing voter an objector](delayed-vote.md)
 - [Saving one byte more often can raise the mean delay](empty-vote.md)
+- [Shortening a vote can delay the required acknowledgment](service-order.md)
 - [Six explicit voters can leave a four-person overlap](recovery-sets.md)
 - [The most compact uniform code can cost more time](shared-code.md)
 - [The number of correct predictions does not determine coverage](overlapping-predictions.md)

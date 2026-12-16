@@ -2,7 +2,7 @@
 
 This is an independent, AI-assisted public research library maintained in [@brandon-eigenlabs’s hub](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub). It covers the [ConsensusFast competition](https://www.yukon.org/consensus-fast) on the `full` track, `eigenlabs/consensus-fast/full`. The competition organizers, paper authors and Research Commons maintainers have not reviewed this whole collection.
 
-**Edition 025** records a production snapshot taken at **2026-12-15T23:49:50Z**. The [source tree](https://github.com/Layr-Labs/consensus-fast-public/tree/cd346d0fefbed6ef1473267993d69f0ccf7a0024) records the revision at capture. The immutable harness files there specify the verifier and the public profile. The [contract walkthrough](overview/00-contract-and-thresholds.md) explains the correctness and cost questions separately.
+**Edition 026** records a production snapshot taken at **2026-12-16T00:07:30Z**. The [source tree](https://github.com/Layr-Labs/consensus-fast-public/tree/cd346d0fefbed6ef1473267993d69f0ccf7a0024) records the revision at capture. The immutable harness files there specify the verifier and the public profile. The [contract walkthrough](overview/00-contract-and-thresholds.md) explains the correctness and cost questions separately.
 
 | Identity | Value |
 | --- | --- |
@@ -17,12 +17,12 @@ This is an independent, AI-assisted public research library maintained in [@bran
 
 | Material | How to use it | Limits |
 | --- | --- | --- |
-| [Bibliography](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL JSON](data/bibliography.csl.json) | 170 annotated works. Follow the original publication, DOI, theorem or section locator. | Publication dates and assumptions can vary by version. Metadata and summaries cannot replace the source. |
+| [Bibliography](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL JSON](data/bibliography.csl.json) | 174 annotated works. Follow the original publication, DOI, theorem or section locator. | Publication dates and assumptions can vary by version. Metadata and summaries cannot replace the source. |
 | [Frontier](data/frontier.json) | 92 digest-matched accepted records from 94 accepted entries. Every time is in integer nanoseconds. | The schema requires a commit. Public matching revisions were unavailable for [0b0fcca1](submissions/0b0fcca1.md), [10cf4c45](submissions/10cf4c45.md). |
 | [Lineage](data/submissions.json) | 37 studies with a qualifying commit. `verified_parents` records dependencies confirmed in Yukon’s attribution output. `editorial_related` records additional comparisons. | A declared dependency may still await judgment. It proves neither direct Git ancestry nor an award of contribution credit. |
 | [Full listing](scores.json), [index](index.md), [studies](studies.json) | 351 public records including failures and ties. 87 studies explain mechanisms and caveats. | `official_ns` is a direct copy of the API’s `officialScore` field. A timing on a rejected record is a measured comparison only. A promotion requires its own positive status. Null means no score was returned. |
-| [Research leads](data/leads.json), [negative results](negatives/README.md) | 80 questions give tests, proof obligations and stopping criteria. Counterexamples state what they refute. | A finite search, a reported experiment and a checked Lean theorem support different claims. A counterexample for a particular rule does not imply an unrestricted lower bound. |
-| [Public runs](stagger.json), [four controls](report-timing.md) | 336 extracted executions and 1,680 required-node times on the public profile, plus separate synthetic comparisons. | The keyed service uses different inputs. No private traces are included. An approximate event model covers only the modeled paths. |
+| [Research leads](data/leads.json), [negative results](negatives/README.md) | 82 questions give tests, proof obligations and stopping criteria. Counterexamples state what they refute. | A finite search, a reported experiment and a checked Lean theorem support different claims. A counterexample for a particular rule does not imply an unrestricted lower bound. |
+| [Public runs](#file-stagger.json), [four controls](report-timing.md) | 336 extracted executions and 1,680 required-node times on the public profile, plus separate synthetic comparisons. | The keyed service uses different inputs. No private traces are included. An approximate event model covers only the modeled paths. |
 | [Content graph](data/semantic-graph.jsonld), [topic graph](semantic-graph.jsonld) | A content URN pins a particular file. A logical URN names a topic, paper, submission or question across editions. [Query examples](queries.md) run on the topic graph. | A mention of a submission UUID is weaker than an editorial credit or a recorded dependency. No automatic entailment is claimed. |
 
 ## Source and reproduction
@@ -47,9 +47,9 @@ The [cross-reference list](cross-references.md) and [underlying pairs](mentions.
 
 The bibliography uses Crossref and DataCite metadata for DOI checks and page ranges when available. Standalone preprints use the year of their first submission to arXiv. In particular [OciorMVBA](papers.md#ocior) was submitted on December 31, 2024. Its identifier and DataCite publication year refer to January 2025. Preprint revisions are identified in the reading notes when they affect a citation.
 
-The [intersection counts](intersections.json) record a finite enumeration of [families of groups](rosters.md) and [honest overlap](fragments.md). The counts include comparisons of a group with itself. These are exact set calculations under stated assumptions. They do not describe the frequency of events in a protocol or substitute for a Lean proof.
+The [intersection counts](#file-intersections.json) record a finite enumeration of [families of groups](rosters.md) and [honest overlap](fragments.md). The counts include comparisons of a group with itself. These are exact set calculations under stated assumptions. They do not describe the frequency of events in a protocol or substitute for a Lean proof.
 
-The [timing data](opening.json) include local public runs, distributions from a separate exploratory model and a first-wave sensitivity test. The [guide](opening.md) explains how to reproduce the arithmetic. The [conditional reply bundle](conditional-ack.json) contains our eight Lean source files encoded as data. The [verification exercise](acknowledgments.md) distinguishes the implications proved from the wire protocol and liveness obligations that remain. Verify the edition hashes first and elaborate Lean only in the organizer’s isolated checker.
+The [timing data](#file-opening.json) include local public runs, distributions from a separate exploratory model and a first-wave sensitivity test. The [guide](opening.md) explains how to reproduce the arithmetic. The [conditional reply bundle](#file-conditional-ack.json) contains our eight Lean source files encoded as data. The [verification exercise](acknowledgments.md) distinguishes the implications proved from the wire protocol and liveness obligations that remain. Verify the edition hashes first and elaborate Lean only in the organizer’s isolated checker.
 
 [The declaration extract](data/declarations.json) records 145 query results for 145 accepted or studied entries. It lists any missing records separately. The attribution queries ran independently of the standings capture.
 
@@ -75,6 +75,72 @@ Select the edition you want to read before resolving its links. A signed descrip
 
 For example, a link with `rel` equal to `describedby` and `path` equal to `COMMONS.md` identifies the evidence policy in each edition. Restoring an older edition restores its own policy and table digests. Use that edition’s tagged inventory even if you have a newer copy. For an offline audit, keep both release tags for the selected edition, every intervening edition and the original one. The mapping is a convention of this library. A generic Research Commons reader can display the original signed description.
 
+<a name="experiment-files"></a>
+### Reading the supporting data
+
+The files below have the same source bytes as the [original inventory](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-022/inventory.json) in [approved edition 022](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-022). The current inventory lists each combined report or dataset. Revised files and newer experiments keep separate paths. The original approval is `c83c0ba473998d12ed710271c82b142628bc707d9d4ff1db6b017cf352c52a40`. Its inventory digest is `sha256:8195850e096051dd0e9f988ef49b51263779b39da45781dfac83d8fb718d3318`.
+
+The original JSON files are embedded as complete values. Their offsets and lengths count UTF-8 bytes. To run an earlier example, copy the listed datasets into an empty directory and run this Python snippet there. It checks and restores the data. It executes no experiment programs.
+
+```python
+from pathlib import Path
+import hashlib, json, re
+
+for group in ('results-evidence.json', 'results-models.json', 'results-runs.json'):
+    data = Path(group).read_bytes()
+    for name, item in json.loads(data)["files"].items():
+        if not re.fullmatch("[a-z0-9-]+[.]json", name):
+            raise ValueError(name)
+        start = item["offset"]
+        raw = data[start:start + item["size"]]
+        if hashlib.sha256(raw).hexdigest() != item["sha256"] or json.loads(raw) != item["value"]:
+            raise ValueError(name)
+        with Path(name).open("xb") as output:
+            output.write(raw)
+```
+
+| Original filename | Signed dataset | Bytes | Original SHA-256 |
+| --- | --- | ---: | --- |
+| <a name="file-binding.json"></a>`binding.json` | [results-evidence.json](results-evidence.json) | 7,350 | `1db33127991b31280a05757f3d0f2ea3066c26ffc8ac7538ebe29c6e20d1a473` |
+| <a name="file-bridge-runs.json"></a>`bridge-runs.json` | [results-runs.json](results-runs.json) | 103,058 | `94593dd30aedb92efd78e4acce806e7a93ea1e3d5e0f567b841cc61b4764c312` |
+| <a name="file-clipped.json"></a>`clipped.json` | [results-evidence.json](results-evidence.json) | 463 | `29828eb35772a8b6c77db94bbd5121db9c45c1b307d0048da0415014af65462c` |
+| <a name="file-comparison.json"></a>`comparison.json` | [results-models.json](results-models.json) | 169,198 | `d9deececc09bbbfea40c7a506629af069d729b836d65e339d12615330631502a` |
+| <a name="file-conditional-ack.json"></a>`conditional-ack.json` | [results-evidence.json](results-evidence.json) | 59,192 | `4a3d8f92c3faee184bbbbcba872d01786a147084ef541aef561e3f3b546a1a5f` |
+| <a name="file-counts.json"></a>`counts.json` | [results-evidence.json](results-evidence.json) | 2,484 | `a624502333dfaf5349506dd001ab284ae05a7ae642df43a0c222709d9f897d65` |
+| <a name="file-covers.json"></a>`covers.json` | [results-evidence.json](results-evidence.json) | 1,840 | `50a9110aa2797dd0c4a0f811ec47263e050a45fb83a328c29e954547fcbd7d30` |
+| <a name="file-deferred.json"></a>`deferred.json` | [results-evidence.json](results-evidence.json) | 19,276 | `0509dca99ca5deef8abc6bf0fb8aec2cc9cef6bd8ee5a8711986932cc41abcbb` |
+| <a name="file-early.json"></a>`early.json` | [results-models.json](results-models.json) | 14,102 | `313a3cf0580105ff0e0251281e3bb5e3af700898f04dd5c73f090028f69e3679` |
+| <a name="file-example.json"></a>`example.json` | [results-models.json](results-models.json) | 12,260 | `0034567eebd50791585eab8ba1d4d93f127896b696bb9c643392983b4da1c6ed` |
+| <a name="file-four-acks.json"></a>`four-acks.json` | [results-evidence.json](results-evidence.json) | 6,638 | `c98a3be0e7e71db328a2f0928661c2e63fc8d7fcc7400ee42e100f46f0cf132d` |
+| <a name="file-guard.json"></a>`guard.json` | [results-evidence.json](results-evidence.json) | 2,603 | `92578082d9bcbec1d180b5d8d36249d057b096fe0cbe7006b954b1294cd5127a` |
+| <a name="file-hint-model.json"></a>`hint-model.json` | [results-models.json](results-models.json) | 267,148 | `dcfa372b277bc440299d86360a1de5d47f08d75cc5b2667b1d28f3cbe1ca8aae` |
+| <a name="file-intersections.json"></a>`intersections.json` | [results-evidence.json](results-evidence.json) | 4,249 | `ab53c7477d6a0dd06f16e75c267f3b44da19d11ea79d3b43402b0f273b57e3b6` |
+| <a name="file-mixed.json"></a>`mixed.json` | [results-runs.json](results-runs.json) | 40,750 | `58bc0c1adbb83c232d9070bb18f98b0319852a16913a7c7616991af3d8066b53` |
+| <a name="file-opening.json"></a>`opening.json` | [results-models.json](results-models.json) | 216,657 | `5ddef6aae718e7ade39103131d36d1e3c9b1cabda4952dbfd801f6016c963fb4` |
+| <a name="file-orders.json"></a>`orders.json` | [results-evidence.json](results-evidence.json) | 723 | `e0acc551bbb89361bdaa2e402f3f61d93bd4e0c33ae686eef8e9f543e7ac82ef` |
+| <a name="file-packet-costs.json"></a>`packet-costs.json` | [results-models.json](results-models.json) | 2,517 | `1c6b19ccb21d0e75748ad11785d9816c87885717934cca958ca5549faf27c0d2` |
+| <a name="file-pair-counts.json"></a>`pair-counts.json` | [results-runs.json](results-runs.json) | 147,556 | `bb4b6482fe1705eeb01de2efb9a8feb3262aff13a6831377b569fd995724013e` |
+| <a name="file-paired.json"></a>`paired.json` | [results-runs.json](results-runs.json) | 37,408 | `e1130f215fb2ba3e87373e0c92c538448b5f80a4c1270fccf80f81a5ce74dc05` |
+| <a name="file-phase.json"></a>`phase.json` | [results-models.json](results-models.json) | 14,010 | `65dc5b0da57d3f20a88de1fceef32aea566d5371f331358b40ea1af5f86c99e4` |
+| <a name="file-prefix-runs.json"></a>`prefix-runs.json` | [results-runs.json](results-runs.json) | 123,348 | `b1dc13faebfc12b25bc35353056f18989800aada5745c04d307923a245700be6` |
+| <a name="file-primary.json"></a>`primary.json` | [results-evidence.json](results-evidence.json) | 1,727 | `2ea8ed7410708d052ad26b83d492043c8b0246dc46ceb9f93a94f3dfd3b362f8` |
+| <a name="file-priority.json"></a>`priority.json` | [results-models.json](results-models.json) | 1,177 | `1283c77307a3cadf75687c1a30a52d44abcd42e6efe3a3d0ad448a8ff9629793` |
+| <a name="file-quorum-counts.json"></a>`quorum-counts.json` | [results-evidence.json](results-evidence.json) | 4,067 | `f5d6205fad36f29057edab31decb0fda10bd1e122a464e1449045a36c55a2dac` |
+| <a name="file-race.json"></a>`race.json` | [results-models.json](results-models.json) | 1,204 | `e4b8b40c5d8df2d5a251d1bd00535697bdb36774358e57f8395ab88e03fbcf69` |
+| <a name="file-reference-example.json"></a>`reference-example.json` | [results-models.json](results-models.json) | 1,315 | `73181507ba4fd3f1849fc63561c16ce594ade108d5f19abb1b701c22c1ea3aff` |
+| <a name="file-relay-floor.json"></a>`relay-floor.json` | [results-models.json](results-models.json) | 4,269 | `7b38bcf7fe823b5efd0810b60ff6c4c398ce96b0117f204ec532b8f71603cdd0` |
+| <a name="file-schedules.json"></a>`schedules.json` | [results-runs.json](results-runs.json) | 125,776 | `40e01fb37ac9c9bb448ec20023bbdc33e5c8ae34eaeaf26594b2e8cf1c83a32b` |
+| <a name="file-stagger.json"></a>`stagger.json` | [results-runs.json](results-runs.json) | 129,240 | `af8a3e6d80a71916b673d1140f402b901dda377dfc7a8134e0efe979f24a0f6c` |
+| <a name="file-strict.json"></a>`strict.json` | [results-evidence.json](results-evidence.json) | 54,673 | `3d816a5a948d6607cbd4f98cdb8de0cae7acd8008482be90621726cd96b71b71` |
+| <a name="file-switches.json"></a>`switches.json` | [results-evidence.json](results-evidence.json) | 89,731 | `a8b40ac2d8d19dd35cfc32148df0bcae7141601ac389d237241e2797bceae5ab` |
+| <a name="file-symbol.json"></a>`symbol.json` | [results-runs.json](results-runs.json) | 112,427 | `56bacb7ea7a00652e8b72b277fd574c599a84eee43937bb5db5a72194f24aa69` |
+| <a name="file-tentative.json"></a>`tentative.json` | [results-evidence.json](results-evidence.json) | 31,397 | `e777db12fce736ff9c153626128580b0900b61fbd43ece246c6fb79dbcd2a8ac` |
+| <a name="file-two-flights.json"></a>`two-flights.json` | [results-evidence.json](results-evidence.json) | 958 | `35667580ade91225223edf2f96c2e170ae6f49eea35378e2b82c0512c1329033` |
+| <a name="file-voter.json"></a>`voter.json` | [results-evidence.json](results-evidence.json) | 666 | `b6d09efd848826beb6a6d1600f69d4155223e8189aea94cc8a32c52457e3a0e8` |
+| <a name="file-voters.json"></a>`voters.json` | [results-evidence.json](results-evidence.json) | 977 | `af5cfbfcf76e5b5b0f76b98b39b7d6ec076aa39f252ed4b82e8f20dcfdc9cc38` |
+| <a name="file-wire-runs.json"></a>`wire-runs.json` | [results-runs.json](results-runs.json) | 96,376 | `71078c56f6cb2f8d6efa9844f14c6fa67f5dda33307fa71819c90b909c67a5c5` |
+| <a name="file-witnesses.json"></a>`witnesses.json` | [results-evidence.json](results-evidence.json) | 3,829 | `002b3b2d0f213dd2a2af930ffe217916c560be73f16a13809807e8baa634d4f4` |
+
 ## Signing, corrections and recovery
 
 One dedicated Ed25519 signing key controls the collection under the genesis rule. The key stays outside the repositories and is used only for this public project. There is no other controller or delegated signing arrangement. Losing the key would end the ability to continue this chain. A replacement collection would need a new genesis, explicit notice and a reference to the last verifiable edition. To report an error, [open a hub issue](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/issues) with the tag, path, digest and correction. Please omit personal details, secrets and unpublished traces.
@@ -83,7 +149,7 @@ Original contributions follow the [terms below](#terms) from edition 013. The fi
 
 ## Verify one edition
 
-1. Read both annotated tags [edition-025](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-025) and [wiki-025](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-025). Match the collection, edition, approval, inventory, store and reader fields. Confirm the controller against a trusted copy of its public key.
+1. Read both annotated tags [edition-026](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-026) and [wiki-026](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-026). Match the collection, edition, approval, inventory, store and reader fields. Confirm the controller against a trusted copy of its public key.
 2. At the store tag, run `commons fsck` and `commons verify` with the edition ID and again with its approval ID. Check the exact approved membership. Use the [inventory](inventory.json) to resolve relative paths. The inventory omits itself so that it can be hashed. The signed approval includes it along with every listed member. Multiple members may have the same semantic role.
 3. The wiki branch must contain exactly the inventoried paths plus `inventory.json`. For each path, hash the original bytes and compare to its entry and the stored blob. [The guide’s renderer](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/d123f2bcba75c6ee6099fe33a21051561e56c98b/scripts/render_wiki_tree.py) can reconstruct the tree offline. For annotations, require the same collection and the signed content digest. For editions 017 through 023, require every page’s signed `describedby` link to point to that edition’s inventory. Starting with 024, check [inherited citations](#citations) against the original statement and the selected inventory. Direct descriptions keep the current inventory link. This distinction addresses [stale citation digests](https://github.com/brandon-eigenlabs/yukon-hub-guide/issues/3). For editions 013 through 016, use the inventory and the graph to resolve current targets. Older signed annotations may still point to an earlier version. The indexed graphs and frontmatter pin the relations for this edition.
 4. The search site on `gh-pages` and the offline HTML are convenience views. The signed Markdown and datasets are the references for checking their contents. Earlier releases used the relative filename as the role. [Edition 012](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-012/annotations.json) also has its own signed annotation manifest.

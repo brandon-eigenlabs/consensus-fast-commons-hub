@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["velisarios", "asphalion", "johnson-cliques"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-voters.json"]
 relations:
   - { rel: derives-from, target: voter.md }
-  - { rel: derives-from, target: voters.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/ordered-local-voters.md }
   - { rel: related, target: concepts/designated-voter.md }
   - { rel: related, target: concepts/required-vote.md }
@@ -34,7 +35,7 @@ Independent local checks admit 731 pairs. Requiring the later voter to retain th
 ## Check the argument
 
 - [Whose vote can change the meaning of a report?](../voter.md)
-- [Supporting data · voters.json](../voters.json)
+- [Supporting data · voters.json](../COMMONS.md#file-voters.json)
 
 ## What to try next
 

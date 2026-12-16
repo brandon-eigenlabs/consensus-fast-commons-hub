@@ -16,9 +16,11 @@ relations:
   - { rel: related, target: concepts/paired-comparison.md }
   - { rel: related, target: concepts/context-synchronization.md }
   - { rel: related, target: concepts/blocked-decoding.md }
+  - { rel: related, target: concepts/scheduling-anomaly.md }
   - { rel: cites, target: submissions/3cefc635.md }
   - { rel: motivates, target: leads/context-order.md }
   - { rel: motivates, target: leads/usable-vote.md }
+  - { rel: motivates, target: leads/packet-order.md }
 ---
 
 # Shorter backup votes and a marked retransmission · cec3ed03
@@ -57,7 +59,7 @@ Hold release times fixed. Test each code change with and without the marked retr
 
 ## Concepts
 
-[Wire encoding](../concepts/wire-encoding.md) · [Deferred votes](../concepts/deferred-vote.md) · [Binding a vote](../concepts/binding.md) · [Order of local events](../concepts/event-order.md) · [Paired comparison](../concepts/paired-comparison.md) · [Context synchronization](../concepts/context-synchronization.md) · [Blocked decoding](../concepts/blocked-decoding.md)
+[Wire encoding](../concepts/wire-encoding.md) · [Deferred votes](../concepts/deferred-vote.md) · [Binding a vote](../concepts/binding.md) · [Order of local events](../concepts/event-order.md) · [Paired comparison](../concepts/paired-comparison.md) · [Context synchronization](../concepts/context-synchronization.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md)
 
 ## Earlier work in the study
 
@@ -69,6 +71,7 @@ These links trace the editorial comparison or influence identified in the study.
 
 - [Can an earlier or later hint change which value a reference means?](../leads/context-order.md)
 - [Which sender benefits from the shortest representation?](../leads/usable-vote.md)
+- [When can a shorter vote delay agreement?](../leads/packet-order.md)
 
 ## Earlier IDs in the public note
 

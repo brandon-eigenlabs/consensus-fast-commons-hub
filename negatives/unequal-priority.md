@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["johnson-cliques", "small-bqs", "quoracle"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-guard.json"]
 relations:
   - { rel: derives-from, target: guard.md }
-  - { rel: derives-from, target: guard.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/guard-order.md }
   - { rel: related, target: concepts/priority-order.md }
   - { rel: related, target: concepts/required-vote.md }
@@ -34,7 +35,7 @@ Ignoring that priority at 1 admits 16 pairs of words, among 85,078 tested. This 
 ## Check the argument
 
 - [Which vote prevents two reports from hiding a disagreement?](../guard.md)
-- [Supporting data · guard.json](../guard.json)
+- [Supporting data · guard.json](../COMMONS.md#file-guard.json)
 
 ## What to try next
 

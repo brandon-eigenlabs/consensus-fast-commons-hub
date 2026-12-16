@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["flutter", "abstract-bft", "two-step-bounds"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-tentative.json"]
 relations:
   - { rel: derives-from, target: tentative.md }
-  - { rel: derives-from, target: tentative.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/restore-price.md }
   - { rel: related, target: concepts/delayed-correction.md }
   - { rel: related, target: concepts/deferred-vote.md }
@@ -34,7 +35,7 @@ The exercise compares schedules with fixed acknowledgment rules. It excludes arb
 ## Check the argument
 
 - [Can one early acknowledgment wait for the evidence?](../tentative.md)
-- [Supporting data · tentative.json](../tentative.json)
+- [Supporting data · tentative.json](../COMMONS.md#file-tentative.json)
 
 ## What to try next
 

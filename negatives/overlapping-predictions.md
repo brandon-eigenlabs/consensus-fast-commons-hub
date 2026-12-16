@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["correlated-selection", "border", "bottom-k", "rank-majorization"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-orders.json"]
 relations:
   - { rel: derives-from, target: predict.md }
-  - { rel: derives-from, target: orders.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/diverse-predictions.md }
   - { rel: related, target: concepts/hidden-slot.md }
   - { rel: related, target: concepts/selector-bound.md }
@@ -33,7 +34,7 @@ This is a calculation with independent private lists conditional on the true ran
 ## Check the argument
 
 - [Can a peer predict enough to save a reply?](../predict.md)
-- [Supporting data · orders.json](../orders.json)
+- [Supporting data · orders.json](../COMMONS.md#file-orders.json)
 
 ## What to try next
 

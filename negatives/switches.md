@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["paired-witness-broadcast", "weak-strong", "compile-neq", "action-preconditions"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-switches.json"]
 relations:
   - { rel: derives-from, target: switches.md }
-  - { rel: derives-from, target: switches.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/switch-witness.md }
   - { rel: related, target: concepts/backup-switch.md }
   - { rel: related, target: concepts/non-equivocation.md }
@@ -33,7 +34,7 @@ These are pairs of abstract reports. They measure neither execution frequencies 
 ## Check the argument
 
 - [How many backup voters can change sides?](../switches.md)
-- [Supporting data · switches.json](../switches.json)
+- [Supporting data · switches.json](../COMMONS.md#file-switches.json)
 
 ## What to try next
 

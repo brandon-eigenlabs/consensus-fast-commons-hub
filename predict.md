@@ -47,7 +47,7 @@ The [conditional calculation](clipped.md) combines the integral bound with a con
 <a name="repeat"></a>
 ## Reproduce the comparison
 
-Save this as `orders.py`. Run `python3 -B orders.py` and compare the output with [the four examples](orders.json).
+Save this as `orders.py`. Run `python3 -B orders.py` and compare the output with [the four examples](COMMONS.md#file-orders.json).
 
 
 ~~~python

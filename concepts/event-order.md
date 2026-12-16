@@ -4,7 +4,7 @@ title: "Order of local events"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["random-asynchrony", "chitu", "suredistrib", "quorum-trees", "quoracle", "bythos", "frugal", "bracha-dolev", "limited-exchange", "rohc-order"]
+cites: ["random-asynchrony", "chitu", "suredistrib", "quorum-trees", "quoracle", "bythos", "frugal", "bracha-dolev", "limited-exchange", "rohc-order", "list-schedules", "common-random-numbers"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -55,6 +55,7 @@ relations:
   - { rel: related, target: concepts/decision-dependent-communication.md }
   - { rel: related, target: concepts/context-synchronization.md }
   - { rel: related, target: concepts/blocked-decoding.md }
+  - { rel: related, target: concepts/scheduling-anomaly.md }
   - { rel: motivates, target: leads/callback-order.md }
   - { rel: motivates, target: leads/queue-depth.md }
   - { rel: motivates, target: leads/concentration.md }
@@ -70,6 +71,8 @@ relations:
   - { rel: motivates, target: leads/vote-before-receipt.md }
   - { rel: motivates, target: leads/send-after-return.md }
   - { rel: motivates, target: leads/usable-vote.md }
+  - { rel: motivates, target: leads/packet-order.md }
+  - { rel: related, target: negatives/service-order.md }
   - { rel: related, target: negatives/shared-code.md }
   - { rel: related, target: negatives/uncorrected-switch.md }
   - { rel: related, target: negatives/empty-vote.md }
@@ -100,11 +103,13 @@ Does a shorter upload move a message ahead of another handler, or does it only s
 
 ## Counterexamples and limits
 
+- [Shortening a vote can delay the required acknowledgment](../negatives/service-order.md)
 - [The most compact uniform code can cost more time](../negatives/shared-code.md)
 - [An old vote may outlive a fast return](../negatives/uncorrected-switch.md)
 - [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
 - [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
-- [Two shorter hint schedules can slow each other down](../negatives/wire-experiments.md)
+
+[All related entries in the concept index](../concepts.md#event-order)
 
 ## Submission studies
 
@@ -128,4 +133,4 @@ Does a shorter upload move a message ahead of another handler, or does it only s
 
 ## Nearby concepts
 
-[Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Message delays](../concepts/communication-depth.md) · [Quorum load](../concepts/quorum-load.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Merging executions](../concepts/execution-merging.md) · [Delayed correction](../concepts/delayed-correction.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Eventual spread of validation](../concepts/validation-spread.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md) · [Context synchronization](../concepts/context-synchronization.md) · [Blocked decoding](../concepts/blocked-decoding.md)
+[Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Message delays](../concepts/communication-depth.md) · [Quorum load](../concepts/quorum-load.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Merging executions](../concepts/execution-merging.md) · [Delayed correction](../concepts/delayed-correction.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Eventual spread of validation](../concepts/validation-spread.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md) · [Context synchronization](../concepts/context-synchronization.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md)

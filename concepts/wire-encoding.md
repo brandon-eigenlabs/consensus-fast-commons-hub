@@ -57,6 +57,7 @@ relations:
   - { rel: related, target: concepts/ack-binding.md }
   - { rel: related, target: concepts/deferred-vote.md }
   - { rel: related, target: concepts/implicit-evidence.md }
+  - { rel: related, target: concepts/scheduling-anomaly.md }
   - { rel: motivates, target: leads/hint-break-even.md }
   - { rel: motivates, target: leads/one-extra-event.md }
   - { rel: motivates, target: leads/collision.md }
@@ -70,6 +71,8 @@ relations:
   - { rel: motivates, target: leads/three-groups.md }
   - { rel: motivates, target: leads/restore-price.md }
   - { rel: motivates, target: leads/usable-vote.md }
+  - { rel: motivates, target: leads/packet-order.md }
+  - { rel: related, target: negatives/service-order.md }
   - { rel: related, target: negatives/shared-code.md }
   - { rel: related, target: negatives/empty-vote.md }
   - { rel: related, target: negatives/unbound-origin.md }
@@ -100,11 +103,13 @@ If a compact shape is already occupied, how does its original payload round-trip
 
 ## Counterexamples and limits
 
+- [Shortening a vote can delay the required acknowledgment](../negatives/service-order.md)
 - [The most compact uniform code can cost more time](../negatives/shared-code.md)
 - [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
 - [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
 - [One final byte cannot identify every fresh value](../negatives/binding.md)
-- [Two shorter hint schedules can slow each other down](../negatives/wire-experiments.md)
+
+[All related entries in the concept index](../concepts.md#wire-encoding)
 
 ## Submission studies
 
@@ -128,4 +133,4 @@ If a compact shape is already occupied, how does its original payload round-trip
 
 ## Nearby concepts
 
-[Hint streams](../concepts/hint-streaming.md) · [External validity](../concepts/external-validity.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Side information](../concepts/side-information.md) · [Document exchange](../concepts/document-exchange.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Deferred votes](../concepts/deferred-vote.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md)
+[Hint streams](../concepts/hint-streaming.md) · [External validity](../concepts/external-validity.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Side information](../concepts/side-information.md) · [Document exchange](../concepts/document-exchange.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Deferred votes](../concepts/deferred-vote.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md)

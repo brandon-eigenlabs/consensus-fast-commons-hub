@@ -8,7 +8,7 @@ See [the last-two proposal](submissions.md#s-3f2d46fd) and [its next change to t
 
 ## Four extracted implementations
 
-Each column comes from all 84 public executions. We checked the returned values at the five required participants, completion, validity, agreement and compliance. The [data](stagger.json) include per-participant times, the index of the selected proposal, the designated pair, the source and artifact digests and the frozen profile and contract digests. Times in the table include initialization. Smaller is faster.
+Each column comes from all 84 public executions. We checked the returned values at the five required participants, completion, validity, agreement and compliance. The [data](COMMONS.md#file-stagger.json) include per-participant times, the index of the selected proposal, the designated pair, the source and artifact digests and the frozen profile and contract digests. Times in the table include initialization. Smaller is faster.
 
 | Worst time in ns | Multi | Extra packing | Plain | Stagger |
 | --- | ---: | ---: | ---: | ---: |

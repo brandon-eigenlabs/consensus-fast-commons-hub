@@ -4,7 +4,7 @@ title: "Paired comparison"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: []
+cites: ["common-random-numbers", "performance-profiles"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -36,6 +36,8 @@ relations:
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/progress-estimation.md }
+  - { rel: related, target: concepts/scheduling-anomaly.md }
+  - { rel: related, target: concepts/performance-profile.md }
   - { rel: motivates, target: leads/paired-tail.md }
   - { rel: motivates, target: leads/useful-traffic.md }
   - { rel: motivates, target: leads/delivery-gap.md }
@@ -45,6 +47,8 @@ relations:
   - { rel: motivates, target: leads/restore-price.md }
   - { rel: motivates, target: leads/replacement-families.md }
   - { rel: motivates, target: leads/usable-vote.md }
+  - { rel: motivates, target: leads/rare-losses.md }
+  - { rel: related, target: negatives/wins-or-time.md }
   - { rel: related, target: negatives/shared-code.md }
   - { rel: related, target: negatives/empty-vote.md }
   - { rel: related, target: negatives/timing-reversal.md }
@@ -74,6 +78,7 @@ On identical workloads, how often does the variant reduce the weighted time and 
 
 ## Counterexamples and limits
 
+- [A higher win count can hide a slower mean](../negatives/wins-or-time.md)
 - [The most compact uniform code can cost more time](../negatives/shared-code.md)
 - [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
 - [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
@@ -89,6 +94,11 @@ On identical workloads, how often does the variant reduce the weighted time and 
 
 [All related entries in the concept index](../concepts.md#paired-comparison)
 
+## Papers
+
+- [Some Guidelines and Guarantees for Common Random Numbers](../papers/common-random-numbers.md) (1992)
+- [Benchmarking Optimization Software with Performance Profiles](../papers/performance-profiles.md) (2002)
+
 ## Nearby concepts
 
-[Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md)
+[Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Performance profile](../concepts/performance-profile.md)

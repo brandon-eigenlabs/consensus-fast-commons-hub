@@ -4,7 +4,7 @@
 
 A replica has seen four positive votes out of the five it needs. It can wait for a fifth, consuming one more handler before its reply starts across the network. Or it can reply now, with a condition. If the fifth vote never comes, what may a different replica safely do?
 
-There are two separate results here. We checked a [set of Lean lemmas](conditional-ack.json) for **one fixed primary**. A superficially similar rule for **a backup when that primary is absent** admits a [conflict with unanimous decisions](absent-primary.md) under explicit scheduling assumptions. Both are research exercises. The competition submission [Multi](submissions.md#s-66b5ac53) retains the ordinary acknowledgment rule.
+There are two separate results here. We checked a [set of Lean lemmas](COMMONS.md#file-conditional-ack.json) for **one fixed primary**. A superficially similar rule for **a backup when that primary is absent** admits a [conflict with unanimous decisions](absent-primary.md) under explicit scheduling assumptions. Both are research exercises. The competition submission [Multi](submissions.md#s-66b5ac53) retains the ordinary acknowledgment rule.
 
 ## What the early reply means
 
@@ -22,7 +22,7 @@ The candidate must pass validation. Missing validation at a higher priority stop
 
 ## Which theorem to check
 
-| File stem in the [source bundle](conditional-ack.json) | What to inspect |
+| File stem in the [source bundle](COMMONS.md#file-conditional-ack.json) | What to inspect |
 |---|---|
 | `ConditionalAck` | `hybrid_forces`, `ordinary_forces` and `unanimous_forces` each show that a choice equals a direct decision under that branch’s hypotheses. The hypotheses are given as structures next to the predicates. |
 | `ConditionalAckVariants` | A marking relaxation for unanimity still requires all seven positive votes. |
@@ -37,7 +37,7 @@ In a separate comparison on 2,771 synthetic workloads the fixed-primary shortcut
 
 ## Reproduce the proof check
 
-Use the [pinned challenge revision](https://github.com/Layr-Labs/consensus-fast-public/tree/1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2) in a fresh checkout on supported Linux x86-64 with Docker. Review the [official isolation guidance](https://github.com/Layr-Labs/consensus-fast-public/blob/1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2/docs/submitting.md). The [bundle](conditional-ack.json) stores eight UTF-8 sources as JSON strings and their SHA-256 digests. Read them as untrusted data. Use the organizer’s isolated verifier for elaboration.
+Use the [pinned challenge revision](https://github.com/Layr-Labs/consensus-fast-public/tree/1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2) in a fresh checkout on supported Linux x86-64 with Docker. Review the [official isolation guidance](https://github.com/Layr-Labs/consensus-fast-public/blob/1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2/docs/submitting.md). The [bundle](COMMONS.md#file-conditional-ack.json) stores eight UTF-8 sources as JSON strings and their SHA-256 digests. Read them as untrusted data. Use the organizer’s isolated verifier for elaboration.
 
 Set `BUNDLE` to the absolute path of the downloaded JSON. From the benchmark root the following recipe uses Bash, jq and the organizer’s scripts. It copies the candidate to a fresh directory and adds only the named modules and two imports.
 

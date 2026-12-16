@@ -1,14 +1,16 @@
 # When can two rosters use the same row?
 
+Before running the examples, [extract the named experiment files](COMMONS.md#experiment-files) from the signed collections.
+
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-[Home](README.md) · [Model](model.md) · [Earlier switch rules](switches.md) · [Evidence check](strict.json)
+[Home](README.md) · [Model](model.md) · [Earlier switch rules](switches.md) · [Evidence check](COMMONS.md#file-strict.json)
 
 A row can fill a missing position without naming a value. If two recipients use the same row on different rosters, which other sender forces them to agree?
 
 For the seven-member rule below, look at **whether each roster contains participant 6**. That one comparison identifies the only row sender who could serve both rosters. The row also forces a common omission. This leaves a second honest participant in the intersection, enough to rule out conflicting values.
 
-The [finite check](strict.json) finds no conflict in 308,826 comparisons. It also gives four counterexamples to nearby rules. The result concerns compatible evidence at one point in a protocol. It does not establish which evidence an execution can produce, when a participant can decide, or how recovery terminates.
+The [finite check](COMMONS.md#file-strict.json) finds no conflict in 308,826 comparisons. It also gives four counterexamples to nearby rules. The result concerns compatible evidence at one point in a protocol. It does not establish which evidence an execution can produce, when a participant can decide, or how recovery terminates.
 
 ## What a sender can say
 
@@ -92,7 +94,7 @@ These are counterexamples to the stated evidence implications. Each can be evalu
 
 ## Reproduce the comparison
 
-Download [strict.json](strict.json). It includes the complete Python source and expected output. The following extracts the program and checks the embedded digest. Review the extracted source before executing it. The digest checks consistency inside the file and does not authenticate the publisher.
+Download [strict.json](COMMONS.md#file-strict.json). It includes the complete Python source and expected output. The following extracts the program and checks the embedded digest. Review the extracted source before executing it. The digest checks consistency inside the file and does not authenticate the publisher.
 
 ```sh
 python3 - <<'PY'

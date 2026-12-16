@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["fast-paxos", "threshold-decomposition", "aspen", "johnson-cliques", "small-bqs"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-guard.json"]
 relations:
   - { rel: derives-from, target: guard.md }
-  - { rel: derives-from, target: guard.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/guarded-reuse.md }
   - { rel: related, target: concepts/supporting-group.md }
   - { rel: related, target: concepts/origin-evidence.md }
@@ -36,7 +37,7 @@ This test lets only 1 and 4 reuse a report. In the larger priority experiment, d
 ## Check the argument
 
 - [Which vote prevents two reports from hiding a disagreement?](../guard.md)
-- [Supporting data · guard.json](../guard.json)
+- [Supporting data · guard.json](../COMMONS.md#file-guard.json)
 
 ## What to try next
 

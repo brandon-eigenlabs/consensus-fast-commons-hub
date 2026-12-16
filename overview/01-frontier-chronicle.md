@@ -67,3 +67,7 @@ Two partial reports can [identify a common vote](../two-symbols.md#example) yet 
 ## When can a receiver use a short vote?
 
 [Give the receiver an empty vote](../predecessors.md#codes). It may already know which value the sender meant. If the receiver needs a missing hint, [compare waiting with sending the same vote again](../predecessors.md#again). [Five readings on context and decoding](../context-reading.md#context) distinguish delay, stale data and a lost dependency.
+
+## Why can a shorter vote make a receiver wait?
+
+[Follow a single byte through two queues](../tolerance.md#trace). Keep a record of which participant needed which vote. [Change the time allowance](../tolerance.md#count) and see when the preferred encoding changes. [Four worked examples](../queue-reading.md) separate queue order, shared inputs, close finishes and the last required response.

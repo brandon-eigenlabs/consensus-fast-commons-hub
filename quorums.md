@@ -26,7 +26,7 @@ One possible design gives a report a fixed family, determined by its authenticat
 
 ## How often can the set argument fail?
 
-Here is the complete [enumeration](quorum-counts.json). Form the 21 five-member groups as complements of all pairs from 0 through 6. Draw ordered tuples with replacement. Intersect the members, erase 3 in the last three rows and count the size. For the last column try all 21 choices of the faulty pair for each tuple. Count a tuple and fault assignment together when every remaining witness could be faulty.
+Here is the complete [enumeration](COMMONS.md#file-quorum-counts.json). Form the 21 five-member groups as complements of all pairs from 0 through 6. Draw ordered tuples with replacement. Intersect the members, erase 3 in the last three rows and count the size. For the last column try all 21 choices of the faulty pair for each tuple. Count a tuple and fault assignment together when every remaining witness could be faulty.
 
 | Tuples | Total | 1 left | 2 left | 3 left | 4 left | 5 left | Fully faulty combinations |
 |---|---:|---:|---:|---:|---:|---:|---:|

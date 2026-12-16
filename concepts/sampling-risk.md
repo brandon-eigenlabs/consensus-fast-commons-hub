@@ -4,7 +4,7 @@ title: "Sampling risk"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["probabilistic-quorums", "scalable-brb", "dynamic-brb", "scalable-accountability", "bottom-k", "border", "rank-majorization", "correlated-selection", "statistical-equality"]
+cites: ["probabilistic-quorums", "scalable-brb", "dynamic-brb", "scalable-accountability", "bottom-k", "border", "rank-majorization", "correlated-selection", "statistical-equality", "common-random-numbers", "performance-profiles", "tail-at-scale"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -17,8 +17,11 @@ relations:
   - { rel: related, target: concepts/verification.md }
   - { rel: related, target: concepts/rank-conditioning.md }
   - { rel: related, target: concepts/selector-bound.md }
+  - { rel: related, target: concepts/performance-profile.md }
   - { rel: motivates, target: leads/sampling-guard.md }
   - { rel: motivates, target: leads/launch-margin.md }
+  - { rel: motivates, target: leads/rare-losses.md }
+  - { rel: related, target: negatives/wins-or-time.md }
   - { rel: related, target: negatives/timing-reversal.md }
 ---
 
@@ -38,9 +41,11 @@ When one identity is the last possible witness, what happens on a sample that mi
 
 - [Can a sample guide timing without weakening the agreement test?](../leads/sampling-guard.md)
 - [Which order changes actually move the last decision?](../leads/launch-margin.md)
+- [How much can a higher win count hide?](../leads/rare-losses.md)
 
 ## Counterexamples and limits
 
+- [A higher win count can hide a slower mean](../negatives/wins-or-time.md)
 - [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
 
 ## Submission studies
@@ -60,4 +65,4 @@ When one identity is the last possible witness, what happens on a sample that mi
 
 ## Nearby concepts
 
-[Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Quorum load](../concepts/quorum-load.md) · [Lean certificate and replay](../concepts/verification.md) · [Conditioning on the competing rank](../concepts/rank-conditioning.md) · [Selection probability bound](../concepts/selector-bound.md)
+[Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Quorum load](../concepts/quorum-load.md) · [Lean certificate and replay](../concepts/verification.md) · [Conditioning on the competing rank](../concepts/rank-conditioning.md) · [Selection probability bound](../concepts/selector-bound.md) · [Performance profile](../concepts/performance-profile.md)

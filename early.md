@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-[Home](README.md) · [Six responses](six-response.md) · [Symbol](symbol.md) · [Rows](strict.md) · [Calculation](early.json)
+[Home](README.md) · [Six responses](six-response.md) · [Symbol](symbol.md) · [Rows](strict.md) · [Calculation](COMMONS.md#file-early.json)
 
 In a seven-member unanimous run the leader can finish last. It has six replies to process. A smaller packet can save hundreds of nanoseconds. Processing one fewer reply could save **40,000 ns**. Could one participant send its support before hearing the leader?
 
@@ -88,11 +88,11 @@ If honest 0 used the shortcut for *x*, its frozen commitment excludes *y*. A dif
 
 Ordinary unanimous returns must also require explicit marks from both 2 and 3, so a genuinely unmarked pledger can safely depart from its earlier vote in this case.
 
-[The check](early.json) rejects all 892 wrong-value profiles. A plain three-report rule admits 180. It also checks 1,440 sufficient-report profiles with faulty 0. These counts address one extra recovery test. With no open group, a genuine neutral pledger could wait for one other follower’s mark for its pledged value or three distinct followers’ contrary records. After a genuine shortcut the latter is impossible. This choice, the frozen-state transition and compatibility with other return paths still need proofs. A useful next test is whether a genuine pledge can improve a worst run while preserving all those obligations.
+[The check](COMMONS.md#file-early.json) rejects all 892 wrong-value profiles. A plain three-report rule admits 180. It also checks 1,440 sufficient-report profiles with faulty 0. These counts address one extra recovery test. With no open group, a genuine neutral pledger could wait for one other follower’s mark for its pledged value or three distinct followers’ contrary records. After a genuine shortcut the latter is impossible. This choice, the frozen-state transition and compatibility with other return paths still need proofs. A useful next test is whether a genuine pledge can improve a worst run while preserving all those obligations.
 
 ## Reproduce
 
-Save the `source` field of [early.json](early.json) as `early.py`. Review it, check the recorded SHA-256 and run `python3 early.py` with Python 3.9 or later and assertions enabled. Compare the parsed result with `output`. A second enumeration with one private value per peer checks the integration formula directly.
+Save the `source` field of [early.json](COMMONS.md#file-early.json) as `early.py`. Review it, check the recorded SHA-256 and run `python3 early.py` with Python 3.9 or later and assertions enabled. Compare the parsed result with `output`. A second enumeration with one private value per peer checks the integration formula directly.
 
 ---
 

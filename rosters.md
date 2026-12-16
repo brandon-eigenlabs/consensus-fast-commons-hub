@@ -28,7 +28,7 @@ We enumerated all 15 omitted pairs and every subset of the 15. The empty set is 
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Families passing | 1 | 15 | 60 | 80 | 30 | 6 | 0 |
 
-Of 32,768 choices, 192 pass. Each of the six largest families has one person who is omitted in all five rosters. You can reproduce the table with the [enumeration data](intersections.json). Entries in `largest` use zero-based indices into `groups` and `omitted_pairs`. Replacing the reporter by a different person just permutes the labels.
+Of 32,768 choices, 192 pass. Each of the six largest families has one person who is omitted in all five rosters. You can reproduce the table with the [enumeration data](COMMONS.md#file-intersections.json). Entries in `largest` use zero-based indices into `groups` and `omitted_pairs`. Replacing the reporter by a different person just permutes the labels.
 
 A family can pass this test and still be useless with two silent senders. If 5 is silent, **none** of the rosters in its family can complete using 5’s report. A live protocol needs an alternative. [Malkhi and Reiter](papers.md#byzantine-quorums) distinguish overlap for consistency from availability under failures.
 

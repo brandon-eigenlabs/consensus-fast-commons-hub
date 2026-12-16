@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["ckps", "dumbo-mvba", "vaba"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-primary.json"]
 relations:
   - { rel: derives-from, target: counts.md }
-  - { rel: derives-from, target: primary.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: derives-from, target: recovery-reading.md }
   - { rel: motivates, target: leads/wait-for-validation.md }
   - { rel: related, target: concepts/validation-spread.md }
@@ -35,7 +36,7 @@ The safe progress test here assumes every honest sender eventually reports. If n
 ## Check the argument
 
 - [Recovering a six-vote decision](../counts.md)
-- [Supporting data · primary.json](../primary.json)
+- [Supporting data · primary.json](../COMMONS.md#file-primary.json)
 - [How much can five reports say about six votes?](../recovery-reading.md)
 
 ## What to try next

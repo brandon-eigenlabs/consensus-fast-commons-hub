@@ -4,8 +4,8 @@
   "metric": "commit_last_from_input",
   "unit": "ns",
   "direction": "lower",
-  "created_through": "2026-12-15",
-  "captured": "2026-12-15 at 23:49 UTC",
+  "created_through": "2026-12-16",
+  "captured": "2026-12-16 at 00:07 UTC",
   "rows": [
     {
       "id": "b2902204-06e0-4058-b090-1cb796845d75",

@@ -6,7 +6,7 @@ Consider seven participants with at most two fixed Byzantine identities. The rul
 
 The question has two parts. Can two genuine senders commit to different values? If commitments are only tentative, can a delayed participant still recover after another participant returns? A direct intersection argument can answer the first question and leave the second open.
 
-[Inspect the support pairs](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/011/#switches) or use the [standalone data and Python check](switches.json).
+[Inspect the support pairs](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/011/#switches) or use the [standalone data and Python check](COMMONS.md#file-switches.json).
 
 ## One backup voter
 
@@ -69,7 +69,7 @@ This addresses commitment agreement. Recovery also needs three genuine backers. 
 
 ## Reproduce the finite checks
 
-Download [switches.json](switches.json). The `source` field contains the enumerator. Check its SHA-256 against `sha256` and review the source before running it locally with Python 3. Compare the result with `output`. The program considers all two-fault assignments. It counts unordered pairs of distinct support descriptions, allowing a flexible stub to agree with another stub even without checking their family. It also checks the raw-report dependencies of the three histories above. These finite checks treat signatures, receipt and reports as abstract claims. They do not execute the candidate or establish reachability in Lean.
+Download [switches.json](COMMONS.md#file-switches.json). The `source` field contains the enumerator. Check its SHA-256 against `sha256` and review the source before running it locally with Python 3. Compare the result with `output`. The program considers all two-fault assignments. It counts unordered pairs of distinct support descriptions, allowing a flexible stub to agree with another stub even without checking their family. It also checks the raw-report dependencies of the three histories above. These finite checks treat signatures, receipt and reports as abstract claims. They do not execute the candidate or establish reachability in Lean.
 
 
 | Rule | Different support descriptions | Pairs with a fixed fault set | Potential conflicts |

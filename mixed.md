@@ -8,7 +8,7 @@ This package contains a finite latency model for seven-member consensus. It comp
 
 ## Run it locally
 
-The [mixed support package](mixed.json) stores code as plain text. Read each member under `files` and save its decoded text as UTF-8 in a new directory using the indicated file name. The `sha256` map gives a digest for each file. Review the sources before running them. The results under `default` are the expected JSON output.
+The [mixed support package](COMMONS.md#file-mixed.json) stores code as plain text. Read each member under `files` and save its decoded text as UTF-8 in a new directory using the indicated file name. The `sha256` map gives a digest for each file. Review the sources before running them. The results under `default` are the expected JSON output.
 
 Use Python 3.9 or later and a C++17 compiler with GCC or Clang built-ins. After saving the files together, run
 
@@ -81,7 +81,7 @@ This experiment approximates compressed lengths with 16-bit ranks and floating-p
 
 ## Inspect the data
 
-Each row of the [paired counts](pair-counts.json) identifies its generator, seed, CSV digest, control and test. A pair `[d,n]` records n suites in which the test took d nanoseconds longer than the control, with negative d denoting a saving. For H, C, W and S, first take the maximum over the 21 executions of that mode in each variant. For the score, form each weighted value before taking differences. Aggregating per-mode histograms loses the correlations between modes.
+Each row of the [paired counts](COMMONS.md#file-pair-counts.json) identifies its generator, seed, CSV digest, control and test. A pair `[d,n]` records n suites in which the test took d nanoseconds longer than the control, with negative d denoting a saving. For H, C, W and S, first take the maximum over the 21 executions of that mode in each variant. For the score, form each weighted value before taking differences. Aggregating per-mode histograms loses the correlations between modes.
 
 The [timing study](submissions.md#s-214b77e5) compares another use of local evidence. Its waiting rule distinguishes direct voting from issuing a row. [Test whether waiting helps](leads.md#useful-traffic) when individual arrivals shift.
 

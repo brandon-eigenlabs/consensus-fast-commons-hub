@@ -15,6 +15,7 @@ relations:
   - { rel: related, target: concepts/retained-evidence.md }
   - { rel: motivates, target: leads/context-order.md }
   - { rel: motivates, target: leads/usable-vote.md }
+  - { rel: motivates, target: leads/packet-order.md }
 ---
 
 # QPACK: Field Compression for HTTP/3
@@ -45,6 +46,7 @@ QPACK has an ordered stream for table updates and rules for acknowledgments, can
 
 - [Can an earlier or later hint change which value a reference means?](../leads/context-order.md)
 - [Which sender benefits from the shortest representation?](../leads/usable-vote.md)
+- [When can a shorter vote delay agreement?](../leads/packet-order.md)
 
 ## Concepts
 

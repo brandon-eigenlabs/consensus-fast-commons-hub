@@ -1,8 +1,10 @@
 # What does a deferred vote cost?
 
+Before running the examples, [extract the named experiment files](COMMONS.md#experiment-files) from the signed collections.
+
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-[Home](README.md) · [Symbol](submissions.md#s-505094bd) · [Stagger](submissions.md#s-b5dd9db7) · [Measurements](symbol.json) · [Shared rows](strict.md)
+[Home](README.md) · [Symbol](submissions.md#s-505094bd) · [Stagger](submissions.md#s-b5dd9db7) · [Measurements](COMMONS.md#file-symbol.json) · [Shared rows](strict.md)
 
 One public run got **25,040 ns faster**. The public score improved by **64 ns**. The same submission lost in production by **1,136 ns**. Those numbers answer different questions.
 
@@ -61,7 +63,7 @@ The combination was faster in 6,152 suites, slower in 2,474 and unchanged in 3,8
 
 ## Recompute the comparisons
 
-[Download symbol.json](symbol.json). The first section contains public times for each pair. The three histograms in the second section give the weighted score differences and their multiplicities. They permit independent checks of the summary statistics without running a simulator. The production values are the scores in the dated [competition index](index.md).
+[Download symbol.json](COMMONS.md#file-symbol.json). The first section contains public times for each pair. The three histograms in the second section give the weighted score differences and their multiplicities. They permit independent checks of the summary statistics without running a simulator. The production values are the scores in the dated [competition index](index.md).
 
 ```python
 import json, math

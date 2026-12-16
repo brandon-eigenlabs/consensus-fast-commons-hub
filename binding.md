@@ -6,7 +6,7 @@ Assume an honest sender broadcasts some hints while processing validation inputs
 
 There are two distinct problems. The primary can sometimes infer a value from a promise about its own unique advertisement. An outside observer has to allow for a faulty primary that made different advertisements. The bounds below concern the second problem. They do not give a lower bound for consensus in general.
 
-[Change the final code length](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/012/#bounds) · [Inspect the independent Python calculation](binding.json) · [Study three different short codes](side-information.md)
+[Change the final code length](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/012/#bounds) · [Inspect the independent Python calculation](COMMONS.md#file-binding.json) · [Study three different short codes](side-information.md)
 
 ## A value that arrives after the last hint
 
@@ -54,7 +54,7 @@ H C(K,n) ≥ C(M,n).
 
 If K is smaller than n, no scheme of this form works. This is the [counting bound](papers.md#covering-bound) for [covering designs, Gordon and coauthors, page 1 and Theorem 1](https://arxiv.org/pdf/math/9511224#page=1). It applies to an exact dictionary. It does not address arbitrary oracle descriptions of an entire set or extra receiver knowledge.
 
-With one fixed byte for the final reference, K is 256. If all 31 entries can be chosen, the 512-bit universe requires at least 15,627 bits of earlier information, or 1,954 bytes at fixed length. Even if five other fixed proposals are supplied for free, choosing among 26 remaining unknown entries requires 13,106 bits, or 1,639 fixed bytes. A literal dictionary of 31 full 64-byte entries takes 1,984 bytes. These are information budgets before packet headers and timing. If the receiver can also see the length, include the empty message and all shorter codes when counting K. See [finite lossless coding](papers.md#finite-lossless). The [data file](binding.json) includes the Python calculation under `source`. Save the decoded string as `bounds.py` and run `python3 bounds.py`. The calculator uses integer counts for 8,060 combinations of alphabet width, message length, length visibility and dictionary size.
+With one fixed byte for the final reference, K is 256. If all 31 entries can be chosen, the 512-bit universe requires at least 15,627 bits of earlier information, or 1,954 bytes at fixed length. Even if five other fixed proposals are supplied for free, choosing among 26 remaining unknown entries requires 13,106 bits, or 1,639 fixed bytes. A literal dictionary of 31 full 64-byte entries takes 1,984 bytes. These are information budgets before packet headers and timing. If the receiver can also see the length, include the empty message and all shorter codes when counting K. See [finite lossless coding](papers.md#finite-lossless). The [data file](COMMONS.md#file-binding.json) includes the Python calculation under `source`. Save the decoded string as `bounds.py` and run `python3 bounds.py`. The calculator uses integer counts for 8,060 combinations of alphabet width, message length, length visibility and dictionary size.
 
 Three early frames can distribute those bits in different ways. No frame can reveal arbitrary fresh input that the sender has yet to receive. If the primary's value lies past every responder’s last hint, the first argument applies independently to each responder required to bind its own vote. It does not require an algorithm to use any particular sender.
 

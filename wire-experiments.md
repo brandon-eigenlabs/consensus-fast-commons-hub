@@ -4,7 +4,7 @@
 
 Two senders announce parts of potential votes. In a queue model, changing either sender saved about 50 ns on average. Applying both changes cost about 7,570 ns. This page separates that prediction from the results of three builds that completed the frozen public simulator.
 
-[Inspect all 252 public runs and the model summaries](wire-runs.json) · [Count the bits needed for a short vote](binding.md) · [Compare the earlier Bridge build](settlement.md)
+[Inspect all 252 public runs and the model summaries](COMMONS.md#file-wire-runs.json) · [Count the bits needed for a short vote](binding.md) · [Compare the earlier Bridge build](settlement.md)
 
 ## Sending earlier
 
@@ -23,7 +23,7 @@ The initial local entry is already available from the advertisement. Each group 
 
 ## What actually finished sooner?
 
-The Linux verifier checked all three builds and independently replayed the Lean declarations. Each simulation completed all 84 executions with agreement, external validity and profile compliance. The five required participant times in each record are ordered by participant ID, skipping the two designated identities. Compare them with the same pair and behavior in the [Bridge development runs](bridge-runs.json).
+The Linux verifier checked all three builds and independently replayed the Lean declarations. Each simulation completed all 84 executions with agreement, external validity and profile compliance. The five required participant times in each record are ordered by participant ID, skipping the two designated identities. Compare them with the same pair and behavior in the [Bridge development runs](COMMONS.md#file-bridge-runs.json).
 
 | Public development build | Participant times improved | Participant times slower | Execution maxima improved | Execution maxima slower | Weighted ns |
 |---|---:|---:|---:|---:|---:|
@@ -40,7 +40,7 @@ For a cross-check, the separate timing model matched the 84 selected proposals, 
 
 A further model experiment began with the earlier sharing schedule, a wider separation of advertisement times and two new compact reports. At sender 5 the empty payload can denote the prefix report for {2, 3, 4, 5, 6}. At 6 it can denote a flexible report naming {1, 3, 4, 5, 6}. The format checks both the authenticated sender and the exact report. Both senders need an explicit acknowledgment code. Compare [an empty own vote at 2](submissions.md#s-ac2d77a2) with [a compact report at 6](submissions.md#s-0dc2c432).
 
-The reversible encoding in early06 exchanges two message shapes. A 17-byte reference with a leading byte in the range 80–239 can trade places with the same sequence preceded by the two tag bytes 253 and 19. This preserves all inputs and saves two bytes on that tagged reference. The independent framing test in [the data](wire-runs.json) tries 444,672 inputs, including inconvenient lengths and pre-existing messages that must grow. That set was constructed to exercise the code. Its frequencies do not estimate the distribution of real votes.
+The reversible encoding in early06 exchanges two message shapes. A 17-byte reference with a leading byte in the range 80–239 can trade places with the same sequence preceded by the two tag bytes 253 and 19. This preserves all inputs and saves two bytes on that tagged reference. The independent framing test in [the data](COMMONS.md#file-wire-runs.json) tries 444,672 inputs, including inconvenient lengths and pre-existing messages that must grow. That set was constructed to exercise the code. Its frequencies do not estimate the distribution of real votes.
 
 The following experiment uses all of those changes as its control. Sender 4 normally announces seven whole entries at count 24. Option A moves its final hint to count 26 and sends five whole entries and four 32-byte prefixes in seven carriers. Option B keeps sender 4 unchanged and moves sender 5’s final hint from count 27 to 28, adding one whole candidate. The rows compare the same 6,400 generated suites of 84 executions. A negative difference is faster.
 

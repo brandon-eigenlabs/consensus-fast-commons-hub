@@ -16,6 +16,7 @@ relations:
   - { rel: related, target: concepts/network-assumptions.md }
   - { rel: related, target: concepts/implicit-evidence.md }
   - { rel: motivates, target: leads/identify-relay.md }
+  - { rel: motivates, target: leads/packet-order.md }
 ---
 
 # A Little Knowledge Goes a Long Way: Knowledge-Based Derivations and Correctness Proofs for a Family of Protocols
@@ -45,6 +46,7 @@ The paper studies a sequence on a channel with loss, duplication and detectable 
 ## Questions using this paper
 
 - [Must a receiver identify the honest relay?](../leads/identify-relay.md)
+- [When can a shorter vote delay agreement?](../leads/packet-order.md)
 
 ## Concepts
 

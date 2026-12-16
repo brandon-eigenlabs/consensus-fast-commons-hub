@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["silence", "common-case", "lamport-bounds", "null-messages"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-early.json"]
 relations:
   - { rel: derives-from, target: early.md }
-  - { rel: derives-from, target: early.json }
+  - { rel: derives-from, target: results-models.json }
   - { rel: motivates, target: leads/skip-handler.md }
   - { rel: related, target: concepts/silence.md }
   - { rel: related, target: concepts/causal-paths.md }
@@ -35,7 +36,7 @@ This example concerns a proposed extension. The proposed stronger test rejects a
 ## Check the argument
 
 - [Can an early pledge save a message handler?](../early.md)
-- [Supporting data · early.json](../early.json)
+- [Supporting data · early.json](../COMMONS.md#file-early.json)
 
 ## What to try next
 

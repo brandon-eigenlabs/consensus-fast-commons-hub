@@ -21,6 +21,8 @@ relations:
   - { rel: related, target: concepts/event-order.md }
   - { rel: motivates, target: leads/context-order.md }
   - { rel: motivates, target: leads/usable-vote.md }
+  - { rel: motivates, target: leads/packet-order.md }
+  - { rel: related, target: negatives/service-order.md }
   - { rel: related, target: negatives/discarded-reference.md }
   - { rel: related, target: negatives/shared-code.md }
 ---
@@ -41,9 +43,11 @@ What can the receiver do while a hint is missing, and which later messages still
 
 - [Can an earlier or later hint change which value a reference means?](../leads/context-order.md)
 - [Which sender benefits from the shortest representation?](../leads/usable-vote.md)
+- [When can a shorter vote delay agreement?](../leads/packet-order.md)
 
 ## Counterexamples and limits
 
+- [Shortening a vote can delay the required acknowledgment](../negatives/service-order.md)
 - [Repeating a packet may leave a vote unusable](../negatives/discarded-reference.md)
 - [The most compact uniform code can cost more time](../negatives/shared-code.md)
 

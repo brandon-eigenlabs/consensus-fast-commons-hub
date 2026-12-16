@@ -4,7 +4,7 @@
 
 In [Multi](submissions.md#s-66b5ac53), receiver 1 can see the first two backup advertisements in either order. If it sees 3 then 4, it can vote for its own proposal. If it sees 4 then 3, it waits. The first two packets can arrive just two nanoseconds apart. [Try moving them](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/008/#opening).
 
-We helped develop Multi. The measurements below use three kinds of evidence. The full-track service evaluated submitted code. The local simulator ran the verified Lean artifact with the public seeds. A separate timing model let us vary arrivals and test schedules much faster. The [data](opening.json) contain the public timings, the frequency tables for the paired model and the parameters for the example.
+We helped develop Multi. The measurements below use three kinds of evidence. The full-track service evaluated submitted code. The local simulator ran the verified Lean artifact with the public seeds. A separate timing model let us vary arrivals and test schedules much faster. The [data](COMMONS.md#file-opening.json) contain the public timings, the frequency tables for the paired model and the parameters for the example.
 
 ## One report, several possible rosters
 
@@ -69,7 +69,7 @@ The queue model matched the public Multi run at all 420 required-node commit tim
 | Earlier compact rows without the immediate flexible report | −8,730.9 | −8,768 | 8,192 | 0 | 0 |
 | Immediate report restricted to the common omission of 0 | −2,703.2 | −2,304 | 7,921 | 271 | 0 |
 
-The names of these controls in the [frequency data](opening.json) are `calm`, `noble` and `single`. Each pair in `counts` gives a signed difference in nanoseconds followed by its frequency. Multiplying each difference by its frequency, summing and dividing by 8,192 recovers the mean. The public withholding regression is a reminder to check every component, even when all paired weighted scores improve.
+The names of these controls in the [frequency data](COMMONS.md#file-opening.json) are `calm`, `noble` and `single`. Each pair in `counts` gives a signed difference in nanoseconds followed by its frequency. Multiplying each difference by its frequency, summing and dividing by 8,192 recovers the mean. The public withholding regression is a reminder to check every component, even when all paired weighted scores improve.
 
 **Continue** · [Widen the gap between the two senders](leads.md#first-offset) · [When can a sender reply early?](acknowledgments.md) · [The previous two promotions](campaign.md)
 

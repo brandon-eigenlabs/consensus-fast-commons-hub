@@ -74,7 +74,7 @@ Whenever b(25(R+1)+1) ≥ 6(1−a), every term after R is nonnegative. Otherwise
 <a name="repeat"></a>
 ## Reproduce the estimate
 
-Save the program as `clipped.py`, run `python3 -B clipped.py` and compare the output with [the estimates](clipped.json). The timing conversion uses the [six allowances](priority.md#suite). The bound is a consequence of the assumptions and the inequalities above. It makes no prediction about a particular submission.
+Save the program as `clipped.py`, run `python3 -B clipped.py` and compare the output with [the estimates](COMMONS.md#file-clipped.json). The timing conversion uses the [six allowances](priority.md#suite). The bound is a consequence of the assumptions and the inequalities above. It makes no prediction about a particular submission.
 
 
 ~~~python

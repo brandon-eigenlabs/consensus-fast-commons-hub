@@ -138,7 +138,7 @@ print(summary)
 <a name="larger"></a>
 ## Compare all 412 words
 
-Save this second block as `roles.py`. It uses the Python standard library and requires Python 3.9 or later. Download the [recorded results](guard.json) and run the following check in the same directory. It compares parsed JSON objects and tolerates different indentation.
+Save this second block as `roles.py`. It uses the Python standard library and requires Python 3.9 or later. Download the [recorded results](COMMONS.md#file-guard.json) and run the following check in the same directory. It compares parsed JSON objects and tolerates different indentation.
 
 ```sh
 python3 -B roles.py > my-results.json

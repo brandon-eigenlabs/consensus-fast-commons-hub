@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["eventual-knowledge", "reliable-cone", "disjoint-belief"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-four-acks.json"]
 relations:
   - { rel: derives-from, target: four-acks.md }
-  - { rel: derives-from, target: four-acks.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/four-replies.md }
   - { rel: related, target: concepts/local-knowledge.md }
   - { rel: related, target: concepts/speculative-replies.md }
@@ -33,7 +34,7 @@ The argument assumes replayable first messages and no equivalent third-wave evid
 ## Check the argument
 
 - [Can a five-vote committee skip one acknowledgment?](../four-acks.md)
-- [Supporting data · four-acks.json](../four-acks.json)
+- [Supporting data · four-acks.json](../COMMONS.md#file-four-acks.json)
 
 ## What to try next
 

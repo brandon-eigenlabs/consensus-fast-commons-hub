@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-15T23:49:50Z",
+  "as_of": "2026-12-16T00:07:30Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "entries": [
@@ -5502,6 +5502,125 @@
       ],
       "relevance": "When a predecessor is unavailable, identify the first later message that must be independently usable. Compare the traffic required for immediate resumption with the cost of permitting some votes to wait for a later explicit recovery.",
       "limitations": "The lossless criterion allows a probability of reconstruction error tending to zero with increasing vector length. The model assumes an initial shared frame and a bounded erasure burst. Arbitrary reordering and Byzantine behavior require separate reasoning.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "list-schedules",
+      "title": "Bounds for Certain Multiprocessing Anomalies",
+      "authors": [
+        "R. L. Graham"
+      ],
+      "year": 1966,
+      "venue": "Bell System Technical Journal 45(9)",
+      "identifiers": {
+        "url": "https://mathweb.ucsd.edu/~ronspubs/66_04_multiprocessing.pdf#page=11",
+        "doi": "10.1002/j.1538-7305.1966.tb01709.x"
+      },
+      "locators": [
+        {
+          "location": "Bell System Technical Journal 45(9), pp. 1563–1581. See the scheduling rule on p. 1564 and Example 6 on pp. 1573–1575. The two diagrams occupy PDF pp. 12 and 13.",
+          "claim": "On identical processors each newly free processor takes the first available task in a fixed list. In Example 6, shortening some initial tasks lets their processors start other work before a common prerequisite finishes. Work on the last dependency chain now finishes later."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "scheduling-anomaly",
+        "event-order",
+        "causal-paths",
+        "timing-margin"
+      ],
+      "relevance": "Write down which packet enters the receiver queue first before and after shortening one vote. If a different callback starts first, the last required report can be processed later even though every sender has at most as many bytes to send.",
+      "limitations": "The paper schedules tasks with fixed precedence constraints. Here senders can change their next messages after receiving a vote. The paper’s ratio bound for list scheduling cannot be used to bound a consensus execution.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "common-random-numbers",
+      "title": "Some Guidelines and Guarantees for Common Random Numbers",
+      "authors": [
+        "Paul Glasserman",
+        "David D. Yao"
+      ],
+      "year": 1992,
+      "venue": "Management Science 38(6)",
+      "identifiers": {
+        "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/4261/glasserman_yao_guidelines.pdf#page=2",
+        "doi": "10.1287/mnsc.38.6.884"
+      },
+      "locators": [
+        {
+          "location": "Management Science 38(6), pp. 884–908. Start with the variance identity and the discussion of structural comparisons and synchronization on pp. 884–885. See the conclusions on p. 904.",
+          "claim": "Using the same random inputs to simulate two systems can reduce the variance of a difference by increasing covariance. The paper gives sufficient conditions for several types of comparisons and explains why the correspondence between random inputs matters."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "paired-comparison",
+        "sampling-risk",
+        "event-order",
+        "scheduling-anomaly"
+      ],
+      "relevance": "Generate one set of proposals, orders and audiences for a paired suite, then reuse it across all policies. Measure the covariance of their completed scores and check that a divergent branch cannot consume another sender’s draw.",
+      "limitations": "A fixed seed alone can produce different input alignments in different programs. Changes in event order can also be discontinuous. Check the empirical paired variance separately from the error introduced by the simulator.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "performance-profiles",
+      "title": "Benchmarking Optimization Software with Performance Profiles",
+      "authors": [
+        "Elizabeth D. Dolan",
+        "Jorge J. Moré"
+      ],
+      "year": 2002,
+      "venue": "Mathematical Programming 91(2)",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/cs/0102001#page=3",
+        "doi": "10.1007/s101070100263",
+        "arxiv": "cs/0102001"
+      },
+      "locators": [
+        {
+          "location": "Mathematical Programming 91(2), pp. 201–213. In the author preprint see §2, especially the performance ratio and cumulative distribution on PDF p. 3.",
+          "claim": "The authors compare solvers against the fastest observed solver on each problem. The profile at a factor of one counts how often a solver attained the minimum, including ties. Larger factors show how often it was within that factor of the best."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "performance-profile",
+        "paired-comparison",
+        "sampling-risk"
+      ],
+      "relevance": "For two vote encodings, first count exact ties and unique wins. Then vary the tolerance and count the workloads close to the minimum. Compare that curve with the mean paired score difference and its largest contributions.",
+      "limitations": "Changing the competitors can change the denominator. A profile over sampled suites and a distribution of absolute gaps in nanoseconds are different summaries. Neither replaces the official weighted score.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "tail-at-scale",
+      "title": "The Tail at Scale",
+      "authors": [
+        "Jeffrey Dean",
+        "Luiz André Barroso"
+      ],
+      "year": 2013,
+      "venue": "Communications of the ACM 56(2)",
+      "identifiers": {
+        "url": "https://cs.brown.edu/courses/csci2950-u/s18/papers/p74-dean.pdf#page=3",
+        "doi": "10.1145/2408776.2408794"
+      },
+      "locators": [
+        {
+          "location": "Communications of the ACM 56(2), pp. 74–80. On p. 76 see the fan-out calculation and discussion of Table 1, then the distinction between waiting for all replies and waiting for most of them.",
+          "claim": "A request depending on many completions can be slow even when one component usually finishes quickly. The authors compare one subrequest, completion of nearly all subrequests and the wait for the final one. The last fraction can contribute heavily to tail latency."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "timing-margin",
+        "progress-estimation",
+        "sampling-risk",
+        "totality-delay"
+      ],
+      "relevance": "Check whether a faster node was the last required node in its execution. Then test whether that execution set the maximum of its behavior. An improvement can disappear at either step.",
+      "limitations": "A service percentile concerns repeated requests. Here the score takes a maximum over a specified list of cases, and fault tolerance constrains which commitments can justify a return. Dropping a slow response requires a separate proof.",
       "verified_at": "2026-12-15"
     }
   ]

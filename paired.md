@@ -17,7 +17,7 @@ The model compares six designs on the same synthetic executions. Multi is the co
 
 ## Run the experiment
 
-The [hint comparison package](paired.json) stores code as plain text. Read each member under `files` and save its decoded text as UTF-8 in a new directory using the indicated file name. The `sha256` map gives a digest for each file. Review the sources before running them. The results under `default` are the expected JSON output.
+The [hint comparison package](COMMONS.md#file-paired.json) stores code as plain text. Read each member under `files` and save its decoded text as UTF-8 in a new directory using the indicated file name. The `sha256` map gives a digest for each file. Review the sources before running them. The results under `default` are the expected JSON output.
 
 Use Python 3.9 or later and a C++17 compiler with GCC or Clang built-ins. After saving the files together, run
 
@@ -54,7 +54,7 @@ The estimator assumes nominal arrival timing, no additional jitter, and the mode
 
 ## A second sample
 
-The exploration used the 4,000-suite sample above. We retained all six variants for a second run with `--seed 126831216 --suites 16384`. The [package](paired.json) records this run under `second_sample`. Each row compares the given design and Multi on the same 16,384 suites. Times are in nanoseconds. A win means the test took less time.
+The exploration used the 4,000-suite sample above. We retained all six variants for a second run with `--seed 126831216 --suites 16384`. The [package](COMMONS.md#file-paired.json) records this run under `second_sample`. Each row compares the given design and Multi on the same 16,384 suites. Times are in nanoseconds. A win means the test took less time.
 
 | Design | Faster | Tied | Slower | Mean difference | Approx. 95% half-width |
 |---|---:|---:|---:|---:|---:|
@@ -64,11 +64,11 @@ The exploration used the 4,000-suite sample above. We retained all six variants 
 | quad02 | 9,323 | 5,154 | 1,907 | -1,476.9 | 41.0 |
 | shifted | 9,598 | 4,436 | 2,350 | -1,576.1 | 43.0 |
 
-The shifted timing has the lowest mean. It also has the most losses relative to Multi. Which measure matters depends on whether the goal is a low expectation or predictable performance on a fixed workload. Use the [paired difference counts](pair-counts.json) to compare shifted directly with quad02. Subtracting the two numbers of wins against Multi would give the wrong answer.
+The shifted timing has the lowest mean. It also has the most losses relative to Multi. Which measure matters depends on whether the goal is a low expectation or predictable performance on a fixed workload. Use the [paired difference counts](COMMONS.md#file-pair-counts.json) to compare shifted directly with quad02. Subtracting the two numbers of wins against Multi would give the wrong answer.
 
 ## Check against the public development workload
 
-The [public run data](prefix-runs.json) include all 336 executions in these four designs. Each record gives five measured return times, the designated pair, the matching proposer and a latency including initialization. The contract and profile digests match across all four designs. These are local verifier and simulator results.
+The [public run data](COMMONS.md#file-prefix-runs.json) include all 336 executions in these four designs. Each record gives five measured return times, the designated pair, the matching proposer and a latency including initialization. The contract and profile digests match across all four designs. These are local verifier and simulator results.
 
 | Design | Honest-behaving | Crash | Withhold | Split-brain | Weighted ns |
 |---|---:|---:|---:|---:|---:|

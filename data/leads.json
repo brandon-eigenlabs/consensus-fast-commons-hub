@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-15T23:49:50Z",
+  "as_of": "2026-12-16T00:07:30Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "leads": [
     {
@@ -2110,6 +2110,63 @@
         "paired-comparison",
         "event-order",
         "ack-binding"
+      ]
+    },
+    {
+      "id": "packet-order",
+      "title": "When can a shorter vote delay agreement?",
+      "state": "active-lead",
+      "hypothesis": "A backup can save one byte by using its sender identity to distinguish opcodes. Saving that byte can let its frame reach the receiver ahead of a packet needed to decide.",
+      "test_protocol": "Replay two sender policies on the same workload. Log the first receiver whose callback order differs. Track the required reply to its position in the queue, its effect on the last node, and the corresponding behavior maximum. Check the nearby case where only the order of two releases changes.",
+      "proof_or_resource_obligation": "Round-trip every payload for each source, including a message displaced from a short code. Prove the authenticated identity used to select the inverse agrees with the sending identity. Consensus must tolerate every admissible order.",
+      "stop_criteria": "Stop if decoding needs a timing assumption, the receiver cannot tell which sender chose the opcode, or changing widths also changes the evidence needed for the decision.",
+      "cites": [
+        "list-schedules",
+        "tail-at-scale",
+        "sequence",
+        "qpack"
+      ],
+      "submissions": [
+        "cec3ed03-fe73-40a7-b2cf-f38f0c55750f",
+        "42bb3623-0ead-41f8-bd32-4a9987f2c884",
+        "505094bd-b3fb-4253-8398-f8b06f015c7c",
+        "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c"
+      ],
+      "concepts": [
+        "scheduling-anomaly",
+        "event-order",
+        "timing-margin",
+        "wire-encoding",
+        "blocked-decoding",
+        "receipt-evidence"
+      ]
+    },
+    {
+      "id": "rare-losses",
+      "title": "How much can a higher win count hide?",
+      "state": "active-lead",
+      "hypothesis": "Shortening references at every backup can win more comparisons but lose more time overall. A fixed workload budget also leaves uncertainty about rare expensive outcomes.",
+      "test_protocol": "Keep ties as a separate count. Increase the allowed gap from zero until both policies cover the same fraction of paired suites. Then sum the exact savings and losses in nanoseconds. Repeat on new draws and vary when other senders’ proposals become available.",
+      "proof_or_resource_obligation": "Use identical workloads for competitors. Treat a full suite as the unit of comparison, account for all failed runs and compute each maximum before taking the paired difference. Distinguish the search sample from a fresh comparison.",
+      "stop_criteria": "Stop if a policy requires omitting failed suites, separate competitors receive different inputs, or a claimed bound on a production result uses only a sampling error estimate.",
+      "cites": [
+        "performance-profiles",
+        "common-random-numbers",
+        "tail-at-scale"
+      ],
+      "submissions": [
+        "42bb3623-0ead-41f8-bd32-4a9987f2c884",
+        "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+        "4629e43b-63c0-4669-bf3b-9926b899825b",
+        "3cefc635-3d84-4bc0-a678-08a70e1a6983"
+      ],
+      "concepts": [
+        "performance-profile",
+        "scheduling-anomaly",
+        "paired-comparison",
+        "sampling-risk",
+        "timing-margin",
+        "progress-estimation"
       ]
     }
   ]

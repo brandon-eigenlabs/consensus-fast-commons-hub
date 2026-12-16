@@ -1,10 +1,12 @@
 # Can five votes at one receiver be impossible at another?
 
+Before running the examples, [extract the named experiment files](COMMONS.md#experiment-files) from the signed collections.
+
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
 [Try the two receivers](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/016/#refusals). Fix the first five votes at participant 0. Change which voters disagree with 0 and watch what can still happen at 6.
 
-Each exercise uses seven identities and at most two static faults. The [checker and its output](witnesses.json) test four evidence rules drawn up here. The cited papers have their own protocols and assumptions. A successful test still needs a proof that every legal execution respects the rule. A failing case needs a reachable history before it refutes an implementation.
+Each exercise uses seven identities and at most two static faults. The [checker and its output](COMMONS.md#file-witnesses.json) test four evidence rules drawn up here. The cited papers have their own protocols and assumptions. A successful test still needs a proof that every legal execution respects the rule. A failing case needs a reachable history before it refutes an implementation.
 
 <a name="local"></a>
 
@@ -64,7 +66,7 @@ The [voting and reporting windows](submissions.md#s-214b77e5) are useful for cho
 
 ## Reproduce all four checks
 
-Save [witnesses.json](witnesses.json) in a clean directory. Use Python 3.9 or later. Extract and inspect the program before running it.
+Save [witnesses.json](COMMONS.md#file-witnesses.json) in a clean directory. Use Python 3.9 or later. Extract and inspect the program before running it.
 
 ```sh
 python3 - <<'PY'

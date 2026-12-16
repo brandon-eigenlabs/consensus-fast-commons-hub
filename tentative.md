@@ -1,5 +1,7 @@
 # Can one early acknowledgment wait for the evidence?
 
+Before running the examples, [extract the named experiment files](COMMONS.md#experiment-files) from the signed collections.
+
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
 Participant 1 sends a symbol saying it voted for the value advertised by primary 0. In [Triangle](submissions.md#s-3cefc635) a follower normally [leaves 0 out of the group](deferred.md) when it counts the symbol before receiving the value. Suppose we let **one follower count both 0 and the symbol** and acknowledge early. Can the receiver make this safe by checking 1’s explicit vote before returning?
@@ -30,7 +32,7 @@ In each execution 0 and 4 can commit using direct votes from the five listed sen
 
 If 6’s observations can be replayed until its return, agreement in X forces *v = x* and agreement in Y forces *v = y*. This requires the [finite replay assumptions](wave-assumptions.md), including a supported fair middle continuation, compatible validations and ideal functionality outcomes, and the ability to delay additional deliveries. Requiring each acknowledgment to name the receiver’s exact group breaks this example. The existing rule excluding 0 already prevents step 3 at 2.
 
-The [checker](tentative.json) tests the roles, early report labels and direct messages. There are ten all-positive groups containing 0 and 1, each with three possible early voters. The pattern fits 29 of those 30 choices with an early report at the observer. For the last choice, 6 on `01456`, let 2 instead vote for its own *y* before hearing 0. This covers the last placement if the opposing group accepts that unmarked vote. These are evidence checks. They do not establish reachability in Lean.
+The [checker](COMMONS.md#file-tentative.json) tests the roles, early report labels and direct messages. There are ten all-positive groups containing 0 and 1, each with three possible early voters. The pattern fits 29 of those 30 choices with an early report at the observer. For the last choice, 6 on `01456`, let 2 instead vote for its own *y* before hearing 0. This covers the last placement if the opposing group accepts that unmarked vote. These are evidence checks. They do not establish reachability in Lean.
 
 <a name="one-sided"></a>
 ## If only the early acknowledgment has to match
@@ -63,7 +65,7 @@ Each change is a paired mean over the same 2,600 synthetic suites, in nanosecond
 <a name="reproduce"></a>
 ## Check the counts and arithmetic
 
-Save [tentative.json](tentative.json) in a clean directory. Extract and inspect the program with Python 3.9 or later, then run it with assertions enabled.
+Save [tentative.json](COMMONS.md#file-tentative.json) in a clean directory. Extract and inspect the program with Python 3.9 or later, then run it with assertions enabled.
 
 ```sh
 python3 - <<'PY'

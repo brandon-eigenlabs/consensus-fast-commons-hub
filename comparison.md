@@ -1,5 +1,7 @@
 # When does a faster withholding run still lose?
 
+Before running the examples, [extract the named experiment files](COMMONS.md#experiment-files) from the signed collections.
+
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
 The same two protocols changed places between the public run and the leaderboard. [Triangle](submissions.md#s-3cefc635) took 121,616,784 ns with public inputs. [Witness](submissions.md#s-4629e43b) took 121,615,744 ns, a gain of 1,040 ns. With production inputs the two scored 121,618,432 and 121,618,480 ns respectively. Witness passed verification but missed promotion by 48 ns. The direction changed even though the implementation, profile and contract digests matched between environments for each protocol.
@@ -16,7 +18,7 @@ The first of five synthetic batches contains this pair. Both models receive the 
 | Split | 101,563,120 | 101,563,620 | +500 |
 | Weighted suite | 121,615,648 | 121,615,716 | **+68** |
 
-The score weights the honest maximum twice and each other maximum once, then divides by five and rounds up. The 400 ns saving in withholding is outweighed by the two regressions taken together. The pair is number 126 counting from zero in the batch initialized with 749532691. It points to rows 108 and 134 in the [data](comparison.json).
+The score weights the honest maximum twice and each other maximum once, then divides by five and rounds up. The 400 ns saving in withholding is outweighed by the two regressions taken together. The pair is number 126 counting from zero in the batch initialized with 749532691. It points to rows 108 and 134 in the [data](COMMONS.md#file-comparison.json).
 
 The reverse also occurs. In pair 8 from the same batch a 400 ns increase in withholding came with a 15,120 ns improvement on crash and the other two maxima stayed fixed. The suite got 2,944 ns faster.
 
@@ -44,7 +46,7 @@ The timing model uses ordered deliveries at seven participants. It draws proposa
 
 For each batch I checked pairing of the two simulated assignments and their recipient masks and recomputed the maxima from all 2,016,000 per-case timing records. These are modeled fast-path times. The model omits general recovery. For official results and their qualifications use the [competition ledger](index.md) and [protocol studies](submissions.md).
 
-The [signed comparison dataset](comparison.json) contains every paired set of maxima in its original draw order. It stores 1,239 distinct rows once each. A pair of zero-based row indices selects the Triangle and Witness maxima in that order. The input generator and individual event traces are outside this dataset. The batch hashes record equality of the assignment and recipient masks in the source comparison. The maxima alone cannot reconstruct those masks or establish that a model implements the protocol.
+The [signed comparison dataset](COMMONS.md#file-comparison.json) contains every paired set of maxima in its original draw order. It stores 1,239 distinct rows once each. A pair of zero-based row indices selects the Triangle and Witness maxima in that order. The input generator and individual event traces are outside this dataset. The batch hashes record equality of the assignment and recipient masks in the source comparison. The maxima alone cannot reconstruct those masks or establish that a model implements the protocol.
 
 <a name="repeat"></a>
 ## Recompute the summary

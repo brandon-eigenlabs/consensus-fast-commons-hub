@@ -25,6 +25,8 @@ relations:
   - { rel: motivates, target: leads/omitted-peer-evidence.md }
   - { rel: motivates, target: leads/identify-relay.md }
   - { rel: motivates, target: leads/context-order.md }
+  - { rel: motivates, target: leads/packet-order.md }
+  - { rel: related, target: negatives/service-order.md }
   - { rel: related, target: negatives/discarded-reference.md }
   - { rel: related, target: negatives/fixed-relay.md }
   - { rel: related, target: negatives/predict-sixth.md }
@@ -55,11 +57,13 @@ If the same vote and acknowledgment arrive at 6 either way, how can 6 tell which
 
 ## Counterexamples and limits
 
+- [Shortening a vote can delay the required acknowledgment](../negatives/service-order.md)
 - [Repeating a packet may leave a vote unusable](../negatives/discarded-reference.md)
 - [Three relays need not name a particular honest sender](../negatives/fixed-relay.md)
 - [One favorable prediction rarely covers all 21 runs](../negatives/predict-sixth.md)
 - [Ordinary use must retain the designated voter](../negatives/omit-voter.md)
-- [Another receiver cannot assume the voter is honest](../negatives/trust-voter.md)
+
+[All related entries in the concept index](../concepts.md#receipt-evidence)
 
 ## Submission studies
 

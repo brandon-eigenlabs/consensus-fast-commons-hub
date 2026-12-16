@@ -1236,6 +1236,34 @@
     "DOI": "10.48550/arXiv.1905.06087"
   },
   {
+    "id": "common-random-numbers",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Glasserman",
+        "given": "Paul"
+      },
+      {
+        "family": "Yao",
+        "given": "David D."
+      }
+    ],
+    "title": "Some Guidelines and Guarantees for Common Random Numbers",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "container-title": "Management Science",
+    "URL": "https://business.columbia.edu/sites/default/files-efs/pubfiles/4261/glasserman_yao_guidelines.pdf#page=2",
+    "DOI": "10.1287/mnsc.38.6.884",
+    "page": "884-908",
+    "volume": "38",
+    "issue": "6"
+  },
+  {
     "id": "compile-neq",
     "type": "paper-conference",
     "author": [
@@ -3036,6 +3064,30 @@
     "number": "21"
   },
   {
+    "id": "list-schedules",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Graham",
+        "given": "R. L."
+      }
+    ],
+    "title": "Bounds for Certain Multiprocessing Anomalies",
+    "issued": {
+      "date-parts": [
+        [
+          1966
+        ]
+      ]
+    },
+    "container-title": "Bell System Technical Journal",
+    "URL": "https://mathweb.ucsd.edu/~ronspubs/66_04_multiprocessing.pdf#page=11",
+    "DOI": "10.1002/j.1538-7305.1966.tb01709.x",
+    "page": "1563-1581",
+    "volume": "45",
+    "issue": "9"
+  },
+  {
     "id": "locher-broadcast",
     "type": "paper-conference",
     "author": [
@@ -3798,6 +3850,34 @@
     "page": "398-461",
     "volume": "20",
     "issue": "4"
+  },
+  {
+    "id": "performance-profiles",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Dolan",
+        "given": "Elizabeth D."
+      },
+      {
+        "family": "Moré",
+        "given": "Jorge J."
+      }
+    ],
+    "title": "Benchmarking Optimization Software with Performance Profiles",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "container-title": "Mathematical Programming",
+    "URL": "https://arxiv.org/pdf/cs/0102001#page=3",
+    "DOI": "10.1007/s101070100263",
+    "page": "201-213",
+    "volume": "91",
+    "issue": "2"
   },
   {
     "id": "prioritized",
@@ -5055,6 +5135,34 @@
     "container-title": "arXiv preprint 2303.05152v2",
     "URL": "https://arxiv.org/abs/2303.05152",
     "DOI": "10.48550/arXiv.2303.05152"
+  },
+  {
+    "id": "tail-at-scale",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Dean",
+        "given": "Jeffrey"
+      },
+      {
+        "family": "Barroso",
+        "given": "Luiz André"
+      }
+    ],
+    "title": "The Tail at Scale",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "container-title": "Communications of the ACM",
+    "URL": "https://cs.brown.edu/courses/csci2950-u/s18/papers/p74-dean.pdf#page=3",
+    "DOI": "10.1145/2408776.2408794",
+    "page": "74-80",
+    "volume": "56",
+    "issue": "2"
   },
   {
     "id": "thelma",

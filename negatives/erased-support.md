@@ -6,9 +6,10 @@ status: refuted-negative
 licence: LicenseRef-No-Additional-Grant
 cites: ["it-hotstuff", "bolt-dumbo", "fast-tendermint-repairs"]
 submissions: []
+report-sections: ["derives-from COMMONS.md#file-witnesses.json"]
 relations:
   - { rel: derives-from, target: witnesses.md }
-  - { rel: derives-from, target: witnesses.json }
+  - { rel: derives-from, target: results-evidence.json }
   - { rel: motivates, target: leads/retain-first.md }
   - { rel: related, target: concepts/retained-evidence.md }
   - { rel: related, target: concepts/recovery-evidence.md }
@@ -35,7 +36,7 @@ A terminal record that retains support and prevents a later contradiction elimin
 ## Check the argument
 
 - [Can five votes at one receiver be impossible at another?](../witnesses.md)
-- [Supporting data · witnesses.json](../witnesses.json)
+- [Supporting data · witnesses.json](../COMMONS.md#file-witnesses.json)
 
 ## What to try next
 

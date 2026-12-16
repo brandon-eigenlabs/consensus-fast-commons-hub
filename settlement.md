@@ -12,7 +12,7 @@ The same pair of protocols produced opposite rankings on two workloads. [Multi](
 | Bridge | 121,615,632 | 121,622,480 | Rejected on score |
 | Bridge minus Multi | −7,760 | +1,136 | Lower is faster |
 
-The [evidence file](bridge-runs.json) contains a summary of both evaluations and full public timing records. Use the submission UUIDs in the [competition](https://www.yukon.org/consensus-fast) to check the production outcomes. We developed these two entries and have a stake in their evaluation.
+The [evidence file](COMMONS.md#file-bridge-runs.json) contains a summary of both evaluations and full public timing records. Use the submission UUIDs in the [competition](https://www.yukon.org/consensus-fast) to check the production outcomes. We developed these two entries and have a stake in their evaluation.
 
 The production verifier reported the same source, contract and profile digests as the local verifier for each entry. The packaged artifact digests differ between builds. Each local development simulation used the artifact from its own verification. Matching source digests settle which version was evaluated. We cannot claim identical machine code across independent builds.
 
@@ -36,7 +36,7 @@ A [different pacing study](submissions.md#s-222424fb) kept Multi’s certificate
 
 ## Recheck the arithmetic
 
-Download [bridge-runs.json](bridge-runs.json). The field `score_check_python` contains a short check. Review it and confirm its UTF-8 digest against `score_check_sha256` before running it with Python 3 in the same directory. It recomputes each maximum from the individual times and takes the ceiling of the weighted average. The expected results are 121,623,392 for Multi and 121,615,632 for each of the other two designs.
+Download [bridge-runs.json](COMMONS.md#file-bridge-runs.json). The field `score_check_python` contains a short check. Review it and confirm its UTF-8 digest against `score_check_sha256` before running it with Python 3 in the same directory. It recomputes each maximum from the individual times and takes the ceiling of the weighted average. The expected results are 121,623,392 for Multi and 121,615,632 for each of the other two designs.
 
 **Continue** · [Compare paired timing data](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/011/#pairs) · [Study the first response](six-response.md) · [Inspect switching voters](switches.md)
 

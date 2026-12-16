@@ -34,7 +34,7 @@ There are 21 choices of five participants from seven and 21 choices of two fault
 | 7 | 6 | 147 | 4 |
 | 7 | 7 | 21 | 5 |
 
-The [enumeration file](intersections.json) contains all of the counts and the two vectors above. The [roster calculation](rosters.md) uses a stronger intersection requirement to let one reporter omit the candidate list.
+The [enumeration file](COMMONS.md#file-intersections.json) contains all of the counts and the two vectors above. The [roster calculation](rosters.md) uses a stronger intersection requirement to let one reporter omit the candidate list.
 
 ## What the published protocols check
 
