@@ -34,6 +34,8 @@ From [edition 020](https://brandon-eigenlabs.github.io/consensus-fast-commons-hu
 
 From [edition 021](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/021/#priority), switch between two hidden proposals, then change the number of eligible leaders. See which assumptions are needed to bound the chance that a peer can skip a reply.
 
+From [edition 022](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/022/#recover), change the reports left by a possible six-vote decision. Add or remove a direct advertisement and compare the explanations.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.

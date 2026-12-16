@@ -51,6 +51,19 @@ if ed>=13:
  d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
  assert all(r['id'][:8]in d['notes'] for r in studies)
  d['inventory']=members['inventory.json']
+if ed>=22:
+ assert {'fast-smr','orcaella','ckps','dumbo-mvba'}<={p['id'] for p in research}
+ assert {'counts.md','recovery-reading.md','two-flights.md'}<=set(members)
+ def recoverdata(counts,primary):
+     assert counts['words_per_case']==243 and len(counts['cases'])==9
+     assert primary['candidate_counts']['xy']['4']['ambiguous']==18
+     assert primary['observer_among_five']['xyz']['ambiguous']==18
+     assert primary['observer_outside_five']['xyz']['ambiguous']==0
+     fixed=dict(counts=counts,primary=primary)
+     canonical=json.dumps(fixed,sort_keys=True,separators=(',',':')).encode()
+     assert hashlib.sha256(canonical).hexdigest()=='7d56d1baba073da1e6cb53209997a20cc8c66ca8288fcedbac945093fa5c908c'
+     return fixed
+ d['recover']=recoverdata(get('counts.json'),get('primary.json'))
 if ed>=21:
  def prioritydata(asset):
      assert asset['version']==2 and asset['unit']==10**9 and asset['mesh']==256
@@ -214,6 +227,7 @@ assert all(x['url'].startswith('https://')for x in research)
 packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u0026').replace('<',r'\u003c').replace('>',r'\u003e')
 def reader_asset(name):
  text=(here/name).read_text()
+ if ed<22:text=re.sub(r'/[*]recover-lab[*]/.*?/[*]end-recover-lab[*]/','',text,flags=re.S)
  if ed<21:text=re.sub(r'/[*]priority-lab[*]/.*?/[*]end-priority-lab[*]/','',text,flags=re.S)
  if ed<20:text=re.sub(r'/[*]voter-lab[*]/.*?/[*]end-voter-lab[*]/','',text,flags=re.S)
  if ed<19:text=re.sub(r'/[*]guard-lab[*]/.*?/[*]end-guard-lab[*]/','',text,flags=re.S)

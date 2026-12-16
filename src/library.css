@@ -748,4 +748,107 @@ summary{cursor:pointer;font-weight:560;color:var(--green)}
 .prcompare th:first-child{text-align:left}
 @container(max-width:300px){.prcompare table{font-size:13px}.prcompare th,.prcompare td{padding:6px 1px}}
 @container(max-width:225px){.prcompare table{font-size:12px}.prcompare th:first-child{width:31%}}
-/*end-priority-lab*/
+/*end-priority-lab*//*recover-lab*/
+.rclab{container-type:inline-size;overflow-wrap:anywhere;font-size:15px;line-height:1.45;margin-top:20px}
+.rclab fieldset,.rclab legend{min-width:0;border:0;padding:0;margin:0}
+.rclab legend,.rclab label,.rclab caption{font-size:14px;font-weight:560;line-height:1.35}
+.rclab legend{padding-bottom:6px}
+.rcmodes>div,#rcpicks,.rcbuttons{display:grid;gap:7px}
+.rcmodes>div{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rcmodes label,.rcbuttons button{display:flex;align-items:center;justify-content:center;text-align:center;gap:7px;cursor:pointer;padding:5px 7px;min-height:44px;background:white;border:1px solid #9fb8ae;border-radius:6px}
+.rcmodes input{appearance:auto;min-width:16px;height:16px;margin:0;accent-color:var(--green);cursor:pointer}
+.rcmodes label:has(input:checked){border-color:var(--green);background:var(--pale);color:var(--deep)}
+#rcpremise{margin:12px 0;line-height:1.4}
+.rclab fieldset label:focus-within,.rclab :is(button,summary,select):focus-visible{outline:3px solid #b4552a;outline-offset:2px}
+#rcparams:not([hidden]){display:grid;grid-template-columns:1fr 1.35fr;gap:8px;margin-bottom:12px}
+#rcparams label{display:flex;align-items:center;justify-content:space-between;gap:5px}
+#rcparams select{width:66px;flex:none;font-size:16px;min-height:44px}
+#rcpicks{grid-template-columns:repeat(5,minmax(0,1fr))}
+#rcpicks label{display:flex;position:relative;align-items:center;min-width:0;cursor:pointer;background:white;border:1px solid #92afa3;border-radius:6px}
+#rcpicks label>span{color:var(--grey);text-align:center;padding:0 8px;font:500 14px/1.4 var(--mono)}
+#rcpicks select{width:100%;min-height:44px;font:600 18px/1.2 var(--mono);padding:5px 17px 5px 5px;text-align:center;appearance:none;color:var(--deep);background:transparent;border:none;outline:none}
+#rcpicks label::after{content:'';width:6px;height:6px;position:absolute;right:12px;bottom:20px;border:solid var(--grey);border-width:0 2px 2px 0;transform:rotate(45deg);pointer-events:none}
+#rcpicks label:has(select option[value="?"]:checked){background:transparent;border-style:dashed}
+#rcpicks label:has(select option[value="?"]:checked) select{color:var(--grey)}
+.rcsr{clip-path:inset(50%);white-space:nowrap;position:absolute;overflow:hidden;width:1px;height:1px}
+#rcsigns{margin:6px 0 13px}
+#rcanswer{border-radius:8px;border:1px solid #bfd3ca;background:var(--pale);padding:13px 15px;color:var(--deep)}
+#rcanswer[data-n="2"]{background:#fbecdf;border-color:#e6c6a9;color:#673415}
+#rcanswer[data-n="0"]{background:#e9edef;border-color:#cad3d7;color:#284449}
+.rcverdict{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:0 8px}
+.rcverdict span{font-size:15px;font-weight:560}
+.rcverdict strong{font:400 30px/1.12 var(--serif);letter-spacing:-.015em}
+#rcanswer p,.rcpara{margin-top:7px;line-height:1.45}
+#rcnext{font-weight:520}
+#rcwitness{margin-top:13px}
+.rclab table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;font-variant-numeric:tabular-nums;line-height:1.3}
+.rclab th,.rclab td{text-align:right;padding:6px 3px;border-bottom:1px solid var(--line)}
+.rclab th{font-weight:560}
+.rclab th:first-child,.rclab caption{text-align:left}
+.rclab caption{padding-bottom:3px}
+.rclab tbody td{font-family:var(--mono)}
+#rcwitness th:first-child{width:22%}
+#rcwitness th:nth-child(2){width:26%;text-align:center}
+#rcwitness td:nth-child(2){text-align:center}
+#rcwitness td:last-child{word-spacing:.22em}
+#rcwitness td b{color:#873f1c;text-decoration:underline;text-underline-offset:3px;font-weight:650}
+#rcwitness tbody th{font:600 16px/1.2 var(--mono)}
+#rcwitness .sidenote,.rcfull .sidenote{margin:7px 0 0}
+.rcbuttons{grid-template-columns:auto auto minmax(68px,1fr);margin-top:14px}
+.rcbuttons button{color:var(--green);font-size:14px;line-height:1.3;font-weight:550;padding:6px 12px}
+.rcbuttons button:hover,.rcmodes label:hover{border-color:var(--green)}
+.rcbuttons button:last-child{min-width:68px;justify-self:end;background:transparent}
+.rcfull{margin:8px 0 0}
+.rcfull summary{min-height:44px;padding:12px 0 9px;font-size:14px;line-height:1.4}
+.rcfull[open] summary{border-bottom:1px solid var(--line)}
+@container(max-width:560px){
+ .rcmodes label,.rcbuttons button,#rcparams label,.rclab table{font-size:13px}
+ #rcpicks label{flex-direction:column;align-items:stretch}
+ #rcpicks label>span{padding:4px 0 0;font-size:13px;line-height:1.1}
+ #rcpicks select{height:44px}
+ .rcmodes label{gap:4px;padding-inline:4px}
+ #rcparams label{align-items:stretch;flex-direction:column}
+ #rcparams select{width:100%;min-height:44px}
+ #rcwitness td:last-child{word-spacing:normal}
+ .rcbuttons button{padding-inline:7px}
+}
+@container(max-width:405px){
+ .rclab p:not(.sidenote){font-size:14px}
+ .rcmodes label{text-wrap:balance;flex-direction:column;gap:2px;font-size:13px;padding:7px 4px;justify-content:flex-start}
+ .rcmodes>div,#rcpicks,.rcbuttons{gap:5px}
+ #rcpicks label::after{width:5px;height:5px;right:7px}
+ #rcpicks select{padding-right:12px;font-size:17px}
+ #rcanswer{padding:10px 12px}
+ .rcverdict strong{font-size:26px}
+ .rcverdict span{font-size:14px}
+ .rcfull summary{font-size:13px}
+ .rclab th,.rclab td{padding:6px 1px}
+ .rcbuttons button{padding:5px}
+}
+@container(max-width:304px){
+ .rcverdict{display:block}
+ .rcverdict strong{display:block}
+ .rcbuttons{grid-template-columns:1fr 1fr 62px}
+ .rcbuttons button:last-child{min-width:62px}
+ .rclab table{font-size:12px}
+}
+@container(max-width:238px){
+ .rcmodes>div,.rcbuttons{grid-template-columns:1fr}
+ .rcmodes label{flex-direction:row;align-items:center;justify-content:flex-start;gap:8px;padding:6px 10px}
+ #rcpicks{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .rcbuttons button:last-child{width:100%}
+ #rcparams:not([hidden]){grid-template-columns:1fr}
+}
+@media(max-width:319px){
+ body:has(.rclab) nav{padding-inline:8px;gap:5px}
+ body:has(.rclab) .brand{font-size:clamp(16px,7.5vw,21px)}
+ body:has(.rclab) .brand svg{display:none}
+ body:has(.rclab) #libraryBtn{padding-inline:6px;font-size:14px}
+ #view:has(.rclab){padding:20px 11px;overflow-wrap:anywhere}
+}
+@media(forced-colors:active){
+ .rcmodes label:has(input:checked){outline:2px solid Highlight}
+ #rcpicks label::after{border-color:CanvasText}
+ #rcpicks select{color:CanvasText}
+}
+/*end-recover-lab*/
