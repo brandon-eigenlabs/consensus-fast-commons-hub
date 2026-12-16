@@ -200,7 +200,115 @@ function bindLab() {
  both.value=position([0,1]);other.value=position(examples.one);draw();
 }
 // Bits 0 through 6 name voters. The two fault sets are ordered and may overlap.
-/*coordinates-lab*/function coordinatesLab(){
+/*predecessors-lab*/function predecessorsLab(){
+ const d=data.predecessors;
+ const row=(name,title,items,selected)=>'<fieldset id="pd'+name+'"><legend>'+title+'</legend><div class="pdchoices">'+items.map(([val,text],i)=>'<label><input id="pd'+name+i+'" type="radio" name="pd'+name+'" value="'+val+'"'+(val===selected?' checked':'')+'><span>'+text+'</span></label>').join('')+'</div></fieldset>';
+ const codeNames=['A','B','C'];
+ const [early,middle,late]=d.stale_errors_by_time.map(format);
+ const codes=codeNames.map(k=>[k,k]),times=d.hint_times.map(h=>[h,h]);
+ const votes=d.values.map((x,i)=>[x,'<b>'+x+'</b><small id="pdword'+i+'"></small>']);
+ const totals=codeNames.map(k=>{
+  const e=d.examples[k];
+  return '<tr id="pdrow'+k+'"><th scope="row">'+k+'</th><td>'+e.bits+'</td>'+e.totals.map(t=>'<td>'+t+'</td>').join('')+'<td>'+e.total+'</td></tr>';
+ }).join('');
+ return `<div class="eyebrow">Interactive · Decoding</div>
+ <h1>Can you read the vote yet?</h1>
+ <p class="lede">An honest sender sends a hint H, the first bit of its vote, then a label V. Both sides agree on the code in advance. What if V arrives first and the only hint is from a previous instance?</p>
+ <section class="bench pdlab" aria-label="Decode a vote at one receiver">
+  <div class="pdcontrols">
+   ${row('code','Code',codes,'A')}
+   ${row('time','H arrives at',times,4)}
+   ${row('old','Previous H',[[0,0],[1,1]],0)}
+  </div>
+  ${row('vote','Choose the sender’s vote',votes,'10')}
+  <p id="pdhelp">V arrives at time 1 plus its length in bits. An empty label ε still arrives in a packet.</p>
+  <ol id="pdclock" aria-label="Packets received at each time"></ol>
+  <div id="pdlive" role="status" aria-atomic="true">
+   <div id="pdanswer"><h3></h3><p></p></div>
+   <p id="pdstale"></p>
+   <p id="pdcompare"></p>
+  </div>
+  <details id="pdrestore">
+   <summary>Will resending V help?</summary>
+   <p>Replay a fixed case. With code A and vote 10, the receiver gets V = ε first and H = 1 later. No further V arrives. Which rule still works?</p>
+   ${row('action','Receiver’s choice',[['keep','Keep V'],['retry','Ask for V again'],['full','Ask for the full vote']],'keep')}
+   <p id="pdwhy" role="status" aria-atomic="true"></p>
+   <p class="sidenote">Of ${d.delivery.orders.length} delivery orders with both packet types and two to four deliveries, ${d.delivery.dropped_reference.length} put every V before every H. Keeping V handles all ${d.delivery.orders.length}. This checks one delivery condition at one receiver.</p>
+  </details>
+  <details id="pdcost">
+   <summary>Which code is fastest?</summary>
+   <p>Try each vote once. The Bits column counts the four V payloads together. Each time column sums the four decoding times for that arrival of H. The last column sums all twelve trials.</p>
+   <table id="pdtable" aria-label="Payload bits and total decoding times">
+    <thead><tr><th scope="col">Code</th><th scope="col">Bits</th>${d.hint_times.map(h=>'<th scope="col">H at '+h+'</th>').join('')}<th scope="col">Total</th></tr></thead>
+    <tbody>${totals}</tbody>
+   </table>
+   <p>If three senders have H times 1, 2 and 4, agree on A, B and C respectively before sending. The total time is <b>${d.best_separate}</b>. The best single code costs <b>${d.best_fixed.cost}</b>. These times and equal weights belong to this example.</p>
+   <p class="sidenote">Across ${format(d.stale_trials_per_time)} trials per hint time, using the old bit whenever a vote had to wait gave ${early}, ${middle} and ${late} wrong answers respectively. Each trial fixes a valid code with labels of at most two bits, a vote and an old bit.</p>
+  </details>
+ </section>
+ <h2>What should the receiver keep?</h2>
+ <p>Save an unresolved label with its sender, instance and code. Check it again when the ${link('#c/context-synchronization','matching hint')} arrives. A ${link('#c/blocked-decoding','delayed vote')} may also become clear from an independent message. Count each sender only once. If a faulty sender stays silent, the protocol still needs a way to progress.</p>
+ <p class="pdnote">Reading a value leaves validation and the decision rule to check. Explore the ${link(wiki+'predecessors.md','worked examples')} and ${link(base+'predecessors.json','exact counts')}. Read how ${link(wiki+'context-reading.md','other systems handle missing hints')} or ${link('#coordinates','compare labels from two senders')}.</p>`+
+ menu([route('#q/context-order','Which hint does a reference mean?','Try a missing entry or a second delivery.'),
+  route('#q/usable-vote','Who benefits from a shorter vote?','Separate arrival, decoding and return times.')]);
+}
+
+function predecessorTrial(values,code,x,h,old){
+ const word=code[values.indexOf(x)],arrive=1+word.length;
+ const matches=values.filter((v,i)=>code[i]===word);
+ const direct=matches.length===1;
+ const wait=!direct&&h>arrive;
+ const guess=wait?matches.find(v=>v[0]===old):null;
+ const ready=wait?h:arrive;
+ return {word,arrive,matches,direct,wait,guess,ready};
+}
+
+function bindPredecessors(){
+ const d=data.predecessors,root=document.querySelector('.pdlab');
+ const elp=s=>el('pd'+s),read=name=>root.querySelector('input[name=pd'+name+']:checked').value;
+ const label=w=>w||'ε',bits=n=>n+(n===1?' bit':' bits');
+ function draw(){
+  const key=read('code'),x=read('vote'),h=Number(read('time')),old=read('old');
+  const e=d.examples[key],t=predecessorTrial(d.values,e.code,x,h,old);
+  const H=x[0],V=label(t.word);
+  for(const [i,w] of e.code.entries()){
+   elp('word'+i).textContent='V = '+label(w);
+   elp('vote'+i).setAttribute('aria-label','Vote '+d.values[i]+', V = '+label(w)+(w?'':' (empty)'));
+  }
+  for(const k of ['A','B','C'])elp('row'+k).dataset.chosen=String(k===key);
+  elp('clock').innerHTML=[1,2,3,4].map(i=>{
+   const events=[...(t.arrive===i?['V = '+V]:[]),...(h===i?['H = '+H]:[])];
+   return '<li><span>Time '+i+'</span>'+(events.length?events.map(s=>'<b>'+s+'</b>').join(''):'<small>—</small>')+'</li>';
+  }).join('');
+  const answer=elp('answer');
+  answer.dataset.mode=t.wait?'wait':t.direct?'direct':h===t.arrive?'tie':'prior';
+  answer.querySelector('h3').textContent='Read '+x+' at time '+t.ready;
+  const options='V = '+V+' fits '+t.matches.join(' or ')+'. ';
+  answer.querySelector('p').textContent=t.direct?'Only '+x+' gives V = '+V+'. You can read it as soon as V arrives.':
+   options+(t.wait?'Keep V until the current hint arrives. ':h===t.arrive?'Both packets arrive together. ':'The current hint is already here. ')+'H = '+H+' selects '+x+'.';
+  const stale=elp('stale');
+  stale.dataset.kind=!t.wait?'unused':t.guess===x?'lucky':'wrong';
+  stale.textContent=!t.wait?(t.direct?'Changing either hint leaves this reading unchanged.':old===H?'The old bit happens to match. Use the current hint.':'The old bit disagrees. Use the current hint.'):
+   'Using the old H = '+old+' would give '+t.guess+'. '+(t.guess===x?'It happens to match. The same V could also mean '+t.matches.find(v=>v!==x)+'.':'That would change the vote.');
+  const other=key==='C'?'A':'C',alt=predecessorTrial(d.values,d.examples[other].code,x,h,old);
+  const diff=alt.ready-t.ready,delta=alt.word.length-t.word.length;
+  const change=delta===0?'the same length':delta>0?bits(delta)+' longer':bits(-delta)+' shorter';
+  const timing=diff===0?'the same time':'time '+alt.ready+', '+Math.abs(diff)+(Math.abs(diff)===1?' unit':' units')+(diff<0?' sooner':' later');
+  elp('compare').textContent='With code '+other+', V = '+label(alt.word)+' would be '+change+'. You could read '+x+' at '+timing+'.';
+ }
+ function rescue(){
+  const messages={
+   keep:'Keep V for this sender and instance. When H arrives, check the saved label again. It gives 10 with no extra transmission.',
+   retry:'If you drop V, the vote can remain unread. Even if the sender repeats the same bytes, the first delivery already satisfies the delivery requirement for both copies. A second delivery is possible.',
+   full:'If the honest sender sends a distinct, previously unsent packet F carrying 10, fairness requires a delivery of F. A receiver still accepting F can decode it alone. Sending the raw vote adds two payload bits plus any request and framing costs.'
+  };
+  elp('why').textContent=messages[read('action')];
+ }
+ root.addEventListener('change',event=>event.target.name==='pdaction'?rescue():draw());
+ draw();rescue();
+}
+
+/*end-predecessors-lab*//*coordinates-lab*/function coordinatesLab(){
  const values=['00','01','10','11'];
  const maps=[['Same bit','0011','0011'],['Different bits','0011','0101'],['Split values','0122','2201'],['Full labels','0123','0123']];
  const options=[0,1,2,3].map(i=>'<option>'+i+'</option>').join('');
@@ -2020,7 +2128,8 @@ function home() {
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
-/*coordinates-lab*/ ...(data.coordinates?[route('#coordinates','Did anyone vote for x?','Edit two labels and test three claims about a vote.')]:[]),
+/*predecessors-lab*/ ...(data.predecessors?[route('#predecessors','Can you read the vote yet?','Delay the hint and see what the receiver can infer.')]:[]),
+/*end-predecessors-lab*//*coordinates-lab*/ ...(data.coordinates?[route('#coordinates','Did anyone vote for x?','Edit two labels and test three claims about a vote.')]:[]),
 /*end-coordinates-lab*//*relay-lab*/ ...(data.relay?[route('#relay','What can three relays prove?','Change who replied and what each sender had to check.')]:[]),
 /*end-relay-lab*//*recover-lab*/ ...(data.recover?[route('#recover','Can five reports recover six votes?','Change a report and see which earlier votes it could hide.')]:[]),
 /*end-recover-lab*//*priority-lab*/ ...(data.priority?[route('#priority','Can a hint replace a reply?','Swap two hidden assignments, then see how the chance of a shortcut changes over 21 runs.')]:[]),
@@ -2095,13 +2204,14 @@ function show() {
  const key=active(),r=index.get(key);
  browse(false);
  const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
- const article=!r ? (key==='home'?home():/*coordinates-lab*/key==='coordinates'&&data.coordinates?coordinatesLab():/*end-coordinates-lab*//*relay-lab*/key==='relay'&&data.relay?relayLab():/*end-relay-lab*//*recover-lab*/key==='recover'&&data.recover?recoverLab():/*end-recover-lab*//*priority-lab*/key==='priority'&&data.priority?priorityLab():/*end-priority-lab*//*voter-lab*/key==='voter'&&data.voter?voterLab():/*end-voter-lab*//*guard-lab*/key==='guard'&&data.guard?guardLab():/*end-guard-lab*//*tentative-lab*/key==='tentative'&&data.tentative?tentativeLab():/*end-tentative-lab*//*deferred-lab*/key==='deferred'&&data.deferred?deferredLab():/*end-deferred-lab*//*refusals-lab*/key==='refusals'&&data.refusals?refusalsLab():/*end-refusals-lab*//*early-lab*/key==='early'&&data.early?earlyLab():/*end-early-lab*/key==='rows'&&data.rows?rowsLab():key==='cover'&&index.has('p/refined-quorums')?coverLab():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const article=!r ? (key==='home'?home():/*predecessors-lab*/key==='predecessors'&&data.predecessors?predecessorsLab():/*end-predecessors-lab*//*coordinates-lab*/key==='coordinates'&&data.coordinates?coordinatesLab():/*end-coordinates-lab*//*relay-lab*/key==='relay'&&data.relay?relayLab():/*end-relay-lab*//*recover-lab*/key==='recover'&&data.recover?recoverLab():/*end-recover-lab*//*priority-lab*/key==='priority'&&data.priority?priorityLab():/*end-priority-lab*//*voter-lab*/key==='voter'&&data.voter?voterLab():/*end-voter-lab*//*guard-lab*/key==='guard'&&data.guard?guardLab():/*end-guard-lab*//*tentative-lab*/key==='tentative'&&data.tentative?tentativeLab():/*end-tentative-lab*//*deferred-lab*/key==='deferred'&&data.deferred?deferredLab():/*end-deferred-lab*//*refusals-lab*/key==='refusals'&&data.refusals?refusalsLab():/*end-refusals-lab*//*early-lab*/key==='early'&&data.early?earlyLab():/*end-early-lab*/key==='rows'&&data.rows?rowsLab():key==='cover'&&index.has('p/refined-quorums')?coverLab():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
  const extra=data.rows&&['shared-row-budget','switch-ack-binding','federated-quorums','quorum-subsumption','quorum-families'].includes(r?.id)?menu([route('#rows','Test a shared row','Try two permissions together and restore four different guards.')]):index.has('p/refined-quorums')&&['refined-quorums','finwhale','quorum-intersection'].includes(r?.id)?menu([route('#cover','Explore Property 2','Try two fast sets, one recovery set and two possible fault histories.')]):data.bounds&&['binding','covering-design'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#bounds','Count the bits a short vote needs','Change the number of candidates and the length of the final code.')]):data.pairs&&(r?.id==='paired-comparison'||r?.concepts?.includes('paired-comparison'))?menu([route('#pairs','Test two designs on the same workload','Which gains survive a stricter threshold?')]):data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
- el('view').innerHTML=trail+article+extra+/*coordinates-lab*/(data.coordinates&&['p/statistical-equality','p/matching-set','p/code-core','p/every-bit','p/crusader-extension','q/fragment-agreement','q/fragment-origin','c/joint-binding','c/singleton-preimage','c/origin-evidence','c/binding'].includes(key)?menu([route('#coordinates','Did anyone vote for x?','Edit the two senders’ labels and find a vote that can pass the same check.')]):'')+/*end-coordinates-lab*//*relay-lab*/(data.relay&&['recover','voter','p/sequence','p/knowledge-programs','p/bracha-dolev','p/limited-exchange','q/identify-relay','q/send-after-return','c/implicit-evidence','c/decision-dependent-communication','c/relay-threshold'].includes(key)?menu([route('#relay','What can three relays prove?','See which honest sender could have checked the evidence.')]):'')+/*end-relay-lab*//*recover-lab*/(data.recover&&['refusals','priority','p/fast-smr','p/orcaella','p/ckps','p/dumbo-mvba','q/recover-six-from-five','q/wait-for-validation','c/recovery-threshold','c/validation-spread'].includes(key)?menu([route('#recover','Can five reports recover six votes?','Compare the evidence when the receiver hears the primary and when it hears nothing.')]):'')+/*end-recover-lab*//*priority-lab*/(data.priority&&['early','p/mergeable-executions','voter'].includes(key)?menu([route('#priority','Can a hint replace a reply?','Compare one leader with seven and test the independence assumptions.')]):'')+/*end-priority-lab*//*voter-lab*/(data.voter&&['guard','rows','p/cheap-paxos','s/3cefc635','p/velisarios','p/fire','p/bythos','p/frugal','p/asphalion','c/designated-voter','q/ordered-local-voters','q/vote-before-receipt'].includes(key)?menu([route('#voter','Who can use 3’s vote?','Check a report locally at 3 and remotely at 6.')]):'')+/*end-voter-lab*//*guard-lab*/(data.guard&&['s/3cefc635','rows','deferred'].includes(key)?menu([route('#guard','Which check rules out a second value?','Turn a direct vote requirement or priority rule back on and count the faults.')]):'')+/*end-guard-lab*//*tentative-lab*/(data.tentative&&['p/byz-generals','p/easy-proofs','p/mergeable-executions','s/3cefc635','deferred'].includes(key)?menu([route('#tentative','Can the receiver check later?','Compare the messages at two receivers and follow an observer through three executions.')]):'')+/*end-tentative-lab*//*deferred-lab*/(data.deferred&&['p/threshold-decomposition','p/paxos-epr','s/505094bd','s/36d15460','rows'].includes(key)?menu([route('#deferred','Count a deferred vote','Test how omitting a faulty primary changes the overlap.')]):'')+/*end-deferred-lab*//*refusals-lab*/(data.refusals&&['uniform-adopt-commit','fast-tendermint-repairs','simple-it','signature-free-simplex','neutral-report'].includes(r?.id)?menu([route('#refusals','Compare two receivers','See whether a local split excludes five matching votes elsewhere.')]):'')+/*end-refusals-lab*//*early-lab*/(data.early&&['symbolic-vote','speculative-replies','communication-depth'].includes(r?.id)?menu([route('#early','Time six replies at the leader','Compare a smaller packet with one fewer reply.')]):'')+/*end-early-lab*/foot();
+ el('view').innerHTML=trail+article+extra+/*predecessors-lab*/(data.predecessors&&['p/rohc-order','p/qpack','p/informed-marking','p/instantaneous-coding','p/burst-recovery','q/context-order','q/usable-vote','c/context-synchronization','c/blocked-decoding','c/hint-streaming','c/side-information','coordinates'].includes(key)?menu([route('#predecessors','Can you read the vote yet?','Delay the hint and see what the receiver can infer.')]):'')+/*end-predecessors-lab*//*coordinates-lab*/(data.coordinates&&['p/statistical-equality','p/matching-set','p/code-core','p/every-bit','p/crusader-extension','q/fragment-agreement','q/fragment-origin','c/joint-binding','c/singleton-preimage','c/origin-evidence','c/binding'].includes(key)?menu([route('#coordinates','Did anyone vote for x?','Edit the two senders’ labels and find a vote that can pass the same check.')]):'')+/*end-coordinates-lab*//*relay-lab*/(data.relay&&['recover','voter','p/sequence','p/knowledge-programs','p/bracha-dolev','p/limited-exchange','q/identify-relay','q/send-after-return','c/implicit-evidence','c/decision-dependent-communication','c/relay-threshold'].includes(key)?menu([route('#relay','What can three relays prove?','See which honest sender could have checked the evidence.')]):'')+/*end-relay-lab*//*recover-lab*/(data.recover&&['refusals','priority','p/fast-smr','p/orcaella','p/ckps','p/dumbo-mvba','q/recover-six-from-five','q/wait-for-validation','c/recovery-threshold','c/validation-spread'].includes(key)?menu([route('#recover','Can five reports recover six votes?','Compare the evidence when the receiver hears the primary and when it hears nothing.')]):'')+/*end-recover-lab*//*priority-lab*/(data.priority&&['early','p/mergeable-executions','voter'].includes(key)?menu([route('#priority','Can a hint replace a reply?','Compare one leader with seven and test the independence assumptions.')]):'')+/*end-priority-lab*//*voter-lab*/(data.voter&&['guard','rows','p/cheap-paxos','s/3cefc635','p/velisarios','p/fire','p/bythos','p/frugal','p/asphalion','c/designated-voter','q/ordered-local-voters','q/vote-before-receipt'].includes(key)?menu([route('#voter','Who can use 3’s vote?','Check a report locally at 3 and remotely at 6.')]):'')+/*end-voter-lab*//*guard-lab*/(data.guard&&['s/3cefc635','rows','deferred'].includes(key)?menu([route('#guard','Which check rules out a second value?','Turn a direct vote requirement or priority rule back on and count the faults.')]):'')+/*end-guard-lab*//*tentative-lab*/(data.tentative&&['p/byz-generals','p/easy-proofs','p/mergeable-executions','s/3cefc635','deferred'].includes(key)?menu([route('#tentative','Can the receiver check later?','Compare the messages at two receivers and follow an observer through three executions.')]):'')+/*end-tentative-lab*//*deferred-lab*/(data.deferred&&['p/threshold-decomposition','p/paxos-epr','s/505094bd','s/36d15460','rows'].includes(key)?menu([route('#deferred','Count a deferred vote','Test how omitting a faulty primary changes the overlap.')]):'')+/*end-deferred-lab*//*refusals-lab*/(data.refusals&&['uniform-adopt-commit','fast-tendermint-repairs','simple-it','signature-free-simplex','neutral-report'].includes(r?.id)?menu([route('#refusals','Compare two receivers','See whether a local split excludes five matching votes elsewhere.')]):'')+/*end-refusals-lab*//*early-lab*/(data.early&&['symbolic-vote','speculative-replies','communication-depth'].includes(r?.id)?menu([route('#early','Time six replies at the leader','Compare a smaller packet with one fewer reply.')]):'')+/*end-early-lab*/foot();
  if(key==='sets' && data.sets) bindSets();
  if(key==='opening' && data.opening) bindOpening();
-/*coordinates-lab*/ if(key==='coordinates' && data.coordinates) bindCoordinates();
+/*predecessors-lab*/ if(key==='predecessors' && data.predecessors) bindPredecessors();
+/*end-predecessors-lab*//*coordinates-lab*/ if(key==='coordinates' && data.coordinates) bindCoordinates();
 /*end-coordinates-lab*//*relay-lab*/ if(key==='relay' && data.relay) bindRelay();
 /*end-relay-lab*//*recover-lab*/ if(key==='recover' && data.recover) bindRecover();
 /*end-recover-lab*//*priority-lab*/ if(key==='priority' && data.priority) bindPriority();
@@ -2120,7 +2230,7 @@ function show() {
  if(key==='waves' && data.topics.indistinguishability) bindWaves();
  if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':/*coordinates-lab*/key==='coordinates'?'Vote fragments · ':/*end-coordinates-lab*//*relay-lab*/key==='relay'?'Three relays · ':/*end-relay-lab*//*recover-lab*/key==='recover'?'Recovering votes · ':/*end-recover-lab*//*priority-lab*/key==='priority'?'Early replies · ':/*end-priority-lab*//*voter-lab*/key==='voter'?'Designated voter · ':/*end-voter-lab*//*guard-lab*/key==='guard'?'Reports and votes · ':/*end-guard-lab*//*tentative-lab*/key==='tentative'?'Tentative acknowledgments · ':/*end-tentative-lab*//*deferred-lab*/key==='deferred'?'Deferred votes · ':/*end-deferred-lab*//*refusals-lab*/key==='refusals'?'Votes at two receivers · ':/*end-refusals-lab*//*early-lab*/key==='early'?'An early pledge · ':/*end-early-lab*/key==='rows'?'Reusing a row · ':key==='cover'?'Three quorums · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':/*predecessors-lab*/key==='predecessors'?'Reading a vote · ':/*end-predecessors-lab*//*coordinates-lab*/key==='coordinates'?'Vote fragments · ':/*end-coordinates-lab*//*relay-lab*/key==='relay'?'Three relays · ':/*end-relay-lab*//*recover-lab*/key==='recover'?'Recovering votes · ':/*end-recover-lab*//*priority-lab*/key==='priority'?'Early replies · ':/*end-priority-lab*//*voter-lab*/key==='voter'?'Designated voter · ':/*end-voter-lab*//*guard-lab*/key==='guard'?'Reports and votes · ':/*end-guard-lab*//*tentative-lab*/key==='tentative'?'Tentative acknowledgments · ':/*end-tentative-lab*//*deferred-lab*/key==='deferred'?'Deferred votes · ':/*end-deferred-lab*//*refusals-lab*/key==='refusals'?'Votes at two receivers · ':/*end-refusals-lab*//*early-lab*/key==='early'?'An early pledge · ':/*end-early-lab*/key==='rows'?'Reusing a row · ':key==='cover'?'Three quorums · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};

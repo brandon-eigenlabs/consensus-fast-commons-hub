@@ -51,6 +51,17 @@ if ed>=13:
  d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
  assert all(r['id'][:8]in d['notes'] for r in studies)
  d['inventory']=members['inventory.json']
+if ed>=25:
+ assert {'rohc-order','qpack','informed-marking','instantaneous-coding','burst-recovery'}<={p['id'] for p in research}
+ assert {'predecessors.md','predecessors.json','context-reading.md'}<=set(members)
+ def predecessorsdata(record):
+     assert record['stale_errors_by_time']==[0,288,2016]
+     assert record['best_fixed']['cost']==24 and record['best_separate']==21
+     assert len(record['delivery']['dropped_reference'])==6
+     canonical=json.dumps(record,sort_keys=True,separators=(',',':')).encode()
+     assert hashlib.sha256(canonical).hexdigest()=='f9111d761f66c60c47298cf406924da29ecbe57e64776a5448fc6c0bfa0f2aa3'
+     return record
+ d['predecessors']=predecessorsdata(get('predecessors.json'))
 if ed>=24:
  assert {'statistical-equality','matching-set','code-core','every-bit','crusader-extension'}<={p['id'] for p in research}
  assert {'coordinates.md','coordinates.json','fragment-reading.md'}<=set(members)
@@ -248,6 +259,7 @@ assert all(x['url'].startswith('https://')for x in research)
 packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u0026').replace('<',r'\u003c').replace('>',r'\u003e')
 def reader_asset(name):
  text=(here/name).read_text()
+ if ed<25:text=re.sub(r'/[*]predecessors-lab[*]/.*?/[*]end-predecessors-lab[*]/','',text,flags=re.S)
  if ed<24:text=re.sub(r'/[*]coordinates-lab[*]/.*?/[*]end-coordinates-lab[*]/','',text,flags=re.S)
  if ed<23:text=re.sub(r'/[*]relay-lab[*]/.*?/[*]end-relay-lab[*]/','',text,flags=re.S)
  if ed<22:text=re.sub(r'/[*]recover-lab[*]/.*?/[*]end-recover-lab[*]/','',text,flags=re.S)
