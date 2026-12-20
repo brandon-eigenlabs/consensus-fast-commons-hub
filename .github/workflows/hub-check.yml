@@ -32,7 +32,7 @@ jobs:
     env:
       # The tool release this hub checks with: a full 40-character commit, the branch in the comment.
       # README.md, "Upgrading the tool pin".
-      TOOL_REF: "60eab7694d0139f4589a48de874fce1e8c75d974"  # next, after v1.0.0-rc.1
+      TOOL_REF: "9acf9885ec22147fa160745b83bc6400daf23ac4"  # next, after v1.0.0-rc.1
     steps:
       - name: refuse to run on the placeholder pin
         run: |
