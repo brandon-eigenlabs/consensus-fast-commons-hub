@@ -50,6 +50,8 @@ In [edition 028](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/
 
 In [edition 029](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/029/#deadline), change when a hint is needed and inspect which schedules can deliver it. Test all 24 callback orders in a four-message example.
 
+In [edition 030](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/030/#crossover), change when one reserve vote leaves. Watch the same delay move two acknowledgments in opposite directions.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.
