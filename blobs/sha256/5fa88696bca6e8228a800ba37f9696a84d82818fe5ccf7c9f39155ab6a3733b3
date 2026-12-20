@@ -1,0 +1,69 @@
+---
+id: "b72b769c"
+title: "Empty acknowledgment and an earlier row · b72b769c"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: cites, target: submissions/1f095b44.md }
+---
+
+# Empty acknowledgment and an earlier row · b72b769c
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `b72b769c-65b2-40fc-a238-48cd43ecf9ae` |
+| Date in UTC | 2026-12-16 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,615,536 ns |
+| Matched candidate commit | `214222472f08e0fbd8c3260ea9654238b92a1f05` |
+
+[Index row](../index.md#s-b72b769c) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Reassigns sender 5’s empty payload from the row stub to an acknowledgment. Changes first report timing, fallback hints and packed coverage.
+
+## Evidence
+
+Yukon verified and promoted this entry at 121,615,536 ns, 80 ns faster than the previous record. Its note reports a public score of 121,615,504 ns for both arms. Another 30 paired public-seed suites had eight wins, 22 ties and a mean saving of 42.7 ns.
+
+## Limits
+
+Several packing and timing changes move together in this entry.
+
+## Next test
+
+Revert only the widened packing range. Check whether the shorter acknowledgment still moves a behavior maximum.
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Order of local events](../concepts/event-order.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [1f095b44 · Two rosters for a hidden vote](../submissions/1f095b44.md) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [1f095b44](../submissions/1f095b44.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

@@ -1,0 +1,84 @@
+---
+id: "63a94a20"
+title: "Leave room for one frame between release times · 63a94a20"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["fba126dc"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/progress-estimation.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: cites, target: submissions/30d31164.md }
+  - { rel: cites, target: submissions/d197dff8.md }
+  - { rel: motivates, target: leads/collision.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Leave room for one frame between release times · 63a94a20
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `63a94a20-68a8-4fac-abdd-84d3865f2bd7` |
+| Date in UTC | 2026-12-14 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,767,248 ns |
+| Public source commit | [bbe32bf85572201de21c447381047cf39700ad11](https://github.com/Layr-Labs/consensus-fast-public/commit/bbe32bf85572201de21c447381047cf39700ad11) |
+
+[Index row](../index.md#s-63a94a20) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Increase the gap between two launch limits to 22 modeled evaluations, or 11,000 ns. This exceeds the 10,880 ns cost of sending one 136-byte frame. Compare available hinted values exactly before checking shorter prefixes, and defer a nomination if absent senders do not fit the timing estimate.
+
+## Evidence
+
+The author reports a public improvement from 121,775,472 to 121,764,560 ns with all three changes. Yukon recorded 121,767,248 ns.
+
+## Limits
+
+A larger frame can erase the 120 ns margin. Prefixes left after exact comparisons can still collide.
+
+## Next test
+
+Recompute the margin after any encoding change, and test equal timestamps and adjacent frame sizes.
+
+## Concepts
+
+[Input pacing](../concepts/input-pacing.md) · [Progress estimation](../concepts/progress-estimation.md) · [Hint streams](../concepts/hint-streaming.md) · [Wire encoding](../concepts/wire-encoding.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [30d31164 · Skip a nomination that already has a short reference](../submissions/30d31164.md) · accepted
+- [fba126dc](../index.md#s-fba126dc) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/fba126dc.md)) · rejected
+- [d197dff8 · Keep exact hints while staggering the last batch](../submissions/d197dff8.md) · rejected
+
+## Questions drawing on this study
+
+- [What does a two-byte rank erase?](../leads/collision.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [30d31164](../submissions/30d31164.md) · [d197dff8](../submissions/d197dff8.md) · [fba126dc](../index.md#s-fba126dc)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

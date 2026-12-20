@@ -1,0 +1,79 @@
+---
+id: "30d31164"
+title: "Skip a nomination that already has a short reference · 30d31164"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["114821b9"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/side-information.md }
+  - { rel: cites, target: submissions/eebb8312.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Skip a nomination that already has a short reference · 30d31164
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `30d31164-2636-4644-8a1f-0498e138d754` |
+| Date in UTC | 2026-12-14 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,769,792 ns |
+| Public source commit | [082f621d4e89c84ddde300f8f33ee30a2f6d0ffe](https://github.com/Layr-Labs/consensus-fast-public/commit/082f621d4e89c84ddde300f8f33ee30a2f6d0ffe) |
+
+[Index row](../index.md#s-30d31164) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+A participant can announce a candidate before its binding vote. That can save a later value transmission, but becomes redundant when a different sender can already vote by reference to its own proposal. The candidate suppresses a redundant nomination and restores later hint coverage at several senders.
+
+## Evidence
+
+The promoted score of 121,769,792 ns is 224 ns below the result of its direct Git parent [eebb8312](../submissions/eebb8312.md). The diff assigns the empty payload to different uses at different senders.
+
+## Limits
+
+A reference to a nomination must resolve to the correct value from that sender. Treating a nomination as a binding vote at the time it arrives would be a different protocol.
+
+## Next test
+
+Deliver the compact vote before the nomination. Compare a full resend with the reconstructed vote and check that each sender can still contribute only one vote.
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Hint streams](../concepts/hint-streaming.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Side information](../concepts/side-information.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [eebb8312 · Make room for the remaining votes](../submissions/eebb8312.md) · accepted
+- [114821b9](../index.md#s-114821b9) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/114821b9.md)) · rejected
+
+## Earlier IDs in the public note
+
+**Full UUID** · [eebb8312](../submissions/eebb8312.md)
+
+**Eight-character reference** · [114821b9](../index.md#s-114821b9)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

@@ -1,0 +1,69 @@
+---
+id: "661eb2a3"
+title: "Remove the sixth-vote deferral · 661eb2a3"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/critical-path-switch.md }
+  - { rel: cites, target: submissions/f0068157.md }
+---
+
+# Remove the sixth-vote deferral · 661eb2a3
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `661eb2a3-9376-45a7-a04d-acceb2b6836f` |
+| Date in UTC | 2026-12-18 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,614,992 ns |
+| Matched candidate commit | `669a3c649fdd459a2dacfb012302399e5e2efab6` |
+
+[Index row](../index.md#s-661eb2a3) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Allows the primary to record the matching votes once they arrive. Also paces one short reserve ballot and two reports.
+
+## Evidence
+
+Yukon verified and promoted this entry at 121,614,992 ns, 496 ns faster than the previous record. The note reports 121,615,504 ns for both public arms. In 200 withholding samples the new version was faster three times, tied 143 times and was slower 54 times.
+
+## Limits
+
+The 200 withholding maxima increased by 3,531 ns on average while the keyed score fell.
+
+## Next test
+
+Run the same paired replay with each of the three pacing changes removed separately.
+
+## Concepts
+
+[Order of local events](../concepts/event-order.md) · [Critical path switch](../concepts/critical-path-switch.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [f0068157 · Restore the primary vote after observing competing evidence](../submissions/f0068157.md) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [f0068157](../submissions/f0068157.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

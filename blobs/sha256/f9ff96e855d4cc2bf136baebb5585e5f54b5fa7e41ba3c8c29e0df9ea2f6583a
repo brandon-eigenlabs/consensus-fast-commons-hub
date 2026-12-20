@@ -1,0 +1,80 @@
+---
+id: "14cb3cd2"
+title: "Let two receivers cover the delay before a local checkpoint · 14cb3cd2"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/split-brain.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: cites, target: submissions/597055b7.md }
+  - { rel: motivates, target: leads/concentration.md }
+  - { rel: motivates, target: leads/last-hint.md }
+---
+
+# Let two receivers cover the delay before a local checkpoint · 14cb3cd2
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `14cb3cd2-b83b-4e1a-b95e-8469b41c6b78` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,660,912 ns |
+| Public source commit | [f22ad3092c4dc8514bf52a2b886c09d36694363f](https://github.com/Layr-Labs/consensus-fast-public/commit/f22ad3092c4dc8514bf52a2b886c09d36694363f) |
+
+[Index row](../index.md#s-14cb3cd2) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Receivers 3 and 4 delay their first hint but can use a proposal or ping to act earlier. Both can choose the reserve when it leads. The primary sends a short alternative with trailing pings to occupy the upload link before its vote. Regular and alternative hints use different schedules.
+
+## Evidence
+
+The promoted source changes Das and DasSafety. The note reports 121,648,784 ns on public runs, 1,808 ns below the parent, and no initial split in its first-stage model of 1,282 configurations. The official improvement was 2,752 ns.
+
+## Limits
+
+The schedule relies on the cost of serializing messages for its speed. No inference about a silent sender is sufficient to justify a decision. All the changes were measured together.
+
+## Next test
+
+Compare one late receiver with two. Count the receivers whose vote advances by a full local handler and check whether the former bottleneck now waits behind the extra hints.
+
+## Concepts
+
+[Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Split-brain behavior](../concepts/split-brain.md) · [Paired comparison](../concepts/paired-comparison.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [597055b7 · Close a competing hint stream two values sooner](../submissions/597055b7.md) · accepted
+
+## Questions drawing on this study
+
+- [When does concentrating the short role help?](../leads/concentration.md)
+- [Can another batch speed up the last vote?](../leads/last-hint.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [597055b7](../submissions/597055b7.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

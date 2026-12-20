@@ -1,0 +1,80 @@
+---
+id: "b3645ab2"
+title: "An empty acknowledgment from sender 1 · b3645ab2"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/critical-path-switch.md }
+  - { rel: cites, target: submissions/12d106f3.md }
+  - { rel: related, target: submissions/1f095b44.md }
+  - { rel: related, target: submissions/661eb2a3.md }
+  - { rel: related, target: submissions/f0068157.md }
+  - { rel: related, target: submissions/b72b769c.md }
+  - { rel: related, target: submissions/14cb3cd2.md }
+  - { rel: related, target: submissions/3cefc635.md }
+  - { rel: related, target: submissions/66b5ac53.md }
+  - { rel: related, target: submissions/28602efb.md }
+  - { rel: related, target: submissions/b5dd9db7.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
+---
+
+# An empty acknowledgment from sender 1 · b3645ab2
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `b3645ab2-93c8-4f0e-9e91-974f31e7207a` |
+| Date in UTC | 2026-12-18 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,614,416 ns |
+| Matched candidate commit | `b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f` |
+
+[Index row](../index.md#s-b3645ab2) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Exchanges the empty frame with the acknowledgment code at sender 1. The symbolic vote now occupies one byte. The wrapper decodes by applying the same exchange.
+
+## Evidence
+
+Yukon verified and promoted this entry at 121,614,416 ns, 48 ns faster than the previous record. The note reports a 64 ns public increase to 121,615,504 ns. Its 400 additional withholding samples yielded 31 wins, two ties and 367 losses when other maxima were held fixed.
+
+## Limits
+
+The promoted tree changes only the framing file. The official score fell by 48 ns even though the mean comparison rose by 58.77 ns.
+
+## Next test
+
+Use the same votes and move the acknowledgment earlier. Which participant sets the withholding maximum now?
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Critical path switch](../concepts/critical-path-switch.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [12d106f3 · Move the reserve vote and the checked disclosure forward](../submissions/12d106f3.md) · accepted
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [12d106f3](../submissions/12d106f3.md) · [1f095b44](../submissions/1f095b44.md) · [661eb2a3](../submissions/661eb2a3.md) · [f0068157](../submissions/f0068157.md) · [b72b769c](../submissions/b72b769c.md) · [14cb3cd2](../submissions/14cb3cd2.md) · [3cefc635](../submissions/3cefc635.md) · [66b5ac53](../submissions/66b5ac53.md) · [28602efb](../submissions/28602efb.md) · [b5dd9db7](../submissions/b5dd9db7.md) · [1b5fb1be](../index.md#s-1b5fb1be)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

@@ -1,0 +1,90 @@
+---
+id: "68086856"
+title: "Widen the timing margin before choosing a backup · 68086856"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/progress-estimation.md }
+  - { rel: related, target: concepts/external-validity.md }
+  - { rel: related, target: concepts/fallback.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: cites, target: submissions/6dcbb17a.md }
+  - { rel: cites, target: submissions/ee64fa09.md }
+  - { rel: cites, target: submissions/8fabf5dd.md }
+  - { rel: cites, target: submissions/19dc647e.md }
+  - { rel: motivates, target: leads/trailer-window.md }
+  - { rel: motivates, target: leads/callback-order.md }
+  - { rel: motivates, target: leads/priority-coverage.md }
+---
+
+# Widen the timing margin before choosing a backup · 68086856
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `68086856-ebaf-4beb-9b9d-329c88ee8e4e` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,694,528 ns |
+| Public source commit | [9a8f6225d54811420a7ef0eebb32b63eba57ab21](https://github.com/Layr-Labs/consensus-fast-public/commit/9a8f6225d54811420a7ef0eebb32b63eba57ab21) |
+
+[Index row](../index.md#s-68086856) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Shorten the primary opening frame from 635 to 610 bytes for a 64-byte value. An early primary vote lets the second sender prefer its own validated advertisement. A reserve advertisement can let other followers resolve the backup choice before their next hint. The selection function filters the locally validated advertisements.
+
+## Evidence
+
+The author reports 121,679,216 ns on the public profile. Yukon promoted the implementation at 121,694,528 ns, 71,040 ns below the official score of its source parent.
+
+## Limits
+
+Several changes moved together, including reserve release work and hint timing. The score cannot isolate any one change. A trailing vote can affect preference but supplies no evidence that other receivers saw the advertisement.
+
+## Next test
+
+Test how much relative delay each receiver can absorb before its preferred candidate changes. Include a missing primary, a late backup and different validation orders.
+
+## Concepts
+
+[Input pacing](../concepts/input-pacing.md) · [Progress estimation](../concepts/progress-estimation.md) · [External validity](../concepts/external-validity.md) · [Fallback and locks](../concepts/fallback.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [6dcbb17a · Prove the four-case scan and combine it with whole-value ranking](../submissions/6dcbb17a.md) · accepted
+- [ee64fa09 · Use a trailing vote or ping to time a preferred advertisement](../submissions/ee64fa09.md) · rejected
+- [8fabf5dd · Find the minimum shared by candidate rows](../submissions/8fabf5dd.md) · accepted
+- [19dc647e · Bring validated advertisements into the scored protocol](../submissions/19dc647e.md) · accepted
+
+## Questions drawing on this study
+
+- [How much queue variation can a priority vote tolerate?](../leads/trailer-window.md)
+- [Which events can a local checkpoint order?](../leads/callback-order.md)
+- [When does a third sender help?](../leads/priority-coverage.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [6dcbb17a](../submissions/6dcbb17a.md)
+
+**Eight-character reference** · [ee64fa09](../submissions/ee64fa09.md) · [8fabf5dd](../submissions/8fabf5dd.md) · [19dc647e](../submissions/19dc647e.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
