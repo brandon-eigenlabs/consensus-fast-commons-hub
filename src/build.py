@@ -72,12 +72,43 @@ d=dict(edition=code,approval=approval,digest=edition,snapshot=scores['captured']
 if ed>=13:
  d['declarations']=get('data/declarations.json')['records']
  assert set(d['declarations'])|{v for m in d['declarations'].values() for v in m['declared']}<={x['id'] for x in scores['rows']}
- for name,folder in [('papers','papers'),('questions','leads')]:
+ if 29 <= ed:
+  meta=get('paper-history.json')
+  active={p[7:-3]for p in members if p.startswith('papers/')and p.endswith('.md')and p!='papers/README.md'}
+  assert meta['schema']=='consensusfast-paper-history/1'and set(meta['editions'])=={'edition-028'}
+  src=meta['editions']['edition-028'];assert src['approval']=='b0b7fef1064f4eb7d44137db84510e677e3e0ca6a4e64bf2ad1179507a75d658'
+  assert re.fullmatch('[0-9a-f]{40}',src['reader'])and re.fullmatch('[0-9a-f]{40}',src['store'])
+  earlier={}
+  prefix='https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/'
+  for key,link in meta['notes'].items():
+   assert re.fullmatch('[a-z0-9-]+',key)and link['path']=='papers/'+key+'.md'and link['selected']=='edition-028'
+   assert re.fullmatch('[0-9a-f]{64}',link['description'])
+   earlier[key]=dict(tag='028',url=prefix+src['reader']+'/'+link['path'],
+     statement=prefix+src['store']+'/statements/ed25519-59fa2dc5acb915d525a182f76dba7d397ff204f2ee2cd106ac92fe773669d15c/'+link['description'])
+  assert earlier and set(earlier).isdisjoint(active)and active|set(earlier)=={p['id']for p in research}
+  d['paperHistory']=earlier
+  individual=[('questions','leads')]
+ else:individual=[('papers','papers'),('questions','leads')]
+ for name,folder in individual:
   assert all(folder+'/'+(r['id'][:8] if name=='submissions' else r['id'])+'.md' in members for r in d[name])
  assert all('concepts/'+id+'.md' in members for id in d['topics'])
  d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
  assert all(r['id'][:8]in d['notes'] for r in studies)
  d['inventory']=members['inventory.json']
+if ed>=29:
+ assert {'shared-cache','instant-decode','feedback-prefetch','budgeted-coverage'}<={p['id'] for p in research}
+ assert {'deadline.md','deadline.json','when-needed.md'}<=set(members)
+ def deadlinedata(record):
+     a=record['facts']
+     assert a['coverage']['onlyFreshMiddleForCompleteCoverage']==[16]
+     assert a['coverage']['onlyDeferralWithOldDeadlines']==[9]
+     assert len(a['decoding']['earlierWithRetry'])==4
+     for item in record['sources'].values():
+         assert hashlib.sha256(item['text'].encode()).hexdigest()==item['sha256']
+     canonical=json.dumps(record,sort_keys=True,separators=(',',':')).encode()
+     assert hashlib.sha256(canonical).hexdigest()=='38b484a62f76f9c18c4ecf0cd620c4d02d1f179de0904ec5c79d088d15432e1d'
+     return record['facts']
+ d['deadline']=deadlinedata(get('deadline.json'))
 if ed>=28:
  assert {'joint-views','renaming-violations','auxiliary-views','paxos-commit'}<={p['id'] for p in research}
  assert {'hidden.md','hidden.json','after-symbol.md'}<=set(members)
@@ -327,7 +358,10 @@ if report_parts:d['reportParts']=report_parts
 packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u0026').replace('<',r'\u003c').replace('>',r'\u003e')
 def reader_asset(name):
  text=(here/name).read_text()
+ if ed<29:text=re.sub(r'/[*]cover-wrap-029[*]/.*?/[*]end-cover-wrap-029[*]/\n','',text,flags=re.S)
+ if ed<29 and name=='library.js':text=re.sub(r'/[*]earlier-papers[*]/.*?/[*]end-earlier-papers[*]/',lambda m:"data.inventory?link(wiki+'papers/'+r.id+'.md','Wiki entry ↗'):''",text,flags=re.S)
  if ed<26 and name=='library.js':text=re.sub(r'/[*]archived-studies[*]/.*?/[*]end-archived-studies[*]/',lambda m:'const link = (url,label) => /^(https:\\/\\/|#)/.test(url) ? \'<a href="\' + esc(url) + \'">\' + esc(label) + \'</a>\' : esc(label);',text,flags=re.S)
+ if ed<29:text=re.sub(r'/[*]deadline-lab[*]/.*?/[*]end-deadline-lab[*]/','',text,flags=re.S)
  if ed<28:text=re.sub(r'/[*]hidden-lab[*]/.*?/[*]end-hidden-lab[*]/','',text,flags=re.S)
  if ed<27:text=re.sub(r'/[*]timing-lab[*]/.*?/[*]end-timing-lab[*]/','',text,flags=re.S)
  if ed<26:text=re.sub(r'/[*]tolerance-lab[*]/.*?/[*]end-tolerance-lab[*]/','',text,flags=re.S)
