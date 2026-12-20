@@ -21,6 +21,7 @@ relations:
   - { rel: related, target: concepts/distributed-knowledge.md }
   - { rel: related, target: concepts/instant-decoding.md }
   - { rel: related, target: concepts/prefetch-timeliness.md }
+  - { rel: related, target: concepts/critical-path-switch.md }
   - { rel: cites, target: submissions/3cefc635.md }
   - { rel: motivates, target: leads/context-order.md }
   - { rel: motivates, target: leads/usable-vote.md }
@@ -66,7 +67,7 @@ Hold release times fixed. Test each code change with and without the marked retr
 
 ## Concepts
 
-[Wire encoding](../concepts/wire-encoding.md) · [Deferred votes](../concepts/deferred-vote.md) · [Binding a vote](../concepts/binding.md) · [Order of local events](../concepts/event-order.md) · [Paired comparison](../concepts/paired-comparison.md) · [Context synchronization](../concepts/context-synchronization.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Delayed replication](../concepts/delayed-replica.md) · [Distributed knowledge](../concepts/distributed-knowledge.md) · [Instant decoding](../concepts/instant-decoding.md) · [Prefetch timeliness](../concepts/prefetch-timeliness.md)
+[Wire encoding](../concepts/wire-encoding.md) · [Deferred votes](../concepts/deferred-vote.md) · [Binding a vote](../concepts/binding.md) · [Order of local events](../concepts/event-order.md) · [Paired comparison](../concepts/paired-comparison.md) · [Context synchronization](../concepts/context-synchronization.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Delayed replication](../concepts/delayed-replica.md) · [Distributed knowledge](../concepts/distributed-knowledge.md) · [Instant decoding](../concepts/instant-decoding.md) · [Prefetch timeliness](../concepts/prefetch-timeliness.md) · [Critical path switch](../concepts/critical-path-switch.md)
 
 ## Earlier work in the study
 

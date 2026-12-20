@@ -1,6 +1,6 @@
 {
   "benchmark": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
-  "captured_at": "2026-12-16T01:33:52Z",
+  "captured_at": "2026-12-20T19:00:33Z",
   "scope": "Each source digest matches the submission subtree of a listed candidate revision. Some revisions were available locally for rejected entries. Inclusion here concerns the source only. Consult the frontier for accepted results. A revision used for evaluation may be unavailable.",
   "pins": {
     "b2902204-06e0-4058-b090-1cb796845d75": {
@@ -477,6 +477,36 @@
       "commit": "95d14a1affca151ddbf0b6b252e7f0f700e7e15c",
       "source": "submissionCommitSha",
       "submission_sha256": "cd4cc7bb110afe9e59a2d91fc49df3177347e846e5a593d098765a64ff80c791"
+    },
+    "e9199953-cf3f-41f7-ba0e-e76646a77a26": {
+      "commit": "b20c8d3103094e32074f4820e8e9c958e585563b",
+      "source": "submissionCommitSha",
+      "submission_sha256": "5f7309ea5928bcf12c871f3c2bfb87691be687f5573a7c623af6943a49f8fedc"
+    },
+    "b72b769c-65b2-40fc-a238-48cd43ecf9ae": {
+      "commit": "214222472f08e0fbd8c3260ea9654238b92a1f05",
+      "source": "submissionCommitSha",
+      "submission_sha256": "a48fcbc7e259e3e2aadc63967a487e578d614f806e10635d6e42affef6066390"
+    },
+    "f0068157-6714-4263-ac52-662a848f2a57": {
+      "commit": "a8afd3fe121a4be7bdc8c87cdcee7b6c9bf7334f",
+      "source": "submissionCommitSha",
+      "submission_sha256": "3ee580a442c89461f5d5e5b4426bdb27b5cde9f02c435f059d6a9d0e11809498"
+    },
+    "661eb2a3-9376-45a7-a04d-acceb2b6836f": {
+      "commit": "669a3c649fdd459a2dacfb012302399e5e2efab6",
+      "source": "submissionCommitSha",
+      "submission_sha256": "5f26c77c6078b15cae3de994d8f18d9a2ab0b4bc2ec9058c7385a24389a735b1"
+    },
+    "12d106f3-c31b-4ce4-b379-8105933af684": {
+      "commit": "def037871eaafad855bb0796182ec2b46c109081",
+      "source": "submissionCommitSha",
+      "submission_sha256": "3209aae72636b19a9c3daa5fc5460399624101d3cf64e85639fff26405f3d22d"
+    },
+    "b3645ab2-93c8-4f0e-9e91-974f31e7207a": {
+      "commit": "b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f",
+      "source": "submissionCommitSha",
+      "submission_sha256": "87b33b154e168b8fa9c326d46ebc9b7b565c4ddfbcb5dd047af85fe256a3f14b"
     }
   },
   "excluded_accepted": {

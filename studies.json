@@ -1617,7 +1617,8 @@
       "timing-margin",
       "paired-comparison",
       "causal-paths",
-      "sensitivity-analysis"
+      "sensitivity-analysis",
+      "event-independence"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -1868,7 +1869,8 @@
       "timing-margin",
       "paired-comparison",
       "sampling-risk",
-      "coverage-by-deadline"
+      "coverage-by-deadline",
+      "event-independence"
     ],
     "parents": [
       "b5dd9db7-f8e9-4a04-81da-9422fb9a6997"
@@ -1961,7 +1963,8 @@
       "delayed-replica",
       "distributed-knowledge",
       "instant-decoding",
-      "prefetch-timeliness"
+      "prefetch-timeliness",
+      "critical-path-switch"
     ],
     "parents": [
       "3cefc635-3d84-4bc0-a678-08a70e1a6983"
@@ -2017,7 +2020,8 @@
       "delayed-replica",
       "distributed-knowledge",
       "auxiliary-vote",
-      "instant-decoding"
+      "instant-decoding",
+      "preemption-lag"
     ],
     "parents": [
       "3cefc635-3d84-4bc0-a678-08a70e1a6983",
@@ -2049,7 +2053,8 @@
       "delayed-replica",
       "incast",
       "distributed-knowledge",
-      "instant-decoding"
+      "instant-decoding",
+      "critical-path-switch"
     ],
     "parents": [
       "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
@@ -2073,7 +2078,9 @@
       "hint-streaming",
       "paired-comparison",
       "delayed-replica",
-      "scheduling-anomaly"
+      "scheduling-anomaly",
+      "critical-path-switch",
+      "preemption-lag"
     ],
     "parents": [
       "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
@@ -2130,7 +2137,10 @@
       "row-reuse",
       "instant-decoding",
       "prefetch-timeliness",
-      "coverage-by-deadline"
+      "coverage-by-deadline",
+      "critical-path-switch",
+      "event-independence",
+      "preemption-lag"
     ],
     "parents": [
       "fdc67f8d-b55a-4ccd-8de0-7db47c01f733",
@@ -2144,5 +2154,95 @@
     "caveat": "The second roster requires a real vote for the advertised backup, yet that vote cannot count as a supporter of the primary. The model uses a short checked restoration. The submission also adjusts hint coverage, backup framing and spacing, so the official result cannot isolate one change.",
     "lead": "Drop one of the two checks in the sender-fact exercise. Which equal votes now permit a different commitment? Then ask which of those assignments can be reached under the full protocol.",
     "public_commit": "95d14a1affca151ddbf0b6b252e7f0f700e7e15c"
+  },
+  {
+    "id": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+    "date": "2026-12-16",
+    "score": 121615536,
+    "status": "accepted",
+    "title": "Empty acknowledgment and an earlier row",
+    "concepts": [
+      "wire-encoding",
+      "event-order"
+    ],
+    "parents": [
+      "1f095b44-7c85-4c4a-8c7f-4e849db045ce"
+    ],
+    "mechanism": "Reassigns sender 5’s empty payload from the row stub to an acknowledgment. Changes first report timing, fallback hints and packed coverage.",
+    "evidence": "Yukon verified and promoted this entry at 121,615,536 ns, 80 ns faster than the previous record. Its note reports a public score of 121,615,504 ns for both arms. Another 30 paired public-seed suites had eight wins, 22 ties and a mean saving of 42.7 ns.",
+    "caveat": "Several packing and timing changes move together in this entry.",
+    "lead": "Revert only the widened packing range. Check whether the shorter acknowledgment still moves a behavior maximum."
+  },
+  {
+    "id": "f0068157-6714-4263-ac52-662a848f2a57",
+    "date": "2026-12-18",
+    "score": 121615488,
+    "status": "accepted",
+    "title": "Restore the primary vote after observing competing evidence",
+    "concepts": [
+      "deferred-vote",
+      "event-order"
+    ],
+    "parents": [
+      "b72b769c-65b2-40fc-a238-48cd43ecf9ae"
+    ],
+    "mechanism": "Conditions restoration and a compact ballot at 4 on observed equivocation. Paces a short ballot from 4 after the primary and reserve advertisements.",
+    "evidence": "Yukon verified and promoted this entry at 121,615,488 ns, 48 ns faster than the previous record. The note reports 121,615,504 ns for both public arms.",
+    "caveat": "The observed competing evidence is local. It cannot establish what arrived at another participant.",
+    "lead": "Hold all release times fixed and vary the delivery of direct and symbolic votes."
+  },
+  {
+    "id": "661eb2a3-9376-45a7-a04d-acceb2b6836f",
+    "date": "2026-12-18",
+    "score": 121614992,
+    "status": "accepted",
+    "title": "Remove the sixth-vote deferral",
+    "concepts": [
+      "event-order",
+      "critical-path-switch"
+    ],
+    "parents": [
+      "f0068157-6714-4263-ac52-662a848f2a57"
+    ],
+    "mechanism": "Allows the primary to record the matching votes once they arrive. Also paces one short reserve ballot and two reports.",
+    "evidence": "Yukon verified and promoted this entry at 121,614,992 ns, 496 ns faster than the previous record. The note reports 121,615,504 ns for both public arms. In 200 withholding samples the new version was faster three times, tied 143 times and was slower 54 times.",
+    "caveat": "The 200 withholding maxima increased by 3,531 ns on average while the keyed score fell.",
+    "lead": "Run the same paired replay with each of the three pacing changes removed separately."
+  },
+  {
+    "id": "12d106f3-c31b-4ce4-b379-8105933af684",
+    "date": "2026-12-18",
+    "score": 121614464,
+    "status": "accepted",
+    "title": "Move the reserve vote and the checked disclosure forward",
+    "concepts": [
+      "deferred-vote",
+      "timing-margin"
+    ],
+    "parents": [
+      "661eb2a3-9376-45a7-a04d-acceb2b6836f"
+    ],
+    "mechanism": "Spaces opening advertisements so 4 can act earlier on the reserve. It also sends a checked symbolic restoration sooner.",
+    "evidence": "Yukon verified and promoted this entry at 121,614,464 ns, 528 ns faster than the previous record. The note reports a public saving of 64 ns to 121,615,440 ns, with one faster run among 84. Another 96 withholding samples yielded nine faster maxima and 87 ties.",
+    "caveat": "Its earlier vote and disclosure are distinct from Count Once’s late certificate and restricted offer.",
+    "lead": "Compare the behavior maxima when advancing only the reserve or only the disclosure."
+  },
+  {
+    "id": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+    "date": "2026-12-18",
+    "score": 121614416,
+    "status": "accepted",
+    "title": "An empty acknowledgment from sender 1",
+    "concepts": [
+      "wire-encoding",
+      "critical-path-switch"
+    ],
+    "parents": [
+      "12d106f3-c31b-4ce4-b379-8105933af684"
+    ],
+    "mechanism": "Exchanges the empty frame with the acknowledgment code at sender 1. The symbolic vote now occupies one byte. The wrapper decodes by applying the same exchange.",
+    "evidence": "Yukon verified and promoted this entry at 121,614,416 ns, 48 ns faster than the previous record. The note reports a 64 ns public increase to 121,615,504 ns. Its 400 additional withholding samples yielded 31 wins, two ties and 367 losses when other maxima were held fixed.",
+    "caveat": "The promoted tree changes only the framing file. The official score fell by 48 ns even though the mean comparison rose by 58.77 ns.",
+    "lead": "Use the same votes and move the acknowledgment earlier. Which participant sets the withholding maximum now?"
   }
 ]

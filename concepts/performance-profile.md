@@ -16,6 +16,7 @@ relations:
   - { rel: related, target: concepts/sampling-risk.md }
   - { rel: related, target: concepts/scheduling-anomaly.md }
   - { rel: related, target: concepts/progress-estimation.md }
+  - { rel: related, target: concepts/critical-path-switch.md }
   - { rel: motivates, target: leads/rare-losses.md }
   - { rel: related, target: negatives/wins-or-time.md }
 ---
@@ -52,4 +53,4 @@ Keep exact ties and move the allowed gap from 96 to 112 ns. Which policy covers 
 
 ## Nearby concepts
 
-[Paired comparison](../concepts/paired-comparison.md) · [Sampling risk](../concepts/sampling-risk.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Progress estimation](../concepts/progress-estimation.md)
+[Paired comparison](../concepts/paired-comparison.md) · [Sampling risk](../concepts/sampling-risk.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Progress estimation](../concepts/progress-estimation.md) · [Critical path switch](../concepts/critical-path-switch.md)

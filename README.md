@@ -1,8 +1,8 @@
 # ConsensusFast research library
 
-**Edition 029** · 187 papers · 90 case studies · 94 concepts · 89 research questions
+**Edition 030** · 191 papers · 95 case studies · 97 concepts · 91 research questions
 
-[Which hint arrives in time?](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/029/#deadline) Try three schedules, [inspect the decoder](deadline.md#lean) and [measure two ways to fit one more value](when-needed.md#fixed).
+[Which reply should arrive first?](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/030/#crossover) Change the delay at one sender, [check two queues](crossover.md#overtake) and [compare the combined result](both-changes.md#paired).
 
 [How the frontier moved](history.md) · [Comparing theorems](reading.md) · [Proof obligations](experiments-recovery.md#part-evidence) · [When to close a hint stream](experiments-latency.md#part-hint-experiment)
 
@@ -12,18 +12,20 @@
 
 [Open the searchable library](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/) · [Browse the edition archive](editions.md)
 
+[Cite this hub](COMMONS.md#cite-this-hub) · [Contribute back](COMMONS.md#contribute-back)
+
 ## Pages and evidence
 
 [Contract and thresholds](overview/00-contract-and-thresholds.md) · [Frontier milestones](overview/01-frontier-chronicle.md) · [Negative results](negatives/README.md)
 
 | Browse one record at a time | Download structured data |
 | --- | --- |
-| [187 papers](papers/README.md) | [Annotated references](data/bibliography.json) · [Earlier notes](COMMONS.md#historical-reading), [BibTeX](data/bibliography.bib), [CSL](data/bibliography.csl.json) |
-| [94 concepts](concepts/README.md) | [Content graph](data/semantic-graph.jsonld), [topic graph](semantic-graph.jsonld) |
-| [354 submission records](index.md) · [94 separate pages](submissions/README.md) | [Frontier](data/frontier.json), [source pins](data/pins.json), [studied lineage](data/submissions.json), [declarations](data/declarations.json) |
-| [89 open questions](leads/README.md) | [Questions, tests and stopping criteria](data/leads.json) |
+| [191 papers](papers/README.md) | [Annotated references](data/bibliography.json) · [Earlier notes](COMMONS.md#historical-reading), [BibTeX](data/bibliography.bib), [CSL](data/bibliography.csl.json) |
+| [97 concepts](concepts/README.md) | [Content graph](data/semantic-graph.jsonld), [topic graph](semantic-graph.jsonld) |
+| [372 submission records](index.md) · [99 separate pages](submissions/README.md) | [Frontier](data/frontier.json), [source pins](data/pins.json), [studied lineage](data/submissions.json), [declarations](data/declarations.json) |
+| [91 open questions](leads/README.md) | [Questions, tests and stopping criteria](data/leads.json) |
 
-The library uses the inventory, page and provenance conventions in the [Yukon hub guide](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/d123f2bcba75c6ee6099fe33a21051561e56c98b). Verify the reading files with the [signed inventory](inventory.json). [Scope and terms](COMMONS.md) explain the release conventions and historical exceptions.
+The library uses the inventory, page and provenance conventions in the [Yukon hub guide](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/26e50e4a938459ab97a59ccd441ae73bf5684336). Verify the reading files with the [signed inventory](inventory.json). [Scope and terms](COMMONS.md) explain the release conventions and historical exceptions.
 
 ## Choose a starting point
 
@@ -41,6 +43,7 @@ The library uses the inventory, page and provenance conventions in the [Yukon hu
 - [When can the first acknowledgment go out?](acknowledgments.md)
 - [How long can a voter leave the value hidden?](after-symbol.md)
 - [How many bits identify the first positive vote?](binding.md)
+- [Did the byte or the wait make the difference?](both-changes.md)
 - [Two ways to move the next vote forward](experiments-scoring.md#part-campaign)
 - [A stronger bound on predicting the winning value](experiments-latency.md#part-clipped)
 - [How much clock error can this opening absorb?](experiments-latency.md#part-clock-cycle)
@@ -49,6 +52,7 @@ The library uses the inventory, page and provenance conventions in the [Yukon hu
 - [Which sender actually voted for x?](coordinates.md)
 - [Recovering a six-vote decision](counts.md)
 - [Acknowledging after reports from different rosters](cross-ack.md)
+- [Which reply should reach the receiver first?](crossover.md)
 - [When does a one-byte reference become a vote?](deadline.md)
 - [When does a vote with no value count?](experiments-recovery.md#part-deferred)
 - [Can an early pledge save a message handler?](early.md)
@@ -57,6 +61,7 @@ The library uses the inventory, page and provenance conventions in the [Yukon hu
 - [Can a five-vote committee skip one acknowledgment?](four-acks.md)
 - [What does a matching fragment tell a receiver?](fragment-reading.md)
 - [What one shared voter can prove about a coded value](fragments.md)
+- [Five promotions, three different public outcomes](frontier-now.md)
 - [Which vote prevents two reports from hiding a disagreement?](guard.md)
 - [What remains true when the vote is still hidden?](hidden.md)
 - [When should an empty hint stream close?](experiments-latency.md#part-hint-experiment)
@@ -131,9 +136,9 @@ The diagram summarizes the roles of these paths. The [proof guide](model.md) exp
 
 ## Follow the evidence
 
-Captured 2026-12-16 at 01:33 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-16 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **354** records. Of these, **311** have scores. The lowest published value in this selection is **121,615,616 ns** ([`1f095b44`](submissions.md#s-1f095b44)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
+Captured 2026-12-20 at 19:00 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-20 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **372** records. Of these, **327** have scores. The lowest published value in this selection is **121,614,416 ns** ([`b3645ab2`](submissions.md#s-b3645ab2)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
 
 - **Read** the [papers](papers.md), [submission studies](submissions.md), [concept guide](concepts.md) and [research questions](leads.md).
 - **Import** [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) or the [annotated bibliography](bibliography.json).
-- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 724 nodes and 4697 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
-- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-029) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-029). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.
+- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 751 nodes and 4889 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
+- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-030) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-030). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.

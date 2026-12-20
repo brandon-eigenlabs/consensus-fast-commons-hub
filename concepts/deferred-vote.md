@@ -17,6 +17,8 @@ relations:
   - { rel: related, target: submissions/cec3ed03.md }
   - { rel: related, target: submissions/42bb3623.md }
   - { rel: related, target: submissions/1f095b44.md }
+  - { rel: related, target: submissions/f0068157.md }
+  - { rel: related, target: submissions/12d106f3.md }
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/neutral-report.md }
   - { rel: related, target: concepts/wire-encoding.md }

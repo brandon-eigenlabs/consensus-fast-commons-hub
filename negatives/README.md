@@ -7,6 +7,7 @@ These pages separate counterexamples for one proposed rule from conditional limi
 - [A changed acknowledgment time need not change a completion](changed-ack.md)
 - [A fixed active five cannot always finish in two replayable waves](two-waves.md)
 - [A fixed missing acknowledgment leaves no universally safe roster](four-acks.md)
+- [A helpful wait at one receiver hurts another](spacing-cost.md)
 - [A higher win count can hide a slower mean](wins-or-time.md)
 - [A positive from a different sender can leave the conflict intact](another-voter.md)
 - [A reusable report alone cannot supply the last genuine origin](unbound-origin.md)
@@ -17,6 +18,7 @@ These pages separate counterexamples for one proposed rule from conditional limi
 - [A wider checkpoint margin can still miss the horizon more often](larger-gap.md)
 - [An earlier relay can shift the slowest receiver](relay-floor.md)
 - [An early backup acknowledgment can conflict with unanimity](absent-primary.md)
+- [An extra checkpoint can spoil the literal pattern](prefix-guard.md)
 - [An old vote may outlive a fast return](uncorrected-switch.md)
 - [An unresolved symbol and the primary can use up the entire intersection](inside-primary.md)
 - [Another receiver cannot assume the voter is honest](trust-voter.md)
@@ -50,3 +52,14 @@ These pages separate counterexamples for one proposed rule from conditional limi
 - [Two safe-looking extensions fail together](two-extensions.md)
 - [Two shorter hint schedules can slow each other down](wire-experiments.md)
 - [Two unrestricted switches admit conflicting supports](switches.md)
+
+## Yukon evaluation outcomes
+
+- [Submitter cancelled the evaluation](outcome-cancelled.md) · 3
+- [Evaluator reported a failure during verification or simulation](outcome-evaluation-failed.md) · 3
+- [Official result did not improve the record](outcome-no-record.md) · 227
+- [Evaluator reported a failure during setup](outcome-setup-failed.md) · 39
+
+[Read the structured outcomes](../data/unaccepted.json) · [Read the negative-result register](../data/negatives.json)
+
+[Contribute back](../COMMONS.md#contribute-back)

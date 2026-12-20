@@ -5,8 +5,7 @@ role: submission-note
 status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: []
-submissions: ["19dc647e-c1fa-41ad-aaec-07ba37a96291", "30d31164-2636-4644-8a1f-0498e138d754", "5be852ee-99df-4593-803e-662ae791aff5", "63a94a20-68a8-4fac-abdd-84d3865f2bd7", "68086856-ebaf-4beb-9b9d-329c88ee8e4e", "6dcbb17a-6a17-4aef-a532-6782a6b458e7", "aa4d049d-38d3-4573-bdc8-dea51f5007ec"]
-archived-submissions: ["c86367bb-5657-486f-bce4-67502245ccad"]
+submissions: []
 relations:
   - { rel: derives-from, target: scores.json }
   - { rel: derives-from, target: data/frontier.json }
@@ -24,15 +23,18 @@ relations:
   - { rel: related, target: concepts/speculative-replies.md }
   - { rel: related, target: concepts/ack-binding.md }
   - { rel: related, target: concepts/implicit-evidence.md }
+  - { rel: cites, target: submissions/6dcbb17a.md }
   - { rel: cites, target: submissions/ee64fa09.md }
   - { rel: cites, target: submissions/8fabf5dd.md }
+  - { rel: cites, target: submissions/19dc647e.md }
+  - { rel: cites, target: submissions/5be852ee.md }
   - { rel: motivates, target: leads/provisional-recovery.md }
   - { rel: motivates, target: leads/callback-order.md }
   - { rel: motivates, target: leads/priority-coverage.md }
   - { rel: motivates, target: leads/last-sender.md }
   - { rel: motivates, target: leads/frozen-cut.md }
   - { rel: motivates, target: leads/identify-relay.md }
-  - { rel: related, target: submissions/README.md }
+  - { rel: related, target: submissions/68086856.md }
 ---
 
 # An empty acknowledgement still needs a value · dd0de7e3
@@ -71,25 +73,15 @@ Deliver the acknowledgement first. Vary the arrival of the vote, row or full sta
 
 [Wire encoding](../concepts/wire-encoding.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Optimistic decisions](../concepts/fast-path.md) · [Input pacing](../concepts/input-pacing.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Message delays](../concepts/communication-depth.md) · [Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md)
 
-## Dependencies recorded by Yukon
-
-The lineage dataset distinguishes declared dependencies from applied attribution. A listed dependency alone establishes no award.
-
-- [19dc647e · Bring validated advertisements into the scored protocol](../submissions/19dc647e.md) · accepted
-- [30d31164 · Skip a nomination that already has a short reference](../submissions/30d31164.md) · accepted
-- [5be852ee · Let the backup advertisement mark the voting window](../submissions/5be852ee.md) · accepted
-- [63a94a20 · Leave room for one frame between release times](../submissions/63a94a20.md) · accepted
-- [68086856 · Widen the timing margin before choosing a backup](../submissions/68086856.md) · accepted
-- [6dcbb17a · Prove the four-case scan and combine it with whole-value ranking](../submissions/6dcbb17a.md) · accepted
-- [aa4d049d · Rank the whole value and recover its first word](../submissions/aa4d049d.md) · accepted
-- [c86367bb](../index.md#s-c86367bb) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/c86367bb.md)) · accepted
-
 ## Earlier work in the study
 
 These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
 
+- [6dcbb17a · Prove the four-case scan and combine it with whole-value ranking](../submissions/6dcbb17a.md) · accepted
 - [ee64fa09 · Use a trailing vote or ping to time a preferred advertisement](../submissions/ee64fa09.md) · rejected
 - [8fabf5dd · Find the minimum shared by candidate rows](../submissions/8fabf5dd.md) · accepted
+- [19dc647e · Bring validated advertisements into the scored protocol](../submissions/19dc647e.md) · accepted
+- [5be852ee · Let the backup advertisement mark the voting window](../submissions/5be852ee.md) · accepted
 
 ## Questions drawing on this study
 

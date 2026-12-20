@@ -4,7 +4,7 @@ title: "Local knowledge"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["flp", "dgv-best-case", "relaxed-paxos", "eventual-knowledge", "reliable-cone", "disjoint-belief", "action-preconditions", "silence", "null-messages", "unbeatable", "it-hotstuff", "paxos-epr", "byz-generals", "small-bqs", "velisarios", "fire", "bythos", "frugal", "asphalion", "correlated-selection", "sequence", "knowledge-programs", "limited-exchange", "joint-views"]
+cites: ["flp", "dgv-best-case", "relaxed-paxos", "eventual-knowledge", "reliable-cone", "disjoint-belief", "action-preconditions", "silence", "null-messages", "unbeatable", "it-hotstuff", "paxos-epr", "byz-generals", "small-bqs", "velisarios", "fire", "bythos", "frugal", "asphalion", "correlated-selection", "sequence", "knowledge-programs", "limited-exchange", "joint-views", "dynamic-por"]
 submissions: []
 report-sections: ["related experiments-latency.md#part-timing-margin"]
 relations:
@@ -33,6 +33,7 @@ relations:
   - { rel: related, target: concepts/hidden-slot.md }
   - { rel: related, target: concepts/implicit-evidence.md }
   - { rel: related, target: concepts/distributed-knowledge.md }
+  - { rel: related, target: concepts/event-independence.md }
   - { rel: motivates, target: leads/frozen-cut.md }
   - { rel: motivates, target: leads/backup-missing.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
@@ -44,6 +45,8 @@ relations:
   - { rel: motivates, target: leads/local-signer.md }
   - { rel: motivates, target: leads/identify-relay.md }
   - { rel: motivates, target: leads/pooled-receipts.md }
+  - { rel: motivates, target: leads/checkpoint-order.md }
+  - { rel: related, target: negatives/prefix-guard.md }
   - { rel: related, target: negatives/fixed-relay.md }
   - { rel: related, target: negatives/omit-voter.md }
   - { rel: related, target: negatives/trust-voter.md }
@@ -77,11 +80,11 @@ What could a receiver infer from its first two arrivals if either sender could e
 
 ## Counterexamples and limits
 
+- [An extra checkpoint can spoil the literal pattern](../negatives/prefix-guard.md)
 - [Three relays need not name a particular honest sender](../negatives/fixed-relay.md)
 - [Ordinary use must retain the designated voter](../negatives/omit-voter.md)
 - [Another receiver cannot assume the voter is honest](../negatives/trust-voter.md)
 - [An unresolved symbol and the primary can use up the entire intersection](../negatives/inside-primary.md)
-- [Five replies split 2, 2 and 1 can hide five votes for x elsewhere](../negatives/local-refusal.md)
 
 [All related entries in the concept index](../concepts.md#local-knowledge)
 
@@ -107,4 +110,4 @@ What could a receiver infer from its first two arrivals if either sender could e
 
 ## Nearby concepts
 
-[Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Speculative replies](../concepts/speculative-replies.md) · [Lean certificate and replay](../concepts/verification.md) · [Side information](../concepts/side-information.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Equivocation](../concepts/equivocation.md) · [Silence and null messages](../concepts/silence.md) · [Causal paths](../concepts/causal-paths.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Deferred votes](../concepts/deferred-vote.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Designated local voter](../concepts/designated-voter.md) · [Hidden proposal slot](../concepts/hidden-slot.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md) · [Distributed knowledge](../concepts/distributed-knowledge.md)
+[Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Speculative replies](../concepts/speculative-replies.md) · [Lean certificate and replay](../concepts/verification.md) · [Side information](../concepts/side-information.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Equivocation](../concepts/equivocation.md) · [Silence and null messages](../concepts/silence.md) · [Causal paths](../concepts/causal-paths.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Deferred votes](../concepts/deferred-vote.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Designated local voter](../concepts/designated-voter.md) · [Hidden proposal slot](../concepts/hidden-slot.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md) · [Distributed knowledge](../concepts/distributed-knowledge.md) · [Independence of events](../concepts/event-independence.md)

@@ -4,7 +4,7 @@ title: "Scheduling anomaly"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["list-schedules", "common-random-numbers", "interference-budget", "pacing-synchronization"]
+cites: ["list-schedules", "common-random-numbers", "interference-budget", "pacing-synchronization", "timing-inversion"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -20,6 +20,7 @@ relations:
   - { rel: related, target: concepts/paired-comparison.md }
   - { rel: related, target: concepts/performance-profile.md }
   - { rel: related, target: concepts/sensitivity-analysis.md }
+  - { rel: related, target: concepts/critical-path-switch.md }
   - { rel: motivates, target: leads/packet-order.md }
   - { rel: motivates, target: leads/rare-losses.md }
   - { rel: related, target: negatives/service-order.md }
@@ -61,7 +62,8 @@ Which event starts earlier when a vote gets shorter, and which message must now 
 - [Some Guidelines and Guarantees for Common Random Numbers](../papers.md#common-random-numbers) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/common-random-numbers.md) (1992)
 - [Robust Priority Assignment for Fixed Priority Real-Time Systems](../papers.md#interference-budget) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/interference-budget.md) (2007)
 - [Understanding the Performance of TCP Pacing](../papers.md#pacing-synchronization) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/pacing-synchronization.md) (2000)
+- [Timing Anomalies in Dynamically Scheduled Microprocessors](../papers/timing-inversion.md) (1999)
 
 ## Nearby concepts
 
-[Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Causal paths](../concepts/causal-paths.md) · [Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md) · [Performance profile](../concepts/performance-profile.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md)
+[Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Causal paths](../concepts/causal-paths.md) · [Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md) · [Performance profile](../concepts/performance-profile.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md) · [Critical path switch](../concepts/critical-path-switch.md)

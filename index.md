@@ -6,9 +6,9 @@ A recorded time on a rejected entry is a measurement. Only accepted entries qual
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-Captured 2026-12-16 at 01:33 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-16 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial.
+Captured 2026-12-20 at 19:00 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-20 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial.
 
-354 records · 311 scored · 93 marked promoted. A dash means there is no official score. A score is a simulated number in nanoseconds. A link on a commit means it is in the public branch history we checked. Unlinked entries can still be located by full UUID in the challenge CLI. [Machine-readable index](scores.json) · [Interpretation](COMMONS.md)
+372 records · 327 scored · 98 marked promoted. A dash means there is no official score. A score is a simulated number in nanoseconds. A link on a commit means it is in the public branch history we checked. Unlinked entries can still be located by full UUID in the challenge CLI. [Machine-readable index](scores.json) · [Interpretation](COMMONS.md)
 
 | Date UTC | Submission UUID | Status | Official ns | Public source | Study |
 |---|---|---|---:|---|---|
@@ -366,6 +366,24 @@ Captured 2026-12-16 at 01:33 UTC via Yukon’s production CLI. This edition cove
 | 2026-12-16 | <a name="s-188b4c04"></a>`188b4c04-e9fb-437f-b255-2f7a5ff05c86` | rejected | 121,618,368 | — | [Read](submissions.md#s-188b4c04) |
 | 2026-12-16 | <a name="s-fdc67f8d"></a>`fdc67f8d-b55a-4ccd-8de0-7db47c01f733` | rejected | 121,618,368 | — | [Read](submissions.md#s-fdc67f8d) |
 | 2026-12-16 | <a name="s-1f095b44"></a>`1f095b44-7c85-4c4a-8c7f-4e849db045ce` | accepted · promoted | 121,615,616 | [95d14a1a](https://github.com/Layr-Labs/consensus-fast-public/commit/95d14a1affca151ddbf0b6b252e7f0f700e7e15c) | [Read](submissions.md#s-1f095b44) |
+| 2026-12-16 | <a name="s-e9199953"></a>`e9199953-cf3f-41f7-ba0e-e76646a77a26` | rejected | 121,615,616 | — | — |
+| 2026-12-16 | <a name="s-56bc4efc"></a>`56bc4efc-a0ff-416a-be9c-d6b65b6d021e` | rejected | 121,615,616 | — | — |
+| 2026-12-16 | <a name="s-8ecd5ada"></a>`8ecd5ada-7981-4659-aafd-1bdfd6cd248a` | rejected | 121,615,616 | — | — |
+| 2026-12-16 | <a name="s-be2674d0"></a>`be2674d0-ddad-43f6-b92e-99d42c4fc7a8` | failed | — | — | — |
+| 2026-12-16 | <a name="s-8dc7b072"></a>`8dc7b072-a2f9-440c-bf98-b5c02a2af095` | failed | — | — | — |
+| 2026-12-16 | <a name="s-b72b769c"></a>`b72b769c-65b2-40fc-a238-48cd43ecf9ae` | accepted · promoted | 121,615,536 | — | [Read](submissions.md#s-b72b769c) |
+| 2026-12-17 | <a name="s-0b741e4b"></a>`0b741e4b-8c6c-4f23-bd17-ea0f486f146e` | rejected | 121,615,536 | — | — |
+| 2026-12-17 | <a name="s-a9e025ae"></a>`a9e025ae-92b4-45c7-8eb0-297c8e7fd5c0` | rejected | 121,615,536 | — | — |
+| 2026-12-18 | <a name="s-f0068157"></a>`f0068157-6714-4263-ac52-662a848f2a57` | accepted · promoted | 121,615,488 | — | [Read](submissions.md#s-f0068157) |
+| 2026-12-18 | <a name="s-f61eedd1"></a>`f61eedd1-8cba-418d-9f43-298541bf1d60` | rejected | 121,615,536 | — | — |
+| 2026-12-18 | <a name="s-1b5fb1be"></a>`1b5fb1be-2a50-472f-a0ac-739e3eee9c86` | rejected | 121,615,488 | — | — |
+| 2026-12-18 | <a name="s-661eb2a3"></a>`661eb2a3-9376-45a7-a04d-acceb2b6836f` | accepted · promoted | 121,614,992 | — | [Read](submissions.md#s-661eb2a3) |
+| 2026-12-18 | <a name="s-12d106f3"></a>`12d106f3-c31b-4ce4-b379-8105933af684` | accepted · promoted | 121,614,464 | — | [Read](submissions.md#s-12d106f3) |
+| 2026-12-18 | <a name="s-b3645ab2"></a>`b3645ab2-93c8-4f0e-9e91-974f31e7207a` | accepted · promoted | 121,614,416 | — | [Read](submissions.md#s-b3645ab2) |
+| 2026-12-18 | <a name="s-ce8bb71a"></a>`ce8bb71a-2257-461b-bc68-84f88fa0d5ac` | rejected | 121,615,536 | — | — |
+| 2026-12-18 | <a name="s-648695f7"></a>`648695f7-b7e8-4de3-a75f-043f82bbb633` | rejected | 121,615,536 | — | — |
+| 2026-12-19 | <a name="s-87d2cbb1"></a>`87d2cbb1-fb6a-447d-8529-e63d71fcec52` | rejected | 121,614,464 | — | — |
+| 2026-12-20 | <a name="s-4fa05741"></a>`4fa05741-d503-4f26-89c0-564e4c51a40f` | rejected | 121,618,896 | — | — |
 
 ---
 

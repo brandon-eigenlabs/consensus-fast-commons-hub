@@ -36,6 +36,7 @@ relations:
   - { rel: related, target: submissions/d956fac3.md }
   - { rel: related, target: submissions/42bb3623.md }
   - { rel: related, target: submissions/fdc67f8d.md }
+  - { rel: related, target: submissions/12d106f3.md }
   - { rel: related, target: concepts/input-pacing.md }
   - { rel: related, target: concepts/progress-estimation.md }
   - { rel: related, target: concepts/fallback.md }

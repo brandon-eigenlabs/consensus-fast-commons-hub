@@ -83,3 +83,7 @@ Two partial reports can [identify a common vote](../two-symbols.md#example) yet 
 ## What can a receiver use at the deadline?
 
 [Move a validation deadline](../deadline.md#gaps) and [inspect the promoted decoder](../deadline.md#lean). Compare [a change at 1 with a change at 6](../when-needed.md#pairs) and find which makes a difference to the last receiver.
+
+## When can a shorter frame hold up the receiver?
+
+[Move a reply past an endorsement](../crossover.md#overtake) and [measure the cost at a different receiver](../crossover.md#penalty). [Test shortening and spacing separately](../both-changes.md#paired) before combining them.

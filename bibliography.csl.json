@@ -1888,6 +1888,32 @@
     "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
+    "id": "dynamic-por",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Flanagan",
+        "given": "Cormac"
+      },
+      {
+        "family": "Godefroid",
+        "given": "Patrice"
+      }
+    ],
+    "title": "Dynamic Partial-Order Reduction for Model Checking Software",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "container-title": "ACM POPL 2005",
+    "URL": "https://patricegodefroid.github.io/public_psfiles/popl2005.pdf#page=3",
+    "DOI": "10.1145/1040305.1040315",
+    "page": "110-121"
+  },
+  {
     "id": "early-exchange",
     "type": "manuscript",
     "author": [
@@ -2302,6 +2328,44 @@
     "container-title": "arXiv preprint 2610.16442v2",
     "URL": "https://arxiv.org/pdf/2610.16442v2#page=3",
     "DOI": "10.48550/arXiv.2610.16442"
+  },
+  {
+    "id": "fastpass",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Perry",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Ousterhout",
+        "given": "Amy"
+      },
+      {
+        "family": "Balakrishnan",
+        "given": "Hari"
+      },
+      {
+        "family": "Shah",
+        "given": "Devavrat"
+      },
+      {
+        "family": "Fugal",
+        "given": "Hans"
+      }
+    ],
+    "title": "Fastpass: A Centralized “Zero-Queue” Datacenter Network",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "ACM SIGCOMM 2014",
+    "URL": "https://people.csail.mit.edu/alizadeh/courses/6.888/papers/fastpass.pdf#page=3",
+    "DOI": "10.1145/2619239.2626309",
+    "page": "307-318"
   },
   {
     "id": "federated-quorums",
@@ -2838,6 +2902,40 @@
     "page": "10:1-10:24",
     "volume": "246",
     "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "homa",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Montazeri",
+        "given": "Behnam"
+      },
+      {
+        "family": "Li",
+        "given": "Yilong"
+      },
+      {
+        "family": "Alizadeh",
+        "given": "Mohammad"
+      },
+      {
+        "family": "Ousterhout",
+        "given": "John"
+      }
+    ],
+    "title": "Homa: A Receiver-Driven Low-Latency Transport Protocol Using Network Priorities",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "ACM SIGCOMM 2018",
+    "URL": "https://people.csail.mit.edu/alizadeh/papers/homa-sigcomm18.pdf#page=6",
+    "DOI": "10.1145/3230543.3230564",
+    "page": "221-235"
   },
   {
     "id": "hotstuff-one",
@@ -5648,6 +5746,32 @@
     "container-title": "arXiv preprint 1905.07805v1",
     "URL": "https://arxiv.org/pdf/1905.07805v1#page=12",
     "DOI": "10.48550/arXiv.1905.07805"
+  },
+  {
+    "id": "timing-inversion",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Lundqvist",
+        "given": "Thomas"
+      },
+      {
+        "family": "Stenström",
+        "given": "Per"
+      }
+    ],
+    "title": "Timing Anomalies in Dynamically Scheduled Microprocessors",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "container-title": "IEEE RTSS 1999",
+    "URL": "https://tlundqvist.org/Publications/anomalies-rtss99/anomalies-rtss99.pdf#page=3",
+    "DOI": "10.1109/REAL.1999.818824",
+    "page": "12-21"
   },
   {
     "id": "two-step-bounds",

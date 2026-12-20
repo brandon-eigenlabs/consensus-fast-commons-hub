@@ -1,7 +1,7 @@
 {
-  "schema": "yukon-commons-bibliography/1-retained",
+  "schema": "yukon-commons-bibliography/1",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-16T01:33:52Z",
+  "as_of": "2026-12-20T19:00:33Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "entries": [
@@ -6031,6 +6031,131 @@
       ],
       "relevance": "An element can be a receiver, candidate position and deadline together. Count it once when some batch makes the value usable by then. A last batch that covers every position can still miss an earlier deadline for position 17.",
       "limitations": "A fixed set of covered demands is an assumption. Adding one hint can delay an earlier packet, change an acknowledgment or alter which value gets selected. Recompute those cases under both schedules before applying any coverage guarantee.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "timing-inversion",
+      "title": "Timing Anomalies in Dynamically Scheduled Microprocessors",
+      "authors": [
+        "Thomas Lundqvist",
+        "Per Stenström"
+      ],
+      "year": 1999,
+      "venue": "IEEE RTSS 1999",
+      "identifiers": {
+        "url": "https://tlundqvist.org/Publications/anomalies-rtss99/anomalies-rtss99.pdf#page=3",
+        "doi": "10.1109/REAL.1999.818824"
+      },
+      "locators": [
+        {
+          "location": "Proceedings, pp. 12–21. Author copy §2.2, Figure 2 and the first anomaly on PDF pp. 3–4. The paragraph continuing on p. 4 explains why instruction C starts earlier after a miss.",
+          "claim": "In a worked processor schedule, a cache hit frees a dependent instruction to compete for a shared execution unit. Its priority delays a second instruction on a longer chain. A cache miss avoids that conflict and the sequence finishes one cycle sooner."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "critical-path-switch",
+        "scheduling-anomaly",
+        "event-order",
+        "causal-paths"
+      ],
+      "relevance": "Ask which other callback loses its place when the reserve vote gets a shorter encoding. If the delayed callback enables the acknowledgment, a smaller packet can increase the last required completion time.",
+      "limitations": "The example concerns instruction issue and a particular priority rule. In the challenge the relevant resources include upload, download and a receiver’s serial callbacks. A reversal has to be traced through those resources.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "fastpass",
+      "title": "Fastpass: A Centralized “Zero-Queue” Datacenter Network",
+      "authors": [
+        "Jonathan Perry",
+        "Amy Ousterhout",
+        "Hari Balakrishnan",
+        "Devavrat Shah",
+        "Hans Fugal"
+      ],
+      "year": 2014,
+      "venue": "ACM SIGCOMM 2014",
+      "identifiers": {
+        "url": "https://people.csail.mit.edu/alizadeh/courses/6.888/papers/fastpass.pdf#page=3",
+        "doi": "10.1145/2619239.2626309"
+      },
+      "locators": [
+        {
+          "location": "Proceedings, pp. 307–318. In the linked PDF see Figure 2 on p. 2, then §§2.1 and 3–3.1 on p. 3, including footnote 2 on endpoint constraints.",
+          "claim": "A central arbiter assigns transmission slots and paths. It selects feasible source and destination pairs until it cannot add another pending demand in a slot. Under full bisection bandwidth, that step checks whether the source or destination is already in use. Requesting a slot takes time too."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "critical-path-switch",
+        "incast",
+        "input-pacing",
+        "queue-headroom"
+      ],
+      "relevance": "For an offline comparison, give a scheduler both candidate release times and ask which transmissions it would separate at the same receiver. Then identify the observations a sender would need to reproduce that order locally.",
+      "limitations": "A feasible maximal matching need not have the most pairs. Even a globally coordinated link schedule would leave callback costs to model. ConsensusFast has no trusted slot allocator or simultaneous view of the queues.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "homa",
+      "title": "Homa: A Receiver-Driven Low-Latency Transport Protocol Using Network Priorities",
+      "authors": [
+        "Behnam Montazeri",
+        "Yilong Li",
+        "Mohammad Alizadeh",
+        "John Ousterhout"
+      ],
+      "year": 2018,
+      "venue": "ACM SIGCOMM 2018",
+      "identifiers": {
+        "url": "https://people.csail.mit.edu/alizadeh/papers/homa-sigcomm18.pdf#page=6",
+        "doi": "10.1145/3230543.3230564"
+      },
+      "locators": [
+        {
+          "location": "Proceedings, pp. 221–235. See the sender and receiver rules in §§3.2–3.4 on PDF pp. 5–6. Figure 5 on p. 6 shows the buffered packets that delay preemption.",
+          "claim": "After an initial portion, Homa uses receiver grants for more data. An urgent message can get through initially, yet its later packets can wait behind older traffic when both use the same priority. The receiver tries to leave higher scheduled priorities available for a new urgent message."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "preemption-lag",
+        "incast",
+        "queue-headroom",
+        "event-order"
+      ],
+      "relevance": "Track a needed endorsement past its upload. Even after a sender gives it a head start, another packet may already occupy a receiver queue. Identify whether the wait is at the link or in a callback that has started.",
+      "limitations": "Homa relies on receiver-selected packet priorities and network support. A sender in the challenge can change its own release time. It cannot assign another sender’s priority or interrupt a running handler.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "dynamic-por",
+      "title": "Dynamic Partial-Order Reduction for Model Checking Software",
+      "authors": [
+        "Cormac Flanagan",
+        "Patrice Godefroid"
+      ],
+      "year": 2005,
+      "venue": "ACM POPL 2005",
+      "identifiers": {
+        "url": "https://patricegodefroid.github.io/public_psfiles/popl2005.pdf#page=3",
+        "doi": "10.1145/1040305.1040315"
+      },
+      "locators": [
+        {
+          "location": "Proceedings, pp. 110–121. Author copy §2.2, Definition 1 on PDF p. 3 and Figure 3 on p. 5. Theorem 1 on p. 6 states the search property.",
+          "claim": "Independent transitions preserve one another’s enabledness. When both are enabled they also reach the same state in either order. The search uses observed dependencies to select earlier points where an alternative order should be explored."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "event-independence",
+        "event-order",
+        "verification",
+        "local-knowledge"
+      ],
+      "relevance": "Swap two available advertisement callbacks and compare the resulting vote, release predicate, pending packets and clocks. A membership test can agree with an ordered test on every sampled history even when a new order would change a later choice.",
+      "limitations": "Independence depends on which state is modeled. A proof about the set of received advertisements alone cannot justify dropping a schedule when queue order or elapsed work changes the observation. The paper supplies no exploration bound for this protocol.",
       "verified_at": "2026-12-15"
     }
   ]

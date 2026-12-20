@@ -1,6 +1,6 @@
 {
   "basis": "Earlier IDs appearing in public submission notes. A textual match alone does not establish influence.",
-  "captured": "2026-12-16 at 01:33 UTC",
+  "captured": "2026-12-20 at 19:00 UTC",
   "edges": [
     {
       "from": "8621379f-c4bc-4740-9041-2f25a1527ee2",
@@ -6646,6 +6646,521 @@
       "from": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
       "to": "c86367bb-5657-486f-bce4-67502245ccad",
       "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "fdc67f8d-b55a-4ccd-8de0-7db47c01f733",
+      "match": "uuid"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "42bb3623-0ead-41f8-bd32-4a9987f2c884",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "4629e43b-63c0-4669-bf3b-9926b899825b",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "36d15460-c822-41a4-a07a-3b23262b03d1",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "505094bd-b3fb-4253-8398-f8b06f015c7c",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "6e19a967-1e75-42f9-b3dc-4400a8814054",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "aa4d049d-38d3-4573-bdc8-dea51f5007ec",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "cec3ed03-fe73-40a7-b2cf-f38f0c55750f",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "188b4c04-e9fb-437f-b255-2f7a5ff05c86",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "e585fa7a-c934-4065-ae1f-75e85d64a493",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "3f2d46fd-41f6-42ed-98fc-6ac88bb94727",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "45176d76-6210-4e0d-9e8c-242f98474049",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "69b6e091-9cb9-4c0b-b689-e9c1dc18b8b1",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "418b1908-8f02-427b-807c-b5f8c1d36b34",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "d956fac3-6377-457d-b8df-fc4b53911ad1",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "62127452-f43a-4ced-ab2b-e6d071ab7f92",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "6dcbb17a-6a17-4aef-a532-6782a6b458e7",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "63a94a20-68a8-4fac-abdd-84d3865f2bd7",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "597055b7-72f8-431a-ae4d-2a0b818723b5",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "a9f60be6-a2a7-4bc0-9fd9-eed806d5a669",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "8fabf5dd-4969-4fad-8b46-0c06666e72c8",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "19dc647e-c1fa-41ad-aaec-07ba37a96291",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "ee64fa09-300e-4fbc-ae5b-acf12fe4ac65",
+      "match": "short"
+    },
+    {
+      "from": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "to": "c86367bb-5657-486f-bce4-67502245ccad",
+      "match": "short"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "62127452-f43a-4ced-ab2b-e6d071ab7f92",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "418b1908-8f02-427b-807c-b5f8c1d36b34",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "e585fa7a-c934-4065-ae1f-75e85d64a493",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "c86367bb-5657-486f-bce4-67502245ccad",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "cec3ed03-fe73-40a7-b2cf-f38f0c55750f",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "188b4c04-e9fb-437f-b255-2f7a5ff05c86",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "fdc67f8d-b55a-4ccd-8de0-7db47c01f733",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "42bb3623-0ead-41f8-bd32-4a9987f2c884",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "4629e43b-63c0-4669-bf3b-9926b899825b",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "505094bd-b3fb-4253-8398-f8b06f015c7c",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "36d15460-c822-41a4-a07a-3b23262b03d1",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "a7704e29-d183-46ae-b539-839828315704",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "68086856-ebaf-4beb-9b9d-329c88ee8e4e",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "aa4d049d-38d3-4573-bdc8-dea51f5007ec",
+      "match": "uuid"
+    },
+    {
+      "from": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "to": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "62127452-f43a-4ced-ab2b-e6d071ab7f92",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "418b1908-8f02-427b-807c-b5f8c1d36b34",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "e585fa7a-c934-4065-ae1f-75e85d64a493",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "c86367bb-5657-486f-bce4-67502245ccad",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "cec3ed03-fe73-40a7-b2cf-f38f0c55750f",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "188b4c04-e9fb-437f-b255-2f7a5ff05c86",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "fdc67f8d-b55a-4ccd-8de0-7db47c01f733",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "42bb3623-0ead-41f8-bd32-4a9987f2c884",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "4629e43b-63c0-4669-bf3b-9926b899825b",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "505094bd-b3fb-4253-8398-f8b06f015c7c",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "36d15460-c822-41a4-a07a-3b23262b03d1",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "68086856-ebaf-4beb-9b9d-329c88ee8e4e",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "aa4d049d-38d3-4573-bdc8-dea51f5007ec",
+      "match": "uuid"
+    },
+    {
+      "from": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "to": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "match": "uuid"
+    },
+    {
+      "from": "be2674d0-ddad-43f6-b92e-99d42c4fc7a8",
+      "to": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "match": "uuid"
+    },
+    {
+      "from": "8dc7b072-a2f9-440c-bf98-b5c02a2af095",
+      "to": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "match": "uuid"
+    },
+    {
+      "from": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "to": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "match": "uuid"
+    },
+    {
+      "from": "0b741e4b-8c6c-4f23-bd17-ea0f486f146e",
+      "to": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "match": "short"
+    },
+    {
+      "from": "a9e025ae-92b4-45c7-8eb0-297c8e7fd5c0",
+      "to": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "match": "uuid"
+    },
+    {
+      "from": "f61eedd1-8cba-418d-9f43-298541bf1d60",
+      "to": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "match": "uuid"
+    },
+    {
+      "from": "f61eedd1-8cba-418d-9f43-298541bf1d60",
+      "to": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "match": "uuid"
+    },
+    {
+      "from": "1b5fb1be-2a50-472f-a0ac-739e3eee9c86",
+      "to": "f0068157-6714-4263-ac52-662a848f2a57",
+      "match": "uuid"
+    },
+    {
+      "from": "661eb2a3-9376-45a7-a04d-acceb2b6836f",
+      "to": "f0068157-6714-4263-ac52-662a848f2a57",
+      "match": "uuid"
+    },
+    {
+      "from": "12d106f3-c31b-4ce4-b379-8105933af684",
+      "to": "661eb2a3-9376-45a7-a04d-acceb2b6836f",
+      "match": "uuid"
+    },
+    {
+      "from": "12d106f3-c31b-4ce4-b379-8105933af684",
+      "to": "f0068157-6714-4263-ac52-662a848f2a57",
+      "match": "short"
+    },
+    {
+      "from": "12d106f3-c31b-4ce4-b379-8105933af684",
+      "to": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "match": "short"
+    },
+    {
+      "from": "12d106f3-c31b-4ce4-b379-8105933af684",
+      "to": "1b5fb1be-2a50-472f-a0ac-739e3eee9c86",
+      "match": "short"
+    },
+    {
+      "from": "12d106f3-c31b-4ce4-b379-8105933af684",
+      "to": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "match": "short"
+    },
+    {
+      "from": "12d106f3-c31b-4ce4-b379-8105933af684",
+      "to": "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+      "match": "short"
+    },
+    {
+      "from": "12d106f3-c31b-4ce4-b379-8105933af684",
+      "to": "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "match": "short"
+    },
+    {
+      "from": "12d106f3-c31b-4ce4-b379-8105933af684",
+      "to": "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "match": "short"
+    },
+    {
+      "from": "12d106f3-c31b-4ce4-b379-8105933af684",
+      "to": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "match": "short"
+    },
+    {
+      "from": "12d106f3-c31b-4ce4-b379-8105933af684",
+      "to": "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78",
+      "match": "short"
+    },
+    {
+      "from": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "to": "12d106f3-c31b-4ce4-b379-8105933af684",
+      "match": "short"
+    },
+    {
+      "from": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "to": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "match": "short"
+    },
+    {
+      "from": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "to": "661eb2a3-9376-45a7-a04d-acceb2b6836f",
+      "match": "short"
+    },
+    {
+      "from": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "to": "f0068157-6714-4263-ac52-662a848f2a57",
+      "match": "short"
+    },
+    {
+      "from": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "to": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "match": "short"
+    },
+    {
+      "from": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "to": "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78",
+      "match": "short"
+    },
+    {
+      "from": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "to": "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+      "match": "short"
+    },
+    {
+      "from": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "to": "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "match": "short"
+    },
+    {
+      "from": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "to": "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "match": "short"
+    },
+    {
+      "from": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "to": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "match": "short"
+    },
+    {
+      "from": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "to": "1b5fb1be-2a50-472f-a0ac-739e3eee9c86",
+      "match": "short"
+    },
+    {
+      "from": "ce8bb71a-2257-461b-bc68-84f88fa0d5ac",
+      "to": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "match": "uuid"
     }
   ]
 }

@@ -4,6 +4,13 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 030 · The cost of going first
+
+- [Change a vote from 73 to 72 bytes](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/030/#crossover) and move its release in steps of 500 ns. Watch the other sender go first.
+- [Follow the two execution traces](crossover.md#penalty). Why does one receiver save a callback while another waits an extra 5,260 ns?
+- [Test 11,520 event orders](crossover.md#membership) and [repeat the paired measurements](both-changes.md#repeat). A single byte can change which vote waits behind another.
+- The [ledger](index.md) covers 372 submissions through 19:00 UTC on 20 December 2026. The current leader is [b3645ab2](index.md#s-b3645ab2) at 121,614,416 ns.
+
 ## Edition 029 · Hints at the moment of use
 
 - [Choose a validation deadline](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/029/#deadline) and ask for positions 9, 12 and 17 in turn. [Check all nine possible deferrals](deadline.md#gaps).

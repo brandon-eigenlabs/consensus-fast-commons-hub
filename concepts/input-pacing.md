@@ -4,7 +4,7 @@ title: "Input pacing"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["random-asynchrony", "prioritized", "bandwidth-headroom", "pacing-synchronization"]
+cites: ["random-asynchrony", "prioritized", "bandwidth-headroom", "pacing-synchronization", "fastpass"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -50,6 +50,7 @@ relations:
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/sensitivity-analysis.md }
   - { rel: related, target: concepts/queue-headroom.md }
+  - { rel: related, target: concepts/preemption-lag.md }
   - { rel: motivates, target: leads/quiet-check.md }
   - { rel: motivates, target: leads/pace-counterfactual.md }
   - { rel: motivates, target: leads/trailer-window.md }
@@ -60,6 +61,8 @@ relations:
   - { rel: motivates, target: leads/useful-traffic.md }
   - { rel: motivates, target: leads/launch-margin.md }
   - { rel: motivates, target: leads/sensitivity-mixture.md }
+  - { rel: motivates, target: leads/callback-crossover.md }
+  - { rel: related, target: negatives/spacing-cost.md }
   - { rel: related, target: negatives/larger-gap.md }
   - { rel: related, target: negatives/timing-reversal.md }
 ---
@@ -87,6 +90,7 @@ Which ordering changes if an announcement is delivered to fewer peers?
 
 ## Counterexamples and limits
 
+- [A helpful wait at one receiver hurts another](../negatives/spacing-cost.md)
 - [A wider checkpoint margin can still miss the horizon more often](../negatives/larger-gap.md)
 - [More early finishes can still raise the worst time](../negatives/timing-reversal.md)
 
@@ -106,7 +110,8 @@ Which ordering changes if an announcement is delivered to fewer peers?
 - [Prioritized-MVBA: A New Approach to Design an Optimal Asynchronous Byzantine Agreement Protocol](../papers.md#prioritized) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/prioritized.md) (2024)
 - [Less Is More: Trading a Little Bandwidth for Ultra-Low Latency in the Data Center](../papers.md#bandwidth-headroom) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bandwidth-headroom.md) (2012)
 - [Understanding the Performance of TCP Pacing](../papers.md#pacing-synchronization) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/pacing-synchronization.md) (2000)
+- [Fastpass: A Centralized “Zero-Queue” Datacenter Network](../papers/fastpass.md) (2014)
 
 ## Nearby concepts
 
-[Progress estimation](../concepts/progress-estimation.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md) · [Queue headroom](../concepts/queue-headroom.md)
+[Progress estimation](../concepts/progress-estimation.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md) · [Queue headroom](../concepts/queue-headroom.md) · [Preemption lag](../concepts/preemption-lag.md)

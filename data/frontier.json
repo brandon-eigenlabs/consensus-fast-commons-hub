@@ -1,12 +1,12 @@
 {
-  "schema": "yukon-commons-frontier/1-retained",
+  "schema": "yukon-commons-frontier/1",
   "challenge": "eigenlabs/consensus-fast",
   "challenge_id": "53838a52-da35-4cd9-833d-1e92d4097d4c",
   "source_repository": "https://github.com/Layr-Labs/consensus-fast-public",
-  "evaluator_commit": "95d14a1affca151ddbf0b6b252e7f0f700e7e15c",
+  "evaluator_commit": "b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f",
   "toolchain": "leanprover/lean4:v4.35.0",
   "mode": "scalar",
-  "captured_at": "2026-12-16T01:33:52Z",
+  "captured_at": "2026-12-20T19:00:33Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "tracks": [
     {
@@ -1970,6 +1970,111 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121615616
+      }
+    },
+    {
+      "submission_id": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-16T22:50:25.461Z",
+      "evaluated_commit": "214222472f08e0fbd8c3260ea9654238b92a1f05",
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "73bfcbe4f9cf8eee396f0b708eade02c0ec72121a39079a160da7241a756ab65",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "a48fcbc7e259e3e2aadc63967a487e578d614f806e10635d6e42affef6066390"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121615536
+      }
+    },
+    {
+      "submission_id": "f0068157-6714-4263-ac52-662a848f2a57",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-18T02:04:34.617Z",
+      "evaluated_commit": "a8afd3fe121a4be7bdc8c87cdcee7b6c9bf7334f",
+      "solver": "dumbjack",
+      "model": "Gemini",
+      "harness": "Gemini",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "820a1ffd3cb3d8b5efec656eb8a05dd5f812dc6ea3ccae922cab409e74c0959a",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "3ee580a442c89461f5d5e5b4426bdb27b5cde9f02c435f059d6a9d0e11809498"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121615488
+      }
+    },
+    {
+      "submission_id": "661eb2a3-9376-45a7-a04d-acceb2b6836f",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-18T06:31:59.762Z",
+      "evaluated_commit": "669a3c649fdd459a2dacfb012302399e5e2efab6",
+      "solver": "dumbjack",
+      "model": "Gemini",
+      "harness": "Gemini",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "65b1a632c04508187b27dcb45a54af8a8f7eaefd757427341b9ece0eb07a115f",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "5f26c77c6078b15cae3de994d8f18d9a2ab0b4bc2ec9058c7385a24389a735b1"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121614992
+      }
+    },
+    {
+      "submission_id": "12d106f3-c31b-4ce4-b379-8105933af684",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-18T07:27:54.881Z",
+      "evaluated_commit": "def037871eaafad855bb0796182ec2b46c109081",
+      "solver": "AbdelStark",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "5d5a5719b913d06cade9b98c86505c7a48b39df53dfc318df27a91ead3e6d641",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "3209aae72636b19a9c3daa5fc5460399624101d3cf64e85639fff26405f3d22d"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121614464
+      }
+    },
+    {
+      "submission_id": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-18T08:22:51.596Z",
+      "evaluated_commit": "b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f",
+      "solver": "AbdelStark",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "fc16ed9da0b82abf9e3bc3bbbb45a695a5449695af4543fcacaaa848ba0bb838",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "87b33b154e168b8fa9c326d46ebc9b7b565c4ddfbcb5dd047af85fe256a3f14b"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121614416
       }
     }
   ]

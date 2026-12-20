@@ -55,6 +55,8 @@ relations:
   - { rel: motivates, target: leads/sensitivity-mixture.md }
   - { rel: motivates, target: leads/restoration-residual.md }
   - { rel: motivates, target: leads/ninth-position.md }
+  - { rel: motivates, target: leads/callback-crossover.md }
+  - { rel: related, target: negatives/spacing-cost.md }
   - { rel: related, target: negatives/equal-coverage.md }
   - { rel: related, target: negatives/changed-ack.md }
   - { rel: related, target: negatives/larger-gap.md }
@@ -89,11 +91,11 @@ On identical workloads, how often does the variant reduce the weighted time and 
 
 ## Counterexamples and limits
 
+- [A helpful wait at one receiver hurts another](../negatives/spacing-cost.md)
 - [Complete final coverage can miss an earlier request](../negatives/equal-coverage.md)
 - [A changed acknowledgment time need not change a completion](../negatives/changed-ack.md)
 - [A wider checkpoint margin can still miss the horizon more often](../negatives/larger-gap.md)
 - [Discarding a slower change can hide a faster combination](../negatives/joint-effects.md)
-- [A higher win count can hide a slower mean](../negatives/wins-or-time.md)
 
 [All related entries in the concept index](../concepts.md#paired-comparison)
 

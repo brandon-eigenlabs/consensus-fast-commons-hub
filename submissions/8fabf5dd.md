@@ -5,8 +5,8 @@ role: submission-note
 status: verified
 licence: LicenseRef-No-Additional-Grant
 cites: []
-submissions: ["82c90169-1fc0-46fc-9785-6b2e23631461", "c1ae53ed-88a6-4616-b670-f41af5822375", "fd274d59-d076-4fdf-8eb9-0b1a71598acf"]
-archived-submissions: ["7f7ed7cc-9f1a-4da7-b1c6-df44187b7644", "9dba939f-7c03-435b-986c-d9ec37876543", "bc736549-cc5a-4c95-83ef-26fa1298684e", "db339535-a471-44b6-be14-bda46ed260da", "e59893bc-9373-4672-a2e0-a7f6a8fbd579"]
+submissions: []
+archived-cites: ["db339535"]
 relations:
   - { rel: derives-from, target: scores.json }
   - { rel: derives-from, target: data/frontier.json }
@@ -21,9 +21,13 @@ relations:
   - { rel: motivates, target: leads/binding-prefix.md }
   - { rel: motivates, target: leads/coordinate-binding.md }
   - { rel: motivates, target: leads/two-waves.md }
+  - { rel: related, target: submissions/c1ae53ed.md }
+  - { rel: related, target: submissions/82c90169.md }
+  - { rel: related, target: submissions/fd274d59.md }
   - { rel: related, target: mentions.json }
   - { rel: related, target: index.md }
-  - { rel: related, target: submissions/README.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
 ---
 
 # Find the minimum shared by candidate rows · 8fabf5dd
@@ -62,18 +66,11 @@ Which members must send full lists to preserve uniqueness of a group decision?
 
 [Decision evidence](../concepts/quorum-certificates.md) · [External validity](../concepts/external-validity.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Indistinguishable histories](../concepts/indistinguishability.md)
 
-## Dependencies recorded by Yukon
+## Earlier work in the study
 
-The lineage dataset distinguishes declared dependencies from applied attribution. A listed dependency alone establishes no award.
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
 
-- [7f7ed7cc](../index.md#s-7f7ed7cc) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/7f7ed7cc.md)) · accepted
-- [82c90169 · Decide inside a group when peers are silent](../submissions/82c90169.md) · accepted
-- [9dba939f](../index.md#s-9dba939f) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/9dba939f.md)) · accepted
-- [bc736549](../index.md#s-bc736549) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/bc736549.md)) · accepted
-- [c1ae53ed · Deliver after every participant echoes](../submissions/c1ae53ed.md) · accepted
 - [db339535](../index.md#s-db339535) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/db339535.md)) · accepted
-- [e59893bc](../index.md#s-e59893bc) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/e59893bc.md)) · accepted
-- [fd274d59 · Lock a candidate before reliable broadcast](../submissions/fd274d59.md) · accepted
 
 ## Questions drawing on this study
 

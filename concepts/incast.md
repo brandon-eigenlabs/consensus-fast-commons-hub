@@ -4,7 +4,7 @@ title: "Incast"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["incast-jitter", "pacing-synchronization"]
+cites: ["incast-jitter", "pacing-synchronization", "fastpass", "homa"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -14,6 +14,7 @@ relations:
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/quorum-load.md }
   - { rel: related, target: concepts/totality-delay.md }
+  - { rel: related, target: concepts/preemption-lag.md }
   - { rel: motivates, target: leads/hint-coupling.md }
   - { rel: motivates, target: leads/restoration-residual.md }
   - { rel: related, target: negatives/joint-effects.md }
@@ -50,7 +51,9 @@ If three replies reach the same busy handler, how far can the last one move befo
 
 - [Data Center TCP (DCTCP)](../papers.md#incast-jitter) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/incast-jitter.md) (2010)
 - [Understanding the Performance of TCP Pacing](../papers.md#pacing-synchronization) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/pacing-synchronization.md) (2000)
+- [Fastpass: A Centralized “Zero-Queue” Datacenter Network](../papers/fastpass.md) (2014)
+- [Homa: A Receiver-Driven Low-Latency Transport Protocol Using Network Priorities](../papers/homa.md) (2018)
 
 ## Nearby concepts
 
-[Queue headroom](../concepts/queue-headroom.md) · [Order of local events](../concepts/event-order.md) · [Quorum load](../concepts/quorum-load.md) · [Totality delay](../concepts/totality-delay.md)
+[Queue headroom](../concepts/queue-headroom.md) · [Order of local events](../concepts/event-order.md) · [Quorum load](../concepts/quorum-load.md) · [Totality delay](../concepts/totality-delay.md) · [Preemption lag](../concepts/preemption-lag.md)

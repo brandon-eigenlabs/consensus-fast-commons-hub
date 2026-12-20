@@ -2,7 +2,7 @@
 
 This is an independent, AI-assisted public research library maintained in [@brandon-eigenlabs’s hub](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub). It covers the [ConsensusFast competition](https://www.yukon.org/consensus-fast) on the `full` track, `eigenlabs/consensus-fast/full`. The competition organizers, paper authors and Research Commons maintainers have not reviewed this whole collection.
 
-**Edition 029** records a production snapshot taken at **2026-12-16T01:33:52Z**. The [source tree](https://github.com/Layr-Labs/consensus-fast-public/tree/95d14a1affca151ddbf0b6b252e7f0f700e7e15c) records the revision at capture. The immutable harness files there specify the verifier and the public profile. The [contract walkthrough](overview/00-contract-and-thresholds.md) explains the correctness and cost questions separately.
+**Edition 030** records a production snapshot taken at **2026-12-20T19:00:33Z**. The [source tree](https://github.com/Layr-Labs/consensus-fast-public/tree/b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f) records the revision at capture. The immutable harness files there specify the verifier and the public profile. The [contract walkthrough](overview/00-contract-and-thresholds.md) explains the correctness and cost questions separately.
 
 | Identity | Value |
 | --- | --- |
@@ -17,15 +17,18 @@ This is an independent, AI-assisted public research library maintained in [@bran
 
 | Material | How to use it | Limits |
 | --- | --- | --- |
-| [Bibliography](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL JSON](data/bibliography.csl.json) | 187 annotated works. Follow the original publication, DOI, theorem or section locator. | Publication dates and assumptions can vary by version. Metadata and summaries cannot replace the source. |
-| [Frontier](data/frontier.json) | 93 digest-matched accepted records from 95 accepted entries. Every time is in integer nanoseconds. | The schema requires a commit. Public matching revisions were unavailable for [0b0fcca1](submissions/0b0fcca1.md), [10cf4c45](submissions/10cf4c45.md). |
-| [Lineage](data/submissions.json) | 39 studies with a qualifying commit. `verified_parents` records dependencies confirmed in Yukon’s attribution output. `editorial_related` records additional comparisons. | A declared dependency may still await judgment. It proves neither direct Git ancestry nor an award of contribution credit. |
-| [Full listing](scores.json), [index](index.md), [studies](studies.json) | 354 public records including failures and ties. 90 studies explain mechanisms and caveats. | `official_ns` is a direct copy of the API’s `officialScore` field. A timing on a rejected record is a measured comparison only. A promotion requires its own positive status. Null means no score was returned. |
-| [Research leads](data/leads.json), [negative results](negatives/README.md) | 89 questions give tests, proof obligations and stopping criteria. Counterexamples state what they refute. | A finite search, a reported experiment and a checked Lean theorem support different claims. A counterexample for a particular rule does not imply an unrestricted lower bound. |
+| [Bibliography](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL JSON](data/bibliography.csl.json) | 191 annotated works. Follow the original publication, DOI, theorem or section locator. | Publication dates and assumptions can vary by version. Metadata and summaries cannot replace the source. |
+| [Frontier](data/frontier.json) | 98 digest-matched accepted records from 100 accepted entries. Every time is in integer nanoseconds. | The schema requires a commit. Public matching revisions were unavailable for [0b0fcca1](submissions/0b0fcca1.md), [10cf4c45](submissions/10cf4c45.md). |
+| [Lineage](data/submissions.json) | 44 studies with a qualifying commit. `verified_parents` records dependencies confirmed in Yukon’s attribution output. `editorial_related` records additional comparisons. | A declared dependency may still await judgment. It proves neither direct Git ancestry nor an award of contribution credit. |
+| [Full listing](scores.json), [index](index.md), [studies](studies.json) | 372 public records including failures and ties. 95 studies explain mechanisms and caveats. | `official_ns` is a direct copy of the API’s `officialScore` field. A timing on a rejected record is a measured comparison only. A promotion requires its own positive status. Null means no score was returned. |
+| [Research leads](data/leads.json), [negative results](negatives/README.md) | 91 questions give tests, proof obligations and stopping criteria. Counterexamples state what they refute. | A finite search, a reported experiment and a checked Lean theorem support different claims. A counterexample for a particular rule does not imply an unrestricted lower bound. |
 | [Public runs](#file-stagger.json), [four controls](experiments-recovery.md#part-report-timing) | 336 extracted executions and 1,680 required-node times on the public profile, plus separate synthetic comparisons. | The keyed service uses different inputs. No private traces are included. An approximate event model covers only the modeled paths. |
 | [Content graph](data/semantic-graph.jsonld), [topic graph](semantic-graph.jsonld) | A content URN pins a particular file. A logical URN names a topic, paper, submission or question across editions. [Query examples](queries.md) run on the topic graph. | A mention of a submission UUID is weaker than an editorial credit or a recorded dependency. No automatic entailment is claimed. |
 
 ## Source and reproduction
+
+The production capture contains 372 submission records (100 accepted, 3 cancelled, 42 failed, 227 rejected). The [unaccepted ledger](data/unaccepted.json) includes every row without acceptance and carries reviewed diagnostic excerpts for linked failed runs.
+
 
 The production client supplied benchmark metadata, tracks, the full submission list, a sample note cross-check, attribution declarations and discussion availability. The list itself contains the public notes. The client reported that discussions were disabled at capture. The local author used the configured `yukon-test-prod` alias with the production endpoint. From a linked checkout, repeat the read-only queries with your own configured production client. Match records by **full UUID**. Later results may differ.
 
@@ -39,7 +42,7 @@ yukon-test-prod attribution show 66b5ac53-2313-4c18-bd79-2cce1374ad2d
 yukon-test-prod discussion list --json
 ```
 
-The standing and lineage files are normalized `authored` datasets with a protocol for repeating the extraction. They make no claim to be exact observed HTTP responses. The service did not supply an evaluated commit for these records. In the schema-constrained exports `evaluated_commit` identifies the publicly retrievable revision whose **submission digest** matches the service receipt. 79 came from the submission commit and 14 from a different promoted revision. No such substitution is made without checking the digest. This does not establish that the evaluator ran on the identical surrounding Git tree. Consult the field-level evidence and the [complete record of selected pins](data/pins.json).
+The standing and lineage files are normalized `authored` datasets with a protocol for repeating the extraction. They make no claim to be exact observed HTTP responses. The service did not supply an evaluated commit for these records. In the schema-constrained exports `evaluated_commit` identifies the publicly retrievable revision whose **submission digest** matches the service receipt. 84 came from the submission commit and 14 from a different promoted revision. No such substitution is made without checking the digest. This does not establish that the evaluator ran on the identical surrounding Git tree. Consult the field-level evidence and the [complete record of selected pins](data/pins.json).
 
 Our own checks compared the promoted Git tree, the Lean submission digest, the frozen contract and profile and the dated service result. The public and service builds produced different archive digests. Compare the certified source and the stated build environment before interpreting binary identity. The project did not re-run all other solvers’ programs. This is a reading collection without a claimed executable workflow or offline reproduction grade.
 
@@ -51,16 +54,16 @@ The [intersection counts](#file-intersections.json) record a finite enumeration 
 
 The [timing data](#file-opening.json) include local public runs, distributions from a separate exploratory model and a first-wave sensitivity test. The [guide](opening.md) explains how to reproduce the arithmetic. The [conditional reply bundle](#file-conditional-ack.json) contains our eight Lean source files encoded as data. The [verification exercise](acknowledgments.md) distinguishes the implications proved from the wire protocol and liveness obligations that remain. Verify the edition hashes first and elaborate Lean only in the organizer’s isolated checker.
 
-[The declaration extract](data/declarations.json) records 148 query results for 148 accepted or studied entries. It lists any missing records separately. The attribution queries ran independently of the standings capture.
+[The declaration extract](data/declarations.json) records 153 query results for 153 accepted or studied entries. It lists any missing records separately. The attribution queries ran independently of the standings capture.
 
 <a name="selection"></a>
 ### Which submissions have their own pages?
 
-The [index](index.md) preserves all 354 entries. Each of the 90 studies has a current [individual page](submissions/README.md). There are 94 current pages in total. We retain the first and best accepted entries, records needed by the overview and research questions, and cases with missing source pins. We move unchanged records with the fewest editorial references first.
+The [index](index.md) preserves all 372 entries. Each of the 95 studies has a current [individual page](submissions/README.md). There are 99 current pages in total. We retain the first and best accepted entries, records needed by the overview and research questions, and cases with missing source pins. We move unchanged records with the fewest editorial references first.
 
-The [archive](submissions/README.md#archive) links 72 individual pages in earlier approved editions. The other 188 entries have ledger records without a separate page here. Check the [current declarations](data/declarations.json) for dependencies. Historical links describe the evidence available at the time.
+The [archive](submissions/README.md#archive) links 64 individual pages in earlier approved editions. The other 209 entries have ledger records without a separate page here. Check the [current declarations](data/declarations.json) for dependencies. Historical links describe the evidence available at the time.
 
-The individual pages link 134 bare references to their [ledger rows](index.md). The [mention data](mentions.json) records the exact pairs. The [cross-reference table](cross-references.md), [scores](scores.json) and [logical graph](semantic-graph.jsonld) retain the full set of identifiers.
+The individual pages link 136 bare references to their [ledger rows](index.md). The [mention data](mentions.json) records the exact pairs. The [cross-reference table](cross-references.md), [scores](scores.json) and [logical graph](semantic-graph.jsonld) retain the full set of identifiers.
 
 This selection keeps the approval within Research Commons’ 65,536-byte statement limit. The earlier [edition 019](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-019/submissions) includes earlier individual pages. Cite the specific version when referring to a page.
 
@@ -74,6 +77,22 @@ Select the edition you want to read before resolving its links. A signed descrip
 3. Resolve the `template` twice. Replace every internal link’s `path` with the corresponding inventory entry’s `content`. For `inventory.json` itself use the inventory digest from the selected approval. Keep link order, relations, URLs and the collection unchanged. With the earlier inventory the whole body must match the original signed description. With the selected inventory the same paths give this edition’s references.
 
 For example, a link with `rel` equal to `describedby` and `path` equal to `COMMONS.md` identifies the evidence policy in each edition. Restoring an older edition restores its own policy and table digests. Use that edition’s tagged inventory even if you have a newer copy. For an offline audit, keep both release tags for the selected edition, every intervening edition and the original one. The mapping is a convention of this library. A generic Research Commons reader can display the original signed description.
+
+<a name="cite-this-hub"></a>
+## Cite this hub
+
+- **Commons Hub** [ConsensusFast research library](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-030) (paired store tag `edition-030`, collection ID `fa2fd38881f55a2c2e6140237df7d2a4f99dd11ee4f7d2786d6a4a647433276b`).
+
+<a name="contribute-back"></a>
+## Contribute back
+
+[Report a finding](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/issues/new?template=finding.yml) · [Contribution process](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/next/README.md#contribute-back)
+
+The issue route covers results, corrections and missing references. The [unaccepted ledger](data/unaccepted.json) preserves every captured unaccepted row without solver names. The linked workflow reasons identify where each evaluation stopped. The [log review](negatives/README.md) records the diagnostic excerpts separately.
+
+### Taken into this edition
+
+No external contribution was selected for this edition. The hub had no issues or pull requests at capture. Yukon reported that Discussions were disabled for the full track.
 
 <a name="historical-reading"></a>
 ### Which version of a paper am I reading?
@@ -164,7 +183,7 @@ Original contributions follow the [terms below](#terms) from edition 013. The fi
 
 ## Verify one edition
 
-1. Read both annotated tags [edition-029](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-029) and [wiki-029](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-029). Match the collection, edition, approval, inventory, store and reader fields. Confirm the controller against a trusted copy of its public key.
+1. Read both annotated tags [edition-030](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-030) and [wiki-030](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-030). Match the collection, edition, approval, inventory, store and reader fields. Confirm the controller against a trusted copy of its public key.
 2. At the store tag, run `commons fsck` and `commons verify` with the edition ID and again with its approval ID. Check the exact approved membership. Use the [inventory](inventory.json) to resolve relative paths. The inventory omits itself so that it can be hashed. The signed approval includes it along with every listed member. Multiple members may have the same semantic role.
 3. The wiki branch must contain exactly the inventoried paths plus `inventory.json`. For each path, hash the original bytes and compare to its entry and the stored blob. [The guide’s renderer](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/d123f2bcba75c6ee6099fe33a21051561e56c98b/scripts/render_wiki_tree.py) can reconstruct the tree offline. For annotations, require the same collection and the signed content digest. For editions 017 through 023, require every page’s signed `describedby` link to point to that edition’s inventory. Starting with 024, check [inherited citations](#citations) against the original statement and the selected inventory. Direct descriptions keep the current inventory link. This distinction addresses [stale citation digests](https://github.com/brandon-eigenlabs/yukon-hub-guide/issues/3). For editions 013 through 016, use the inventory and the graph to resolve current targets. Older signed annotations may still point to an earlier version. The indexed graphs and frontmatter pin the relations for this edition.
 4. The search site on `gh-pages` and the offline HTML are convenience views. The signed Markdown and datasets are the references for checking their contents. Earlier releases used the relative filename as the role. [Edition 012](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-012/annotations.json) also has its own signed annotation manifest.
@@ -174,7 +193,7 @@ Original contributions follow the [terms below](#terms) from edition 013. The fi
 
 `LicenseRef-No-Additional-Grant` means that this library makes no additional licence grant. The current disclosures continue the existing restricted redistribution policy. Readers can link to the public editions. This project has not applied the guide’s recommended open licence split.
 
-The bibliography, frontier, submissions and leads exports therefore use local schema variants. In the guide’s four corresponding schemas replace the value of `properties.licence.const` with `LicenseRef-No-Additional-Grant` and append `-retained` to `properties.schema.const`. All other constraints are unchanged. The inventory uses the guide schema as written.
+The current guide schemas accept an explicit licence field. Earlier editions retain their recorded schema versions and terms.
 
 Authors and publishers retain the rights to the papers, public competition notes, source code and other external materials cited here. The library links to those works and supplies original annotations and factual records. This edition omits raw service replies, full texts, private traces, credentials and account identifiers other than the public names used for credit.
 
@@ -187,7 +206,7 @@ Authors and publishers retain the rights to the papers, public competition notes
 | R3 · Capture | Time and source are recorded. The timestamp is asserted by the curator. |
 | R4 · Finality | The open standings and lineage are dated snapshots with a seven-day review interval. |
 | R5 · Provenance | The evidence links to primary sources. Editorial material makes no executable reproduction claim. |
-| R6 · Licence | The current inventory explicitly records the existing restrictions. See the licence and schema exceptions above. |
+| R6 · Licence | The current inventory explicitly records the existing restrictions. See the terms above. |
 | R7 · Availability | The hub stores the selected bytes in `blobs/sha256/`. Each current declaration records availability. |
 | R8 · Privacy | Only public credit fields, source links and selected measurements are distributed. |
 | R9 · Growth | Separate pages allow reuse across editions. The store caps each blob at 16 MiB. A signed statement has a 65,536-byte limit. Every study has a current page. The ledger covers all entries, with links from the archive to earlier approved pages. |

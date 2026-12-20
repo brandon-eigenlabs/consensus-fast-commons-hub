@@ -50,6 +50,8 @@ relations:
   - { rel: related, target: submissions/42bb3623.md }
   - { rel: related, target: submissions/188b4c04.md }
   - { rel: related, target: submissions/fdc67f8d.md }
+  - { rel: related, target: submissions/b72b769c.md }
+  - { rel: related, target: submissions/b3645ab2.md }
   - { rel: related, target: concepts/hint-streaming.md }
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/rank-ordering.md }

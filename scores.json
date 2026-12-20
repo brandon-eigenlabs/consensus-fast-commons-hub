@@ -4,8 +4,8 @@
   "metric": "commit_last_from_input",
   "unit": "ns",
   "direction": "lower",
-  "created_through": "2026-12-16",
-  "captured": "2026-12-16 at 01:33 UTC",
+  "created_through": "2026-12-20",
+  "captured": "2026-12-20 at 19:00 UTC",
   "rows": [
     {
       "id": "b2902204-06e0-4058-b090-1cb796845d75",
@@ -2917,6 +2917,150 @@
       "promotion": "promoted",
       "source_commit": "95d14a1affca151ddbf0b6b252e7f0f700e7e15c",
       "source_url": "https://github.com/Layr-Labs/consensus-fast-public/commit/95d14a1affca151ddbf0b6b252e7f0f700e7e15c"
+    },
+    {
+      "id": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "date": "2026-12-16",
+      "status": "rejected",
+      "official_ns": 121615616,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "date": "2026-12-16",
+      "status": "rejected",
+      "official_ns": 121615616,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "date": "2026-12-16",
+      "status": "rejected",
+      "official_ns": 121615616,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "be2674d0-ddad-43f6-b92e-99d42c4fc7a8",
+      "date": "2026-12-16",
+      "status": "failed",
+      "official_ns": null,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "8dc7b072-a2f9-440c-bf98-b5c02a2af095",
+      "date": "2026-12-16",
+      "status": "failed",
+      "official_ns": null,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "date": "2026-12-16",
+      "status": "accepted",
+      "official_ns": 121615536,
+      "promotion": "promoted",
+      "source_commit": null
+    },
+    {
+      "id": "0b741e4b-8c6c-4f23-bd17-ea0f486f146e",
+      "date": "2026-12-17",
+      "status": "rejected",
+      "official_ns": 121615536,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "a9e025ae-92b4-45c7-8eb0-297c8e7fd5c0",
+      "date": "2026-12-17",
+      "status": "rejected",
+      "official_ns": 121615536,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "f0068157-6714-4263-ac52-662a848f2a57",
+      "date": "2026-12-18",
+      "status": "accepted",
+      "official_ns": 121615488,
+      "promotion": "promoted",
+      "source_commit": null
+    },
+    {
+      "id": "f61eedd1-8cba-418d-9f43-298541bf1d60",
+      "date": "2026-12-18",
+      "status": "rejected",
+      "official_ns": 121615536,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "1b5fb1be-2a50-472f-a0ac-739e3eee9c86",
+      "date": "2026-12-18",
+      "status": "rejected",
+      "official_ns": 121615488,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "661eb2a3-9376-45a7-a04d-acceb2b6836f",
+      "date": "2026-12-18",
+      "status": "accepted",
+      "official_ns": 121614992,
+      "promotion": "promoted",
+      "source_commit": null
+    },
+    {
+      "id": "12d106f3-c31b-4ce4-b379-8105933af684",
+      "date": "2026-12-18",
+      "status": "accepted",
+      "official_ns": 121614464,
+      "promotion": "promoted",
+      "source_commit": null
+    },
+    {
+      "id": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "date": "2026-12-18",
+      "status": "accepted",
+      "official_ns": 121614416,
+      "promotion": "promoted",
+      "source_commit": null
+    },
+    {
+      "id": "ce8bb71a-2257-461b-bc68-84f88fa0d5ac",
+      "date": "2026-12-18",
+      "status": "rejected",
+      "official_ns": 121615536,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "648695f7-b7e8-4de3-a75f-043f82bbb633",
+      "date": "2026-12-18",
+      "status": "rejected",
+      "official_ns": 121615536,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "87d2cbb1-fb6a-447d-8529-e63d71fcec52",
+      "date": "2026-12-19",
+      "status": "rejected",
+      "official_ns": 121614464,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "4fa05741-d503-4f26-89c0-564e4c51a40f",
+      "date": "2026-12-20",
+      "status": "rejected",
+      "official_ns": 121618896,
+      "promotion": null,
+      "source_commit": null
     }
   ]
 }

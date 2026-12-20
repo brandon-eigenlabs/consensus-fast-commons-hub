@@ -38,7 +38,7 @@ ORDER BY ASC(?time) ?id
 LIMIT 3
 ```
 
-The first record in this snapshot is [1f095b44](submissions.md#s-1f095b44) at 121,615,616 ns. The [score table](scores.json) preserves the distinction between acceptance and promotion.
+The first record in this snapshot is [b3645ab2](submissions.md#s-b3645ab2) at 121,614,416 ns. The [score table](scores.json) preserves the distinction between acceptance and promotion.
 
 ## Separate mentions from reviewed influences
 

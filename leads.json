@@ -2374,5 +2374,59 @@
       "validation-spread",
       "paired-comparison"
     ]
+  },
+  {
+    "id": "callback-crossover",
+    "title": "How much spacing actually reverses a pair of replies?",
+    "state": "Queue experiment",
+    "why": "A one-byte saving changes an upload by 80 ns per copy. A competing reply that reaches the receiver first can occupy a 40,000 ns callback. The same spacing can hold up a voter that needs the reserve reply.",
+    "test": "Replay the race between 3 and 5 at receiver 0 and the two needed votes at receiver 1. Hold other releases fixed. Sweep extra work in 500 ns steps on both sides of each order change. Then rerun complete paired suites, varying width and spacing separately and together.",
+    "obligation": "Separate the threshold for overtaking from the first changed acknowledgment and the first changed maximum. Use queue observations only to diagnose traces. Implement a bounded rule using facts available at the sender. Check losses and fresh samples as well as wins.",
+    "stop": "the rule reads another node’s queue, depends on a hidden behavior label, or saves one callback at the cost of a worse final maximum across the paired suites.",
+    "papers": [
+      "timing-inversion",
+      "homa",
+      "fastpass"
+    ],
+    "subs": [
+      "188b4c04-e9fb-437f-b255-2f7a5ff05c86",
+      "42bb3623-0ead-41f8-bd32-4a9987f2c884",
+      "d956fac3-6377-457d-b8df-fc4b53911ad1",
+      "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+      "1f095b44-7c85-4c4a-8c7f-4e849db045ce"
+    ],
+    "concepts": [
+      "critical-path-switch",
+      "preemption-lag",
+      "queue-headroom",
+      "input-pacing",
+      "paired-comparison"
+    ]
+  },
+  {
+    "id": "checkpoint-order",
+    "title": "Which orders can the membership test safely forget?",
+    "state": "Prefix audit",
+    "why": "The send rule inspects validated advertisements and a fresh vote. One audit compares it with an exact sequence that includes a local checkpoint. A second comparison keeps only the first two advertisers. They can disagree about the same callbacks.",
+    "test": "At 3 and 4 put the predecessor first, then 0, then 1. Insert the checkpoint before each advertisement. Swap the last two advertisements. Recompute the first available action after every prefix before comparing the tests. Repeat with duplicate values and delayed validation.",
+    "obligation": "Prove which prefixes the real implementation can reach. For each pair proposed for pruning, check enabled actions in both orders and equality of relevant state after both. Preserve actual clocks and queue order if the claim concerns completion time.",
+    "stop": "the test holds the vote fixed despite an earlier enabled action, omits a checkpoint that changes the first send, or treats equality of one guard as equality of queue states.",
+    "papers": [
+      "dynamic-por",
+      "timing-inversion"
+    ],
+    "subs": [
+      "0dc2c432-e6cc-4e7b-8587-ff916a1bfc26",
+      "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+      "d956fac3-6377-457d-b8df-fc4b53911ad1",
+      "188b4c04-e9fb-437f-b255-2f7a5ff05c86",
+      "1f095b44-7c85-4c4a-8c7f-4e849db045ce"
+    ],
+    "concepts": [
+      "event-independence",
+      "local-knowledge",
+      "event-order",
+      "verification"
+    ]
   }
 ]
