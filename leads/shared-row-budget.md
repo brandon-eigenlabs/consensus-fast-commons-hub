@@ -51,10 +51,10 @@ Stop if two Byzantine common senders and shared rows can cover the whole interse
 
 ## Research to consult
 
-- [Federated Byzantine Quorum Systems](../papers/federated-quorums.md) (2019)
-- [Quorum Subsumption for Heterogeneous Quorum Systems](../papers/quorum-subsumption.md) (2023)
-- [Byzantine Quorum Systems](../papers/byzantine-quorums.md) (1998)
-- [Intersection Theorems for Systems of Finite Sets](../papers/erdos-ko-rado.md) (1961)
+- [Federated Byzantine Quorum Systems](../papers.md#federated-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/federated-quorums.md) (2019)
+- [Quorum Subsumption for Heterogeneous Quorum Systems](../papers.md#quorum-subsumption) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/quorum-subsumption.md) (2023)
+- [Byzantine Quorum Systems](../papers.md#byzantine-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/byzantine-quorums.md) (1998)
+- [Intersection Theorems for Systems of Finite Sets](../papers.md#erdos-ko-rado) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/erdos-ko-rado.md) (1961)
 
 ## Concepts
 

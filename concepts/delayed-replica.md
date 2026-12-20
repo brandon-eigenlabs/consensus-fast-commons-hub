@@ -46,7 +46,7 @@ One receiver can use an early copy. Where could the same copy delay a needed rep
 
 ## Papers
 
-- [Efficient Straggler Replication in Large-Scale Parallel Computing](../papers/delayed-replication.md) (2019)
+- [Efficient Straggler Replication in Large-Scale Parallel Computing](../papers.md#delayed-replication) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/delayed-replication.md) (2019)
 
 ## Nearby concepts
 

@@ -41,8 +41,8 @@ Stop if a row must wait for a validation that need never happen, or a saved byte
 
 ## Research to consult
 
-- [Efficient Byzantine Reliable Broadcast in the Failure Case](../papers/locher-failure.md) (2026)
-- [Byzantine Reliable Broadcast with Low Communication and Time Complexity](../papers/locher-broadcast.md) (2025)
+- [Efficient Byzantine Reliable Broadcast in the Failure Case](../papers.md#locher-failure) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/locher-failure.md) (2026)
+- [Byzantine Reliable Broadcast with Low Communication and Time Complexity](../papers.md#locher-broadcast) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/locher-broadcast.md) (2025)
 
 ## Concepts
 

@@ -43,9 +43,9 @@ Stop if the selection needs a trusted committee signal, or more coverage saves b
 
 ## Research to consult
 
-- [Prioritized-MVBA: A New Approach to Design an Optimal Asynchronous Byzantine Agreement Protocol](../papers/prioritized.md) (2024)
-- [OciorMVBA: Near-Optimal Error-Free Asynchronous MVBA](../papers/ocior.md) (2024)
-- [Asynchronous Consensus without Trusted Setup or Public-Key Cryptography](../papers/das-setup-free.md) (2024)
+- [Prioritized-MVBA: A New Approach to Design an Optimal Asynchronous Byzantine Agreement Protocol](../papers.md#prioritized) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/prioritized.md) (2024)
+- [OciorMVBA: Near-Optimal Error-Free Asynchronous MVBA](../papers.md#ocior) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/ocior.md) (2024)
+- [Asynchronous Consensus without Trusted Setup or Public-Key Cryptography](../papers.md#das-setup-free) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/das-setup-free.md) (2024)
 
 ## Concepts
 

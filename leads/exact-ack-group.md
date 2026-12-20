@@ -50,9 +50,9 @@ Stop if a replay with compatible honest histories survives the group check, or p
 
 ## Research to consult
 
-- [Fast Paxos](../papers/fast-paxos.md) (2006)
-- [Aspen: Making Leaderless BFT Fast Paths Practical with Synchronized Clocks](../papers/aspen.md) (2026)
-- [Brief Announcement: Revisiting Lower Bounds for Two-Step Consensus](../papers/two-step-bounds.md) (2025)
+- [Fast Paxos](../papers.md#fast-paxos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-paxos.md) (2006)
+- [Aspen: Making Leaderless BFT Fast Paths Practical with Synchronized Clocks](../papers.md#aspen) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/aspen.md) (2026)
+- [Brief Announcement: Revisiting Lower Bounds for Two-Step Consensus](../papers.md#two-step-bounds) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/two-step-bounds.md) (2025)
 
 ## Concepts
 

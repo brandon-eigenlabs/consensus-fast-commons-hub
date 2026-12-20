@@ -55,10 +55,10 @@ Does the receiver have evidence of a unique proposal, or just the name of the se
 
 ## Papers
 
-- [On the Subject of Non-Equivocation: Defining Non-Equivocation in Synchronous Agreement Systems](../papers/weak-strong.md) (2020)
-- [Revisiting the Power of Non-Equivocation in Distributed Protocols](../papers/compile-neq.md) (2022)
-- [FinWhale: An Optimally Resilient 2 Rounds Terminating DAG Protocol](../papers/finwhale.md) (2026)
-- [Asphalion: Trustworthy Shielding against Byzantine Faults](../papers/asphalion.md) (2019)
+- [On the Subject of Non-Equivocation: Defining Non-Equivocation in Synchronous Agreement Systems](../papers.md#weak-strong) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/weak-strong.md) (2020)
+- [Revisiting the Power of Non-Equivocation in Distributed Protocols](../papers.md#compile-neq) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/compile-neq.md) (2022)
+- [FinWhale: An Optimally Resilient 2 Rounds Terminating DAG Protocol](../papers.md#finwhale) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/finwhale.md) (2026)
+- [Asphalion: Trustworthy Shielding against Byzantine Faults](../papers.md#asphalion) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/asphalion.md) (2019)
 
 ## Nearby concepts
 

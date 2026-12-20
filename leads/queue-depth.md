@@ -44,9 +44,9 @@ Stop if the apparent saving depends on one favorable tie order or changes the un
 
 ## Research to consult
 
-- [Bosco: One-Step Byzantine Asynchronous Consensus](../papers/bosco.md) (2008)
-- [Efficient Byzantine Reliable Broadcast in the Failure Case](../papers/locher-failure.md) (2026)
-- [From Bracha to Coded MBRB: Benchmarking Byzantine Reliable Broadcast Implementations](../papers/coded-brb-benchmark.md) (2026)
+- [Bosco: One-Step Byzantine Asynchronous Consensus](../papers.md#bosco) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bosco.md) (2008)
+- [Efficient Byzantine Reliable Broadcast in the Failure Case](../papers.md#locher-failure) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/locher-failure.md) (2026)
+- [From Bracha to Coded MBRB: Benchmarking Byzantine Reliable Broadcast Implementations](../papers.md#coded-brb-benchmark) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/coded-brb-benchmark.md) (2026)
 
 ## Concepts
 

@@ -46,11 +46,11 @@ Stop if two honest voters can justify incompatible results, or progress needs a 
 
 ## Research to consult
 
-- [FinWhale: An Optimally Resilient 2 Rounds Terminating DAG Protocol](../papers/finwhale.md) (2026)
-- [Kudzu: Fast and Simple High-Throughput BFT](../papers/kudzu.md) (2025)
-- [Introduction to Consensus in Weakly Byzantine Asynchronous Environments](../papers/asymmetric-bosco.md) (2023)
-- [Fast Tendermint: Speeding Up a Foundational Consensus Protocol](../papers/fast-tendermint.md) (2026)
-- [Refined Quorum Systems](../papers/refined-quorums.md) (2010)
+- [FinWhale: An Optimally Resilient 2 Rounds Terminating DAG Protocol](../papers.md#finwhale) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/finwhale.md) (2026)
+- [Kudzu: Fast and Simple High-Throughput BFT](../papers.md#kudzu) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/kudzu.md) (2025)
+- [Introduction to Consensus in Weakly Byzantine Asynchronous Environments](../papers.md#asymmetric-bosco) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/asymmetric-bosco.md) (2023)
+- [Fast Tendermint: Speeding Up a Foundational Consensus Protocol](../papers.md#fast-tendermint) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-tendermint.md) (2026)
+- [Refined Quorum Systems](../papers.md#refined-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/refined-quorums.md) (2010)
 
 ## Concepts
 

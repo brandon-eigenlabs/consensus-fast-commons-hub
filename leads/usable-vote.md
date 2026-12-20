@@ -50,10 +50,10 @@ Stop if the apparent saving relies on a noninvertible code, counts an unresolved
 
 ## Research to consult
 
-- [QPACK: Field Compression for HTTP/3](../papers/qpack.md) (2022)
-- [Zero-Delay and Causal Single-User and Multi-User Lossy Source Coding with Decoder Side Information](../papers/instantaneous-coding.md) (2014)
-- [Zero-Delay Sequential Transmission of Markov Sources Over Burst Erasure Channels](../papers/burst-recovery.md) (2014)
-- [The Effect of Packet Loss on Redundancy Elimination in Cellular Wireless Networks](../papers/informed-marking.md) (2010)
+- [QPACK: Field Compression for HTTP/3](../papers.md#qpack) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/qpack.md) (2022)
+- [Zero-Delay and Causal Single-User and Multi-User Lossy Source Coding with Decoder Side Information](../papers.md#instantaneous-coding) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/instantaneous-coding.md) (2014)
+- [Zero-Delay Sequential Transmission of Markov Sources Over Burst Erasure Channels](../papers.md#burst-recovery) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/burst-recovery.md) (2014)
+- [The Effect of Packet Loss on Redundancy Elimination in Cellular Wireless Networks](../papers.md#informed-marking) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/informed-marking.md) (2010)
 
 ## Concepts
 

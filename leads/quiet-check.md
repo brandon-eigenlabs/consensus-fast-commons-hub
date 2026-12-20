@@ -42,8 +42,8 @@ Stop if a repeated packet can advance quorum, or a caller can arm unbounded requ
 
 ## Research to consult
 
-- [Verification of Randomized Consensus Algorithms Under Round-Rigid Adversaries](../papers/round-rigid-verification.md) (2019)
-- [Brief Announcement: Revisiting Signature-Free Asynchronous Byzantine Consensus](../papers/revisiting-binary-consensus.md) (2021)
+- [Verification of Randomized Consensus Algorithms Under Round-Rigid Adversaries](../papers.md#round-rigid-verification) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/round-rigid-verification.md) (2019)
+- [Brief Announcement: Revisiting Signature-Free Asynchronous Byzantine Consensus](../papers.md#revisiting-binary-consensus) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/revisiting-binary-consensus.md) (2021)
 
 ## Concepts
 

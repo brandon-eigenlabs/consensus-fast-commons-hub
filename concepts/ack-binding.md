@@ -82,11 +82,11 @@ What does the old vote tell a receiver about an acknowledgment from a voter who 
 
 ## Papers
 
-- [HotStuff: BFT Consensus with Linearity and Responsiveness](../papers/basic-hotstuff.md) (2019)
-- [BFT Protocol Forensics](../papers/bft-forensics.md) (2021)
-- [Scalable Accountable Byzantine Agreement and Beyond](../papers/scalable-accountability.md) (2026)
-- [Aspen: Making Leaderless BFT Fast Paths Practical with Synchronized Clocks](../papers/aspen.md) (2026)
-- [Cheap Paxos](../papers/cheap-paxos.md) (2004)
+- [HotStuff: BFT Consensus with Linearity and Responsiveness](../papers.md#basic-hotstuff) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/basic-hotstuff.md) (2019)
+- [BFT Protocol Forensics](../papers.md#bft-forensics) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bft-forensics.md) (2021)
+- [Scalable Accountable Byzantine Agreement and Beyond](../papers.md#scalable-accountability) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/scalable-accountability.md) (2026)
+- [Aspen: Making Leaderless BFT Fast Paths Practical with Synchronized Clocks](../papers.md#aspen) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/aspen.md) (2026)
+- [Cheap Paxos](../papers.md#cheap-paxos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/cheap-paxos.md) (2004)
 
 [All related entries in the concept index](../concepts.md#ack-binding)
 

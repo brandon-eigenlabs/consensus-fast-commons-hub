@@ -48,8 +48,8 @@ If three replies reach the same busy handler, how far can the last one move befo
 
 ## Papers
 
-- [Data Center TCP (DCTCP)](../papers/incast-jitter.md) (2010)
-- [Understanding the Performance of TCP Pacing](../papers/pacing-synchronization.md) (2000)
+- [Data Center TCP (DCTCP)](../papers.md#incast-jitter) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/incast-jitter.md) (2010)
+- [Understanding the Performance of TCP Pacing](../papers.md#pacing-synchronization) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/pacing-synchronization.md) (2000)
 
 ## Nearby concepts
 

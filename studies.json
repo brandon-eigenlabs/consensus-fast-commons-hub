@@ -1549,7 +1549,8 @@
       "hint-streaming",
       "paired-comparison",
       "event-order",
-      "input-pacing"
+      "input-pacing",
+      "coverage-by-deadline"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d"
@@ -1569,7 +1570,8 @@
       "hint-streaming",
       "paired-comparison",
       "event-order",
-      "timing-margin"
+      "timing-margin",
+      "prefetch-timeliness"
     ],
     "parents": [
       "222424fb-7f20-4ccd-bf33-64762d0ab476",
@@ -1710,7 +1712,9 @@
       "causal-paths",
       "retained-evidence",
       "origin-evidence",
-      "sensitivity-analysis"
+      "sensitivity-analysis",
+      "instant-decoding",
+      "coverage-by-deadline"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -1863,7 +1867,8 @@
       "event-order",
       "timing-margin",
       "paired-comparison",
-      "sampling-risk"
+      "sampling-risk",
+      "coverage-by-deadline"
     ],
     "parents": [
       "b5dd9db7-f8e9-4a04-81da-9422fb9a6997"
@@ -1954,7 +1959,9 @@
       "blocked-decoding",
       "scheduling-anomaly",
       "delayed-replica",
-      "distributed-knowledge"
+      "distributed-knowledge",
+      "instant-decoding",
+      "prefetch-timeliness"
     ],
     "parents": [
       "3cefc635-3d84-4bc0-a678-08a70e1a6983"
@@ -2009,7 +2016,8 @@
       "performance-profile",
       "delayed-replica",
       "distributed-knowledge",
-      "auxiliary-vote"
+      "auxiliary-vote",
+      "instant-decoding"
     ],
     "parents": [
       "3cefc635-3d84-4bc0-a678-08a70e1a6983",
@@ -2040,7 +2048,8 @@
       "performance-profile",
       "delayed-replica",
       "incast",
-      "distributed-knowledge"
+      "distributed-knowledge",
+      "instant-decoding"
     ],
     "parents": [
       "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
@@ -2118,7 +2127,10 @@
       "recovery-threshold",
       "local-knowledge",
       "paired-comparison",
-      "row-reuse"
+      "row-reuse",
+      "instant-decoding",
+      "prefetch-timeliness",
+      "coverage-by-deadline"
     ],
     "parents": [
       "fdc67f8d-b55a-4ccd-8de0-7db47c01f733",

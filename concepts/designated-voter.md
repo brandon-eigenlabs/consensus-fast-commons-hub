@@ -63,9 +63,9 @@ What changes when receiver 6 sees exactly the votes receiver 3 used to check the
 
 ## Papers
 
-- [Velisarios: Byzantine Fault-Tolerant Protocols Powered by Coq](../papers/velisarios.md) (2018)
-- [Fire!](../papers/fire.md) (2021)
-- [Asphalion: Trustworthy Shielding against Byzantine Faults](../papers/asphalion.md) (2019)
+- [Velisarios: Byzantine Fault-Tolerant Protocols Powered by Coq](../papers.md#velisarios) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/velisarios.md) (2018)
+- [Fire!](../papers.md#fire) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fire.md) (2021)
+- [Asphalion: Trustworthy Shielding against Byzantine Faults](../papers.md#asphalion) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/asphalion.md) (2019)
 
 ## Nearby concepts
 

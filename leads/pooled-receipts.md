@@ -47,10 +47,10 @@ Stop if the alleged local proof pools another process’s private view, the two 
 
 ## Research to consult
 
-- [Knowledge and Common Knowledge in a Distributed Environment](../papers/joint-views.md) (1990)
-- [Relating Knowledge and Coordinated Action: The Knowledge of Preconditions Principle](../papers/action-preconditions.md) (2016)
-- [Two More Algorithms for Randomized Signature-Free Asynchronous Binary Byzantine Consensus with t < n/3 and O(n²) Messages and O(1) Round Expected Termination](../papers/auxiliary-views.md) (2020)
-- [Consensus on Transaction Commit](../papers/paxos-commit.md) (2006)
+- [Knowledge and Common Knowledge in a Distributed Environment](../papers.md#joint-views) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/joint-views.md) (1990)
+- [Relating Knowledge and Coordinated Action: The Knowledge of Preconditions Principle](../papers.md#action-preconditions) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/action-preconditions.md) (2016)
+- [Two More Algorithms for Randomized Signature-Free Asynchronous Binary Byzantine Consensus with t < n/3 and O(n²) Messages and O(1) Round Expected Termination](../papers.md#auxiliary-views) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/auxiliary-views.md) (2020)
+- [Consensus on Transaction Commit](../papers.md#paxos-commit) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/paxos-commit.md) (2006)
 
 ## Concepts
 

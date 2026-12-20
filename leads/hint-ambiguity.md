@@ -43,9 +43,9 @@ Stop if the same authenticated prefix and code can stand for two different votes
 
 ## Research to consult
 
-- [On Zero-Error Source Coding With Decoder Side Information](../papers/zero-error-side.md) (2003)
-- [Index Coding With Side Information](../papers/index-coding.md) (2011)
-- [Index Coding With Coded Side-Information](../papers/coded-index.md) (2015)
+- [On Zero-Error Source Coding With Decoder Side Information](../papers.md#zero-error-side) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/zero-error-side.md) (2003)
+- [Index Coding With Side Information](../papers.md#index-coding) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/index-coding.md) (2011)
+- [Index Coding With Coded Side-Information](../papers.md#coded-index) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/coded-index.md) (2015)
 
 ## Concepts
 

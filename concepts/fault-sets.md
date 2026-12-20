@@ -64,11 +64,11 @@ Can two possible faulty pairs cover all identities shared by two fast sets and o
 
 ## Papers
 
-- [FinWhale: An Optimally Resilient 2 Rounds Terminating DAG Protocol](../papers/finwhale.md) (2026)
-- [On the Round Complexity of Randomized Byzantine Agreement](../papers/randomized-round-bound.md) (2019)
-- [Refined Quorum Systems](../papers/refined-quorums.md) (2010)
-- [Quorum Subsumption for Heterogeneous Quorum Systems](../papers/quorum-subsumption.md) (2023)
-- [Silence](../papers/silence.md) (2020)
+- [FinWhale: An Optimally Resilient 2 Rounds Terminating DAG Protocol](../papers.md#finwhale) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/finwhale.md) (2026)
+- [On the Round Complexity of Randomized Byzantine Agreement](../papers.md#randomized-round-bound) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/randomized-round-bound.md) (2019)
+- [Refined Quorum Systems](../papers.md#refined-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/refined-quorums.md) (2010)
+- [Quorum Subsumption for Heterogeneous Quorum Systems](../papers.md#quorum-subsumption) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/quorum-subsumption.md) (2023)
+- [Silence](../papers.md#silence) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/silence.md) (2020)
 
 [All related entries in the concept index](../concepts.md#fault-sets)
 

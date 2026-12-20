@@ -44,9 +44,9 @@ Stop if one admissible earlier recovery input can enable a conflicting decision,
 
 ## Research to consult
 
-- [Fast Byzantine Total Order Broadcast](../papers/flutter.md) (2026)
-- [The Next 700 BFT Protocols](../papers/abstract-bft.md) (2010)
-- [Aspen: Making Leaderless BFT Fast Paths Practical with Synchronized Clocks](../papers/aspen.md) (2026)
+- [Fast Byzantine Total Order Broadcast](../papers.md#flutter) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/flutter.md) (2026)
+- [The Next 700 BFT Protocols](../papers.md#abstract-bft) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/abstract-bft.md) (2010)
+- [Aspen: Making Leaderless BFT Fast Paths Practical with Synchronized Clocks](../papers.md#aspen) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/aspen.md) (2026)
 
 ## Concepts
 

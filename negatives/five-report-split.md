@@ -43,10 +43,10 @@ This example tests what can be learned from five reports alone. Direct evidence 
 
 ## Background
 
-- [Orcaella: Hybrid Fault Tolerance with Client-Selectable Finality Latency](../papers/orcaella.md) (2026)
-- [Revisiting Optimal Resilience of Fast Byzantine Consensus](../papers/fast-byzantine-consensus.md) (2021)
-- [Optimality and Trade-Offs in Fast BFT SMR](../papers/fast-smr.md) (2026)
-- [Banyan: Fast Rotating Leader BFT](../papers/banyan.md) (2024)
+- [Orcaella: Hybrid Fault Tolerance with Client-Selectable Finality Latency](../papers.md#orcaella) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/orcaella.md) (2026)
+- [Revisiting Optimal Resilience of Fast Byzantine Consensus](../papers.md#fast-byzantine-consensus) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-byzantine-consensus.md) (2021)
+- [Optimality and Trade-Offs in Fast BFT SMR](../papers.md#fast-smr) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-smr.md) (2026)
+- [Banyan: Fast Rotating Leader BFT](../papers.md#banyan) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/banyan.md) (2024)
 
 ## Concepts
 

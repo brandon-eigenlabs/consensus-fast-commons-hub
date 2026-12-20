@@ -44,8 +44,8 @@ This construction concerns one vote per sender at each receiver. A protocol can 
 
 ## Background
 
-- [Optimal Signature-Free Consensus Made Simple](../papers/uniform-adopt-commit.md) (2026)
-- [Revisiting Fast Tendermint: An Agreement Violation and Two Repairs](../papers/fast-tendermint-repairs.md) (2026)
+- [Optimal Signature-Free Consensus Made Simple](../papers.md#uniform-adopt-commit) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/uniform-adopt-commit.md) (2026)
+- [Revisiting Fast Tendermint: An Agreement Violation and Two Repairs](../papers.md#fast-tendermint-repairs) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-tendermint-repairs.md) (2026)
 
 ## Concepts
 

@@ -81,11 +81,11 @@ Can one faulty identity be counted once as a voter and again as a row sender?
 
 ## Papers
 
-- [Asymptotically Optimal Validated Asynchronous Byzantine Agreement](../papers/vaba.md) (2019)
-- [Multi-Valued Connected Consensus: A New Perspective on Crusader Agreement and Adopt-Commit](../papers/connected-consensus.md) (2024)
-- [Asynchronous Byzantine Lattice Agreement with Logarithmic Response Time and Optimal Resilience](../papers/supported-broadcast.md) (2026)
-- [Revisiting Fast Practical Byzantine Fault Tolerance: Thelma, Velma, and Zelma](../papers/thelma.md) (2018)
-- [Byzantine Quorum Systems](../papers/byzantine-quorums.md) (1998)
+- [Asymptotically Optimal Validated Asynchronous Byzantine Agreement](../papers.md#vaba) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/vaba.md) (2019)
+- [Multi-Valued Connected Consensus: A New Perspective on Crusader Agreement and Adopt-Commit](../papers.md#connected-consensus) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/connected-consensus.md) (2024)
+- [Asynchronous Byzantine Lattice Agreement with Logarithmic Response Time and Optimal Resilience](../papers.md#supported-broadcast) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/supported-broadcast.md) (2026)
+- [Revisiting Fast Practical Byzantine Fault Tolerance: Thelma, Velma, and Zelma](../papers.md#thelma) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/thelma.md) (2018)
+- [Byzantine Quorum Systems](../papers.md#byzantine-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/byzantine-quorums.md) (1998)
 
 [All related entries in the concept index](../concepts.md#quorum-certificates)
 

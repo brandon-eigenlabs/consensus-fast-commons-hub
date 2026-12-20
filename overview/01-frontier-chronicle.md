@@ -40,11 +40,11 @@ A [two-receiver exercise](https://brandon-eigenlabs.github.io/consensus-fast-com
 
 ## Which positive do two groups need?
 
-[Triangle](../submissions/3cefc635.md) uses a report in three groups. The [Johnson graph](../papers/johnson-cliques.md) limits the ways to extend this same family. [Try giving a second participant a choice of groups](../guard.md#priority). The [explicit vote example](../guard.md#vote) uses the same two reports in both groups, with different consequences for which values can be established.
+[Triangle](../submissions/3cefc635.md) uses a report in three groups. The [Johnson graph](../papers.md#johnson-cliques) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/johnson-cliques.md) limits the ways to extend this same family. [Try giving a second participant a choice of groups](../guard.md#priority). The [explicit vote example](../guard.md#vote) uses the same two reports in both groups, with different consequences for which values can be established.
 
 ## What can a voter check for itself?
 
-The same report from 5 and the same five votes can lead 3 and 6 to [different conclusions about one group](../voter.md#example). See [why a competing group has to include 3](../voter.md#ordinary). Use [Velisarios](../papers/velisarios.md) to ask where the vote originated and [Bythos](../papers/bythos.md) to track which messages had already arrived. Then try a second local voter in [two competing groups](../voter.md#ordered).
+The same report from 5 and the same five votes can lead 3 and 6 to [different conclusions about one group](../voter.md#example). See [why a competing group has to include 3](../voter.md#ordinary). Use [Velisarios](../papers.md#velisarios) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/velisarios.md) to ask where the vote originated and [Bythos](../papers.md#bythos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bythos.md) to track which messages had already arrived. Then try a second local voter in [two competing groups](../voter.md#ordered).
 
 [Recompute the paired comparison](../experiments-scoring.md#part-comparison--repeat) of the two approaches. The model produced 72 instances where a saving on withholding still cost time after accounting for the other behaviors.
 
@@ -79,3 +79,7 @@ Two partial reports can [identify a common vote](../two-symbols.md#example) yet 
 ## Can two views of a vote support one commitment?
 
 [Choose a different comparison for each rival](../hidden.md#maps). [Remove a premise](../hidden.md#drop) and check the remaining assignments, then [count genuine supporters](../hidden.md#recover) in recovery. A [paired timing comparison](../after-symbol.md#weights) separates a shorter vote from the evidence needed to use it.
+
+## What can a receiver use at the deadline?
+
+[Move a validation deadline](../deadline.md#gaps) and [inspect the promoted decoder](../deadline.md#lean). Compare [a change at 1 with a change at 6](../when-needed.md#pairs) and find which makes a difference to the last receiver.

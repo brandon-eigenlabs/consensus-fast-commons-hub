@@ -53,11 +53,11 @@ If the next packet can be postponed for an arbitrary finite prefix, which proof 
 
 ## Papers
 
-- [Lifeline: Optimal Validated Byzantine Agreement Under Minimal Synchrony](../papers/lifeline.md) (2026)
-- [Strong Efficiency Lower Bounds for Byzantine Agreement](../papers/strong-efficiency.md) (2026)
-- [Near-Optimal Early Stopping with Optimal Communication](../papers/near-stopping.md) (2026)
-- [Dynamic Probabilistic Reliable Broadcast](../papers/dynamic-brb.md) (2025)
-- [On the Subject of Non-Equivocation: Defining Non-Equivocation in Synchronous Agreement Systems](../papers/weak-strong.md) (2020)
+- [Lifeline: Optimal Validated Byzantine Agreement Under Minimal Synchrony](../papers.md#lifeline) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/lifeline.md) (2026)
+- [Strong Efficiency Lower Bounds for Byzantine Agreement](../papers.md#strong-efficiency) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/strong-efficiency.md) (2026)
+- [Near-Optimal Early Stopping with Optimal Communication](../papers.md#near-stopping) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/near-stopping.md) (2026)
+- [Dynamic Probabilistic Reliable Broadcast](../papers.md#dynamic-brb) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/dynamic-brb.md) (2025)
+- [On the Subject of Non-Equivocation: Defining Non-Equivocation in Synchronous Agreement Systems](../papers.md#weak-strong) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/weak-strong.md) (2020)
 
 [All related entries in the concept index](../concepts.md#network-assumptions)
 

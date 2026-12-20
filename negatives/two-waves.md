@@ -43,10 +43,10 @@ The conclusion requires compatible oracle assignments, supported early choices, 
 
 ## Background
 
-- [Best-Case Complexity of Asynchronous Byzantine Consensus](../papers/dgv-best-case.md) (2005)
-- [Fast Byzantine Consensus](../papers/fab-paxos.md) (2006)
-- [Revisiting Optimal Resilience of Fast Byzantine Consensus](../papers/fast-byzantine-consensus.md) (2021)
-- [Validity in Network-Agnostic Byzantine Agreement](../papers/network-agnostic-validity.md) (2025)
+- [Best-Case Complexity of Asynchronous Byzantine Consensus](../papers.md#dgv-best-case) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/dgv-best-case.md) (2005)
+- [Fast Byzantine Consensus](../papers.md#fab-paxos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fab-paxos.md) (2006)
+- [Revisiting Optimal Resilience of Fast Byzantine Consensus](../papers.md#fast-byzantine-consensus) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-byzantine-consensus.md) (2021)
+- [Validity in Network-Agnostic Byzantine Agreement](../papers.md#network-agnostic-validity) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/network-agnostic-validity.md) (2025)
 
 ## Concepts
 

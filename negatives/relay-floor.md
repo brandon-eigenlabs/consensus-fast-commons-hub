@@ -42,9 +42,9 @@ The comparison fixes the earliest distinguishing response at 51,301,600 ns and a
 
 ## Background
 
-- [Relating Knowledge and Coordinated Action: The Knowledge of Preconditions Principle](../papers/action-preconditions.md) (2016)
-- [Good-case Early-Stopping Latency of Synchronous Byzantine Reliable Broadcast: The Deterministic Case (Extended Version)](../papers/sync-early-rbc.md) (2023)
-- [A Characterization of Eventual Byzantine Agreement](../papers/eventual-knowledge.md) (2001)
+- [Relating Knowledge and Coordinated Action: The Knowledge of Preconditions Principle](../papers.md#action-preconditions) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/action-preconditions.md) (2016)
+- [Good-case Early-Stopping Latency of Synchronous Byzantine Reliable Broadcast: The Deterministic Case (Extended Version)](../papers.md#sync-early-rbc) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/sync-early-rbc.md) (2023)
+- [A Characterization of Eventual Byzantine Agreement](../papers.md#eventual-knowledge) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/eventual-knowledge.md) (2001)
 
 ## Concepts
 

@@ -57,11 +57,11 @@ If two values have equal short keys, how do two receivers break the tie consiste
 
 ## Papers
 
-- [Asynchronous Consensus without Trusted Setup or Public-Key Cryptography](../papers/das-setup-free.md) (2024)
-- [Hash-Based Asynchronous MVBA with Optimal Complexity and Near-Optimal Resilience](../papers/reducer.md) (2026)
-- [Tighter Estimation using Bottom-k Sketches](../papers/bottom-k.md) (2008)
-- [Implementation of Reduced Form Auctions: A Geometric Approach](../papers/border.md) (1991)
-- [Extreme Points and Majorization: Economic Applications](../papers/rank-majorization.md) (2021)
+- [Asynchronous Consensus without Trusted Setup or Public-Key Cryptography](../papers.md#das-setup-free) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/das-setup-free.md) (2024)
+- [Hash-Based Asynchronous MVBA with Optimal Complexity and Near-Optimal Resilience](../papers.md#reducer) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/reducer.md) (2026)
+- [Tighter Estimation using Bottom-k Sketches](../papers.md#bottom-k) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bottom-k.md) (2008)
+- [Implementation of Reduced Form Auctions: A Geometric Approach](../papers.md#border) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/border.md) (1991)
+- [Extreme Points and Majorization: Economic Applications](../papers.md#rank-majorization) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/rank-majorization.md) (2021)
 
 [All related entries in the concept index](../concepts.md#rank-ordering)
 

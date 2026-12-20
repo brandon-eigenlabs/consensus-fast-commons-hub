@@ -42,9 +42,9 @@ Stop if an ambiguous dependency supplies a vote, pending work can block recovery
 
 ## Research to consult
 
-- [Asynchronous Byzantine Lattice Agreement with Logarithmic Response Time and Optimal Resilience](../papers/supported-broadcast.md) (2026)
-- [Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance](../papers/graded-dispersal.md) (2025)
-- [ABEL: Perfect Asynchronous Byzantine Extension from List-Decoding](../papers/abel.md) (2025)
+- [Asynchronous Byzantine Lattice Agreement with Logarithmic Response Time and Optimal Resilience](../papers.md#supported-broadcast) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/supported-broadcast.md) (2026)
+- [Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance](../papers.md#graded-dispersal) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/graded-dispersal.md) (2025)
+- [ABEL: Perfect Asynchronous Byzantine Extension from List-Decoding](../papers.md#abel) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/abel.md) (2025)
 
 ## Concepts
 

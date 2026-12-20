@@ -68,11 +68,11 @@ What will an honest voter propose if a peer already returned and the remaining w
 
 ## Papers
 
-- [Asynchronous Consensus without Trusted Setup or Public-Key Cryptography](../papers/das-setup-free.md) (2024)
-- [Fast Asynchronous Byzantine Agreement with Optimal Resilience](../papers/canetti-rabin.md) (1993)
-- [Impossibility of Distributed Consensus with One Faulty Process](../papers/flp.md) (1985)
-- [FIN: Practical Signature-Free Asynchronous Common Subset in Constant Time](../papers/fin.md) (2023)
-- [Verification of Randomized Consensus Algorithms Under Round-Rigid Adversaries](../papers/round-rigid-verification.md) (2019)
+- [Asynchronous Consensus without Trusted Setup or Public-Key Cryptography](../papers.md#das-setup-free) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/das-setup-free.md) (2024)
+- [Fast Asynchronous Byzantine Agreement with Optimal Resilience](../papers.md#canetti-rabin) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/canetti-rabin.md) (1993)
+- [Impossibility of Distributed Consensus with One Faulty Process](../papers.md#flp) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/flp.md) (1985)
+- [FIN: Practical Signature-Free Asynchronous Common Subset in Constant Time](../papers.md#fin) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fin.md) (2023)
+- [Verification of Randomized Consensus Algorithms Under Round-Rigid Adversaries](../papers.md#round-rigid-verification) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/round-rigid-verification.md) (2019)
 
 [All related entries in the concept index](../concepts.md#fallback)
 

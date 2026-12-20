@@ -49,9 +49,9 @@ Stop if a high view for x coexists with another view from which all honest first
 
 ## Research to consult
 
-- [Information Theoretic HotStuff](../papers/it-hotstuff.md) (2021)
-- [Bolt-Dumbo Transformer: Asynchronous Consensus As Fast As the Pipelined BFT](../papers/bolt-dumbo.md) (2022)
-- [Revisiting Fast Tendermint: An Agreement Violation and Two Repairs](../papers/fast-tendermint-repairs.md) (2026)
+- [Information Theoretic HotStuff](../papers.md#it-hotstuff) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/it-hotstuff.md) (2021)
+- [Bolt-Dumbo Transformer: Asynchronous Consensus As Fast As the Pipelined BFT](../papers.md#bolt-dumbo) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bolt-dumbo.md) (2022)
+- [Revisiting Fast Tendermint: An Agreement Violation and Two Repairs](../papers.md#fast-tendermint-repairs) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-tendermint-repairs.md) (2026)
 
 ## Concepts
 

@@ -61,11 +61,11 @@ What permanent abstract fact follows from the receiver’s last acknowledgment?
 
 ## Papers
 
-- [Paxos Made EPR: Decidable Reasoning about Distributed Protocols](../papers/paxos-epr.md) (2017)
-- [On the Formal Verification of the Stellar Consensus Protocol](../papers/verified-stellar.md) (2020)
-- [Holistic Verification of Blockchain Consensus](../papers/holistic-verification.md) (2022)
-- [Quorum Tree Abstractions of Consensus Protocols](../papers/quorum-trees.md) (2023)
-- [Reconfigurable Heterogeneous Quorum Systems](../papers/reconfigurable-quorums.md) (2023)
+- [Paxos Made EPR: Decidable Reasoning about Distributed Protocols](../papers.md#paxos-epr) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/paxos-epr.md) (2017)
+- [On the Formal Verification of the Stellar Consensus Protocol](../papers.md#verified-stellar) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/verified-stellar.md) (2020)
+- [Holistic Verification of Blockchain Consensus](../papers.md#holistic-verification) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/holistic-verification.md) (2022)
+- [Quorum Tree Abstractions of Consensus Protocols](../papers.md#quorum-trees) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/quorum-trees.md) (2023)
+- [Reconfigurable Heterogeneous Quorum Systems](../papers.md#reconfigurable-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/reconfigurable-quorums.md) (2023)
 
 [All related entries in the concept index](../concepts.md#protocol-refinement)
 

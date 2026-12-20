@@ -51,7 +51,7 @@ Sender 1 knows what the primary showed it. Could 5 reconstruct that fact from th
 
 ## Papers
 
-- [Knowledge and Common Knowledge in a Distributed Environment](../papers/joint-views.md) (1990)
+- [Knowledge and Common Knowledge in a Distributed Environment](../papers.md#joint-views) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/joint-views.md) (1990)
 
 ## Nearby concepts
 

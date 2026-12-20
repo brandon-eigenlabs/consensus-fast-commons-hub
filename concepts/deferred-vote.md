@@ -31,6 +31,7 @@ relations:
   - { rel: related, target: concepts/delayed-replica.md }
   - { rel: related, target: concepts/value-renaming.md }
   - { rel: related, target: concepts/auxiliary-vote.md }
+  - { rel: related, target: concepts/instant-decoding.md }
   - { rel: motivates, target: leads/known-outside.md }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/guarded-reuse.md }
@@ -39,6 +40,7 @@ relations:
   - { rel: motivates, target: leads/context-order.md }
   - { rel: motivates, target: leads/restoration-residual.md }
   - { rel: motivates, target: leads/two-interpretations.md }
+  - { rel: motivates, target: leads/restored-index.md }
   - { rel: related, target: negatives/fixed-map.md }
   - { rel: related, target: negatives/discarded-reference.md }
   - { rel: related, target: negatives/two-unbound-symbols.md }
@@ -91,8 +93,8 @@ What did the sender vote for if it heard a different advertisement from the prim
 
 ## Papers
 
-- [Efficient Straggler Replication in Large-Scale Parallel Computing](../papers/delayed-replication.md) (2019)
+- [Efficient Straggler Replication in Large-Scale Parallel Computing](../papers.md#delayed-replication) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/delayed-replication.md) (2019)
 
 ## Nearby concepts
 
-[Binding a vote](../concepts/binding.md) · [Neutral reports](../concepts/neutral-report.md) · [Wire encoding](../concepts/wire-encoding.md) · [Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Local knowledge](../concepts/local-knowledge.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Joint binding of vote fragments](../concepts/joint-binding.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Delayed replication](../concepts/delayed-replica.md) · [Value renaming](../concepts/value-renaming.md) · [Auxiliary vote](../concepts/auxiliary-vote.md)
+[Binding a vote](../concepts/binding.md) · [Neutral reports](../concepts/neutral-report.md) · [Wire encoding](../concepts/wire-encoding.md) · [Adopting a preference](../concepts/adoption.md) · [Equivocation](../concepts/equivocation.md) · [Local knowledge](../concepts/local-knowledge.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Joint binding of vote fragments](../concepts/joint-binding.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Delayed replication](../concepts/delayed-replica.md) · [Value renaming](../concepts/value-renaming.md) · [Auxiliary vote](../concepts/auxiliary-vote.md) · [Instant decoding](../concepts/instant-decoding.md)

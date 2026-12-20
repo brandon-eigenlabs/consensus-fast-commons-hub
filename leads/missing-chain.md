@@ -42,9 +42,9 @@ Stop if the proposed common history requires a genuine sender to contradict one 
 
 ## Research to consult
 
-- [Unbeatable consensus](../papers/unbeatable.md) (2022)
-- [The Time Complexity of Consensus Under Oblivious Message Adversaries](../papers/oblivious-adversaries.md) (2023)
-- [Null Messages, Information and Coordination](../papers/null-messages.md) (2023)
+- [Unbeatable consensus](../papers.md#unbeatable) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/unbeatable.md) (2022)
+- [The Time Complexity of Consensus Under Oblivious Message Adversaries](../papers.md#oblivious-adversaries) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/oblivious-adversaries.md) (2023)
+- [Null Messages, Information and Coordination](../papers.md#null-messages) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/null-messages.md) (2023)
 
 ## Concepts
 

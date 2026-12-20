@@ -44,9 +44,9 @@ This is a delayed delivery under asynchronous fairness. The example changes the 
 
 ## Background
 
-- [Minimmit: Fast Finality with Even Faster Blocks](../papers/minimmit.md) (2026)
-- [Accountable MonadBFT: Fast, Responsive, Fork-Resistant Consensus with Speculation Accountability](../papers/accountable-monadbft.md) (2026)
-- [Silence](../papers/silence.md) (2020)
+- [Minimmit: Fast Finality with Even Faster Blocks](../papers.md#minimmit) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/minimmit.md) (2026)
+- [Accountable MonadBFT: Fast, Responsive, Fork-Resistant Consensus with Speculation Accountability](../papers.md#accountable-monadbft) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/accountable-monadbft.md) (2026)
+- [Silence](../papers.md#silence) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/silence.md) (2020)
 
 ## Concepts
 

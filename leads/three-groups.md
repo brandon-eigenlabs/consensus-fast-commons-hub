@@ -51,9 +51,9 @@ Stop if a single immutable report can supply the only honest origin for both val
 
 ## Research to consult
 
-- [Fast Paxos meets Erasure-Codes and Elastic Quorums](../papers/elastic-quorums.md) (2026)
-- [Reconfigurable Heterogeneous Quorum Systems](../papers/reconfigurable-quorums.md) (2023)
-- [Heterogeneous Paxos: Technical Report](../papers/heterogeneous-paxos.md) (2020)
+- [Fast Paxos meets Erasure-Codes and Elastic Quorums](../papers.md#elastic-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/elastic-quorums.md) (2026)
+- [Reconfigurable Heterogeneous Quorum Systems](../papers.md#reconfigurable-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/reconfigurable-quorums.md) (2023)
+- [Heterogeneous Paxos: Technical Report](../papers.md#heterogeneous-paxos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/heterogeneous-paxos.md) (2020)
 
 ## Concepts
 

@@ -50,10 +50,10 @@ Stop if decoding needs a timing assumption, the receiver cannot tell which sende
 
 ## Research to consult
 
-- [Bounds for Certain Multiprocessing Anomalies](../papers/list-schedules.md) (1966)
-- [The Tail at Scale](../papers/tail-at-scale.md) (2013)
-- [A Little Knowledge Goes a Long Way: Knowledge-Based Derivations and Correctness Proofs for a Family of Protocols](../papers/sequence.md) (1992)
-- [QPACK: Field Compression for HTTP/3](../papers/qpack.md) (2022)
+- [Bounds for Certain Multiprocessing Anomalies](../papers.md#list-schedules) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/list-schedules.md) (1966)
+- [The Tail at Scale](../papers.md#tail-at-scale) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/tail-at-scale.md) (2013)
+- [A Little Knowledge Goes a Long Way: Knowledge-Based Derivations and Correctness Proofs for a Family of Protocols](../papers.md#sequence) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/sequence.md) (1992)
+- [QPACK: Field Compression for HTTP/3](../papers.md#qpack) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/qpack.md) (2022)
 
 ## Concepts
 

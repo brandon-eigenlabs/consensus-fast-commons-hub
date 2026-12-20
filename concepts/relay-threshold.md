@@ -52,10 +52,10 @@ What had to happen before the first honest participant repeated the request?
 
 ## Papers
 
-- [Simple-IT: Practical Low-Latency Signature-Free BFT Consensus](../papers/simple-it.md) (2026)
-- [Simple and Fast Signature-Free Blockchain Consensus](../papers/signature-free-simplex.md) (2026)
-- [Practical Byzantine Reliable Broadcast on Partially Connected Networks](../papers/bracha-dolev.md) (2021)
-- [Error-free Multi-valued Broadcast and Byzantine Agreement with Optimal Communication Complexity](../papers/code-core.md) (2011)
+- [Simple-IT: Practical Low-Latency Signature-Free BFT Consensus](../papers.md#simple-it) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/simple-it.md) (2026)
+- [Simple and Fast Signature-Free Blockchain Consensus](../papers.md#signature-free-simplex) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/signature-free-simplex.md) (2026)
+- [Practical Byzantine Reliable Broadcast on Partially Connected Networks](../papers.md#bracha-dolev) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bracha-dolev.md) (2021)
+- [Error-free Multi-valued Broadcast and Byzantine Agreement with Optimal Communication Complexity](../papers.md#code-core) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/code-core.md) (2011)
 
 ## Nearby concepts
 

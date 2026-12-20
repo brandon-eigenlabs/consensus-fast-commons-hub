@@ -55,11 +55,11 @@ Which later messages must a voter still send after reporting its own decision?
 
 ## Papers
 
-- [Early-Deciding Consensus is Expensive](../papers/cost-deciding.md) (2013)
-- [Good-case Early-Stopping Latency of Synchronous Byzantine Reliable Broadcast: The Deterministic Case (Extended Version)](../papers/sync-early-rbc.md) (2023)
-- [Near-Optimal Early Stopping with Optimal Communication](../papers/near-stopping.md) (2026)
-- [On the Round Complexity of Randomized Byzantine Agreement](../papers/randomized-round-bound.md) (2019)
-- [Unbeatable consensus](../papers/unbeatable.md) (2022)
+- [Early-Deciding Consensus is Expensive](../papers.md#cost-deciding) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/cost-deciding.md) (2013)
+- [Good-case Early-Stopping Latency of Synchronous Byzantine Reliable Broadcast: The Deterministic Case (Extended Version)](../papers.md#sync-early-rbc) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/sync-early-rbc.md) (2023)
+- [Near-Optimal Early Stopping with Optimal Communication](../papers.md#near-stopping) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/near-stopping.md) (2026)
+- [On the Round Complexity of Randomized Byzantine Agreement](../papers.md#randomized-round-bound) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/randomized-round-bound.md) (2019)
+- [Unbeatable consensus](../papers.md#unbeatable) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/unbeatable.md) (2022)
 
 ## Nearby concepts
 

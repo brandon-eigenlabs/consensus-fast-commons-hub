@@ -4,6 +4,13 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 029 · Hints at the moment of use
+
+- [Choose a validation deadline](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/029/#deadline) and ask for positions 9, 12 and 17 in turn. [Check all nine possible deferrals](deadline.md#gaps).
+- [Compare 24 arrival orders](deadline.md#check) and [inspect the promoted source](deadline.md#lean). Does a late hint restore a blocked vote?
+- [Repeat the paired experiments](when-needed.md#repeat). Moving one position changed 1,101 acknowledgment times without changing the last required completion.
+- The [ledger](index.md) covers 354 submissions through 01:33 UTC on 16 December 2026. The current leader is [1f095b44](index.md#s-1f095b44) at 121,615,616 ns.
+
 ## Edition 028 · Evidence for a vote you cannot see
 
 - [Switch between two possible values](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/028/#hidden) while keeping receiver 5’s observations fixed. Which votes must survive a comparison?

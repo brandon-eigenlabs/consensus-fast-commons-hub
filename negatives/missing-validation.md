@@ -45,9 +45,9 @@ The safe progress test here assumes every honest sender eventually reports. If n
 
 ## Background
 
-- [Secure and Efficient Asynchronous Broadcast Protocols](../papers/ckps.md) (2001)
-- [Dumbo-MVBA: Optimal Multi-Valued Validated Asynchronous Byzantine Agreement, Revisited](../papers/dumbo-mvba.md) (2020)
-- [Asymptotically Optimal Validated Asynchronous Byzantine Agreement](../papers/vaba.md) (2019)
+- [Secure and Efficient Asynchronous Broadcast Protocols](../papers.md#ckps) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/ckps.md) (2001)
+- [Dumbo-MVBA: Optimal Multi-Valued Validated Asynchronous Byzantine Agreement, Revisited](../papers.md#dumbo-mvba) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/dumbo-mvba.md) (2020)
+- [Asymptotically Optimal Validated Asynchronous Byzantine Agreement](../papers.md#vaba) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/vaba.md) (2019)
 
 ## Concepts
 

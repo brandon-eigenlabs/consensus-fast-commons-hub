@@ -43,8 +43,8 @@ Which distinctions between changing delivery sets and static faults matter for t
 
 ## Papers
 
-- [The Time Complexity of Consensus Under Oblivious Message Adversaries](../papers/oblivious-adversaries.md) (2023)
-- [All Byzantine Agreement Problems Are Expensive](../papers/mergeable-executions.md) (2024)
+- [The Time Complexity of Consensus Under Oblivious Message Adversaries](../papers.md#oblivious-adversaries) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/oblivious-adversaries.md) (2023)
+- [All Byzantine Agreement Problems Are Expensive](../papers.md#mergeable-executions) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/mergeable-executions.md) (2024)
 
 ## Nearby concepts
 

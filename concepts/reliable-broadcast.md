@@ -58,11 +58,11 @@ Which delivery guarantees would be lost if recipients skipped a confirmation pha
 
 ## Papers
 
-- [Asynchronous Byzantine Agreement Protocols](../papers/bracha.md) (1987)
-- [Asynchronous Verifiable Information Dispersal](../papers/cachin-tessaro-avid.md) (2005)
-- [Good-Case and Bad-Case Latency of Unauthenticated Byzantine Broadcast: A Complete Categorization](../papers/abraham-ren-xiang.md) (2022)
-- [FIN: Practical Signature-Free Asynchronous Common Subset in Constant Time](../papers/fin.md) (2023)
-- [Byzantine Reliable Broadcast with Low Communication and Time Complexity](../papers/locher-broadcast.md) (2025)
+- [Asynchronous Byzantine Agreement Protocols](../papers.md#bracha) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bracha.md) (1987)
+- [Asynchronous Verifiable Information Dispersal](../papers.md#cachin-tessaro-avid) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/cachin-tessaro-avid.md) (2005)
+- [Good-Case and Bad-Case Latency of Unauthenticated Byzantine Broadcast: A Complete Categorization](../papers.md#abraham-ren-xiang) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/abraham-ren-xiang.md) (2022)
+- [FIN: Practical Signature-Free Asynchronous Common Subset in Constant Time](../papers.md#fin) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fin.md) (2023)
+- [Byzantine Reliable Broadcast with Low Communication and Time Complexity](../papers.md#locher-broadcast) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/locher-broadcast.md) (2025)
 
 [All related entries in the concept index](../concepts.md#reliable-broadcast)
 

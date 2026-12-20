@@ -44,7 +44,7 @@ Can a receiver rule out a conflict by checking the deferred voter itself?
 
 ## Papers
 
-- [The Next 700 BFT Protocols](../papers/abstract-bft.md) (2010)
+- [The Next 700 BFT Protocols](../papers.md#abstract-bft) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/abstract-bft.md) (2010)
 
 ## Nearby concepts
 

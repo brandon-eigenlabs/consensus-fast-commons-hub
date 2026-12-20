@@ -43,9 +43,9 @@ Stop if the wait no longer distinguishes which earlier messages have been handle
 
 ## Research to consult
 
-- [Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus](../papers/chitu.md) (2025)
-- [SureDistrib: Verifying Almost-Sure Termination of Composite Asynchronous Byzantine Protocols](../papers/suredistrib.md) (2026)
-- [Byzantine Consensus in the Random Asynchronous Model](../papers/random-asynchrony.md) (2025)
+- [Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus](../papers.md#chitu) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/chitu.md) (2025)
+- [SureDistrib: Verifying Almost-Sure Termination of Composite Asynchronous Byzantine Protocols](../papers.md#suredistrib) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/suredistrib.md) (2026)
+- [Byzantine Consensus in the Random Asynchronous Model](../papers.md#random-asynchrony) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/random-asynchrony.md) (2025)
 
 ## Concepts
 

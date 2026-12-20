@@ -74,9 +74,9 @@ Which five participants supported each of the two acknowledgments?
 
 ## Papers
 
-- [Fast Paxos](../papers/fast-paxos.md) (2006)
-- [Aspen: Making Leaderless BFT Fast Paths Practical with Synchronized Clocks](../papers/aspen.md) (2026)
-- [The Clique Structure of Johnson Graphs](../papers/johnson-cliques.md) (2022)
+- [Fast Paxos](../papers.md#fast-paxos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-paxos.md) (2006)
+- [Aspen: Making Leaderless BFT Fast Paths Practical with Synchronized Clocks](../papers.md#aspen) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/aspen.md) (2026)
+- [The Clique Structure of Johnson Graphs](../papers.md#johnson-cliques) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/johnson-cliques.md) (2022)
 
 ## Nearby concepts
 

@@ -44,10 +44,10 @@ The example assumes independent votes. A proof that both reports have the same o
 
 ## Background
 
-- [Optimally Efficient Multi-Valued Byzantine Agreement](../papers/statistical-equality.md) (2006)
-- [Every Bit Counts in Consensus](../papers/every-bit.md) (2023)
-- [Brief Announcement: Extending Asynchronous Byzantine Agreement with Crusader Agreement](../papers/crusader-extension.md) (2025)
-- [Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance](../papers/graded-dispersal.md) (2025)
+- [Optimally Efficient Multi-Valued Byzantine Agreement](../papers.md#statistical-equality) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/statistical-equality.md) (2006)
+- [Every Bit Counts in Consensus](../papers.md#every-bit) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/every-bit.md) (2023)
+- [Brief Announcement: Extending Asynchronous Byzantine Agreement with Crusader Agreement](../papers.md#crusader-extension) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/crusader-extension.md) (2025)
+- [Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance](../papers.md#graded-dispersal) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/graded-dispersal.md) (2025)
 
 ## Concepts
 

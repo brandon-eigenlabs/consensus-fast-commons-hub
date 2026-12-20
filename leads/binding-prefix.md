@@ -43,9 +43,9 @@ Stop if two continuations of the same prefix lead to different return values at 
 
 ## Research to consult
 
-- [Efficient and Adaptively Secure Asynchronous Binary Agreement via Binding Crusader Agreement](../papers/binding-crusader.md) (2022)
-- [Multi-Valued Connected Consensus: A New Perspective on Crusader Agreement and Adopt-Commit](../papers/connected-consensus.md) (2024)
-- [On the Round Complexity of Asynchronous Crusader Agreement](../papers/crusader-rounds.md) (2024)
+- [Efficient and Adaptively Secure Asynchronous Binary Agreement via Binding Crusader Agreement](../papers.md#binding-crusader) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/binding-crusader.md) (2022)
+- [Multi-Valued Connected Consensus: A New Perspective on Crusader Agreement and Adopt-Commit](../papers.md#connected-consensus) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/connected-consensus.md) (2024)
+- [On the Round Complexity of Asynchronous Crusader Agreement](../papers.md#crusader-rounds) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/crusader-rounds.md) (2024)
 
 ## Concepts
 

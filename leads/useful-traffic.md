@@ -43,8 +43,8 @@ Stop if the queue before the fifth matching report grows in the upper tail, or t
 
 ## Research to consult
 
-- [Lifeline: Optimal Validated Byzantine Agreement Under Minimal Synchrony](../papers/lifeline.md) (2026)
-- [Asynchronous Byzantine Reliable Broadcast With a Message Adversary](../papers/mbrb-steps.md) (2022)
+- [Lifeline: Optimal Validated Byzantine Agreement Under Minimal Synchrony](../papers.md#lifeline) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/lifeline.md) (2026)
+- [Asynchronous Byzantine Reliable Broadcast With a Message Adversary](../papers.md#mbrb-steps) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/mbrb-steps.md) (2022)
 
 ## Concepts
 

@@ -48,9 +48,9 @@ Stop if the weighted increase in the worst withholding case exceeds the saving i
 
 ## Research to consult
 
-- [Fast Byzantine Total Order Broadcast](../papers/flutter.md) (2026)
-- [The Next 700 BFT Protocols](../papers/abstract-bft.md) (2010)
-- [Brief Announcement: Revisiting Lower Bounds for Two-Step Consensus](../papers/two-step-bounds.md) (2025)
+- [Fast Byzantine Total Order Broadcast](../papers.md#flutter) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/flutter.md) (2026)
+- [The Next 700 BFT Protocols](../papers.md#abstract-bft) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/abstract-bft.md) (2010)
+- [Brief Announcement: Revisiting Lower Bounds for Two-Step Consensus](../papers.md#two-step-bounds) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/two-step-bounds.md) (2025)
 
 ## Concepts
 

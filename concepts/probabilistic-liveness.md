@@ -71,11 +71,11 @@ Can a fair execution produce a finite supported return even when there is no com
 
 ## Papers
 
-- [Impossibility of Distributed Consensus with One Faulty Process](../papers/flp.md) (1985)
-- [Distributed Randomness from Approximate Agreement](../papers/approximate-coin.md) (2022)
-- [Lightweight Asynchronous Verifiable Secret Sharing with Optimal Resilience](../papers/shoup-smart-avss.md) (2024)
-- [Concurrent Asynchronous Byzantine Agreement in Expected-Constant Rounds, Revisited](../papers/oblivious-coin.md) (2023)
-- [Brief Announcement: Revisiting Signature-Free Asynchronous Byzantine Consensus](../papers/revisiting-binary-consensus.md) (2021)
+- [Impossibility of Distributed Consensus with One Faulty Process](../papers.md#flp) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/flp.md) (1985)
+- [Distributed Randomness from Approximate Agreement](../papers.md#approximate-coin) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/approximate-coin.md) (2022)
+- [Lightweight Asynchronous Verifiable Secret Sharing with Optimal Resilience](../papers.md#shoup-smart-avss) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/shoup-smart-avss.md) (2024)
+- [Concurrent Asynchronous Byzantine Agreement in Expected-Constant Rounds, Revisited](../papers.md#oblivious-coin) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/oblivious-coin.md) (2023)
+- [Brief Announcement: Revisiting Signature-Free Asynchronous Byzantine Consensus](../papers.md#revisiting-binary-consensus) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/revisiting-binary-consensus.md) (2021)
 
 [All related entries in the concept index](../concepts.md#probabilistic-liveness)
 

@@ -64,11 +64,11 @@ Does the last reply depend on a remote response or only on an opening message?
 
 ## Papers
 
-- [Optimistic Reliable Broadcast in Three Steps](../papers/paired-witness-broadcast.md) (2026)
-- [Best-Case Complexity of Asynchronous Byzantine Consensus](../papers/dgv-best-case.md) (2005)
-- [Fast Byzantine Consensus](../papers/fab-paxos.md) (2006)
-- [Bosco: One-Step Byzantine Asynchronous Consensus](../papers/bosco.md) (2008)
-- [Good-case Latency of Byzantine Broadcast: A Complete Categorization](../papers/authenticated-good-case.md) (2021)
+- [Optimistic Reliable Broadcast in Three Steps](../papers.md#paired-witness-broadcast) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/paired-witness-broadcast.md) (2026)
+- [Best-Case Complexity of Asynchronous Byzantine Consensus](../papers.md#dgv-best-case) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/dgv-best-case.md) (2005)
+- [Fast Byzantine Consensus](../papers.md#fab-paxos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fab-paxos.md) (2006)
+- [Bosco: One-Step Byzantine Asynchronous Consensus](../papers.md#bosco) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bosco.md) (2008)
+- [Good-case Latency of Byzantine Broadcast: A Complete Categorization](../papers.md#authenticated-good-case) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/authenticated-good-case.md) (2021)
 
 [All related entries in the concept index](../concepts.md#communication-depth)
 

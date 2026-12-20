@@ -77,11 +77,11 @@ Could a voter name a value it has yet to validate? What permits it to return tha
 
 ## Papers
 
-- [Efficient Signature-Free Validated Agreement](../papers/hash-ext.md) (2024)
-- [Asymptotically Optimal Validated Asynchronous Byzantine Agreement](../papers/vaba.md) (2019)
-- [FIN: Practical Signature-Free Asynchronous Common Subset in Constant Time](../papers/fin.md) (2023)
-- [Asynchronous Agreement on a Core Set in Constant Expected Time and More Efficient Asynchronous VSS and MPC](../papers/asynchronous-core-set.md) (2024)
-- [On the Validity of Consensus](../papers/validity-of-consensus.md) (2023)
+- [Efficient Signature-Free Validated Agreement](../papers.md#hash-ext) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/hash-ext.md) (2024)
+- [Asymptotically Optimal Validated Asynchronous Byzantine Agreement](../papers.md#vaba) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/vaba.md) (2019)
+- [FIN: Practical Signature-Free Asynchronous Common Subset in Constant Time](../papers.md#fin) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fin.md) (2023)
+- [Asynchronous Agreement on a Core Set in Constant Expected Time and More Efficient Asynchronous VSS and MPC](../papers.md#asynchronous-core-set) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/asynchronous-core-set.md) (2024)
+- [On the Validity of Consensus](../papers.md#validity-of-consensus) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/validity-of-consensus.md) (2023)
 
 [All related entries in the concept index](../concepts.md#external-validity)
 

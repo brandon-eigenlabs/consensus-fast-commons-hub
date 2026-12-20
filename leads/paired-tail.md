@@ -42,8 +42,8 @@ Stop if the measured benefit disappears across samples, or it depends on an unsu
 
 ## Research to consult
 
-- [Early-Deciding Consensus is Expensive](../papers/cost-deciding.md) (2013)
-- [Near-Optimal Early Stopping with Optimal Communication](../papers/near-stopping.md) (2026)
+- [Early-Deciding Consensus is Expensive](../papers.md#cost-deciding) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/cost-deciding.md) (2013)
+- [Near-Optimal Early Stopping with Optimal Communication](../papers.md#near-stopping) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/near-stopping.md) (2026)
 
 ## Concepts
 

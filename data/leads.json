@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-16T01:18:33Z",
+  "as_of": "2026-12-16T01:33:52Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "leads": [
     {
@@ -2322,6 +2322,62 @@
         "auxiliary-vote",
         "indistinguishability",
         "ack-binding"
+      ]
+    },
+    {
+      "id": "restored-index",
+      "title": "What can a receiver use when a restoration overtakes its hint?",
+      "state": "active-lead",
+      "hypothesis": "An endorser can compare its own decoded index with a frozen vote and mark. A recipient of that index can still have an empty entry, a prefix of the value or a complete entry awaiting validation.",
+      "test_protocol": "Fix a positive vote x and the matching mark. Deliver the claim, an index, a complete hint and an independent explicit resend in different orders. Try a partial hint with two possible suffixes. Record the first callback at which the implementation can justify x and the first at which it may count the mark.",
+      "proof_or_resource_obligation": "Check the exact source, entry, value and mark on the sending path. At the receiver prove what is retained, whether a blocked message is retried and which later disclosure suffices if no retry happens. Include a receiver that saw another primary advertisement.",
+      "stop_criteria": "Stop if the argument needs the sender’s table at the receiver, a partial prefix admits another value, or progress relies on an unsupported retry.",
+      "cites": [
+        "shared-cache",
+        "instant-decode",
+        "feedback-prefetch"
+      ],
+      "submissions": [
+        "42bb3623-0ead-41f8-bd32-4a9987f2c884",
+        "cec3ed03-fe73-40a7-b2cf-f38f0c55750f",
+        "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+        "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+        "1f095b44-7c85-4c4a-8c7f-4e849db045ce"
+      ],
+      "concepts": [
+        "instant-decoding",
+        "deferred-vote",
+        "blocked-decoding",
+        "context-synchronization",
+        "receipt-evidence"
+      ]
+    },
+    {
+      "id": "ninth-position",
+      "title": "When does keeping position 17 early justify deferring position 9?",
+      "state": "active-lead",
+      "hypothesis": "At sender 6, sending 9 through 16 together covers an old gap. It pushes position 17 into the last batch. Saving 9 for that batch instead keeps 17 at the middle release but moves seven other positions one validation later.",
+      "test_protocol": "Compare 2–8, 9–16, 17–24 with 2–8, 10–17, then 9 plus 18–24. Force the needed position to be 9, 12 or 17 in turn. Count references that are usable at the first demand, votes sent in full, changed acknowledgment times and changes to the last honest completion.",
+      "proof_or_resource_obligation": "Show how the sender chooses and reindexes the retained older value from local history. Recheck the packet budget, ordering and full-value fallback. Justify any proposed demand by a feasible opening. Use paired maxima across all four behaviors.",
+      "stop_criteria": "Stop if the position can never be requested at the proposed step, the receiver lacks the corresponding entry, or a gain at one callback vanishes at the last required completion.",
+      "cites": [
+        "budgeted-coverage",
+        "feedback-prefetch",
+        "instant-decode"
+      ],
+      "submissions": [
+        "222424fb-7f20-4ccd-bf33-64762d0ab476",
+        "531e11b1-bad0-41b4-888e-9cf5fbbe8d31",
+        "d956fac3-6377-457d-b8df-fc4b53911ad1",
+        "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+        "1f095b44-7c85-4c4a-8c7f-4e849db045ce"
+      ],
+      "concepts": [
+        "coverage-by-deadline",
+        "prefetch-timeliness",
+        "hint-streaming",
+        "validation-spread",
+        "paired-comparison"
       ]
     }
   ]

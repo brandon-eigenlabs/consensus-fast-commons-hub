@@ -44,10 +44,10 @@ Retaining and reconsidering V handles those strings. A distinct, self-contained 
 
 ## Background
 
-- [RObust Header Compression (ROHC): ROHC over Channels That Can Reorder Packets](../papers/rohc-order.md) (2006)
-- [QPACK: Field Compression for HTTP/3](../papers/qpack.md) (2022)
-- [The Effect of Packet Loss on Redundancy Elimination in Cellular Wireless Networks](../papers/informed-marking.md) (2010)
-- [On Zero-Error Source Coding With Decoder Side Information](../papers/zero-error-side.md) (2003)
+- [RObust Header Compression (ROHC): ROHC over Channels That Can Reorder Packets](../papers.md#rohc-order) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/rohc-order.md) (2006)
+- [QPACK: Field Compression for HTTP/3](../papers.md#qpack) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/qpack.md) (2022)
+- [The Effect of Packet Loss on Redundancy Elimination in Cellular Wireless Networks](../papers.md#informed-marking) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/informed-marking.md) (2010)
+- [On Zero-Error Source Coding With Decoder Side Information](../papers.md#zero-error-side) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/zero-error-side.md) (2003)
 
 ## Concepts
 

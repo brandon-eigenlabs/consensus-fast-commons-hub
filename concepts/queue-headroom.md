@@ -4,7 +4,7 @@ title: "Queue headroom"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["bandwidth-headroom", "incast-jitter"]
+cites: ["bandwidth-headroom", "incast-jitter", "feedback-prefetch"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -16,6 +16,7 @@ relations:
   - { rel: related, target: concepts/hint-streaming.md }
   - { rel: related, target: concepts/incast.md }
   - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/prefetch-timeliness.md }
   - { rel: motivates, target: leads/hint-coupling.md }
   - { rel: motivates, target: leads/restoration-residual.md }
   - { rel: related, target: negatives/joint-effects.md }
@@ -51,9 +52,10 @@ The sender can release an advertisement 500 ns sooner. Which earlier frame might
 
 ## Papers
 
-- [Less Is More: Trading a Little Bandwidth for Ultra-Low Latency in the Data Center](../papers/bandwidth-headroom.md) (2012)
-- [Data Center TCP (DCTCP)](../papers/incast-jitter.md) (2010)
+- [Less Is More: Trading a Little Bandwidth for Ultra-Low Latency in the Data Center](../papers.md#bandwidth-headroom) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bandwidth-headroom.md) (2012)
+- [Data Center TCP (DCTCP)](../papers.md#incast-jitter) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/incast-jitter.md) (2010)
+- [Feedback Directed Prefetching: Improving the Performance and Bandwidth-Efficiency of Hardware Prefetchers](../papers/feedback-prefetch.md) (2007)
 
 ## Nearby concepts
 
-[Input pacing](../concepts/input-pacing.md) · [Order of local events](../concepts/event-order.md) · [Hint streams](../concepts/hint-streaming.md) · [Incast](../concepts/incast.md) · [Timing margin](../concepts/timing-margin.md)
+[Input pacing](../concepts/input-pacing.md) · [Order of local events](../concepts/event-order.md) · [Hint streams](../concepts/hint-streaming.md) · [Incast](../concepts/incast.md) · [Timing margin](../concepts/timing-margin.md) · [Prefetch timeliness](../concepts/prefetch-timeliness.md)

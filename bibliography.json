@@ -4560,5 +4560,101 @@
     "relevance": "An early vote and a terminal disclosure justify different inferences. For each rule that uses a prior vote in recovery, ask what rules out a later change of commitment. Then test whether the same inference would survive if the terminal disclosure were missing.",
     "limitation": "The shortcut depends on the special role of the ballot-zero sender and the benign failure model. It cannot justify trusting an arbitrary Byzantine statement. A rule about a chosen value also need not hold for every proposal.",
     "checked": "2026-12-15"
+  },
+  {
+    "id": "shared-cache",
+    "title": "A Protocol-Independent Technique for Eliminating Redundant Network Traffic",
+    "authors": [
+      "Neil T. Spring",
+      "David Wetherall"
+    ],
+    "year": 2000,
+    "venue": "ACM SIGCOMM 2000",
+    "doi": "10.1145/347059.347408",
+    "url": "https://conferences.sigcomm.org/sigcomm/2000/conf/paper/sigcomm2000-3-1.pdf#page=3",
+    "locator": "Proceedings, pp. 87–95. See §2.3 on p. 88, then Figure 1 and §3 on p. 89. The conference PDF starts at p. 87, so §3 is on PDF p. 3.",
+    "concepts": [
+      "context-synchronization",
+      "hint-streaming",
+      "retained-evidence",
+      "wire-encoding"
+    ],
+    "result": "The trace analysis finds byte ranges shared with earlier packets. The proposed two-cache design would send a short token for repeated bytes. If the caches diverge, the far end can encounter a token it cannot expand. The authors discuss requesting the missing packet.",
+    "relevance": "A successful check against the sender’s table establishes what a restoration index denotes there. At the receiver, also ask which authenticated batch supplied the entry and when that batch was processed. An independent full vote can resolve a missing entry.",
+    "limitation": "The paper implements the redundancy analysis. It leaves synchronization of the two caches as a design problem. Fingerprints and measured repetition provide no guarantee against equivocation or two distinct votes sharing a label.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "instant-decode",
+    "title": "On Throughput and Decoding Delay Performance of Instantly Decodable Network Coding",
+    "authors": [
+      "Mingchao Yu",
+      "Parastoo Sadeghi",
+      "Neda Aboutorab"
+    ],
+    "year": 2013,
+    "venue": "arXiv:1309.0607v1",
+    "doi": "10.48550/arXiv.1309.0607",
+    "url": "https://arxiv.org/pdf/1309.0607#page=3",
+    "locator": "Version 1, §II.B–C, PDF pp. 2–3. Figure 1, Definitions 3–7, Example 2 and Table I on p. 3 distinguish a useful packet, a missing dependency and a decoding time.",
+    "concepts": [
+      "instant-decoding",
+      "side-information",
+      "blocked-decoding",
+      "progress-estimation"
+    ],
+    "result": "The same XOR helps a receiver that lacks exactly one of its component packets. A receiver missing two cannot extract either immediately. A receiver with all components learns nothing new. The paper records the time of each recovery separately from completion of the whole block.",
+    "relevance": "Classify a compact restore separately at every recipient. One has the complete hinted value, another has only a fragment and a third already holds the vote. The same number of delivered packets can therefore produce different changes in usable evidence.",
+    "limitation": "The coding model uses feedback, erasures and receivers that discard undecodable combinations. A ConsensusFast reference selects a sender’s entry. It carries no parity equation. Whether a blocked reply is retried depends on the actual handler.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "feedback-prefetch",
+    "title": "Feedback Directed Prefetching: Improving the Performance and Bandwidth-Efficiency of Hardware Prefetchers",
+    "authors": [
+      "Santhosh Srinath",
+      "Onur Mutlu",
+      "Hyesoon Kim",
+      "Yale N. Patt"
+    ],
+    "year": 2007,
+    "venue": "IEEE HPCA 2007",
+    "doi": "10.1109/HPCA.2007.346185",
+    "url": "https://hps.ece.utexas.edu/pub/srinath_hpca07.pdf#page=3",
+    "locator": "Proceedings, pp. 63–74. In the authors’ copy see §§2.2.1–2.2.3 and 3.1.2 on PDF p. 3, then the feedback choices in §3.3 on pp. 5–6.",
+    "concepts": [
+      "prefetch-timeliness",
+      "hint-streaming",
+      "queue-headroom",
+      "event-order"
+    ],
+    "result": "A prefetched block can eventually be useful yet arrive after demand. The paper counts useful prefetches among requests sent and late prefetches among useful ones. It also tracks extra demand misses caused by displaced data.",
+    "relevance": "For each hint batch, count the entries sent, which ones a later vote actually names, and which named entries were complete at the first attempted use. Keep the cost of delaying unrelated callbacks in a separate counter.",
+    "limitation": "The original counters concern cache lines and memory requests. A later hint may remain usable indefinitely or be ignored. A queued callback and an evicted cache line impose different costs, and neither count establishes faster agreement.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "budgeted-coverage",
+    "title": "The Budgeted Maximum Coverage Problem",
+    "authors": [
+      "Samir Khuller",
+      "Anna Moss",
+      "Joseph (Seffi) Naor"
+    ],
+    "year": 1999,
+    "venue": "Information Processing Letters 70(1)",
+    "doi": "10.1016/S0020-0190(99)00031-9",
+    "url": "https://thibaut.horel.org/submodularity/papers/khuller1999.pdf#page=3",
+    "locator": "Journal pp. 39–45. The linked manuscript has its own pp. 1–8. Read §1 on p. 1 and §2 on p. 3, especially the two-element example immediately before Algorithm 1. The enumeration in §3 begins on p. 5.",
+    "concepts": [
+      "coverage-by-deadline",
+      "hint-streaming",
+      "progress-estimation",
+      "covering-design"
+    ],
+    "result": "The objective is the weight of the union of covered elements within a cost budget. With unequal costs, choosing by newly covered weight per cost can leave too little budget for a much more valuable single set. Algorithm 1 also considers that set alone.",
+    "relevance": "An element can be a receiver, candidate position and deadline together. Count it once when some batch makes the value usable by then. A last batch that covers every position can still miss an earlier deadline for position 17.",
+    "limitation": "A fixed set of covered demands is an assumption. Adding one hint can delay an earlier packet, change an acknowledgment or alter which value gets selected. Recompute those cases under both schedules before applying any coverage guarantee.",
+    "checked": "2026-12-15"
   }
 ]

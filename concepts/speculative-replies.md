@@ -17,6 +17,7 @@ relations:
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/quorum-certificates.md }
   - { rel: related, target: concepts/tentative-ack.md }
+  - { rel: related, target: concepts/prefetch-timeliness.md }
   - { rel: motivates, target: leads/provisional-recovery.md }
   - { rel: motivates, target: leads/frozen-cut.md }
   - { rel: motivates, target: leads/backup-missing.md }
@@ -56,14 +57,14 @@ What additional evidence turns a provisional response into a binding acknowledgm
 
 ## Papers
 
-- [Revisiting Fast Practical Byzantine Fault Tolerance](../papers/revisiting-recovery.md) (2017)
-- [Revisiting Fast Practical Byzantine Fault Tolerance: Thelma, Velma, and Zelma](../papers/thelma.md) (2018)
-- [Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus](../papers/chitu.md) (2025)
-- [Zyzzyva: Speculative Byzantine Fault Tolerance](../papers/zyzzyva.md) (2009)
-- [Proof-of-Execution: Reaching Consensus through Fault-Tolerant Speculation](../papers/proof-of-execution.md) (2021)
+- [Revisiting Fast Practical Byzantine Fault Tolerance](../papers.md#revisiting-recovery) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/revisiting-recovery.md) (2017)
+- [Revisiting Fast Practical Byzantine Fault Tolerance: Thelma, Velma, and Zelma](../papers.md#thelma) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/thelma.md) (2018)
+- [Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus](../papers.md#chitu) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/chitu.md) (2025)
+- [Zyzzyva: Speculative Byzantine Fault Tolerance](../papers.md#zyzzyva) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/zyzzyva.md) (2009)
+- [Proof-of-Execution: Reaching Consensus through Fault-Tolerant Speculation](../papers.md#proof-of-execution) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/proof-of-execution.md) (2021)
 
 [All related entries in the concept index](../concepts.md#speculative-replies)
 
 ## Nearby concepts
 
-[Local knowledge](../concepts/local-knowledge.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Tentative acknowledgment](../concepts/tentative-ack.md)
+[Local knowledge](../concepts/local-knowledge.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Prefetch timeliness](../concepts/prefetch-timeliness.md)

@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1-retained",
   "challenge": "eigenlabs/consensus-fast",
-  "captured_at": "2026-12-16T01:18:33Z",
+  "captured_at": "2026-12-16T01:33:52Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "nodes": [
@@ -1219,7 +1219,9 @@
         "causal-paths",
         "retained-evidence",
         "origin-evidence",
-        "sensitivity-analysis"
+        "sensitivity-analysis",
+        "instant-decoding",
+        "coverage-by-deadline"
       ],
       "mechanism": "Start a value-independent sharing before an ordinary input is ready. Reserve empty messages for different compact reports at 5 and 6. Use four prefix batches at 5, suppress a two-advertisement report at 1, and charge a short pause on a contested pair. Preserve cross-roster support from Bridge.",
       "evidence": "The extracted protocol finished all 84 public executions at a weighted 121,615,568 ns. Against Multi, 18 executions finished earlier, 63 tied and three regressed. The estimated mean gain was 2,129.7 ns on 8,800 synthetic suites. The service reported 121,621,280 ns.",
@@ -1334,7 +1336,8 @@
         "performance-profile",
         "delayed-replica",
         "distributed-knowledge",
-        "auxiliary-vote"
+        "auxiliary-vote",
+        "instant-decoding"
       ],
       "mechanism": "A voter that changed to x after an unmarked choice still needs four marked votes for x. Three compact acknowledgments from these four can suffice. An honest marked sender uses the short acknowledgment only after seeing a direct positive from 0 and a mark or symbol from 1. Raw support during recovery also needs a full report of no commitment.",
       "evidence": "Yukon verified this entry at 121,618,368 ns, 64 ns faster than Triangle. The relay alone lowered the paired model mean by 41.03 ns in 4,200 synthetic suites. The full entry also incorporates Witness, moves an early group report and changes two hint schedules.",
@@ -1391,7 +1394,8 @@
         "performance-profile",
         "delayed-replica",
         "incast",
-        "distributed-knowledge"
+        "distributed-knowledge",
+        "instant-decoding"
       ],
       "mechanism": "A reversible exchange maps a tagged pair to a single byte at senders 2, 4 and 5. The receiver chooses the inverse using the authenticated sender. A matching stored mark survives explicit restoration. While a proposal awaits validation, the second hint batch can also close the stream.",
       "evidence": "Yukon verified Packed at 121,618,368 ns, exactly level with Relay. The entry did not qualify. The public run was 64 ns faster than Relay. Selective shortening beat uniform shortening by 25.94 ns on the paired mean of 8,000 synthetic suites.",
@@ -1497,7 +1501,10 @@
         "recovery-threshold",
         "local-knowledge",
         "paired-comparison",
-        "row-reuse"
+        "row-reuse",
+        "instant-decoding",
+        "prefetch-timeliness",
+        "coverage-by-deadline"
       ],
       "mechanism": "Sender 1 can use a symbol only for a marked primary vote distinct from its frozen advertisement b. Compare two admissible rosters, one with the symbolic endorser and the other with an outside voter for b. An alternative checks all five remaining voters or reports for pairwise exclusions. In recovery, a disagreement between 1 and a different sender with a terminal no-commit report can supplement two backers.",
       "evidence": "Yukon verified the entry at 121,615,616 ns, 2,752 ns faster than Relay. Its public run took 121,615,504 ns, 240 ns faster than Relay. The Lean kernel replay checked 8,665 declarations. A synthetic test of the two evidence rules with a fixed opening saved 162.38 ns on average relative to the older rules in 9,000 paired suites.",

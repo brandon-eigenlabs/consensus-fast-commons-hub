@@ -42,10 +42,10 @@ The example tests one triple of identity sets. Theorem 5 assumes particular prop
 
 ## Background
 
-- [Refined Quorum Systems](../papers/refined-quorums.md) (2010)
-- [On the Round Complexity of Randomized Byzantine Agreement](../papers/randomized-round-bound.md) (2019)
-- [Fast Flexible Paxos: Relaxing Quorum Intersection for Fast Paxos](../papers/fast-flexible.md) (2021)
-- [Relaxed Paxos: Quorum Intersection Revisited (Again)](../papers/relaxed-paxos.md) (2022)
+- [Refined Quorum Systems](../papers.md#refined-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/refined-quorums.md) (2010)
+- [On the Round Complexity of Randomized Byzantine Agreement](../papers.md#randomized-round-bound) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/randomized-round-bound.md) (2019)
+- [Fast Flexible Paxos: Relaxing Quorum Intersection for Fast Paxos](../papers.md#fast-flexible) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-flexible.md) (2021)
+- [Relaxed Paxos: Quorum Intersection Revisited (Again)](../papers.md#relaxed-paxos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/relaxed-paxos.md) (2022)
 
 ## Concepts
 

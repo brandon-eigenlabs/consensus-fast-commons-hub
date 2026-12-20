@@ -46,10 +46,10 @@ Stop if the same authenticated history still admits two inferred values, or prog
 
 ## Research to consult
 
-- [HotStuff: BFT Consensus with Linearity and Responsiveness](../papers/basic-hotstuff.md) (2019)
-- [BFT Protocol Forensics](../papers/bft-forensics.md) (2021)
-- [Scalable Accountable Byzantine Agreement and Beyond](../papers/scalable-accountability.md) (2026)
-- [Fast Tendermint: Speeding Up a Foundational Consensus Protocol](../papers/fast-tendermint.md) (2026)
+- [HotStuff: BFT Consensus with Linearity and Responsiveness](../papers.md#basic-hotstuff) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/basic-hotstuff.md) (2019)
+- [BFT Protocol Forensics](../papers.md#bft-forensics) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bft-forensics.md) (2021)
+- [Scalable Accountable Byzantine Agreement and Beyond](../papers.md#scalable-accountability) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/scalable-accountability.md) (2026)
+- [Fast Tendermint: Speeding Up a Foundational Consensus Protocol](../papers.md#fast-tendermint) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-tendermint.md) (2026)
 
 ## Concepts
 

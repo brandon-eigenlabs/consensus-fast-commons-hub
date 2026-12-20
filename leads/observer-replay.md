@@ -43,9 +43,9 @@ Stop if the replay requires an impossible delivery, an unsupported local outcome
 
 ## Research to consult
 
-- [The Byzantine Generals Problem](../papers/byz-generals.md) (1982)
-- [Easy impossibility proofs for distributed consensus problems](../papers/easy-proofs.md) (1986)
-- [All Byzantine Agreement Problems Are Expensive](../papers/mergeable-executions.md) (2024)
+- [The Byzantine Generals Problem](../papers.md#byz-generals) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/byz-generals.md) (1982)
+- [Easy impossibility proofs for distributed consensus problems](../papers.md#easy-proofs) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/easy-proofs.md) (1986)
+- [All Byzantine Agreement Problems Are Expensive](../papers.md#mergeable-executions) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/mergeable-executions.md) (2024)
 
 ## Concepts
 

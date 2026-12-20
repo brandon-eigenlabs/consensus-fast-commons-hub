@@ -58,7 +58,7 @@ Can two peers keep their backup reports and still acknowledge a different value?
 
 ## Papers
 
-- [HotStuff: BFT Consensus with Linearity and Responsiveness](../papers/basic-hotstuff.md) (2019)
+- [HotStuff: BFT Consensus with Linearity and Responsiveness](../papers.md#basic-hotstuff) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/basic-hotstuff.md) (2019)
 
 ## Nearby concepts
 

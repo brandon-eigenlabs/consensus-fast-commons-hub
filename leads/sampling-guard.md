@@ -41,9 +41,9 @@ Stop if the protocol needs a sampling success event for safety or there is no bo
 
 ## Research to consult
 
-- [Probabilistic Quorum Systems](../papers/probabilistic-quorums.md) (2001)
-- [Scalable Byzantine Reliable Broadcast](../papers/scalable-brb.md) (2019)
-- [Dynamic Probabilistic Reliable Broadcast](../papers/dynamic-brb.md) (2025)
+- [Probabilistic Quorum Systems](../papers.md#probabilistic-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/probabilistic-quorums.md) (2001)
+- [Scalable Byzantine Reliable Broadcast](../papers.md#scalable-brb) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/scalable-brb.md) (2019)
+- [Dynamic Probabilistic Reliable Broadcast](../papers.md#dynamic-brb) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/dynamic-brb.md) (2025)
 
 ## Concepts
 

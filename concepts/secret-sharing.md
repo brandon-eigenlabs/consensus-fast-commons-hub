@@ -39,11 +39,11 @@ Which steps can overlap the first broadcast without revealing a secret before th
 
 ## Papers
 
-- [Asynchronous Consensus without Trusted Setup or Public-Key Cryptography](../papers/das-setup-free.md) (2024)
-- [Fast Asynchronous Byzantine Agreement with Optimal Resilience](../papers/canetti-rabin.md) (1993)
-- [Lightweight Asynchronous Verifiable Secret Sharing with Optimal Resilience](../papers/shoup-smart-avss.md) (2024)
-- [Asynchronous Agreement on a Core Set in Constant Expected Time and More Efficient Asynchronous VSS and MPC](../papers/asynchronous-core-set.md) (2024)
-- [Optimistic, Signature-Free Reliable Broadcast and Its Applications](../papers/opt-rbc.md) (2025)
+- [Asynchronous Consensus without Trusted Setup or Public-Key Cryptography](../papers.md#das-setup-free) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/das-setup-free.md) (2024)
+- [Fast Asynchronous Byzantine Agreement with Optimal Resilience](../papers.md#canetti-rabin) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/canetti-rabin.md) (1993)
+- [Lightweight Asynchronous Verifiable Secret Sharing with Optimal Resilience](../papers.md#shoup-smart-avss) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/shoup-smart-avss.md) (2024)
+- [Asynchronous Agreement on a Core Set in Constant Expected Time and More Efficient Asynchronous VSS and MPC](../papers.md#asynchronous-core-set) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/asynchronous-core-set.md) (2024)
+- [Optimistic, Signature-Free Reliable Broadcast and Its Applications](../papers.md#opt-rbc) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/opt-rbc.md) (2025)
 
 [All related entries in the concept index](../concepts.md#secret-sharing)
 

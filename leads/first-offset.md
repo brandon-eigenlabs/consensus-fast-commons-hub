@@ -43,8 +43,8 @@ Stop if the extra spacing consistently lengthens the limiting queue or moves the
 
 ## Research to consult
 
-- [SBFT: A Scalable and Decentralized Trust Infrastructure](../papers/sbft.md) (2019)
-- [Optimal Adaptive Multi-Valued Byzantine Agreement](../papers/adaptive-mvba.md) (2026)
+- [SBFT: A Scalable and Decentralized Trust Infrastructure](../papers.md#sbft) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/sbft.md) (2019)
+- [Optimal Adaptive Multi-Valued Byzantine Agreement](../papers.md#adaptive-mvba) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/adaptive-mvba.md) (2026)
 
 ## Concepts
 

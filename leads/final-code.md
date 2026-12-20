@@ -51,11 +51,11 @@ Stop if two possible honest votes share the same accepted evidence or the necess
 
 ## Research to consult
 
-- [Round Elimination in Exact Communication Complexity](../papers/promise-equality.md) (2015)
-- [Asymptotically Optimal Covering Designs](../papers/covering-bound.md) (1996)
-- [Optimal Lossless Data Compression: Non-Asymptotics and Asymptotics](../papers/finite-lossless.md) (2014)
-- [Enumerative Source Encoding](../papers/enumerative.md) (1973)
-- [On Zero-Error Source Coding With Decoder Side Information](../papers/zero-error-side.md) (2003)
+- [Round Elimination in Exact Communication Complexity](../papers.md#promise-equality) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/promise-equality.md) (2015)
+- [Asymptotically Optimal Covering Designs](../papers.md#covering-bound) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/covering-bound.md) (1996)
+- [Optimal Lossless Data Compression: Non-Asymptotics and Asymptotics](../papers.md#finite-lossless) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/finite-lossless.md) (2014)
+- [Enumerative Source Encoding](../papers.md#enumerative) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/enumerative.md) (1973)
+- [On Zero-Error Source Coding With Decoder Side Information](../papers.md#zero-error-side) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/zero-error-side.md) (2003)
 
 ## Concepts
 

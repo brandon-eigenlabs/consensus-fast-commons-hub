@@ -43,9 +43,9 @@ Stop if the proof assumes that an enabled link will win a delivery lottery, or a
 
 ## Research to consult
 
-- [Byzantine Consensus in the Random Asynchronous Model](../papers/random-asynchrony.md) (2025)
-- [Verification of Randomized Consensus Algorithms Under Round-Rigid Adversaries](../papers/round-rigid-verification.md) (2019)
-- [Efficient and Adaptively Secure Asynchronous Binary Agreement via Binding Crusader Agreement](../papers/binding-crusader.md) (2022)
+- [Byzantine Consensus in the Random Asynchronous Model](../papers.md#random-asynchrony) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/random-asynchrony.md) (2025)
+- [Verification of Randomized Consensus Algorithms Under Round-Rigid Adversaries](../papers.md#round-rigid-verification) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/round-rigid-verification.md) (2019)
+- [Efficient and Adaptively Secure Asynchronous Binary Agreement via Binding Crusader Agreement](../papers.md#binding-crusader) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/binding-crusader.md) (2022)
 
 ## Concepts
 

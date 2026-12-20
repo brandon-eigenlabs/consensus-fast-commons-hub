@@ -48,10 +48,10 @@ Stop if two honest records for the same y could pass both checks for another x, 
 
 ## Research to consult
 
-- [Error-Free Multi-Valued Consensus with Byzantine Failures](../papers/matching-set.md) (2011)
-- [Error-free Multi-valued Broadcast and Byzantine Agreement with Optimal Communication Complexity](../papers/code-core.md) (2011)
-- [Brief Announcement: Extending Asynchronous Byzantine Agreement with Crusader Agreement](../papers/crusader-extension.md) (2025)
-- [Polynomial Codes Over Certain Finite Fields](../papers/reed-solomon.md) (1960)
+- [Error-Free Multi-Valued Consensus with Byzantine Failures](../papers.md#matching-set) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/matching-set.md) (2011)
+- [Error-free Multi-valued Broadcast and Byzantine Agreement with Optimal Communication Complexity](../papers.md#code-core) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/code-core.md) (2011)
+- [Brief Announcement: Extending Asynchronous Byzantine Agreement with Crusader Agreement](../papers.md#crusader-extension) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/crusader-extension.md) (2025)
+- [Polynomial Codes Over Certain Finite Fields](../papers.md#reed-solomon) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/reed-solomon.md) (1960)
 
 ## Concepts
 

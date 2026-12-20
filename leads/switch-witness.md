@@ -47,10 +47,10 @@ Stop if two different results remain consistent with one delayed participant’s
 
 ## Research to consult
 
-- [Optimistic Reliable Broadcast in Three Steps](../papers/paired-witness-broadcast.md) (2026)
-- [On the Subject of Non-Equivocation: Defining Non-Equivocation in Synchronous Agreement Systems](../papers/weak-strong.md) (2020)
-- [Revisiting the Power of Non-Equivocation in Distributed Protocols](../papers/compile-neq.md) (2022)
-- [Relating Knowledge and Coordinated Action: The Knowledge of Preconditions Principle](../papers/action-preconditions.md) (2016)
+- [Optimistic Reliable Broadcast in Three Steps](../papers.md#paired-witness-broadcast) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/paired-witness-broadcast.md) (2026)
+- [On the Subject of Non-Equivocation: Defining Non-Equivocation in Synchronous Agreement Systems](../papers.md#weak-strong) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/weak-strong.md) (2020)
+- [Revisiting the Power of Non-Equivocation in Distributed Protocols](../papers.md#compile-neq) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/compile-neq.md) (2022)
+- [Relating Knowledge and Coordinated Action: The Knowledge of Preconditions Principle](../papers.md#action-preconditions) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/action-preconditions.md) (2016)
 
 ## Concepts
 

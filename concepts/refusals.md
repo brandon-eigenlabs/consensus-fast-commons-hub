@@ -54,9 +54,9 @@ Can a refusal at one receiver rule out five matching votes at another?
 
 ## Papers
 
-- [Optimal Signature-Free Consensus Made Simple](../papers/uniform-adopt-commit.md) (2026)
-- [Minimmit: Fast Finality with Even Faster Blocks](../papers/minimmit.md) (2026)
-- [Revisiting Fast Tendermint: An Agreement Violation and Two Repairs](../papers/fast-tendermint-repairs.md) (2026)
+- [Optimal Signature-Free Consensus Made Simple](../papers.md#uniform-adopt-commit) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/uniform-adopt-commit.md) (2026)
+- [Minimmit: Fast Finality with Even Faster Blocks](../papers.md#minimmit) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/minimmit.md) (2026)
+- [Revisiting Fast Tendermint: An Agreement Violation and Two Repairs](../papers.md#fast-tendermint-repairs) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-tendermint-repairs.md) (2026)
 
 ## Nearby concepts
 

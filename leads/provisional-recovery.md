@@ -43,12 +43,12 @@ Stop if a conflicting candidate remains possible, or the change requires a later
 
 ## Research to consult
 
-- [Revisiting Fast Practical Byzantine Fault Tolerance](../papers/revisiting-recovery.md) (2017)
-- [Revisiting Fast Practical Byzantine Fault Tolerance: Thelma, Velma, and Zelma](../papers/thelma.md) (2018)
-- [Jolteon and Ditto: Network-Adaptive Efficient Consensus with Asynchronous Fallback](../papers/ditto.md) (2022)
-- [Multi-Valued Connected Consensus: A New Perspective on Crusader Agreement and Adopt-Commit](../papers/connected-consensus.md) (2024)
-- [Zyzzyva: Speculative Byzantine Fault Tolerance](../papers/zyzzyva.md) (2009)
-- [Proof-of-Execution: Reaching Consensus through Fault-Tolerant Speculation](../papers/proof-of-execution.md) (2021)
+- [Revisiting Fast Practical Byzantine Fault Tolerance](../papers.md#revisiting-recovery) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/revisiting-recovery.md) (2017)
+- [Revisiting Fast Practical Byzantine Fault Tolerance: Thelma, Velma, and Zelma](../papers.md#thelma) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/thelma.md) (2018)
+- [Jolteon and Ditto: Network-Adaptive Efficient Consensus with Asynchronous Fallback](../papers.md#ditto) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/ditto.md) (2022)
+- [Multi-Valued Connected Consensus: A New Perspective on Crusader Agreement and Adopt-Commit](../papers.md#connected-consensus) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/connected-consensus.md) (2024)
+- [Zyzzyva: Speculative Byzantine Fault Tolerance](../papers.md#zyzzyva) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/zyzzyva.md) (2009)
+- [Proof-of-Execution: Reaching Consensus through Fault-Tolerant Speculation](../papers.md#proof-of-execution) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/proof-of-execution.md) (2021)
 
 ## Concepts
 

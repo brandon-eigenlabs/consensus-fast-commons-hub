@@ -4,7 +4,7 @@ title: "Hint streams"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["cachin-tessaro-avid", "locher-failure", "graded-dispersal", "supported-broadcast", "covering-bound", "enumerative", "qpack", "bandwidth-headroom"]
+cites: ["cachin-tessaro-avid", "locher-failure", "graded-dispersal", "supported-broadcast", "covering-bound", "enumerative", "qpack", "bandwidth-headroom", "shared-cache", "feedback-prefetch", "budgeted-coverage"]
 submissions: []
 report-sections: ["related experiments-latency.md#part-wire-experiments"]
 relations:
@@ -58,6 +58,8 @@ relations:
   - { rel: related, target: concepts/singleton-preimage.md }
   - { rel: related, target: concepts/context-synchronization.md }
   - { rel: related, target: concepts/queue-headroom.md }
+  - { rel: related, target: concepts/prefetch-timeliness.md }
+  - { rel: related, target: concepts/coverage-by-deadline.md }
   - { rel: motivates, target: leads/hint-break-even.md }
   - { rel: motivates, target: leads/one-extra-event.md }
   - { rel: motivates, target: leads/pending-nomination.md }
@@ -68,6 +70,9 @@ relations:
   - { rel: motivates, target: leads/hint-coupling.md }
   - { rel: motivates, target: leads/fragment-agreement.md }
   - { rel: motivates, target: leads/context-order.md }
+  - { rel: motivates, target: leads/ninth-position.md }
+  - { rel: related, target: negatives/equal-coverage.md }
+  - { rel: related, target: negatives/changed-ack.md }
   - { rel: related, target: negatives/joint-effects.md }
   - { rel: related, target: negatives/discarded-reference.md }
   - { rel: related, target: negatives/two-unbound-symbols.md }
@@ -97,10 +102,13 @@ Does moving the last hint closer to a ballot delay another sender’s ballot at 
 
 ## Counterexamples and limits
 
+- [Complete final coverage can miss an earlier request](../negatives/equal-coverage.md)
+- [A changed acknowledgment time need not change a completion](../negatives/changed-ack.md)
 - [Discarding a slower change can hide a faster combination](../negatives/joint-effects.md)
 - [Repeating a packet may leave a vote unusable](../negatives/discarded-reference.md)
 - [Two hidden endorsements can fit different decisions](../negatives/two-unbound-symbols.md)
-- [Two shorter hint schedules can slow each other down](../negatives/wire-experiments.md)
+
+[All related entries in the concept index](../concepts.md#hint-streaming)
 
 ## Submission studies
 
@@ -114,14 +122,14 @@ Does moving the last hint closer to a ballot delay another sender’s ballot at 
 
 ## Papers
 
-- [Asynchronous Verifiable Information Dispersal](../papers/cachin-tessaro-avid.md) (2005)
-- [Efficient Byzantine Reliable Broadcast in the Failure Case](../papers/locher-failure.md) (2026)
-- [Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance](../papers/graded-dispersal.md) (2025)
-- [Asynchronous Byzantine Lattice Agreement with Logarithmic Response Time and Optimal Resilience](../papers/supported-broadcast.md) (2026)
-- [Asymptotically Optimal Covering Designs](../papers/covering-bound.md) (1996)
+- [Asynchronous Verifiable Information Dispersal](../papers.md#cachin-tessaro-avid) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/cachin-tessaro-avid.md) (2005)
+- [Efficient Byzantine Reliable Broadcast in the Failure Case](../papers.md#locher-failure) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/locher-failure.md) (2026)
+- [Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance](../papers.md#graded-dispersal) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/graded-dispersal.md) (2025)
+- [Asynchronous Byzantine Lattice Agreement with Logarithmic Response Time and Optimal Resilience](../papers.md#supported-broadcast) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/supported-broadcast.md) (2026)
+- [Asymptotically Optimal Covering Designs](../papers.md#covering-bound) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/covering-bound.md) (1996)
 
 [All related entries in the concept index](../concepts.md#hint-streaming)
 
 ## Nearby concepts
 
-[Wire encoding](../concepts/wire-encoding.md) · [Progress estimation](../concepts/progress-estimation.md) · [Order of local events](../concepts/event-order.md) · [Side information](../concepts/side-information.md) · [Covering design](../concepts/covering-design.md) · [A label with one possible source value](../concepts/singleton-preimage.md) · [Context synchronization](../concepts/context-synchronization.md) · [Queue headroom](../concepts/queue-headroom.md)
+[Wire encoding](../concepts/wire-encoding.md) · [Progress estimation](../concepts/progress-estimation.md) · [Order of local events](../concepts/event-order.md) · [Side information](../concepts/side-information.md) · [Covering design](../concepts/covering-design.md) · [A label with one possible source value](../concepts/singleton-preimage.md) · [Context synchronization](../concepts/context-synchronization.md) · [Queue headroom](../concepts/queue-headroom.md) · [Prefetch timeliness](../concepts/prefetch-timeliness.md) · [Coverage by a deadline](../concepts/coverage-by-deadline.md)

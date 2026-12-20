@@ -4,7 +4,7 @@ title: "Context synchronization"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["rohc-order", "qpack", "informed-marking"]
+cites: ["rohc-order", "qpack", "informed-marking", "shared-cache"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -20,8 +20,10 @@ relations:
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/blocked-decoding.md }
   - { rel: related, target: concepts/delayed-replica.md }
+  - { rel: related, target: concepts/instant-decoding.md }
   - { rel: motivates, target: leads/context-order.md }
   - { rel: motivates, target: leads/usable-vote.md }
+  - { rel: motivates, target: leads/restored-index.md }
   - { rel: related, target: negatives/discarded-reference.md }
   - { rel: related, target: negatives/shared-code.md }
 ---
@@ -42,6 +44,7 @@ Does the decoder know which earlier data the voter used? Change the previous hin
 
 - [Can an earlier or later hint change which value a reference means?](../leads/context-order.md)
 - [Which sender benefits from the shortest representation?](../leads/usable-vote.md)
+- [What can a receiver use when a restoration overtakes its hint?](../leads/restored-index.md)
 
 ## Counterexamples and limits
 
@@ -57,10 +60,11 @@ Does the decoder know which earlier data the voter used? Change the previous hin
 
 ## Papers
 
-- [RObust Header Compression (ROHC): ROHC over Channels That Can Reorder Packets](../papers/rohc-order.md) (2006)
-- [QPACK: Field Compression for HTTP/3](../papers/qpack.md) (2022)
-- [The Effect of Packet Loss on Redundancy Elimination in Cellular Wireless Networks](../papers/informed-marking.md) (2010)
+- [RObust Header Compression (ROHC): ROHC over Channels That Can Reorder Packets](../papers.md#rohc-order) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/rohc-order.md) (2006)
+- [QPACK: Field Compression for HTTP/3](../papers.md#qpack) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/qpack.md) (2022)
+- [The Effect of Packet Loss on Redundancy Elimination in Cellular Wireless Networks](../papers.md#informed-marking) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/informed-marking.md) (2010)
+- [A Protocol-Independent Technique for Eliminating Redundant Network Traffic](../papers/shared-cache.md) (2000)
 
 ## Nearby concepts
 
-[Side information](../concepts/side-information.md) · [Hint streams](../concepts/hint-streaming.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Order of local events](../concepts/event-order.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Delayed replication](../concepts/delayed-replica.md)
+[Side information](../concepts/side-information.md) · [Hint streams](../concepts/hint-streaming.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Order of local events](../concepts/event-order.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Delayed replication](../concepts/delayed-replica.md) · [Instant decoding](../concepts/instant-decoding.md)

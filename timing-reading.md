@@ -11,7 +11,7 @@
 
 **Try it.** In the trial panel, one sender’s width has two possible changes and there are seven senders. A release control also has two possible changes, with thirteen controls. For a randomly selected *control* the chance of choosing a width is 7/20. For a randomly selected *family* the chance is 1/2. Keep all the same raw counts and compare the miss fractions. The preferred schedule changes.
 
-See the [paper record](papers/interference-budget.md) and the [research question](leads/sensitivity-mixture.md).
+See the [paper record](papers.md#interference-budget) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/interference-budget.md) and the [research question](leads/sensitivity-mixture.md).
 
 <a name="pacing"></a>
 ## What if every sender moves together?
@@ -20,7 +20,7 @@ See the [paper record](papers/interference-budget.md) and the [research question
 
 **Try it.** In the [26a opening at 4](timing.md#crossing), add 121 ns to the checkpoint and subtract 121 ns from the next advertisement. Their order reverses. Now add 121 ns to both. Their order stays fixed. Construct a third test in which a sender’s release floor moves but its previous transmissions still occupy the link. The effective start is the later of the floor and the previous completion, so under this condition a small advance has no effect. This is a calculation about a finite queue. It has no TCP congestion window.
 
-See the [paper record](papers/pacing-synchronization.md) and the [input pacing concept](concepts/input-pacing.md).
+See the [paper record](papers.md#pacing-synchronization) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/pacing-synchronization.md) and the [input pacing concept](concepts/input-pacing.md).
 
 <a name="headroom"></a>
 ## Where did the spare time go?
@@ -29,7 +29,7 @@ See the [paper record](papers/pacing-synchronization.md) and the [input pacing c
 
 **Try it.** Move a 100-byte advertisement to a time 500 ns earlier on a link that needs 80 ns per byte. It still needs 8,000 ns of service. If an earlier frame held the link until 300 ns before its original release, the first 200 ns of the proposed advance fall in that busy interval. The packet leaves only 300 ns earlier. A downstream queue may absorb that entire difference.
 
-See [HULL](papers/bandwidth-headroom.md) and [queue headroom](concepts/queue-headroom.md).
+See [HULL](papers.md#bandwidth-headroom) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bandwidth-headroom.md) and [queue headroom](concepts/queue-headroom.md).
 
 <a name="incast"></a>
 ## Which completion matters?
@@ -38,7 +38,7 @@ See [HULL](papers/bandwidth-headroom.md) and [queue headroom](concepts/queue-hea
 
 **Try it.** Suppose one reply arrives at 0 ns and two at 10 ns. A handler takes 40 ns per reply and starts immediately. The last finishes at 120 ns. Moving the last reply to 70 ns leaves the completion unchanged. Moving it to 100 ns lets the queue drain first, so it finishes at 140 ns. A lower peak queue length alone cannot settle the comparison.
 
-See [DCTCP](papers/incast-jitter.md), [incast](concepts/incast.md) and [the experiment with two simultaneous changes](timing.md#together).
+See [DCTCP](papers.md#incast-jitter) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/incast-jitter.md), [incast](concepts/incast.md) and [the experiment with two simultaneous changes](timing.md#together).
 
 <a name="restore"></a>
 ## Who still needs the delayed copy?
@@ -47,7 +47,7 @@ See [DCTCP](papers/incast-jitter.md), [incast](concepts/incast.md) and [the expe
 
 Consider an illustrative pair of otherwise idle first-in, first-out handlers, each taking 40,000 ns per packet. Receiver A can proceed after a reference arriving at 170,000 ns. Receiver B needs a separate packet arriving at 161,000 ns. Without extra traffic they finish at 210,000 and 201,000 ns. A literal vote arriving at both at 160,000 ns resolves A’s wait at 200,000 ns. At B the same vote is redundant and delays its required packet until 240,000 ns. The first recipient gains 10,000 ns while the maximum rises by 30,000 ns. This exercise assumes both alternatives supply equivalent evidence at A.
 
-See [the paper record](papers/delayed-replication.md) and [the question about delayed restoration](leads/restoration-residual.md). Check whether a receiver can interpret a reference and whether it still needs the literal value in a later proof. A sender can use only its local evidence when choosing a release.
+See [the paper record](papers.md#delayed-replication) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/delayed-replication.md) and [the question about delayed restoration](leads/restoration-residual.md). Check whether a receiver can interpret a reference and whether it still needs the literal value in a later proof. A sender can use only its local evidence when choosing a release.
 
 ---
 

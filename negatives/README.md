@@ -4,6 +4,7 @@ These pages separate counterexamples for one proposed rule from conditional limi
 
 [Library](../README.md) · [Evidence](../COMMONS.md)
 
+- [A changed acknowledgment time need not change a completion](changed-ack.md)
 - [A fixed active five cannot always finish in two replayable waves](two-waves.md)
 - [A fixed missing acknowledgment leaves no universally safe roster](four-acks.md)
 - [A higher win count can hide a slower mean](wins-or-time.md)
@@ -20,6 +21,7 @@ These pages separate counterexamples for one proposed rule from conditional limi
 - [An unresolved symbol and the primary can use up the entire intersection](inside-primary.md)
 - [Another receiver cannot assume the voter is honest](trust-voter.md)
 - [Checking a deferred voter at the receiver can miss a disagreement at the sender](late-check.md)
+- [Complete final coverage can miss an earlier request](equal-coverage.md)
 - [Discarding a slower change can hide a faster combination](joint-effects.md)
 - [Five replies split 2, 2 and 1 can hide five votes for x elsewhere](local-refusal.md)
 - [Five reports can hide incompatible decisions from six voters](five-report-split.md)

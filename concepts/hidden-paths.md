@@ -42,9 +42,9 @@ Can two different leaders leave the same transcript at a participant who sends a
 
 ## Papers
 
-- [Early-Deciding Consensus is Expensive](../papers/cost-deciding.md) (2013)
-- [Unbeatable consensus](../papers/unbeatable.md) (2022)
-- [The Time Complexity of Consensus Under Oblivious Message Adversaries](../papers/oblivious-adversaries.md) (2023)
+- [Early-Deciding Consensus is Expensive](../papers.md#cost-deciding) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/cost-deciding.md) (2013)
+- [Unbeatable consensus](../papers.md#unbeatable) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/unbeatable.md) (2022)
+- [The Time Complexity of Consensus Under Oblivious Message Adversaries](../papers.md#oblivious-adversaries) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/oblivious-adversaries.md) (2023)
 
 ## Nearby concepts
 

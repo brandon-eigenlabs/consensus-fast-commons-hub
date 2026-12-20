@@ -45,9 +45,9 @@ The result depends on the sizes of the losses and which trials occur. It is a co
 
 ## Background
 
-- [Benchmarking Optimization Software with Performance Profiles](../papers/performance-profiles.md) (2002)
-- [Some Guidelines and Guarantees for Common Random Numbers](../papers/common-random-numbers.md) (1992)
-- [The Tail at Scale](../papers/tail-at-scale.md) (2013)
+- [Benchmarking Optimization Software with Performance Profiles](../papers.md#performance-profiles) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/performance-profiles.md) (2002)
+- [Some Guidelines and Guarantees for Common Random Numbers](../papers.md#common-random-numbers) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/common-random-numbers.md) (1992)
+- [The Tail at Scale](../papers.md#tail-at-scale) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/tail-at-scale.md) (2013)
 
 ## Concepts
 

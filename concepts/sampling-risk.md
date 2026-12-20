@@ -56,11 +56,11 @@ When one identity is the last possible witness, what happens on a sample that mi
 
 ## Papers
 
-- [Probabilistic Quorum Systems](../papers/probabilistic-quorums.md) (2001)
-- [Scalable Byzantine Reliable Broadcast](../papers/scalable-brb.md) (2019)
-- [Dynamic Probabilistic Reliable Broadcast](../papers/dynamic-brb.md) (2025)
-- [Scalable Accountable Byzantine Agreement and Beyond](../papers/scalable-accountability.md) (2026)
-- [Tighter Estimation using Bottom-k Sketches](../papers/bottom-k.md) (2008)
+- [Probabilistic Quorum Systems](../papers.md#probabilistic-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/probabilistic-quorums.md) (2001)
+- [Scalable Byzantine Reliable Broadcast](../papers.md#scalable-brb) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/scalable-brb.md) (2019)
+- [Dynamic Probabilistic Reliable Broadcast](../papers.md#dynamic-brb) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/dynamic-brb.md) (2025)
+- [Scalable Accountable Byzantine Agreement and Beyond](../papers.md#scalable-accountability) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/scalable-accountability.md) (2026)
+- [Tighter Estimation using Bottom-k Sketches](../papers.md#bottom-k) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bottom-k.md) (2008)
 
 [All related entries in the concept index](../concepts.md#sampling-risk)
 

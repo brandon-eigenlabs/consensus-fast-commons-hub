@@ -895,6 +895,38 @@
     "page": "506-516"
   },
   {
+    "id": "budgeted-coverage",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Khuller",
+        "given": "Samir"
+      },
+      {
+        "family": "Moss",
+        "given": "Anna"
+      },
+      {
+        "family": "Naor",
+        "given": "Joseph (Seffi)"
+      }
+    ],
+    "title": "The Budgeted Maximum Coverage Problem",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "container-title": "Information Processing Letters",
+    "URL": "https://thibaut.horel.org/submodularity/papers/khuller1999.pdf#page=3",
+    "DOI": "10.1016/S0020-0190(99)00031-9",
+    "page": "39-45",
+    "volume": "70",
+    "issue": "1"
+  },
+  {
     "id": "burst-recovery",
     "type": "article-journal",
     "author": [
@@ -2300,6 +2332,40 @@
     "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
+    "id": "feedback-prefetch",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Srinath",
+        "given": "Santhosh"
+      },
+      {
+        "family": "Mutlu",
+        "given": "Onur"
+      },
+      {
+        "family": "Kim",
+        "given": "Hyesoon"
+      },
+      {
+        "family": "Patt",
+        "given": "Yale N."
+      }
+    ],
+    "title": "Feedback Directed Prefetching: Improving the Performance and Bandwidth-Efficiency of Hardware Prefetchers",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "container-title": "IEEE HPCA 2007",
+    "URL": "https://hps.ece.utexas.edu/pub/srinath_hpca07.pdf#page=3",
+    "DOI": "10.1109/HPCA.2007.346185",
+    "page": "63-74"
+  },
+  {
     "id": "fin",
     "type": "paper-conference",
     "author": [
@@ -2987,6 +3053,35 @@
     "URL": "https://conferences.sigcomm.org/imc/2010/papers/p294.pdf#page=6",
     "DOI": "10.1145/1879141.1879179",
     "page": "294-300"
+  },
+  {
+    "id": "instant-decode",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Yu",
+        "given": "Mingchao"
+      },
+      {
+        "family": "Sadeghi",
+        "given": "Parastoo"
+      },
+      {
+        "family": "Aboutorab",
+        "given": "Neda"
+      }
+    ],
+    "title": "On Throughput and Decoding Delay Performance of Instantly Decodable Network Coding",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "container-title": "arXiv:1309.0607v1",
+    "URL": "https://arxiv.org/pdf/1309.0607#page=3",
+    "DOI": "10.48550/arXiv.1309.0607"
   },
   {
     "id": "instantaneous-coding",
@@ -5084,6 +5179,32 @@
     "page": "449-478",
     "volume": "39",
     "issue": "3"
+  },
+  {
+    "id": "shared-cache",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Spring",
+        "given": "Neil T."
+      },
+      {
+        "family": "Wetherall",
+        "given": "David"
+      }
+    ],
+    "title": "A Protocol-Independent Technique for Eliminating Redundant Network Traffic",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "container-title": "ACM SIGCOMM 2000",
+    "URL": "https://conferences.sigcomm.org/sigcomm/2000/conf/paper/sigcomm2000-3-1.pdf#page=3",
+    "DOI": "10.1145/347059.347408",
+    "page": "87-95"
   },
   {
     "id": "shoup-smart-avss",

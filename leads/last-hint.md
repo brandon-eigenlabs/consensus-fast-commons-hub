@@ -43,9 +43,9 @@ Stop if additional coverage always arrives too late to help, or the limiting han
 
 ## Research to consult
 
-- [Near-Optimal Communication Byzantine Reliable Broadcast Under a Message Adversary](../papers/message-adversary.md) (2025)
-- [Index Coding With Side Information](../papers/index-coding.md) (2011)
-- [SBFT: A Scalable and Decentralized Trust Infrastructure](../papers/sbft.md) (2019)
+- [Near-Optimal Communication Byzantine Reliable Broadcast Under a Message Adversary](../papers.md#message-adversary) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/message-adversary.md) (2025)
+- [Index Coding With Side Information](../papers.md#index-coding) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/index-coding.md) (2011)
+- [SBFT: A Scalable and Decentralized Trust Infrastructure](../papers.md#sbft) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/sbft.md) (2019)
 
 ## Concepts
 

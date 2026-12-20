@@ -44,10 +44,10 @@ The example concerns the support test in recovery. The complete proof must cover
 
 ## Background
 
-- [Optimal simultaneous Byzantine Agreement, common knowledge and limited information exchange](../papers/limited-exchange.md) (2026)
-- [Knowledge-Based Programs](../papers/knowledge-programs.md) (1997)
-- [Compositional Verification of Composite Byzantine Protocols](../papers/bythos.md) (2024)
-- [A Characterization of Eventual Byzantine Agreement](../papers/eventual-knowledge.md) (2001)
+- [Optimal simultaneous Byzantine Agreement, common knowledge and limited information exchange](../papers.md#limited-exchange) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/limited-exchange.md) (2026)
+- [Knowledge-Based Programs](../papers.md#knowledge-programs) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/knowledge-programs.md) (1997)
+- [Compositional Verification of Composite Byzantine Protocols](../papers.md#bythos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bythos.md) (2024)
+- [A Characterization of Eventual Byzantine Agreement](../papers.md#eventual-knowledge) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/eventual-knowledge.md) (2001)
 
 ## Concepts
 

@@ -88,11 +88,11 @@ Fix the receiver’s earlier messages. Could the same final byte name two differ
 
 ## Papers
 
-- [Round Elimination in Exact Communication Complexity](../papers/promise-equality.md) (2015)
-- [Optimal Lossless Data Compression: Non-Asymptotics and Asymptotics](../papers/finite-lossless.md) (2014)
-- [MiniCast: Minimizing the Communication Complexity of Reliable Broadcast](../papers/minicast.md) (2025)
-- [Fast Tendermint: Speeding Up a Foundational Consensus Protocol](../papers/fast-tendermint.md) (2026)
-- [HotStuff: BFT Consensus with Linearity and Responsiveness](../papers/basic-hotstuff.md) (2019)
+- [Round Elimination in Exact Communication Complexity](../papers.md#promise-equality) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/promise-equality.md) (2015)
+- [Optimal Lossless Data Compression: Non-Asymptotics and Asymptotics](../papers.md#finite-lossless) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/finite-lossless.md) (2014)
+- [MiniCast: Minimizing the Communication Complexity of Reliable Broadcast](../papers.md#minicast) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/minicast.md) (2025)
+- [Fast Tendermint: Speeding Up a Foundational Consensus Protocol](../papers.md#fast-tendermint) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-tendermint.md) (2026)
+- [HotStuff: BFT Consensus with Linearity and Responsiveness](../papers.md#basic-hotstuff) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/basic-hotstuff.md) (2019)
 
 [All related entries in the concept index](../concepts.md#binding)
 

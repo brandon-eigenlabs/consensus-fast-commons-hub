@@ -47,10 +47,10 @@ The conclusion requires the same-leader replay premise and the stated sampling a
 
 ## Background
 
-- [Banyan: Fast Rotating Leader BFT](../papers/banyan.md) (2024)
-- [Easy impossibility proofs for distributed consensus problems](../papers/easy-proofs.md) (1986)
-- [All Byzantine Agreement Problems Are Expensive](../papers/mergeable-executions.md) (2024)
-- [Velisarios: Byzantine Fault-Tolerant Protocols Powered by Coq](../papers/velisarios.md) (2018)
+- [Banyan: Fast Rotating Leader BFT](../papers.md#banyan) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/banyan.md) (2024)
+- [Easy impossibility proofs for distributed consensus problems](../papers.md#easy-proofs) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/easy-proofs.md) (1986)
+- [All Byzantine Agreement Problems Are Expensive](../papers.md#mergeable-executions) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/mergeable-executions.md) (2024)
+- [Velisarios: Byzantine Fault-Tolerant Protocols Powered by Coq](../papers.md#velisarios) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/velisarios.md) (2018)
 
 ## Concepts
 

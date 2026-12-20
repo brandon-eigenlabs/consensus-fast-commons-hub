@@ -69,10 +69,10 @@ How can a receiver distinguish an empty message from a reply that has yet to arr
 
 ## Papers
 
-- [Silence](../papers/silence.md) (2020)
-- [Null Messages, Information and Coordination](../papers/null-messages.md) (2023)
-- [Byzantine Consensus in the Common Case](../papers/common-case.md) (2019)
-- [Accountable MonadBFT: Fast, Responsive, Fork-Resistant Consensus with Speculation Accountability](../papers/accountable-monadbft.md) (2026)
+- [Silence](../papers.md#silence) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/silence.md) (2020)
+- [Null Messages, Information and Coordination](../papers.md#null-messages) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/null-messages.md) (2023)
+- [Byzantine Consensus in the Common Case](../papers.md#common-case) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/common-case.md) (2019)
+- [Accountable MonadBFT: Fast, Responsive, Fork-Resistant Consensus with Speculation Accountability](../papers.md#accountable-monadbft) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/accountable-monadbft.md) (2026)
 
 ## Nearby concepts
 

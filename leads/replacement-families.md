@@ -43,8 +43,8 @@ Stop if a larger family slows the last required acknowledgment or allows two hon
 
 ## Research to consult
 
-- [The Clique Structure of Johnson Graphs](../papers/johnson-cliques.md) (2022)
-- [Read-Write Quorum Systems Made Practical](../papers/quoracle.md) (2021)
+- [The Clique Structure of Johnson Graphs](../papers.md#johnson-cliques) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/johnson-cliques.md) (2022)
+- [Read-Write Quorum Systems Made Practical](../papers.md#quoracle) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/quoracle.md) (2021)
 
 ## Concepts
 

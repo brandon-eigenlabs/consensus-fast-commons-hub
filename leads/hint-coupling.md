@@ -56,10 +56,10 @@ Stop if the joint schedule causes more waiting than it saves or different packet
 
 ## Research to consult
 
-- [Enumerative Source Encoding](../papers/enumerative.md) (1973)
-- [Optimal Lossless Data Compression: Non-Asymptotics and Asymptotics](../papers/finite-lossless.md) (2014)
-- [Less Is More: Trading a Little Bandwidth for Ultra-Low Latency in the Data Center](../papers/bandwidth-headroom.md) (2012)
-- [Data Center TCP (DCTCP)](../papers/incast-jitter.md) (2010)
+- [Enumerative Source Encoding](../papers.md#enumerative) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/enumerative.md) (1973)
+- [Optimal Lossless Data Compression: Non-Asymptotics and Asymptotics](../papers.md#finite-lossless) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/finite-lossless.md) (2014)
+- [Less Is More: Trading a Little Bandwidth for Ultra-Low Latency in the Data Center](../papers.md#bandwidth-headroom) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bandwidth-headroom.md) (2012)
+- [Data Center TCP (DCTCP)](../papers.md#incast-jitter) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/incast-jitter.md) (2010)
 
 ## Concepts
 

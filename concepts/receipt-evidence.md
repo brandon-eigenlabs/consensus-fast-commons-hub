@@ -22,6 +22,7 @@ relations:
   - { rel: related, target: concepts/context-synchronization.md }
   - { rel: related, target: concepts/distributed-knowledge.md }
   - { rel: related, target: concepts/auxiliary-vote.md }
+  - { rel: related, target: concepts/instant-decoding.md }
   - { rel: motivates, target: leads/local-signer.md }
   - { rel: motivates, target: leads/vote-before-receipt.md }
   - { rel: motivates, target: leads/omitted-peer-evidence.md }
@@ -29,6 +30,7 @@ relations:
   - { rel: motivates, target: leads/context-order.md }
   - { rel: motivates, target: leads/packet-order.md }
   - { rel: motivates, target: leads/pooled-receipts.md }
+  - { rel: motivates, target: leads/restored-index.md }
   - { rel: related, target: negatives/service-order.md }
   - { rel: related, target: negatives/discarded-reference.md }
   - { rel: related, target: negatives/fixed-relay.md }
@@ -77,14 +79,14 @@ If the same vote and acknowledgment arrive at 6 either way, how can 6 tell which
 
 ## Papers
 
-- [Cheap Paxos](../papers/cheap-paxos.md) (2004)
-- [Fire!](../papers/fire.md) (2021)
-- [Compositional Verification of Composite Byzantine Protocols](../papers/bythos.md) (2024)
-- [Frugal Byzantine Computing](../papers/frugal.md) (2021)
-- [A Little Knowledge Goes a Long Way: Knowledge-Based Derivations and Correctness Proofs for a Family of Protocols](../papers/sequence.md) (1992)
+- [Cheap Paxos](../papers.md#cheap-paxos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/cheap-paxos.md) (2004)
+- [Fire!](../papers.md#fire) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fire.md) (2021)
+- [Compositional Verification of Composite Byzantine Protocols](../papers.md#bythos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bythos.md) (2024)
+- [Frugal Byzantine Computing](../papers.md#frugal) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/frugal.md) (2021)
+- [A Little Knowledge Goes a Long Way: Knowledge-Based Derivations and Correctness Proofs for a Family of Protocols](../papers.md#sequence) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/sequence.md) (1992)
 
 [All related entries in the concept index](../concepts.md#receipt-evidence)
 
 ## Nearby concepts
 
-[Order of local events](../concepts/event-order.md) · [Causal paths](../concepts/causal-paths.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md) · [Context synchronization](../concepts/context-synchronization.md) · [Distributed knowledge](../concepts/distributed-knowledge.md) · [Auxiliary vote](../concepts/auxiliary-vote.md)
+[Order of local events](../concepts/event-order.md) · [Causal paths](../concepts/causal-paths.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md) · [Context synchronization](../concepts/context-synchronization.md) · [Distributed knowledge](../concepts/distributed-knowledge.md) · [Auxiliary vote](../concepts/auxiliary-vote.md) · [Instant decoding](../concepts/instant-decoding.md)

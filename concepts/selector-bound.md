@@ -45,8 +45,8 @@ How many possible guesses from a fixed set of ranks can one peer make when the t
 
 ## Papers
 
-- [Implementation of Reduced Form Auctions: A Geometric Approach](../papers/border.md) (1991)
-- [Extreme Points and Majorization: Economic Applications](../papers/rank-majorization.md) (2021)
+- [Implementation of Reduced Form Auctions: A Geometric Approach](../papers.md#border) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/border.md) (1991)
+- [Extreme Points and Majorization: Economic Applications](../papers.md#rank-majorization) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/rank-majorization.md) (2021)
 
 ## Nearby concepts
 

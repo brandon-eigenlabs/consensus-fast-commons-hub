@@ -41,9 +41,9 @@ Suppose the other proposals already have fixed ranks. Why does the second-best r
 
 ## Papers
 
-- [Tighter Estimation using Bottom-k Sketches](../papers/bottom-k.md) (2008)
-- [Extreme Points and Majorization: Economic Applications](../papers/rank-majorization.md) (2021)
-- [Banyan: Fast Rotating Leader BFT](../papers/banyan.md) (2024)
+- [Tighter Estimation using Bottom-k Sketches](../papers.md#bottom-k) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bottom-k.md) (2008)
+- [Extreme Points and Majorization: Economic Applications](../papers.md#rank-majorization) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/rank-majorization.md) (2021)
+- [Banyan: Fast Rotating Leader BFT](../papers.md#banyan) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/banyan.md) (2024)
 
 ## Nearby concepts
 

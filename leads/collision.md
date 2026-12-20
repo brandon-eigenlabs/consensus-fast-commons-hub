@@ -41,8 +41,8 @@ Stop if one decoded vote or list can change its meaning when the matching hint a
 
 ## Research to consult
 
-- [Efficient Signature-Free Validated Agreement](../papers/hash-ext.md) (2024)
-- [Hash-Based Asynchronous MVBA with Optimal Complexity and Near-Optimal Resilience](../papers/reducer.md) (2026)
+- [Efficient Signature-Free Validated Agreement](../papers.md#hash-ext) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/hash-ext.md) (2024)
+- [Hash-Based Asynchronous MVBA with Optimal Complexity and Near-Optimal Resilience](../papers.md#reducer) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/reducer.md) (2026)
 
 ## Concepts
 

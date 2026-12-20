@@ -44,10 +44,10 @@ Only the listed perturbations were tested. Simultaneous changes, a different hor
 
 ## Background
 
-- [Robust Priority Assignment for Fixed Priority Real-Time Systems](../papers/interference-budget.md) (2007)
-- [Less Is More: Trading a Little Bandwidth for Ultra-Low Latency in the Data Center](../papers/bandwidth-headroom.md) (2012)
-- [Data Center TCP (DCTCP)](../papers/incast-jitter.md) (2010)
-- [Understanding the Performance of TCP Pacing](../papers/pacing-synchronization.md) (2000)
+- [Robust Priority Assignment for Fixed Priority Real-Time Systems](../papers.md#interference-budget) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/interference-budget.md) (2007)
+- [Less Is More: Trading a Little Bandwidth for Ultra-Low Latency in the Data Center](../papers.md#bandwidth-headroom) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bandwidth-headroom.md) (2012)
+- [Data Center TCP (DCTCP)](../papers.md#incast-jitter) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/incast-jitter.md) (2010)
+- [Understanding the Performance of TCP Pacing](../papers.md#pacing-synchronization) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/pacing-synchronization.md) (2000)
 
 ## Concepts
 

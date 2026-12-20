@@ -45,9 +45,9 @@ Stop if the receiver can return using a vote that can still be superseded, or th
 
 ## Research to consult
 
-- [Quorum Tree Abstractions of Consensus Protocols](../papers/quorum-trees.md) (2023)
-- [Holistic Verification of Blockchain Consensus](../papers/holistic-verification.md) (2022)
-- [Paxos Made EPR: Decidable Reasoning about Distributed Protocols](../papers/paxos-epr.md) (2017)
+- [Quorum Tree Abstractions of Consensus Protocols](../papers.md#quorum-trees) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/quorum-trees.md) (2023)
+- [Holistic Verification of Blockchain Consensus](../papers.md#holistic-verification) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/holistic-verification.md) (2022)
+- [Paxos Made EPR: Decidable Reasoning about Distributed Protocols](../papers.md#paxos-epr) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/paxos-epr.md) (2017)
 
 ## Concepts
 

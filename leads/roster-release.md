@@ -47,9 +47,9 @@ Stop if either interpretation can leave conflicting values open in recovery, or 
 
 ## Research to consult
 
-- [Intersection Theorems for Systems of Finite Sets](../papers/erdos-ko-rado.md) (1961)
-- [Byzantine Quorum Systems](../papers/byzantine-quorums.md) (1998)
-- [Revisiting Fast Practical Byzantine Fault Tolerance](../papers/revisiting-recovery.md) (2017)
+- [Intersection Theorems for Systems of Finite Sets](../papers.md#erdos-ko-rado) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/erdos-ko-rado.md) (1961)
+- [Byzantine Quorum Systems](../papers.md#byzantine-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/byzantine-quorums.md) (1998)
+- [Revisiting Fast Practical Byzantine Fault Tolerance](../papers.md#revisiting-recovery) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/revisiting-recovery.md) (2017)
 
 ## Concepts
 

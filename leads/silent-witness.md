@@ -43,10 +43,10 @@ Stop if the sender whose proposal changes is the only eligible witness, a signat
 
 ## Research to consult
 
-- [Optimality and Trade-Offs in Fast BFT SMR](../papers/fast-smr.md) (2026)
-- [Revisiting Optimal Resilience of Fast Byzantine Consensus](../papers/fast-byzantine-consensus.md) (2021)
-- [All Byzantine Agreement Problems Are Expensive](../papers/mergeable-executions.md) (2024)
-- [Easy impossibility proofs for distributed consensus problems](../papers/easy-proofs.md) (1986)
+- [Optimality and Trade-Offs in Fast BFT SMR](../papers.md#fast-smr) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-smr.md) (2026)
+- [Revisiting Optimal Resilience of Fast Byzantine Consensus](../papers.md#fast-byzantine-consensus) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-byzantine-consensus.md) (2021)
+- [All Byzantine Agreement Problems Are Expensive](../papers.md#mergeable-executions) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/mergeable-executions.md) (2024)
+- [Easy impossibility proofs for distributed consensus problems](../papers.md#easy-proofs) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/easy-proofs.md) (1986)
 
 ## Concepts
 

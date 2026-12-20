@@ -4,7 +4,7 @@ title: "Blocked decoding"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["qpack", "informed-marking", "instantaneous-coding", "burst-recovery"]
+cites: ["qpack", "informed-marking", "instantaneous-coding", "burst-recovery", "instant-decode"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -20,9 +20,11 @@ relations:
   - { rel: related, target: concepts/deferred-vote.md }
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/delayed-replica.md }
+  - { rel: related, target: concepts/instant-decoding.md }
   - { rel: motivates, target: leads/context-order.md }
   - { rel: motivates, target: leads/usable-vote.md }
   - { rel: motivates, target: leads/packet-order.md }
+  - { rel: motivates, target: leads/restored-index.md }
   - { rel: related, target: negatives/service-order.md }
   - { rel: related, target: negatives/discarded-reference.md }
   - { rel: related, target: negatives/shared-code.md }
@@ -45,6 +47,7 @@ What can the receiver do while a hint is missing, and which later messages still
 - [Can an earlier or later hint change which value a reference means?](../leads/context-order.md)
 - [Which sender benefits from the shortest representation?](../leads/usable-vote.md)
 - [When can a shorter vote delay agreement?](../leads/packet-order.md)
+- [What can a receiver use when a restoration overtakes its hint?](../leads/restored-index.md)
 
 ## Counterexamples and limits
 
@@ -61,11 +64,12 @@ What can the receiver do while a hint is missing, and which later messages still
 
 ## Papers
 
-- [QPACK: Field Compression for HTTP/3](../papers/qpack.md) (2022)
-- [The Effect of Packet Loss on Redundancy Elimination in Cellular Wireless Networks](../papers/informed-marking.md) (2010)
-- [Zero-Delay and Causal Single-User and Multi-User Lossy Source Coding with Decoder Side Information](../papers/instantaneous-coding.md) (2014)
-- [Zero-Delay Sequential Transmission of Markov Sources Over Burst Erasure Channels](../papers/burst-recovery.md) (2014)
+- [QPACK: Field Compression for HTTP/3](../papers.md#qpack) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/qpack.md) (2022)
+- [The Effect of Packet Loss on Redundancy Elimination in Cellular Wireless Networks](../papers.md#informed-marking) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/informed-marking.md) (2010)
+- [Zero-Delay and Causal Single-User and Multi-User Lossy Source Coding with Decoder Side Information](../papers.md#instantaneous-coding) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/instantaneous-coding.md) (2014)
+- [Zero-Delay Sequential Transmission of Markov Sources Over Burst Erasure Channels](../papers.md#burst-recovery) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/burst-recovery.md) (2014)
+- [On Throughput and Decoding Delay Performance of Instantly Decodable Network Coding](../papers/instant-decode.md) (2013)
 
 ## Nearby concepts
 
-[Context synchronization](../concepts/context-synchronization.md) · [Confusability](../concepts/confusability.md) · [Causal paths](../concepts/causal-paths.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Deferred votes](../concepts/deferred-vote.md) · [Order of local events](../concepts/event-order.md) · [Delayed replication](../concepts/delayed-replica.md)
+[Context synchronization](../concepts/context-synchronization.md) · [Confusability](../concepts/confusability.md) · [Causal paths](../concepts/causal-paths.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Deferred votes](../concepts/deferred-vote.md) · [Order of local events](../concepts/event-order.md) · [Delayed replication](../concepts/delayed-replica.md) · [Instant decoding](../concepts/instant-decoding.md)

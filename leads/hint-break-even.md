@@ -41,8 +41,8 @@ Stop if the change lowers total bytes but increases the weighted maxima, or deco
 
 ## Research to consult
 
-- [Asynchronous Verifiable Information Dispersal](../papers/cachin-tessaro-avid.md) (2005)
-- [Efficient Signature-Free Validated Agreement](../papers/hash-ext.md) (2024)
+- [Asynchronous Verifiable Information Dispersal](../papers.md#cachin-tessaro-avid) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/cachin-tessaro-avid.md) (2005)
+- [Efficient Signature-Free Validated Agreement](../papers.md#hash-ext) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/hash-ext.md) (2024)
 
 ## Concepts
 

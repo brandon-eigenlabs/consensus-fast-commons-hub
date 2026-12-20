@@ -49,9 +49,9 @@ Which decision could be final by the time a correction arrives?
 
 ## Papers
 
-- [The Next 700 BFT Protocols](../papers/abstract-bft.md) (2010)
-- [Fast Byzantine Total Order Broadcast](../papers/flutter.md) (2026)
-- [Efficient Straggler Replication in Large-Scale Parallel Computing](../papers/delayed-replication.md) (2019)
+- [The Next 700 BFT Protocols](../papers.md#abstract-bft) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/abstract-bft.md) (2010)
+- [Fast Byzantine Total Order Broadcast](../papers.md#flutter) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/flutter.md) (2026)
+- [Efficient Straggler Replication in Large-Scale Parallel Computing](../papers.md#delayed-replication) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/delayed-replication.md) (2019)
 
 ## Nearby concepts
 

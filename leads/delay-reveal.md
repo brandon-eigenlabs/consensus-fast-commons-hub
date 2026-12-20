@@ -40,9 +40,9 @@ Stop if the success argument depends on the scheduler keeping a revealed rank hi
 
 ## Research to consult
 
-- [Asynchronous Consensus without Trusted Setup or Public-Key Cryptography](../papers/das-setup-free.md) (2024)
-- [Fast Asynchronous Byzantine Agreement with Optimal Resilience](../papers/canetti-rabin.md) (1993)
-- [Distributed Randomness from Approximate Agreement](../papers/approximate-coin.md) (2022)
+- [Asynchronous Consensus without Trusted Setup or Public-Key Cryptography](../papers.md#das-setup-free) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/das-setup-free.md) (2024)
+- [Fast Asynchronous Byzantine Agreement with Optimal Resilience](../papers.md#canetti-rabin) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/canetti-rabin.md) (1993)
+- [Distributed Randomness from Approximate Agreement](../papers.md#approximate-coin) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/approximate-coin.md) (2022)
 
 ## Concepts
 

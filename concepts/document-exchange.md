@@ -33,9 +33,9 @@ Measure the bytes needed to repair the two lists when they have little overlap. 
 
 ## Papers
 
-- [Optimal Document Exchange and New Codes for Insertions and Deletions](../papers/optimal-exchange.md) (2019)
-- [Deterministic Document Exchange Protocols, and Almost Optimal Binary Codes for Edit Errors](../papers/deterministic-sketch.md) (2018)
-- [Efficient Deterministic Single Round Document Exchange for Edit Distance](../papers/early-exchange.md) (2015)
+- [Optimal Document Exchange and New Codes for Insertions and Deletions](../papers.md#optimal-exchange) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/optimal-exchange.md) (2019)
+- [Deterministic Document Exchange Protocols, and Almost Optimal Binary Codes for Edit Errors](../papers.md#deterministic-sketch) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/deterministic-sketch.md) (2018)
+- [Efficient Deterministic Single Round Document Exchange for Edit Distance](../papers.md#early-exchange) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/early-exchange.md) (2015)
 
 ## Nearby concepts
 

@@ -42,10 +42,10 @@ Stop if the last return does not improve in a held-out workload or the same reco
 
 ## Research to consult
 
-- [Optimistic Reliable Broadcast in Three Steps](../papers/paired-witness-broadcast.md) (2026)
-- [Optimistic, Signature-Free Reliable Broadcast and Its Applications](../papers/opt-rbc.md) (2025)
-- [DAG It Off: Latency Prefers No Common Coins](../papers/black-marlin.md) (2025)
-- [Early-Deciding Consensus is Expensive](../papers/cost-deciding.md) (2013)
+- [Optimistic Reliable Broadcast in Three Steps](../papers.md#paired-witness-broadcast) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/paired-witness-broadcast.md) (2026)
+- [Optimistic, Signature-Free Reliable Broadcast and Its Applications](../papers.md#opt-rbc) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/opt-rbc.md) (2025)
+- [DAG It Off: Latency Prefers No Common Coins](../papers.md#black-marlin) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/black-marlin.md) (2025)
+- [Early-Deciding Consensus is Expensive](../papers.md#cost-deciding) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/cost-deciding.md) (2013)
 
 ## Concepts
 

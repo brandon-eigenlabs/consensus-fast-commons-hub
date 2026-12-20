@@ -54,7 +54,7 @@ If 3 and 4 are both absent, can 1 use its group missing 0 and 4 while 6 reuses t
 
 ## Papers
 
-- [Read-Write Quorum Systems Made Practical](../papers/quoracle.md) (2021)
+- [Read-Write Quorum Systems Made Practical](../papers.md#quoracle) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/quoracle.md) (2021)
 
 ## Nearby concepts
 

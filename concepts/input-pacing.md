@@ -102,10 +102,10 @@ Which ordering changes if an announcement is delivered to fewer peers?
 
 ## Papers
 
-- [Byzantine Consensus in the Random Asynchronous Model](../papers/random-asynchrony.md) (2025)
-- [Prioritized-MVBA: A New Approach to Design an Optimal Asynchronous Byzantine Agreement Protocol](../papers/prioritized.md) (2024)
-- [Less Is More: Trading a Little Bandwidth for Ultra-Low Latency in the Data Center](../papers/bandwidth-headroom.md) (2012)
-- [Understanding the Performance of TCP Pacing](../papers/pacing-synchronization.md) (2000)
+- [Byzantine Consensus in the Random Asynchronous Model](../papers.md#random-asynchrony) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/random-asynchrony.md) (2025)
+- [Prioritized-MVBA: A New Approach to Design an Optimal Asynchronous Byzantine Agreement Protocol](../papers.md#prioritized) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/prioritized.md) (2024)
+- [Less Is More: Trading a Little Bandwidth for Ultra-Low Latency in the Data Center](../papers.md#bandwidth-headroom) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bandwidth-headroom.md) (2012)
+- [Understanding the Performance of TCP Pacing](../papers.md#pacing-synchronization) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/pacing-synchronization.md) (2000)
 
 ## Nearby concepts
 

@@ -4,7 +4,7 @@ title: "Progress estimation"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["locher-failure", "random-asynchrony", "finite-counter-verification", "chitu", "tail-at-scale"]
+cites: ["locher-failure", "random-asynchrony", "finite-counter-verification", "chitu", "tail-at-scale", "instant-decode", "budgeted-coverage"]
 submissions: []
 report-sections: ["related experiments-recovery.md#part-report-timing"]
 relations:
@@ -37,6 +37,7 @@ relations:
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/paired-comparison.md }
   - { rel: related, target: concepts/performance-profile.md }
+  - { rel: related, target: concepts/prefetch-timeliness.md }
   - { rel: motivates, target: leads/quiet-check.md }
   - { rel: motivates, target: leads/pace-counterfactual.md }
   - { rel: motivates, target: leads/trailer-window.md }
@@ -82,12 +83,14 @@ If a timing estimate is wrong, which return conditions still protect agreement?
 
 ## Papers
 
-- [Efficient Byzantine Reliable Broadcast in the Failure Case](../papers/locher-failure.md) (2026)
-- [Byzantine Consensus in the Random Asynchronous Model](../papers/random-asynchrony.md) (2025)
-- [Parameterized Verification of Asynchronous Round-Based Distributed Algorithms via Reduction to Finite-Counter Systems](../papers/finite-counter-verification.md) (2026)
-- [Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus](../papers/chitu.md) (2025)
-- [The Tail at Scale](../papers/tail-at-scale.md) (2013)
+- [Efficient Byzantine Reliable Broadcast in the Failure Case](../papers.md#locher-failure) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/locher-failure.md) (2026)
+- [Byzantine Consensus in the Random Asynchronous Model](../papers.md#random-asynchrony) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/random-asynchrony.md) (2025)
+- [Parameterized Verification of Asynchronous Round-Based Distributed Algorithms via Reduction to Finite-Counter Systems](../papers.md#finite-counter-verification) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/finite-counter-verification.md) (2026)
+- [Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus](../papers.md#chitu) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/chitu.md) (2025)
+- [The Tail at Scale](../papers.md#tail-at-scale) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/tail-at-scale.md) (2013)
+
+[All related entries in the concept index](../concepts.md#progress-estimation)
 
 ## Nearby concepts
 
-[Input pacing](../concepts/input-pacing.md) · [Optimistic decisions](../concepts/fast-path.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Paired comparison](../concepts/paired-comparison.md) · [Performance profile](../concepts/performance-profile.md)
+[Input pacing](../concepts/input-pacing.md) · [Optimistic decisions](../concepts/fast-path.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Paired comparison](../concepts/paired-comparison.md) · [Performance profile](../concepts/performance-profile.md) · [Prefetch timeliness](../concepts/prefetch-timeliness.md)

@@ -43,10 +43,10 @@ Stop if a receiver must count an unavailable value or all possible suppliers can
 
 ## Research to consult
 
-- [MiniCast: Minimizing the Communication Complexity of Reliable Broadcast](../papers/minicast.md) (2025)
-- [Towards Reliable Broadcast with Optimal Communication and Round Complexity](../papers/minicast-rounds.md) (2026)
-- [Multivalued Consensus: General Adversaries Require More Communication](../papers/pullcast.md) (2026)
-- [Optimistic Reliable Broadcast in Three Steps](../papers/paired-witness-broadcast.md) (2026)
+- [MiniCast: Minimizing the Communication Complexity of Reliable Broadcast](../papers.md#minicast) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/minicast.md) (2025)
+- [Towards Reliable Broadcast with Optimal Communication and Round Complexity](../papers.md#minicast-rounds) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/minicast-rounds.md) (2026)
+- [Multivalued Consensus: General Adversaries Require More Communication](../papers.md#pullcast) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/pullcast.md) (2026)
+- [Optimistic Reliable Broadcast in Three Steps](../papers.md#paired-witness-broadcast) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/paired-witness-broadcast.md) (2026)
 
 ## Concepts
 

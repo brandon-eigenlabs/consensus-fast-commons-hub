@@ -48,8 +48,8 @@ Why does the group missing 05 have exactly two possible companions if 06 and 56 
 
 ## Papers
 
-- [Intersection Theorems for Systems of Finite Sets](../papers/erdos-ko-rado.md) (1961)
-- [The Clique Structure of Johnson Graphs](../papers/johnson-cliques.md) (2022)
+- [Intersection Theorems for Systems of Finite Sets](../papers.md#erdos-ko-rado) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/erdos-ko-rado.md) (1961)
+- [The Clique Structure of Johnson Graphs](../papers.md#johnson-cliques) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/johnson-cliques.md) (2022)
 
 ## Nearby concepts
 

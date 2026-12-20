@@ -16,7 +16,11 @@ relations:
   - { rel: related, target: concepts/probabilistic-liveness.md }
   - { rel: related, target: concepts/protocol-refinement.md }
   - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/coverage-by-deadline.md }
   - { rel: motivates, target: leads/wait-for-validation.md }
+  - { rel: motivates, target: leads/ninth-position.md }
+  - { rel: related, target: negatives/equal-coverage.md }
+  - { rel: related, target: negatives/changed-ack.md }
   - { rel: related, target: negatives/missing-validation.md }
 ---
 
@@ -35,9 +39,12 @@ A value could explain all prior decisions. Which honest event ensures that the n
 ## Questions to investigate
 
 - [When can a party safely wait for validation of a recovered value?](../leads/wait-for-validation.md)
+- [When does keeping position 17 early justify deferring position 9?](../leads/ninth-position.md)
 
 ## Counterexamples and limits
 
+- [Complete final coverage can miss an earlier request](../negatives/equal-coverage.md)
+- [A changed acknowledgment time need not change a completion](../negatives/changed-ack.md)
 - [A unique possibility need not have an honest validator](../negatives/missing-validation.md)
 
 ## Submission studies
@@ -47,10 +54,10 @@ A value could explain all prior decisions. Which honest event ensures that the n
 
 ## Papers
 
-- [On the Validity of Consensus](../papers/validity-of-consensus.md) (2023)
-- [Secure and Efficient Asynchronous Broadcast Protocols](../papers/ckps.md) (2001)
-- [Dumbo-MVBA: Optimal Multi-Valued Validated Asynchronous Byzantine Agreement, Revisited](../papers/dumbo-mvba.md) (2020)
+- [On the Validity of Consensus](../papers.md#validity-of-consensus) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/validity-of-consensus.md) (2023)
+- [Secure and Efficient Asynchronous Broadcast Protocols](../papers.md#ckps) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/ckps.md) (2001)
+- [Dumbo-MVBA: Optimal Multi-Valued Validated Asynchronous Byzantine Agreement, Revisited](../papers.md#dumbo-mvba) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/dumbo-mvba.md) (2020)
 
 ## Nearby concepts
 
-[External validity](../concepts/external-validity.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Order of local events](../concepts/event-order.md)
+[External validity](../concepts/external-validity.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Order of local events](../concepts/event-order.md) · [Coverage by a deadline](../concepts/coverage-by-deadline.md)

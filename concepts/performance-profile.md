@@ -48,7 +48,7 @@ Keep exact ties and move the allowed gap from 96 to 112 ns. Which policy covers 
 
 ## Papers
 
-- [Benchmarking Optimization Software with Performance Profiles](../papers/performance-profiles.md) (2002)
+- [Benchmarking Optimization Software with Performance Profiles](../papers.md#performance-profiles) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/performance-profiles.md) (2002)
 
 ## Nearby concepts
 

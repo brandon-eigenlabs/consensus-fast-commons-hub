@@ -44,9 +44,9 @@ Stop if the proof assumes a particular message was received solely from its havi
 
 ## Research to consult
 
-- [Compositional Verification of Composite Byzantine Protocols](../papers/bythos.md) (2024)
-- [Fire!](../papers/fire.md) (2021)
-- [Frugal Byzantine Computing](../papers/frugal.md) (2021)
+- [Compositional Verification of Composite Byzantine Protocols](../papers.md#bythos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bythos.md) (2024)
+- [Fire!](../papers.md#fire) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fire.md) (2021)
+- [Frugal Byzantine Computing](../papers.md#frugal) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/frugal.md) (2021)
 
 ## Concepts
 

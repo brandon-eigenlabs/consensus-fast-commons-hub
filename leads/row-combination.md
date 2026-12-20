@@ -44,9 +44,9 @@ Stop if opposing certificates can share only a row with incompatible interpretat
 
 ## Research to consult
 
-- [Flexible Paxos: Quorum Intersection Revisited](../papers/flexible-paxos.md) (2017)
-- [Relating Knowledge and Coordinated Action: The Knowledge of Preconditions Principle](../papers/action-preconditions.md) (2016)
-- [Strong Efficiency Lower Bounds for Byzantine Agreement](../papers/strong-efficiency.md) (2026)
+- [Flexible Paxos: Quorum Intersection Revisited](../papers.md#flexible-paxos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/flexible-paxos.md) (2017)
+- [Relating Knowledge and Coordinated Action: The Knowledge of Preconditions Principle](../papers.md#action-preconditions) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/action-preconditions.md) (2016)
+- [Strong Efficiency Lower Bounds for Byzantine Agreement](../papers.md#strong-efficiency) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/strong-efficiency.md) (2026)
 
 ## Concepts
 

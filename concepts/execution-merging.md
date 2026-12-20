@@ -50,11 +50,11 @@ Which messages into the group must be replayed before the observer can return?
 
 ## Papers
 
-- [The Byzantine Generals Problem](../papers/byz-generals.md) (1982)
-- [Easy impossibility proofs for distributed consensus problems](../papers/easy-proofs.md) (1986)
-- [All Byzantine Agreement Problems Are Expensive](../papers/mergeable-executions.md) (2024)
-- [Brief Announcement: Revisiting Lower Bounds for Two-Step Consensus](../papers/two-step-bounds.md) (2025)
-- [Optimality and Trade-Offs in Fast BFT SMR](../papers/fast-smr.md) (2026)
+- [The Byzantine Generals Problem](../papers.md#byz-generals) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/byz-generals.md) (1982)
+- [Easy impossibility proofs for distributed consensus problems](../papers.md#easy-proofs) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/easy-proofs.md) (1986)
+- [All Byzantine Agreement Problems Are Expensive](../papers.md#mergeable-executions) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/mergeable-executions.md) (2024)
+- [Brief Announcement: Revisiting Lower Bounds for Two-Step Consensus](../papers.md#two-step-bounds) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/two-step-bounds.md) (2025)
+- [Optimality and Trade-Offs in Fast BFT SMR](../papers.md#fast-smr) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-smr.md) (2026)
 
 ## Nearby concepts
 

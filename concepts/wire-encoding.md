@@ -4,7 +4,7 @@ title: "Wire encoding"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["hash-ext", "locher-broadcast", "graded-dispersal", "abel", "reed-solomon", "cool", "balanced-brb", "coded-brb-benchmark", "sbft", "adaptive-mvba", "zero-error-side", "index-coding", "optimal-exchange", "deterministic-sketch", "promise-equality", "covering-bound", "enumerative", "finite-lossless", "minicast", "bft-forensics", "sequence", "bracha-dolev", "statistical-equality", "rohc-order", "informed-marking", "instantaneous-coding"]
+cites: ["hash-ext", "locher-broadcast", "graded-dispersal", "abel", "reed-solomon", "cool", "balanced-brb", "coded-brb-benchmark", "sbft", "adaptive-mvba", "zero-error-side", "index-coding", "optimal-exchange", "deterministic-sketch", "promise-equality", "covering-bound", "enumerative", "finite-lossless", "minicast", "bft-forensics", "sequence", "bracha-dolev", "statistical-equality", "rohc-order", "informed-marking", "instantaneous-coding", "shared-cache"]
 submissions: []
 report-sections: ["related experiments-latency.md#part-wire-experiments"]
 relations:
@@ -127,11 +127,11 @@ If a compact shape is already occupied, how does its original payload round-trip
 
 ## Papers
 
-- [Efficient Signature-Free Validated Agreement](../papers/hash-ext.md) (2024)
-- [Byzantine Reliable Broadcast with Low Communication and Time Complexity](../papers/locher-broadcast.md) (2025)
-- [Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance](../papers/graded-dispersal.md) (2025)
-- [ABEL: Perfect Asynchronous Byzantine Extension from List-Decoding](../papers/abel.md) (2025)
-- [Polynomial Codes Over Certain Finite Fields](../papers/reed-solomon.md) (1960)
+- [Efficient Signature-Free Validated Agreement](../papers.md#hash-ext) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/hash-ext.md) (2024)
+- [Byzantine Reliable Broadcast with Low Communication and Time Complexity](../papers.md#locher-broadcast) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/locher-broadcast.md) (2025)
+- [Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance](../papers.md#graded-dispersal) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/graded-dispersal.md) (2025)
+- [ABEL: Perfect Asynchronous Byzantine Extension from List-Decoding](../papers.md#abel) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/abel.md) (2025)
+- [Polynomial Codes Over Certain Finite Fields](../papers.md#reed-solomon) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/reed-solomon.md) (1960)
 
 [All related entries in the concept index](../concepts.md#wire-encoding)
 

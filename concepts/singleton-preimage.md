@@ -47,8 +47,8 @@ For which candidates does a label identify an honest sender’s vote even if eve
 
 ## Papers
 
-- [Optimally Efficient Multi-Valued Byzantine Agreement](../papers/statistical-equality.md) (2006)
-- [Every Bit Counts in Consensus](../papers/every-bit.md) (2023)
+- [Optimally Efficient Multi-Valued Byzantine Agreement](../papers.md#statistical-equality) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/statistical-equality.md) (2006)
+- [Every Bit Counts in Consensus](../papers.md#every-bit) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/every-bit.md) (2023)
 
 ## Nearby concepts
 

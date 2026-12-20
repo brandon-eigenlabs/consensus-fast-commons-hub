@@ -57,10 +57,10 @@ Which event starts earlier when a vote gets shorter, and which message must now 
 
 ## Papers
 
-- [Bounds for Certain Multiprocessing Anomalies](../papers/list-schedules.md) (1966)
-- [Some Guidelines and Guarantees for Common Random Numbers](../papers/common-random-numbers.md) (1992)
-- [Robust Priority Assignment for Fixed Priority Real-Time Systems](../papers/interference-budget.md) (2007)
-- [Understanding the Performance of TCP Pacing](../papers/pacing-synchronization.md) (2000)
+- [Bounds for Certain Multiprocessing Anomalies](../papers.md#list-schedules) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/list-schedules.md) (1966)
+- [Some Guidelines and Guarantees for Common Random Numbers](../papers.md#common-random-numbers) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/common-random-numbers.md) (1992)
+- [Robust Priority Assignment for Fixed Priority Real-Time Systems](../papers.md#interference-budget) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/interference-budget.md) (2007)
+- [Understanding the Performance of TCP Pacing](../papers.md#pacing-synchronization) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/pacing-synchronization.md) (2000)
 
 ## Nearby concepts
 

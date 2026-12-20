@@ -4,7 +4,7 @@ title: "Side information"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["zero-error-side", "index-coding", "coded-index", "optimal-exchange", "early-exchange", "promise-equality", "finite-lossless", "bottom-k", "border", "rank-majorization", "correlated-selection", "informed-marking", "instantaneous-coding"]
+cites: ["zero-error-side", "index-coding", "coded-index", "optimal-exchange", "early-exchange", "promise-equality", "finite-lossless", "bottom-k", "border", "rank-majorization", "correlated-selection", "informed-marking", "instantaneous-coding", "instant-decode"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -33,6 +33,7 @@ relations:
   - { rel: related, target: concepts/singleton-preimage.md }
   - { rel: related, target: concepts/context-synchronization.md }
   - { rel: related, target: concepts/distributed-knowledge.md }
+  - { rel: related, target: concepts/instant-decoding.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
   - { rel: motivates, target: leads/row-distance.md }
   - { rel: motivates, target: leads/last-hint.md }
@@ -83,14 +84,14 @@ Could the primary resolve a promise that another receiver still cannot interpret
 
 ## Papers
 
-- [On Zero-Error Source Coding With Decoder Side Information](../papers/zero-error-side.md) (2003)
-- [Index Coding With Side Information](../papers/index-coding.md) (2011)
-- [Index Coding With Coded Side-Information](../papers/coded-index.md) (2015)
-- [Optimal Document Exchange and New Codes for Insertions and Deletions](../papers/optimal-exchange.md) (2019)
-- [Efficient Deterministic Single Round Document Exchange for Edit Distance](../papers/early-exchange.md) (2015)
+- [On Zero-Error Source Coding With Decoder Side Information](../papers.md#zero-error-side) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/zero-error-side.md) (2003)
+- [Index Coding With Side Information](../papers.md#index-coding) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/index-coding.md) (2011)
+- [Index Coding With Coded Side-Information](../papers.md#coded-index) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/coded-index.md) (2015)
+- [Optimal Document Exchange and New Codes for Insertions and Deletions](../papers.md#optimal-exchange) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/optimal-exchange.md) (2019)
+- [Efficient Deterministic Single Round Document Exchange for Edit Distance](../papers.md#early-exchange) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/early-exchange.md) (2015)
 
 [All related entries in the concept index](../concepts.md#side-information)
 
 ## Nearby concepts
 
-[Confusability](../concepts/confusability.md) · [Document exchange](../concepts/document-exchange.md) · [Hint streams](../concepts/hint-streaming.md) · [Local knowledge](../concepts/local-knowledge.md) · [Wire encoding](../concepts/wire-encoding.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [Conditioning on the competing rank](../concepts/rank-conditioning.md) · [Hidden proposal slot](../concepts/hidden-slot.md) · [A label with one possible source value](../concepts/singleton-preimage.md) · [Context synchronization](../concepts/context-synchronization.md) · [Distributed knowledge](../concepts/distributed-knowledge.md)
+[Confusability](../concepts/confusability.md) · [Document exchange](../concepts/document-exchange.md) · [Hint streams](../concepts/hint-streaming.md) · [Local knowledge](../concepts/local-knowledge.md) · [Wire encoding](../concepts/wire-encoding.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [Conditioning on the competing rank](../concepts/rank-conditioning.md) · [Hidden proposal slot](../concepts/hidden-slot.md) · [A label with one possible source value](../concepts/singleton-preimage.md) · [Context synchronization](../concepts/context-synchronization.md) · [Distributed knowledge](../concepts/distributed-knowledge.md) · [Instant decoding](../concepts/instant-decoding.md)

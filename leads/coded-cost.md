@@ -42,10 +42,10 @@ Stop if a broadcast result relies on a weaker delivery guarantee or the addition
 
 ## Research to consult
 
-- [Balanced Byzantine Reliable Broadcast with Near-Optimal Communication and Improved Computation](../papers/balanced-brb.md) (2022)
-- [A Modular Approach to Construct Signature-Free BRB Algorithms Under a Message Adversary](../papers/modular-brb.md) (2023)
-- [From Bracha to Coded MBRB: Benchmarking Byzantine Reliable Broadcast Implementations](../papers/coded-brb-benchmark.md) (2026)
-- [Efficient Byzantine Reliable Broadcast in the Failure Case](../papers/locher-failure.md) (2026)
+- [Balanced Byzantine Reliable Broadcast with Near-Optimal Communication and Improved Computation](../papers.md#balanced-brb) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/balanced-brb.md) (2022)
+- [A Modular Approach to Construct Signature-Free BRB Algorithms Under a Message Adversary](../papers.md#modular-brb) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/modular-brb.md) (2023)
+- [From Bracha to Coded MBRB: Benchmarking Byzantine Reliable Broadcast Implementations](../papers.md#coded-brb-benchmark) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/coded-brb-benchmark.md) (2026)
+- [Efficient Byzantine Reliable Broadcast in the Failure Case](../papers.md#locher-failure) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/locher-failure.md) (2026)
 
 ## Concepts
 

@@ -51,9 +51,9 @@ Stop if the required map changes a genuine rival vote, a common backup depends o
 
 ## Research to consult
 
-- [On Reducing Linearizability to State Reachability](../papers/renaming-violations.md) (2018)
-- [Knowledge and Common Knowledge in a Distributed Environment](../papers/joint-views.md) (1990)
-- [The Next 700 BFT Protocols](../papers/abstract-bft.md) (2010)
+- [On Reducing Linearizability to State Reachability](../papers.md#renaming-violations) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/renaming-violations.md) (2018)
+- [Knowledge and Common Knowledge in a Distributed Environment](../papers.md#joint-views) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/joint-views.md) (1990)
+- [The Next 700 BFT Protocols](../papers.md#abstract-bft) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/abstract-bft.md) (2010)
 
 ## Concepts
 

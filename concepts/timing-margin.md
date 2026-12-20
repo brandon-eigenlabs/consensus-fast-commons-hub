@@ -47,6 +47,7 @@ relations:
   - { rel: related, target: concepts/sensitivity-analysis.md }
   - { rel: related, target: concepts/queue-headroom.md }
   - { rel: related, target: concepts/delayed-replica.md }
+  - { rel: related, target: concepts/coverage-by-deadline.md }
   - { rel: motivates, target: leads/trailer-window.md }
   - { rel: motivates, target: leads/callback-order.md }
   - { rel: motivates, target: leads/coded-cost.md }
@@ -110,14 +111,14 @@ How many bytes would move a particular delivery across the next handler boundary
 
 ## Papers
 
-- [Byzantine Consensus in the Random Asynchronous Model](../papers/random-asynchrony.md) (2025)
-- [From Bracha to Coded MBRB: Benchmarking Byzantine Reliable Broadcast Implementations](../papers/coded-brb-benchmark.md) (2026)
-- [Bounds for Certain Multiprocessing Anomalies](../papers/list-schedules.md) (1966)
-- [The Tail at Scale](../papers/tail-at-scale.md) (2013)
-- [Robust Priority Assignment for Fixed Priority Real-Time Systems](../papers/interference-budget.md) (2007)
+- [Byzantine Consensus in the Random Asynchronous Model](../papers.md#random-asynchrony) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/random-asynchrony.md) (2025)
+- [From Bracha to Coded MBRB: Benchmarking Byzantine Reliable Broadcast Implementations](../papers.md#coded-brb-benchmark) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/coded-brb-benchmark.md) (2026)
+- [Bounds for Certain Multiprocessing Anomalies](../papers.md#list-schedules) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/list-schedules.md) (1966)
+- [The Tail at Scale](../papers.md#tail-at-scale) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/tail-at-scale.md) (2013)
+- [Robust Priority Assignment for Fixed Priority Real-Time Systems](../papers.md#interference-budget) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/interference-budget.md) (2007)
 
 [All related entries in the concept index](../concepts.md#timing-margin)
 
 ## Nearby concepts
 
-[Input pacing](../concepts/input-pacing.md) · [Progress estimation](../concepts/progress-estimation.md) · [Fallback and locks](../concepts/fallback.md) · [Order of local events](../concepts/event-order.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md) · [Queue headroom](../concepts/queue-headroom.md) · [Delayed replication](../concepts/delayed-replica.md)
+[Input pacing](../concepts/input-pacing.md) · [Progress estimation](../concepts/progress-estimation.md) · [Fallback and locks](../concepts/fallback.md) · [Order of local events](../concepts/event-order.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md) · [Queue headroom](../concepts/queue-headroom.md) · [Delayed replication](../concepts/delayed-replica.md) · [Coverage by a deadline](../concepts/coverage-by-deadline.md)

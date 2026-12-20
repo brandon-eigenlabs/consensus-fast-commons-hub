@@ -82,11 +82,11 @@ Which authentic statement fixes the value of the third origin?
 
 ## Papers
 
-- [Verification of Threshold-Based Distributed Algorithms by Decomposition to Decidable Logics](../papers/threshold-decomposition.md) (2019)
-- [Paxos Made EPR: Decidable Reasoning about Distributed Protocols](../papers/paxos-epr.md) (2017)
-- [Fast Paxos meets Erasure-Codes and Elastic Quorums](../papers/elastic-quorums.md) (2026)
-- [Velisarios: Byzantine Fault-Tolerant Protocols Powered by Coq](../papers/velisarios.md) (2018)
-- [Fire!](../papers/fire.md) (2021)
+- [Verification of Threshold-Based Distributed Algorithms by Decomposition to Decidable Logics](../papers.md#threshold-decomposition) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/threshold-decomposition.md) (2019)
+- [Paxos Made EPR: Decidable Reasoning about Distributed Protocols](../papers.md#paxos-epr) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/paxos-epr.md) (2017)
+- [Fast Paxos meets Erasure-Codes and Elastic Quorums](../papers.md#elastic-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/elastic-quorums.md) (2026)
+- [Velisarios: Byzantine Fault-Tolerant Protocols Powered by Coq](../papers.md#velisarios) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/velisarios.md) (2018)
+- [Fire!](../papers.md#fire) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fire.md) (2021)
 
 [All related entries in the concept index](../concepts.md#origin-evidence)
 

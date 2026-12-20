@@ -43,11 +43,11 @@ Can the receiver reconstruct a value after every faulty sender stops responding?
 
 ## Papers
 
-- [Asynchronous Verifiable Information Dispersal](../papers/cachin-tessaro-avid.md) (2005)
-- [Efficient Signature-Free Validated Agreement](../papers/hash-ext.md) (2024)
-- [Byzantine Reliable Broadcast with Low Communication and Time Complexity](../papers/locher-broadcast.md) (2025)
-- [Optimistic, Signature-Free Reliable Broadcast and Its Applications](../papers/opt-rbc.md) (2025)
-- [Hash-Based Asynchronous MVBA with Optimal Complexity and Near-Optimal Resilience](../papers/reducer.md) (2026)
+- [Asynchronous Verifiable Information Dispersal](../papers.md#cachin-tessaro-avid) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/cachin-tessaro-avid.md) (2005)
+- [Efficient Signature-Free Validated Agreement](../papers.md#hash-ext) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/hash-ext.md) (2024)
+- [Byzantine Reliable Broadcast with Low Communication and Time Complexity](../papers.md#locher-broadcast) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/locher-broadcast.md) (2025)
+- [Optimistic, Signature-Free Reliable Broadcast and Its Applications](../papers.md#opt-rbc) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/opt-rbc.md) (2025)
+- [Hash-Based Asynchronous MVBA with Optimal Complexity and Near-Optimal Resilience](../papers.md#reducer) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/reducer.md) (2026)
 
 [All related entries in the concept index](../concepts.md#dispersal)
 

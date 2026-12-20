@@ -45,7 +45,7 @@ If a participant returns before disclosing its state, how can another receiver j
 
 ## Papers
 
-- [Optimal simultaneous Byzantine Agreement, common knowledge and limited information exchange](../papers/limited-exchange.md) (2026)
+- [Optimal simultaneous Byzantine Agreement, common knowledge and limited information exchange](../papers.md#limited-exchange) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/limited-exchange.md) (2026)
 
 ## Nearby concepts
 

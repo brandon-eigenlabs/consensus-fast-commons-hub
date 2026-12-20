@@ -39,11 +39,11 @@ Could knowing a rank earlier let an adversary change which contenders qualify?
 
 ## Papers
 
-- [Asynchronous Consensus without Trusted Setup or Public-Key Cryptography](../papers/das-setup-free.md) (2024)
-- [Concurrent Asynchronous Byzantine Agreement in Expected-Constant Rounds, Revisited](../papers/oblivious-coin.md) (2023)
-- [Asymptotically Optimal Validated Asynchronous Byzantine Agreement](../papers/vaba.md) (2019)
-- [Jolteon and Ditto: Network-Adaptive Efficient Consensus with Asynchronous Fallback](../papers/ditto.md) (2022)
-- [Prioritized-MVBA: A New Approach to Design an Optimal Asynchronous Byzantine Agreement Protocol](../papers/prioritized.md) (2024)
+- [Asynchronous Consensus without Trusted Setup or Public-Key Cryptography](../papers.md#das-setup-free) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/das-setup-free.md) (2024)
+- [Concurrent Asynchronous Byzantine Agreement in Expected-Constant Rounds, Revisited](../papers.md#oblivious-coin) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/oblivious-coin.md) (2023)
+- [Asymptotically Optimal Validated Asynchronous Byzantine Agreement](../papers.md#vaba) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/vaba.md) (2019)
+- [Jolteon and Ditto: Network-Adaptive Efficient Consensus with Asynchronous Fallback](../papers.md#ditto) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/ditto.md) (2022)
+- [Prioritized-MVBA: A New Approach to Design an Optimal Asynchronous Byzantine Agreement Protocol](../papers.md#prioritized) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/prioritized.md) (2024)
 
 [All related entries in the concept index](../concepts.md#leader-election)
 

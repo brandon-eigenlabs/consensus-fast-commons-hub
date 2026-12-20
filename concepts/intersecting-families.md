@@ -67,11 +67,11 @@ After fixing the common reporter, how many honest voters still distinguish two a
 
 ## Papers
 
-- [Intersection Theorems for Systems of Finite Sets](../papers/erdos-ko-rado.md) (1961)
-- [Byzantine Quorum Systems](../papers/byzantine-quorums.md) (1998)
-- [Asymmetric distributed trust](../papers/asymmetric-trust.md) (2024)
-- [The Load, Capacity, and Availability of Quorum Systems](../papers/quorum-load.md) (1998)
-- [The Clique Structure of Johnson Graphs](../papers/johnson-cliques.md) (2022)
+- [Intersection Theorems for Systems of Finite Sets](../papers.md#erdos-ko-rado) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/erdos-ko-rado.md) (1961)
+- [Byzantine Quorum Systems](../papers.md#byzantine-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/byzantine-quorums.md) (1998)
+- [Asymmetric distributed trust](../papers.md#asymmetric-trust) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/asymmetric-trust.md) (2024)
+- [The Load, Capacity, and Availability of Quorum Systems](../papers.md#quorum-load) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/quorum-load.md) (1998)
+- [The Clique Structure of Johnson Graphs](../papers.md#johnson-cliques) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/johnson-cliques.md) (2022)
 
 ## Nearby concepts
 

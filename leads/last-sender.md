@@ -42,10 +42,10 @@ Stop if identical recovery histories permit different fast values or the alterna
 
 ## Research to consult
 
-- [Good-case Latency of Byzantine Broadcast: A Complete Categorization](../papers/authenticated-good-case.md) (2021)
-- [Hydrangea: Optimistic Two-Round Partial Synchrony with Improved Fault Resilience](../papers/hydrangea.md) (2026)
-- [Hydrozoan: Latency-Adaptive DAG Consensus under Mixed Byzantine and Crash Faults](../papers/hydrozoan.md) (2026)
-- [Bosco: One-Step Byzantine Asynchronous Consensus](../papers/bosco.md) (2008)
+- [Good-case Latency of Byzantine Broadcast: A Complete Categorization](../papers.md#authenticated-good-case) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/authenticated-good-case.md) (2021)
+- [Hydrangea: Optimistic Two-Round Partial Synchrony with Improved Fault Resilience](../papers.md#hydrangea) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/hydrangea.md) (2026)
+- [Hydrozoan: Latency-Adaptive DAG Consensus under Mixed Byzantine and Crash Faults](../papers.md#hydrozoan) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/hydrozoan.md) (2026)
+- [Bosco: One-Step Byzantine Asynchronous Consensus](../papers.md#bosco) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bosco.md) (2008)
 
 ## Concepts
 

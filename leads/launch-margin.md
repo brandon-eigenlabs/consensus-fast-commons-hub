@@ -49,8 +49,8 @@ Stop if the gain requires identifying an evaluation case or a timing observation
 
 ## Research to consult
 
-- [Lower Bounds on Consensus](../papers/lamport-bounds.md) (2000)
-- [Byzantine Consensus in the Common Case](../papers/common-case.md) (2019)
+- [Lower Bounds on Consensus](../papers.md#lamport-bounds) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/lamport-bounds.md) (2000)
+- [Byzantine Consensus in the Common Case](../papers.md#common-case) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/common-case.md) (2019)
 
 ## Concepts
 

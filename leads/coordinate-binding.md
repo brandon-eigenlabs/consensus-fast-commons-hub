@@ -48,11 +48,11 @@ Stop if two receivers can credit the same honest symbol for incompatible values,
 
 ## Research to consult
 
-- [Polynomial Codes Over Certain Finite Fields](../papers/reed-solomon.md) (1960)
-- [Optimal Error-Free Multi-Valued Byzantine Agreement](../papers/cool.md) (2021)
-- [Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance](../papers/graded-dispersal.md) (2025)
-- [OciorCOOL: Faster Byzantine Agreement and Reliable Broadcast](../papers/ociorcool.md) (2024)
-- [COOL Is Optimal in Error-Free Asynchronous Byzantine Agreement](../papers/ocioracool.md) (2025)
+- [Polynomial Codes Over Certain Finite Fields](../papers.md#reed-solomon) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/reed-solomon.md) (1960)
+- [Optimal Error-Free Multi-Valued Byzantine Agreement](../papers.md#cool) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/cool.md) (2021)
+- [Simple Is COOL: Graded Dispersal and Its Applications for Byzantine Fault Tolerance](../papers.md#graded-dispersal) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/graded-dispersal.md) (2025)
+- [OciorCOOL: Faster Byzantine Agreement and Reliable Broadcast](../papers.md#ociorcool) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/ociorcool.md) (2024)
+- [COOL Is Optimal in Error-Free Asynchronous Byzantine Agreement](../papers.md#ocioracool) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/ocioracool.md) (2025)
 
 ## Concepts
 

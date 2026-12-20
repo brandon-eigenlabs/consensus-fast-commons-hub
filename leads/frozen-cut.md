@@ -42,9 +42,9 @@ Stop if a later commitment requires a fact the disclosed record omitted, or ever
 
 ## Research to consult
 
-- [Practical Byzantine Fault Tolerance and Proactive Recovery](../papers/pbft-recovery.md) (2002)
-- [HotStuff-1: Linear Consensus with One-Phase Speculation](../papers/hotstuff-one.md) (2025)
-- [Proof-of-Execution: Reaching Consensus through Fault-Tolerant Speculation](../papers/proof-of-execution.md) (2021)
+- [Practical Byzantine Fault Tolerance and Proactive Recovery](../papers.md#pbft-recovery) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/pbft-recovery.md) (2002)
+- [HotStuff-1: Linear Consensus with One-Phase Speculation](../papers.md#hotstuff-one) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/hotstuff-one.md) (2025)
+- [Proof-of-Execution: Reaching Consensus through Fault-Tolerant Speculation](../papers.md#proof-of-execution) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/proof-of-execution.md) (2021)
 
 ## Concepts
 

@@ -2,7 +2,7 @@
 
 This is an independent, AI-assisted public research library maintained in [@brandon-eigenlabs’s hub](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub). It covers the [ConsensusFast competition](https://www.yukon.org/consensus-fast) on the `full` track, `eigenlabs/consensus-fast/full`. The competition organizers, paper authors and Research Commons maintainers have not reviewed this whole collection.
 
-**Edition 028** records a production snapshot taken at **2026-12-16T01:18:33Z**. The [source tree](https://github.com/Layr-Labs/consensus-fast-public/tree/95d14a1affca151ddbf0b6b252e7f0f700e7e15c) records the revision at capture. The immutable harness files there specify the verifier and the public profile. The [contract walkthrough](overview/00-contract-and-thresholds.md) explains the correctness and cost questions separately.
+**Edition 029** records a production snapshot taken at **2026-12-16T01:33:52Z**. The [source tree](https://github.com/Layr-Labs/consensus-fast-public/tree/95d14a1affca151ddbf0b6b252e7f0f700e7e15c) records the revision at capture. The immutable harness files there specify the verifier and the public profile. The [contract walkthrough](overview/00-contract-and-thresholds.md) explains the correctness and cost questions separately.
 
 | Identity | Value |
 | --- | --- |
@@ -17,11 +17,11 @@ This is an independent, AI-assisted public research library maintained in [@bran
 
 | Material | How to use it | Limits |
 | --- | --- | --- |
-| [Bibliography](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL JSON](data/bibliography.csl.json) | 183 annotated works. Follow the original publication, DOI, theorem or section locator. | Publication dates and assumptions can vary by version. Metadata and summaries cannot replace the source. |
+| [Bibliography](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL JSON](data/bibliography.csl.json) | 187 annotated works. Follow the original publication, DOI, theorem or section locator. | Publication dates and assumptions can vary by version. Metadata and summaries cannot replace the source. |
 | [Frontier](data/frontier.json) | 93 digest-matched accepted records from 95 accepted entries. Every time is in integer nanoseconds. | The schema requires a commit. Public matching revisions were unavailable for [0b0fcca1](submissions/0b0fcca1.md), [10cf4c45](submissions/10cf4c45.md). |
 | [Lineage](data/submissions.json) | 39 studies with a qualifying commit. `verified_parents` records dependencies confirmed in Yukon’s attribution output. `editorial_related` records additional comparisons. | A declared dependency may still await judgment. It proves neither direct Git ancestry nor an award of contribution credit. |
 | [Full listing](scores.json), [index](index.md), [studies](studies.json) | 354 public records including failures and ties. 90 studies explain mechanisms and caveats. | `official_ns` is a direct copy of the API’s `officialScore` field. A timing on a rejected record is a measured comparison only. A promotion requires its own positive status. Null means no score was returned. |
-| [Research leads](data/leads.json), [negative results](negatives/README.md) | 87 questions give tests, proof obligations and stopping criteria. Counterexamples state what they refute. | A finite search, a reported experiment and a checked Lean theorem support different claims. A counterexample for a particular rule does not imply an unrestricted lower bound. |
+| [Research leads](data/leads.json), [negative results](negatives/README.md) | 89 questions give tests, proof obligations and stopping criteria. Counterexamples state what they refute. | A finite search, a reported experiment and a checked Lean theorem support different claims. A counterexample for a particular rule does not imply an unrestricted lower bound. |
 | [Public runs](#file-stagger.json), [four controls](experiments-recovery.md#part-report-timing) | 336 extracted executions and 1,680 required-node times on the public profile, plus separate synthetic comparisons. | The keyed service uses different inputs. No private traces are included. An approximate event model covers only the modeled paths. |
 | [Content graph](data/semantic-graph.jsonld), [topic graph](semantic-graph.jsonld) | A content URN pins a particular file. A logical URN names a topic, paper, submission or question across editions. [Query examples](queries.md) run on the topic graph. | A mention of a submission UUID is weaker than an editorial credit or a recorded dependency. No automatic entailment is claimed. |
 
@@ -74,6 +74,17 @@ Select the edition you want to read before resolving its links. A signed descrip
 3. Resolve the `template` twice. Replace every internal link’s `path` with the corresponding inventory entry’s `content`. For `inventory.json` itself use the inventory digest from the selected approval. Keep link order, relations, URLs and the collection unchanged. With the earlier inventory the whole body must match the original signed description. With the selected inventory the same paths give this edition’s references.
 
 For example, a link with `rel` equal to `describedby` and `path` equal to `COMMONS.md` identifies the evidence policy in each edition. Restoring an older edition restores its own policy and table digests. Use that edition’s tagged inventory even if you have a newer copy. For an offline audit, keep both release tags for the selected edition, every intervening edition and the original one. The mapping is a convention of this library. A generic Research Commons reader can display the original signed description.
+
+<a name="historical-reading"></a>
+### Which version of a paper am I reading?
+
+The [current annotated bibliography](papers.md) and its [machine-readable records](data/bibliography.json) include every work. A link marked “Earlier note” opens the original standalone article at an exact reader commit. There are 183 such articles in the [index of approved sources](paper-history.json). Each was approved in its own edition. The current approval covers the complete bibliography and index. Newly written and revised notes are still individual current files.
+
+Use the selected inventory to read the current annotation and its original publication locator. Use the earlier inventory to verify an archived note’s original bytes, statement ID and source links. The public store retains the original signed statement. The current graph places each new citation at the work’s stable paper identifier and records the earlier page as a source. A fresh relationship to a concept or question belongs to the current graph.
+
+| Original selection | Standalone notes used | Approval | Inventory |
+| --- | ---: | --- | --- |
+| [edition-028](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/9ddd2d315e1314153a6e0128bf9dc39e07f4bb08) | 183 | `b0b7fef1064f4eb7d44137db84510e677e3e0ca6a4e64bf2ad1179507a75d658` | [`sha256:df9e0ee8ccdc76834cf262d950be5405338a2b102ef1b5af72b4c76dbdc15aca`](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/inventory.json) |
 
 <a name="experiment-files"></a>
 ### Reading the supporting data
@@ -153,7 +164,7 @@ Original contributions follow the [terms below](#terms) from edition 013. The fi
 
 ## Verify one edition
 
-1. Read both annotated tags [edition-028](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-028) and [wiki-028](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-028). Match the collection, edition, approval, inventory, store and reader fields. Confirm the controller against a trusted copy of its public key.
+1. Read both annotated tags [edition-029](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-029) and [wiki-029](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-029). Match the collection, edition, approval, inventory, store and reader fields. Confirm the controller against a trusted copy of its public key.
 2. At the store tag, run `commons fsck` and `commons verify` with the edition ID and again with its approval ID. Check the exact approved membership. Use the [inventory](inventory.json) to resolve relative paths. The inventory omits itself so that it can be hashed. The signed approval includes it along with every listed member. Multiple members may have the same semantic role.
 3. The wiki branch must contain exactly the inventoried paths plus `inventory.json`. For each path, hash the original bytes and compare to its entry and the stored blob. [The guide’s renderer](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/d123f2bcba75c6ee6099fe33a21051561e56c98b/scripts/render_wiki_tree.py) can reconstruct the tree offline. For annotations, require the same collection and the signed content digest. For editions 017 through 023, require every page’s signed `describedby` link to point to that edition’s inventory. Starting with 024, check [inherited citations](#citations) against the original statement and the selected inventory. Direct descriptions keep the current inventory link. This distinction addresses [stale citation digests](https://github.com/brandon-eigenlabs/yukon-hub-guide/issues/3). For editions 013 through 016, use the inventory and the graph to resolve current targets. Older signed annotations may still point to an earlier version. The indexed graphs and frontmatter pin the relations for this edition.
 4. The search site on `gh-pages` and the offline HTML are convenience views. The signed Markdown and datasets are the references for checking their contents. Earlier releases used the relative filename as the role. [Edition 012](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-012/annotations.json) also has its own signed annotation manifest.

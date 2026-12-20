@@ -54,6 +54,9 @@ relations:
   - { rel: motivates, target: leads/rare-losses.md }
   - { rel: motivates, target: leads/sensitivity-mixture.md }
   - { rel: motivates, target: leads/restoration-residual.md }
+  - { rel: motivates, target: leads/ninth-position.md }
+  - { rel: related, target: negatives/equal-coverage.md }
+  - { rel: related, target: negatives/changed-ack.md }
   - { rel: related, target: negatives/larger-gap.md }
   - { rel: related, target: negatives/joint-effects.md }
   - { rel: related, target: negatives/wins-or-time.md }
@@ -86,11 +89,11 @@ On identical workloads, how often does the variant reduce the weighted time and 
 
 ## Counterexamples and limits
 
+- [Complete final coverage can miss an earlier request](../negatives/equal-coverage.md)
+- [A changed acknowledgment time need not change a completion](../negatives/changed-ack.md)
 - [A wider checkpoint margin can still miss the horizon more often](../negatives/larger-gap.md)
 - [Discarding a slower change can hide a faster combination](../negatives/joint-effects.md)
 - [A higher win count can hide a slower mean](../negatives/wins-or-time.md)
-- [The most compact uniform code can cost more time](../negatives/shared-code.md)
-- [Saving one byte more often can raise the mean delay](../negatives/empty-vote.md)
 
 [All related entries in the concept index](../concepts.md#paired-comparison)
 
@@ -106,10 +109,10 @@ On identical workloads, how often does the variant reduce the weighted time and 
 
 ## Papers
 
-- [Some Guidelines and Guarantees for Common Random Numbers](../papers/common-random-numbers.md) (1992)
-- [Benchmarking Optimization Software with Performance Profiles](../papers/performance-profiles.md) (2002)
-- [Efficient Straggler Replication in Large-Scale Parallel Computing](../papers/delayed-replication.md) (2019)
-- [Data Center TCP (DCTCP)](../papers/incast-jitter.md) (2010)
+- [Some Guidelines and Guarantees for Common Random Numbers](../papers.md#common-random-numbers) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/common-random-numbers.md) (1992)
+- [Benchmarking Optimization Software with Performance Profiles](../papers.md#performance-profiles) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/performance-profiles.md) (2002)
+- [Efficient Straggler Replication in Large-Scale Parallel Computing](../papers.md#delayed-replication) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/delayed-replication.md) (2019)
+- [Data Center TCP (DCTCP)](../papers.md#incast-jitter) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/incast-jitter.md) (2010)
 
 ## Nearby concepts
 

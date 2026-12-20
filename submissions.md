@@ -1358,7 +1358,7 @@ Followed by · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`505094bd`](submissio
 
 **Test** — Replay the two schedules on a common set of generated workloads. Log any difference in the first modeled delivery before comparing the final maximum.
 
-[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison)
+[Coverage by deadline](concepts.md#coverage-by-deadline) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53)
 
@@ -1377,7 +1377,7 @@ Followed by · [`531e11b1`](submissions.md#s-531e11b1) · [`b5dd9db7`](submissio
 
 **Test** — For each transmission moved earlier, find the first recipient that became idle sooner. Record whether that recipient still waited for another sender.
 
-[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Timing margin](concepts.md#timing-margin)
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Prefetch timeliness](concepts.md#prefetch-timeliness) · [Timing margin](concepts.md#timing-margin)
 
 Earlier work · [`222424fb`](submissions.md#s-222424fb) · [`66b5ac53`](submissions.md#s-66b5ac53)
 
@@ -1489,7 +1489,7 @@ Earlier work · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`531e11b1`](submissi
 
 **Test** — Track which member first acquires enough evidence for each acknowledgment. Separate link savings, cheaper decoding and a changed certificate. Keep rank order and payload lengths paired.
 
-[Causal paths](concepts.md#causal-paths) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Origin evidence](concepts.md#origin-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Row reuse](concepts.md#row-reuse) · [Sensitivity analysis](concepts.md#sensitivity-analysis) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Causal paths](concepts.md#causal-paths) · [Coverage by deadline](concepts.md#coverage-by-deadline) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Instant decoding](concepts.md#instant-decoding) · [Origin evidence](concepts.md#origin-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Recovery evidence](concepts.md#recovery-evidence) · [Retained evidence](concepts.md#retained-evidence) · [Row reuse](concepts.md#row-reuse) · [Sensitivity analysis](concepts.md#sensitivity-analysis) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissions.md#s-6e19a967) · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`222424fb`](submissions.md#s-222424fb) · [`531e11b1`](submissions.md#s-531e11b1) · [`0dc2c432`](submissions.md#s-0dc2c432) · [`ac2d77a2`](submissions.md#s-ac2d77a2) · [`6cdb044e`](submissions.md#s-6cdb044e)
 
@@ -1584,7 +1584,7 @@ Followed by · [`3cefc635`](submissions.md#s-3cefc635) · [`4629e43b`](submissio
 
 **Test** — Keep the rule for 2 fixed and vary the rules for 3 and 4 alone. Locate the receiver that last validates a required backup positive after an earlier message has overtaken it.
 
-[Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Sampling risk](concepts.md#sampling-risk) · [Timing margin](concepts.md#timing-margin)
+[Coverage by deadline](concepts.md#coverage-by-deadline) · [Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Sampling risk](concepts.md#sampling-risk) · [Timing margin](concepts.md#timing-margin)
 
 Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
@@ -1639,7 +1639,7 @@ Followed by · [`01d52cd0`](submissions.md#s-01d52cd0)
 
 **Test** — Hold release times fixed. Test each code change with and without the marked retransmission. Check the inverse mapping on displaced payloads and record which packet reaches the last receiver first.
 
-[Binding](concepts.md#binding) · [Blocked decoding](concepts.md#blocked-decoding) · [Context synchronization](concepts.md#context-synchronization) · [Deferred vote](concepts.md#deferred-vote) · [Delayed replica](concepts.md#delayed-replica) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Wire encoding](concepts.md#wire-encoding)
+[Binding](concepts.md#binding) · [Blocked decoding](concepts.md#blocked-decoding) · [Context synchronization](concepts.md#context-synchronization) · [Deferred vote](concepts.md#deferred-vote) · [Delayed replica](concepts.md#delayed-replica) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Event order](concepts.md#event-order) · [Instant decoding](concepts.md#instant-decoding) · [Paired comparison](concepts.md#paired-comparison) · [Prefetch timeliness](concepts.md#prefetch-timeliness) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635)
 
@@ -1675,7 +1675,7 @@ Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`418b1908`](submissi
 
 **Test** — Compare the case where a different honest sender attests to each of the two observations. Track which conflicting recovery reports force both primary participants to be honest.
 
-[Ack binding](concepts.md#ack-binding) · [Auxiliary vote](concepts.md#auxiliary-vote) · [Backup switch](concepts.md#backup-switch) · [Delayed replica](concepts.md#delayed-replica) · [Designated voter](concepts.md#designated-voter) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Hint streaming](concepts.md#hint-streaming) · [Implicit evidence](concepts.md#implicit-evidence) · [Paired comparison](concepts.md#paired-comparison) · [Performance profile](concepts.md#performance-profile) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery evidence](concepts.md#recovery-evidence) · [Relay threshold](concepts.md#relay-threshold) · [Supporting group](concepts.md#supporting-group)
+[Ack binding](concepts.md#ack-binding) · [Auxiliary vote](concepts.md#auxiliary-vote) · [Backup switch](concepts.md#backup-switch) · [Delayed replica](concepts.md#delayed-replica) · [Designated voter](concepts.md#designated-voter) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Hint streaming](concepts.md#hint-streaming) · [Implicit evidence](concepts.md#implicit-evidence) · [Instant decoding](concepts.md#instant-decoding) · [Paired comparison](concepts.md#paired-comparison) · [Performance profile](concepts.md#performance-profile) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery evidence](concepts.md#recovery-evidence) · [Relay threshold](concepts.md#relay-threshold) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`4629e43b`](submissions.md#s-4629e43b) · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd)
 
@@ -1694,7 +1694,7 @@ Followed by · [`42bb3623`](submissions.md#s-42bb3623) · [`188b4c04`](submissio
 
 **Test** — Move a short vote just across a required reply in a receiver’s queue. Which callback changes position? Check whether the difference reaches the last honest decision, then the maximum over fault pairs.
 
-[Deferred vote](concepts.md#deferred-vote) · [Delayed replica](concepts.md#delayed-replica) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Incast](concepts.md#incast) · [Paired comparison](concepts.md#paired-comparison) · [Performance profile](concepts.md#performance-profile) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Deferred vote](concepts.md#deferred-vote) · [Delayed replica](concepts.md#delayed-replica) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Incast](concepts.md#incast) · [Instant decoding](concepts.md#instant-decoding) · [Paired comparison](concepts.md#paired-comparison) · [Performance profile](concepts.md#performance-profile) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`01d52cd0`](submissions.md#s-01d52cd0) · [`cec3ed03`](submissions.md#s-cec3ed03) · [`505094bd`](submissions.md#s-505094bd) · [`6e19a967`](submissions.md#s-6e19a967)
 
@@ -1751,7 +1751,7 @@ Followed by · [`1f095b44`](submissions.md#s-1f095b44)
 
 **Test** — Drop one of the two checks in the sender-fact exercise. Which equal votes now permit a different commitment? Then ask which of those assignments can be reached under the full protocol.
 
-[Auxiliary vote](concepts.md#auxiliary-vote) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Local knowledge](concepts.md#local-knowledge) · [Paired comparison](concepts.md#paired-comparison) · [Recovery evidence](concepts.md#recovery-evidence) · [Recovery threshold](concepts.md#recovery-threshold) · [Row reuse](concepts.md#row-reuse) · [Value renaming](concepts.md#value-renaming)
+[Auxiliary vote](concepts.md#auxiliary-vote) · [Coverage by deadline](concepts.md#coverage-by-deadline) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Instant decoding](concepts.md#instant-decoding) · [Local knowledge](concepts.md#local-knowledge) · [Paired comparison](concepts.md#paired-comparison) · [Prefetch timeliness](concepts.md#prefetch-timeliness) · [Recovery evidence](concepts.md#recovery-evidence) · [Recovery threshold](concepts.md#recovery-threshold) · [Row reuse](concepts.md#row-reuse) · [Value renaming](concepts.md#value-renaming)
 
 Earlier work · [`fdc67f8d`](submissions.md#s-fdc67f8d) · [`01d52cd0`](submissions.md#s-01d52cd0) · [`42bb3623`](submissions.md#s-42bb3623) · [`188b4c04`](submissions.md#s-188b4c04) · [`505094bd`](submissions.md#s-505094bd)
 

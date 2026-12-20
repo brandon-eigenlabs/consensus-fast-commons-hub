@@ -4,7 +4,7 @@ title: "Order of local events"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["random-asynchrony", "chitu", "suredistrib", "quorum-trees", "quoracle", "bythos", "frugal", "bracha-dolev", "limited-exchange", "rohc-order", "list-schedules", "common-random-numbers", "interference-budget", "incast-jitter", "pacing-synchronization"]
+cites: ["random-asynchrony", "chitu", "suredistrib", "quorum-trees", "quoracle", "bythos", "frugal", "bracha-dolev", "limited-exchange", "rohc-order", "list-schedules", "common-random-numbers", "interference-budget", "incast-jitter", "pacing-synchronization", "feedback-prefetch"]
 submissions: []
 report-sections: ["related experiments-latency.md#part-timing-margin"]
 relations:
@@ -60,6 +60,7 @@ relations:
   - { rel: related, target: concepts/scheduling-anomaly.md }
   - { rel: related, target: concepts/queue-headroom.md }
   - { rel: related, target: concepts/incast.md }
+  - { rel: related, target: concepts/prefetch-timeliness.md }
   - { rel: motivates, target: leads/callback-order.md }
   - { rel: motivates, target: leads/queue-depth.md }
   - { rel: motivates, target: leads/concentration.md }
@@ -130,14 +131,14 @@ Does a shorter upload move a message ahead of another handler, or does it only s
 
 ## Papers
 
-- [Byzantine Consensus in the Random Asynchronous Model](../papers/random-asynchrony.md) (2025)
-- [Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus](../papers/chitu.md) (2025)
-- [SureDistrib: Verifying Almost-Sure Termination of Composite Asynchronous Byzantine Protocols](../papers/suredistrib.md) (2026)
-- [Quorum Tree Abstractions of Consensus Protocols](../papers/quorum-trees.md) (2023)
-- [Read-Write Quorum Systems Made Practical](../papers/quoracle.md) (2021)
+- [Byzantine Consensus in the Random Asynchronous Model](../papers.md#random-asynchrony) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/random-asynchrony.md) (2025)
+- [Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus](../papers.md#chitu) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/chitu.md) (2025)
+- [SureDistrib: Verifying Almost-Sure Termination of Composite Asynchronous Byzantine Protocols](../papers.md#suredistrib) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/suredistrib.md) (2026)
+- [Quorum Tree Abstractions of Consensus Protocols](../papers.md#quorum-trees) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/quorum-trees.md) (2023)
+- [Read-Write Quorum Systems Made Practical](../papers.md#quoracle) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/quoracle.md) (2021)
 
 [All related entries in the concept index](../concepts.md#event-order)
 
 ## Nearby concepts
 
-[Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Message delays](../concepts/communication-depth.md) · [Quorum load](../concepts/quorum-load.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Merging executions](../concepts/execution-merging.md) · [Delayed correction](../concepts/delayed-correction.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Eventual spread of validation](../concepts/validation-spread.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md) · [Context synchronization](../concepts/context-synchronization.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Queue headroom](../concepts/queue-headroom.md) · [Incast](../concepts/incast.md)
+[Timing margin](../concepts/timing-margin.md) · [Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Hint streams](../concepts/hint-streaming.md) · [Message delays](../concepts/communication-depth.md) · [Quorum load](../concepts/quorum-load.md) · [Network assumptions](../concepts/network-assumptions.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Merging executions](../concepts/execution-merging.md) · [Delayed correction](../concepts/delayed-correction.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Eventual spread of validation](../concepts/validation-spread.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md) · [Context synchronization](../concepts/context-synchronization.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Queue headroom](../concepts/queue-headroom.md) · [Incast](../concepts/incast.md) · [Prefetch timeliness](../concepts/prefetch-timeliness.md)

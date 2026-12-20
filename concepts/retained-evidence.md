@@ -4,7 +4,7 @@ title: "Retaining evidence across stages"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["it-hotstuff", "fast-tendermint-repairs", "bolt-dumbo", "holistic-verification", "fast-paxos", "abstract-bft", "aspen", "cheap-paxos", "qpack"]
+cites: ["it-hotstuff", "fast-tendermint-repairs", "bolt-dumbo", "holistic-verification", "fast-paxos", "abstract-bft", "aspen", "cheap-paxos", "qpack", "shared-cache"]
 submissions: []
 report-sections: ["related experiments-recovery.md#part-witnesses"]
 relations:
@@ -76,11 +76,11 @@ After a switch, which honest participant can still tell a second observer about 
 
 ## Papers
 
-- [Information Theoretic HotStuff](../papers/it-hotstuff.md) (2021)
-- [Revisiting Fast Tendermint: An Agreement Violation and Two Repairs](../papers/fast-tendermint-repairs.md) (2026)
-- [Bolt-Dumbo Transformer: Asynchronous Consensus As Fast As the Pipelined BFT](../papers/bolt-dumbo.md) (2022)
-- [Holistic Verification of Blockchain Consensus](../papers/holistic-verification.md) (2022)
-- [Fast Paxos](../papers/fast-paxos.md) (2006)
+- [Information Theoretic HotStuff](../papers.md#it-hotstuff) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/it-hotstuff.md) (2021)
+- [Revisiting Fast Tendermint: An Agreement Violation and Two Repairs](../papers.md#fast-tendermint-repairs) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-tendermint-repairs.md) (2026)
+- [Bolt-Dumbo Transformer: Asynchronous Consensus As Fast As the Pipelined BFT](../papers.md#bolt-dumbo) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/bolt-dumbo.md) (2022)
+- [Holistic Verification of Blockchain Consensus](../papers.md#holistic-verification) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/holistic-verification.md) (2022)
+- [Fast Paxos](../papers.md#fast-paxos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-paxos.md) (2006)
 
 [All related entries in the concept index](../concepts.md#retained-evidence)
 

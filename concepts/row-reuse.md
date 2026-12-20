@@ -87,10 +87,10 @@ In a pair of different groups, how many common honest senders can avoid fixing a
 
 ## Papers
 
-- [Federated Byzantine Quorum Systems](../papers/federated-quorums.md) (2019)
-- [Quorum Subsumption for Heterogeneous Quorum Systems](../papers/quorum-subsumption.md) (2023)
-- [The Clique Structure of Johnson Graphs](../papers/johnson-cliques.md) (2022)
-- [Read-Write Quorum Systems Made Practical](../papers/quoracle.md) (2021)
+- [Federated Byzantine Quorum Systems](../papers.md#federated-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/federated-quorums.md) (2019)
+- [Quorum Subsumption for Heterogeneous Quorum Systems](../papers.md#quorum-subsumption) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/quorum-subsumption.md) (2023)
+- [The Clique Structure of Johnson Graphs](../papers.md#johnson-cliques) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/johnson-cliques.md) (2022)
+- [Read-Write Quorum Systems Made Practical](../papers.md#quoracle) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/quoracle.md) (2021)
 
 ## Nearby concepts
 

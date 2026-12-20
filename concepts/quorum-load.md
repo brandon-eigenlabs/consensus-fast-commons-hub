@@ -35,11 +35,11 @@ Which receiver is asked to participate most often, and when does its queue deter
 
 ## Papers
 
-- [The Load, Capacity, and Availability of Quorum Systems](../papers/quorum-load.md) (1998)
-- [The Load and Availability of Byzantine Quorum Systems](../papers/masking-load.md) (2000)
-- [Strong Efficiency Lower Bounds for Byzantine Agreement](../papers/strong-efficiency.md) (2026)
-- [Probabilistic Quorum Systems](../papers/probabilistic-quorums.md) (2001)
-- [Scalable Byzantine Reliable Broadcast](../papers/scalable-brb.md) (2019)
+- [The Load, Capacity, and Availability of Quorum Systems](../papers.md#quorum-load) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/quorum-load.md) (1998)
+- [The Load and Availability of Byzantine Quorum Systems](../papers.md#masking-load) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/masking-load.md) (2000)
+- [Strong Efficiency Lower Bounds for Byzantine Agreement](../papers.md#strong-efficiency) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/strong-efficiency.md) (2026)
+- [Probabilistic Quorum Systems](../papers.md#probabilistic-quorums) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/probabilistic-quorums.md) (2001)
+- [Scalable Byzantine Reliable Broadcast](../papers.md#scalable-brb) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/scalable-brb.md) (2019)
 
 [All related entries in the concept index](../concepts.md#quorum-load)
 

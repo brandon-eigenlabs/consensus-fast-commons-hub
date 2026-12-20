@@ -43,8 +43,8 @@ The receiver must connect the symbol to the candidate. A separate check might en
 
 ## Background
 
-- [Paxos Made EPR: Decidable Reasoning about Distributed Protocols](../papers/paxos-epr.md) (2017)
-- [On the Formal Verification of the Stellar Consensus Protocol](../papers/verified-stellar.md) (2020)
+- [Paxos Made EPR: Decidable Reasoning about Distributed Protocols](../papers.md#paxos-epr) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/paxos-epr.md) (2017)
+- [On the Formal Verification of the Stellar Consensus Protocol](../papers.md#verified-stellar) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/verified-stellar.md) (2020)
 
 ## Concepts
 

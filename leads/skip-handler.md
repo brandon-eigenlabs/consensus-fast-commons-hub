@@ -49,10 +49,10 @@ Stop if two possible leaders can use the same independent transcript to justify 
 
 ## Research to consult
 
-- [Silence](../papers/silence.md) (2020)
-- [Byzantine Consensus in the Common Case](../papers/common-case.md) (2019)
-- [Lower Bounds on Consensus](../papers/lamport-bounds.md) (2000)
-- [Null Messages, Information and Coordination](../papers/null-messages.md) (2023)
+- [Silence](../papers.md#silence) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/silence.md) (2020)
+- [Byzantine Consensus in the Common Case](../papers.md#common-case) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/common-case.md) (2019)
+- [Lower Bounds on Consensus](../papers.md#lamport-bounds) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/lamport-bounds.md) (2000)
+- [Null Messages, Information and Coordination](../papers.md#null-messages) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/null-messages.md) (2023)
 
 ## Concepts
 

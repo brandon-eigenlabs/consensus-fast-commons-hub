@@ -42,10 +42,10 @@ Stop if a single valid view admits two executions that force incompatible return
 
 ## Research to consult
 
-- [Flexible Paxos: Quorum Intersection Revisited](../papers/flexible-paxos.md) (2017)
-- [Fast Flexible Paxos: Relaxing Quorum Intersection for Fast Paxos](../papers/fast-flexible.md) (2021)
-- [Relaxed Paxos: Quorum Intersection Revisited (Again)](../papers/relaxed-paxos.md) (2022)
-- [Revisiting Fast Practical Byzantine Fault Tolerance: Thelma, Velma, and Zelma](../papers/thelma.md) (2018)
+- [Flexible Paxos: Quorum Intersection Revisited](../papers.md#flexible-paxos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/flexible-paxos.md) (2017)
+- [Fast Flexible Paxos: Relaxing Quorum Intersection for Fast Paxos](../papers.md#fast-flexible) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-flexible.md) (2021)
+- [Relaxed Paxos: Quorum Intersection Revisited (Again)](../papers.md#relaxed-paxos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/relaxed-paxos.md) (2022)
+- [Revisiting Fast Practical Byzantine Fault Tolerance: Thelma, Velma, and Zelma](../papers.md#thelma) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/thelma.md) (2018)
 
 ## Concepts
 

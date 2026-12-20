@@ -1,6 +1,6 @@
 {
   "benchmark": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
-  "captured_at": "2026-12-16T01:18:33Z",
+  "captured_at": "2026-12-16T01:33:52Z",
   "scope": "Each source digest matches the submission subtree of a listed candidate revision. Some revisions were available locally for rejected entries. Inclusion here concerns the source only. Consult the frontier for accepted results. A revision used for evaluation may be unavailable.",
   "pins": {
     "b2902204-06e0-4058-b090-1cb796845d75": {

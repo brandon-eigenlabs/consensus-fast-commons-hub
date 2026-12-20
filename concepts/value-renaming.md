@@ -51,7 +51,7 @@ Keep every vote for the proposed rival. Which of the two rosters can you use for
 
 ## Papers
 
-- [On Reducing Linearizability to State Reachability](../papers/renaming-violations.md) (2018)
+- [On Reducing Linearizability to State Reachability](../papers.md#renaming-violations) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/renaming-violations.md) (2018)
 
 ## Nearby concepts
 

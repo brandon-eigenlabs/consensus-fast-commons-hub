@@ -34,11 +34,11 @@ When the first random choice becomes visible, which proposals can still enter th
 
 ## Papers
 
-- [Fast Asynchronous Byzantine Agreement with Optimal Resilience](../papers/canetti-rabin.md) (1993)
-- [Distributed Randomness from Approximate Agreement](../papers/approximate-coin.md) (2022)
-- [Concurrent Asynchronous Byzantine Agreement in Expected-Constant Rounds, Revisited](../papers/oblivious-coin.md) (2023)
-- [Brief Announcement: Revisiting Signature-Free Asynchronous Byzantine Consensus](../papers/revisiting-binary-consensus.md) (2021)
-- [FIN: Practical Signature-Free Asynchronous Common Subset in Constant Time](../papers/fin.md) (2023)
+- [Fast Asynchronous Byzantine Agreement with Optimal Resilience](../papers.md#canetti-rabin) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/canetti-rabin.md) (1993)
+- [Distributed Randomness from Approximate Agreement](../papers.md#approximate-coin) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/approximate-coin.md) (2022)
+- [Concurrent Asynchronous Byzantine Agreement in Expected-Constant Rounds, Revisited](../papers.md#oblivious-coin) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/oblivious-coin.md) (2023)
+- [Brief Announcement: Revisiting Signature-Free Asynchronous Byzantine Consensus](../papers.md#revisiting-binary-consensus) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/revisiting-binary-consensus.md) (2021)
+- [FIN: Practical Signature-Free Asynchronous Common Subset in Constant Time](../papers.md#fin) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fin.md) (2023)
 
 [All related entries in the concept index](../concepts.md#common-coin)
 

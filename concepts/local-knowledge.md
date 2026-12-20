@@ -97,11 +97,11 @@ What could a receiver infer from its first two arrivals if either sender could e
 
 ## Papers
 
-- [Impossibility of Distributed Consensus with One Faulty Process](../papers/flp.md) (1985)
-- [Best-Case Complexity of Asynchronous Byzantine Consensus](../papers/dgv-best-case.md) (2005)
-- [Relaxed Paxos: Quorum Intersection Revisited (Again)](../papers/relaxed-paxos.md) (2022)
-- [A Characterization of Eventual Byzantine Agreement](../papers/eventual-knowledge.md) (2001)
-- [Causality and Epistemic Reasoning in Byzantine Multi-Agent Systems](../papers/reliable-cone.md) (2019)
+- [Impossibility of Distributed Consensus with One Faulty Process](../papers.md#flp) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/flp.md) (1985)
+- [Best-Case Complexity of Asynchronous Byzantine Consensus](../papers.md#dgv-best-case) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/dgv-best-case.md) (2005)
+- [Relaxed Paxos: Quorum Intersection Revisited (Again)](../papers.md#relaxed-paxos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/relaxed-paxos.md) (2022)
+- [A Characterization of Eventual Byzantine Agreement](../papers.md#eventual-knowledge) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/eventual-knowledge.md) (2001)
+- [Causality and Epistemic Reasoning in Byzantine Multi-Agent Systems](../papers.md#reliable-cone) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/reliable-cone.md) (2019)
 
 [All related entries in the concept index](../concepts.md#local-knowledge)
 
