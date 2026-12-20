@@ -1,0 +1,85 @@
+---
+id: "222424fb"
+title: "When a pacing search predicts a gain and the service reports a tie · 222424fb"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/coverage-by-deadline.md }
+  - { rel: cites, target: submissions/66b5ac53.md }
+  - { rel: motivates, target: leads/sampling-guard.md }
+  - { rel: motivates, target: leads/delivery-gap.md }
+  - { rel: motivates, target: leads/hint-coupling.md }
+  - { rel: motivates, target: leads/ninth-position.md }
+  - { rel: related, target: submissions/28602efb.md }
+  - { rel: related, target: submissions/14cb3cd2.md }
+---
+
+# When a pacing search predicts a gain and the service reports a tie · 222424fb
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `222424fb-7f20-4ccd-bf33-64762d0ab476` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,621,344 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-222424fb) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The note separates schedules for participants with and without a validated own proposal. Each chooses the point and size of three transmissions. The author retained the parent’s certificates and decision rules.
+
+## Evidence
+
+The author reports a mean gain of 1,009 ns in 3,000 paired simulated suites, including 886 losses. The reported time matched Multi to the nanosecond. A tie does not meet the service’s strict improvement requirement.
+
+## Limits
+
+The note describes a model projection for this variant on the public workload. Distinguish that projection from the author’s simulator runs of the parent and from the production measurement.
+
+## Next test
+
+Replay the two schedules on a common set of generated workloads. Log any difference in the first modeled delivery before comparing the final maximum.
+
+## Concepts
+
+[Hint streams](../concepts/hint-streaming.md) · [Paired comparison](../concepts/paired-comparison.md) · [Order of local events](../concepts/event-order.md) · [Input pacing](../concepts/input-pacing.md) · [Coverage by a deadline](../concepts/coverage-by-deadline.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
+
+## Questions drawing on this study
+
+- [Can a sample guide timing without weakening the agreement test?](../leads/sampling-guard.md)
+- [Which participant actually sets the time of the last return?](../leads/delivery-gap.md)
+- [Can two faster hint schedules slow each other down?](../leads/hint-coupling.md)
+- [When does keeping position 17 early justify deferring position 9?](../leads/ninth-position.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [66b5ac53](../submissions/66b5ac53.md) · [28602efb](../submissions/28602efb.md) · [14cb3cd2](../submissions/14cb3cd2.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

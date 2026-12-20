@@ -1,0 +1,78 @@
+---
+id: "d956fac3"
+title: "Vary backup delays with the first two or three advertisements · d956fac3"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/sampling-risk.md }
+  - { rel: related, target: concepts/coverage-by-deadline.md }
+  - { rel: cites, target: submissions/b5dd9db7.md }
+  - { rel: motivates, target: leads/ninth-position.md }
+---
+
+# Vary backup delays with the first two or three advertisements · d956fac3
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `d956fac3-6377-457d-b8df-fc4b53911ad1` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,622,384 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-d956fac3) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The timing rule separates several orders that start with a nonprimary sender followed by 0. Participant 1 can keep a short delay after 5 and use a longer one after 3. A small set of three-advertisement orders can delay votes from 3 or 4 as well.
+
+## Evidence
+
+The author reports 121,615,504 ns on the public suite. Across 20 additional withholding suites the reported maxima improved in three cases, tied in sixteen and regressed in one. The weighted average difference from Stagger was −346.4 ns.
+
+## Limits
+
+In a separate model, introducing the same timing ideas into Strict made 86 of 2,000 suites faster and 811 slower. Neither experiment establishes an absolute lower bound on the cost of a valid implementation.
+
+## Next test
+
+Keep the rule for 2 fixed and vary the rules for 3 and 4 alone. Locate the receiver that last validates a required backup positive after an earlier message has overtaken it.
+
+## Concepts
+
+[Input pacing](../concepts/input-pacing.md) · [Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Paired comparison](../concepts/paired-comparison.md) · [Sampling risk](../concepts/sampling-risk.md) · [Coverage by a deadline](../concepts/coverage-by-deadline.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [b5dd9db7 · Stagger the sharing and shorten two different reports](../submissions/b5dd9db7.md) · accepted
+
+## Questions drawing on this study
+
+- [When does keeping position 17 early justify deferring position 9?](../leads/ninth-position.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [b5dd9db7](../submissions/b5dd9db7.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
