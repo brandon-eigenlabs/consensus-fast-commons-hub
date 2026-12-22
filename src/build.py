@@ -95,6 +95,23 @@ if ed>=13:
  d['notes']=[k[12:-3] for k in members if k.startswith('submissions/') and k.endswith('.md') and not k.endswith('README.md')]
  assert all(r['id'][:8]in d['notes'] for r in studies)
  d['inventory']=members['inventory.json']
+if ed>=31:
+ from reader_review import submission_reviews
+ d['submissionReviews']=submission_reviews(get,ed)
+if ed>=31:
+ assert {'sensor-ambiguity','byzantine-functions','probabilistic-views','adaptive-isolation'}<={p['id'] for p in research}
+ assert {'replay.md','replay.json','second-reply.md'}<=set(members)
+ def replaydata(record):
+     f=record['facts']['fixture']
+     assert [g['counts']['raw']['rows'] for g in f['groups']]==[0,0,18]
+     assert [g['counts']['filtered']['rows'] for g in f['groups']]==[0,6,108]
+     assert f['maskPairs']==225 and f['voteVectors']==32
+     for item in record['sources'].values():
+         assert hashlib.sha256(item['text'].encode()).hexdigest()==item['sha256']
+     canonical=json.dumps(record,sort_keys=True,separators=(',',':')).encode()
+     assert hashlib.sha256(canonical).hexdigest()=='6209bb581b51907f5fa9264872e19194ba93bbaf228da241b523f261791fd370'
+     return record['facts']
+ d['replay']=replaydata(get('replay.json'))
 if ed>=30:
  assert {'timing-inversion','fastpass','homa','dynamic-por'}<={p['id'] for p in research}
  assert {'crossover.md','crossover.json','both-changes.md'}<=set(members)
@@ -373,9 +390,11 @@ if report_parts:d['reportParts']=report_parts
 packed=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('&',r'\u0026').replace('<',r'\u003c').replace('>',r'\u003e')
 def reader_asset(name):
  text=(here/name).read_text()
+ if ed<31:text=re.sub(r'/[*]submission-review-031[*]/.*?/[*]end-submission-review-031[*]/','',text,flags=re.S)
  if ed<29:text=re.sub(r'/[*]cover-wrap-029[*]/.*?/[*]end-cover-wrap-029[*]/\n','',text,flags=re.S)
  if ed<29 and name=='library.js':text=re.sub(r'/[*]earlier-papers[*]/.*?/[*]end-earlier-papers[*]/',lambda m:"data.inventory?link(wiki+'papers/'+r.id+'.md','Wiki entry ↗'):''",text,flags=re.S)
  if ed<26 and name=='library.js':text=re.sub(r'/[*]archived-studies[*]/.*?/[*]end-archived-studies[*]/',lambda m:'const link = (url,label) => /^(https:\\/\\/|#)/.test(url) ? \'<a href="\' + esc(url) + \'">\' + esc(label) + \'</a>\' : esc(label);',text,flags=re.S)
+ if ed<31:text=re.sub(r'/[*]replay-lab[*]/.*?/[*]end-replay-lab[*]/','',text,flags=re.S)
  if ed<30:text=re.sub(r'/[*]crossover-lab[*]/.*?/[*]end-crossover-lab[*]/','',text,flags=re.S)
  if ed<29:text=re.sub(r'/[*]deadline-lab[*]/.*?/[*]end-deadline-lab[*]/','',text,flags=re.S)
  if ed<28:text=re.sub(r'/[*]hidden-lab[*]/.*?/[*]end-hidden-lab[*]/','',text,flags=re.S)

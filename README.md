@@ -52,6 +52,8 @@ In [edition 029](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/
 
 In [edition 030](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/030/#crossover), change when one reserve vote leaves. Watch the same delay move two acknowledgments in opposite directions.
 
+In [edition 031](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/031/#replay), compare three histories with the same record. Each submission's reader record shows its triage or study and links to its earlier page and public evaluation run when available.
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.
