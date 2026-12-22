@@ -12,6 +12,8 @@ relations:
   - { rel: related, target: submissions/01d52cd0.md }
   - { rel: related, target: submissions/188b4c04.md }
   - { rel: related, target: submissions/1f095b44.md }
+  - { rel: related, target: submissions/506fd9da.md }
+  - { rel: related, target: submissions/8fd2a15c.md }
   - { rel: related, target: concepts/incast.md }
   - { rel: related, target: concepts/queue-headroom.md }
   - { rel: related, target: concepts/event-order.md }
@@ -45,6 +47,8 @@ Change the time at which a vote joins the receiver’s queue. Can the endorsemen
 - [01d52cd0 · Relay can stop after three compact acknowledgments](../submissions/01d52cd0.md) · accepted
 - [188b4c04 · Three reversible exchanges and a priority for the sender’s own roster](../submissions/188b4c04.md) · rejected
 - [1f095b44 · Two rosters for a hidden vote](../submissions/1f095b44.md) · accepted
+- [506fd9da · Widening the late hint window lost on the hosted score](../submissions/506fd9da.md) · rejected
+- [8fd2a15c · Delaying a stub trades withhold gain for crash loss](../submissions/8fd2a15c.md) · rejected
 
 ## Papers
 

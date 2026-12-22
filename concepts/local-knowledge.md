@@ -4,7 +4,7 @@ title: "Local knowledge"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["flp", "dgv-best-case", "relaxed-paxos", "eventual-knowledge", "reliable-cone", "disjoint-belief", "action-preconditions", "silence", "null-messages", "unbeatable", "it-hotstuff", "paxos-epr", "byz-generals", "small-bqs", "velisarios", "fire", "bythos", "frugal", "asphalion", "correlated-selection", "sequence", "knowledge-programs", "limited-exchange", "joint-views", "dynamic-por"]
+cites: ["flp", "dgv-best-case", "relaxed-paxos", "eventual-knowledge", "reliable-cone", "disjoint-belief", "action-preconditions", "silence", "null-messages", "unbeatable", "it-hotstuff", "paxos-epr", "byz-generals", "small-bqs", "velisarios", "fire", "bythos", "frugal", "asphalion", "correlated-selection", "sequence", "knowledge-programs", "limited-exchange", "joint-views", "dynamic-por", "probabilistic-views"]
 submissions: []
 report-sections: ["related experiments-latency.md#part-timing-margin"]
 relations:
@@ -17,6 +17,7 @@ relations:
   - { rel: related, target: submissions/d63ef864.md }
   - { rel: related, target: submissions/4629e43b.md }
   - { rel: related, target: submissions/1f095b44.md }
+  - { rel: related, target: submissions/f131b751.md }
   - { rel: related, target: concepts/indistinguishability.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/speculative-replies.md }
@@ -46,6 +47,7 @@ relations:
   - { rel: motivates, target: leads/identify-relay.md }
   - { rel: motivates, target: leads/pooled-receipts.md }
   - { rel: motivates, target: leads/checkpoint-order.md }
+  - { rel: motivates, target: leads/middle-branch.md }
   - { rel: related, target: negatives/prefix-guard.md }
   - { rel: related, target: negatives/fixed-relay.md }
   - { rel: related, target: negatives/omit-voter.md }

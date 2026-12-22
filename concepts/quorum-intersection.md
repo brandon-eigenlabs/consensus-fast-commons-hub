@@ -24,6 +24,10 @@ relations:
   - { rel: related, target: submissions/66b5ac53.md }
   - { rel: related, target: submissions/e585fa7a.md }
   - { rel: related, target: submissions/36d15460.md }
+  - { rel: related, target: submissions/1e37d9d5.md }
+  - { rel: related, target: submissions/dced80e6.md }
+  - { rel: related, target: submissions/e9199953.md }
+  - { rel: related, target: submissions/4fa05741.md }
   - { rel: related, target: concepts/quorum-certificates.md }
   - { rel: related, target: concepts/fallback.md }
   - { rel: related, target: concepts/recovery-evidence.md }

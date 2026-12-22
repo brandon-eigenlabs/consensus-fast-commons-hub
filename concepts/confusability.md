@@ -4,7 +4,7 @@ title: "Confusability"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["zero-error-side", "coded-index", "promise-equality", "instantaneous-coding"]
+cites: ["zero-error-side", "coded-index", "promise-equality", "instantaneous-coding", "sensor-ambiguity"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -17,6 +17,7 @@ relations:
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/blocked-decoding.md }
   - { rel: related, target: concepts/value-renaming.md }
+  - { rel: related, target: concepts/robust-decoding.md }
   - { rel: motivates, target: leads/hint-ambiguity.md }
   - { rel: motivates, target: leads/final-code.md }
   - { rel: related, target: negatives/binding.md }
@@ -54,7 +55,8 @@ If two possible votes share a prefix, what earlier observation lets this receive
 - [Index Coding With Coded Side-Information](../papers.md#coded-index) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/coded-index.md) (2015)
 - [Round Elimination in Exact Communication Complexity](../papers.md#promise-equality) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/promise-equality.md) (2015)
 - [Zero-Delay and Causal Single-User and Multi-User Lossy Source Coding with Decoder Side Information](../papers.md#instantaneous-coding) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/instantaneous-coding.md) (2014)
+- [Distributed Source Coding in the Presence of Byzantine Sensors](../papers/sensor-ambiguity.md) (2008)
 
 ## Nearby concepts
 
-[Side information](../concepts/side-information.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [External validity](../concepts/external-validity.md) · [Binding a vote](../concepts/binding.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Value renaming](../concepts/value-renaming.md)
+[Side information](../concepts/side-information.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [External validity](../concepts/external-validity.md) · [Binding a vote](../concepts/binding.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Value renaming](../concepts/value-renaming.md) · [Decoding with conflicting senders](../concepts/robust-decoding.md)

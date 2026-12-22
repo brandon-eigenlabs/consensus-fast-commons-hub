@@ -18,6 +18,14 @@ relations:
   - { rel: related, target: submissions/e4fae483.md }
   - { rel: related, target: submissions/3fda565a.md }
   - { rel: related, target: submissions/68086856.md }
+  - { rel: related, target: submissions/4c5900eb.md }
+  - { rel: related, target: submissions/dd15b619.md }
+  - { rel: related, target: submissions/bc736549.md }
+  - { rel: related, target: submissions/f131b751.md }
+  - { rel: related, target: submissions/202ff223.md }
+  - { rel: related, target: submissions/daaccf94.md }
+  - { rel: related, target: submissions/523e8033.md }
+  - { rel: related, target: submissions/e4e7985f.md }
   - { rel: related, target: concepts/fast-path.md }
   - { rel: related, target: concepts/probabilistic-liveness.md }
   - { rel: related, target: concepts/quorum-certificates.md }

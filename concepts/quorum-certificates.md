@@ -29,6 +29,14 @@ relations:
   - { rel: related, target: submissions/dd0de7e3.md }
   - { rel: related, target: submissions/6e19a967.md }
   - { rel: related, target: submissions/ac2d77a2.md }
+  - { rel: related, target: submissions/698c259f.md }
+  - { rel: related, target: submissions/90900dcc.md }
+  - { rel: related, target: submissions/1e37d9d5.md }
+  - { rel: related, target: submissions/40fb452a.md }
+  - { rel: related, target: submissions/dced80e6.md }
+  - { rel: related, target: submissions/769be922.md }
+  - { rel: related, target: submissions/9ea4970a.md }
+  - { rel: related, target: submissions/e9199953.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/fast-path.md }

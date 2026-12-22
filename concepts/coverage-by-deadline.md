@@ -13,6 +13,8 @@ relations:
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/d956fac3.md }
   - { rel: related, target: submissions/1f095b44.md }
+  - { rel: related, target: submissions/4143e18a.md }
+  - { rel: related, target: submissions/074f6bef.md }
   - { rel: related, target: concepts/validation-spread.md }
   - { rel: related, target: concepts/hint-streaming.md }
   - { rel: related, target: concepts/prefetch-timeliness.md }
@@ -50,6 +52,9 @@ Ask for 9, 12 and 17 before the last release. Which schedule answers each demand
 - [b5dd9db7 · Stagger the sharing and shorten two different reports](../submissions/b5dd9db7.md) · accepted
 - [d956fac3 · Vary backup delays with the first two or three advertisements](../submissions/d956fac3.md) · rejected
 - [1f095b44 · Two rosters for a hidden vote](../submissions/1f095b44.md) · accepted
+- [4143e18a · Longer hint coverage improves one maximum](../submissions/4143e18a.md) · rejected
+
+[All related entries in the concept index](../concepts.md#coverage-by-deadline)
 
 ## Papers
 

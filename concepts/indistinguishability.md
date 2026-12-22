@@ -4,7 +4,7 @@ title: "Indistinguishable histories"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["flp", "fast-byzantine-consensus", "revisiting-recovery", "dgv-best-case", "fab-paxos", "authenticated-good-case", "network-agnostic-validity", "hydrangea", "eventual-knowledge", "reliable-cone", "action-preconditions", "randomized-round-bound", "unbeatable", "oblivious-adversaries", "byz-generals", "easy-proofs", "mergeable-executions", "joint-views", "renaming-violations"]
+cites: ["flp", "fast-byzantine-consensus", "revisiting-recovery", "dgv-best-case", "fab-paxos", "authenticated-good-case", "network-agnostic-validity", "hydrangea", "eventual-knowledge", "reliable-cone", "action-preconditions", "randomized-round-bound", "unbeatable", "oblivious-adversaries", "byz-generals", "easy-proofs", "mergeable-executions", "joint-views", "renaming-violations", "probabilistic-views"]
 submissions: []
 report-sections: ["related experiments-recovery.md#part-absent-primary"]
 relations:
@@ -24,6 +24,7 @@ relations:
   - { rel: related, target: concepts/execution-merging.md }
   - { rel: related, target: concepts/hidden-slot.md }
   - { rel: related, target: concepts/distributed-knowledge.md }
+  - { rel: related, target: concepts/branch-replay.md }
   - { rel: motivates, target: leads/two-waves.md }
   - { rel: motivates, target: leads/last-sender.md }
   - { rel: motivates, target: leads/triple-view.md }
@@ -95,4 +96,4 @@ Can the same observer return the same value while two other observers see incomp
 
 ## Nearby concepts
 
-[Evidence carried into recovery](../concepts/recovery-evidence.md) · [Order of local events](../concepts/event-order.md) · [Lower bounds](../concepts/lower-bounds.md) · [Local knowledge](../concepts/local-knowledge.md) · [Confusability](../concepts/confusability.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Possible fault sets](../concepts/fault-sets.md) · [Hidden paths](../concepts/hidden-paths.md) · [Merging executions](../concepts/execution-merging.md) · [Hidden proposal slot](../concepts/hidden-slot.md) · [Distributed knowledge](../concepts/distributed-knowledge.md)
+[Evidence carried into recovery](../concepts/recovery-evidence.md) · [Order of local events](../concepts/event-order.md) · [Lower bounds](../concepts/lower-bounds.md) · [Local knowledge](../concepts/local-knowledge.md) · [Confusability](../concepts/confusability.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Possible fault sets](../concepts/fault-sets.md) · [Hidden paths](../concepts/hidden-paths.md) · [Merging executions](../concepts/execution-merging.md) · [Hidden proposal slot](../concepts/hidden-slot.md) · [Distributed knowledge](../concepts/distributed-knowledge.md) · [Replaying one return](../concepts/branch-replay.md)

@@ -13,6 +13,7 @@ relations:
   - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: submissions/4629e43b.md }
   - { rel: related, target: submissions/01d52cd0.md }
+  - { rel: related, target: submissions/5f1f4099.md }
   - { rel: related, target: concepts/ack-binding.md }
   - { rel: related, target: concepts/receipt-evidence.md }
   - { rel: related, target: concepts/local-knowledge.md }
@@ -50,6 +51,7 @@ Which honest code paths can produce the same acknowledgment and what must all th
 - [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
 - [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
 - [01d52cd0 · Relay can stop after three compact acknowledgments](../submissions/01d52cd0.md) · accepted
+- [5f1f4099 · Resolve a short candidate from the same sender's ballot](../submissions/5f1f4099.md) · accepted
 
 ## Papers
 

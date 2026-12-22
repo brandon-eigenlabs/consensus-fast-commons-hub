@@ -12,6 +12,8 @@ relations:
   - { rel: related, target: submissions/3cefc635.md }
   - { rel: related, target: submissions/01d52cd0.md }
   - { rel: related, target: submissions/42bb3623.md }
+  - { rel: related, target: submissions/dd15b619.md }
+  - { rel: related, target: submissions/b8ab603b.md }
   - { rel: related, target: concepts/paired-comparison.md }
   - { rel: related, target: concepts/sampling-risk.md }
   - { rel: related, target: concepts/scheduling-anomaly.md }
@@ -46,6 +48,8 @@ Keep exact ties and move the allowed gap from 96 to 112 ns. Which policy covers 
 - [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
 - [01d52cd0 · Relay can stop after three compact acknowledgments](../submissions/01d52cd0.md) · accepted
 - [42bb3623 · Packed · Shorten whole references at three backups](../submissions/42bb3623.md) · rejected
+- [dd15b619 · A reported public gain did not carry to the evaluator](../submissions/dd15b619.md) · rejected
+- [b8ab603b · Run a binary agreement instance per proposal](../submissions/b8ab603b.md) · rejected
 
 ## Papers
 

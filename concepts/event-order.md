@@ -43,6 +43,16 @@ relations:
   - { rel: related, target: submissions/b72b769c.md }
   - { rel: related, target: submissions/f0068157.md }
   - { rel: related, target: submissions/661eb2a3.md }
+  - { rel: related, target: submissions/5f1f4099.md }
+  - { rel: related, target: submissions/b94e35c4.md }
+  - { rel: related, target: submissions/05160cc5.md }
+  - { rel: related, target: submissions/1a6291d8.md }
+  - { rel: related, target: submissions/030b0ad4.md }
+  - { rel: related, target: submissions/1be45381.md }
+  - { rel: related, target: submissions/d1ba083c.md }
+  - { rel: related, target: submissions/8fd2a15c.md }
+  - { rel: related, target: submissions/523e8033.md }
+  - { rel: related, target: submissions/9c417458.md }
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/progress-estimation.md }
   - { rel: related, target: concepts/input-pacing.md }

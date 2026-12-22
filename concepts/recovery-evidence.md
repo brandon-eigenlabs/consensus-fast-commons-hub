@@ -48,6 +48,7 @@ relations:
   - { rel: related, target: concepts/recovery-threshold.md }
   - { rel: related, target: concepts/decision-dependent-communication.md }
   - { rel: related, target: concepts/blocked-decoding.md }
+  - { rel: related, target: concepts/robust-decoding.md }
   - { rel: motivates, target: leads/provisional-recovery.md }
   - { rel: motivates, target: leads/roster-release.md }
   - { rel: motivates, target: leads/two-waves.md }
@@ -73,6 +74,7 @@ relations:
   - { rel: motivates, target: leads/send-after-return.md }
   - { rel: motivates, target: leads/fragment-agreement.md }
   - { rel: motivates, target: leads/one-more-backer.md }
+  - { rel: motivates, target: leads/third-symbol.md }
   - { rel: related, target: negatives/witness-count.md }
   - { rel: related, target: negatives/two-unbound-symbols.md }
   - { rel: related, target: negatives/uncorrected-switch.md }
@@ -143,4 +145,4 @@ Can a delayed observer exclude a hidden earlier return from the reports it actua
 
 ## Nearby concepts
 
-[Decision evidence](../concepts/quorum-certificates.md) · [Optimistic decisions](../concepts/fast-path.md) · [Fallback and locks](../concepts/fallback.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum families](../concepts/quorum-families.md) · [Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Equivocation](../concepts/equivocation.md) · [Adopting a preference](../concepts/adoption.md) · [Neutral reports](../concepts/neutral-report.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Silence and null messages](../concepts/silence.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Nullification](../concepts/nullification.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md) · [Blocked decoding](../concepts/blocked-decoding.md)
+[Decision evidence](../concepts/quorum-certificates.md) · [Optimistic decisions](../concepts/fast-path.md) · [Fallback and locks](../concepts/fallback.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum families](../concepts/quorum-families.md) · [Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Equivocation](../concepts/equivocation.md) · [Adopting a preference](../concepts/adoption.md) · [Neutral reports](../concepts/neutral-report.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Silence and null messages](../concepts/silence.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Nullification](../concepts/nullification.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Decoding with conflicting senders](../concepts/robust-decoding.md)

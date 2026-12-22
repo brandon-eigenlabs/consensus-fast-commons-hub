@@ -12,6 +12,7 @@ relations:
   - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: submissions/3cefc635.md }
   - { rel: related, target: submissions/4629e43b.md }
+  - { rel: related, target: submissions/1b5fb1be.md }
   - { rel: related, target: concepts/neutral-report.md }
   - { rel: related, target: concepts/origin-evidence.md }
   - { rel: related, target: concepts/row-reuse.md }
@@ -61,6 +62,7 @@ Can a vote from 6 prevent both reporters 1 and 4 from supporting the same two gr
 - [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
 - [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
 - [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
+- [1b5fb1be · A checkpoint shortcut ties the public score and loses a withholding replay](../submissions/1b5fb1be.md) · rejected
 
 ## Papers
 

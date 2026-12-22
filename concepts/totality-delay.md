@@ -10,6 +10,7 @@ report-sections: ["related experiments-recovery.md#part-relay-floor"]
 relations:
   - { rel: derives-from, target: concepts.md }
   - { rel: related, target: experiments-recovery.md }
+  - { rel: related, target: submissions/e59893bc.md }
   - { rel: related, target: concepts/reliable-broadcast.md }
   - { rel: related, target: concepts/early-stopping.md }
   - { rel: related, target: concepts/communication-depth.md }
@@ -34,6 +35,10 @@ Which receiver remains after the first participant can return, and what still ho
 ## Questions to investigate
 
 - [Which participant actually sets the time of the last return?](../leads/delivery-gap.md)
+
+## Submission studies
+
+- [e59893bc · Port unanimous Echo to the sharing-request baseline](../submissions/e59893bc.md) · accepted
 
 ## Papers
 

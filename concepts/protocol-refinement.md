@@ -14,6 +14,8 @@ relations:
   - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: submissions/3cefc635.md }
   - { rel: related, target: submissions/4629e43b.md }
+  - { rel: related, target: submissions/4c5900eb.md }
+  - { rel: related, target: submissions/40fb452a.md }
   - { rel: related, target: concepts/verification.md }
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/retained-evidence.md }
@@ -22,9 +24,11 @@ relations:
   - { rel: related, target: concepts/decision-conditions.md }
   - { rel: related, target: concepts/validation-spread.md }
   - { rel: related, target: concepts/value-renaming.md }
+  - { rel: related, target: concepts/branch-replay.md }
   - { rel: motivates, target: leads/binding-symbol.md }
   - { rel: motivates, target: leads/local-commit.md }
   - { rel: motivates, target: leads/two-interpretations.md }
+  - { rel: motivates, target: leads/middle-branch.md }
   - { rel: related, target: negatives/fixed-map.md }
   - { rel: related, target: negatives/unbound-symbol.md }
 ---
@@ -46,6 +50,7 @@ What permanent abstract fact follows from the receiver’s last acknowledgment?
 - [Can a short vote count without the receiver checking the advertised value?](../leads/binding-symbol.md)
 - [What can a local commitment establish when the last five acknowledgments arrive?](../leads/local-commit.md)
 - [Can two incomplete rosters exclude every rival?](../leads/two-interpretations.md)
+- [Can one recovery return be replayed on both sides?](../leads/middle-branch.md)
 
 ## Counterexamples and limits
 
@@ -58,6 +63,9 @@ What permanent abstract fact follows from the receiver’s last acknowledgment?
 - [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
 - [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
 - [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
+- [4c5900eb · Start fallback after the local vote](../submissions/4c5900eb.md) · accepted
+
+[All related entries in the concept index](../concepts.md#protocol-refinement)
 
 ## Papers
 
@@ -71,4 +79,4 @@ What permanent abstract fact follows from the receiver’s last acknowledgment?
 
 ## Nearby concepts
 
-[Lean certificate and replay](../concepts/verification.md) · [Order of local events](../concepts/event-order.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Binding a vote](../concepts/binding.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Eventual spread of validation](../concepts/validation-spread.md) · [Value renaming](../concepts/value-renaming.md)
+[Lean certificate and replay](../concepts/verification.md) · [Order of local events](../concepts/event-order.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Binding a vote](../concepts/binding.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Eventual spread of validation](../concepts/validation-spread.md) · [Value renaming](../concepts/value-renaming.md) · [Replaying one return](../concepts/branch-replay.md)

@@ -13,6 +13,7 @@ relations:
   - { rel: related, target: submissions/663430bd.md }
   - { rel: related, target: submissions/6dcbb17a.md }
   - { rel: related, target: submissions/66b5ac53.md }
+  - { rel: related, target: submissions/430e5d7e.md }
   - { rel: related, target: concepts/probabilistic-liveness.md }
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/sampling-risk.md }
@@ -61,6 +62,7 @@ Which claim is checked in Lean and which still depends on the execution model?
 - [663430bd · Use a repeat as a timing sample without counting another vote](../submissions/663430bd.md) · rejected
 - [6dcbb17a · Prove the four-case scan and combine it with whole-value ranking](../submissions/6dcbb17a.md) · accepted
 - [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
+- [430e5d7e · A shorter broadcast header reached the proof gate](../submissions/430e5d7e.md) · failed
 
 ## Papers
 

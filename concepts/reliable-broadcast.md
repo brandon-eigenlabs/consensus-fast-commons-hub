@@ -12,6 +12,11 @@ relations:
   - { rel: related, target: submissions/b2902204.md }
   - { rel: related, target: submissions/8621379f.md }
   - { rel: related, target: submissions/c1ae53ed.md }
+  - { rel: related, target: submissions/430e5d7e.md }
+  - { rel: related, target: submissions/e59893bc.md }
+  - { rel: related, target: submissions/3f49a92b.md }
+  - { rel: related, target: submissions/41fd8e9a.md }
+  - { rel: related, target: submissions/b8ab603b.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/lower-bounds.md }
   - { rel: related, target: concepts/dispersal.md }
@@ -55,6 +60,10 @@ Which delivery guarantees would be lost if recipients skipped a confirmation pha
 - [b2902204 · Start secret sharing while proposals travel](../submissions/b2902204.md) · accepted
 - [8621379f · Choose a supported value in round zero](../submissions/8621379f.md) · accepted
 - [c1ae53ed · Deliver after every participant echoes](../submissions/c1ae53ed.md) · accepted
+- [430e5d7e · A shorter broadcast header reached the proof gate](../submissions/430e5d7e.md) · failed
+- [e59893bc · Port unanimous Echo to the sharing-request baseline](../submissions/e59893bc.md) · accepted
+
+[All related entries in the concept index](../concepts.md#reliable-broadcast)
 
 ## Papers
 

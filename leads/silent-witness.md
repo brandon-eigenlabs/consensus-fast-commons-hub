@@ -37,7 +37,7 @@ Stop if the sender whose proposal changes is the only eligible witness, a signat
 
 ## Related submissions
 
-- [b94e35c4](../submissions/b94e35c4.md) · accepted
+- [b94e35c4 · Use early-vote evidence and avoid a separate wait](../submissions/b94e35c4.md) · accepted
 - [82c90169 · Decide inside a group when peers are silent](../submissions/82c90169.md) · accepted
 - [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
 

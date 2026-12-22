@@ -13,6 +13,8 @@ relations:
   - { rel: related, target: submissions/4629e43b.md }
   - { rel: related, target: submissions/01d52cd0.md }
   - { rel: related, target: submissions/1f095b44.md }
+  - { rel: related, target: submissions/87d2cbb1.md }
+  - { rel: related, target: submissions/4fa05741.md }
   - { rel: related, target: concepts/required-vote.md }
   - { rel: related, target: concepts/row-reuse.md }
   - { rel: related, target: concepts/local-knowledge.md }
@@ -60,6 +62,9 @@ What changes when receiver 6 sees exactly the votes receiver 3 used to check the
 - [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
 - [01d52cd0 · Relay can stop after three compact acknowledgments](../submissions/01d52cd0.md) · accepted
 - [1f095b44 · Two rosters for a hidden vote](../submissions/1f095b44.md) · accepted
+- [87d2cbb1 · A shorter symbolic packet shifts the withholding floor](../submissions/87d2cbb1.md) · rejected
+
+[All related entries in the concept index](../concepts.md#designated-voter)
 
 ## Papers
 

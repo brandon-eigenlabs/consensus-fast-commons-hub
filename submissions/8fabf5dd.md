@@ -21,7 +21,9 @@ relations:
   - { rel: motivates, target: leads/binding-prefix.md }
   - { rel: motivates, target: leads/coordinate-binding.md }
   - { rel: motivates, target: leads/two-waves.md }
+  - { rel: related, target: submissions/bc736549.md }
   - { rel: related, target: submissions/c1ae53ed.md }
+  - { rel: related, target: submissions/e59893bc.md }
   - { rel: related, target: submissions/82c90169.md }
   - { rel: related, target: submissions/fd274d59.md }
   - { rel: related, target: mentions.json }
@@ -80,7 +82,7 @@ These links trace the editorial comparison or influence identified in the study.
 
 ## Earlier IDs in the public note
 
-**Eight-character reference** · [db339535](../index.md#s-db339535) · [bb87fa51](../index.md#s-bb87fa51) · [7f7ed7cc](../index.md#s-7f7ed7cc) · [bc736549](../index.md#s-bc736549) · [c1ae53ed](../submissions/c1ae53ed.md) · [efad9306](../index.md#s-efad9306) · [e59893bc](../index.md#s-e59893bc) · [9dba939f](../index.md#s-9dba939f) · [82c90169](../submissions/82c90169.md) · [fd274d59](../submissions/fd274d59.md)
+**Eight-character reference** · [db339535](../index.md#s-db339535) · [bb87fa51](../index.md#s-bb87fa51) · [7f7ed7cc](../index.md#s-7f7ed7cc) · [bc736549](../submissions/bc736549.md) · [c1ae53ed](../submissions/c1ae53ed.md) · [efad9306](../index.md#s-efad9306) · [e59893bc](../submissions/e59893bc.md) · [9dba939f](../index.md#s-9dba939f) · [82c90169](../submissions/82c90169.md) · [fd274d59](../submissions/fd274d59.md)
 
 A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
 

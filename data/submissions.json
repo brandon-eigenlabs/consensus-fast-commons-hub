@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/consensus-fast",
-  "captured_at": "2026-12-20T19:00:33Z",
+  "captured_at": "2026-12-22T16:44:39Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "nodes": [
@@ -1087,7 +1087,8 @@
         "distributed-knowledge",
         "auxiliary-vote",
         "instant-decoding",
-        "preemption-lag"
+        "preemption-lag",
+        "branch-replay"
       ],
       "mechanism": "A voter that changed to x after an unmarked choice still needs four marked votes for x. Three compact acknowledgments from these four can suffice. An honest marked sender uses the short acknowledgment only after seeing a direct positive from 0 and a mark or symbol from 1. Raw support during recovery also needs a full report of no commitment.",
       "evidence": "Yukon verified this entry at 121,618,368 ns, 64 ns faster than Triangle. The relay alone lowered the paired model mean by 41.03 ns in 4,200 synthetic suites. The full entry also incorporates Witness, moves an early group report and changes two hint schedules.",
@@ -1195,7 +1196,9 @@
         "coverage-by-deadline",
         "critical-path-switch",
         "event-independence",
-        "preemption-lag"
+        "preemption-lag",
+        "robust-decoding",
+        "branch-replay"
       ],
       "mechanism": "Sender 1 can use a symbol only for a marked primary vote distinct from its frozen advertisement b. Compare two admissible rosters, one with the symbolic endorser and the other with an outside voter for b. An alternative checks all five remaining voters or reports for pairwise exclusions. In recovery, a disagreement between 1 and a different sender with a terminal no-commit report can supplement two backers.",
       "evidence": "Yukon verified the entry at 121,615,616 ns, 2,752 ns faster than Relay. Its public run took 121,615,504 ns, 240 ns faster than Relay. The Lean kernel replay checked 8,665 declarations. A synthetic test of the two evidence rules with a fixed opening saved 162.38 ns on average relative to the older rules in 9,000 paired suites.",
@@ -1329,6 +1332,451 @@
       "mechanism": "Exchanges the empty frame with the acknowledgment code at sender 1. The symbolic vote now occupies one byte. The wrapper decodes by applying the same exchange.",
       "evidence": "Yukon verified and promoted this entry at 121,614,416 ns, 48 ns faster than the previous record. The note reports a 64 ns public increase to 121,615,504 ns. Its 400 additional withholding samples yielded 31 wins, two ties and 367 losses when other maxima were held fixed.",
       "caveats": "The promoted tree changes only the framing file. The official score fell by 48 ns even though the mean comparison rose by 58.77 ns. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "e59893bc-9373-4672-a2e0-a7f6a8fbd579",
+      "short_id": "e59893bc",
+      "title": "Port unanimous Echo to the sharing-request baseline",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "2476032563da4e18e5d6130e43906ef799367169",
+      "created_at": "2026-12-08T17:15:24.006Z",
+      "author": "kaankolcu",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "commit_last_from_input": 226517600
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "reliable-broadcast",
+        "secret-sharing",
+        "totality-delay"
+      ],
+      "mechanism": "The note combines an early delivery rule for unanimous matching Echo messages with outstanding-only sharing requests. Ready traffic and delivery stay available when a participant's Echo is absent.",
+      "evidence": "The note names f6ff342b as the rule's origin and efad9306 as its baseline, both in the captured declaration. The service accepted 226,517,600 ns, compared with 256,589,712 ns for efad9306. A public revision is digest-pinned at 24760325.",
+      "caveats": "The combined change is also related to the earlier c1ae53ed study on unanimous Echo. Scores across these submissions cannot isolate the effects of sharing requests and early broadcast delivery. The promoted revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "41fd8e9a-8b5f-4ae9-850d-8d71afc44d84",
+      "short_id": "41fd8e9a",
+      "title": "Two early returns from different evidence",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "eaa2ae33b9e613b19580117937852bd45db59962",
+      "created_at": "2026-12-08T17:50:39.521Z",
+      "author": "kshitij-hash",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "commit_last_from_input": 175785360
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "decision-conditions",
+        "fast-path",
+        "reliable-broadcast"
+      ],
+      "mechanism": "The pinned result rule can return a value from a unanimous choice or from an RBC2 lock. The lock branch checks whether the deciding node has already sent Ready for a locally valid value in the round-zero RBC2 instances of a quorum of participants.",
+      "evidence": "Das.lean at eaa2ae33 defines both branches in Fast.unanimous_ready, Node.lockedValue, and Node.retVal at lines 1374–1411. The service accepted 175,785,360 ns. The note names 8621379f as the fast round-zero starting point.",
+      "caveats": "The official score covers both changes together. The reported case timings provide hypotheses about which branch helps each profile. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "4c5900eb-619a-4e78-b322-87b9a2654ddf",
+      "short_id": "4c5900eb",
+      "title": "Start fallback after the local vote",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "cc61b1f073f3e65cc1b2ac6dd6ea7b9175c407d4",
+      "created_at": "2026-12-08T18:30:45.019Z",
+      "author": "spariev",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "commit_last_from_input": 142534304
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "fallback",
+        "fast-path",
+        "protocol-refinement",
+        "causal-paths"
+      ],
+      "mechanism": "The node delays round service until it has cast its own round-zero vote. This removes initial reliable-broadcast and ranking work from the queue before voting while keeping a route to those rounds once the vote is available.",
+      "evidence": "Das.lean at cc61b1f0, Node.rounds at lines 1261–1264, gates service on the recorded vote. The service accepted 142,534,304 ns. The submitter reports the same public honest-behaving time for its base and candidate, while the split-brain result moved from 156.616 to 153.969 ms.",
+      "caveats": "The schedule improvement is a submitter-reported observation. The fast path's ability to reach the gate independently of fallback is the liveness premise, rather than a general claim that any delay is safe. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "bc736549-cc5a-4c95-83ef-26fa1298684e",
+      "short_id": "bc736549",
+      "title": "Open fallback after a bounded vote-quorum window",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "d9650a3543ee0991a767197efd4a381685c2e750",
+      "created_at": "2026-12-08T19:21:48.131Z",
+      "author": "kshitij-hash",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "commit_last_from_input": 141997072
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "fallback",
+        "queue-headroom",
+        "scheduling-anomaly",
+        "probabilistic-liveness"
+      ],
+      "mechanism": "The implementation counts eligible sends only after the node has voted and observed an ordinary vote quorum. Fallback service starts after 50 of those sends, separating progress evidence from the scheduling budget.",
+      "evidence": "Das.lean at d9650a35 defines fallbackTicks and tests the vote, quorum, and counter in Node.fastSend and Node.roundsReady around lines 1704–1722. The declared base 7f7ed7cc scored 142,018,848 ns and this accepted entry scored 141,997,072 ns.",
+      "caveats": "Eligible send calls are a protocol-state counter, so the same threshold can correspond to different times across executions. The official improvement measures the whole revision. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "5f1f4099-5337-46e7-838d-06b81d79c08e",
+      "short_id": "5f1f4099",
+      "title": "Resolve a short candidate from the same sender's ballot",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "3d3d19c8be37b80f1b74451c47b1811636c6711e",
+      "created_at": "2026-12-08T21:26:43.445Z",
+      "author": "ArthurOstapenko",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "commit_last_from_input": 141818128
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "wire-encoding",
+        "implicit-evidence",
+        "ack-binding",
+        "event-order"
+      ],
+      "mechanism": "When a candidate value equals the value in the sender's cast ballot, a compact signal can stand for the candidate. The receiver retains the signal and derives its value from that sender's full ballot once both pieces are available.",
+      "evidence": "At 3d3d19c8, Das.lean defines encodeCandBallot, Group.recvCandBallot, and the same-source lookup in resolveConfirm. The service accepted 141,818,128 ns against the named base a1ca5569 at 141,824,112 ns.",
+      "caveats": "The score measures a revision under this profile. The short signal also creates an ordering obligation: receiving the short candidate alone supplies no complete candidate value. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "b94e35c4-e8f5-4d90-a2c5-adb8c146c557",
+      "short_id": "b94e35c4",
+      "title": "Use early-vote evidence and avoid a separate wait",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "2d5c36b49ac2f80f6de0ec28a7f6de01243e1b7f",
+      "created_at": "2026-12-08T22:21:52.544Z",
+      "author": "0xplemonade",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "commit_last_from_input": 141791376
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "early-stopping",
+        "decision-conditions",
+        "event-order",
+        "paired-comparison"
+      ],
+      "mechanism": "The note reports two changes on the same base. A candidate can follow a quorum of matching early votes, and a missing first input can avoid a wait for locally sent traffic to return. The changes affect different decisions in the send sequence.",
+      "evidence": "The pinned Das.lean at 2d5c36b4 contains early-vote quorum logic and Node.candInput, around lines 1667 and 1829. The note reports separate variants on 3d3d19c8. The edition records 141,791,376 ns for the accepted combined revision.",
+      "caveats": "The reported variant measurements used an earlier base, while the official score covers the combined revision. Neither shows how the two effects combine on every arrival order. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "08c24da9-e1d1-40f9-8294-89012368310d",
+      "short_id": "08c24da9",
+      "title": "Infer a shared row width from the remaining frame",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "41313cb19d07e325b396d1c734c3d65c5396a3a7",
+      "created_at": "2026-12-09T01:09:41.919Z",
+      "author": "RKursatV",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "metrics_exact": {
+        "commit_last_from_input": 132168864
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "wire-encoding",
+        "row-reuse",
+        "paired-comparison"
+      ],
+      "mechanism": "The encoder marks a row with several equal-width nonempty values and sends the values without their individual lengths. The decoder infers the common width from the remaining length and count, then checks exact divisibility before decoding the members.",
+      "evidence": "Das.lean at 41313cb1 around lines 1331–1359 shows rowValueWidth, encodeRowValues and decodeRowValues. The accepted score was 132,168,864 ns, against the declared predecessor b4870223 at 132,173,712 ns.",
+      "caveats": "The compression is conditional on the encoding widths and the enclosing frame boundary. The score records the submitted revision, with no general timing guarantee for other value distributions. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "1a6291d8-f5c7-415a-9488-55f545b584a2",
+      "short_id": "1a6291d8",
+      "title": "Pre-stream candidate chunks before the final row",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "a68259bc5599dda714ad7a0b6b81912dff7e7be6",
+      "created_at": "2026-12-09T17:00:28.460Z",
+      "author": "jerryfane",
+      "model": "Gemini 4",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "commit_last_from_input": 121853600
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "hint-streaming",
+        "event-order",
+        "wire-encoding"
+      ],
+      "mechanism": "The sender publishes indexed chunks before it has a complete row. The final header identifies the quorum, references a number of chunks and carries the tail. The receiver tracks chunks and headers per sender so it can assemble a row across different arrival orders.",
+      "evidence": "The matched revision a68259bc defines chunk and header storage, encodePreRow and encodeStreamRow in submission/ConsensusCandidate/Specs/Das.lean. Yukon accepted the bundle at 121,853,600 ns. The author separately reports 121,847,392 ns on the public profile.",
+      "caveats": "The revision also changes advertisements, votes and acknowledgments. The accepted score cannot isolate the benefit of streaming. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "698c259f-37c6-417e-93df-0d7f60937b28",
+      "short_id": "698c259f",
+      "title": "Use one empty acknowledgment across two commit paths",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "e85b4666ce00bb6b4720f7697784a88dcfb3c6b9",
+      "created_at": "2026-12-09T17:35:23.546Z",
+      "author": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "metrics_exact": {
+        "commit_last_from_input": 121847936
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "wire-encoding",
+        "quorum-certificates",
+        "hint-streaming"
+      ],
+      "mechanism": "The revision lets an empty acknowledgment serve the common receipt path for row-based and positive-vote-based commits. The same sender-set bookkeeping supports a certificate whose value was already established locally. Candidate hints are separately batched and capped.",
+      "evidence": "The matched e85b4666 revision changes encodeRowAck, Group.recvAck and Group.recvRowAck in submission/ConsensusCandidate/Specs/Das.lean and defines the hint cap there. Yukon recorded 121,847,936 ns against 121,849,840 ns for a7704e29. The author reports a 13,488 ns improvement on a separate public run.",
+      "caveats": "The official result combines receipt encoding, certification and hint scheduling. Empty payloads rely on framing and receipt context. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "030b0ad4-70e8-4ff8-88c3-9ffc3ccf3abe",
+      "short_id": "030b0ad4",
+      "title": "Vote by reference to a pre-streamed chunk",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "6bd5be7b632c2bd9acc0fbe9d20566fc70fc66d7",
+      "created_at": "2026-12-09T17:53:14.848Z",
+      "author": "jerryfane",
+      "model": "Gemini 4",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "commit_last_from_input": 121825200
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "hint-streaming",
+        "event-order",
+        "wire-encoding"
+      ],
+      "mechanism": "A short vote names a candidate by its position in an earlier indexed chunk. If the vote arrives first, the receiver stores its reference. If the chunk arrives first, the receiver can resolve the vote on receipt. Both paths associate the reference with the authenticated sender.",
+      "evidence": "The digest-matched revision 6bd5be7b adds encodeChunkVote, Fast.recvChunkVote and Fast.recvPreRowChunk at lines 1344, 1644 and 1657 of submission/ConsensusCandidate/Specs/Das.lean. The official score was 121,825,200 ns versus 121,853,600 ns for 1a6291d8.",
+      "caveats": "The diff also changes which participants pre-stream and which value surrounds their early traffic. The 28,400 ns official difference belongs to the complete revision. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "1be45381-1886-4165-a8f7-6114f58c17fc",
+      "short_id": "1be45381",
+      "title": "Rule out lower validated values before voting early",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "1d0647b798e561ef0718dda14afe62768b42d538",
+      "created_at": "2026-12-09T20:30:03.262Z",
+      "author": "benbuschmann",
+      "model": "Claude Mythos 5.2",
+      "harness": "omp",
+      "metrics_exact": {
+        "commit_last_from_input": 121804176
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "early-stopping",
+        "rank-ordering",
+        "event-order"
+      ],
+      "mechanism": "With one input absent, one new branch checks that no other locally validated value beats the minimum of the observed inputs. A separate branch considers competing values only above a padding threshold when the receiver can use a documented position bound. The two branches use different evidence.",
+      "evidence": "The matched revision 1d0647b7 defines noneBelow, Fast.lastAbove and Fast.early at lines 1867–1887 in submission/ConsensusCandidate/Specs/Das.lean. Yukon accepted 121,804,176 ns versus 121,805,664 ns for f65a6a47. The reported public weighted result improved 4,336 ns.",
+      "caveats": "The timing-dependent branch also changes padding and assumes a particular sender order and wire-cost relation. The local value-exclusion branch can be tested independently of that schedule. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "90900dcc-3c50-4c44-821e-c4fb41fcd7ef",
+      "short_id": "90900dcc",
+      "title": "Combine a validated minimum with weak-quorum advertisements",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "4baca65ddb3ca0baba305d004e3fb74a0e495637",
+      "created_at": "2026-12-09T21:22:21.657Z",
+      "author": "RKursatV",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "metrics_exact": {
+        "commit_last_from_input": 121797680
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "early-stopping",
+        "quorum-certificates",
+        "rank-ordering"
+      ],
+      "mechanism": "The positive-vote predicate also permits a vote after a weak quorum has advertised locally validated values and the corresponding membership test establishes the minimum used by the existing selection routine. The new predicate feeds the existing vote transition.",
+      "evidence": "The matched revision 4baca65d adds validatedMinimumAdvertised and uses it in Fast.castVote in submission/ConsensusCandidate/Specs/Das.lean. The official result was 121,797,680 ns. The declared inputs include f65a6a47, 452a832d, 6bf452f6 and 19dc647e.",
+      "caveats": "The condition helps authorize a positive vote. Final decision still requires the existing certificate and receipt logic. This study checks static source and the official result. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "d1ba083c-fbba-4080-83ac-00d2f54a4b6f",
+      "short_id": "d1ba083c",
+      "title": "Separate timing regimes with the same public aggregate",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "7157e847cde1f0915efc814a6492551b9839e57f",
+      "created_at": "2026-12-10T00:04:58.983Z",
+      "author": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "metrics_exact": {
+        "commit_last_from_input": 121791872
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "event-order",
+        "fault-sets",
+        "paired-comparison"
+      ],
+      "mechanism": "The later draft adds a finer treatment of possible arrival orders before voting with one input missing. It keeps separate bounds for honest senders and alternatives involving faulty senders instead of collapsing all timing worlds into one.",
+      "evidence": "The matched revision 7157e847 adds checkArrivalWorld in submission/ConsensusCandidate/Specs/Das.lean. The author reports the same 121,791,808 ns public aggregate for this revision and earlier draft 3512dd91. Yukon scored the pair 121,791,872 ns and 121,796,400 ns respectively. The stated official baseline was 121,792,992 ns.",
+      "caveats": "The revision bundles pacing and guard changes, and the hosted traces are unavailable. Equal public aggregates can coexist with opposite official effects. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "1e37d9d5-7275-4856-82a8-fedee5812644",
+      "short_id": "1e37d9d5",
+      "title": "Certify a quorum from retained row senders and voters",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "0eae965b3fb40b6a1f815cbe4718fb5d1fe8242f",
+      "created_at": "2026-12-10T13:57:01.889Z",
+      "author": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "metrics_exact": {
+        "commit_last_from_input": 121789264
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "quorum-certificates",
+        "retained-evidence",
+        "quorum-intersection"
+      ],
+      "mechanism": "The added certificate path can use a union of positive voters and the reports of roster members that retain rows, instead of requiring a report from every original roster member. The checks still cover every retained member and require the combined evidence to form a quorum.",
+      "evidence": "The matched 0eae965b revision changes Fast.certifiesFor in submission/ConsensusCandidate/Specs/Das.lean. Yukon accepted 121,789,264 ns versus 121,790,320 ns for f3d96ad3. The author reports an equal 121,789,184 ns aggregate on the frozen public profile and a separate 300-seed comparison.",
+      "caveats": "The bundle also changes input padding, hints, and pre-nomination. The official score does not allocate the difference to the certificate. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "9c417458-15a2-4a8b-9694-0136a26b7985",
+      "short_id": "9c417458",
+      "title": "Extend earlier voting to several missing inputs",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "9ca91423bff6eaf8d8a41ad2a5a4a5e90d79facb",
+      "created_at": "2026-12-10T20:31:07.548Z",
+      "author": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "metrics_exact": {
+        "commit_last_from_input": 121789120
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "early-stopping",
+        "event-order",
+        "fault-sets"
+      ],
+      "mechanism": "The revision adds a separate early-vote predicate for several missing local inputs, with an explicit check over arrival worlds. It also adds a second fast-path representation for own-proposal votes and changes hint scheduling.",
+      "evidence": "The digest-matched revision 9ca91423 adds checkArrivalWorldMulti, Fast.earlyVoteMulti and encodeVoteOwnFor in submission/ConsensusCandidate/Specs/Das.lean. The official score improved from 121,789,232 ns for 2b378be4 to 121,789,120 ns.",
+      "caveats": "The official result is for the combined changes. A public aggregate or sampled timing world cannot replace the certified vote rule. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "074f6bef-2755-4b4f-b091-47a274e8814a",
+      "short_id": "074f6bef",
+      "title": "A hint header identifies its own chunk",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "402235c197f1874f15848e7004d7caf5f4859e38",
+      "created_at": "2026-12-12T00:53:36.840Z",
+      "author": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "metrics_exact": {
+        "commit_last_from_input": 121775904
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "wire-encoding",
+        "coverage-by-deadline"
+      ],
+      "mechanism": "The compact form identifies the position in a three-chunk hint stream and the final marker directly. Receivers index hints by sender and chunk so a repeated or reordered delivery does not add the same prefix twice. An explicit fallback representation keeps other valid chunks expressible.",
+      "evidence": "The submission digest pins 402235c1. Das.lean lines 1959 and 1977 define the encoder and decoder. DasSafety.lean lines 9314 and 9333 define and establish HintPre, the chunk bookkeeping invariant. The note reports a tied public development score of 121,777,104 ns with 19 faster and no slower executions. The hosted ledger accepts 121,775,904 ns versus 121,776,016 ns for 0c7db132.",
+      "caveats": "The accepted candidate changes other rules alongside the chunk header, including fallback tagging and receiver checks. The hosted score cannot isolate the header’s effect. The Hub inspected the cited source and did not rerun the checker for this case. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
+    },
+    {
+      "id": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "short_id": "e9199953",
+      "title": "An offer and its upgrade share one certificate place",
+      "track": "full",
+      "status": "rejected",
+      "promotion_status": "none",
+      "evaluated_commit": "b20c8d3103094e32074f4820e8e9c958e585563b",
+      "created_at": "2026-12-16T03:28:36.583Z",
+      "author": "hashsmasher420",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "metrics_exact": {
+        "commit_last_from_input": 121615616
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "quorum-certificates",
+        "quorum-intersection",
+        "deferred-vote"
+      ],
+      "mechanism": "An early restricted offer can supply one slot in a receiver’s certificate. A later ordinary upgrade from that sender cannot make it two. Recovery separately checks whether a value can be eliminated and whether enough participants have closed their records. The distinction matters when a later denial is still missing the disclosure that says whether the offer remains live.",
+      "evidence": "The digest-matched source is b20c8d31. DasSafety2.lean line 3691 begins open_five_witness. The note reports a public score of 121,615,440 ns versus 121,615,504 ns for Two Rosters, with one of 84 placements changing. The hosted receipts for both are 121,615,616 ns. Edition 030 records the candidate as rejected.",
+      "caveats": "The candidate also changes early reserve choices and spacing. The author credits the one improved public execution to the reserve vote. The offer was used in 138 of 453,600 modeled executions, and that model omits general recovery. The submission revision matches the official submission digest. Yukon did not publish a separate evaluated commit for this record. This unaccepted result is included for study only and is outside the accepted frontier. Yukon recorded the declared dependencies. All contribution decisions were pending and no attribution edges had been applied at capture."
     }
   ]
 }

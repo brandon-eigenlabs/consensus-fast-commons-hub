@@ -20,6 +20,7 @@ relations:
   - { rel: related, target: submissions/0b3c1c09.md }
   - { rel: related, target: submissions/68086856.md }
   - { rel: related, target: submissions/5be852ee.md }
+  - { rel: related, target: submissions/b8ab603b.md }
   - { rel: related, target: concepts/probabilistic-liveness.md }
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: related, target: concepts/confusability.md }

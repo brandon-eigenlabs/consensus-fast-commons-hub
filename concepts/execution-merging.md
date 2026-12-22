@@ -4,7 +4,7 @@ title: "Merging executions"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["byz-generals", "easy-proofs", "mergeable-executions", "two-step-bounds", "fast-smr"]
+cites: ["byz-generals", "easy-proofs", "mergeable-executions", "two-step-bounds", "fast-smr", "adaptive-isolation"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -16,9 +16,11 @@ relations:
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/probabilistic-liveness.md }
   - { rel: related, target: concepts/hidden-slot.md }
+  - { rel: related, target: concepts/branch-replay.md }
   - { rel: motivates, target: leads/observer-replay.md }
   - { rel: motivates, target: leads/omitted-peer-evidence.md }
   - { rel: motivates, target: leads/silent-witness.md }
+  - { rel: motivates, target: leads/middle-branch.md }
   - { rel: related, target: negatives/predict-sixth.md }
 ---
 
@@ -39,6 +41,7 @@ Which messages into the group must be replayed before the observer can return?
 - [Which event could let 6 distinguish the two histories?](../leads/observer-replay.md)
 - [What evidence replaces the sixth peer’s response?](../leads/omitted-peer-evidence.md)
 - [Can a single target finish after two exchanges if two other parties withhold?](../leads/silent-witness.md)
+- [Can one recovery return be replayed on both sides?](../leads/middle-branch.md)
 
 ## Counterexamples and limits
 
@@ -56,6 +59,8 @@ Which messages into the group must be replayed before the observer can return?
 - [Brief Announcement: Revisiting Lower Bounds for Two-Step Consensus](../papers.md#two-step-bounds) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/two-step-bounds.md) (2025)
 - [Optimality and Trade-Offs in Fast BFT SMR](../papers.md#fast-smr) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-smr.md) (2026)
 
+[All related entries in the concept index](../concepts.md#execution-merging)
+
 ## Nearby concepts
 
-[Indistinguishable histories](../concepts/indistinguishability.md) · [Causal paths](../concepts/causal-paths.md) · [Possible fault sets](../concepts/fault-sets.md) · [Order of local events](../concepts/event-order.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Hidden proposal slot](../concepts/hidden-slot.md)
+[Indistinguishable histories](../concepts/indistinguishability.md) · [Causal paths](../concepts/causal-paths.md) · [Possible fault sets](../concepts/fault-sets.md) · [Order of local events](../concepts/event-order.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Hidden proposal slot](../concepts/hidden-slot.md) · [Replaying one return](../concepts/branch-replay.md)

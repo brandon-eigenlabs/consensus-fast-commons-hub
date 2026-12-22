@@ -11,6 +11,17 @@ relations:
   - { rel: related, target: timing-reading.md }
   - { rel: related, target: submissions/4629e43b.md }
   - { rel: related, target: submissions/fdc67f8d.md }
+  - { rel: related, target: submissions/bc736549.md }
+  - { rel: related, target: submissions/719dabb7.md }
+  - { rel: related, target: submissions/4143e18a.md }
+  - { rel: related, target: submissions/22cacd0e.md }
+  - { rel: related, target: submissions/769be922.md }
+  - { rel: related, target: submissions/9ea4970a.md }
+  - { rel: related, target: submissions/cc2db5e9.md }
+  - { rel: related, target: submissions/1b5fb1be.md }
+  - { rel: related, target: submissions/ce8bb71a.md }
+  - { rel: related, target: submissions/87d2cbb1.md }
+  - { rel: related, target: submissions/4fa05741.md }
   - { rel: related, target: concepts/input-pacing.md }
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/hint-streaming.md }
@@ -55,6 +66,11 @@ The sender can release an advertisement 500 ns sooner. Which earlier frame might
 
 - [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
 - [fdc67f8d · Spacing · Make room for an earlier group report](../submissions/fdc67f8d.md) · rejected
+- [bc736549 · Open fallback after a bounded vote-quorum window](../submissions/bc736549.md) · accepted
+- [719dabb7 · A row wait backed by the sender’s own message](../submissions/719dabb7.md) · rejected
+- [4143e18a · Longer hint coverage improves one maximum](../submissions/4143e18a.md) · rejected
+
+[All related entries in the concept index](../concepts.md#queue-headroom)
 
 ## Papers
 

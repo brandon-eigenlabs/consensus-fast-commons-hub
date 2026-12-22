@@ -14,6 +14,8 @@ relations:
   - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: submissions/3cefc635.md }
   - { rel: related, target: submissions/01d52cd0.md }
+  - { rel: related, target: submissions/5f1f4099.md }
+  - { rel: related, target: submissions/023bf14f.md }
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: related, target: concepts/decision-conditions.md }
   - { rel: related, target: concepts/binding.md }
@@ -79,6 +81,8 @@ What does the old vote tell a receiver about an acknowledgment from a voter who 
 - [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
 - [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
 - [01d52cd0 · Relay can stop after three compact acknowledgments](../submissions/01d52cd0.md) · accepted
+
+[All related entries in the concept index](../concepts.md#ack-binding)
 
 ## Papers
 

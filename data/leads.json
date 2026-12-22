@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-20T19:00:33Z",
+  "as_of": "2026-12-22T16:44:39Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "leads": [
     {
@@ -2432,6 +2432,56 @@
         "local-knowledge",
         "event-order",
         "verification"
+      ]
+    },
+    {
+      "id": "third-symbol",
+      "title": "Can any two symbolic reports exclude a second answer?",
+      "state": "active-lead",
+      "hypothesis": "With two symbolic senders, three explicit reporters and a faulty primary in at least one of the two outside histories consume all four available fault positions. A third symbolic role can leave room for a sender to change its candidate set.",
+      "test_protocol": "At receiver 6 compare all three sets, then every pair. Try {x, a}, {x, y, b} and {x, y, c}. Let the first sender show {y, a} only to 6 in the other history. Finally try three sets {x, zᵢ} where each honest sender voted for its own distinct zᵢ.",
+      "proof_or_resource_obligation": "Establish which complete sets the receiver can authenticate before acting. Prove that recovery excludes a rival with arbitrary honest votes, including different hidden values. Account for a failed test and a restoration that is late or absent.",
+      "stop_criteria": "Stop if a faulty reporter can remove the rival on both comparisons, the receiver needs an unavailable suffix, or the proof counts an honest vote for x merely because every pair agrees on x.",
+      "cites": [
+        "sensor-ambiguity",
+        "byzantine-functions"
+      ],
+      "submissions": [
+        "505094bd-b3fb-4253-8398-f8b06f015c7c",
+        "36d15460-c822-41a4-a07a-3b23262b03d1",
+        "1f095b44-7c85-4c4a-8c7f-4e849db045ce"
+      ],
+      "concepts": [
+        "robust-decoding",
+        "joint-binding",
+        "fault-sets",
+        "deferred-vote",
+        "recovery-evidence"
+      ]
+    },
+    {
+      "id": "middle-branch",
+      "title": "Can one recovery return be replayed on both sides?",
+      "state": "proof-obligation",
+      "hypothesis": "Suppose one outside execution can reproduce a middle return of x and the other can reproduce a middle return of y. These separate matches allow agreement on both sides. A contradiction needs the same return in both comparisons.",
+      "test_protocol": "Select one all-proposed point of positive weight in a fair middle trace. Follow one returning descendant back through the actual polls and local choices. Match every dependency of that branch in two outside histories with a fixed faulty pair in each. Repeat for a relay that omits the vote of someone other than its recipient.",
+      "proof_or_resource_obligation": "Provide a related abstract trace that records the real return events and satisfies validation spread. Check the oracle calls and conflicting sender identities jointly. In each outside execution reach the early observation and the replayed observation on the same path.",
+      "stop_criteria": "Stop if the replays require different random outcomes at the returning node, a sender must become faulty after it speaks, or a required oracle reply cannot occur on that path.",
+      "cites": [
+        "probabilistic-views",
+        "adaptive-isolation"
+      ],
+      "submissions": [
+        "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+        "4629e43b-63c0-4669-bf3b-9926b899825b",
+        "505094bd-b3fb-4253-8398-f8b06f015c7c"
+      ],
+      "concepts": [
+        "branch-replay",
+        "probabilistic-liveness",
+        "execution-merging",
+        "local-knowledge",
+        "protocol-refinement"
       ]
     }
   ]

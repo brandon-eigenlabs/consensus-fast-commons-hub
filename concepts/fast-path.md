@@ -32,6 +32,11 @@ relations:
   - { rel: related, target: submissions/ee64fa09.md }
   - { rel: related, target: submissions/5be852ee.md }
   - { rel: related, target: submissions/dd0de7e3.md }
+  - { rel: related, target: submissions/41fd8e9a.md }
+  - { rel: related, target: submissions/4c5900eb.md }
+  - { rel: related, target: submissions/dd15b619.md }
+  - { rel: related, target: submissions/719dabb7.md }
+  - { rel: related, target: submissions/769be922.md }
   - { rel: related, target: concepts/quorum-certificates.md }
   - { rel: related, target: concepts/fallback.md }
   - { rel: related, target: concepts/split-brain.md }

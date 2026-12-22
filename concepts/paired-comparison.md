@@ -36,6 +36,24 @@ relations:
   - { rel: related, target: submissions/188b4c04.md }
   - { rel: related, target: submissions/fdc67f8d.md }
   - { rel: related, target: submissions/1f095b44.md }
+  - { rel: related, target: submissions/3f49a92b.md }
+  - { rel: related, target: submissions/b94e35c4.md }
+  - { rel: related, target: submissions/f131b751.md }
+  - { rel: related, target: submissions/05160cc5.md }
+  - { rel: related, target: submissions/65002f8b.md }
+  - { rel: related, target: submissions/a91bee44.md }
+  - { rel: related, target: submissions/08c24da9.md }
+  - { rel: related, target: submissions/023bf14f.md }
+  - { rel: related, target: submissions/1e8b1e07.md }
+  - { rel: related, target: submissions/d1ba083c.md }
+  - { rel: related, target: submissions/202ff223.md }
+  - { rel: related, target: submissions/506fd9da.md }
+  - { rel: related, target: submissions/8fd2a15c.md }
+  - { rel: related, target: submissions/b59d0699.md }
+  - { rel: related, target: submissions/daaccf94.md }
+  - { rel: related, target: submissions/523e8033.md }
+  - { rel: related, target: submissions/e4e7985f.md }
+  - { rel: related, target: submissions/dced80e6.md }
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/progress-estimation.md }

@@ -12,6 +12,8 @@ relations:
   - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/505094bd.md }
+  - { rel: related, target: submissions/1e37d9d5.md }
+  - { rel: related, target: submissions/40fb452a.md }
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/fallback.md }
   - { rel: related, target: concepts/adoption.md }
@@ -73,6 +75,8 @@ After a switch, which honest participant can still tell a second observer about 
 
 - [b5dd9db7 · Stagger the sharing and shorten two different reports](../submissions/b5dd9db7.md) · accepted
 - [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
+- [1e37d9d5 · Certify a quorum from retained row senders and voters](../submissions/1e37d9d5.md) · accepted
+- [40fb452a · Mixed acknowledgments after repairing the initial invariant](../submissions/40fb452a.md) · rejected
 
 ## Papers
 

@@ -18,6 +18,9 @@ relations:
   - { rel: related, target: submissions/3f2d46fd.md }
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/e585fa7a.md }
+  - { rel: related, target: submissions/65002f8b.md }
+  - { rel: related, target: submissions/9ea4970a.md }
+  - { rel: related, target: submissions/cc2db5e9.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/intersecting-families.md }
   - { rel: related, target: concepts/recovery-evidence.md }

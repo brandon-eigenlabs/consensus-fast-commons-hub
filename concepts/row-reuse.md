@@ -17,6 +17,7 @@ relations:
   - { rel: related, target: submissions/36d15460.md }
   - { rel: related, target: submissions/3cefc635.md }
   - { rel: related, target: submissions/1f095b44.md }
+  - { rel: related, target: submissions/08c24da9.md }
   - { rel: related, target: concepts/quorum-families.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/quorum-certificates.md }

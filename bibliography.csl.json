@@ -174,6 +174,40 @@
     "collection-title": "Electronic Proceedings in Theoretical Computer Science"
   },
   {
+    "id": "adaptive-isolation",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Blum",
+        "given": "Erica"
+      },
+      {
+        "family": "Katz",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Liu-Zhang",
+        "given": "Chen-Da"
+      },
+      {
+        "family": "Loss",
+        "given": "Julian"
+      }
+    ],
+    "title": "Asynchronous Byzantine Agreement with Subquadratic Communication",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "TCC 2020",
+    "URL": "https://crypto-test.ethz.ch/publications/files/BKLL20.pdf#page=21",
+    "DOI": "10.1007/978-3-030-64375-1_13",
+    "page": "353-380"
+  },
+  {
     "id": "adaptive-mvba",
     "type": "manuscript",
     "author": [
@@ -1027,6 +1061,40 @@
     "page": "382-401",
     "volume": "4",
     "issue": "3"
+  },
+  {
+    "id": "byzantine-functions",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Anilkumar",
+        "given": "Hari Krishnan P."
+      },
+      {
+        "family": "Sangwan",
+        "given": "Neha"
+      },
+      {
+        "family": "Narayanan",
+        "given": "Varun"
+      },
+      {
+        "family": "Prabhakaran",
+        "given": "Vinod M."
+      }
+    ],
+    "title": "Byzantine Distributed Function Computation",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "IEEE ISIT 2025",
+    "URL": "https://arxiv.org/pdf/2503.01522#page=3",
+    "DOI": "10.1109/ISIT63088.2025.11195270",
+    "page": "1-6"
   },
   {
     "id": "byzantine-quorums",
@@ -4393,6 +4461,36 @@
     "issue": "2"
   },
   {
+    "id": "probabilistic-views",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Goren",
+        "given": "Guy"
+      },
+      {
+        "family": "Moses",
+        "given": "Yoram"
+      },
+      {
+        "family": "Spiegelman",
+        "given": "Alexander"
+      }
+    ],
+    "title": "Probabilistic Indistinguishability and the Quality of Validity in Byzantine Agreement",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "ACM AFT 2022",
+    "URL": "https://arxiv.org/pdf/2011.04719#page=8",
+    "DOI": "10.1145/3558535.3559789",
+    "page": "111-125"
+  },
+  {
     "id": "promise-equality",
     "type": "paper-conference",
     "author": [
@@ -5249,6 +5347,34 @@
     "page": "22:1-22:16",
     "volume": "146",
     "collection-title": "Leibniz International Proceedings in Informatics"
+  },
+  {
+    "id": "sensor-ambiguity",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Kosut",
+        "given": "Oliver"
+      },
+      {
+        "family": "Tong",
+        "given": "Lang"
+      }
+    ],
+    "title": "Distributed Source Coding in the Presence of Byzantine Sensors",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Information Theory",
+    "URL": "https://arxiv.org/pdf/0710.4905#page=7",
+    "DOI": "10.1109/TIT.2008.921867",
+    "page": "2550-2565",
+    "volume": "54",
+    "issue": "6"
   },
   {
     "id": "sequence",

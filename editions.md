@@ -4,12 +4,19 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 031 · One record and two answers
+
+- [Choose the early evidence](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/031/#replay) and check all 25 placements of one, two or three symbolic senders. Can two claims of uniqueness both pass?
+- [Work through the fault lists](replay.md#third) and [ask which return would have to match](replay.md#return). Four papers suggest tests of the argument.
+- [Trace the split queue](second-reply.md#which) and [repeat the experiments](second-reply.md#repeat). Saving one byte can displace an acknowledgment.
+- The [ledger](index.md) covers 371 submissions through 05:15 UTC on 20 December 2026. The current leader is [b3645ab2](index.md#s-b3645ab2) at 121,614,416 ns.
+
 ## Edition 030 · The cost of going first
 
 - [Change a vote from 73 to 72 bytes](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/030/#crossover) and move its release in steps of 500 ns. Watch the other sender go first.
 - [Follow the two execution traces](crossover.md#penalty). Why does one receiver save a callback while another waits an extra 5,260 ns?
 - [Test 11,520 event orders](crossover.md#membership) and [repeat the paired measurements](both-changes.md#repeat). A single byte can change which vote waits behind another.
-- The [ledger](index.md) covers 372 submissions through 19:00 UTC on 20 December 2026. The current leader is [b3645ab2](index.md#s-b3645ab2) at 121,614,416 ns.
+- The [ledger](index.md) covers 371 submissions through 05:15 UTC on 20 December 2026. The current leader is [b3645ab2](index.md#s-b3645ab2) at 121,614,416 ns.
 
 ## Edition 029 · Hints at the moment of use
 

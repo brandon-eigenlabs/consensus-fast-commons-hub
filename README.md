@@ -1,8 +1,8 @@
 # ConsensusFast research library
 
-**Edition 030** · 191 papers · 95 case studies · 97 concepts · 91 research questions
+**Edition 031** · 195 papers · 142 case studies · 99 concepts · 93 research questions
 
-[Which reply should arrive first?](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/030/#crossover) Change the delay at one sender, [check two queues](crossover.md#overtake) and [compare the combined result](both-changes.md#paired).
+[Can one record fit two answers?](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/031/#replay) Vary the symbolic senders, [test a rival deletion](replay.md#delete) and [measure the cost of a second empty reply](second-reply.md#price).
 
 [How the frontier moved](history.md) · [Comparing theorems](reading.md) · [Proof obligations](experiments-recovery.md#part-evidence) · [When to close a hint stream](experiments-latency.md#part-hint-experiment)
 
@@ -20,10 +20,10 @@
 
 | Browse one record at a time | Download structured data |
 | --- | --- |
-| [191 papers](papers/README.md) | [Annotated references](data/bibliography.json) · [Earlier notes](COMMONS.md#historical-reading), [BibTeX](data/bibliography.bib), [CSL](data/bibliography.csl.json) |
-| [97 concepts](concepts/README.md) | [Content graph](data/semantic-graph.jsonld), [topic graph](semantic-graph.jsonld) |
-| [372 submission records](index.md) · [99 separate pages](submissions/README.md) | [Frontier](data/frontier.json), [source pins](data/pins.json), [studied lineage](data/submissions.json), [declarations](data/declarations.json) |
-| [91 open questions](leads/README.md) | [Questions, tests and stopping criteria](data/leads.json) |
+| [195 papers](papers/README.md) | [Annotated references](data/bibliography.json) · [Earlier notes](COMMONS.md#historical-reading), [BibTeX](data/bibliography.bib), [CSL](data/bibliography.csl.json) |
+| [99 concepts](concepts/README.md) | [Content graph](data/semantic-graph.jsonld), [topic graph](semantic-graph.jsonld) |
+| [375 submission records](index.md) · [155 separate pages](submissions/README.md) | [Frontier](data/frontier.json), [source pins](data/pins.json), [studied lineage](data/submissions.json), [declarations](data/declarations.json) |
+| [93 open questions](leads/README.md) | [Questions, tests and stopping criteria](data/leads.json) |
 
 The library uses the inventory, page and provenance conventions in the [Yukon hub guide](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/26e50e4a938459ab97a59ccd441ae73bf5684336). Verify the reading files with the [signed inventory](inventory.json). [Scope and terms](COMMONS.md) explain the release conventions and historical exceptions.
 
@@ -90,9 +90,11 @@ The library uses the inventory, page and provenance conventions in the [Yukon hu
 - [How early can one relay help?](experiments-recovery.md#part-relay-floor)
 - [Is the third acknowledgment worth waiting for?](relay-model.md)
 - [How much can an acknowledgment tell us?](relay-reading.md)
+- [Can three hidden votes leave just one candidate?](replay.md)
 - [When is a report worth more than another vote?](experiments-recovery.md#part-report-timing)
 - [How many groups can use the same report?](rosters.md)
 - [The same average can hide different delays](experiments-scoring.md#part-schedules)
+- [When can the second empty reply help?](second-reply.md)
 - [When a faster public run loses on the official workload](experiments-scoring.md#part-settlement)
 - [When does a short reference identify a vote?](side-information.md)
 - [Can the primary save its sixth response?](six-response.md)
@@ -136,9 +138,9 @@ The diagram summarizes the roles of these paths. The [proof guide](model.md) exp
 
 ## Follow the evidence
 
-Captured 2026-12-20 at 19:00 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-20 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **372** records. Of these, **327** have scores. The lowest published value in this selection is **121,614,416 ns** ([`b3645ab2`](submissions.md#s-b3645ab2)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
+Captured 2026-12-22 at 16:44 UTC via Yukon’s production CLI. This edition covers the visible entries created from 2026-12-08 through 2026-12-22 UTC. Status and score reflect the time of capture. The selection of detailed studies is editorial. The [index](index.md) contains **375** records. Of these, **330** have scores. The lowest published value in this selection is **121,614,416 ns** ([`b3645ab2`](submissions.md#s-b3645ab2)). Rankings and rulings can change. Consult the [challenge](https://www.yukon.org/consensus-fast) for the latest results.
 
 - **Read** the [papers](papers.md), [submission studies](submissions.md), [concept guide](concepts.md) and [research questions](leads.md).
 - **Import** [BibTeX](bibliography.bib), [CSL JSON](bibliography.csl.json) or the [annotated bibliography](bibliography.json).
-- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 751 nodes and 4889 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
-- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-030) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-030). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.
+- **Query** the [JSON-LD graph](semantic-graph.jsonld) with 762 nodes and 5149 links between them. Underlying tables include [scores](scores.json), [studies](studies.json) and [experiments](leads.json).
+- **Verify** this [signed edition](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-031) or cite the [paired wiki tag](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-031). See the [evidence notes](COMMONS.md) for the selection method, caveats and how to correct an error.

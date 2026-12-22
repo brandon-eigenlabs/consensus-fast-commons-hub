@@ -13,6 +13,7 @@ relations:
   - { rel: related, target: submissions/cec3ed03.md }
   - { rel: related, target: submissions/42bb3623.md }
   - { rel: related, target: submissions/188b4c04.md }
+  - { rel: related, target: submissions/bc736549.md }
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/causal-paths.md }
@@ -55,6 +56,7 @@ Which event starts earlier when a vote gets shorter, and which message must now 
 - [cec3ed03 · Shorter backup votes and a marked retransmission](../submissions/cec3ed03.md) · rejected
 - [42bb3623 · Packed · Shorten whole references at three backups](../submissions/42bb3623.md) · rejected
 - [188b4c04 · Three reversible exchanges and a priority for the sender’s own roster](../submissions/188b4c04.md) · rejected
+- [bc736549 · Open fallback after a bounded vote-quorum window](../submissions/bc736549.md) · accepted
 
 ## Papers
 

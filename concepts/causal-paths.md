@@ -15,6 +15,8 @@ relations:
   - { rel: related, target: submissions/b5dd9db7.md }
   - { rel: related, target: submissions/505094bd.md }
   - { rel: related, target: submissions/62127452.md }
+  - { rel: related, target: submissions/4c5900eb.md }
+  - { rel: related, target: submissions/a91bee44.md }
   - { rel: related, target: concepts/hidden-paths.md }
   - { rel: related, target: concepts/communication-depth.md }
   - { rel: related, target: concepts/local-knowledge.md }
@@ -28,6 +30,7 @@ relations:
   - { rel: related, target: concepts/scheduling-anomaly.md }
   - { rel: related, target: concepts/critical-path-switch.md }
   - { rel: related, target: concepts/event-independence.md }
+  - { rel: related, target: concepts/branch-replay.md }
   - { rel: motivates, target: leads/queue-depth.md }
   - { rel: motivates, target: leads/backup-missing.md }
   - { rel: motivates, target: leads/skip-handler.md }
@@ -77,6 +80,8 @@ Which earlier message changes a vote at the next checkpoint?
 - [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
 - [62127452 · Test the empty own vote at both backup senders](../submissions/62127452.md) · rejected
 
+[All related entries in the concept index](../concepts.md#causal-paths)
+
 ## Papers
 
 - [Causality and Epistemic Reasoning in Byzantine Multi-Agent Systems](../papers.md#reliable-cone) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/reliable-cone.md) (2019)
@@ -89,4 +94,4 @@ Which earlier message changes a vote at the next checkpoint?
 
 ## Nearby concepts
 
-[Hidden paths](../concepts/hidden-paths.md) · [Message delays](../concepts/communication-depth.md) · [Local knowledge](../concepts/local-knowledge.md) · [Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Silence and null messages](../concepts/silence.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Merging executions](../concepts/execution-merging.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Critical path switch](../concepts/critical-path-switch.md) · [Independence of events](../concepts/event-independence.md)
+[Hidden paths](../concepts/hidden-paths.md) · [Message delays](../concepts/communication-depth.md) · [Local knowledge](../concepts/local-knowledge.md) · [Order of local events](../concepts/event-order.md) · [Timing margin](../concepts/timing-margin.md) · [Silence and null messages](../concepts/silence.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Merging executions](../concepts/execution-merging.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Critical path switch](../concepts/critical-path-switch.md) · [Independence of events](../concepts/event-independence.md) · [Replaying one return](../concepts/branch-replay.md)

@@ -18,6 +18,8 @@ relations:
   - { rel: related, target: submissions/9dbbeab7.md }
   - { rel: related, target: submissions/2b99c208.md }
   - { rel: related, target: submissions/6e19a967.md }
+  - { rel: related, target: submissions/1be45381.md }
+  - { rel: related, target: submissions/90900dcc.md }
   - { rel: related, target: concepts/wire-encoding.md }
   - { rel: related, target: concepts/leader-election.md }
   - { rel: related, target: concepts/input-pacing.md }

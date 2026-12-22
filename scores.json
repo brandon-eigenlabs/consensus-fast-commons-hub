@@ -4,8 +4,8 @@
   "metric": "commit_last_from_input",
   "unit": "ns",
   "direction": "lower",
-  "created_through": "2026-12-20",
-  "captured": "2026-12-20 at 19:00 UTC",
+  "created_through": "2026-12-22",
+  "captured": "2026-12-22 at 16:44 UTC",
   "rows": [
     {
       "id": "b2902204-06e0-4058-b090-1cb796845d75",
@@ -3059,6 +3059,30 @@
       "date": "2026-12-20",
       "status": "rejected",
       "official_ns": 121618896,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "de99aa8c-4d76-494c-b5e1-9384fd325d2b",
+      "date": "2026-12-21",
+      "status": "rejected",
+      "official_ns": 121614480,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "df6c854c-69f0-4da4-bb78-661126579628",
+      "date": "2026-12-21",
+      "status": "rejected",
+      "official_ns": 121614416,
+      "promotion": null,
+      "source_commit": null
+    },
+    {
+      "id": "93797541-ce20-419e-bb10-0153f40bbfcf",
+      "date": "2026-12-21",
+      "status": "rejected",
+      "official_ns": 121614416,
       "promotion": null,
       "source_commit": null
     }

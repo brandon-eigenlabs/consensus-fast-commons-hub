@@ -1785,7 +1785,9 @@
       "joint-binding",
       "blocked-decoding",
       "auxiliary-vote",
-      "distributed-knowledge"
+      "distributed-knowledge",
+      "robust-decoding",
+      "branch-replay"
     ],
     "parents": [
       "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
@@ -1843,7 +1845,8 @@
       "receipt-evidence",
       "recovery-threshold",
       "implicit-evidence",
-      "value-renaming"
+      "value-renaming",
+      "robust-decoding"
     ],
     "parents": [
       "505094bd-b3fb-4253-8398-f8b06f015c7c",
@@ -1932,7 +1935,8 @@
       "implicit-evidence",
       "scheduling-anomaly",
       "queue-headroom",
-      "distributed-knowledge"
+      "distributed-knowledge",
+      "branch-replay"
     ],
     "parents": [
       "3cefc635-3d84-4bc0-a678-08a70e1a6983",
@@ -2021,7 +2025,8 @@
       "distributed-knowledge",
       "auxiliary-vote",
       "instant-decoding",
-      "preemption-lag"
+      "preemption-lag",
+      "branch-replay"
     ],
     "parents": [
       "3cefc635-3d84-4bc0-a678-08a70e1a6983",
@@ -2140,7 +2145,9 @@
       "coverage-by-deadline",
       "critical-path-switch",
       "event-independence",
-      "preemption-lag"
+      "preemption-lag",
+      "robust-decoding",
+      "branch-replay"
     ],
     "parents": [
       "fdc67f8d-b55a-4ccd-8de0-7db47c01f733",
@@ -2244,5 +2251,899 @@
     "evidence": "Yukon verified and promoted this entry at 121,614,416 ns, 48 ns faster than the previous record. The note reports a 64 ns public increase to 121,615,504 ns. Its 400 additional withholding samples yielded 31 wins, two ties and 367 losses when other maxima were held fixed.",
     "caveat": "The promoted tree changes only the framing file. The official score fell by 48 ns even though the mean comparison rose by 58.77 ns.",
     "lead": "Use the same votes and move the acknowledgment earlier. Which participant sets the withholding maximum now?"
+  },
+  {
+    "caveat": "The reviewed public diagnostic identifies the build stage and supplies no theorem, parse case, or rejected proof obligation. There is no matched candidate source in this edition.",
+    "concepts": [
+      "reliable-broadcast",
+      "verification",
+      "wire-encoding"
+    ],
+    "date": "2026-12-08",
+    "evidence": "GitHub Actions run 48112311997 reached verification and reported a Lean proof-build failure. The evaluator returned no latency. The header itself is described in the public submission note.",
+    "id": "430e5d7e-a722-498f-849c-fd9a0f1f436c",
+    "lead": "Start with a public digest-matched revision and the first Lean diagnostic, then test round trips at variable-length header boundaries before measuring.",
+    "mechanism": "The submitter proposes sharing one numeric field between the sending participant and the broadcast phase, and taking the trailing datagram bytes as the value. The benefit described is a smaller wire representation for Init, Echo, and Ready.",
+    "parents": [],
+    "score": null,
+    "status": "failed",
+    "title": "A shorter broadcast header reached the proof gate"
+  },
+  {
+    "caveat": "The combined change is also related to the earlier c1ae53ed study on unanimous Echo. Scores across these submissions cannot isolate the effects of sharing requests and early broadcast delivery.",
+    "concepts": [
+      "reliable-broadcast",
+      "secret-sharing",
+      "totality-delay"
+    ],
+    "date": "2026-12-08",
+    "evidence": "The note names f6ff342b as the rule's origin and efad9306 as its baseline, both in the captured declaration. The service accepted 226,517,600 ns, compared with 256,589,712 ns for efad9306. A public revision is digest-pinned at 24760325.",
+    "id": "e59893bc-9373-4672-a2e0-a7f6a8fbd579",
+    "lead": "Compare the four combinations of both switches on a single source revision and record separately the cases that deliver on Echo and Ready.",
+    "mechanism": "The note combines an early delivery rule for unanimous matching Echo messages with outstanding-only sharing requests. Ready traffic and delivery stay available when a participant's Echo is absent.",
+    "parents": [
+      "efad9306-7905-4e49-b95b-6b82fc541e9a",
+      "f6ff342b-43f5-4dab-bdaf-e6bed2ecb37c"
+    ],
+    "score": 226517600,
+    "status": "accepted",
+    "title": "Port unanimous Echo to the sharing-request baseline"
+  },
+  {
+    "caveat": "Equal aggregates cannot establish identical archives, executions, or strategies. The rejected candidate has no matching public source in this edition.",
+    "concepts": [
+      "reliable-broadcast",
+      "secret-sharing",
+      "paired-comparison"
+    ],
+    "date": "2026-12-08",
+    "evidence": "The service measured 226,517,600 ns and rejected the entry for lack of improvement. The accepted e59893bc in the same ledger also recorded 226,517,600 ns.",
+    "id": "3f49a92b-bc7a-482e-9bff-0b00110816e7",
+    "lead": "Obtain both archive digests or a matched source diff before interpreting the official tie as implementation equivalence.",
+    "mechanism": "The note describes combining unanimous Echo delivery with requests for only outstanding sharing operations on top of the early first round. It names c1ae53ed for the broadcast rule and efad9306 for sharing.",
+    "parents": [
+      "c1ae53ed-88a6-4616-b670-f41af5822375",
+      "efad9306-7905-4e49-b95b-6b82fc541e9a"
+    ],
+    "score": 226517600,
+    "status": "rejected",
+    "title": "A second broadcast-and-sharing combination tied the accepted result"
+  },
+  {
+    "caveat": "The official score covers both changes together. The reported case timings provide hypotheses about which branch helps each profile.",
+    "concepts": [
+      "decision-conditions",
+      "fast-path",
+      "reliable-broadcast"
+    ],
+    "date": "2026-12-08",
+    "evidence": "Das.lean at eaa2ae33 defines both branches in Fast.unanimous_ready, Node.lockedValue, and Node.retVal at lines 1374–1411. The service accepted 175,785,360 ns. The note names 8621379f as the fast round-zero starting point.",
+    "id": "41fd8e9a-8b5f-4ae9-850d-8d71afc44d84",
+    "lead": "Hold the baseline fixed, disable each result branch in turn, and label the certificate that fired for each affected execution.",
+    "mechanism": "The pinned result rule can return a value from a unanimous choice or from an RBC2 lock. The lock branch checks whether the deciding node has already sent Ready for a locally valid value in the round-zero RBC2 instances of a quorum of participants.",
+    "parents": [
+      "8621379f-c4bc-4740-9041-2f25a1527ee2"
+    ],
+    "score": 175785360,
+    "status": "accepted",
+    "title": "Two early returns from different evidence",
+    "public_commit": "eaa2ae33b9e613b19580117937852bd45db59962"
+  },
+  {
+    "caveat": "The schedule improvement is a submitter-reported observation. The fast path's ability to reach the gate independently of fallback is the liveness premise, rather than a general claim that any delay is safe.",
+    "concepts": [
+      "fallback",
+      "fast-path",
+      "protocol-refinement",
+      "causal-paths"
+    ],
+    "date": "2026-12-08",
+    "evidence": "Das.lean at cc61b1f0, Node.rounds at lines 1261–1264, gates service on the recorded vote. The service accepted 142,534,304 ns. The submitter reports the same public honest-behaving time for its base and candidate, while the split-brain result moved from 156.616 to 153.969 ms.",
+    "id": "4c5900eb-619a-4e78-b322-87b9a2654ddf",
+    "lead": "Hold the vote path fixed and compare first fallback work and final decisions with the old gate and the local-vote gate across matched profile cases.",
+    "mechanism": "The node delays round service until it has cast its own round-zero vote. This removes initial reliable-broadcast and ranking work from the queue before voting while keeping a route to those rounds once the vote is available.",
+    "parents": [
+      "82c90169-1fc0-46fc-9785-6b2e23631461"
+    ],
+    "score": 142534304,
+    "status": "accepted",
+    "title": "Start fallback after the local vote",
+    "public_commit": "cc61b1f073f3e65cc1b2ac6dd6ea7b9175c407d4"
+  },
+  {
+    "caveat": "The public candidate source and service trace are unavailable here. The large gap identifies a discrepancy between evidence sources and gives no cause for the measured latency.",
+    "concepts": [
+      "fast-path",
+      "fallback",
+      "performance-profile"
+    ],
+    "date": "2026-12-08",
+    "evidence": "The author reports an approximately 132.00 ms weighted public result and a withholding path near 152.0 ms. The service scored this entry at 831,809,980 ns and marked it rejected for lack of improvement. Its note names revision 200564e as a prior frontier.",
+    "id": "dd15b619-a089-4c80-96e9-d71b8402728f",
+    "lead": "Pin the exact candidate and case set, replay the public measurement, then seek a public reproducible trace that identifies which decision branch accounts for the difference.",
+    "mechanism": "The note proposes widening the application of a round-zero group commitment so withholding can decide a network hop earlier in the cited public case.",
+    "parents": [],
+    "score": 831809980,
+    "status": "rejected",
+    "title": "A reported public gain did not carry to the evaluator"
+  },
+  {
+    "caveat": "Eligible send calls are a protocol-state counter, so the same threshold can correspond to different times across executions. The official improvement measures the whole revision.",
+    "concepts": [
+      "fallback",
+      "queue-headroom",
+      "scheduling-anomaly",
+      "probabilistic-liveness"
+    ],
+    "date": "2026-12-08",
+    "evidence": "Das.lean at d9650a35 defines fallbackTicks and tests the vote, quorum, and counter in Node.fastSend and Node.roundsReady around lines 1704–1722. The declared base 7f7ed7cc scored 142,018,848 ns and this accepted entry scored 141,997,072 ns.",
+    "id": "bc736549-cc5a-4c95-83ef-26fa1298684e",
+    "lead": "Replay the local-vote gate and this counted gate under identical arrivals. Measure both when the fallback work starts and when the slowest participating node decides.",
+    "mechanism": "The implementation counts eligible sends only after the node has voted and observed an ordinary vote quorum. Fallback service starts after 50 of those sends, separating progress evidence from the scheduling budget.",
+    "parents": [
+      "7f7ed7cc-9f1a-4da7-b1c6-df44187b7644"
+    ],
+    "score": 141997072,
+    "status": "accepted",
+    "title": "Open fallback after a bounded vote-quorum window",
+    "public_commit": "d9650a3543ee0991a767197efd4a381685c2e750"
+  },
+  {
+    "caveat": "The score measures a revision under this profile. The short signal also creates an ordering obligation: receiving the short candidate alone supplies no complete candidate value.",
+    "concepts": [
+      "wire-encoding",
+      "implicit-evidence",
+      "ack-binding",
+      "event-order"
+    ],
+    "date": "2026-12-08",
+    "evidence": "At 3d3d19c8, Das.lean defines encodeCandBallot, Group.recvCandBallot, and the same-source lookup in resolveConfirm. The service accepted 141,818,128 ns against the named base a1ca5569 at 141,824,112 ns.",
+    "id": "5f1f4099-5337-46e7-838d-06b81d79c08e",
+    "lead": "Exercise both arrival orders and an unrelated sender's ballot, recording when the receiver obtains its first usable candidate each time.",
+    "mechanism": "When a candidate value equals the value in the sender's cast ballot, a compact signal can stand for the candidate. The receiver retains the signal and derives its value from that sender's full ballot once both pieces are available.",
+    "parents": [
+      "a1ca5569-1590-4d8a-adea-623795084a8b"
+    ],
+    "score": 141818128,
+    "status": "accepted",
+    "title": "Resolve a short candidate from the same sender's ballot",
+    "public_commit": "3d3d19c8be37b80f1b74451c47b1811636c6711e"
+  },
+  {
+    "caveat": "The reported variant measurements used an earlier base, while the official score covers the combined revision. Neither shows how the two effects combine on every arrival order.",
+    "concepts": [
+      "early-stopping",
+      "decision-conditions",
+      "event-order",
+      "paired-comparison"
+    ],
+    "date": "2026-12-08",
+    "evidence": "The pinned Das.lean at 2d5c36b4 contains early-vote quorum logic and Node.candInput, around lines 1667 and 1829. The note reports separate variants on 3d3d19c8. The edition records 141,791,376 ns for the accepted combined revision.",
+    "id": "b94e35c4-e8f5-4d90-a2c5-adb8c146c557",
+    "lead": "Run a four-way ablation on one starting tree and separate late candidate formation from the wait for a returning local message.",
+    "mechanism": "The note reports two changes on the same base. A candidate can follow a quorum of matching early votes, and a missing first input can avoid a wait for locally sent traffic to return. The changes affect different decisions in the send sequence.",
+    "parents": [
+      "c3c00379-2e2d-4d86-bd3b-4f70ea018b7a"
+    ],
+    "score": 141791376,
+    "status": "accepted",
+    "title": "Use early-vote evidence and avoid a separate wait",
+    "public_commit": "2d5c36b49ac2f80f6de0ec28a7f6de01243e1b7f"
+  },
+  {
+    "caveat": "A single node's earlier round availability says little about weighted final decision time when introduced fallback work can compete with an optimistic path. A public candidate revision has not been matched.",
+    "concepts": [
+      "fallback",
+      "local-knowledge",
+      "early-stopping",
+      "paired-comparison"
+    ],
+    "date": "2026-12-08",
+    "evidence": "The note reports 157,464 combinations of vote states and gate flags for a local check. Yukon recorded 141,785,072 ns, equal to the preceding accepted ledger value at 6067ec6e, and rejected the score as a non-improvement.",
+    "id": "f131b751-62ab-4adc-8637-e89da5f6580a",
+    "lead": "Hold the evidence gate constant under paired schedules and record both earlier fallback availability and changes in the slowest decision across behaviors.",
+    "mechanism": "The author reports a guard that opens fallback when local votes exclude specific optimistic paths. A selected seven-participant replay exposes the round on eligible send one after the fifth vote, versus send 50 for the prior rule. Two controls retain send 50.",
+    "parents": [],
+    "score": 141785072,
+    "status": "rejected",
+    "title": "Earlier local fallback release tied the official score"
+  },
+  {
+    "caveat": "The replay isolates a ballot-emission event in selected schedules. The public evidence cannot isolate its effect on the last-node decision in the scored cases.",
+    "concepts": [
+      "event-order",
+      "validation-spread",
+      "paired-comparison"
+    ],
+    "date": "2026-12-08",
+    "evidence": "The note's seven-participant replay reports a cast at delivery six instead of seven and equality in two controls. Yukon recorded 141,785,072 ns, equal to the preceding accepted ledger value at 6067ec6e.",
+    "id": "05160cc5-6de3-4ce2-94f7-0bfbdaf54b35",
+    "lead": "Compare marker order, ballot emission, and final completion in a matched full run, retaining the two controls as regression cases.",
+    "mechanism": "The note describes checking whether the first participant's input is validated before waiting for the local queue marker to return. The candidate casts one receive event earlier in one replay while choosing the same value and ordered roster.",
+    "parents": [],
+    "score": 141785072,
+    "status": "rejected",
+    "title": "An earlier ballot tied the official score"
+  },
+  {
+    "caveat": "This run tests one submitted implementation of the construction. Its aggregate score supplies no lower bound for parallel binary agreement or evidence about which phase dominated.",
+    "concepts": [
+      "reliable-broadcast",
+      "external-validity",
+      "probabilistic-liveness",
+      "performance-profile"
+    ],
+    "date": "2026-12-09",
+    "evidence": "The mechanism is author-reported. Yukon recorded 742,515,312 ns and declined promotion. The public note summarizes its liveness argument using quorum progress and fair owner rotation.",
+    "id": "b8ab603b-b73a-4d30-8720-c8bccc560683",
+    "lead": "Compare the same workload to the pinned fast path and report when each binary instance starts, its decision, and the last external-validity check.",
+    "mechanism": "The note describes a one-shot multi-valued agreement design that validates proposals after reliable broadcast and starts a separate binary agreement instance for each participant's proposal. It uses local random steps and rotates the owner of a binary round.",
+    "parents": [],
+    "score": 742515312,
+    "status": "rejected",
+    "title": "Run a binary agreement instance per proposal"
+  },
+  {
+    "caveat": "The earlier ledger value is a comparison only. The observed gate reflects the incumbent when Yukon judged this submission, and a candidate source has not been matched.",
+    "concepts": [
+      "wire-encoding",
+      "quorum-families",
+      "paired-comparison"
+    ],
+    "date": "2026-12-09",
+    "evidence": "The note states a suffix-aware decoding obligation. Yukon measured 132,330,688 ns and rejected the submission for lack of improvement. The earlier accepted a4511a7b in the capture scored 132,331,168 ns.",
+    "id": "65002f8b-b003-4f94-9151-130bf41254f4",
+    "lead": "Run both representations on the same revision with the same message order and count the affected roster fields on the measured critical path.",
+    "mechanism": "The note maps the ordered roster's small identifier gaps into a compact representation and falls back to a general representation when that form does not fit. The same roster must decode when it is followed by unrelated message bytes.",
+    "parents": [],
+    "score": 132330688,
+    "status": "rejected",
+    "title": "Smaller roster gaps did not earn promotion"
+  },
+  {
+    "caveat": "The byte example describes the note's representation. The official tie cannot reveal which evaluated rows used that form or whether one was on the critical path.",
+    "concepts": [
+      "wire-encoding",
+      "paired-comparison",
+      "causal-paths"
+    ],
+    "date": "2026-12-09",
+    "evidence": "The note gives a worked layout of 76 bytes before and 75 after for one 64-byte value and five one-byte participant IDs. Yukon recorded 132,173,712 ns, equal to the compared accepted b4870223 record.",
+    "id": "a91bee44-253a-4290-b657-f4b0db25bba1",
+    "lead": "Count the singleton rows on matched executions and pair the encoded byte counts with their actual send and handling order.",
+    "mechanism": "The note drops the separate length field when a nonempty singleton value occupies the rest of the row frame. Empty rows remain distinguishable because their suffix is empty.",
+    "parents": [],
+    "score": 132173712,
+    "status": "rejected",
+    "title": "One fewer row byte tied the scored comparison"
+  },
+  {
+    "caveat": "The compression is conditional on the encoding widths and the enclosing frame boundary. The score records the submitted revision, with no general timing guarantee for other value distributions.",
+    "concepts": [
+      "wire-encoding",
+      "row-reuse",
+      "paired-comparison"
+    ],
+    "date": "2026-12-09",
+    "evidence": "Das.lean at 41313cb1 around lines 1331–1359 shows rowValueWidth, encodeRowValues and decodeRowValues. The accepted score was 132,168,864 ns, against the declared predecessor b4870223 at 132,173,712 ns.",
+    "id": "08c24da9-e1d1-40f9-8294-89012368310d",
+    "lead": "Count homogeneous rows and their saved bytes under paired mixed-width and equal-width workloads, then measure the effect on the critical receive queue.",
+    "mechanism": "The encoder marks a row with several equal-width nonempty values and sends the values without their individual lengths. The decoder infers the common width from the remaining length and count, then checks exact divisibility before decoding the members.",
+    "parents": [
+      "b4870223-0e73-4c44-8942-933f02f83244"
+    ],
+    "score": 132168864,
+    "status": "accepted",
+    "title": "Infer a shared row width from the remaining frame",
+    "public_commit": "41313cb19d07e325b396d1c734c3d65c5396a3a7"
+  },
+  {
+    "caveat": "No matching candidate revision is available here. One aggregate cannot tell whether either change helped, whether their savings overlapped, or whether a different path determined the timing.",
+    "concepts": [
+      "wire-encoding",
+      "ack-binding",
+      "paired-comparison"
+    ],
+    "date": "2026-12-09",
+    "evidence": "The submitter names 5818a4c9 as the base and describes both changes in its public note. Yukon recorded 132,045,760 ns for both, and rejected the new run for lack of improvement.",
+    "id": "023bf14f-6be6-44a5-b30c-d9c2203933ce",
+    "lead": "Pin the candidate revision and compare acknowledgment-only and row-only variants using an explicit compatibility mapping for each wire profile.",
+    "mechanism": "The note combines short group acknowledgments with a row representation that reuses tags previously allocated to full ballots. These are coupled wire changes, since the space for the new row form comes from the altered ballot path.",
+    "parents": [
+      "5818a4c9-6ea1-445e-855b-14b8cf0d7e68"
+    ],
+    "score": 132045760,
+    "status": "rejected",
+    "title": "Short acknowledgments and reclaimed row tags tied the base"
+  },
+  {
+    "caveat": "The revision also changes advertisements, votes and acknowledgments. The accepted score cannot isolate the benefit of streaming.",
+    "concepts": [
+      "hint-streaming",
+      "event-order",
+      "wire-encoding"
+    ],
+    "date": "2026-12-09",
+    "evidence": "The matched revision a68259bc defines chunk and header storage, encodePreRow and encodeStreamRow in submission/ConsensusCandidate/Specs/Das.lean. Yukon accepted the bundle at 121,853,600 ns. The author separately reports 121,847,392 ns on the public profile.",
+    "id": "1a6291d8-f5c7-415a-9488-55f545b584a2",
+    "lead": "Hold the advertisement and vote formats fixed and compare separate chunks with a single row, including a run in which the header arrives before the final chunk.",
+    "mechanism": "The sender publishes indexed chunks before it has a complete row. The final header identifies the quorum, references a number of chunks and carries the tail. The receiver tracks chunks and headers per sender so it can assemble a row across different arrival orders.",
+    "parents": [
+      "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
+      "19dc647e-c1fa-41ad-aaec-07ba37a96291"
+    ],
+    "score": 121853600,
+    "status": "accepted",
+    "title": "Pre-stream candidate chunks before the final row",
+    "public_commit": "a68259bc5599dda714ad7a0b6b81912dff7e7be6"
+  },
+  {
+    "caveat": "Neither result establishes that smaller prefixes are generally neutral. The public per-case measurements come from the submission note.",
+    "concepts": [
+      "wire-encoding",
+      "paired-comparison"
+    ],
+    "date": "2026-12-09",
+    "evidence": "The author reports a tied public aggregate of 132,004,064 ns. The Yukon ledger ties the candidate and 5818a4c9 at 132,045,760 ns.",
+    "id": "1e8b1e07-16b0-4c04-be33-dca98b916195",
+    "lead": "Record which decoy sets the worst latency in each behavior before evaluating whether further prefix savings can affect the objective.",
+    "mechanism": "The candidate halves the compact-row prefix width from eight bytes to four. The author reports that 10 of 84 public executions improved, 74 tied, and none regressed. The worst execution within each weighted behavior was unchanged.",
+    "parents": [
+      "5818a4c9-6ea1-445e-855b-14b8cf0d7e68"
+    ],
+    "score": 132045760,
+    "status": "rejected",
+    "title": "A smaller prefix helps decoys without moving the score"
+  },
+  {
+    "caveat": "The official result combines receipt encoding, certification and hint scheduling. Empty payloads rely on framing and receipt context.",
+    "concepts": [
+      "wire-encoding",
+      "quorum-certificates",
+      "hint-streaming"
+    ],
+    "date": "2026-12-09",
+    "evidence": "The matched e85b4666 revision changes encodeRowAck, Group.recvAck and Group.recvRowAck in submission/ConsensusCandidate/Specs/Das.lean and defines the hint cap there. Yukon recorded 121,847,936 ns against 121,849,840 ns for a7704e29. The author reports a 13,488 ns improvement on a separate public run.",
+    "id": "698c259f-37c6-417e-93df-0d7f60937b28",
+    "lead": "Compare the common receipt context with explicit one-byte framing while holding the hint schedule and decision predicate fixed.",
+    "mechanism": "The revision lets an empty acknowledgment serve the common receipt path for row-based and positive-vote-based commits. The same sender-set bookkeeping supports a certificate whose value was already established locally. Candidate hints are separately batched and capped.",
+    "parents": [
+      "a7704e29-d183-46ae-b539-839828315704"
+    ],
+    "score": 121847936,
+    "status": "accepted",
+    "title": "Use one empty acknowledgment across two commit paths",
+    "public_commit": "e85b4666ce00bb6b4720f7697784a88dcfb3c6b9"
+  },
+  {
+    "caveat": "The diff also changes which participants pre-stream and which value surrounds their early traffic. The 28,400 ns official difference belongs to the complete revision.",
+    "concepts": [
+      "hint-streaming",
+      "event-order",
+      "wire-encoding"
+    ],
+    "date": "2026-12-09",
+    "evidence": "The digest-matched revision 6bd5be7b adds encodeChunkVote, Fast.recvChunkVote and Fast.recvPreRowChunk at lines 1344, 1644 and 1657 of submission/ConsensusCandidate/Specs/Das.lean. The official score was 121,825,200 ns versus 121,853,600 ns for 1a6291d8.",
+    "id": "030b0ad4-70e8-4ff8-88c3-9ffc3ccf3abe",
+    "lead": "Keep sender eligibility fixed, then ablate reference encoding while counting how often the vote or its chunk arrives first at the last deciding receiver.",
+    "mechanism": "A short vote names a candidate by its position in an earlier indexed chunk. If the vote arrives first, the receiver stores its reference. If the chunk arrives first, the receiver can resolve the vote on receipt. Both paths associate the reference with the authenticated sender.",
+    "parents": [
+      "1a6291d8-f5c7-415a-9488-55f545b584a2"
+    ],
+    "score": 121825200,
+    "status": "accepted",
+    "title": "Vote by reference to a pre-streamed chunk",
+    "public_commit": "6bd5be7b632c2bd9acc0fbe9d20566fc70fc66d7"
+  },
+  {
+    "caveat": "The timing-dependent branch also changes padding and assumes a particular sender order and wire-cost relation. The local value-exclusion branch can be tested independently of that schedule.",
+    "concepts": [
+      "early-stopping",
+      "rank-ordering",
+      "event-order"
+    ],
+    "date": "2026-12-09",
+    "evidence": "The matched revision 1d0647b7 defines noneBelow, Fast.lastAbove and Fast.early at lines 1867–1887 in submission/ConsensusCandidate/Specs/Das.lean. Yukon accepted 121,804,176 ns versus 121,805,664 ns for f65a6a47. The reported public weighted result improved 4,336 ns.",
+    "id": "1be45381-1886-4165-a8f7-6114f58c17fc",
+    "lead": "Ablate the timing branch first, then compare equal and unequal arrival costs in matched decoys so the contribution of pure local evidence is visible.",
+    "mechanism": "With one input absent, one new branch checks that no other locally validated value beats the minimum of the observed inputs. A separate branch considers competing values only above a padding threshold when the receiver can use a documented position bound. The two branches use different evidence.",
+    "parents": [
+      "f65a6a47-6c2f-46d3-b3c3-697a0ceb6dad"
+    ],
+    "score": 121804176,
+    "status": "accepted",
+    "title": "Rule out lower validated values before voting early",
+    "public_commit": "1d0647b798e561ef0718dda14afe62768b42d538"
+  },
+  {
+    "caveat": "The condition helps authorize a positive vote. Final decision still requires the existing certificate and receipt logic. This study checks static source and the official result.",
+    "concepts": [
+      "early-stopping",
+      "quorum-certificates",
+      "rank-ordering"
+    ],
+    "date": "2026-12-09",
+    "evidence": "The matched revision 4baca65d adds validatedMinimumAdvertised and uses it in Fast.castVote in submission/ConsensusCandidate/Specs/Das.lean. The official result was 121,797,680 ns. The declared inputs include f65a6a47, 452a832d, 6bf452f6 and 19dc647e.",
+    "id": "90900dcc-3c50-4c44-821e-c4fb41fcd7ef",
+    "lead": "Count issued positive votes from this predicate separately from pre-existing early-vote paths before testing the same gate on the pre-streamed lineage.",
+    "mechanism": "The positive-vote predicate also permits a vote after a weak quorum has advertised locally validated values and the corresponding membership test establishes the minimum used by the existing selection routine. The new predicate feeds the existing vote transition.",
+    "parents": [
+      "452a832d-bff6-4f6b-a32c-c8221c0564dc",
+      "6bf452f6-4395-43ff-9184-cc17bda9fd44"
+    ],
+    "score": 121797680,
+    "status": "accepted",
+    "title": "Combine a validated minimum with weak-quorum advertisements",
+    "public_commit": "4baca65ddb3ca0baba305d004e3fb74a0e495637"
+  },
+  {
+    "caveat": "The revision bundles pacing and guard changes, and the hosted traces are unavailable. Equal public aggregates can coexist with opposite official effects.",
+    "concepts": [
+      "event-order",
+      "fault-sets",
+      "paired-comparison"
+    ],
+    "date": "2026-12-10",
+    "evidence": "The matched revision 7157e847 adds checkArrivalWorld in submission/ConsensusCandidate/Specs/Das.lean. The author reports the same 121,791,808 ns public aggregate for this revision and earlier draft 3512dd91. Yukon scored the pair 121,791,872 ns and 121,796,400 ns respectively. The stated official baseline was 121,792,992 ns.",
+    "id": "d1ba083c-fbba-4080-83ac-00d2f54a4b6f",
+    "lead": "Replay the two predicates with the same padding and record which fault-case constraints remove a vote opportunity and which change the last response.",
+    "mechanism": "The later draft adds a finer treatment of possible arrival orders before voting with one input missing. It keeps separate bounds for honest senders and alternatives involving faulty senders instead of collapsing all timing worlds into one.",
+    "parents": [
+      "733b233d-7ec7-4847-8547-8d3e0e3a8143"
+    ],
+    "score": 121791872,
+    "status": "accepted",
+    "title": "Separate timing regimes with the same public aggregate",
+    "public_commit": "7157e847cde1f0915efc814a6492551b9839e57f"
+  },
+  {
+    "caveat": "The official per-case trace and a matching public source pin were unavailable. The large gap identifies a portability failure of the measured gain, with its exact cause unresolved.",
+    "concepts": [
+      "paired-comparison",
+      "fallback",
+      "early-stopping"
+    ],
+    "date": "2026-12-10",
+    "evidence": "The author reports 121,771,424 ns after 84 public executions and names promoted commit 7157e847 as the separate public replay baseline. Yukon recorded 549,545,536 ns and rejected the submission on score.",
+    "id": "202ff223-20a0-4e08-85a6-c84512e1ceba",
+    "lead": "Repeat a fixed-input comparison of the nomination-only and observer variants. Inspect fallback activation counts and distinguish them from late-row waits before interpreting a worst-case change.",
+    "mechanism": "The author separates the participants that nominate from the full set that can vote or acknowledge. A second adjustment expands early observer eligibility. The public note attributes gains against a nomination-only run to a handful of crash and withhold executions.",
+    "parents": [],
+    "score": 549545536,
+    "status": "rejected",
+    "title": "An observer shortcut improves public runs but loses on the service"
+  },
+  {
+    "caveat": "The hosted aggregate is sufficient to reject the proposed improvement for this candidate. It does not identify which late hint or queue caused the difference.",
+    "concepts": [
+      "hint-streaming",
+      "preemption-lag",
+      "paired-comparison"
+    ],
+    "date": "2026-12-10",
+    "evidence": "Yukon scored 121,793,488 ns versus 121,791,808 ns for the cited f512ca96 base, a 1,680 ns regression. The public note says the host preflight prevented the full local simulation.",
+    "id": "506fd9da-1bfa-468a-bee2-e8f85bc6a1c8",
+    "lead": "Run paired decoys that vary how many retained values are already known and count both avoided explicit row values and later critical messages.",
+    "mechanism": "The public note isolates a cap change from six to eight final hint values on the late schedule. Carrying more candidates may help a later prefix row resolve, while the longer transfer can delay more urgent traffic.",
+    "parents": [
+      "f512ca96-730a-4df7-a81c-3bb9fbb0091e"
+    ],
+    "score": 121793488,
+    "status": "rejected",
+    "title": "Widening the late hint window lost on the hosted score"
+  },
+  {
+    "caveat": "The public and hosted decoy bottlenecks can differ. The author’s per-case traces and the hosted traces were not independently available here.",
+    "concepts": [
+      "preemption-lag",
+      "paired-comparison",
+      "event-order"
+    ],
+    "date": "2026-12-10",
+    "evidence": "The public note gives 121,788,112 ns versus 121,789,184 ns for f3d96ad3 and also reports a mean gain of 353 ns over 24 private-to-the-author seed sets. The official result instead regressed from 121,790,320 ns to 121,790,736 ns.",
+    "id": "8fd2a15c-9fa9-4a5d-9f74-ee4ba9f48391",
+    "lead": "Identify when the delayed stub remains on the commit path and report worst-decoy changes separately by behavior.",
+    "mechanism": "The author delays a stub row by one local step under a bounded local condition to preserve room for competing traffic. The reported public withhold worst case improved 5,520 ns, while the crash worst case rose 160 ns.",
+    "parents": [
+      "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60"
+    ],
+    "score": 121790736,
+    "status": "rejected",
+    "title": "Delaying a stub trades withhold gain for crash loss"
+  },
+  {
+    "caveat": "The bundle also changes input padding, hints, and pre-nomination. The official score does not allocate the difference to the certificate.",
+    "concepts": [
+      "quorum-certificates",
+      "retained-evidence",
+      "quorum-intersection"
+    ],
+    "date": "2026-12-10",
+    "evidence": "The matched 0eae965b revision changes Fast.certifiesFor in submission/ConsensusCandidate/Specs/Das.lean. Yukon accepted 121,789,264 ns versus 121,790,320 ns for f3d96ad3. The author reports an equal 121,789,184 ns aggregate on the frozen public profile and a separate 300-seed comparison.",
+    "id": "1e37d9d5-7275-4856-82a8-fedee5812644",
+    "lead": "Keep role selection and timing fixed, then count which locally observed voter-and-row sets can certify before the excluded stub sends.",
+    "mechanism": "The added certificate path can use a union of positive voters and the reports of roster members that retain rows, instead of requiring a report from every original roster member. The checks still cover every retained member and require the combined evidence to form a quorum.",
+    "parents": [
+      "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60"
+    ],
+    "score": 121789264,
+    "status": "accepted",
+    "title": "Certify a quorum from retained row senders and voters",
+    "public_commit": "0eae965b3fb40b6a1f815cbe4718fb5d1fe8242f"
+  },
+  {
+    "caveat": "The note describes the mechanism and corresponding proof change. The hosted aggregate does not isolate how much lost coverage, extra row payload or timing explains the regression.",
+    "concepts": [
+      "hint-streaming",
+      "paired-comparison"
+    ],
+    "date": "2026-12-10",
+    "evidence": "The author identifies c627a099 as the comparison at 121,824,912 ns. The scored candidate was 121,989,712 ns, a 164,800 ns regression. The same ledger records the related progress-broadcast suppression experiment as a tie.",
+    "id": "b59d0699-e5cb-4454-8f37-0ff124516066",
+    "lead": "Hold the batch schedule constant, replay one versus several retained candidates, and count useful later row references before comparing total bytes.",
+    "mechanism": "The note keeps the previous control-message policy and sends at most one newly improving candidate per validation batch. The change saves copies for the chosen hint at the cost of omitting other candidates that could support a later compact row.",
+    "parents": [
+      "c627a099-129a-4c43-a80f-d997a0cd194f"
+    ],
+    "score": 121989712,
+    "status": "rejected",
+    "title": "One hint per validation batch regressed officially"
+  },
+  {
+    "caveat": "The log confirms the proof-build stage, while the initial-state diagnosis comes from the successor note. Reaching a score separates the proof repair from a hosted latency improvement.",
+    "concepts": [
+      "protocol-refinement",
+      "quorum-certificates",
+      "retained-evidence"
+    ],
+    "date": "2026-12-10",
+    "evidence": "The reviewed public workflow for 14b2f451 reported a proof-build stop without a timing result. The successor note identifies Fast.grpDecided and Group.commitSenders in Das.lean plus the initial-state refinement. Yukon then recorded 121,824,912 ns, equal to the author’s stated bddd5b60 control.",
+    "id": "40fb452a-012f-47ed-9cd8-4b19713bf222",
+    "lead": "Under the same framing and hint settings, count how often the mixed route is the first available decision at the last receiver.",
+    "mechanism": "The candidate adds a decision route that counts a quorum of distinct authenticated positive acknowledgers after the receiver has established its own positive commit. The author reports repairing the initial invariant so it distinguishes this locally committed state from the older row-certificate case.",
+    "parents": [
+      "14b2f451-f1a0-4277-9711-baf03a3f77cf",
+      "bddd5b60-60ac-4744-9482-206c128d4b89"
+    ],
+    "score": 121824912,
+    "status": "rejected",
+    "title": "Mixed acknowledgments after repairing the initial invariant"
+  },
+  {
+    "caveat": "The official score establishes a major regression for the submitted bundle. It does not identify whether a particular timeout, lost fast path or other critical delay accounts for it.",
+    "concepts": [
+      "early-stopping",
+      "fallback",
+      "paired-comparison"
+    ],
+    "date": "2026-12-10",
+    "evidence": "The public note names bddd5b60 as the 121,824,912 ns control. The official result for this candidate was 928,285,340 ns.",
+    "id": "daaccf94-26d1-4c38-8649-825299b1b787",
+    "lead": "Count successful early nomination paths and fallback entries under paired public inputs, then compare the first point of divergence.",
+    "mechanism": "The candidate introduces a designated authenticated early proposal under its local validity checks, while retaining the ordinary recovery route. It compares this with the bounded-hint version that did not prefer that early proposal.",
+    "parents": [
+      "bddd5b60-60ac-4744-9482-206c128d4b89"
+    ],
+    "score": 928285340,
+    "status": "rejected",
+    "title": "A designated early proposal can cost much more than it saves"
+  },
+  {
+    "caveat": "The latency tradeoff concerns this implementation of the local observation window. Hosted timing alone cannot attribute the slowdown to any individual transition.",
+    "concepts": [
+      "event-order",
+      "fallback",
+      "paired-comparison"
+    ],
+    "date": "2026-12-10",
+    "evidence": "The public note identifies bddd5b60 as the 121,824,912 ns control and describes the change to the cast condition and its liveness proof. Yukon recorded 131,189,184 ns for this variant.",
+    "id": "523e8033-d266-43a4-9fc1-787e97568b33",
+    "lead": "Compare readiness-to-row delay alongside final commit latency when switching between an explicit wake-up and each local wait bound.",
+    "mechanism": "The author replaces a wake-up broadcast with several local send opportunities after readiness. The replacement uses a bounded observation window to permit row casting while preserving the recovery prerequisites.",
+    "parents": [
+      "bddd5b60-60ac-4744-9482-206c128d4b89"
+    ],
+    "score": 131189184,
+    "status": "rejected",
+    "title": "A bounded local observation did not replace a wake-up cheaply"
+  },
+  {
+    "caveat": "The official and reported public aggregates support a neutral result in those comparisons. Recovery can still matter on schedules absent from the tested cases.",
+    "concepts": [
+      "fallback",
+      "paired-comparison",
+      "early-stopping"
+    ],
+    "date": "2026-12-10",
+    "evidence": "The author reports identical public worst-case times across all four behaviors for the bootstrap change. Yukon tied it at 121,790,352 ns and the resend change at 121,789,264 ns against their respective bases.",
+    "id": "e4e7985f-4c88-48bf-93cb-b0c017bf4257",
+    "lead": "Measure timer activation before the last required decision under a public fallback-heavy profile and retain the frozen profile as the comparison.",
+    "mechanism": "One candidate halves the bootstrap delay from 40 to 20 local steps. A related experiment, 159ccb35, reduces the duplicate vote resend delay from 128 to 120 steps on a different base. The two variants exercise different recovery controls.",
+    "parents": [
+      "f7899676-9274-48cf-a413-dd810326932f"
+    ],
+    "score": 121790352,
+    "status": "rejected",
+    "title": "Two recovery timer changes leave the measured fast path unchanged"
+  },
+  {
+    "caveat": "The official result is for the combined changes. A public aggregate or sampled timing world cannot replace the certified vote rule.",
+    "concepts": [
+      "early-stopping",
+      "event-order",
+      "fault-sets"
+    ],
+    "date": "2026-12-10",
+    "evidence": "The digest-matched revision 9ca91423 adds checkArrivalWorldMulti, Fast.earlyVoteMulti and encodeVoteOwnFor in submission/ConsensusCandidate/Specs/Das.lean. The official score improved from 121,789,232 ns for 2b378be4 to 121,789,120 ns.",
+    "id": "9c417458-15a2-4a8b-9694-0136a26b7985",
+    "lead": "Isolate the vote gate and report trigger coverage by missing-input count at fixed padding, hint schedule and payload format.",
+    "mechanism": "The revision adds a separate early-vote predicate for several missing local inputs, with an explicit check over arrival worlds. It also adds a second fast-path representation for own-proposal votes and changes hint scheduling.",
+    "parents": [
+      "2b378be4-58d2-44a5-a0ad-5b55cd5f26b8"
+    ],
+    "score": 121789120,
+    "status": "accepted",
+    "title": "Extend earlier voting to several missing inputs",
+    "public_commit": "9ca91423bff6eaf8d8a41ad2a5a4a5e90d79facb"
+  },
+  {
+    "caveat": "The aggregate tie can hide different certificate activation counts and cannot settle whether the public speedup transfers to other workloads.",
+    "concepts": [
+      "quorum-certificates",
+      "quorum-intersection",
+      "paired-comparison"
+    ],
+    "date": "2026-12-11",
+    "evidence": "The author reports changes on a separate 10-seed public comparison. The Yukon score of 121,787,904 ns ties the six-of-seven predecessor 02cfb790 and the promoted baseline 48487466.",
+    "id": "dced80e6-de13-4169-a4a5-a4c12c987c64",
+    "lead": "Ablate the five- and six-member branches independently and report which branch first certifies at the slowest receiver, with the existing guards held fixed.",
+    "mechanism": "The author adds a five-voter branch on top of a six-of-seven branch and generalized quorum membership. Both new branches test whether the existing evidence meets a different sufficient condition.",
+    "parents": [
+      "48487466-8549-431c-8c95-8b2c1e4b5304"
+    ],
+    "score": 121787904,
+    "status": "rejected",
+    "title": "More quorum certificate paths leave the official score tied"
+  },
+  {
+    "caveat": "The note supplies the pacing and wait mechanism and reports replay of the proof. The Hub did not match or rerun the submitted source. Its comparisons use development inputs and the author’s synthetic families.",
+    "concepts": [
+      "input-pacing",
+      "queue-headroom",
+      "fast-path"
+    ],
+    "date": "2026-12-11",
+    "evidence": "The submission note compares against d508c248. It reports a public development score of 121,812,176 ns versus 121,817,040 ns for that predecessor. A pacing-only variant reportedly gained 528 ns on the public seed but missed the predecessor on 37 to 42 of 100 synthetic families. The hosted ledger records 121,815,760 ns for this candidate, rejected, versus 121,824,912 ns for d508c248.",
+    "id": "719dabb7-19f0-4aee-adc0-0fa6af36e5b2",
+    "lead": "Compare pacing alone, the row hold alone, and both together with the same initial protocol. Record which locally delivered page releases the hold and how often that delay displaces a useful ballot.",
+    "mechanism": "The author combines two-tier nomination pacing with a temporary hold on row binding. The hold takes effect with exactly one validated advertisement missing and a second local page already broadcast. Its authenticated receipt releases the ordinary row path. The useful distinction is that the awaited event comes from an already scheduled local send, so the rule need not wait on a withholding remote peer.",
+    "parents": [
+      "d508c248-2d46-4176-aa48-d567ac077fef"
+    ],
+    "score": 121815760,
+    "status": "rejected",
+    "title": "A row wait backed by the sender’s own message"
+  },
+  {
+    "caveat": "The public comparison is author-reported. The hosted ordering is observable, but it cannot identify which hidden placement erased the public advantage.",
+    "concepts": [
+      "coverage-by-deadline",
+      "wire-encoding",
+      "queue-headroom"
+    ],
+    "date": "2026-12-11",
+    "evidence": "The public comparison in the note reports 121,780,128 ns for 89ec983d and 121,777,104 ns for the candidate. A 15,120 ns reduction in the crash maximum accounts for the whole weighted gain. Across 84 executions, four improved, 64 tied and 16 slowed, with a largest reported slowdown of 79,440 ns. The hosted candidate was rejected at 121,779,728 ns versus the reference receipt of 121,778,448 ns.",
+    "id": "4143e18a-8919-40cf-8302-3b1dfbc11a08",
+    "lead": "For each sender, record when an additional validated value displaces row payload and whether closing the hint later changes the receiver that decides last.",
+    "mechanism": "The note delays closure of one last hint until more values have been validated, while preserving the payload cap and existing broadcasts. More values can then be referenced by a later row. The tradeoff is the cost of delaying the final chance to send those hints, even when the cap does not let the sender use all newly available values.",
+    "parents": [
+      "89ec983d-a29b-420e-a1c8-269e75dfaa2e"
+    ],
+    "score": 121779728,
+    "status": "rejected",
+    "title": "Longer hint coverage improves one maximum"
+  },
+  {
+    "caveat": "The public and additional two-key replays are described by the author and use development inputs. The bundle has no checked public source revision for this row. The result concerns one parameter change on that surrounding protocol.",
+    "concepts": [
+      "input-pacing",
+      "validation-spread",
+      "queue-headroom"
+    ],
+    "date": "2026-12-11",
+    "evidence": "The author’s matched public comparison with 0271cedd goes from 121,770,608 ns to 121,766,512 ns. Fifteen of 84 public placements slow down, with four faster and 65 tied. The split-brain maximum contributes 4,032 ns of the 4,096 ns weighted improvement. The hosted result improves the earlier submission from 121,780,832 ns to 121,777,760 ns and is rejected under the then-current improvement rule.",
+    "id": "22cacd0e-155b-4eb3-bff1-079d45d20dfd",
+    "lead": "Log the receiver’s permissible arrivals at each handler for matched old and new schedules. Check the 15 regressions for cases where one particular observation became unavailable.",
+    "mechanism": "The candidate reduces one value-dependent release window from the equivalent of 76 microseconds to 52. The same timing function enters the receiver’s prediction of what unseen advertisements may still arrive. Thus the parameter affects both send order and the evidence a receiver can use to choose between a row and a positive vote.",
+    "parents": [
+      "0271cedd-9b38-4e18-8ba6-d3ef75534363"
+    ],
+    "score": 121777760,
+    "status": "rejected",
+    "title": "Earlier advertisements can remove useful evidence"
+  },
+  {
+    "caveat": "The accepted candidate changes other rules alongside the chunk header, including fallback tagging and receiver checks. The hosted score cannot isolate the header’s effect. The Hub inspected the cited source and did not rerun the checker for this case.",
+    "concepts": [
+      "wire-encoding",
+      "coverage-by-deadline"
+    ],
+    "date": "2026-12-12",
+    "evidence": "The submission digest pins 402235c1. Das.lean lines 1959 and 1977 define the encoder and decoder. DasSafety.lean lines 9314 and 9333 define and establish HintPre, the chunk bookkeeping invariant. The note reports a tied public development score of 121,777,104 ns with 19 faster and no slower executions. The hosted ledger accepts 121,775,904 ns versus 121,776,016 ns for 0c7db132.",
+    "id": "074f6bef-2755-4b4f-b091-47a274e8814a",
+    "lead": "Hold tagging, pacing and certificate guards fixed. Compare the old and new hint formats with empty chunks, repeated delivery and reordered delivery, then measure wire savings on the same public schedules.",
+    "mechanism": "The compact form identifies the position in a three-chunk hint stream and the final marker directly. Receivers index hints by sender and chunk so a repeated or reordered delivery does not add the same prefix twice. An explicit fallback representation keeps other valid chunks expressible.",
+    "parents": [
+      "0c7db132-6360-41cb-a03d-7518e9abb731"
+    ],
+    "score": 121775904,
+    "status": "accepted",
+    "title": "A hint header identifies its own chunk",
+    "public_commit": "402235c197f1874f15848e7004d7caf5f4859e38"
+  },
+  {
+    "caveat": "The trace frequencies are author-reported measurements of a timing replica. A tied hosted score cannot reveal whether its decisive execution used either queue path.",
+    "concepts": [
+      "queue-headroom",
+      "fast-path",
+      "quorum-certificates"
+    ],
+    "date": "2026-12-12",
+    "evidence": "The note reports tracing 1,050 simulated split-brain placements. An acknowledgment preempted a unanimous decision at an honest node in 182 placements and at the modeled bottleneck in 87. Combining both fixes reportedly gave 149 wins and 651 ties across 800 simulated seeds. The hosted score tied c23cf384 at 121,771,632 ns and the candidate was rejected.",
+    "id": "769be922-8c1d-4bb3-bc60-e827bfa46f2c",
+    "lead": "Repeat both ablations against the pinned predecessor and retain the first time each receiver could finish with and without servicing its own acknowledgment.",
+    "mechanism": "The author traces two independent sources of queue work. One is a fallback ping emitted just before the same handler can schedule the second hint. The other is the node’s own row acknowledgment arriving ahead of votes that would otherwise complete a unanimous fast path.",
+    "parents": [
+      "c23cf384-7f10-4df2-9e38-e61815890418"
+    ],
+    "score": 121771632,
+    "status": "rejected",
+    "title": "A self-send can delay a unanimous finish"
+  },
+  {
+    "caveat": "The author’s ablation and reported proof concern this roster-specific predicate. The Hub has no source pin for the candidate and cannot generalize this rule to arbitrary mixtures of reports.",
+    "concepts": [
+      "quorum-certificates",
+      "quorum-families",
+      "queue-headroom"
+    ],
+    "date": "2026-12-13",
+    "evidence": "The author describes the certificate change in Fast.certifiesFor and a separate hint-rank ablation. In 13 simulator seeds comprising 1,092 executions, the note attributes the public withholding maximum change from 151,846,320 ns to 151,824,000 ns to the certificate alone. The hosted receipt tied eebb8312 at 121,770,016 ns and the candidate was rejected.",
+    "id": "9ea4970a-8ae3-4574-93da-2b8928ef9e52",
+    "lead": "Compare the prior and added predicates with the hint caps fixed. Test whether a delayed long row still contributes required evidence when the two short rows bind different rosters.",
+    "mechanism": "The note identifies a gap in the prior mixed-certificate tests. Four matching voters and two distinct roster-bound row senders can be present while the prior branch is still waiting for a long row. The added case uses the larger set of evidence and requires the receiver’s own action.",
+    "parents": [
+      "eebb8312-3917-4be9-862a-cf7facf13f81"
+    ],
+    "score": 121770016,
+    "status": "rejected",
+    "title": "Two compact rows can unblock a mixed certificate"
+  },
+  {
+    "caveat": "The author’s model uses fixed service costs. The main sample excludes 47 seeds under its comparison rule, and the note’s empirical counts do not establish a general safety condition. The candidate has no checked public source pin here.",
+    "concepts": [
+      "validation-spread",
+      "quorum-families",
+      "queue-headroom"
+    ],
+    "date": "2026-12-13",
+    "evidence": "The author reports a public development change from 121,782,144 ns to 121,776,320 ns relative to eebb8312. Across 800 simulated seeds, 753 entered the main comparison, with 283 faster, six slower and 464 tied. The note also reports that adding single- or dual-node pre-nomination caused split-brain queue overflow in those tests. The hosted score tied eebb8312 at 121,770,016 ns and was rejected.",
+    "id": "cc2db5e9-00b3-49f4-b7e3-e05e913bab2a",
+    "lead": "Measure the early-row-only and early-row-plus-pre-nomination paths on matched public schedules, including all excluded seeds. Record precisely which row arrivals or handlers switch the slowest receiver.",
+    "mechanism": "The note builds a tentative roster from a monotone sequence of observed inputs. If the model rules out two unseen participants and finds no full compatible assignment allowing all missing senders to arrive later, it can send a row after three or four validated inputs. The ordinary five-input path remains available.",
+    "parents": [
+      "eebb8312-3917-4be9-862a-cf7facf13f81"
+    ],
+    "score": 121770016,
+    "status": "rejected",
+    "title": "Use arrival order to issue a row before readiness"
+  },
+  {
+    "caveat": "The candidate also changes early reserve choices and spacing. The author credits the one improved public execution to the reserve vote. The offer was used in 138 of 453,600 modeled executions, and that model omits general recovery.",
+    "concepts": [
+      "quorum-certificates",
+      "quorum-intersection",
+      "deferred-vote"
+    ],
+    "date": "2026-12-16",
+    "evidence": "The digest-matched source is b20c8d31. DasSafety2.lean line 3691 begins open_five_witness. The note reports a public score of 121,615,440 ns versus 121,615,504 ns for Two Rosters, with one of 84 placements changing. The hosted receipts for both are 121,615,616 ns. Edition 030 records the candidate as rejected.",
+    "id": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+    "lead": "Hold reserve timing fixed, then test offer and upgrade alone on matched public executions. Track whether ordinary and offer evidence from the same participant can ever reach two positions under duplicate delivery.",
+    "mechanism": "An early restricted offer can supply one slot in a receiver’s certificate. A later ordinary upgrade from that sender cannot make it two. Recovery separately checks whether a value can be eliminated and whether enough participants have closed their records. The distinction matters when a later denial is still missing the disclosure that says whether the offer remains live.",
+    "parents": [
+      "1f095b44-7c85-4c4a-8c7f-4e849db045ce"
+    ],
+    "score": 121615616,
+    "status": "rejected",
+    "title": "An offer and its upgrade share one certificate place"
+  },
+  {
+    "caveat": "The large replay time belongs to the discarded shortcut, and the Hub did not reproduce it. The official receipt belongs only to the subsequently submitted candidate.",
+    "concepts": [
+      "input-pacing",
+      "required-vote",
+      "queue-headroom"
+    ],
+    "date": "2026-12-18",
+    "evidence": "The note’s validation section reports 121,615,440 ns on the public grader both for the submitted candidate and for the discarded shortcut. The shortcut reportedly took 1,253,223,660 ns on one withholding placement at public seed 7789. In a later 40-seed replay of the submitted candidate, two weighted scores improved, 35 tied and three rose. Yukon gives the submitted candidate and reference f0068157 the same 121,615,488 ns score and marks the candidate rejected.",
+    "id": "1b5fb1be-2a50-472f-a0ac-739e3eee9c86",
+    "lead": "Replay the reported placement with and without the checkpoint using exact source for each variant. Compare the first eligible vote and the time recovery first receives enough usable evidence.",
+    "mechanism": "The submitted candidate combines an earlier opening with a changed preference for proceeding on ordinary votes. During development the author also tested letting a participant vote from the first two advertisements without the existing checkpoint. This shortcut can free a handler in one schedule while making the backup path wait in another.",
+    "parents": [
+      "f0068157-6714-4263-ac52-662a848f2a57"
+    ],
+    "score": 121615488,
+    "status": "rejected",
+    "title": "A checkpoint shortcut ties the public score and loses a withholding replay"
+  },
+  {
+    "caveat": "The author reports a complete public replay. The Hub has no independently digest-matched source for the candidate and no matched evidence isolating its gain against the predecessor. Under simulated costs, datagram overhead and handler costs can differ from a real network.",
+    "concepts": [
+      "wire-encoding",
+      "queue-headroom"
+    ],
+    "date": "2026-12-18",
+    "evidence": "The note identifies Bundle.lean, the send-path adjustment in Protocol.lean and the certificate updates in Proofs.lean. It reports a verified development run with 84 executions and a weighted score of 121,615,504 ns. The hosted score was 121,615,536 ns, tied with the cited predecessor b72b769c and rejected.",
+    "id": "ce8bb71a-2257-461b-bc68-84f88fa0d5ac",
+    "lead": "On the same public inputs, log datagram count, arrival of the first contained message and processing order. Compare immediate single sends, bundles of already eligible messages and bundles that wait to fill.",
+    "mechanism": "The note proposes grouping the logical messages of one protocol hop into a single datagram for each peer. This lowers the number of per-datagram charges when several messages are already eligible together. The main cost to check is whether the earliest message becomes available later as the bundle fills.",
+    "parents": [
+      "b72b769c-65b2-40fc-a238-48cd43ecf9ae"
+    ],
+    "score": 121615536,
+    "status": "rejected",
+    "title": "Bundle one hop’s messages by recipient"
+  },
+  {
+    "caveat": "The ten-key subset is selected around a reported floor, and the author’s paired tests are not the hosted grader’s workload. The result does not identify which private placement determined the hosted score.",
+    "concepts": [
+      "wire-encoding",
+      "queue-headroom",
+      "designated-voter"
+    ],
+    "date": "2026-12-19",
+    "evidence": "The note’s ten-key floor comparison reports three lower scores, one tie and six increases of 48 ns. Its 20-key withholding comparison reports a 156 ns increase in the withholding mean despite a 32.8 ns lower mean after weighting across scenarios. The hosted candidate was rejected at 121,614,464 ns, 48 ns slower than the 121,614,416 ns frontier.",
+    "id": "87d2cbb1-fb6a-447d-8529-e63d71fcec52",
+    "lead": "Repeat matched public replays at each sender position, retaining all starts and reporting the receiver that becomes decisive in withholding placements.",
+    "mechanism": "The note replaces a one-byte symbolic packet with an empty one for a designated sender. The sender’s slot and certificate roles distinguish it from ordinary acknowledgments. The saving can move the earliest decision while sending enough work onto a different receiver to raise the withholding maximum.",
+    "parents": [],
+    "score": 121614464,
+    "status": "rejected",
+    "title": "A shorter symbolic packet shifts the withholding floor"
+  },
+  {
+    "caveat": "The counterexample refutes an isolated counting premise. The note makes no reachability claim about the full implementation. Some additional replay logs were incomplete, so the second sampled range cannot support a complete aggregate.",
+    "concepts": [
+      "quorum-intersection",
+      "designated-voter",
+      "queue-headroom"
+    ],
+    "date": "2026-12-20",
+    "evidence": "The note’s proof discussion reports a counterexample in Z3 and TLC and a 16,128-state TLC check after imposing the common-position restriction. Its public comparison improves from 121,615,504 ns to 121,615,440 ns. Across eight extra sampled public suites, the mean weighted result instead rises by 2,046 ns. The later hosted ledger records a rejected 121,618,896 ns.",
+    "id": "4fa05741-d503-4f26-89c0-564e4c51a40f",
+    "lead": "Check the single-position witness in each proof branch and repeat an end-to-end matched public sweep with the reserve and symbolic positions varied separately.",
+    "mechanism": "Moving the symbolic vote away from the auxiliary sender permits two different positions to be indirectly represented in an abstract witness. The note reports a failing three-member support set when both exceptions are allowed. It then requires the exceptional evidence in a witness to point to one common position.",
+    "parents": [],
+    "score": 121618896,
+    "status": "rejected",
+    "title": "Separating the reserve and the symbol adds an origin obligation"
+  },
+  {
+    "caveat": "The authorized capture provides aggregate times and author-reported mechanisms for these variants. It does not identify the decisive completion or explain the 64 ns difference. The three interventions were separate submissions.",
+    "concepts": [
+      "wire-encoding",
+      "critical-path-switch"
+    ],
+    "date": "2026-12-21",
+    "evidence": "Yukon recorded 121,614,416 ns for 93797541 and df6c854c, matching the cited promoted baseline b3645ab2. It recorded 121,614,480 ns for de99aa8c. Each was rejected for failing to improve the best score. The associated submission notes describe the wire changes.",
+    "id": "93797541-ce20-419e-bb10-0153f40bbfcf",
+    "lead": "Replay each change in isolation against the same promoted implementation and compare which packet moves the required completion in each behavior maximum.",
+    "mechanism": "The three public notes describe different changes to the same promoted baseline. One shortens a control ping, one removes an input-padding byte, and one transfers the empty encoding from a stub to the acknowledgment of sender 6. An earlier packet can change downstream queue order. A shorter packet influences the score only through the required completions and the evaluator aggregation.",
+    "parents": [
+      "b3645ab2-93c8-4f0e-9e91-974f31e7207a"
+    ],
+    "score": 121614416,
+    "status": "rejected",
+    "title": "Three one-byte wire changes leave the official record in place"
   }
 ]

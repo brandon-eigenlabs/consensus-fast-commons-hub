@@ -4,13 +4,15 @@ title: "Possible fault sets"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["finwhale", "randomized-round-bound", "refined-quorums", "quorum-subsumption", "silence", "null-messages", "threshold-decomposition", "heterogeneous-paxos", "easy-proofs", "mergeable-executions", "orcaella"]
+cites: ["finwhale", "randomized-round-bound", "refined-quorums", "quorum-subsumption", "silence", "null-messages", "threshold-decomposition", "heterogeneous-paxos", "easy-proofs", "mergeable-executions", "orcaella", "sensor-ambiguity", "byzantine-functions", "adaptive-isolation"]
 submissions: []
 report-sections: ["related experiments-recovery.md#part-recovery-sets"]
 relations:
   - { rel: derives-from, target: concepts.md }
   - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/66b5ac53.md }
+  - { rel: related, target: submissions/d1ba083c.md }
+  - { rel: related, target: submissions/9c417458.md }
   - { rel: related, target: concepts/quorum-families.md }
   - { rel: related, target: concepts/indistinguishability.md }
   - { rel: related, target: concepts/recovery-evidence.md }
@@ -21,11 +23,13 @@ relations:
   - { rel: related, target: concepts/excluded-fault.md }
   - { rel: related, target: concepts/execution-merging.md }
   - { rel: related, target: concepts/recovery-threshold.md }
+  - { rel: related, target: concepts/robust-decoding.md }
   - { rel: motivates, target: leads/two-histories.md }
   - { rel: motivates, target: leads/shared-row-budget.md }
   - { rel: motivates, target: leads/missing-chain.md }
   - { rel: motivates, target: leads/known-outside.md }
   - { rel: motivates, target: leads/observer-replay.md }
+  - { rel: motivates, target: leads/third-symbol.md }
   - { rel: related, target: negatives/inside-primary.md }
   - { rel: related, target: negatives/two-extensions.md }
   - { rel: related, target: negatives/recovery-sets.md }
@@ -61,6 +65,8 @@ Can two possible faulty pairs cover all identities shared by two fast sets and o
 ## Submission studies
 
 - [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
+- [d1ba083c · Separate timing regimes with the same public aggregate](../submissions/d1ba083c.md) · accepted
+- [9c417458 · Extend earlier voting to several missing inputs](../submissions/9c417458.md) · accepted
 
 ## Papers
 
@@ -74,4 +80,4 @@ Can two possible faulty pairs cover all identities shared by two fast sets and o
 
 ## Nearby concepts
 
-[Quorum families](../concepts/quorum-families.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Reusing a group report](../concepts/row-reuse.md) · [Hidden paths](../concepts/hidden-paths.md) · [Message adversaries](../concepts/message-adversary.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Merging executions](../concepts/execution-merging.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md)
+[Quorum families](../concepts/quorum-families.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Reusing a group report](../concepts/row-reuse.md) · [Hidden paths](../concepts/hidden-paths.md) · [Message adversaries](../concepts/message-adversary.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Merging executions](../concepts/execution-merging.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md) · [Decoding with conflicting senders](../concepts/robust-decoding.md)

@@ -12,6 +12,14 @@ relations:
   - { rel: related, target: experiments-recovery.md }
   - { rel: related, target: submissions/5f1975e5.md }
   - { rel: related, target: submissions/66b5ac53.md }
+  - { rel: related, target: submissions/b94e35c4.md }
+  - { rel: related, target: submissions/f131b751.md }
+  - { rel: related, target: submissions/1be45381.md }
+  - { rel: related, target: submissions/90900dcc.md }
+  - { rel: related, target: submissions/202ff223.md }
+  - { rel: related, target: submissions/daaccf94.md }
+  - { rel: related, target: submissions/e4e7985f.md }
+  - { rel: related, target: submissions/9c417458.md }
   - { rel: related, target: concepts/communication-depth.md }
   - { rel: related, target: concepts/fast-path.md }
   - { rel: related, target: concepts/lower-bounds.md }
@@ -52,6 +60,11 @@ Which later messages must a voter still send after reporting its own decision?
 
 - [5f1975e5 · Decide on unanimous direct votes](../submissions/5f1975e5.md) · accepted
 - [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
+- [b94e35c4 · Use early-vote evidence and avoid a separate wait](../submissions/b94e35c4.md) · accepted
+- [f131b751 · Earlier local fallback release tied the official score](../submissions/f131b751.md) · rejected
+- [1be45381 · Rule out lower validated values before voting early](../submissions/1be45381.md) · accepted
+
+[All related entries in the concept index](../concepts.md#early-stopping)
 
 ## Papers
 

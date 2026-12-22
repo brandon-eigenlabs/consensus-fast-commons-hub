@@ -12,6 +12,8 @@ relations:
   - { rel: related, target: submissions/5f1975e5.md }
   - { rel: related, target: submissions/0b3c1c09.md }
   - { rel: related, target: submissions/214b77e5.md }
+  - { rel: related, target: submissions/41fd8e9a.md }
+  - { rel: related, target: submissions/b94e35c4.md }
   - { rel: related, target: concepts/local-knowledge.md }
   - { rel: related, target: concepts/indistinguishability.md }
   - { rel: related, target: concepts/recovery-evidence.md }
@@ -66,6 +68,8 @@ Which message justifies returning now to a voter who has yet to see the other re
 - [5f1975e5 · Decide on unanimous direct votes](../submissions/5f1975e5.md) · accepted
 - [0b3c1c09 · Certify five participants with a mix of votes and rows](../submissions/0b3c1c09.md) · accepted
 - [214b77e5 · Vote and row thresholds ask different questions](../submissions/214b77e5.md) · rejected
+- [41fd8e9a · Two early returns from different evidence](../submissions/41fd8e9a.md) · accepted
+- [b94e35c4 · Use early-vote evidence and avoid a separate wait](../submissions/b94e35c4.md) · accepted
 
 ## Papers
 

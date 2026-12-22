@@ -4753,5 +4753,103 @@
     "relevance": "Swap two available advertisement callbacks and compare the resulting vote, release predicate, pending packets and clocks. A membership test can agree with an ordered test on every sampled history even when a new order would change a later choice.",
     "limitation": "Independence depends on which state is modeled. A proof about the set of received advertisements alone cannot justify dropping a schedule when queue order or elapsed work changes the observation. The paper supplies no exploration bound for this protocol.",
     "checked": "2026-12-15"
+  },
+  {
+    "id": "sensor-ambiguity",
+    "title": "Distributed Source Coding in the Presence of Byzantine Sensors",
+    "authors": [
+      "Oliver Kosut",
+      "Lang Tong"
+    ],
+    "year": 2008,
+    "venue": "IEEE Transactions on Information Theory 54(6)",
+    "doi": "10.1109/TIT.2008.921867",
+    "url": "https://arxiv.org/pdf/0710.4905#page=7",
+    "locator": "Journal, pp. 2550–2565. In the linked manuscript see §III-C, Theorem 1 on PDF p. 6, then the converse in §V-A on p. 7.",
+    "concepts": [
+      "robust-decoding",
+      "fault-sets",
+      "side-information",
+      "confusability"
+    ],
+    "result": "A malicious sensor can simulate a fabricated source and use the normal encoder. If the resulting distribution fits several possible honest groups, the decoder must recover sources from their union. The converse uses the joint entropy of those sources under the simulated distribution.",
+    "relevance": "When a participant advertises the other candidate, keep the explanation in which that advertiser is faulty. Deleting the rival solely because it appears in the advertisement can leave a unique but misleading result.",
+    "limitation": "The decoder estimates all honest sources over long blocks with small error. A recovering voter needs a safe choice on every reachable history. Sometimes it can make that choice without learning every vote.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "byzantine-functions",
+    "title": "Byzantine Distributed Function Computation",
+    "authors": [
+      "Hari Krishnan P. Anilkumar",
+      "Neha Sangwan",
+      "Varun Narayanan",
+      "Vinod M. Prabhakaran"
+    ],
+    "year": 2025,
+    "venue": "IEEE ISIT 2025",
+    "doi": "10.1109/ISIT63088.2025.11195270",
+    "url": "https://arxiv.org/pdf/2503.01522#page=3",
+    "locator": "Proceedings, pp. 1–6. In the longer manuscript see the decoder objective and §IV, Definition 1 and Theorem 1 on PDF p. 3. Figure 2 on p. 4 pairs the two possible attackers. The converse starts in §VII-A on p. 6.",
+    "concepts": [
+      "robust-decoding",
+      "joint-binding",
+      "fault-sets",
+      "side-information"
+    ],
+    "result": "With two sources and at most one attacker, the decoder can recover the requested function or identify a faulty source under the paper’s error criterion precisely when a compatibility condition holds. Two attacks with the same reported data and side information in distribution cannot require conflicting true function values under the specified joint construction.",
+    "relevance": "Ask for the decision that recovery must preserve. At the common middle history the same evidence can fit two different people lying. Unless one identity is faulty under every remaining explanation, blaming a sender cannot resolve the disagreement.",
+    "limitation": "The attacker acts on observations at its own sources. The result uses independent repeated samples, vanishing failure probability and vanishing average distortion. ConsensusFast offers neither a permitted wrong return nor a terminal option to name a faulty sender.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "probabilistic-views",
+    "title": "Probabilistic Indistinguishability and the Quality of Validity in Byzantine Agreement",
+    "authors": [
+      "Guy Goren",
+      "Yoram Moses",
+      "Alexander Spiegelman"
+    ],
+    "year": 2022,
+    "venue": "ACM AFT 2022",
+    "doi": "10.1145/3558535.3559789",
+    "url": "https://arxiv.org/pdf/2011.04719#page=8",
+    "locator": "Proceedings, pp. 111–125. In the linked manuscript see §4.2, Figure 1 and Definition 1 on PDF p. 8 and Lemma 2 on p. 9.",
+    "concepts": [
+      "branch-replay",
+      "indistinguishability",
+      "probabilistic-liveness",
+      "local-knowledge"
+    ],
+    "result": "For a fixed adversary strategy, project the execution tree onto one party’s local histories, retaining their reach probabilities. Two such projections that agree give that party the same probability of performing any specified local action.",
+    "relevance": "Distinguish replaying one particular return from claiming that two schedules give equal chances of returning x. An agreement contradiction can use a single common finite branch if it is realizable on both sides. A comparison of success probabilities would need more.",
+    "limitation": "The lemma compares distributions of local histories. It supplies no fair extension in the challenge’s segmented trace model. Nor do separate matches for two participants guarantee that both histories can occur on the same branch.",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "adaptive-isolation",
+    "title": "Asynchronous Byzantine Agreement with Subquadratic Communication",
+    "authors": [
+      "Erica Blum",
+      "Jonathan Katz",
+      "Chen-Da Liu-Zhang",
+      "Julian Loss"
+    ],
+    "year": 2020,
+    "venue": "TCC 2020",
+    "doi": "10.1007/978-3-030-64375-1_13",
+    "url": "https://crypto-test.ethz.ch/publications/files/BKLL20.pdf#page=21",
+    "locator": "Proceedings, pp. 353–380. In the authors’ manuscript see §7 on PDF pp. 18–21. Theorem 17 starts on p. 19. The delivery rules continue on p. 20 and Figure 6 on p. 21 compares the three executions.",
+    "concepts": [
+      "branch-replay",
+      "execution-merging",
+      "fault-sets",
+      "lower-bounds",
+      "network-assumptions"
+    ],
+    "result": "In a message lower bound for setup-free asynchronous binary agreement, an adversary isolates one honest party. It simulates two executions and controls how each simulated message reaches a real participant. It can corrupt a previously honest endpoint when communication with that party requires it.",
+    "relevance": "Draw the same message-by-message comparison for a proposed split reply or an incomplete relay. Mark each sender who must give two incompatible answers. Check the whole list against the two identities selected at the start of each outside execution.",
+    "limitation": "The attack uses adaptive corruption and a binary validity condition. The challenge fixes the faulty pair within an execution and allows a locally validated value proposed by a faulty participant. The paper’s expected message bound gives no lower bound in nanoseconds here.",
+    "checked": "2026-12-15"
   }
 ]

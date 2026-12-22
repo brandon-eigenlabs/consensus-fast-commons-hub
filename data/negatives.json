@@ -1,6 +1,6 @@
 {
   "schema": "yukon-commons-negatives/1",
-  "as_of": "2026-12-20T19:00:33Z",
+  "as_of": "2026-12-22T16:44:39Z",
   "negatives": [
     {
       "id": "outcome-cancelled",
@@ -37,7 +37,7 @@
       "page": "negatives/outcome-no-record.md",
       "status": "refuted-negative",
       "outcome_class": "no-record",
-      "rows": 227,
+      "rows": 230,
       "claim_ruled_out": "Yukon measured each listed score and did not promote the result at that evaluation.",
       "revisit_if": "Compare it with the new parent and check the official score under the current evaluation.",
       "leads": [],

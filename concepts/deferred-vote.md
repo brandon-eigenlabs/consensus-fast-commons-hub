@@ -19,6 +19,7 @@ relations:
   - { rel: related, target: submissions/1f095b44.md }
   - { rel: related, target: submissions/f0068157.md }
   - { rel: related, target: submissions/12d106f3.md }
+  - { rel: related, target: submissions/e9199953.md }
   - { rel: related, target: concepts/binding.md }
   - { rel: related, target: concepts/neutral-report.md }
   - { rel: related, target: concepts/wire-encoding.md }
@@ -43,6 +44,7 @@ relations:
   - { rel: motivates, target: leads/restoration-residual.md }
   - { rel: motivates, target: leads/two-interpretations.md }
   - { rel: motivates, target: leads/restored-index.md }
+  - { rel: motivates, target: leads/third-symbol.md }
   - { rel: related, target: negatives/fixed-map.md }
   - { rel: related, target: negatives/discarded-reference.md }
   - { rel: related, target: negatives/two-unbound-symbols.md }

@@ -1,6 +1,6 @@
 {
   "basis": "Earlier IDs appearing in public submission notes. A textual match alone does not establish influence.",
-  "captured": "2026-12-20 at 19:00 UTC",
+  "captured": "2026-12-22 at 16:44 UTC",
   "edges": [
     {
       "from": "8621379f-c4bc-4740-9041-2f25a1527ee2",
@@ -7160,6 +7160,66 @@
     {
       "from": "ce8bb71a-2257-461b-bc68-84f88fa0d5ac",
       "to": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "match": "uuid"
+    },
+    {
+      "from": "de99aa8c-4d76-494c-b5e1-9384fd325d2b",
+      "to": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "match": "uuid"
+    },
+    {
+      "from": "de99aa8c-4d76-494c-b5e1-9384fd325d2b",
+      "to": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "match": "short"
+    },
+    {
+      "from": "de99aa8c-4d76-494c-b5e1-9384fd325d2b",
+      "to": "661eb2a3-9376-45a7-a04d-acceb2b6836f",
+      "match": "short"
+    },
+    {
+      "from": "de99aa8c-4d76-494c-b5e1-9384fd325d2b",
+      "to": "f0068157-6714-4263-ac52-662a848f2a57",
+      "match": "short"
+    },
+    {
+      "from": "de99aa8c-4d76-494c-b5e1-9384fd325d2b",
+      "to": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "match": "short"
+    },
+    {
+      "from": "de99aa8c-4d76-494c-b5e1-9384fd325d2b",
+      "to": "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78",
+      "match": "short"
+    },
+    {
+      "from": "de99aa8c-4d76-494c-b5e1-9384fd325d2b",
+      "to": "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+      "match": "short"
+    },
+    {
+      "from": "de99aa8c-4d76-494c-b5e1-9384fd325d2b",
+      "to": "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "match": "short"
+    },
+    {
+      "from": "de99aa8c-4d76-494c-b5e1-9384fd325d2b",
+      "to": "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "match": "short"
+    },
+    {
+      "from": "de99aa8c-4d76-494c-b5e1-9384fd325d2b",
+      "to": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "match": "short"
+    },
+    {
+      "from": "df6c854c-69f0-4da4-bb78-661126579628",
+      "to": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "match": "uuid"
+    },
+    {
+      "from": "93797541-ce20-419e-bb10-0153f40bbfcf",
+      "to": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
       "match": "uuid"
     }
   ]

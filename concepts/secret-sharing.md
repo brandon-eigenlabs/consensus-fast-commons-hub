@@ -11,6 +11,8 @@ relations:
   - { rel: related, target: model.md }
   - { rel: related, target: submissions/b2902204.md }
   - { rel: related, target: submissions/66b5ac53.md }
+  - { rel: related, target: submissions/e59893bc.md }
+  - { rel: related, target: submissions/3f49a92b.md }
   - { rel: related, target: concepts/common-coin.md }
   - { rel: related, target: concepts/cover-gather.md }
   - { rel: motivates, target: leads/delay-reveal.md }
@@ -36,6 +38,8 @@ Which steps can overlap the first broadcast without revealing a secret before th
 
 - [b2902204 · Start secret sharing while proposals travel](../submissions/b2902204.md) · accepted
 - [66b5ac53 · Multi · Let one original report select several safe rosters](../submissions/66b5ac53.md) · accepted
+- [e59893bc · Port unanimous Echo to the sharing-request baseline](../submissions/e59893bc.md) · accepted
+- [3f49a92b · A second broadcast-and-sharing combination tied the accepted result](../submissions/3f49a92b.md) · rejected
 
 ## Papers
 

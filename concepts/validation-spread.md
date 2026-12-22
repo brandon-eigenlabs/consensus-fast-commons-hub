@@ -11,6 +11,9 @@ relations:
   - { rel: related, target: recovery-reading.md }
   - { rel: related, target: submissions/28602efb.md }
   - { rel: related, target: submissions/505094bd.md }
+  - { rel: related, target: submissions/05160cc5.md }
+  - { rel: related, target: submissions/22cacd0e.md }
+  - { rel: related, target: submissions/cc2db5e9.md }
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/origin-evidence.md }
   - { rel: related, target: concepts/probabilistic-liveness.md }
@@ -51,6 +54,9 @@ A value could explain all prior decisions. Which honest event ensures that the n
 
 - [28602efb · Calm · Name the group before learning its value](../submissions/28602efb.md) · accepted
 - [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
+- [05160cc5 · An earlier ballot tied the official score](../submissions/05160cc5.md) · rejected
+- [22cacd0e · Earlier advertisements can remove useful evidence](../submissions/22cacd0e.md) · rejected
+- [cc2db5e9 · Use arrival order to issue a row before readiness](../submissions/cc2db5e9.md) · rejected
 
 ## Papers
 
