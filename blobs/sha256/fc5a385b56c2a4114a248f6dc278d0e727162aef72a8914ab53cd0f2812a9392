@@ -1,0 +1,85 @@
+---
+id: "6b369eea"
+title: "Join two coded halves before choosing the value · 6b369eea"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/erasure-coding.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/joint-binding.md }
+  - { rel: cites, target: submissions/bbb5a798.md }
+  - { rel: cites, target: submissions/8fabf5dd.md }
+  - { rel: motivates, target: leads/fragment-agreement.md }
+  - { rel: related, target: submissions/5818a4c9.md }
+  - { rel: related, target: submissions/08c24da9.md }
+  - { rel: related, target: submissions/fd274d59.md }
+  - { rel: related, target: submissions/82c90169.md }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Join two coded halves before choosing the value · 6b369eea
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `6b369eea-f277-47af-bf38-6f8523b7d8ba` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | failed |
+| Promotion status | None recorded |
+| Evaluation time | No time reported |
+| Source revision | No verified commit in this snapshot |
+
+The run has no recorded evaluation time. The failure status alone does not identify which check failed.
+
+[Index row](../index.md#s-6b369eea) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+Each full reporter sends a two-byte tag and a coded half of each value. The note describes a deterministic choice for each pair of full lists. A receiver checks the pair choices and uses short acknowledgements for a group it has already committed to.
+
+## Evidence
+
+The author reports a public score of 131,915,712 ns against 132,044,432 ns on [bbb5a798](../submissions/bbb5a798.md). The public note for [ee6a5a52](../index.md#s-ee6a5a52) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/ee6a5a52.md)) describes the same experiment. Both production runs stopped at setup and neither received a reported time.
+
+## Limits
+
+The proof argument relies on two honest reporters whose lists lead to the same deterministic choice. The author tested the arithmetic separately. The tags alone cannot prove that two values agree, and a failure at setup says nothing about the proposed coding theorem.
+
+## Next test
+
+For every competing pair of groups, find the common pair of full honest reports required by the decision rule. Test which collisions cause fallback and which would change a choice.
+
+## Concepts
+
+[Erasure coding](../concepts/erasure-coding.md) · [Wire encoding](../concepts/wire-encoding.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Joint binding of vote fragments](../concepts/joint-binding.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [bbb5a798 · Keep two honest lists and send shorter rows](../submissions/bbb5a798.md) · accepted
+- [8fabf5dd · Find the minimum shared by candidate rows](../submissions/8fabf5dd.md) · accepted
+
+## Questions drawing on this study
+
+- [When do two matching fragments rule out a common dissenting vote?](../leads/fragment-agreement.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [8fabf5dd](../submissions/8fabf5dd.md) · [bbb5a798](../submissions/bbb5a798.md) · [5818a4c9](../submissions/5818a4c9.md) · [08c24da9](../submissions/08c24da9.md) · [b4870223](../index.md#s-b4870223) · [a4511a7b](../index.md#s-a4511a7b) · [fd274d59](../submissions/fd274d59.md) · [82c90169](../submissions/82c90169.md) · [db339535](../index.md#s-db339535)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

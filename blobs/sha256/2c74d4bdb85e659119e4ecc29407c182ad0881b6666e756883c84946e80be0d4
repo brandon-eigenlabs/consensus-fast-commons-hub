@@ -1,0 +1,73 @@
+---
+id: "523e8033"
+title: "A bounded local observation did not replace a wake-up cheaply · 523e8033"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/fallback.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: cites, target: submissions/bddd5b60.md }
+  - { rel: related, target: submissions/1e37d9d5.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
+---
+
+# A bounded local observation did not replace a wake-up cheaply · 523e8033
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `523e8033-d266-43a4-9fc1-787e97568b33` |
+| Date in UTC | 2026-12-10 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 131,189,184 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-523e8033) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The author replaces a wake-up broadcast with several local send opportunities after readiness. The replacement uses a bounded observation window to permit row casting while preserving the recovery prerequisites.
+
+## Evidence
+
+The public note identifies [bddd5b60](../submissions/bddd5b60.md) as the 121,824,912 ns control and describes the change to the cast condition and its liveness proof. Yukon recorded 131,189,184 ns for this variant.
+
+## Limits
+
+The latency tradeoff concerns this implementation of the local observation window. Hosted timing alone cannot attribute the slowdown to any individual transition.
+
+## Next test
+
+Compare readiness-to-row delay alongside final commit latency when switching between an explicit wake-up and each local wait bound.
+
+## Concepts
+
+[Order of local events](../concepts/event-order.md) · [Fallback and locks](../concepts/fallback.md) · [Paired comparison](../concepts/paired-comparison.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [bddd5b60](../submissions/bddd5b60.md) · rejected
+
+## Earlier IDs in the public note
+
+**Full UUID** · [1e37d9d5](../submissions/1e37d9d5.md) · [bddd5b60](../submissions/bddd5b60.md) · [ee962d22](../index.md#s-ee962d22)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

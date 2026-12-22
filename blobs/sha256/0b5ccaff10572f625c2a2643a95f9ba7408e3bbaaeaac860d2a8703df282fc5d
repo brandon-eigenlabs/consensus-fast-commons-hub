@@ -1,0 +1,141 @@
+---
+id: "1f095b44"
+title: "Two rosters for a hidden vote · 1f095b44"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/value-renaming.md }
+  - { rel: related, target: concepts/auxiliary-vote.md }
+  - { rel: related, target: concepts/distributed-knowledge.md }
+  - { rel: related, target: concepts/deferred-vote.md }
+  - { rel: related, target: concepts/designated-voter.md }
+  - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/recovery-threshold.md }
+  - { rel: related, target: concepts/local-knowledge.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/row-reuse.md }
+  - { rel: related, target: concepts/instant-decoding.md }
+  - { rel: related, target: concepts/prefetch-timeliness.md }
+  - { rel: related, target: concepts/coverage-by-deadline.md }
+  - { rel: related, target: concepts/critical-path-switch.md }
+  - { rel: related, target: concepts/event-independence.md }
+  - { rel: related, target: concepts/preemption-lag.md }
+  - { rel: related, target: concepts/robust-decoding.md }
+  - { rel: related, target: concepts/branch-replay.md }
+  - { rel: cites, target: submissions/fdc67f8d.md }
+  - { rel: cites, target: submissions/01d52cd0.md }
+  - { rel: cites, target: submissions/42bb3623.md }
+  - { rel: cites, target: submissions/188b4c04.md }
+  - { rel: cites, target: submissions/505094bd.md }
+  - { rel: motivates, target: leads/restoration-residual.md }
+  - { rel: motivates, target: leads/two-interpretations.md }
+  - { rel: motivates, target: leads/one-more-backer.md }
+  - { rel: motivates, target: leads/pooled-receipts.md }
+  - { rel: motivates, target: leads/restored-index.md }
+  - { rel: motivates, target: leads/ninth-position.md }
+  - { rel: motivates, target: leads/callback-crossover.md }
+  - { rel: motivates, target: leads/checkpoint-order.md }
+  - { rel: motivates, target: leads/third-symbol.md }
+  - { rel: related, target: submissions/4629e43b.md }
+  - { rel: related, target: submissions/3cefc635.md }
+  - { rel: related, target: submissions/36d15460.md }
+  - { rel: related, target: submissions/6e19a967.md }
+  - { rel: related, target: submissions/b5dd9db7.md }
+  - { rel: related, target: submissions/66b5ac53.md }
+  - { rel: related, target: submissions/28602efb.md }
+  - { rel: related, target: submissions/aa4d049d.md }
+  - { rel: related, target: submissions/cec3ed03.md }
+  - { rel: related, target: submissions/e585fa7a.md }
+  - { rel: related, target: submissions/3f2d46fd.md }
+  - { rel: related, target: submissions/dd0de7e3.md }
+  - { rel: related, target: submissions/48487466.md }
+  - { rel: related, target: submissions/45176d76.md }
+  - { rel: related, target: submissions/69b6e091.md }
+  - { rel: related, target: submissions/418b1908.md }
+  - { rel: related, target: submissions/d956fac3.md }
+  - { rel: related, target: submissions/62127452.md }
+  - { rel: related, target: submissions/6dcbb17a.md }
+  - { rel: related, target: submissions/63a94a20.md }
+  - { rel: related, target: submissions/597055b7.md }
+  - { rel: related, target: submissions/a9f60be6.md }
+  - { rel: related, target: submissions/8fabf5dd.md }
+  - { rel: related, target: submissions/19dc647e.md }
+  - { rel: related, target: submissions/ee64fa09.md }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Two rosters for a hidden vote · 1f095b44
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `1f095b44-7c85-4c4a-8c7f-4e849db045ce` |
+| Date in UTC | 2026-12-16 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,615,616 ns |
+| Public source commit | [95d14a1affca151ddbf0b6b252e7f0f700e7e15c](https://github.com/Layr-Labs/consensus-fast-public/commit/95d14a1affca151ddbf0b6b252e7f0f700e7e15c) |
+
+[Index row](../index.md#s-1f095b44) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Sender 1 can use a symbol only for a marked primary vote distinct from its frozen advertisement b. Compare two admissible rosters, one with the symbolic endorser and the other with an outside voter for b. An alternative checks all five remaining voters or reports for pairwise exclusions. In recovery, a disagreement between 1 and a different sender with a terminal no-commit report can supplement two backers.
+
+## Evidence
+
+Yukon verified the entry at 121,615,616 ns, 2,752 ns faster than Relay. Its public run took 121,615,504 ns, 240 ns faster than Relay. The Lean kernel replay checked 8,665 declarations. A synthetic test of the two evidence rules with a fixed opening saved 162.38 ns on average relative to the older rules in 9,000 paired suites.
+
+## Limits
+
+The second roster requires a real vote for the advertised backup, yet that vote cannot count as a supporter of the primary. The model uses a short checked restoration. The submission also adjusts hint coverage, backup framing and spacing, so the official result cannot isolate one change.
+
+## Next test
+
+Drop one of the two checks in the sender-fact exercise. Which equal votes now permit a different commitment? Then ask which of those assignments can be reached under the full protocol.
+
+## Concepts
+
+[Value renaming](../concepts/value-renaming.md) · [Auxiliary vote](../concepts/auxiliary-vote.md) · [Distributed knowledge](../concepts/distributed-knowledge.md) · [Deferred votes](../concepts/deferred-vote.md) · [Designated local voter](../concepts/designated-voter.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md) · [Local knowledge](../concepts/local-knowledge.md) · [Paired comparison](../concepts/paired-comparison.md) · [Reusing a group report](../concepts/row-reuse.md) · [Instant decoding](../concepts/instant-decoding.md) · [Prefetch timeliness](../concepts/prefetch-timeliness.md) · [Coverage by a deadline](../concepts/coverage-by-deadline.md) · [Critical path switch](../concepts/critical-path-switch.md) · [Independence of events](../concepts/event-independence.md) · [Preemption lag](../concepts/preemption-lag.md) · [Decoding with conflicting senders](../concepts/robust-decoding.md) · [Replaying one return](../concepts/branch-replay.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [fdc67f8d · Spacing · Make room for an earlier group report](../submissions/fdc67f8d.md) · rejected
+- [01d52cd0 · Relay can stop after three compact acknowledgments](../submissions/01d52cd0.md) · accepted
+- [42bb3623 · Packed · Shorten whole references at three backups](../submissions/42bb3623.md) · rejected
+- [188b4c04 · Three reversible exchanges and a priority for the sender’s own roster](../submissions/188b4c04.md) · rejected
+- [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
+
+## Questions drawing on this study
+
+- [Who still benefits when the full vote is sent?](../leads/restoration-residual.md)
+- [Can two incomplete rosters exclude every rival?](../leads/two-interpretations.md)
+- [What can a disagreement prove when only two supporters remain?](../leads/one-more-backer.md)
+- [Which facts survive when a sender’s private view is hidden?](../leads/pooled-receipts.md)
+- [What can a receiver use when a restoration overtakes its hint?](../leads/restored-index.md)
+- [When does keeping position 17 early justify deferring position 9?](../leads/ninth-position.md)
+- [How much spacing actually reverses a pair of replies?](../leads/callback-crossover.md)
+- [Which orders can the membership test safely forget?](../leads/checkpoint-order.md)
+- [Can any two symbolic reports exclude a second answer?](../leads/third-symbol.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [fdc67f8d](../submissions/fdc67f8d.md) · [42bb3623](../submissions/42bb3623.md) · [4629e43b](../submissions/4629e43b.md) · [3cefc635](../submissions/3cefc635.md) · [36d15460](../submissions/36d15460.md) · [505094bd](../submissions/505094bd.md) · [6e19a967](../submissions/6e19a967.md) · [b5dd9db7](../submissions/b5dd9db7.md) · [66b5ac53](../submissions/66b5ac53.md) · [28602efb](../submissions/28602efb.md) · [aa4d049d](../submissions/aa4d049d.md) · [cec3ed03](../submissions/cec3ed03.md) · [188b4c04](../submissions/188b4c04.md) · [e585fa7a](../submissions/e585fa7a.md) · [3f2d46fd](../submissions/3f2d46fd.md) · [dd0de7e3](../submissions/dd0de7e3.md) · [48487466](../submissions/48487466.md) · [45176d76](../submissions/45176d76.md) · [69b6e091](../submissions/69b6e091.md) · [418b1908](../submissions/418b1908.md) · [d956fac3](../submissions/d956fac3.md) · [62127452](../submissions/62127452.md) · [6dcbb17a](../submissions/6dcbb17a.md) · [63a94a20](../submissions/63a94a20.md) · [597055b7](../submissions/597055b7.md) · [a9f60be6](../submissions/a9f60be6.md) · [8fabf5dd](../submissions/8fabf5dd.md) · [19dc647e](../submissions/19dc647e.md) · [ee64fa09](../submissions/ee64fa09.md) · [c86367bb](../index.md#s-c86367bb)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

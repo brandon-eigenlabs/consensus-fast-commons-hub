@@ -1,0 +1,142 @@
+---
+id: "01d52cd0"
+title: "Relay can stop after three compact acknowledgments · 01d52cd0"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/implicit-evidence.md }
+  - { rel: related, target: concepts/ack-binding.md }
+  - { rel: related, target: concepts/backup-switch.md }
+  - { rel: related, target: concepts/relay-threshold.md }
+  - { rel: related, target: concepts/supporting-group.md }
+  - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/receipt-evidence.md }
+  - { rel: related, target: concepts/designated-voter.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/performance-profile.md }
+  - { rel: related, target: concepts/delayed-replica.md }
+  - { rel: related, target: concepts/distributed-knowledge.md }
+  - { rel: related, target: concepts/auxiliary-vote.md }
+  - { rel: related, target: concepts/instant-decoding.md }
+  - { rel: related, target: concepts/preemption-lag.md }
+  - { rel: related, target: concepts/branch-replay.md }
+  - { rel: cites, target: submissions/3cefc635.md }
+  - { rel: cites, target: submissions/4629e43b.md }
+  - { rel: cites, target: submissions/36d15460.md }
+  - { rel: cites, target: submissions/505094bd.md }
+  - { rel: motivates, target: leads/hint-coupling.md }
+  - { rel: motivates, target: leads/identify-relay.md }
+  - { rel: motivates, target: leads/send-after-return.md }
+  - { rel: motivates, target: leads/packet-order.md }
+  - { rel: motivates, target: leads/rare-losses.md }
+  - { rel: motivates, target: leads/restoration-residual.md }
+  - { rel: motivates, target: leads/one-more-backer.md }
+  - { rel: motivates, target: leads/pooled-receipts.md }
+  - { rel: motivates, target: leads/restored-index.md }
+  - { rel: motivates, target: leads/callback-crossover.md }
+  - { rel: motivates, target: leads/checkpoint-order.md }
+  - { rel: motivates, target: leads/middle-branch.md }
+  - { rel: related, target: submissions/b5dd9db7.md }
+  - { rel: related, target: submissions/66b5ac53.md }
+  - { rel: related, target: submissions/28602efb.md }
+  - { rel: related, target: submissions/6e19a967.md }
+  - { rel: related, target: submissions/e585fa7a.md }
+  - { rel: related, target: submissions/3f2d46fd.md }
+  - { rel: related, target: submissions/dd0de7e3.md }
+  - { rel: related, target: submissions/48487466.md }
+  - { rel: related, target: submissions/45176d76.md }
+  - { rel: related, target: submissions/69b6e091.md }
+  - { rel: related, target: submissions/418b1908.md }
+  - { rel: related, target: submissions/d956fac3.md }
+  - { rel: related, target: submissions/6dcbb17a.md }
+  - { rel: related, target: submissions/63a94a20.md }
+  - { rel: related, target: submissions/597055b7.md }
+  - { rel: related, target: submissions/a9f60be6.md }
+  - { rel: related, target: submissions/8fabf5dd.md }
+  - { rel: related, target: submissions/19dc647e.md }
+  - { rel: related, target: submissions/ee64fa09.md }
+  - { rel: related, target: submissions/cec3ed03.md }
+  - { rel: related, target: submissions/62127452.md }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Relay can stop after three compact acknowledgments · 01d52cd0
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,618,368 ns |
+| Public source commit | [cd346d0fefbed6ef1473267993d69f0ccf7a0024](https://github.com/Layr-Labs/consensus-fast-public/commit/cd346d0fefbed6ef1473267993d69f0ccf7a0024) |
+
+[Index row](../index.md#s-01d52cd0) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+A voter that changed to x after an unmarked choice still needs four marked votes for x. Three compact acknowledgments from these four can suffice. An honest marked sender uses the short acknowledgment only after seeing a direct positive from 0 and a mark or symbol from 1. Raw support during recovery also needs a full report of no commitment.
+
+## Evidence
+
+Yukon verified this entry at 121,618,368 ns, 64 ns faster than Triangle. The relay alone lowered the paired model mean by 41.03 ns in 4,200 synthetic suites. The full entry also incorporates Witness, moves an early group report and changes two hint schedules.
+
+## Limits
+
+The relay need not save time on the last honest decision. The model assumes nominal arrivals of the primary’s advertisement and vote, and omits general recovery. The proof also needs the acknowledgment issuer’s matching vote and mark.
+
+## Next test
+
+Compare the case where a different honest sender attests to each of the two observations. Track which conflicting recovery reports force both primary participants to be honest.
+
+## Concepts
+
+[Evidence from a sender’s choice of message](../concepts/implicit-evidence.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Supporting group](../concepts/supporting-group.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Designated local voter](../concepts/designated-voter.md) · [Hint streams](../concepts/hint-streaming.md) · [Paired comparison](../concepts/paired-comparison.md) · [Performance profile](../concepts/performance-profile.md) · [Delayed replication](../concepts/delayed-replica.md) · [Distributed knowledge](../concepts/distributed-knowledge.md) · [Auxiliary vote](../concepts/auxiliary-vote.md) · [Instant decoding](../concepts/instant-decoding.md) · [Preemption lag](../concepts/preemption-lag.md) · [Replaying one return](../concepts/branch-replay.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
+- [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
+- [36d15460 · Count a deferred vote when the group omits the primary](../submissions/36d15460.md) · rejected
+- [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
+
+## Questions drawing on this study
+
+- [Can two faster hint schedules slow each other down?](../leads/hint-coupling.md)
+- [Must a receiver identify the honest relay?](../leads/identify-relay.md)
+- [Which disclosures can a slower participant still obtain after a fast return?](../leads/send-after-return.md)
+- [When can a shorter vote delay agreement?](../leads/packet-order.md)
+- [How much can a higher win count hide?](../leads/rare-losses.md)
+- [Who still benefits when the full vote is sent?](../leads/restoration-residual.md)
+- [What can a disagreement prove when only two supporters remain?](../leads/one-more-backer.md)
+- [Which facts survive when a sender’s private view is hidden?](../leads/pooled-receipts.md)
+- [What can a receiver use when a restoration overtakes its hint?](../leads/restored-index.md)
+- [How much spacing actually reverses a pair of replies?](../leads/callback-crossover.md)
+- [Which orders can the membership test safely forget?](../leads/checkpoint-order.md)
+- [Can one recovery return be replayed on both sides?](../leads/middle-branch.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [6e19a967](../submissions/6e19a967.md)
+
+**Eight-character reference** · [4629e43b](../submissions/4629e43b.md) · [3cefc635](../submissions/3cefc635.md) · [36d15460](../submissions/36d15460.md) · [505094bd](../submissions/505094bd.md) · [b5dd9db7](../submissions/b5dd9db7.md) · [66b5ac53](../submissions/66b5ac53.md) · [28602efb](../submissions/28602efb.md) · [e585fa7a](../submissions/e585fa7a.md) · [3f2d46fd](../submissions/3f2d46fd.md) · [dd0de7e3](../submissions/dd0de7e3.md) · [48487466](../submissions/48487466.md) · [45176d76](../submissions/45176d76.md) · [69b6e091](../submissions/69b6e091.md) · [418b1908](../submissions/418b1908.md) · [d956fac3](../submissions/d956fac3.md) · [6dcbb17a](../submissions/6dcbb17a.md) · [63a94a20](../submissions/63a94a20.md) · [597055b7](../submissions/597055b7.md) · [a9f60be6](../submissions/a9f60be6.md) · [8fabf5dd](../submissions/8fabf5dd.md) · [19dc647e](../submissions/19dc647e.md) · [ee64fa09](../submissions/ee64fa09.md) · [c86367bb](../index.md#s-c86367bb) · [cec3ed03](../submissions/cec3ed03.md) · [62127452](../submissions/62127452.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

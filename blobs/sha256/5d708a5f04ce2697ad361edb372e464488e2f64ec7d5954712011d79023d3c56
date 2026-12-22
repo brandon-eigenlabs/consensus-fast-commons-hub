@@ -1,0 +1,84 @@
+---
+id: "b94e35c4"
+title: "Use early-vote evidence and avoid a separate wait · b94e35c4"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["c3c00379"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/early-stopping.md }
+  - { rel: related, target: concepts/decision-conditions.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: motivates, target: leads/silent-witness.md }
+  - { rel: related, target: submissions/5f1f4099.md }
+  - { rel: related, target: submissions/82c90169.md }
+  - { rel: related, target: submissions/fd274d59.md }
+  - { rel: related, target: submissions/5f1975e5.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+---
+
+# Use early-vote evidence and avoid a separate wait · b94e35c4
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `b94e35c4-e8f5-4d90-a2c5-adb8c146c557` |
+| Date in UTC | 2026-12-08 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 141,791,376 ns |
+| Public source commit | [2d5c36b49ac2f80f6de0ec28a7f6de01243e1b7f](https://github.com/Layr-Labs/consensus-fast-public/commit/2d5c36b49ac2f80f6de0ec28a7f6de01243e1b7f) |
+
+[Index row](../index.md#s-b94e35c4) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+The note reports two changes on the same base. A candidate can follow a quorum of matching early votes, and a missing first input can avoid a wait for locally sent traffic to return. The changes affect different decisions in the send sequence.
+
+## Evidence
+
+The pinned Das.lean at 2d5c36b4 contains early-vote quorum logic and Node.candInput, around lines 1667 and 1829. The note reports separate variants on 3d3d19c8. The edition records 141,791,376 ns for the accepted combined revision.
+
+## Limits
+
+The reported variant measurements used an earlier base, while the official score covers the combined revision. Neither shows how the two effects combine on every arrival order.
+
+## Next test
+
+Run a four-way ablation on one starting tree and separate late candidate formation from the wait for a returning local message.
+
+## Concepts
+
+[Early deciding and early stopping](../concepts/early-stopping.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Order of local events](../concepts/event-order.md) · [Paired comparison](../concepts/paired-comparison.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [c3c00379](../index.md#s-c3c00379) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/c3c00379.md)) · accepted
+
+## Questions drawing on this study
+
+- [Can a single target finish after two exchanges if two other parties withhold?](../leads/silent-witness.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [c3c00379](../index.md#s-c3c00379) · [336fd5c5](../index.md#s-336fd5c5) · [a1ca5569](../index.md#s-a1ca5569) · [5f1f4099](../submissions/5f1f4099.md) · [82c90169](../submissions/82c90169.md) · [fd274d59](../submissions/fd274d59.md) · [5f1975e5](../submissions/5f1975e5.md) · [7f7ed7cc](../index.md#s-7f7ed7cc)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

@@ -1,0 +1,57 @@
+---
+id: "a91bee44"
+title: "One fewer row byte tied the scored comparison · a91bee44"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/causal-paths.md }
+---
+
+# One fewer row byte tied the scored comparison · a91bee44
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `a91bee44-253a-4290-b657-f4b0db25bba1` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 132,173,712 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-a91bee44) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The note drops the separate length field when a nonempty singleton value occupies the rest of the row frame. Empty rows remain distinguishable because their suffix is empty.
+
+## Evidence
+
+The note gives a worked layout of 76 bytes before and 75 after for one 64-byte value and five one-byte participant IDs. Yukon recorded 132,173,712 ns, equal to the compared accepted [b4870223](../index.md#s-b4870223) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/b4870223.md)) record.
+
+## Limits
+
+The byte example describes the note's representation. The official tie cannot reveal which evaluated rows used that form or whether one was on the critical path.
+
+## Next test
+
+Count the singleton rows on matched executions and pair the encoded byte counts with their actual send and handling order.
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md) · [Causal paths](../concepts/causal-paths.md)
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

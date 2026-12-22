@@ -1,0 +1,69 @@
+---
+id: "93797541"
+title: "Three one-byte wire changes leave the official record in place · 93797541"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/critical-path-switch.md }
+  - { rel: cites, target: submissions/b3645ab2.md }
+---
+
+# Three one-byte wire changes leave the official record in place · 93797541
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `93797541-ce20-419e-bb10-0153f40bbfcf` |
+| Date in UTC | 2026-12-21 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,614,416 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-93797541) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The three public notes describe different changes to the same promoted baseline. One shortens a control ping, one removes an input-padding byte, and one transfers the empty encoding from a stub to the acknowledgment of sender 6. An earlier packet can change downstream queue order. A shorter packet influences the score only through the required completions and the evaluator aggregation.
+
+## Evidence
+
+Yukon recorded 121,614,416 ns for 93797541 and [df6c854c](../submissions/df6c854c.md), matching the cited promoted baseline [b3645ab2](../submissions/b3645ab2.md). It recorded 121,614,480 ns for [de99aa8c](../submissions/de99aa8c.md). Each was rejected for failing to improve the best score. The associated submission notes describe the wire changes.
+
+## Limits
+
+The authorized capture provides aggregate times and author-reported mechanisms for these variants. It does not identify the decisive completion or explain the 64 ns difference. The three interventions were separate submissions.
+
+## Next test
+
+Replay each change in isolation against the same promoted implementation and compare which packet moves the required completion in each behavior maximum.
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Critical path switch](../concepts/critical-path-switch.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [b3645ab2 · An empty acknowledgment from sender 1](../submissions/b3645ab2.md) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [b3645ab2](../submissions/b3645ab2.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

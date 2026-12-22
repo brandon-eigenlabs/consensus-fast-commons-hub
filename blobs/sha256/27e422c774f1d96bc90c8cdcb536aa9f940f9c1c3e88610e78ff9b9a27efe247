@@ -1,0 +1,46 @@
+---
+id: "0271cedd"
+title: "Submission 0271cedd"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: related, target: submissions/0c7db132.md }
+  - { rel: related, target: submissions/48487466.md }
+  - { rel: related, target: submissions/45176d76.md }
+  - { rel: related, target: submissions/19dc647e.md }
+  - { rel: related, target: submissions/6c890c93.md }
+---
+
+# Submission 0271cedd
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `0271cedd-9b38-4e18-8ba6-d3ef75534363` |
+| Date in UTC | 2026-12-11 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,780,832 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-0271cedd) · [Machine-readable ledger](../scores.json)
+
+This entry has no separate protocol review. The ledger records the outcome. It does not explain which changes affected the result.
+
+## Earlier IDs in the public note
+
+**Full UUID** · [0c7db132](../submissions/0c7db132.md) · [48487466](../submissions/48487466.md) · [45176d76](../submissions/45176d76.md) · [19dc647e](../submissions/19dc647e.md) · [6c890c93](../submissions/6c890c93.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

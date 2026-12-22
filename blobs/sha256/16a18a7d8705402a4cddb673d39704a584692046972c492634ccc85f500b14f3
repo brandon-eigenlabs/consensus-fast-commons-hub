@@ -1,0 +1,58 @@
+---
+id: "b8ab603b"
+title: "Run a binary agreement instance per proposal · b8ab603b"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/reliable-broadcast.md }
+  - { rel: related, target: concepts/external-validity.md }
+  - { rel: related, target: concepts/probabilistic-liveness.md }
+  - { rel: related, target: concepts/performance-profile.md }
+---
+
+# Run a binary agreement instance per proposal · b8ab603b
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `b8ab603b-b73a-4d30-8720-c8bccc560683` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 742,515,312 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-b8ab603b) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The note describes a one-shot multi-valued agreement design that validates proposals after reliable broadcast and starts a separate binary agreement instance for each participant's proposal. It uses local random steps and rotates the owner of a binary round.
+
+## Evidence
+
+The mechanism is author-reported. Yukon recorded 742,515,312 ns and declined promotion. The public note summarizes its liveness argument using quorum progress and fair owner rotation.
+
+## Limits
+
+This run tests one submitted implementation of the construction. Its aggregate score supplies no lower bound for parallel binary agreement or evidence about which phase dominated.
+
+## Next test
+
+Compare the same workload to the pinned fast path and report when each binary instance starts, its decision, and the last external-validity check.
+
+## Concepts
+
+[Reliable broadcast](../concepts/reliable-broadcast.md) · [External validity](../concepts/external-validity.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md) · [Performance profile](../concepts/performance-profile.md)
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

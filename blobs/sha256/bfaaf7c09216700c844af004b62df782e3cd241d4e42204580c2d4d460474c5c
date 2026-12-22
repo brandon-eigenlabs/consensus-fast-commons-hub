@@ -1,0 +1,70 @@
+---
+id: "030b0ad4"
+title: "Vote by reference to a pre-streamed chunk · 030b0ad4"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: cites, target: submissions/1a6291d8.md }
+---
+
+# Vote by reference to a pre-streamed chunk · 030b0ad4
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `030b0ad4-70e8-4ff8-88c3-9ffc3ccf3abe` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,825,200 ns |
+| Public source commit | [6bd5be7b632c2bd9acc0fbe9d20566fc70fc66d7](https://github.com/Layr-Labs/consensus-fast-public/commit/6bd5be7b632c2bd9acc0fbe9d20566fc70fc66d7) |
+
+[Index row](../index.md#s-030b0ad4) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+A short vote names a candidate by its position in an earlier indexed chunk. If the vote arrives first, the receiver stores its reference. If the chunk arrives first, the receiver can resolve the vote on receipt. Both paths associate the reference with the authenticated sender.
+
+## Evidence
+
+The digest-matched revision 6bd5be7b adds encodeChunkVote, Fast.recvChunkVote and Fast.recvPreRowChunk at lines 1344, 1644 and 1657 of submission/ConsensusCandidate/Specs/Das.lean. The official score was 121,825,200 ns versus 121,853,600 ns for [1a6291d8](../submissions/1a6291d8.md).
+
+## Limits
+
+The diff also changes which participants pre-stream and which value surrounds their early traffic. The 28,400 ns official difference belongs to the complete revision.
+
+## Next test
+
+Keep sender eligibility fixed, then ablate reference encoding while counting how often the vote or its chunk arrives first at the last deciding receiver.
+
+## Concepts
+
+[Hint streams](../concepts/hint-streaming.md) · [Order of local events](../concepts/event-order.md) · [Wire encoding](../concepts/wire-encoding.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [1a6291d8 · Pre-stream candidate chunks before the final row](../submissions/1a6291d8.md) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [1a6291d8](../submissions/1a6291d8.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

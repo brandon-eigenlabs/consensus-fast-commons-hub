@@ -1,0 +1,57 @@
+---
+id: "65002f8b"
+title: "Smaller roster gaps did not earn promotion · 65002f8b"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/quorum-families.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+---
+
+# Smaller roster gaps did not earn promotion · 65002f8b
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `65002f8b-b003-4f94-9151-130bf41254f4` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 132,330,688 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-65002f8b) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The note maps the ordered roster's small identifier gaps into a compact representation and falls back to a general representation when that form does not fit. The same roster must decode when it is followed by unrelated message bytes.
+
+## Evidence
+
+The note states a suffix-aware decoding obligation. Yukon measured 132,330,688 ns and rejected the submission for lack of improvement. The earlier accepted [a4511a7b](../index.md#s-a4511a7b) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/a4511a7b.md)) in the capture scored 132,331,168 ns.
+
+## Limits
+
+The earlier ledger value is a comparison only. The observed gate reflects the incumbent when Yukon judged this submission, and a candidate source has not been matched.
+
+## Next test
+
+Run both representations on the same revision with the same message order and count the affected roster fields on the measured critical path.
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Quorum families](../concepts/quorum-families.md) · [Paired comparison](../concepts/paired-comparison.md)
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

@@ -1,0 +1,74 @@
+---
+id: "4143e18a"
+title: "Longer hint coverage improves one maximum · 4143e18a"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["89ec983d"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/coverage-by-deadline.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/queue-headroom.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Longer hint coverage improves one maximum · 4143e18a
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `4143e18a-8919-40cf-8302-3b1dfbc11a08` |
+| Date in UTC | 2026-12-11 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,779,728 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-4143e18a) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The note delays closure of one last hint until more values have been validated, while preserving the payload cap and existing broadcasts. More values can then be referenced by a later row. The tradeoff is the cost of delaying the final chance to send those hints, even when the cap does not let the sender use all newly available values.
+
+## Evidence
+
+The public comparison in the note reports 121,780,128 ns for [89ec983d](../index.md#s-89ec983d) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/89ec983d.md)) and 121,777,104 ns for the candidate. A 15,120 ns reduction in the crash maximum accounts for the whole weighted gain. Across 84 executions, four improved, 64 tied and 16 slowed, with a largest reported slowdown of 79,440 ns. The hosted candidate was rejected at 121,779,728 ns versus the reference receipt of 121,778,448 ns.
+
+## Limits
+
+The public comparison is author-reported. The hosted ordering is observable, but it cannot identify which hidden placement erased the public advantage.
+
+## Next test
+
+For each sender, record when an additional validated value displaces row payload and whether closing the hint later changes the receiver that decides last.
+
+## Concepts
+
+[Coverage by a deadline](../concepts/coverage-by-deadline.md) · [Wire encoding](../concepts/wire-encoding.md) · [Queue headroom](../concepts/queue-headroom.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [89ec983d](../index.md#s-89ec983d) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/89ec983d.md)) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [89ec983d](../index.md#s-89ec983d)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

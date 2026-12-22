@@ -1,0 +1,69 @@
+---
+id: "1e8b1e07"
+title: "A smaller prefix helps decoys without moving the score · 1e8b1e07"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: cites, target: submissions/5818a4c9.md }
+---
+
+# A smaller prefix helps decoys without moving the score · 1e8b1e07
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `1e8b1e07-16b0-4c04-be33-dca98b916195` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 132,045,760 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-1e8b1e07) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The candidate halves the compact-row prefix width from eight bytes to four. The author reports that 10 of 84 public executions improved, 74 tied, and none regressed. The worst execution within each weighted behavior was unchanged.
+
+## Evidence
+
+The author reports a tied public aggregate of 132,004,064 ns. The Yukon ledger ties the candidate and [5818a4c9](../submissions/5818a4c9.md) at 132,045,760 ns.
+
+## Limits
+
+Neither result establishes that smaller prefixes are generally neutral. The public per-case measurements come from the submission note.
+
+## Next test
+
+Record which decoy sets the worst latency in each behavior before evaluating whether further prefix savings can affect the objective.
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Paired comparison](../concepts/paired-comparison.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [5818a4c9 · Mix full candidate lists with short prefixes](../submissions/5818a4c9.md) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [5818a4c9](../submissions/5818a4c9.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

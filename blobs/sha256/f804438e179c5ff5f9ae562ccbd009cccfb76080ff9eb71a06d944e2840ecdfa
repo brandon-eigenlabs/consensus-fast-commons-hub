@@ -1,0 +1,74 @@
+---
+id: "08c24da9"
+title: "Infer a shared row width from the remaining frame · 08c24da9"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["b4870223"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/row-reuse.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Infer a shared row width from the remaining frame · 08c24da9
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `08c24da9-e1d1-40f9-8294-89012368310d` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 132,168,864 ns |
+| Public source commit | [41313cb19d07e325b396d1c734c3d65c5396a3a7](https://github.com/Layr-Labs/consensus-fast-public/commit/41313cb19d07e325b396d1c734c3d65c5396a3a7) |
+
+[Index row](../index.md#s-08c24da9) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+The encoder marks a row with several equal-width nonempty values and sends the values without their individual lengths. The decoder infers the common width from the remaining length and count, then checks exact divisibility before decoding the members.
+
+## Evidence
+
+Das.lean at 41313cb1 around lines 1331–1359 shows rowValueWidth, encodeRowValues and decodeRowValues. The accepted score was 132,168,864 ns, against the declared predecessor [b4870223](../index.md#s-b4870223) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/b4870223.md)) at 132,173,712 ns.
+
+## Limits
+
+The compression is conditional on the encoding widths and the enclosing frame boundary. The score records the submitted revision, with no general timing guarantee for other value distributions.
+
+## Next test
+
+Count homogeneous rows and their saved bytes under paired mixed-width and equal-width workloads, then measure the effect on the critical receive queue.
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Reusing a group report](../concepts/row-reuse.md) · [Paired comparison](../concepts/paired-comparison.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [b4870223](../index.md#s-b4870223) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/b4870223.md)) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [b4870223](../index.md#s-b4870223)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

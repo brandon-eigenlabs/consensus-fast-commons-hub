@@ -1,0 +1,72 @@
+---
+id: "1a6291d8"
+title: "Pre-stream candidate chunks before the final row · 1a6291d8"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: cites, target: submissions/bbb5a798.md }
+  - { rel: cites, target: submissions/19dc647e.md }
+---
+
+# Pre-stream candidate chunks before the final row · 1a6291d8
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `1a6291d8-f5c7-415a-9488-55f545b584a2` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,853,600 ns |
+| Public source commit | [a68259bc5599dda714ad7a0b6b81912dff7e7be6](https://github.com/Layr-Labs/consensus-fast-public/commit/a68259bc5599dda714ad7a0b6b81912dff7e7be6) |
+
+[Index row](../index.md#s-1a6291d8) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+The sender publishes indexed chunks before it has a complete row. The final header identifies the quorum, references a number of chunks and carries the tail. The receiver tracks chunks and headers per sender so it can assemble a row across different arrival orders.
+
+## Evidence
+
+The matched revision a68259bc defines chunk and header storage, encodePreRow and encodeStreamRow in submission/ConsensusCandidate/Specs/Das.lean. Yukon accepted the bundle at 121,853,600 ns. The author separately reports 121,847,392 ns on the public profile.
+
+## Limits
+
+The revision also changes advertisements, votes and acknowledgments. The accepted score cannot isolate the benefit of streaming.
+
+## Next test
+
+Hold the advertisement and vote formats fixed and compare separate chunks with a single row, including a run in which the header arrives before the final chunk.
+
+## Concepts
+
+[Hint streams](../concepts/hint-streaming.md) · [Order of local events](../concepts/event-order.md) · [Wire encoding](../concepts/wire-encoding.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [bbb5a798 · Keep two honest lists and send shorter rows](../submissions/bbb5a798.md) · accepted
+- [19dc647e · Bring validated advertisements into the scored protocol](../submissions/19dc647e.md) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [bbb5a798](../submissions/bbb5a798.md) · [19dc647e](../submissions/19dc647e.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

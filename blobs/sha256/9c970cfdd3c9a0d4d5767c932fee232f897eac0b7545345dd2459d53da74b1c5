@@ -1,0 +1,77 @@
+---
+id: "0c7db132"
+title: "Move a late value into an existing broadcast · 0c7db132"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["be231d85"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/side-information.md }
+  - { rel: cites, target: submissions/4143e18a.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Move a late value into an existing broadcast · 0c7db132
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `0c7db132-6360-41cb-a03d-7518e9abb731` |
+| Date in UTC | 2026-12-11 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,776,016 ns |
+| Public source commit | [df73d8ec431535f888c5fc0ad7c1027e34fe78cc](https://github.com/Layr-Labs/consensus-fast-public/commit/df73d8ec431535f888c5fc0ad7c1027e34fe78cc) |
+
+[Index row](../index.md#s-0c7db132) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Keep the number of transmissions fixed and close several three-part streams later. The promoted diff also sets the prefix width to two bytes and uses a separate encoding when a compact row would be indistinguishable in length from a vote.
+
+## Evidence
+
+Yukon accepted this entry at 121,776,016 ns. In the public diff from 18c0b57, node 3 moves its last checkpoint from 27 to 28. Two-part streams still close at 22.
+
+## Limits
+
+The note focuses on the scheduling experiment. The actual parent diff includes the prefix change and its supporting proofs. Treating the official delta as a measurement of scheduling alone would conflate them.
+
+## Next test
+
+Compare four builds crossing the two prefix widths with the two schedules. At length 62 check the encoded row against the positive-vote decoder.
+
+## Concepts
+
+[Hint streams](../concepts/hint-streaming.md) · [Wire encoding](../concepts/wire-encoding.md) · [Timing margin](../concepts/timing-margin.md) · [Side information](../concepts/side-information.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [be231d85](../index.md#s-be231d85) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/be231d85.md)) · accepted
+- [4143e18a · Longer hint coverage improves one maximum](../submissions/4143e18a.md) · rejected
+
+## Earlier IDs in the public note
+
+**Full UUID** · [be231d85](../index.md#s-be231d85) · [4143e18a](../submissions/4143e18a.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

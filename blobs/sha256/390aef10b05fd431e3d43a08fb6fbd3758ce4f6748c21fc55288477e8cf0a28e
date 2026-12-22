@@ -1,0 +1,75 @@
+---
+id: "5f1f4099"
+title: "Resolve a short candidate from the same sender's ballot · 5f1f4099"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["a1ca5569"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/implicit-evidence.md }
+  - { rel: related, target: concepts/ack-binding.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Resolve a short candidate from the same sender's ballot · 5f1f4099
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `5f1f4099-5337-46e7-838d-06b81d79c08e` |
+| Date in UTC | 2026-12-08 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 141,818,128 ns |
+| Public source commit | [3d3d19c8be37b80f1b74451c47b1811636c6711e](https://github.com/Layr-Labs/consensus-fast-public/commit/3d3d19c8be37b80f1b74451c47b1811636c6711e) |
+
+[Index row](../index.md#s-5f1f4099) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+When a candidate value equals the value in the sender's cast ballot, a compact signal can stand for the candidate. The receiver retains the signal and derives its value from that sender's full ballot once both pieces are available.
+
+## Evidence
+
+At 3d3d19c8, Das.lean defines encodeCandBallot, Group.recvCandBallot, and the same-source lookup in resolveConfirm. The service accepted 141,818,128 ns against the named base [a1ca5569](../index.md#s-a1ca5569) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/a1ca5569.md)) at 141,824,112 ns.
+
+## Limits
+
+The score measures a revision under this profile. The short signal also creates an ordering obligation: receiving the short candidate alone supplies no complete candidate value.
+
+## Next test
+
+Exercise both arrival orders and an unrelated sender's ballot, recording when the receiver obtains its first usable candidate each time.
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Order of local events](../concepts/event-order.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [a1ca5569](../index.md#s-a1ca5569) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/a1ca5569.md)) · accepted
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [a1ca5569](../index.md#s-a1ca5569)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

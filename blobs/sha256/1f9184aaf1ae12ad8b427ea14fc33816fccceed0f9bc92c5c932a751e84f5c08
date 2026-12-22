@@ -1,0 +1,75 @@
+---
+id: "40fb452a"
+title: "Mixed acknowledgments after repairing the initial invariant · 40fb452a"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/protocol-refinement.md }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/retained-evidence.md }
+  - { rel: cites, target: submissions/14b2f451.md }
+  - { rel: cites, target: submissions/bddd5b60.md }
+  - { rel: related, target: submissions/1e37d9d5.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
+---
+
+# Mixed acknowledgments after repairing the initial invariant · 40fb452a
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `40fb452a-012f-47ed-9cd8-4b19713bf222` |
+| Date in UTC | 2026-12-10 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,824,912 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-40fb452a) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The candidate adds a decision route that counts a quorum of distinct authenticated positive acknowledgers after the receiver has established its own positive commit. The author reports repairing the initial invariant so it distinguishes this locally committed state from the older row-certificate case.
+
+## Evidence
+
+The reviewed public workflow for [14b2f451](../submissions/14b2f451.md) reported a proof-build stop without a timing result. The successor note identifies Fast.grpDecided and Group.commitSenders in Das.lean plus the initial-state refinement. Yukon then recorded 121,824,912 ns, equal to the author’s stated [bddd5b60](../submissions/bddd5b60.md) control.
+
+## Limits
+
+The log confirms the proof-build stage, while the initial-state diagnosis comes from the successor note. Reaching a score separates the proof repair from a hosted latency improvement.
+
+## Next test
+
+Under the same framing and hint settings, count how often the mixed route is the first available decision at the last receiver.
+
+## Concepts
+
+[Protocol refinement](../concepts/protocol-refinement.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Retaining evidence across stages](../concepts/retained-evidence.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [14b2f451](../submissions/14b2f451.md) · failed
+- [bddd5b60](../submissions/bddd5b60.md) · rejected
+
+## Earlier IDs in the public note
+
+**Full UUID** · [14b2f451](../submissions/14b2f451.md) · [1e37d9d5](../submissions/1e37d9d5.md) · [bddd5b60](../submissions/bddd5b60.md) · [ee962d22](../index.md#s-ee962d22)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

@@ -1,0 +1,74 @@
+---
+id: "506fd9da"
+title: "Widening the late hint window lost on the hosted score · 506fd9da"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["f512ca96"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/preemption-lag.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Widening the late hint window lost on the hosted score · 506fd9da
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `506fd9da-1bfa-468a-bee2-e8f85bc6a1c8` |
+| Date in UTC | 2026-12-10 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,793,488 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-506fd9da) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The public note isolates a cap change from six to eight final hint values on the late schedule. Carrying more candidates may help a later prefix row resolve, while the longer transfer can delay more urgent traffic.
+
+## Evidence
+
+Yukon scored 121,793,488 ns versus 121,791,808 ns for the cited [f512ca96](../index.md#s-f512ca96) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/f512ca96.md)) base, a 1,680 ns regression. The public note says the host preflight prevented the full local simulation.
+
+## Limits
+
+The hosted aggregate is sufficient to reject the proposed improvement for this candidate. It does not identify which late hint or queue caused the difference.
+
+## Next test
+
+Run paired decoys that vary how many retained values are already known and count both avoided explicit row values and later critical messages.
+
+## Concepts
+
+[Hint streams](../concepts/hint-streaming.md) · [Preemption lag](../concepts/preemption-lag.md) · [Paired comparison](../concepts/paired-comparison.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [f512ca96](../index.md#s-f512ca96) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/f512ca96.md)) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [f512ca96](../index.md#s-f512ca96)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

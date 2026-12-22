@@ -1,0 +1,75 @@
+---
+id: "bc736549"
+title: "Open fallback after a bounded vote-quorum window · bc736549"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["7f7ed7cc"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/fallback.md }
+  - { rel: related, target: concepts/queue-headroom.md }
+  - { rel: related, target: concepts/scheduling-anomaly.md }
+  - { rel: related, target: concepts/probabilistic-liveness.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Open fallback after a bounded vote-quorum window · bc736549
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `bc736549-cc5a-4c95-83ef-26fa1298684e` |
+| Date in UTC | 2026-12-08 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 141,997,072 ns |
+| Public source commit | [d9650a3543ee0991a767197efd4a381685c2e750](https://github.com/Layr-Labs/consensus-fast-public/commit/d9650a3543ee0991a767197efd4a381685c2e750) |
+
+[Index row](../index.md#s-bc736549) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+The implementation counts eligible sends only after the node has voted and observed an ordinary vote quorum. Fallback service starts after 50 of those sends, separating progress evidence from the scheduling budget.
+
+## Evidence
+
+Das.lean at d9650a35 defines fallbackTicks and tests the vote, quorum, and counter in Node.fastSend and Node.roundsReady around lines 1704–1722. The declared base [7f7ed7cc](../index.md#s-7f7ed7cc) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/7f7ed7cc.md)) scored 142,018,848 ns and this accepted entry scored 141,997,072 ns.
+
+## Limits
+
+Eligible send calls are a protocol-state counter, so the same threshold can correspond to different times across executions. The official improvement measures the whole revision.
+
+## Next test
+
+Replay the local-vote gate and this counted gate under identical arrivals. Measure both when the fallback work starts and when the slowest participating node decides.
+
+## Concepts
+
+[Fallback and locks](../concepts/fallback.md) · [Queue headroom](../concepts/queue-headroom.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [7f7ed7cc](../index.md#s-7f7ed7cc) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/7f7ed7cc.md)) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [7f7ed7cc](../index.md#s-7f7ed7cc)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

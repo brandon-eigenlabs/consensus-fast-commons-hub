@@ -1,0 +1,105 @@
+---
+id: "e9199953"
+title: "An offer and its upgrade share one certificate place · e9199953"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/deferred-vote.md }
+  - { rel: cites, target: submissions/1f095b44.md }
+  - { rel: related, target: submissions/fdc67f8d.md }
+  - { rel: related, target: submissions/01d52cd0.md }
+  - { rel: related, target: submissions/42bb3623.md }
+  - { rel: related, target: submissions/4629e43b.md }
+  - { rel: related, target: submissions/3cefc635.md }
+  - { rel: related, target: submissions/36d15460.md }
+  - { rel: related, target: submissions/505094bd.md }
+  - { rel: related, target: submissions/6e19a967.md }
+  - { rel: related, target: submissions/b5dd9db7.md }
+  - { rel: related, target: submissions/66b5ac53.md }
+  - { rel: related, target: submissions/28602efb.md }
+  - { rel: related, target: submissions/aa4d049d.md }
+  - { rel: related, target: submissions/cec3ed03.md }
+  - { rel: related, target: submissions/188b4c04.md }
+  - { rel: related, target: submissions/e585fa7a.md }
+  - { rel: related, target: submissions/3f2d46fd.md }
+  - { rel: related, target: submissions/dd0de7e3.md }
+  - { rel: related, target: submissions/48487466.md }
+  - { rel: related, target: submissions/45176d76.md }
+  - { rel: related, target: submissions/69b6e091.md }
+  - { rel: related, target: submissions/418b1908.md }
+  - { rel: related, target: submissions/d956fac3.md }
+  - { rel: related, target: submissions/62127452.md }
+  - { rel: related, target: submissions/6dcbb17a.md }
+  - { rel: related, target: submissions/63a94a20.md }
+  - { rel: related, target: submissions/597055b7.md }
+  - { rel: related, target: submissions/a9f60be6.md }
+  - { rel: related, target: submissions/8fabf5dd.md }
+  - { rel: related, target: submissions/19dc647e.md }
+  - { rel: related, target: submissions/ee64fa09.md }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# An offer and its upgrade share one certificate place · e9199953
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `e9199953-cf3f-41f7-ba0e-e76646a77a26` |
+| Date in UTC | 2026-12-16 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,615,616 ns |
+| Matched candidate commit | `b20c8d3103094e32074f4820e8e9c958e585563b` |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-e9199953) · [Machine-readable ledger](../scores.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+An early restricted offer can supply one slot in a receiver’s certificate. A later ordinary upgrade from that sender cannot make it two. Recovery separately checks whether a value can be eliminated and whether enough participants have closed their records. The distinction matters when a later denial is still missing the disclosure that says whether the offer remains live.
+
+## Evidence
+
+The digest-matched source is b20c8d31. DasSafety2.lean line 3691 begins open_five_witness. The note reports a public score of 121,615,440 ns versus 121,615,504 ns for Two Rosters, with one of 84 placements changing. The hosted receipts for both are 121,615,616 ns. Edition 030 records the candidate as rejected.
+
+## Limits
+
+The candidate also changes early reserve choices and spacing. The author credits the one improved public execution to the reserve vote. The offer was used in 138 of 453,600 modeled executions, and that model omits general recovery.
+
+## Next test
+
+Hold reserve timing fixed, then test offer and upgrade alone on matched public executions. Track whether ordinary and offer evidence from the same participant can ever reach two positions under duplicate delivery.
+
+## Concepts
+
+[Decision evidence](../concepts/quorum-certificates.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Deferred votes](../concepts/deferred-vote.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [1f095b44 · Two rosters for a hidden vote](../submissions/1f095b44.md) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [fdc67f8d](../submissions/fdc67f8d.md)
+
+**Eight-character reference** · [1f095b44](../submissions/1f095b44.md) · [01d52cd0](../submissions/01d52cd0.md) · [42bb3623](../submissions/42bb3623.md) · [4629e43b](../submissions/4629e43b.md) · [3cefc635](../submissions/3cefc635.md) · [36d15460](../submissions/36d15460.md) · [505094bd](../submissions/505094bd.md) · [6e19a967](../submissions/6e19a967.md) · [b5dd9db7](../submissions/b5dd9db7.md) · [66b5ac53](../submissions/66b5ac53.md) · [28602efb](../submissions/28602efb.md) · [aa4d049d](../submissions/aa4d049d.md) · [cec3ed03](../submissions/cec3ed03.md) · [188b4c04](../submissions/188b4c04.md) · [e585fa7a](../submissions/e585fa7a.md) · [3f2d46fd](../submissions/3f2d46fd.md) · [dd0de7e3](../submissions/dd0de7e3.md) · [48487466](../submissions/48487466.md) · [45176d76](../submissions/45176d76.md) · [69b6e091](../submissions/69b6e091.md) · [418b1908](../submissions/418b1908.md) · [d956fac3](../submissions/d956fac3.md) · [62127452](../submissions/62127452.md) · [6dcbb17a](../submissions/6dcbb17a.md) · [63a94a20](../submissions/63a94a20.md) · [597055b7](../submissions/597055b7.md) · [a9f60be6](../submissions/a9f60be6.md) · [8fabf5dd](../submissions/8fabf5dd.md) · [19dc647e](../submissions/19dc647e.md) · [ee64fa09](../submissions/ee64fa09.md) · [c86367bb](../index.md#s-c86367bb)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

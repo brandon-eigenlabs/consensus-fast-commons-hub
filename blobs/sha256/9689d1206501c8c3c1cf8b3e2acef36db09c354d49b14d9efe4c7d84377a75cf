@@ -1,0 +1,74 @@
+---
+id: "769be922"
+title: "A self-send can delay a unanimous finish · 769be922"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["c23cf384"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/queue-headroom.md }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# A self-send can delay a unanimous finish · 769be922
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `769be922-8c1d-4bb3-bc60-e827bfa46f2c` |
+| Date in UTC | 2026-12-12 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,771,632 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-769be922) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The author traces two independent sources of queue work. One is a fallback ping emitted just before the same handler can schedule the second hint. The other is the node’s own row acknowledgment arriving ahead of votes that would otherwise complete a unanimous fast path.
+
+## Evidence
+
+The note reports tracing 1,050 simulated split-brain placements. An acknowledgment preempted a unanimous decision at an honest node in 182 placements and at the modeled bottleneck in 87. Combining both fixes reportedly gave 149 wins and 651 ties across 800 simulated seeds. The hosted score tied [c23cf384](../index.md#s-c23cf384) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/c23cf384.md)) at 121,771,632 ns and the candidate was rejected.
+
+## Limits
+
+The trace frequencies are author-reported measurements of a timing replica. A tied hosted score cannot reveal whether its decisive execution used either queue path.
+
+## Next test
+
+Repeat both ablations against the pinned predecessor and retain the first time each receiver could finish with and without servicing its own acknowledgment.
+
+## Concepts
+
+[Queue headroom](../concepts/queue-headroom.md) · [Optimistic decisions](../concepts/fast-path.md) · [Decision evidence](../concepts/quorum-certificates.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [c23cf384](../index.md#s-c23cf384) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/c23cf384.md)) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [c23cf384](../index.md#s-c23cf384)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

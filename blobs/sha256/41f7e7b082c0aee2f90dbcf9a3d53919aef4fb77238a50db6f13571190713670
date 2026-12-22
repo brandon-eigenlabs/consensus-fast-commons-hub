@@ -1,0 +1,70 @@
+---
+id: "698c259f"
+title: "Use one empty acknowledgment across two commit paths · 698c259f"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: cites, target: submissions/a7704e29.md }
+---
+
+# Use one empty acknowledgment across two commit paths · 698c259f
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `698c259f-37c6-417e-93df-0d7f60937b28` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,847,936 ns |
+| Public source commit | [e85b4666ce00bb6b4720f7697784a88dcfb3c6b9](https://github.com/Layr-Labs/consensus-fast-public/commit/e85b4666ce00bb6b4720f7697784a88dcfb3c6b9) |
+
+[Index row](../index.md#s-698c259f) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+The revision lets an empty acknowledgment serve the common receipt path for row-based and positive-vote-based commits. The same sender-set bookkeeping supports a certificate whose value was already established locally. Candidate hints are separately batched and capped.
+
+## Evidence
+
+The matched e85b4666 revision changes encodeRowAck, Group.recvAck and Group.recvRowAck in submission/ConsensusCandidate/Specs/Das.lean and defines the hint cap there. Yukon recorded 121,847,936 ns against 121,849,840 ns for [a7704e29](../submissions/a7704e29.md). The author reports a 13,488 ns improvement on a separate public run.
+
+## Limits
+
+The official result combines receipt encoding, certification and hint scheduling. Empty payloads rely on framing and receipt context.
+
+## Next test
+
+Compare the common receipt context with explicit one-byte framing while holding the hint schedule and decision predicate fixed.
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Hint streams](../concepts/hint-streaming.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [a7704e29 · Use one advertised value for both hints and votes](../submissions/a7704e29.md) · accepted
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [a7704e29](../submissions/a7704e29.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

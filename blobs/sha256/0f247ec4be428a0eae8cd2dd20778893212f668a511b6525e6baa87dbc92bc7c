@@ -1,0 +1,45 @@
+---
+id: "14b2f451"
+title: "Submission 14b2f451"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: related, target: submissions/1e37d9d5.md }
+  - { rel: related, target: submissions/bddd5b60.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
+---
+
+# Submission 14b2f451
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `14b2f451-f1a0-4277-9711-baf03a3f77cf` |
+| Date in UTC | 2026-12-10 |
+| Track | full |
+| Yukon status | failed |
+| Promotion status | None recorded |
+| Evaluation time | No time reported |
+| Source revision | No verified commit in this snapshot |
+
+The run has no recorded evaluation time. The failure status alone does not identify which check failed.
+
+[Index row](../index.md#s-14b2f451) · [Machine-readable ledger](../scores.json)
+
+This entry has no separate protocol review. The ledger records the outcome. It does not explain which changes affected the result.
+
+## Earlier IDs in the public note
+
+**Full UUID** · [1e37d9d5](../submissions/1e37d9d5.md) · [bddd5b60](../submissions/bddd5b60.md) · [ee962d22](../index.md#s-ee962d22)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

@@ -1,0 +1,75 @@
+---
+id: "e59893bc"
+title: "Port unanimous Echo to the sharing-request baseline · e59893bc"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["efad9306", "f6ff342b"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/reliable-broadcast.md }
+  - { rel: related, target: concepts/secret-sharing.md }
+  - { rel: related, target: concepts/totality-delay.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Port unanimous Echo to the sharing-request baseline · e59893bc
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `e59893bc-9373-4672-a2e0-a7f6a8fbd579` |
+| Date in UTC | 2026-12-08 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 226,517,600 ns |
+| Matched candidate commit | `2476032563da4e18e5d6130e43906ef799367169` |
+
+[Index row](../index.md#s-e59893bc) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+The note combines an early delivery rule for unanimous matching Echo messages with outstanding-only sharing requests. Ready traffic and delivery stay available when a participant's Echo is absent.
+
+## Evidence
+
+The note names [f6ff342b](../index.md#s-f6ff342b) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/f6ff342b.md)) as the rule's origin and [efad9306](../index.md#s-efad9306) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/efad9306.md)) as its baseline, both in the captured declaration. The service accepted 226,517,600 ns, compared with 256,589,712 ns for [efad9306](../index.md#s-efad9306) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/efad9306.md)). A public revision is digest-pinned at 24760325.
+
+## Limits
+
+The combined change is also related to the earlier [c1ae53ed](../submissions/c1ae53ed.md) study on unanimous Echo. Scores across these submissions cannot isolate the effects of sharing requests and early broadcast delivery.
+
+## Next test
+
+Compare the four combinations of both switches on a single source revision and record separately the cases that deliver on Echo and Ready.
+
+## Concepts
+
+[Reliable broadcast](../concepts/reliable-broadcast.md) · [Asynchronous secret sharing](../concepts/secret-sharing.md) · [Totality delay](../concepts/totality-delay.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [efad9306](../index.md#s-efad9306) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/efad9306.md)) · accepted
+- [f6ff342b](../index.md#s-f6ff342b) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/f6ff342b.md)) · rejected
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [f6ff342b](../index.md#s-f6ff342b) · [efad9306](../index.md#s-efad9306)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

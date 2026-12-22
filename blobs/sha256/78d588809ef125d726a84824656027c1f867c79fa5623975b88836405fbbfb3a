@@ -1,0 +1,57 @@
+---
+id: "05160cc5"
+title: "An earlier ballot tied the official score · 05160cc5"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/validation-spread.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+---
+
+# An earlier ballot tied the official score · 05160cc5
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `05160cc5-6de3-4ce2-94f7-0bfbdaf54b35` |
+| Date in UTC | 2026-12-08 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 141,785,072 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-05160cc5) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The note describes checking whether the first participant's input is validated before waiting for the local queue marker to return. The candidate casts one receive event earlier in one replay while choosing the same value and ordered roster.
+
+## Evidence
+
+The note's seven-participant replay reports a cast at delivery six instead of seven and equality in two controls. Yukon recorded 141,785,072 ns, equal to the preceding accepted ledger value at [6067ec6e](../index.md#s-6067ec6e) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/6067ec6e.md)).
+
+## Limits
+
+The replay isolates a ballot-emission event in selected schedules. The public evidence cannot isolate its effect on the last-node decision in the scored cases.
+
+## Next test
+
+Compare marker order, ballot emission, and final completion in a matched full run, retaining the two controls as regression cases.
+
+## Concepts
+
+[Order of local events](../concepts/event-order.md) · [Eventual spread of validation](../concepts/validation-spread.md) · [Paired comparison](../concepts/paired-comparison.md)
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

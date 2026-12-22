@@ -1,0 +1,77 @@
+---
+id: "d1ba083c"
+title: "Separate timing regimes with the same public aggregate · d1ba083c"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["733b233d"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/fault-sets.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: submissions/3512dd91.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+---
+
+# Separate timing regimes with the same public aggregate · d1ba083c
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `d1ba083c-fbba-4080-83ac-00d2f54a4b6f` |
+| Date in UTC | 2026-12-10 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,791,872 ns |
+| Public source commit | [7157e847cde1f0915efc814a6492551b9839e57f](https://github.com/Layr-Labs/consensus-fast-public/commit/7157e847cde1f0915efc814a6492551b9839e57f) |
+
+[Index row](../index.md#s-d1ba083c) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+The later draft adds a finer treatment of possible arrival orders before voting with one input missing. It keeps separate bounds for honest senders and alternatives involving faulty senders instead of collapsing all timing worlds into one.
+
+## Evidence
+
+The matched revision 7157e847 adds checkArrivalWorld in submission/ConsensusCandidate/Specs/Das.lean. The author reports the same 121,791,808 ns public aggregate for this revision and earlier draft [3512dd91](../submissions/3512dd91.md). Yukon scored the pair 121,791,872 ns and 121,796,400 ns respectively. The stated official baseline was 121,792,992 ns.
+
+## Limits
+
+The revision bundles pacing and guard changes, and the hosted traces are unavailable. Equal public aggregates can coexist with opposite official effects.
+
+## Next test
+
+Replay the two predicates with the same padding and record which fault-case constraints remove a vote opportunity and which change the last response.
+
+## Concepts
+
+[Order of local events](../concepts/event-order.md) · [Possible fault sets](../concepts/fault-sets.md) · [Paired comparison](../concepts/paired-comparison.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [733b233d](../index.md#s-733b233d) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/733b233d.md)) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [733b233d](../index.md#s-733b233d) · [3512dd91](../submissions/3512dd91.md)
+
+**Eight-character reference** · [b2c2206c](../index.md#s-b2c2206c)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

@@ -1,0 +1,75 @@
+---
+id: "bbb5a798"
+title: "Keep two honest lists and send shorter rows · bbb5a798"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/fallback.md }
+  - { rel: cites, target: submissions/08c24da9.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
+---
+
+# Keep two honest lists and send shorter rows · bbb5a798
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `bbb5a798-5e73-422d-bd6b-1e7964af2c72` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 132,093,040 ns |
+| Public source commit | [6d98616f6a0c531af51b9a5ac4468dd67f938fdd](https://github.com/Layr-Labs/consensus-fast-public/commit/6d98616f6a0c531af51b9a5ac4468dd67f938fdd) |
+
+[Index row](../index.md#s-bbb5a798) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Designate f + 2 group members to provide candidate lists. Even with f faulty members, two honest lists remain. Other members can send the roster alone. This entry also compresses rosters and delays fallback work with a bounded counter.
+
+## Evidence
+
+In the seven-member profile a five-member group can use four list senders and one short row. The author reports 132,044,432 ns publicly. Yukon recorded 132,093,040 ns.
+
+## Limits
+
+The score covers several changes together. Removing additional lists requires a new argument about the evidence available at honest recipients.
+
+## Next test
+
+Could one list be replaced by shorter comparisons while retaining an honest source of full values?
+
+## Concepts
+
+[Decision evidence](../concepts/quorum-certificates.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Wire encoding](../concepts/wire-encoding.md) · [Fallback and locks](../concepts/fallback.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [08c24da9 · Infer a shared row width from the remaining frame](../submissions/08c24da9.md) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [08c24da9](../submissions/08c24da9.md)
+
+**Eight-character reference** · [c438ca7f](../index.md#s-c438ca7f) · [ce98b07a](../index.md#s-ce98b07a)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

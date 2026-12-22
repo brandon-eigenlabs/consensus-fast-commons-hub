@@ -1,0 +1,75 @@
+---
+id: "9ea4970a"
+title: "Two compact rows can unblock a mixed certificate · 9ea4970a"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/quorum-families.md }
+  - { rel: related, target: concepts/queue-headroom.md }
+  - { rel: cites, target: submissions/eebb8312.md }
+  - { rel: related, target: submissions/0b3c1c09.md }
+  - { rel: related, target: submissions/074f6bef.md }
+  - { rel: related, target: submissions/0c7db132.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
+---
+
+# Two compact rows can unblock a mixed certificate · 9ea4970a
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `9ea4970a-8ae3-4574-93da-2b8928ef9e52` |
+| Date in UTC | 2026-12-13 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,770,016 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-9ea4970a) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The note identifies a gap in the prior mixed-certificate tests. Four matching voters and two distinct roster-bound row senders can be present while the prior branch is still waiting for a long row. The added case uses the larger set of evidence and requires the receiver’s own action.
+
+## Evidence
+
+The author describes the certificate change in Fast.certifiesFor and a separate hint-rank ablation. In 13 simulator seeds comprising 1,092 executions, the note attributes the public withholding maximum change from 151,846,320 ns to 151,824,000 ns to the certificate alone. The hosted receipt tied [eebb8312](../submissions/eebb8312.md) at 121,770,016 ns and the candidate was rejected.
+
+## Limits
+
+The author’s ablation and reported proof concern this roster-specific predicate. The Hub has no source pin for the candidate and cannot generalize this rule to arbitrary mixtures of reports.
+
+## Next test
+
+Compare the prior and added predicates with the hint caps fixed. Test whether a delayed long row still contributes required evidence when the two short rows bind different rosters.
+
+## Concepts
+
+[Decision evidence](../concepts/quorum-certificates.md) · [Quorum families](../concepts/quorum-families.md) · [Queue headroom](../concepts/queue-headroom.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [eebb8312 · Make room for the remaining votes](../submissions/eebb8312.md) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [eebb8312](../submissions/eebb8312.md) · [c86367bb](../index.md#s-c86367bb) · [4baf2c7d](../index.md#s-4baf2c7d) · [c23cf384](../index.md#s-c23cf384) · [0b3c1c09](../submissions/0b3c1c09.md) · [69f7f6d4](../index.md#s-69f7f6d4) · [d3887286](../index.md#s-d3887286) · [be9edf0e](../index.md#s-be9edf0e) · [cde12632](../index.md#s-cde12632) · [074f6bef](../submissions/074f6bef.md) · [0c7db132](../submissions/0c7db132.md) · [be231d85](../index.md#s-be231d85) · [89ec983d](../index.md#s-89ec983d)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

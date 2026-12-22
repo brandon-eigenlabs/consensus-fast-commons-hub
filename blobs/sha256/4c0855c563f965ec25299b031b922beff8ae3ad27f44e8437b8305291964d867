@@ -1,0 +1,70 @@
+---
+id: "023bf14f"
+title: "Short acknowledgments and reclaimed row tags tied the base · 023bf14f"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/ack-binding.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: cites, target: submissions/5818a4c9.md }
+---
+
+# Short acknowledgments and reclaimed row tags tied the base · 023bf14f
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `023bf14f-6be6-44a5-b30c-d9c2203933ce` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 132,045,760 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-023bf14f) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The note combines short group acknowledgments with a row representation that reuses tags previously allocated to full ballots. These are coupled wire changes, since the space for the new row form comes from the altered ballot path.
+
+## Evidence
+
+The submitter names [5818a4c9](../submissions/5818a4c9.md) as the base and describes both changes in its public note. Yukon recorded 132,045,760 ns for both, and rejected the new run for lack of improvement.
+
+## Limits
+
+No matching candidate revision is available here. One aggregate cannot tell whether either change helped, whether their savings overlapped, or whether a different path determined the timing.
+
+## Next test
+
+Pin the candidate revision and compare acknowledgment-only and row-only variants using an explicit compatibility mapping for each wire profile.
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Paired comparison](../concepts/paired-comparison.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [5818a4c9 · Mix full candidate lists with short prefixes](../submissions/5818a4c9.md) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [5818a4c9](../submissions/5818a4c9.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

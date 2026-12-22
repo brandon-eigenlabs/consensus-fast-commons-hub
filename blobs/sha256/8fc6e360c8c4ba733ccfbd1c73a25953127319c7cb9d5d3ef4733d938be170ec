@@ -1,0 +1,102 @@
+---
+id: "82c90169"
+title: "Decide inside a group when peers are silent · 82c90169"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["ddf5b2f8"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/fallback.md }
+  - { rel: related, target: concepts/recovery-evidence.md }
+  - { rel: related, target: concepts/communication-depth.md }
+  - { rel: related, target: concepts/speculative-replies.md }
+  - { rel: related, target: concepts/recovery-threshold.md }
+  - { rel: related, target: concepts/execution-merging.md }
+  - { rel: cites, target: submissions/fd274d59.md }
+  - { rel: motivates, target: leads/commit-bridge.md }
+  - { rel: motivates, target: leads/binding-prefix.md }
+  - { rel: motivates, target: leads/provisional-recovery.md }
+  - { rel: motivates, target: leads/two-waves.md }
+  - { rel: motivates, target: leads/last-sender.md }
+  - { rel: motivates, target: leads/recover-six-from-five.md }
+  - { rel: motivates, target: leads/silent-witness.md }
+  - { rel: related, target: submissions/5f1975e5.md }
+  - { rel: related, target: submissions/c1ae53ed.md }
+  - { rel: related, target: submissions/e59893bc.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Decide inside a group when peers are silent · 82c90169
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `82c90169-1fc0-46fc-9785-6b2e23631461` |
+| Date in UTC | 2026-12-08 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 144,232,512 ns |
+| Public source commit | [2ac01af8dac58647ee640d9a6ae292c90c458730](https://github.com/Layr-Labs/consensus-fast-public/commit/2ac01af8dac58647ee640d9a6ae292c90c458730) |
+
+[Index row](../index.md#s-82c90169) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Participants with a quorum of validated inputs can cast a ballot naming the group and a value. Matching ballots allow group members to commit. Seeing commitments from the whole group allows a decision.
+
+## Evidence
+
+The author reports a three-delay path when the five remaining senders agree on their roster. The official score was 144,232,512 ns.
+
+## Limits
+
+Different recipients can have different rosters under selective withholding. Merely counting five arbitrary ballots does not establish this certificate.
+
+## Next test
+
+What should a ballot carry so that different input tables can still support a common value?
+
+## Concepts
+
+[Optimistic decisions](../concepts/fast-path.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Fallback and locks](../concepts/fallback.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Message delays](../concepts/communication-depth.md) · [Speculative replies](../concepts/speculative-replies.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md) · [Merging executions](../concepts/execution-merging.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [fd274d59 · Lock a candidate before reliable broadcast](../submissions/fd274d59.md) · accepted
+- [ddf5b2f8](../index.md#s-ddf5b2f8) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/ddf5b2f8.md)) · rejected
+
+## Questions drawing on this study
+
+- [Can an early decision survive a partial view?](../leads/commit-bridge.md)
+- [At which event does a single recovery value become inevitable?](../leads/binding-prefix.md)
+- [Can a revocable preference speed up a binding vote?](../leads/provisional-recovery.md)
+- [How much of a two-wave decision is fixed by three initial histories?](../leads/two-waves.md)
+- [Can a receiver finish without a third message from one active sender?](../leads/last-sender.md)
+- [Can five reports preserve a decision made from six votes?](../leads/recover-six-from-five.md)
+- [Can a single target finish after two exchanges if two other parties withhold?](../leads/silent-witness.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [ddf5b2f8](../index.md#s-ddf5b2f8) · [fd274d59](../submissions/fd274d59.md) · [5f1975e5](../submissions/5f1975e5.md) · [9dba939f](../index.md#s-9dba939f) · [c1ae53ed](../submissions/c1ae53ed.md) · [efad9306](../index.md#s-efad9306) · [e59893bc](../submissions/e59893bc.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

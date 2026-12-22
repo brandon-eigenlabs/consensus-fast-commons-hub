@@ -1,0 +1,88 @@
+---
+id: "d22f3555"
+title: "Use a smaller family alongside six-person certificates · d22f3555"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+archived-cites: ["42da6252"]
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/intersecting-families.md }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/quorum-families.md }
+  - { rel: cites, target: submissions/eebb8312.md }
+  - { rel: cites, target: submissions/9ea4970a.md }
+  - { rel: motivates, target: leads/roster-release.md }
+  - { rel: related, target: submissions/0b3c1c09.md }
+  - { rel: related, target: submissions/074f6bef.md }
+  - { rel: related, target: submissions/0c7db132.md }
+  - { rel: related, target: mentions.json }
+  - { rel: related, target: index.md }
+  - { rel: cites, target: submissions/README.md }
+  - { rel: related, target: scores.json }
+---
+
+# Use a smaller family alongside six-person certificates · d22f3555
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `d22f3555-027a-45e5-8094-fe3942a92b9a` |
+| Date in UTC | 2026-12-13 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,770,016 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-d22f3555) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The note combines a two-group role for 4 with mixed certificates over six participants. It also changes which messages use empty payloads, the final hint timing and the candidate filter. The stated aim is to reduce delays on several paths at once.
+
+## Evidence
+
+The reported public score is 4,464 ns lower than the comparison to [eebb8312](../submissions/eebb8312.md). The reported improvement came from the withholding maximum. The reported time of 121,770,016 ns equalled [eebb8312](../submissions/eebb8312.md).
+
+## Limits
+
+No promoted source for this attempt was available in the checked history. The bundle changes too many mechanisms to pin the reported public improvement on the shorter report.
+
+## Next test
+
+Remove the two-group optimization only, retaining the larger certificate. Identify the last packet for each receiver whose time changes.
+
+## Concepts
+
+[Intersecting families](../concepts/intersecting-families.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Timing margin](../concepts/timing-margin.md) · [Hint streams](../concepts/hint-streaming.md) · [Quorum families](../concepts/quorum-families.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [eebb8312 · Make room for the remaining votes](../submissions/eebb8312.md) · accepted
+- [42da6252](../index.md#s-42da6252) ([page 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/42da6252.md)) · rejected
+- [9ea4970a · Two compact rows can unblock a mixed certificate](../submissions/9ea4970a.md) · rejected
+
+## Questions drawing on this study
+
+- [When does sending a flexible report early pay for its extra byte?](../leads/roster-release.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [eebb8312](../submissions/eebb8312.md) · [42da6252](../index.md#s-42da6252) · [9ea4970a](../submissions/9ea4970a.md) · [c86367bb](../index.md#s-c86367bb) · [4baf2c7d](../index.md#s-4baf2c7d) · [c23cf384](../index.md#s-c23cf384) · [0b3c1c09](../submissions/0b3c1c09.md) · [69f7f6d4](../index.md#s-69f7f6d4) · [d3887286](../index.md#s-d3887286) · [be9edf0e](../index.md#s-be9edf0e) · [cde12632](../index.md#s-cde12632) · [074f6bef](../submissions/074f6bef.md) · [0c7db132](../submissions/0c7db132.md) · [be231d85](../index.md#s-be231d85) · [89ec983d](../index.md#s-89ec983d)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
