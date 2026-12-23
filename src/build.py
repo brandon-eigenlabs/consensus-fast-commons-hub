@@ -98,6 +98,20 @@ if ed>=13:
 if ed>=31:
  from reader_review import submission_reviews
  d['submissionReviews']=submission_reviews(get,ed)
+if ed>=32:
+ assert {'vantage','sailfish','basil','bchain'}<={p['id'] for p in research}
+ assert {'upgrades.md','upgrades.json','restricted-reply.md'}<=set(members)
+ def upgradesdata(record):
+     f=record['facts']
+     assert [len(g['rows']) for g in f['exercise']['groups']]==[73,139]
+     assert f['upgrades']['total']==160
+     assert f['audit']['guards']['returnObservations']==2080
+     for item in record['sources'].values():
+         assert hashlib.sha256(item['text'].encode()).hexdigest()==item['sha256']
+     canonical=json.dumps(record,sort_keys=True,separators=(',',':')).encode()
+     assert hashlib.sha256(canonical).hexdigest()=='559e76e27982212ccd4b9f11de19ac46402342b62455db4966fb2fa3349a8c48'
+     return record['facts']
+ d['upgrades']=upgradesdata(get('upgrades.json'))
 if ed>=31:
  assert {'sensor-ambiguity','byzantine-functions','probabilistic-views','adaptive-isolation'}<={p['id'] for p in research}
  assert {'replay.md','replay.json','second-reply.md'}<=set(members)
@@ -394,6 +408,7 @@ def reader_asset(name):
  if ed<29:text=re.sub(r'/[*]cover-wrap-029[*]/.*?/[*]end-cover-wrap-029[*]/\n','',text,flags=re.S)
  if ed<29 and name=='library.js':text=re.sub(r'/[*]earlier-papers[*]/.*?/[*]end-earlier-papers[*]/',lambda m:"data.inventory?link(wiki+'papers/'+r.id+'.md','Wiki entry ↗'):''",text,flags=re.S)
  if ed<26 and name=='library.js':text=re.sub(r'/[*]archived-studies[*]/.*?/[*]end-archived-studies[*]/',lambda m:'const link = (url,label) => /^(https:\\/\\/|#)/.test(url) ? \'<a href="\' + esc(url) + \'">\' + esc(label) + \'</a>\' : esc(label);',text,flags=re.S)
+ if ed<32:text=re.sub(r'/[*]upgrades-lab[*]/.*?/[*]end-upgrades-lab[*]/','',text,flags=re.S)
  if ed<31:text=re.sub(r'/[*]replay-lab[*]/.*?/[*]end-replay-lab[*]/','',text,flags=re.S)
  if ed<30:text=re.sub(r'/[*]crossover-lab[*]/.*?/[*]end-crossover-lab[*]/','',text,flags=re.S)
  if ed<29:text=re.sub(r'/[*]deadline-lab[*]/.*?/[*]end-deadline-lab[*]/','',text,flags=re.S)
