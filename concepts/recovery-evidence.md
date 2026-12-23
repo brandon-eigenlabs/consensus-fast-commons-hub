@@ -4,7 +4,7 @@ title: "Evidence carried into recovery"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["fast-byzantine-consensus", "binding-crusader", "connected-consensus", "revisiting-recovery", "thelma", "ditto", "byzantine-quorums", "balanced-brb", "modular-brb", "ocioracool", "dgv-best-case", "fab-paxos", "hydrangea", "hydrozoan", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "pbft-recovery", "zyzzyva", "proof-of-execution", "hotstuff-one", "reliable-cone", "disjoint-belief", "minicast", "pullcast", "finwhale", "kudzu", "basic-hotstuff", "bft-forensics", "scalable-accountability", "silence", "common-case", "it-hotstuff", "minimmit", "fast-tendermint-repairs", "accountable-monadbft", "bolt-dumbo", "paxos-epr", "verified-stellar", "reconfigurable-quorums", "elastic-quorums", "fast-paxos", "two-step-bounds", "abstract-bft", "aspen", "cheap-paxos", "banyan", "orcaella", "crusader-extension", "burst-recovery", "paxos-commit"]
+cites: ["fast-byzantine-consensus", "binding-crusader", "connected-consensus", "revisiting-recovery", "thelma", "ditto", "byzantine-quorums", "balanced-brb", "modular-brb", "ocioracool", "dgv-best-case", "fab-paxos", "hydrangea", "hydrozoan", "flexible-paxos", "fast-flexible", "relaxed-paxos", "flexible-bft", "pbft-recovery", "zyzzyva", "proof-of-execution", "hotstuff-one", "reliable-cone", "disjoint-belief", "minicast", "pullcast", "finwhale", "kudzu", "basic-hotstuff", "bft-forensics", "scalable-accountability", "silence", "common-case", "it-hotstuff", "minimmit", "fast-tendermint-repairs", "accountable-monadbft", "bolt-dumbo", "paxos-epr", "verified-stellar", "reconfigurable-quorums", "elastic-quorums", "fast-paxos", "two-step-bounds", "abstract-bft", "aspen", "cheap-paxos", "banyan", "orcaella", "crusader-extension", "burst-recovery", "paxos-commit", "vantage", "basil"]
 submissions: []
 report-sections: ["related experiments-recovery.md#part-recovery-sets"]
 relations:
@@ -49,6 +49,7 @@ relations:
   - { rel: related, target: concepts/decision-dependent-communication.md }
   - { rel: related, target: concepts/blocked-decoding.md }
   - { rel: related, target: concepts/robust-decoding.md }
+  - { rel: related, target: concepts/conditional-denial.md }
   - { rel: motivates, target: leads/provisional-recovery.md }
   - { rel: motivates, target: leads/roster-release.md }
   - { rel: motivates, target: leads/two-waves.md }
@@ -75,6 +76,8 @@ relations:
   - { rel: motivates, target: leads/fragment-agreement.md }
   - { rel: motivates, target: leads/one-more-backer.md }
   - { rel: motivates, target: leads/third-symbol.md }
+  - { rel: motivates, target: leads/two-options.md }
+  - { rel: related, target: negatives/one-clearance.md }
   - { rel: related, target: negatives/witness-count.md }
   - { rel: related, target: negatives/two-unbound-symbols.md }
   - { rel: related, target: negatives/uncorrected-switch.md }
@@ -115,11 +118,11 @@ Can a delayed observer exclude a hidden earlier return from the reports it actua
 
 ## Counterexamples and limits
 
+- [A release for 5 can leave an outstanding reply to 6](../negatives/one-clearance.md)
 - [A vote for the backup cannot supply a third supporter of the primary](../negatives/witness-count.md)
 - [Two hidden endorsements can fit different decisions](../negatives/two-unbound-symbols.md)
 - [An old vote may outlive a fast return](../negatives/uncorrected-switch.md)
 - [One favorable prediction rarely covers all 21 runs](../negatives/predict-sixth.md)
-- [Checking a deferred voter at the receiver can miss a disagreement at the sender](../negatives/late-check.md)
 
 [All related entries in the concept index](../concepts.md#recovery-evidence)
 
@@ -145,4 +148,4 @@ Can a delayed observer exclude a hidden earlier return from the reports it actua
 
 ## Nearby concepts
 
-[Decision evidence](../concepts/quorum-certificates.md) · [Optimistic decisions](../concepts/fast-path.md) · [Fallback and locks](../concepts/fallback.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum families](../concepts/quorum-families.md) · [Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Equivocation](../concepts/equivocation.md) · [Adopting a preference](../concepts/adoption.md) · [Neutral reports](../concepts/neutral-report.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Silence and null messages](../concepts/silence.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Nullification](../concepts/nullification.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Decoding with conflicting senders](../concepts/robust-decoding.md)
+[Decision evidence](../concepts/quorum-certificates.md) · [Optimistic decisions](../concepts/fast-path.md) · [Fallback and locks](../concepts/fallback.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Indistinguishable histories](../concepts/indistinguishability.md) · [Quorum families](../concepts/quorum-families.md) · [Local knowledge](../concepts/local-knowledge.md) · [Speculative replies](../concepts/speculative-replies.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Equivocation](../concepts/equivocation.md) · [Adopting a preference](../concepts/adoption.md) · [Neutral reports](../concepts/neutral-report.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Silence and null messages](../concepts/silence.md) · [Refusals and contrary votes](../concepts/refusals.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Nullification](../concepts/nullification.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md) · [How a decision changes later messages](../concepts/decision-dependent-communication.md) · [Blocked decoding](../concepts/blocked-decoding.md) · [Decoding with conflicting senders](../concepts/robust-decoding.md) · [When a negative reply counts](../concepts/conditional-denial.md)

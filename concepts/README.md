@@ -102,4 +102,6 @@ Select a concept for its definition and evidence. The [short glossary](../concep
 - [Totality delay](totality-delay.md)
 - [Value renaming](value-renaming.md)
 - [What an acknowledgment confirms](ack-binding.md)
+- [When a negative reply counts](conditional-denial.md)
+- [Who can use an upgraded reply](recipient-upgrade.md)
 - [Wire encoding](wire-encoding.md)

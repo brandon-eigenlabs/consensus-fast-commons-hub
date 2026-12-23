@@ -4,7 +4,7 @@ title: "Evidence of receipt"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["cheap-paxos", "fire", "bythos", "frugal", "sequence", "bracha-dolev", "matching-set", "code-core", "qpack", "joint-views", "paxos-commit"]
+cites: ["cheap-paxos", "fire", "bythos", "frugal", "sequence", "bracha-dolev", "matching-set", "code-core", "qpack", "joint-views", "paxos-commit", "vantage", "bchain"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -23,6 +23,7 @@ relations:
   - { rel: related, target: concepts/distributed-knowledge.md }
   - { rel: related, target: concepts/auxiliary-vote.md }
   - { rel: related, target: concepts/instant-decoding.md }
+  - { rel: related, target: concepts/recipient-upgrade.md }
   - { rel: motivates, target: leads/local-signer.md }
   - { rel: motivates, target: leads/vote-before-receipt.md }
   - { rel: motivates, target: leads/omitted-peer-evidence.md }
@@ -31,6 +32,9 @@ relations:
   - { rel: motivates, target: leads/packet-order.md }
   - { rel: motivates, target: leads/pooled-receipts.md }
   - { rel: motivates, target: leads/restored-index.md }
+  - { rel: motivates, target: leads/late-upgrade.md }
+  - { rel: related, target: negatives/same-signer.md }
+  - { rel: related, target: negatives/restricted-timing.md }
   - { rel: related, target: negatives/service-order.md }
   - { rel: related, target: negatives/discarded-reference.md }
   - { rel: related, target: negatives/fixed-relay.md }
@@ -62,11 +66,11 @@ If the same vote and acknowledgment arrive at 6 either way, how can 6 tell which
 
 ## Counterexamples and limits
 
+- [Two packets from 3 fill only one position](../negatives/same-signer.md)
+- [A faster answer in one trace can leave its entire class unchanged](../negatives/restricted-timing.md)
 - [Shortening a vote can delay the required acknowledgment](../negatives/service-order.md)
 - [Repeating a packet may leave a vote unusable](../negatives/discarded-reference.md)
 - [Three relays need not name a particular honest sender](../negatives/fixed-relay.md)
-- [One favorable prediction rarely covers all 21 runs](../negatives/predict-sixth.md)
-- [Ordinary use must retain the designated voter](../negatives/omit-voter.md)
 
 [All related entries in the concept index](../concepts.md#receipt-evidence)
 
@@ -89,4 +93,4 @@ If the same vote and acknowledgment arrive at 6 either way, how can 6 tell which
 
 ## Nearby concepts
 
-[Order of local events](../concepts/event-order.md) · [Causal paths](../concepts/causal-paths.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md) · [Context synchronization](../concepts/context-synchronization.md) · [Distributed knowledge](../concepts/distributed-knowledge.md) · [Auxiliary vote](../concepts/auxiliary-vote.md) · [Instant decoding](../concepts/instant-decoding.md)
+[Order of local events](../concepts/event-order.md) · [Causal paths](../concepts/causal-paths.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md) · [Context synchronization](../concepts/context-synchronization.md) · [Distributed knowledge](../concepts/distributed-knowledge.md) · [Auxiliary vote](../concepts/auxiliary-vote.md) · [Instant decoding](../concepts/instant-decoding.md) · [Who can use an upgraded reply](../concepts/recipient-upgrade.md)

@@ -995,6 +995,20 @@
       },
       "recorded_edges": 0
     },
+    "515e2a05-b88a-4cf5-89d2-2a2ad4b9e8c6": {
+      "declaration": "provided",
+      "declared": [
+        "7b296f3c-cfe3-4ce5-b75f-139be50371b2",
+        "a7915086-a3ad-4635-ada8-2e1107ad9021",
+        "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+        "c5470785-4962-4fda-90c8-df270d35c883",
+        "e9199953-cf3f-41f7-ba0e-e76646a77a26"
+      ],
+      "proposals": {
+        "pending": 5
+      },
+      "recorded_edges": 0
+    },
     "523e8033-d266-43a4-9fc1-787e97568b33": {
       "declaration": "provided",
       "declared": [
@@ -1569,6 +1583,18 @@
       },
       "recorded_edges": 0
     },
+    "7b296f3c-cfe3-4ce5-b75f-139be50371b2": {
+      "declaration": "provided",
+      "declared": [
+        "a7915086-a3ad-4635-ada8-2e1107ad9021",
+        "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+        "e9199953-cf3f-41f7-ba0e-e76646a77a26"
+      ],
+      "proposals": {
+        "pending": 3
+      },
+      "recorded_edges": 0
+    },
     "7f439355-10ef-4568-aae3-4942a3b2fe3b": {
       "declaration": "provided",
       "declared": [
@@ -1857,6 +1883,19 @@
       ],
       "proposals": {
         "pending": 2
+      },
+      "recorded_edges": 0
+    },
+    "a7915086-a3ad-4635-ada8-2e1107ad9021": {
+      "declaration": "provided",
+      "declared": [
+        "4fa05741-d503-4f26-89c0-564e4c51a40f",
+        "648695f7-b7e8-4de3-a75f-043f82bbb633",
+        "87d2cbb1-fb6a-447d-8529-e63d71fcec52",
+        "b3645ab2-93c8-4f0e-9e91-974f31e7207a"
+      ],
+      "proposals": {
+        "pending": 4
       },
       "recorded_edges": 0
     },
@@ -2190,6 +2229,19 @@
       ],
       "proposals": {
         "pending": 2
+      },
+      "recorded_edges": 0
+    },
+    "c5470785-4962-4fda-90c8-df270d35c883": {
+      "declaration": "provided",
+      "declared": [
+        "7b296f3c-cfe3-4ce5-b75f-139be50371b2",
+        "a7915086-a3ad-4635-ada8-2e1107ad9021",
+        "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+        "e9199953-cf3f-41f7-ba0e-e76646a77a26"
+      ],
+      "proposals": {
+        "pending": 4
       },
       "recorded_edges": 0
     },

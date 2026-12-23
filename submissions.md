@@ -4,7 +4,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-142 curated case studies from [the 375-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+146 curated case studies from [the 379-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -150,6 +150,10 @@
 | [`87d2cbb1`](submissions.md#s-87d2cbb1) | A shorter symbolic packet shifts the withholding floor | 121,614,464 | rejected |
 | [`4fa05741`](submissions.md#s-4fa05741) | Separating the reserve and the symbol adds an origin obligation | 121,618,896 | rejected |
 | [`93797541`](submissions.md#s-93797541) | Three one-byte wire changes leave the official record in place | 121,614,416 | rejected |
+| [`a7915086`](submissions.md#s-a7915086) | Moving the symbol changes which report waits | 121,617,760 | rejected |
+| [`7b296f3c`](submissions.md#s-7b296f3c) | An early reply that only the last voter may use | 121,616,400 | rejected |
+| [`c5470785`](submissions.md#s-c5470785) | Which reserve reports can share a certificate? | 121,621,008 | rejected |
+| [`515e2a05`](submissions.md#s-515e2a05) | Accounting for two tag bytes changes the worst case | 121,621,504 | rejected |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -1143,7 +1147,7 @@ Followed by · [`c5810572`](submissions.md#s-c5810572) · [`14cb3cd2`](submissio
 
 **Test** — Use the same current control for the hint and reserve changes. Replay a late primary advertisement and record which local event commits the reserve to its first choice.
 
-[Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Recipient upgrade](concepts.md#recipient-upgrade) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`5be852ee`](submissions.md#s-5be852ee)
 
@@ -1570,7 +1574,7 @@ Followed by · [`505094bd`](submissions.md#s-505094bd) · [`418b1908`](submissio
 
 **Test** — Keep the assignment of the empty packet fixed. Compare which pairs of groups share an honest report under one flexible sender and then two. Re-evaluate availability when the first arrival changes.
 
-[Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Priority order](concepts.md#priority-order) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Row reuse](concepts.md#row-reuse) · [Wire encoding](concepts.md#wire-encoding)
+[Conditional denial](concepts.md#conditional-denial) · [Event order](concepts.md#event-order) · [Paired comparison](concepts.md#paired-comparison) · [Priority order](concepts.md#priority-order) · [Quorum families](concepts.md#quorum-families) · [Quorum intersection](concepts.md#quorum-intersection) · [Row reuse](concepts.md#row-reuse) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6cdb044e`](submissions.md#s-6cdb044e) · [`28602efb`](submissions.md#s-28602efb) · [`597055b7`](submissions.md#s-597055b7)
 
@@ -1682,7 +1686,7 @@ Followed by · [`4629e43b`](submissions.md#s-4629e43b) · [`cec3ed03`](submissio
 
 **Test** — Order two local actors. For each eligible report, remove one actor from the messages available to another receiver and test whether the required group still exists.
 
-[Branch replay](concepts.md#branch-replay) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Implicit evidence](concepts.md#implicit-evidence) · [Local knowledge](concepts.md#local-knowledge) · [Origin evidence](concepts.md#origin-evidence) · [Priority order](concepts.md#priority-order) · [Protocol refinement](concepts.md#protocol-refinement) · [Queue headroom](concepts.md#queue-headroom) · [Receipt evidence](concepts.md#receipt-evidence) · [Required vote](concepts.md#required-vote) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Supporting group](concepts.md#supporting-group)
+[Branch replay](concepts.md#branch-replay) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Implicit evidence](concepts.md#implicit-evidence) · [Local knowledge](concepts.md#local-knowledge) · [Origin evidence](concepts.md#origin-evidence) · [Priority order](concepts.md#priority-order) · [Protocol refinement](concepts.md#protocol-refinement) · [Queue headroom](concepts.md#queue-headroom) · [Receipt evidence](concepts.md#receipt-evidence) · [Recipient upgrade](concepts.md#recipient-upgrade) · [Required vote](concepts.md#required-vote) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd) · [`e585fa7a`](submissions.md#s-e585fa7a)
 
@@ -1737,7 +1741,7 @@ Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`418b1908`](submissi
 
 **Test** — Compare the case where a different honest sender attests to each of the two observations. Track which conflicting recovery reports force both primary participants to be honest.
 
-[Ack binding](concepts.md#ack-binding) · [Auxiliary vote](concepts.md#auxiliary-vote) · [Backup switch](concepts.md#backup-switch) · [Branch replay](concepts.md#branch-replay) · [Delayed replica](concepts.md#delayed-replica) · [Designated voter](concepts.md#designated-voter) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Hint streaming](concepts.md#hint-streaming) · [Implicit evidence](concepts.md#implicit-evidence) · [Instant decoding](concepts.md#instant-decoding) · [Paired comparison](concepts.md#paired-comparison) · [Performance profile](concepts.md#performance-profile) · [Preemption lag](concepts.md#preemption-lag) · [Receipt evidence](concepts.md#receipt-evidence) · [Recovery evidence](concepts.md#recovery-evidence) · [Relay threshold](concepts.md#relay-threshold) · [Supporting group](concepts.md#supporting-group)
+[Ack binding](concepts.md#ack-binding) · [Auxiliary vote](concepts.md#auxiliary-vote) · [Backup switch](concepts.md#backup-switch) · [Branch replay](concepts.md#branch-replay) · [Conditional denial](concepts.md#conditional-denial) · [Delayed replica](concepts.md#delayed-replica) · [Designated voter](concepts.md#designated-voter) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Hint streaming](concepts.md#hint-streaming) · [Implicit evidence](concepts.md#implicit-evidence) · [Instant decoding](concepts.md#instant-decoding) · [Paired comparison](concepts.md#paired-comparison) · [Performance profile](concepts.md#performance-profile) · [Preemption lag](concepts.md#preemption-lag) · [Receipt evidence](concepts.md#receipt-evidence) · [Recipient upgrade](concepts.md#recipient-upgrade) · [Recovery evidence](concepts.md#recovery-evidence) · [Relay threshold](concepts.md#relay-threshold) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`4629e43b`](submissions.md#s-4629e43b) · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd)
 
@@ -1775,7 +1779,7 @@ Followed by · [`fdc67f8d`](submissions.md#s-fdc67f8d) · [`1f095b44`](submissio
 
 **Test** — With the same vote payloads and arrival order, which sender can actually shorten a reply by changing the first acceptable roster? Count changed roster choices and changed frame sizes separately.
 
-[Critical path switch](concepts.md#critical-path-switch) · [Delayed replica](concepts.md#delayed-replica) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Preemption lag](concepts.md#preemption-lag) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Wire encoding](concepts.md#wire-encoding)
+[Critical path switch](concepts.md#critical-path-switch) · [Delayed replica](concepts.md#delayed-replica) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Preemption lag](concepts.md#preemption-lag) · [Recipient upgrade](concepts.md#recipient-upgrade) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`01d52cd0`](submissions.md#s-01d52cd0) · [`3cefc635`](submissions.md#s-3cefc635) · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
@@ -1813,7 +1817,7 @@ Followed by · [`1f095b44`](submissions.md#s-1f095b44)
 
 **Test** — Drop one of the two checks in the sender-fact exercise. Which equal votes now permit a different commitment? Then ask which of those assignments can be reached under the full protocol.
 
-[Auxiliary vote](concepts.md#auxiliary-vote) · [Branch replay](concepts.md#branch-replay) · [Coverage by deadline](concepts.md#coverage-by-deadline) · [Critical path switch](concepts.md#critical-path-switch) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Event independence](concepts.md#event-independence) · [Instant decoding](concepts.md#instant-decoding) · [Local knowledge](concepts.md#local-knowledge) · [Paired comparison](concepts.md#paired-comparison) · [Preemption lag](concepts.md#preemption-lag) · [Prefetch timeliness](concepts.md#prefetch-timeliness) · [Recovery evidence](concepts.md#recovery-evidence) · [Recovery threshold](concepts.md#recovery-threshold) · [Robust decoding](concepts.md#robust-decoding) · [Row reuse](concepts.md#row-reuse) · [Value renaming](concepts.md#value-renaming)
+[Auxiliary vote](concepts.md#auxiliary-vote) · [Branch replay](concepts.md#branch-replay) · [Conditional denial](concepts.md#conditional-denial) · [Coverage by deadline](concepts.md#coverage-by-deadline) · [Critical path switch](concepts.md#critical-path-switch) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Event independence](concepts.md#event-independence) · [Instant decoding](concepts.md#instant-decoding) · [Local knowledge](concepts.md#local-knowledge) · [Paired comparison](concepts.md#paired-comparison) · [Preemption lag](concepts.md#preemption-lag) · [Prefetch timeliness](concepts.md#prefetch-timeliness) · [Recovery evidence](concepts.md#recovery-evidence) · [Recovery threshold](concepts.md#recovery-threshold) · [Robust decoding](concepts.md#robust-decoding) · [Row reuse](concepts.md#row-reuse) · [Value renaming](concepts.md#value-renaming)
 
 Earlier work · [`fdc67f8d`](submissions.md#s-fdc67f8d) · [`01d52cd0`](submissions.md#s-01d52cd0) · [`42bb3623`](submissions.md#s-42bb3623) · [`188b4c04`](submissions.md#s-188b4c04) · [`505094bd`](submissions.md#s-505094bd)
 
@@ -1822,7 +1826,7 @@ Followed by · [`b72b769c`](submissions.md#s-b72b769c) · [`e9199953`](submissio
 <a name="s-b72b769c"></a>
 ## Empty acknowledgment and an earlier row
 
-[b72b769c-65b2-40fc-a238-48cd43ecf9ae](index.md#s-b72b769c) · 2026-12-16 · accepted · 121,615,536 ns officially · Source not linked
+[b72b769c-65b2-40fc-a238-48cd43ecf9ae](index.md#s-b72b769c) · 2026-12-16 · accepted · 121,615,536 ns officially · [Public commit 21422247](https://github.com/Layr-Labs/consensus-fast-public/commit/214222472f08e0fbd8c3260ea9654238b92a1f05)
 
 **Mechanism** — Reassigns sender 5’s empty payload from the row stub to an acknowledgment. Changes first report timing, fallback hints and packed coverage.
 
@@ -1841,7 +1845,7 @@ Followed by · [`f0068157`](submissions.md#s-f0068157) · [`ce8bb71a`](submissio
 <a name="s-f0068157"></a>
 ## Restore the primary vote after observing competing evidence
 
-[f0068157-6714-4263-ac52-662a848f2a57](index.md#s-f0068157) · 2026-12-18 · accepted · 121,615,488 ns officially · Source not linked
+[f0068157-6714-4263-ac52-662a848f2a57](index.md#s-f0068157) · 2026-12-18 · accepted · 121,615,488 ns officially · [Public commit a8afd3fe](https://github.com/Layr-Labs/consensus-fast-public/commit/a8afd3fe121a4be7bdc8c87cdcee7b6c9bf7334f)
 
 **Mechanism** — Conditions restoration and a compact ballot at 4 on observed equivocation. Paces a short ballot from 4 after the primary and reserve advertisements.
 
@@ -1860,7 +1864,7 @@ Followed by · [`661eb2a3`](submissions.md#s-661eb2a3) · [`1b5fb1be`](submissio
 <a name="s-661eb2a3"></a>
 ## Remove the sixth-vote deferral
 
-[661eb2a3-9376-45a7-a04d-acceb2b6836f](index.md#s-661eb2a3) · 2026-12-18 · accepted · 121,614,992 ns officially · Source not linked
+[661eb2a3-9376-45a7-a04d-acceb2b6836f](index.md#s-661eb2a3) · 2026-12-18 · accepted · 121,614,992 ns officially · [Public commit 669a3c64](https://github.com/Layr-Labs/consensus-fast-public/commit/669a3c649fdd459a2dacfb012302399e5e2efab6)
 
 **Mechanism** — Allows the primary to record the matching votes once they arrive. Also paces one short reserve ballot and two reports.
 
@@ -1879,7 +1883,7 @@ Followed by · [`12d106f3`](submissions.md#s-12d106f3)
 <a name="s-12d106f3"></a>
 ## Move the reserve vote and the checked disclosure forward
 
-[12d106f3-c31b-4ce4-b379-8105933af684](index.md#s-12d106f3) · 2026-12-18 · accepted · 121,614,464 ns officially · Source not linked
+[12d106f3-c31b-4ce4-b379-8105933af684](index.md#s-12d106f3) · 2026-12-18 · accepted · 121,614,464 ns officially · [Public commit def03787](https://github.com/Layr-Labs/consensus-fast-public/commit/def037871eaafad855bb0796182ec2b46c109081)
 
 **Mechanism** — Spaces opening advertisements so 4 can act earlier on the reserve. It also sends a checked symbolic restoration sooner.
 
@@ -1898,7 +1902,7 @@ Followed by · [`b3645ab2`](submissions.md#s-b3645ab2)
 <a name="s-b3645ab2"></a>
 ## An empty acknowledgment from sender 1
 
-[b3645ab2-93c8-4f0e-9e91-974f31e7207a](index.md#s-b3645ab2) · 2026-12-18 · accepted · 121,614,416 ns officially · Source not linked
+[b3645ab2-93c8-4f0e-9e91-974f31e7207a](index.md#s-b3645ab2) · 2026-12-18 · accepted · 121,614,416 ns officially · [Public commit b0a8ef3d](https://github.com/Layr-Labs/consensus-fast-public/commit/b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f)
 
 **Mechanism** — Exchanges the empty frame with the acknowledgment code at sender 1. The symbolic vote now occupies one byte. The wrapper decodes by applying the same exchange.
 
@@ -1912,7 +1916,7 @@ Followed by · [`b3645ab2`](submissions.md#s-b3645ab2)
 
 Earlier work · [`12d106f3`](submissions.md#s-12d106f3)
 
-Followed by · [`93797541`](submissions.md#s-93797541)
+Followed by · [`93797541`](submissions.md#s-93797541) · [`a7915086`](submissions.md#s-a7915086) · [`7b296f3c`](submissions.md#s-7b296f3c) · [`c5470785`](submissions.md#s-c5470785) · [`515e2a05`](submissions.md#s-515e2a05)
 
 <a name="s-430e5d7e"></a>
 ## A shorter broadcast header reached the proof gate
@@ -2624,6 +2628,8 @@ Earlier work · [`eebb8312`](submissions.md#s-eebb8312)
 
 Earlier work · [`1f095b44`](submissions.md#s-1f095b44)
 
+Followed by · [`7b296f3c`](submissions.md#s-7b296f3c) · [`c5470785`](submissions.md#s-c5470785) · [`515e2a05`](submissions.md#s-515e2a05)
+
 <a name="s-1b5fb1be"></a>
 ## A checkpoint shortcut ties the public score and loses a withholding replay
 
@@ -2673,6 +2679,8 @@ Earlier work · [`b72b769c`](submissions.md#s-b72b769c)
 
 [Designated voter](concepts.md#designated-voter) · [Queue headroom](concepts.md#queue-headroom) · [Wire encoding](concepts.md#wire-encoding)
 
+Followed by · [`a7915086`](submissions.md#s-a7915086)
+
 <a name="s-4fa05741"></a>
 ## Separating the reserve and the symbol adds an origin obligation
 
@@ -2687,6 +2695,8 @@ Earlier work · [`b72b769c`](submissions.md#s-b72b769c)
 **Test** — Check the single-position witness in each proof branch and repeat an end-to-end matched public sweep with the reserve and symbolic positions varied separately.
 
 [Designated voter](concepts.md#designated-voter) · [Queue headroom](concepts.md#queue-headroom) · [Quorum intersection](concepts.md#quorum-intersection)
+
+Followed by · [`a7915086`](submissions.md#s-a7915086)
 
 <a name="s-93797541"></a>
 ## Three one-byte wire changes leave the official record in place
@@ -2704,6 +2714,80 @@ Earlier work · [`b72b769c`](submissions.md#s-b72b769c)
 [Critical path switch](concepts.md#critical-path-switch) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`b3645ab2`](submissions.md#s-b3645ab2)
+
+<a name="s-a7915086"></a>
+## Moving the symbol changes which report waits
+
+[a7915086-a3ad-4635-ada8-2e1107ad9021](index.md#s-a7915086) · 2026-12-23 · rejected · 121,617,760 ns officially · Source not linked
+
+**Mechanism** — The author moves the symbolic endorsement to 4 and keeps a compact empty acknowledgment at 1. Alongside voter changes, 2 and 6 delay selected reports by 110 and 220 charged operations respectively. The intent is to let positive votes reach a busy receiver before competing reports.
+
+**Evidence** — In the note, the role change alone scores 121,617,920 ns. The final schedule scores 121,615,440 ns against a public control of 121,615,504 ns. Of 84 executions, 42 improved and 12 regressed. The official score was 121,617,760 ns.
+
+**Caveat** — The number of faster executions gives little information about the weighted maxima. The author’s separate opening model counted 3,925 faster and 5,191 slower withholding executions in 15,120 extra trials. It omits recovery.
+
+**Test** — Keep the voter rules fixed and toggle each delay independently. For each withholding set, record the first queued positive and the report ahead of it. Check whether eliminating the delay at 6 changes the worst case.
+
+[Critical path switch](concepts.md#critical-path-switch) · [Input pacing](concepts.md#input-pacing) · [Wire encoding](concepts.md#wire-encoding)
+
+Earlier work · [`4fa05741`](submissions.md#s-4fa05741) · [`648695f7`](index.md#s-648695f7) · [`87d2cbb1`](submissions.md#s-87d2cbb1) · [`b3645ab2`](submissions.md#s-b3645ab2)
+
+Followed by · [`7b296f3c`](submissions.md#s-7b296f3c) · [`c5470785`](submissions.md#s-c5470785) · [`515e2a05`](submissions.md#s-515e2a05)
+
+<a name="s-7b296f3c"></a>
+## An early reply that only the last voter may use
+
+[7b296f3c-cfe3-4ce5-b75f-139be50371b2](index.md#s-7b296f3c) · 2026-12-23 · rejected · 121,616,400 ns officially · Source not linked
+
+**Mechanism** — The note lets 3 issue a preliminary receipt to 6 after matching positive votes from 2, 3 and 4 and a report from 5 naming the group {2,3,4,5,6}. To use it, 6 needs its own matching commitment, an explicit positive from 3 and acknowledgments from 2, 4 and 5. An ordinary reply from 3 still counts only once. Recovery can count an ordinary negative from 3 only with a release of its offer or a negative from 6 for that value.
+
+**Evidence** — The author reports 121,616,512 ns for the first version and 121,614,496 ns for the final one. Relative to the public control, the crash maximum fell 5,360 ns and the withholding maximum rose 320 ns. Only four executions improved, while fourteen slowed. The official score was 121,616,400 ns.
+
+**Caveat** — The note also changes how the protocol handles positive votes that could otherwise be left waiting. The result cannot isolate the effect of the receipt. In a separate opening model the sum of two maxima improved on just 9 of 30 further draws.
+
+**Test** — Deliver the preliminary and ordinary replies in both orders to 5 and 6. Try to count 3 twice or to use its negative while 6 has a live receipt. Keep the positive vote checks fixed in a timing control.
+
+[Conditional denial](concepts.md#conditional-denial) · [Quorum certificates](concepts.md#quorum-certificates) · [Recipient upgrade](concepts.md#recipient-upgrade)
+
+Earlier work · [`a7915086`](submissions.md#s-a7915086) · [`b3645ab2`](submissions.md#s-b3645ab2) · [`e9199953`](submissions.md#s-e9199953)
+
+Followed by · [`c5470785`](submissions.md#s-c5470785) · [`515e2a05`](submissions.md#s-515e2a05)
+
+<a name="s-c5470785"></a>
+## Which reserve reports can share a certificate?
+
+[c5470785-4962-4fda-90c8-df270d35c883](index.md#s-c5470785) · 2026-12-23 · rejected · 121,621,008 ns officially · Source not linked
+
+**Mechanism** — The note broadens the acceptable pair of reserve reports and changes when 3 can offer a receipt to 6. For a follow-up longer than 17 bytes and no sign of equivocation, 1 delays the initial symbol and advances the identifying packet by one send opportunity.
+
+**Evidence** — In the reported development runs, the report and waiting changes reproduced all 84 timings of 7b296f3c. The paced version reduced the withholding maximum by 1,920 ns and the weighted score to 121,614,112 ns. Its official score was 121,621,008 ns, up from 121,616,400 ns for 7b296f3c.
+
+**Caveat** — Unchanged completion times do not establish that both interpretations led to the same decisions. On 25 extra model draws the author saw 21 lower crash maxima but only two improvements in the sum of crash and default withholding maxima.
+
+**Test** — Log the exact pair of reports used by every returning voter. With that rule held fixed, vary only the follow-up length across 17 bytes and identify which sender first blocks delivery of a positive vote.
+
+[Critical path switch](concepts.md#critical-path-switch) · [Event order](concepts.md#event-order) · [Recipient upgrade](concepts.md#recipient-upgrade)
+
+Earlier work · [`7b296f3c`](submissions.md#s-7b296f3c) · [`a7915086`](submissions.md#s-a7915086) · [`b3645ab2`](submissions.md#s-b3645ab2) · [`e9199953`](submissions.md#s-e9199953)
+
+Followed by · [`515e2a05`](submissions.md#s-515e2a05)
+
+<a name="s-515e2a05"></a>
+## Accounting for two tag bytes changes the worst case
+
+[515e2a05-b88a-4cf5-89d2-2a2ad4b9e8c6](index.md#s-515e2a05) · 2026-12-23 · rejected · 121,621,504 ns officially · Source not linked
+
+**Mechanism** — The author moves the disclosure cutoff from 17 to 19 bytes to include two tags. Participant 5 moves its middle hint batches from counts 16 and 22 to 15 and 20, keeping the outer counts at 8 and 27. The revision also repacks messages and spaces two report releases.
+
+**Evidence** — The note reports four faster executions, two slower and 78 unchanged against c5470785. The withholding maximum fell from 151,692,480 to 151,688,720 ns, yielding 121,613,360 ns on public inputs. The official score of 121,621,504 ns was 7,088 ns above the leader.
+
+**Caveat** — The comparison changes with the baseline. On 360 paired model draws the author reports 174 gains, 118 ties and 68 losses against the preceding revision. Against the promoted implementation the same model gave 57 gains and 303 losses.
+
+**Test** — Cross the two cutoffs with both sets of hint boundaries and hold report spacing constant. Use the same draws for the promoted control. Track the new slowest withholding pair when the previous two worst executions speed up.
+
+[Critical path switch](concepts.md#critical-path-switch) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing)
+
+Earlier work · [`7b296f3c`](submissions.md#s-7b296f3c) · [`a7915086`](submissions.md#s-a7915086) · [`b3645ab2`](submissions.md#s-b3645ab2) · [`c5470785`](submissions.md#s-c5470785) · [`e9199953`](submissions.md#s-e9199953)
 
 ---
 

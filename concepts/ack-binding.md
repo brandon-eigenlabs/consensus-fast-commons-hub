@@ -26,6 +26,7 @@ relations:
   - { rel: related, target: concepts/supporting-group.md }
   - { rel: related, target: concepts/receipt-evidence.md }
   - { rel: related, target: concepts/implicit-evidence.md }
+  - { rel: related, target: concepts/recipient-upgrade.md }
   - { rel: motivates, target: leads/switch-ack-binding.md }
   - { rel: motivates, target: leads/retain-first.md }
   - { rel: motivates, target: leads/local-commit.md }
@@ -96,4 +97,4 @@ What does the old vote tell a receiver about an acknowledgment from a voter who 
 
 ## Nearby concepts
 
-[Wire encoding](../concepts/wire-encoding.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Binding a vote](../concepts/binding.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Supporting group](../concepts/supporting-group.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md)
+[Wire encoding](../concepts/wire-encoding.md) · [Decision preconditions](../concepts/decision-conditions.md) · [Binding a vote](../concepts/binding.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Retaining evidence across stages](../concepts/retained-evidence.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Supporting group](../concepts/supporting-group.md) · [Evidence of receipt](../concepts/receipt-evidence.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md) · [Who can use an upgraded reply](../concepts/recipient-upgrade.md)

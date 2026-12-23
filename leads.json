@@ -2478,5 +2478,59 @@
       "local-knowledge",
       "protocol-refinement"
     ]
+  },
+  {
+    "id": "two-options",
+    "title": "Can two recipients clear their options separately?",
+    "state": "Proof obligation",
+    "why": "A refusal by 3 can coexist with a preliminary reply to 6. Adding a second option for 5 creates a case in which 3 has ruled out only one reply and the other recipient has ruled out its own ordinary commitment.",
+    "test": "Test each recipient separately. Then let 5 be silent and 3 rule out only the option for 5. Give 6 a preliminary reply and a subsequent ordinary negative. Compare the result with requiring all releases or all negatives. Finally remove the row from 5 in the receipt meant for 6.",
+    "obligation": "For each possible recipient, show that a genuine return excludes every five-person cut. After all honest terminal records arrive, reconstruct a compatible witness for every open value. Check that each receipt covers its entire roster except its own recipient.",
+    "stop": "a clearance for 5 can erase an outstanding reply to 6, recovery waits for a faulty participant, or the required row is missing when the intended recipient is faulty.",
+    "papers": [
+      "sailfish",
+      "basil"
+    ],
+    "subs": [
+      "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+      "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "e585fa7a-c934-4065-ae1f-75e85d64a493",
+      "7b296f3c-cfe3-4ce5-b75f-139be50371b2"
+    ],
+    "concepts": [
+      "conditional-denial",
+      "refusals",
+      "recovery-evidence",
+      "quorum-intersection",
+      "tentative-ack"
+    ]
+  },
+  {
+    "id": "late-upgrade",
+    "title": "What survives an acknowledgment delivered out of order?",
+    "state": "Evidence test",
+    "why": "Only 6 can use the first acknowledgment from 3. The ordinary one may reach 5 first. Keeping just the first or last packet can lose usable evidence, while counting packets can turn four senders into an apparent five.",
+    "test": "At 5 and 6 vary the order of the two packets from 3. Deliver the last ordinary reply from another sender afterwards. Omit it on a second pass. Finally let 6 answer before it records its own commitment.",
+    "obligation": "Prove that every counted acknowledgment authorizes this recipient, value and group. Preserve ordinary evidence across reordering and preserve earlier receipts for recovery. Make every return include the receiver’s full commitment and five distinct identities.",
+    "stop": "an ineligible packet triggers a return, two packets from 3 fill two positions, or a late weaker packet can hide the ordinary reply when no further messages from 3 are due.",
+    "papers": [
+      "vantage",
+      "bchain"
+    ],
+    "subs": [
+      "4629e43b-63c0-4669-bf3b-9926b899825b",
+      "188b4c04-e9fb-437f-b255-2f7a5ff05c86",
+      "218e05be-8593-4552-bcfc-244eb315b037",
+      "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+      "7b296f3c-cfe3-4ce5-b75f-139be50371b2",
+      "c5470785-4962-4fda-90c8-df270d35c883"
+    ],
+    "concepts": [
+      "recipient-upgrade",
+      "receipt-evidence",
+      "designated-voter",
+      "tentative-ack",
+      "local-knowledge"
+    ]
   }
 ]

@@ -5,11 +5,13 @@ These pages separate counterexamples for one proposed rule from conditional limi
 [Library](../README.md) · [Evidence](../COMMONS.md)
 
 - [A changed acknowledgment time need not change a completion](changed-ack.md)
+- [A faster answer in one trace can leave its entire class unchanged](restricted-timing.md)
 - [A fixed active five cannot always finish in two replayable waves](two-waves.md)
 - [A fixed missing acknowledgment leaves no universally safe roster](four-acks.md)
 - [A helpful wait at one receiver hurts another](spacing-cost.md)
 - [A higher win count can hide a slower mean](wins-or-time.md)
 - [A positive from a different sender can leave the conflict intact](another-voter.md)
+- [A release for 5 can leave an outstanding reply to 6](one-clearance.md)
 - [A reusable report alone cannot supply the last genuine origin](unbound-origin.md)
 - [A single erased vote can hide an entire earlier stage](erased-support.md)
 - [A symbol without an advertisement check can support the wrong value](unbound-symbol.md)
@@ -48,6 +50,7 @@ These pages separate counterexamples for one proposed rule from conditional limi
 - [Three votes and two rows can count the same sender twice](proof-experiments.md)
 - [Two hidden endorsements can fit different decisions](two-unbound-symbols.md)
 - [Two local voters cannot act independently](independent-voters.md)
+- [Two packets from 3 fill only one position](same-signer.md)
 - [Two reporters must agree on which omission has priority](unequal-priority.md)
 - [Two safe-looking extensions fail together](two-extensions.md)
 - [Two shorter hint schedules can slow each other down](wire-experiments.md)
@@ -57,7 +60,7 @@ These pages separate counterexamples for one proposed rule from conditional limi
 
 - [Submitter cancelled the evaluation](outcome-cancelled.md) · 3
 - [Evaluator reported a failure during verification or simulation](outcome-evaluation-failed.md) · 3
-- [Official result did not improve the record](outcome-no-record.md) · 230
+- [Official result did not improve the record](outcome-no-record.md) · 234
 - [Evaluator reported a failure during setup](outcome-setup-failed.md) · 39
 
 [Read the structured outcomes](../data/unaccepted.json) · [Read the negative-result register](../data/negatives.json)

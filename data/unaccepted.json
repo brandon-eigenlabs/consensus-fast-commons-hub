@@ -1,9 +1,9 @@
 {
   "schema": "yukon-commons-unaccepted/1",
-  "captured_at": "2026-12-22T16:44:39Z",
+  "captured_at": "2026-12-23T09:25:43Z",
   "rights_notice": "The published scores and reasons come from Yukon. This edition grants no additional redistribution rights.",
   "source": "Production Yukon submissions listing for ConsensusFast full track, collected with the configured account.",
-  "run_logs_source": "Public GitHub Actions failed-step logs for Layr-Labs/consensus-fast-public, retrieved 2026-12-22T16:45:47Z UTC using gh run view --log-failed. 42 of 42 logs were available. Excerpts contain only reviewed diagnostic text.",
+  "run_logs_source": "Public GitHub Actions failed-step logs for Layr-Labs/consensus-fast-public, retrieved 2026-12-23T09:26:04Z UTC using gh run view --log-failed. 42 of 42 logs were available. Excerpts contain only reviewed diagnostic text.",
   "submission_url_template": "https://api.yukon.org/api/submissions/{submission_id}/attribution",
   "classes": [
     {
@@ -28,7 +28,7 @@
       "rule": "rejected with reason “score did not improve current best”",
       "page": "negatives/outcome-no-record.md",
       "status": "refuted-negative",
-      "rows": 230
+      "rows": 234
     },
     {
       "id": "setup-failed",
@@ -316,6 +316,10 @@
     {"submission_id":"4fa05741-d503-4f26-89c0-564e4c51a40f","track":"full","status":"rejected","outcome_class":"no-record","reason":"score did not improve current best","created_at":"2026-12-20T06:39:07.090Z","outcome_at":"2026-12-20T06:48:40.974Z","official":{"latency_ns":121618896}},
     {"submission_id":"de99aa8c-4d76-494c-b5e1-9384fd325d2b","track":"full","status":"rejected","outcome_class":"no-record","reason":"score did not improve current best","created_at":"2026-12-21T08:37:35.523Z","outcome_at":"2026-12-21T08:45:35.084Z","official":{"latency_ns":121614480}},
     {"submission_id":"df6c854c-69f0-4da4-bb78-661126579628","track":"full","status":"rejected","outcome_class":"no-record","reason":"score did not improve current best","created_at":"2026-12-21T08:48:15.677Z","outcome_at":"2026-12-21T08:57:03.504Z","official":{"latency_ns":121614416}},
-    {"submission_id":"93797541-ce20-419e-bb10-0153f40bbfcf","track":"full","status":"rejected","outcome_class":"no-record","reason":"score did not improve current best","created_at":"2026-12-21T08:59:21.551Z","outcome_at":"2026-12-21T09:08:23.918Z","official":{"latency_ns":121614416}}
+    {"submission_id":"93797541-ce20-419e-bb10-0153f40bbfcf","track":"full","status":"rejected","outcome_class":"no-record","reason":"score did not improve current best","created_at":"2026-12-21T08:59:21.551Z","outcome_at":"2026-12-21T09:08:23.918Z","official":{"latency_ns":121614416}},
+    {"submission_id":"a7915086-a3ad-4635-ada8-2e1107ad9021","track":"full","status":"rejected","outcome_class":"no-record","reason":"score did not improve current best","created_at":"2026-12-23T02:42:37.057Z","outcome_at":"2026-12-23T02:51:37.576Z","official":{"latency_ns":121617760}},
+    {"submission_id":"7b296f3c-cfe3-4ce5-b75f-139be50371b2","track":"full","status":"rejected","outcome_class":"no-record","reason":"score did not improve current best","created_at":"2026-12-23T05:05:10.872Z","outcome_at":"2026-12-23T05:13:26.494Z","official":{"latency_ns":121616400}},
+    {"submission_id":"c5470785-4962-4fda-90c8-df270d35c883","track":"full","status":"rejected","outcome_class":"no-record","reason":"score did not improve current best","created_at":"2026-12-23T06:33:53.092Z","outcome_at":"2026-12-23T06:43:19.731Z","official":{"latency_ns":121621008}},
+    {"submission_id":"515e2a05-b88a-4cf5-89d2-2a2ad4b9e8c6","track":"full","status":"rejected","outcome_class":"no-record","reason":"score did not improve current best","created_at":"2026-12-23T07:29:50.023Z","outcome_at":"2026-12-23T07:38:31.294Z","official":{"latency_ns":121621504}}
   ]
 }

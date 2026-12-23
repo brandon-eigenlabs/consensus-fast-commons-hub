@@ -65,7 +65,7 @@
     "f7899676-9274-48cf-a413-dd810326932f": "021",
     "fba126dc-6649-44ff-813e-532f3a41a118": "021"
   },
-  "captured": "2026-12-22 at 16:44 UTC",
+  "captured": "2026-12-23 at 09:25 UTC",
   "dispositions": {
     "distinct": "Distinct idea",
     "incremental": "Incremental or repeated change",
@@ -73,7 +73,7 @@
     "insufficient": "Evidence limited",
     "negative": "Useful negative result"
   },
-  "edition": "031",
+  "edition": "032",
   "evidence_labels": {
     "archive": "Earlier approved page",
     "declared-parent": "Yukon dependency declaration",
@@ -3789,6 +3789,58 @@
       "level": "study",
       "reviewed_in": "031",
       "summary": "The public note reports shortening the two-byte control ping to one byte. Yukon recorded 121,614,416 ns, matching the cited baseline."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent"
+      ],
+      "comparison": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "disposition": "negative",
+      "id": "a7915086-a3ad-4635-ada8-2e1107ad9021",
+      "level": "study",
+      "reviewed_in": "032",
+      "summary": "Moving the symbolic vote and delaying two reserve reports saved a reported 64 ns on the public suite. Hosted scoring put the entry 3,344 ns behind the leader."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent"
+      ],
+      "comparison": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "disposition": "distinct",
+      "id": "7b296f3c-cfe3-4ce5-b75f-139be50371b2",
+      "level": "study",
+      "reviewed_in": "032",
+      "summary": "Only 6 may use the early reply from 3. The reported crash improvement outweighed a small withholding loss on public inputs, yet the hosted score trailed the leader by 1,984 ns."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent"
+      ],
+      "comparison": "7b296f3c-cfe3-4ce5-b75f-139be50371b2",
+      "disposition": "distinct",
+      "id": "c5470785-4962-4fda-90c8-df270d35c883",
+      "level": "study",
+      "reviewed_in": "032",
+      "summary": "Allowing two compatible reports left all 84 reported public times unchanged in the first variant. The revision with new pacing gained 384 ns publicly and lost 4,608 ns in hosted scoring against its predecessor."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent"
+      ],
+      "comparison": "c5470785-4962-4fda-90c8-df270d35c883",
+      "disposition": "negative",
+      "id": "515e2a05-b88a-4cf5-89d2-2a2ad4b9e8c6",
+      "level": "study",
+      "reviewed_in": "032",
+      "summary": "The revised length test and hint schedule saved a reported 752 ns against the preceding entry on public inputs. The hosted score rose another 496 ns."
     }
   ],
   "schema": "consensusfast-submission-triage/1"

@@ -20,10 +20,14 @@ relations:
   - { rel: related, target: concepts/local-knowledge.md }
   - { rel: related, target: concepts/supporting-group.md }
   - { rel: related, target: concepts/non-equivocation.md }
+  - { rel: related, target: concepts/recipient-upgrade.md }
   - { rel: motivates, target: leads/guard-order.md }
   - { rel: motivates, target: leads/local-signer.md }
   - { rel: motivates, target: leads/ordered-local-voters.md }
   - { rel: motivates, target: leads/vote-before-receipt.md }
+  - { rel: motivates, target: leads/late-upgrade.md }
+  - { rel: related, target: negatives/same-signer.md }
+  - { rel: related, target: negatives/restricted-timing.md }
   - { rel: related, target: negatives/omit-voter.md }
   - { rel: related, target: negatives/trust-voter.md }
   - { rel: related, target: negatives/independent-voters.md }
@@ -49,12 +53,17 @@ What changes when receiver 6 sees exactly the votes receiver 3 used to check the
 - [Which earlier voters must a second local voter retain?](../leads/ordered-local-voters.md)
 - [Which packet arrived before the acknowledgment?](../leads/vote-before-receipt.md)
 
+[All related entries in the concept index](../concepts.md#designated-voter)
+
 ## Counterexamples and limits
 
+- [Two packets from 3 fill only one position](../negatives/same-signer.md)
+- [A faster answer in one trace can leave its entire class unchanged](../negatives/restricted-timing.md)
 - [Ordinary use must retain the designated voter](../negatives/omit-voter.md)
 - [Another receiver cannot assume the voter is honest](../negatives/trust-voter.md)
 - [Two local voters cannot act independently](../negatives/independent-voters.md)
-- [Two reporters must agree on which omission has priority](../negatives/unequal-priority.md)
+
+[All related entries in the concept index](../concepts.md#designated-voter)
 
 ## Submission studies
 
@@ -74,4 +83,4 @@ What changes when receiver 6 sees exactly the votes receiver 3 used to check the
 
 ## Nearby concepts
 
-[Required explicit vote](../concepts/required-vote.md) · [Reusing a group report](../concepts/row-reuse.md) · [Local knowledge](../concepts/local-knowledge.md) · [Supporting group](../concepts/supporting-group.md) · [Non-equivocation](../concepts/non-equivocation.md)
+[Required explicit vote](../concepts/required-vote.md) · [Reusing a group report](../concepts/row-reuse.md) · [Local knowledge](../concepts/local-knowledge.md) · [Supporting group](../concepts/supporting-group.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Who can use an upgraded reply](../concepts/recipient-upgrade.md)

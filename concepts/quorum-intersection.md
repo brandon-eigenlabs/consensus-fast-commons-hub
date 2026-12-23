@@ -4,7 +4,7 @@ title: "Quorum intersection"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["bracha", "fast-byzantine-consensus", "paired-witness-broadcast", "crusader-rounds", "finite-counter-verification", "revisiting-recovery", "erdos-ko-rado", "byzantine-quorums", "cool", "modular-brb", "bosco", "hydrozoan", "flexible-paxos", "fast-flexible", "flexible-bft", "asymmetric-trust", "masking-load", "disjoint-belief", "probabilistic-quorums", "minicast-rounds", "finwhale", "refined-quorums", "federated-quorums", "quorum-subsumption", "lamport-bounds", "uniform-adopt-commit", "signature-free-simplex", "it-hotstuff", "minimmit", "bolt-dumbo", "threshold-decomposition", "paxos-epr", "verified-stellar", "heterogeneous-paxos", "reconfigurable-quorums", "elastic-quorums", "fast-paxos", "flutter", "aspen", "small-bqs", "frugal", "orcaella", "matching-set", "crusader-extension", "auxiliary-views"]
+cites: ["bracha", "fast-byzantine-consensus", "paired-witness-broadcast", "crusader-rounds", "finite-counter-verification", "revisiting-recovery", "erdos-ko-rado", "byzantine-quorums", "cool", "modular-brb", "bosco", "hydrozoan", "flexible-paxos", "fast-flexible", "flexible-bft", "asymmetric-trust", "masking-load", "disjoint-belief", "probabilistic-quorums", "minicast-rounds", "finwhale", "refined-quorums", "federated-quorums", "quorum-subsumption", "lamport-bounds", "uniform-adopt-commit", "signature-free-simplex", "it-hotstuff", "minimmit", "bolt-dumbo", "threshold-decomposition", "paxos-epr", "verified-stellar", "heterogeneous-paxos", "reconfigurable-quorums", "elastic-quorums", "fast-paxos", "flutter", "aspen", "small-bqs", "frugal", "orcaella", "matching-set", "crusader-extension", "auxiliary-views", "sailfish"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -43,6 +43,7 @@ relations:
   - { rel: related, target: concepts/required-vote.md }
   - { rel: related, target: concepts/recovery-threshold.md }
   - { rel: related, target: concepts/auxiliary-vote.md }
+  - { rel: related, target: concepts/conditional-denial.md }
   - { rel: motivates, target: leads/commit-bridge.md }
   - { rel: motivates, target: leads/fast-rbc.md }
   - { rel: motivates, target: leads/sender-mask.md }
@@ -62,6 +63,8 @@ relations:
   - { rel: motivates, target: leads/exact-ack-group.md }
   - { rel: motivates, target: leads/guarded-reuse.md }
   - { rel: motivates, target: leads/one-more-backer.md }
+  - { rel: motivates, target: leads/two-options.md }
+  - { rel: related, target: negatives/one-clearance.md }
   - { rel: related, target: negatives/witness-count.md }
   - { rel: related, target: negatives/another-voter.md }
   - { rel: related, target: negatives/late-check.md }
@@ -99,11 +102,11 @@ Identify the shared honest voter. Which exact fact about its report forces a uni
 
 ## Counterexamples and limits
 
+- [A release for 5 can leave an outstanding reply to 6](../negatives/one-clearance.md)
 - [A vote for the backup cannot supply a third supporter of the primary](../negatives/witness-count.md)
 - [A positive from a different sender can leave the conflict intact](../negatives/another-voter.md)
 - [Checking a deferred voter at the receiver can miss a disagreement at the sender](../negatives/late-check.md)
 - [An unresolved symbol and the primary can use up the entire intersection](../negatives/inside-primary.md)
-- [A reusable report alone cannot supply the last genuine origin](../negatives/unbound-origin.md)
 
 [All related entries in the concept index](../concepts.md#quorum-intersection)
 
@@ -129,4 +132,4 @@ Identify the shared honest voter. Which exact fact about its report forces a uni
 
 ## Nearby concepts
 
-[Decision evidence](../concepts/quorum-certificates.md) · [Fallback and locks](../concepts/fallback.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Intersecting families](../concepts/intersecting-families.md) · [Erasure coding](../concepts/erasure-coding.md) · [Quorum families](../concepts/quorum-families.md) · [Sampling risk](../concepts/sampling-risk.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Reusing a group report](../concepts/row-reuse.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Required explicit vote](../concepts/required-vote.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md) · [Auxiliary vote](../concepts/auxiliary-vote.md)
+[Decision evidence](../concepts/quorum-certificates.md) · [Fallback and locks](../concepts/fallback.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Intersecting families](../concepts/intersecting-families.md) · [Erasure coding](../concepts/erasure-coding.md) · [Quorum families](../concepts/quorum-families.md) · [Sampling risk](../concepts/sampling-risk.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Reusing a group report](../concepts/row-reuse.md) · [Relay thresholds](../concepts/relay-threshold.md) · [Excluding a known fault](../concepts/excluded-fault.md) · [Required explicit vote](../concepts/required-vote.md) · [Threshold for recovering a prior decision](../concepts/recovery-threshold.md) · [Auxiliary vote](../concepts/auxiliary-vote.md) · [When a negative reply counts](../concepts/conditional-denial.md)

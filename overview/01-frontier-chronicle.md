@@ -87,3 +87,7 @@ Two partial reports can [identify a common vote](../two-symbols.md#example) yet 
 ## When can a shorter frame hold up the receiver?
 
 [Move a reply past an endorsement](../crossover.md#overtake) and [measure the cost at a different receiver](../crossover.md#penalty). [Test shortening and spacing separately](../both-changes.md#paired) before combining them.
+
+## Can the sender of an early answer count against it later?
+
+[Trace a negative reply](../upgrades.md#release) and [deliver the two replies out of order](../upgrades.md#order). Then check [which execution sets the maximum](../restricted-reply.md#timing).

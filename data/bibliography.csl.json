@@ -6226,5 +6226,136 @@
     "URL": "https://crypto-test.ethz.ch/publications/files/BKLL20.pdf#page=21",
     "DOI": "10.1007/978-3-030-64375-1_13",
     "page": "353-380"
+  },
+  {
+    "id": "vantage",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Polyanskii",
+        "given": "Nikita"
+      }
+    ],
+    "title": "Vantage: Availability-Graded Broadcast for Signature-Free BFT",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2608.16504v2",
+    "URL": "https://arxiv.org/pdf/2608.16504v2#page=36",
+    "DOI": "10.48550/arXiv.2608.16504"
+  },
+  {
+    "id": "sailfish",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Shrestha",
+        "given": "Nibesh"
+      },
+      {
+        "family": "Shrothrium",
+        "given": "Rohan"
+      },
+      {
+        "family": "Kate",
+        "given": "Aniket"
+      },
+      {
+        "family": "Nayak",
+        "given": "Kartik"
+      }
+    ],
+    "title": "Sailfish: Towards Improving the Latency of DAG-Based BFT",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "IEEE Symposium on Security and Privacy 2025",
+    "URL": "https://opencryptology.org/2024/472/versions/20260428T172000Z.pdf#page=16",
+    "DOI": "10.1109/SP61157.2025.00021",
+    "page": "1928-1946"
+  },
+  {
+    "id": "basil",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Suri-Payer",
+        "given": "Florian"
+      },
+      {
+        "family": "Burke",
+        "given": "Matthew"
+      },
+      {
+        "family": "Wang",
+        "given": "Zheng"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yunhao"
+      },
+      {
+        "family": "Alvisi",
+        "given": "Lorenzo"
+      },
+      {
+        "family": "Crooks",
+        "given": "Natacha"
+      }
+    ],
+    "title": "Basil: Breaking up BFT with ACID (transactions)",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "ACM SOSP 2021",
+    "URL": "https://www.cs.cornell.edu/~fsp/reports/Suri21Basil.pdf#page=6",
+    "DOI": "10.1145/3477132.3483552",
+    "page": "1-17"
+  },
+  {
+    "id": "bchain",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Duan",
+        "given": "Sisi"
+      },
+      {
+        "family": "Meling",
+        "given": "Hein"
+      },
+      {
+        "family": "Peisert",
+        "given": "Sean"
+      },
+      {
+        "family": "Zhang",
+        "given": "Haibin"
+      }
+    ],
+    "title": "BChain: Byzantine Replication with High Throughput and Embedded Reconfiguration",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "OPODIS 2014, Lecture Notes in Computer Science",
+    "URL": "https://userpages.cs.umbc.edu/hbzhang/files/bchain.pdf#page=27",
+    "DOI": "10.1007/978-3-319-14472-6_7",
+    "page": "91-106"
   }
 ]

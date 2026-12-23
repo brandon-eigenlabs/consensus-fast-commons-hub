@@ -1,27 +1,27 @@
 {
-  "captured_at": "2026-12-22T16:44:39Z",
+  "captured_at": "2026-12-23T09:25:43Z",
   "challenge": "eigenlabs/consensus-fast",
   "collection": "fa2fd38881f55a2c2e6140237df7d2a4f99dd11ee4f7d2786d6a4a647433276b",
   "files": [
     {
-      "content": "sha256:f80b2729d66d95858140255ad29549445e13a7d32222f2b01c32a4364dec845b",
+      "content": "sha256:b843836e7fc50464174d92d404a7f1567b5f93d49c5c83f074d0975ecdf08fd3",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
       "size": 30302,
-      "supersedes": "sha256:2a7b67ec29ea5244be182422027c029dfd33bfe4d9b5b56d9ce6f8ca8dee93b3",
+      "supersedes": "sha256:f80b2729d66d95858140255ad29549445e13a7d32222f2b01c32a4364dec845b",
       "title": "Evidence, use and verification",
       "type": "report"
     },
     {
-      "content": "sha256:857c16b61decb184d1777fa8b92eb6985416ae7c12f9ea6aa355ba857a684cfe",
+      "content": "sha256:85d71ca0134bace31a08285b5baa8bf97e473c2e21a1c554d790ff2a40cb7590",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 11362,
-      "supersedes": "sha256:b58aedb206db2c72efb6a1c55431be0661b95743bcc8d71e77536147671d7cc9",
+      "size": 11611,
+      "supersedes": "sha256:857c16b61decb184d1777fa8b92eb6985416ae7c12f9ea6aa355ba857a684cfe",
       "title": "ConsensusFast research library",
       "type": "synthesis"
     },
@@ -56,35 +56,35 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:51ef32c7b9bb0f5fb523442384d87ffe5fe792940a1dbf8996aa886a4e199849",
+      "content": "sha256:03b8e4c1749589e476cfdcf07a549d79478b1e707d242e662a0e53739d9b8acf",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/x-bibtex",
       "path": "bibliography.bib",
       "role": "bibliography",
-      "size": 79364,
-      "supersedes": "sha256:0f816d30f6e618aea96e81a63229105c8b35b317d968f094e443340bc5c91464",
+      "size": 80862,
+      "supersedes": "sha256:51ef32c7b9bb0f5fb523442384d87ffe5fe792940a1dbf8996aa886a4e199849",
       "title": "bibliography.bib",
       "type": "dataset"
     },
     {
-      "content": "sha256:1c5c3495ea3cb5575b528d2a51e1acefe6dba4c794ce91e55d7a5b6b5c64611f",
+      "content": "sha256:1b54cc8f4373f1f26f55808438cf720abe46564360f6f6f9d8ba39e18f75b824",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/vnd.citationstyles.csl+json",
       "path": "bibliography.csl.json",
       "role": "bibliography",
-      "size": 140328,
-      "supersedes": "sha256:47352abd1474733d0a9102b88c1b1b4b4e5c78190ff064667c86bfcd6e4233db",
+      "size": 143145,
+      "supersedes": "sha256:1c5c3495ea3cb5575b528d2a51e1acefe6dba4c794ce91e55d7a5b6b5c64611f",
       "title": "bibliography.csl.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:d026297704a5d12b16f44982891aa2d41447007fb06fb6daf3b0a941594e9303",
+      "content": "sha256:1e52ae1ce2e58acae4da71f5e3cea417126b0ee044b32646da6fee0c857fa636",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/json",
       "path": "bibliography.json",
       "role": "bibliography",
-      "size": 288189,
-      "supersedes": "sha256:58f2d336a961f49482a458c263a8586c50b94cdc6d5a0d795f61187c8998e670",
+      "size": 294136,
+      "supersedes": "sha256:d026297704a5d12b16f44982891aa2d41447007fb06fb6daf3b0a941594e9303",
       "title": "bibliography.json",
       "type": "dataset"
     },
@@ -109,35 +109,35 @@
       "type": "report"
     },
     {
-      "content": "sha256:f79b051c7b55184c25127dc60735c3bc62e5a2f701bfa9dbecab08a53f6b8fb3",
+      "content": "sha256:bb224ddf81f0520e5d20260761970e47e25abef945c4bce7d7235b9f3b5fea10",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts.md",
       "role": "report",
-      "size": 181222,
-      "supersedes": "sha256:91e4a50934ccca4523570269b18fd5ba778fb23f5c7197216a1dc86668a21495",
+      "size": 185401,
+      "supersedes": "sha256:f79b051c7b55184c25127dc60735c3bc62e5a2f701bfa9dbecab08a53f6b8fb3",
       "title": "Concept guide",
       "type": "report"
     },
     {
-      "content": "sha256:9c6c0408b62c4874f35d50c3c8bcc1153f0d27535683c6770691582dcfed335c",
+      "content": "sha256:968ef55fd135b0204b66081ca50884cef3549e0f6b3c135a1c7bc29dc9e084e8",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/README.md",
       "role": "guide",
-      "size": 4607,
-      "supersedes": "sha256:4ab7ee59137ee086be1c8dad4deabe6a1551a8d7b8fd04858637b37c78a72893",
+      "size": 4719,
+      "supersedes": "sha256:9c6c0408b62c4874f35d50c3c8bcc1153f0d27535683c6770691582dcfed335c",
       "title": "Concepts",
       "type": "synthesis"
     },
     {
-      "content": "sha256:df852479a2c68bd209696c285d0cbbef1d21fdb4f42aa49454da686dfbba8174",
+      "content": "sha256:c41909a718287323aeb08d52049946beae76620eaeaf03fb43ec41e3c4f8962a",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/ack-binding.md",
       "role": "concept",
-      "size": 6370,
-      "supersedes": "sha256:0ad7e250d21574085b34c63f2043d4861923dc87e7645a14cdfbf691223b1ae7",
+      "size": 6499,
+      "supersedes": "sha256:df852479a2c68bd209696c285d0cbbef1d21fdb4f42aa49454da686dfbba8174",
       "title": "What an acknowledgment confirms",
       "type": "synthesis"
     },
@@ -202,13 +202,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:8ae931187046d95caa53d45d22e436e27d278a68b1fe3ba663b4b35beb406b57",
+      "content": "sha256:77913eeee860ec66a4483e3073cbb5262423f7bd24f017e9e50132e21c209218",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/causal-paths.md",
       "role": "concept",
-      "size": 6597,
-      "supersedes": "sha256:b7f51e3ac1a63fec01ca35fc0dc9f9ce31a4499bc0f4a9297981120c2f1fabe3",
+      "size": 6609,
+      "supersedes": "sha256:8ae931187046d95caa53d45d22e436e27d278a68b1fe3ba663b4b35beb406b57",
       "title": "Causal paths",
       "type": "synthesis"
     },
@@ -233,13 +233,22 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:6ff00136208fa8b08410edff62071753e5bd56950dc36fd55d60dd73ccf0c91c",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "concepts/conditional-denial.md",
+      "role": "concept",
+      "size": 2810,
+      "title": "When a negative reply counts",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:e300bf14c022f80e5f97e9d970896de74ff455215c36c8e2a42e1bdbf199d0bd",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/confusability.md",
       "role": "concept",
       "size": 3753,
-      "supersedes": "sha256:c20bef54d44596035aab8e729b958f48e1498d65b459c097f406651f60fefc39",
       "title": "Confusability",
       "type": "synthesis"
     },
@@ -270,7 +279,6 @@
       "path": "concepts/coverage-by-deadline.md",
       "role": "concept",
       "size": 3077,
-      "supersedes": "sha256:bd731a40612cf738e9454d0424f48b9e4dde897984564f12f820564fd87342f0",
       "title": "Coverage by a deadline",
       "type": "synthesis"
     },
@@ -285,13 +293,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:ffb7cb803b0dca7e3006f2152fea23caf5e456a28dd0ab4b552091b3a3d68d4d",
+      "content": "sha256:648ead5c5c174738a3484255ebeb1620c80b098d0df389c975313e67ec19fe90",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/critical-path-switch.md",
       "role": "concept",
-      "size": 2934,
-      "supersedes": "sha256:846275fe84525f8ca60305f9d1ee05f60e836c359275884dd82db5e14b89e8e6",
+      "size": 3096,
+      "supersedes": "sha256:ffb7cb803b0dca7e3006f2152fea23caf5e456a28dd0ab4b552091b3a3d68d4d",
       "title": "Critical path switch",
       "type": "synthesis"
     },
@@ -302,7 +310,6 @@
       "path": "concepts/decision-conditions.md",
       "role": "concept",
       "size": 6116,
-      "supersedes": "sha256:8a9d9a2b474ef11b01074358755692dcfe6ea2962b7a3fbfc6726e458e40bb53",
       "title": "Decision preconditions",
       "type": "synthesis"
     },
@@ -323,7 +330,6 @@
       "path": "concepts/deferred-vote.md",
       "role": "concept",
       "size": 6102,
-      "supersedes": "sha256:7d4e34622d179451019227bbaca843e1277977d793468c58bdc4f176849476e7",
       "title": "Deferred votes",
       "type": "synthesis"
     },
@@ -348,13 +354,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:55709c012a0d0d2a65c9839ccbd5ec75e1344dc8ff562ca7acd0018a28fdc263",
+      "content": "sha256:4009cb2e01f160ec61414621e25069fb14d1c7446e4fffb78a69dba3068dc7c8",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/designated-voter.md",
       "role": "concept",
-      "size": 4344,
-      "supersedes": "sha256:803a1f29a61d43d7b2b7cddedee9535ed1248e34263582249fa1e774911a4bc9",
+      "size": 4883,
+      "supersedes": "sha256:55709c012a0d0d2a65c9839ccbd5ec75e1344dc8ff562ca7acd0018a28fdc263",
       "title": "Designated local voter",
       "type": "synthesis"
     },
@@ -395,17 +401,17 @@
       "path": "concepts/early-stopping.md",
       "role": "concept",
       "size": 4953,
-      "supersedes": "sha256:803a3d2f369e9b5578ae3de640fe6c05ee8637f37dcfc03cbd8075fc839e0af5",
       "title": "Early deciding and early stopping",
       "type": "synthesis"
     },
     {
-      "content": "sha256:e0c425400e74c9167c62536ea8a7706f54f991889efac2aaa63f5eb0d7b41281",
+      "content": "sha256:2b1c8462518e3578239d3a1f0f10fbd4a3e957ec91a3a785db8671f449dfae36",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/equivocation.md",
       "role": "concept",
-      "size": 4629,
+      "size": 4639,
+      "supersedes": "sha256:e0c425400e74c9167c62536ea8a7706f54f991889efac2aaa63f5eb0d7b41281",
       "title": "Equivocation",
       "type": "synthesis"
     },
@@ -430,13 +436,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:315ee30960282686207c01b84f706363ca207d3956f411bcc7dbc7bf9dc38079",
+      "content": "sha256:4b2aaa7e17494e682deb4b9a3961d5bf14dcff8199150dce6706a4816820e582",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/event-order.md",
       "role": "concept",
-      "size": 10718,
-      "supersedes": "sha256:5176fe8856812aa2730b4637bef9c4aa7a148c2d15ca76865c671300e8c860ec",
+      "size": 10772,
+      "supersedes": "sha256:315ee30960282686207c01b84f706363ca207d3956f411bcc7dbc7bf9dc38079",
       "title": "Order of local events",
       "type": "synthesis"
     },
@@ -457,7 +463,6 @@
       "path": "concepts/execution-merging.md",
       "role": "concept",
       "size": 4066,
-      "supersedes": "sha256:b79d09c64060b358a979b3846b100e921b21ecdf01cf729641201c5d91226152",
       "title": "Merging executions",
       "type": "synthesis"
     },
@@ -468,7 +473,6 @@
       "path": "concepts/external-validity.md",
       "role": "concept",
       "size": 5807,
-      "supersedes": "sha256:8bfa2ac6cdce91c3bca139217d3fe86e0de803b9eb7361649a8876e7fb3fdad0",
       "title": "External validity",
       "type": "synthesis"
     },
@@ -479,7 +483,6 @@
       "path": "concepts/fallback.md",
       "role": "concept",
       "size": 6057,
-      "supersedes": "sha256:70f562f4079f6f1c57ffa1a841b3feea2db395e8f60ed17ae7903731629735ef",
       "title": "Fallback and locks",
       "type": "synthesis"
     },
@@ -490,7 +493,6 @@
       "path": "concepts/fast-path.md",
       "role": "concept",
       "size": 7539,
-      "supersedes": "sha256:82fe9452c44f1461c244ed39dd4a012a04aa3c8a656b7efe4c545cdddb9b058b",
       "title": "Optimistic decisions",
       "type": "synthesis"
     },
@@ -501,7 +503,6 @@
       "path": "concepts/fault-sets.md",
       "role": "concept",
       "size": 5626,
-      "supersedes": "sha256:44ff44f8dfad43b8137affaf5b73495f4b7e17d06efea819d374bb8c5585c4a6",
       "title": "Possible fault sets",
       "type": "synthesis"
     },
@@ -526,13 +527,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:b6fe197e3d7ab858e72d1a019035c8582e48367f03fc17d939920e22473c6417",
+      "content": "sha256:2961ed0571031f97df1681f22df3c8303ef064bec9010981483366d9d8fee66f",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/hint-streaming.md",
       "role": "concept",
-      "size": 8851,
-      "supersedes": "sha256:4048ba83b596018f009a99529937c89d72199f321eb59aa9852794de21c6df39",
+      "size": 8905,
+      "supersedes": "sha256:b6fe197e3d7ab858e72d1a019035c8582e48367f03fc17d939920e22473c6417",
       "title": "Hint streams",
       "type": "synthesis"
     },
@@ -543,7 +544,6 @@
       "path": "concepts/implicit-evidence.md",
       "role": "concept",
       "size": 4083,
-      "supersedes": "sha256:b01a459da3836ecaa3685100991929abb420e2d524e25c33d7328d2dfd990513",
       "title": "Evidence from a sender’s choice of message",
       "type": "synthesis"
     },
@@ -564,18 +564,17 @@
       "path": "concepts/indistinguishability.md",
       "role": "concept",
       "size": 6892,
-      "supersedes": "sha256:a055071c4000c15dce5b67bdf33d152239e9ea01477f5969ee1ed446f421b07b",
       "title": "Indistinguishable histories",
       "type": "synthesis"
     },
     {
-      "content": "sha256:00daab9a99e9e55ed46497d5c4a2f3a25e7fdf3cb94dbe997f378775c9c3c339",
+      "content": "sha256:5ffd05553989517cda596d5b2f2770bd39ac74ccc5b513a4f7f9b8cb808ef409",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/input-pacing.md",
       "role": "concept",
-      "size": 7070,
-      "supersedes": "sha256:eb7257a54766b3af3ee4bb1a33fe2e8bc60025c004f74c51742e4b06e3b4b4f7",
+      "size": 7178,
+      "supersedes": "sha256:00daab9a99e9e55ed46497d5c4a2f3a25e7fdf3cb94dbe997f378775c9c3c339",
       "title": "Input pacing",
       "type": "synthesis"
     },
@@ -616,7 +615,6 @@
       "path": "concepts/joint-binding.md",
       "role": "concept",
       "size": 3818,
-      "supersedes": "sha256:bbc413bce5cd9ee15cc9c4f47bdeb2a1ee15556571fd06bc202272563cecd348",
       "title": "Joint binding of vote fragments",
       "type": "synthesis"
     },
@@ -631,13 +629,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:6b15938be52242db6c71fb04ac028789398a8d8f4a018f48dd30f81d0200fbd2",
+      "content": "sha256:03aa131729014342442652342c14a15f1880ee610a09e2d510788e51565d8fdd",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/local-knowledge.md",
       "role": "concept",
-      "size": 8019,
-      "supersedes": "sha256:3f1aff56f82827c10170e9769dd7cb134236d67c3d6148fe4cc6432aca238acc",
+      "size": 8316,
+      "supersedes": "sha256:6b15938be52242db6c71fb04ac028789398a8d8f4a018f48dd30f81d0200fbd2",
       "title": "Local knowledge",
       "type": "synthesis"
     },
@@ -648,7 +646,6 @@
       "path": "concepts/lower-bounds.md",
       "role": "concept",
       "size": 4699,
-      "supersedes": "sha256:8718d66069ec19a79d106366b52225af62b37f01aeb1c13cbe1e9795f1674d5b",
       "title": "Lower bounds",
       "type": "synthesis"
     },
@@ -669,7 +666,6 @@
       "path": "concepts/network-assumptions.md",
       "role": "concept",
       "size": 4436,
-      "supersedes": "sha256:a6d3d2c1e19d3d1ae79dc7ba2599ecf18c34d84465dd3bcafb81da2a4c675891",
       "title": "Network assumptions",
       "type": "synthesis"
     },
@@ -720,7 +716,6 @@
       "path": "concepts/paired-comparison.md",
       "role": "concept",
       "size": 8125,
-      "supersedes": "sha256:edec5a8e030bc7e240da10c1814f0601414e5cedd1d95a60557791f984b2df80",
       "title": "Paired comparison",
       "type": "synthesis"
     },
@@ -731,7 +726,6 @@
       "path": "concepts/performance-profile.md",
       "role": "concept",
       "size": 3065,
-      "supersedes": "sha256:85ae388c8bc9beba2d4be0cc4fe3e8f900bf97762574fc16cf1ed1ff26ae77d9",
       "title": "Performance profile",
       "type": "synthesis"
     },
@@ -742,7 +736,6 @@
       "path": "concepts/preemption-lag.md",
       "role": "concept",
       "size": 2656,
-      "supersedes": "sha256:9a043424984cd15dee45fd65a635ea513420e0be00290ebba7f59210347e8f4f",
       "title": "Preemption lag",
       "type": "synthesis"
     },
@@ -773,7 +766,6 @@
       "path": "concepts/probabilistic-liveness.md",
       "role": "concept",
       "size": 6431,
-      "supersedes": "sha256:87177a282ef86d2e0fe4a801d232d59ab72ec8484d5e387b48c2733c77c60f9b",
       "title": "Probabilistic liveness",
       "type": "synthesis"
     },
@@ -794,7 +786,6 @@
       "path": "concepts/protocol-refinement.md",
       "role": "concept",
       "size": 5583,
-      "supersedes": "sha256:938e7cb0ea277721f859fb460624b3c016e7a08b39a6dc24b7e8651bdb29b0a4",
       "title": "Protocol refinement",
       "type": "synthesis"
     },
@@ -805,18 +796,17 @@
       "path": "concepts/queue-headroom.md",
       "role": "concept",
       "size": 5039,
-      "supersedes": "sha256:a3172b57671e8ec5c37d8e2544f345556d5eb68130591acaf66592b9b5808415",
       "title": "Queue headroom",
       "type": "synthesis"
     },
     {
-      "content": "sha256:1d8861663720bd60e1ac95f182baf9cccffb7988e910d8282da35bfedc67719b",
+      "content": "sha256:a683d873550a3ef7fb1681443b0f51937e042de667b4dcab5e7cb0635dea303a",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/quorum-certificates.md",
       "role": "concept",
-      "size": 6405,
-      "supersedes": "sha256:fc04addc1108acba09a8ada100af8b13f74e00a581dd4d3076762c32347b702d",
+      "size": 6459,
+      "supersedes": "sha256:1d8861663720bd60e1ac95f182baf9cccffb7988e910d8282da35bfedc67719b",
       "title": "Decision evidence",
       "type": "synthesis"
     },
@@ -827,18 +817,17 @@
       "path": "concepts/quorum-families.md",
       "role": "concept",
       "size": 6208,
-      "supersedes": "sha256:01dda2303797ba08406b500e579158563b533f49b9c25998f6d803f0c85337aa",
       "title": "Quorum families",
       "type": "synthesis"
     },
     {
-      "content": "sha256:adae934930ef385ba902e48bd18dc6bee4879a64ffbe360ea36dd96ec989f768",
+      "content": "sha256:a7403fd192d1caf5f9fbd670b58cf7261d81c59f4c219e2a093db21fedcca83c",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/quorum-intersection.md",
       "role": "concept",
-      "size": 9284,
-      "supersedes": "sha256:c18c996d0f923b6203162cff3ca85bd3aa3321f11a5aa8e8f5e37a1635b326fd",
+      "size": 9525,
+      "supersedes": "sha256:adae934930ef385ba902e48bd18dc6bee4879a64ffbe360ea36dd96ec989f768",
       "title": "Quorum intersection",
       "type": "synthesis"
     },
@@ -869,48 +858,60 @@
       "path": "concepts/rank-ordering.md",
       "role": "concept",
       "size": 4475,
-      "supersedes": "sha256:3c880bac042a5fefa30448273f7bb7d2853af65d779bf7441588f51aacabe74e",
       "title": "Proposal ranking",
       "type": "synthesis"
     },
     {
-      "content": "sha256:b2a2a814939ab70e5191e66c2cfd9f706e6fc7670a9c5fc991377f9b1cb89760",
+      "content": "sha256:608f476e09ebcae571fee51a721e613d42cc63822ff5592a819c34d497cb98ed",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/receipt-evidence.md",
       "role": "concept",
-      "size": 5969,
+      "size": 6305,
+      "supersedes": "sha256:b2a2a814939ab70e5191e66c2cfd9f706e6fc7670a9c5fc991377f9b1cb89760",
       "title": "Evidence of receipt",
       "type": "synthesis"
     },
     {
-      "content": "sha256:3f39f58a83e5cd895f764dc086221cd00dfe238ddd092e6a1b25bcca1c0662f1",
+      "content": "sha256:a6916a3b46f5765816967732b1af53ff9bede7c6cdc3262d235d30ca4cf227fa",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "concepts/recipient-upgrade.md",
+      "role": "concept",
+      "size": 3320,
+      "title": "Who can use an upgraded reply",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:171da02e69059e72ea232385e11439290f813b03ac0588934c87cbe8247858c2",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/recovery-evidence.md",
       "role": "concept",
-      "size": 11029,
-      "supersedes": "sha256:a7173cf2c42fab0003a2d7192f8aaae46f946f0c143e00afb1b140f8d8e4157a",
+      "size": 11264,
+      "supersedes": "sha256:3f39f58a83e5cd895f764dc086221cd00dfe238ddd092e6a1b25bcca1c0662f1",
       "title": "Evidence carried into recovery",
       "type": "synthesis"
     },
     {
-      "content": "sha256:f886b442d7b5ffbafaddafe43bee5a27bcc0f56c7a102ff9d25e53539c48fc09",
+      "content": "sha256:bb119ed219c3ea84616433a2ad4372ecabe8a4b53dcb262a9c7517052a9a18e7",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/recovery-threshold.md",
       "role": "concept",
-      "size": 3679,
+      "size": 3767,
+      "supersedes": "sha256:f886b442d7b5ffbafaddafe43bee5a27bcc0f56c7a102ff9d25e53539c48fc09",
       "title": "Threshold for recovering a prior decision",
       "type": "synthesis"
     },
     {
-      "content": "sha256:58720cf978a7cd051cca7f3aafb9f1dd9ff482548a557b053c835a5f502fffe4",
+      "content": "sha256:e41363dab2a69f4bfeac89ac6dc883ffc336c23058653c0ffdc836b1790bf59c",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/refusals.md",
       "role": "concept",
-      "size": 3607,
+      "size": 4205,
+      "supersedes": "sha256:58720cf978a7cd051cca7f3aafb9f1dd9ff482548a557b053c835a5f502fffe4",
       "title": "Refusals and contrary votes",
       "type": "synthesis"
     },
@@ -931,7 +932,6 @@
       "path": "concepts/reliable-broadcast.md",
       "role": "concept",
       "size": 5288,
-      "supersedes": "sha256:d745131ea96767718ffbf8d024afa61351970988eb41e8288415da5409c63e31",
       "title": "Reliable broadcast",
       "type": "synthesis"
     },
@@ -942,18 +942,17 @@
       "path": "concepts/required-vote.md",
       "role": "concept",
       "size": 4282,
-      "supersedes": "sha256:66a6f132b60d97d9b5068c3895e08206c01c54ce517183514bd6b09170abf4b2",
       "title": "Required explicit vote",
       "type": "synthesis"
     },
     {
-      "content": "sha256:a2a721071652c462ed72158b15c6016f9a0cc60b5787e76ed714862521ce2c75",
+      "content": "sha256:f5144eb222ef7994580d3e038ff7804a688126b122ab4f1704fbba2293f7c719",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/retained-evidence.md",
       "role": "concept",
-      "size": 6335,
-      "supersedes": "sha256:d9c269538ba97d4ec8d5b3ab0853a303fc63ff703f1d1e51d787b8f79c520c76",
+      "size": 6465,
+      "supersedes": "sha256:a2a721071652c462ed72158b15c6016f9a0cc60b5787e76ed714862521ce2c75",
       "title": "Retaining evidence across stages",
       "type": "synthesis"
     },
@@ -974,7 +973,6 @@
       "path": "concepts/row-reuse.md",
       "role": "concept",
       "size": 6069,
-      "supersedes": "sha256:1b8a981e188bc8abc75c1abc4ec5e4619ddac62ed81824cf9ee39b991d8083f8",
       "title": "Reusing a group report",
       "type": "synthesis"
     },
@@ -995,7 +993,6 @@
       "path": "concepts/scheduling-anomaly.md",
       "role": "concept",
       "size": 4505,
-      "supersedes": "sha256:51d9123a9a5c22c5d19b19edc86062c4b839c92e2c5b6059d5c8e98438e278d8",
       "title": "Scheduling anomaly",
       "type": "synthesis"
     },
@@ -1006,7 +1003,6 @@
       "path": "concepts/secret-sharing.md",
       "role": "concept",
       "size": 3486,
-      "supersedes": "sha256:b82aad4c9a8d16554ce2c6c43e6c5c63b3667ab8c1a374b096d2a3fefcc9e34d",
       "title": "Asynchronous secret sharing",
       "type": "synthesis"
     },
@@ -1037,7 +1033,6 @@
       "path": "concepts/side-information.md",
       "role": "concept",
       "size": 6657,
-      "supersedes": "sha256:67e29b1b4ba1008c6ac5ed6f98a538f8f67c6b49d72cc59190c98fc77d12d9ca",
       "title": "Side information",
       "type": "synthesis"
     },
@@ -1092,12 +1087,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:8eccd1cc1fcd3dedfce89a2594d4465cb70fc82c903b4b148fd6c297a3acd3d6",
+      "content": "sha256:bd874bcbfc2e1ea0419827377fe3eac208ca1d9bc9f69d3a5a6414b71655b170",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/tentative-ack.md",
       "role": "concept",
-      "size": 2450,
+      "size": 3528,
+      "supersedes": "sha256:8eccd1cc1fcd3dedfce89a2594d4465cb70fc82c903b4b148fd6c297a3acd3d6",
       "title": "Tentative acknowledgment",
       "type": "synthesis"
     },
@@ -1118,7 +1114,6 @@
       "path": "concepts/totality-delay.md",
       "role": "concept",
       "size": 3092,
-      "supersedes": "sha256:67d866c205d292ebd2ebdd36928e8ab38d3c8094d02f34779dbaa54a0cda2bd0",
       "title": "Totality delay",
       "type": "synthesis"
     },
@@ -1129,7 +1124,6 @@
       "path": "concepts/validation-spread.md",
       "role": "concept",
       "size": 4159,
-      "supersedes": "sha256:05e85efa9c14a06a796d39293ae4d168879a9d63ea95ab7d63fe06546dd43aa2",
       "title": "Eventual spread of validation",
       "type": "synthesis"
     },
@@ -1150,18 +1144,17 @@
       "path": "concepts/verification.md",
       "role": "concept",
       "size": 5564,
-      "supersedes": "sha256:bf3ac5ccc2cb9a7b8396e591457c19deec67c322c7c10946cff0c75b66484b58",
       "title": "Lean certificate and replay",
       "type": "synthesis"
     },
     {
-      "content": "sha256:99d83004f9af71d2aecde5a2dc456dafef44b6878d5d9e9744dcc3a162fd546b",
+      "content": "sha256:788b56cd4f0f6725f82fded271cd45aa87029f9c1ba33f30ec6c1c261fdc1f3c",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "concepts/wire-encoding.md",
       "role": "concept",
-      "size": 9864,
-      "supersedes": "sha256:bacc03f804a92322ac1c69939114a7337c09deb39591824bbb6a23548f35b7d4",
+      "size": 9918,
+      "supersedes": "sha256:99d83004f9af71d2aecde5a2dc456dafef44b6878d5d9e9744dcc3a162fd546b",
       "title": "Wire encoding",
       "type": "synthesis"
     },
@@ -1216,13 +1209,13 @@
       "type": "report"
     },
     {
-      "content": "sha256:cf07a8b3479f335cc6136f264a356f090537cf0a6c01f4c932c58848edcd7408",
+      "content": "sha256:a950967b37f0a87dc52b412bf7794f28bff9bec8d6bf35740ff703615cc4e424",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "cross-references.md",
       "role": "report",
-      "size": 105545,
-      "supersedes": "sha256:e6a32c9c8ce02948bba9e37169c6efd4efd1cadb988e67a7f571a28485919796",
+      "size": 106057,
+      "supersedes": "sha256:cf07a8b3479f335cc6136f264a356f090537cf0a6c01f4c932c58848edcd7408",
       "title": "Which submissions mention this result?",
       "type": "report"
     },
@@ -1247,133 +1240,134 @@
       "type": "report"
     },
     {
-      "content": "sha256:abb186e7c49c0a9d9fe4df7df5b4a3fa4026a9f88908798743f5854c8be5971f",
+      "content": "sha256:85be39c491984e784a6d59347abb92f0649587ecafdd6806dfd07cdb672daa2a",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/x-bibtex",
       "path": "data/bibliography.bib",
       "role": "bibliography",
-      "size": 79364,
-      "supersedes": "sha256:44d5e87c1cc9909d5bc08e8f0de5f84eaa8066aae8632afa2d40438ad129179d",
+      "size": 80862,
+      "supersedes": "sha256:abb186e7c49c0a9d9fe4df7df5b4a3fa4026a9f88908798743f5854c8be5971f",
       "title": "bibliography.bib",
       "type": "dataset"
     },
     {
-      "content": "sha256:b92b7ad9fbcfc342cc61cad088cbba1d9922be092bae343ad31c38ad349ac71c",
+      "content": "sha256:f2407fd672f2c235250cca604f5162aa5aac4dd6d60e2eedf9d74e6957234a88",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/vnd.citationstyles.csl+json",
       "path": "data/bibliography.csl.json",
       "role": "bibliography",
-      "size": 140328,
-      "supersedes": "sha256:a0ec7518ffc257ef71893f8fded761bb895beb523aa46dfd39a2f0633be29d6a",
+      "size": 143145,
+      "supersedes": "sha256:b92b7ad9fbcfc342cc61cad088cbba1d9922be092bae343ad31c38ad349ac71c",
       "title": "bibliography.csl.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:ae76697652b3ca743759dc72fea8f8b45767bc657c28943de9eeb850a655b208",
+      "content": "sha256:e549a45615f6c456b0ea4c647e7a3d33e6b99a079b5831ff9632a184d5333f10",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/json",
       "path": "data/bibliography.json",
       "role": "bibliography",
-      "size": 327199,
-      "supersedes": "sha256:d8a66ef5fdf10541daf33904a3638a9bd2586299f63c8705b2770b29944f62bc",
+      "size": 333929,
+      "supersedes": "sha256:ae76697652b3ca743759dc72fea8f8b45767bc657c28943de9eeb850a655b208",
       "title": "bibliography.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:86d41d4fccca4562a491b3a28706b52f260808e8dd8c316326462aa126b242e8",
+      "content": "sha256:62a0f28615e6276f7884d30d4c7581aa7f0ce83e39650fd38b4bd2b0a3147b50",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/json",
       "path": "data/declarations.json",
       "role": "lineage-data",
-      "size": 88672,
-      "supersedes": "sha256:f082ceeb67a52e242b25a3aa486633d8331eeafd6da17bce20942367ca55d4cd",
+      "size": 90204,
+      "supersedes": "sha256:86d41d4fccca4562a491b3a28706b52f260808e8dd8c316326462aa126b242e8",
       "title": "declarations.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:70071da27c840db062cb7748dd395aa69e9a03a6bf436ee107675ecfd6c8c161",
+      "content": "sha256:aee8c3ebdea14096add89dfb7e3089e835aabcb586f59f8952f1450706c6ecfe",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
       "size": 92196,
-      "supersedes": "sha256:0e47d1d6e9c1eb9acfd43be4d6269059a32d36519214631049b92963b25e0453",
+      "supersedes": "sha256:70071da27c840db062cb7748dd395aa69e9a03a6bf436ee107675ecfd6c8c161",
       "title": "frontier.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:9bc6c43f0c42e41bcdb5e2272842e23e3444ffc53c7cfc1ff4e7d4065188e285",
+      "content": "sha256:250891de35f44ffb01a29b88a6ad04e43a0a13a615a7588c6b5d291732db97b6",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/json",
       "path": "data/leads.json",
       "role": "leads-data",
-      "size": 141127,
-      "supersedes": "sha256:afb3c020480abe83defec9ecdf45bc629b39500ef38785dcbdf2961b43ba400e",
+      "size": 144420,
+      "supersedes": "sha256:9bc6c43f0c42e41bcdb5e2272842e23e3444ffc53c7cfc1ff4e7d4065188e285",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:2aeebe3923144288e882c212213907e541885cb7f213b851d658f2e6f939f405",
+      "content": "sha256:60f055d4f17ab1b15864ce0681593441266232c67f05a8f64dd8dd4c0404141c",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/json",
       "path": "data/negatives.json",
       "role": "leads-data",
-      "size": 22603,
-      "supersedes": "sha256:6474a8302c2ff44cfc6e8e1e0f8e387435128e35fd4e19f0278fb9eff761b2bb",
+      "size": 23912,
+      "supersedes": "sha256:2aeebe3923144288e882c212213907e541885cb7f213b851d658f2e6f939f405",
       "title": "negatives.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:8003c3589f8aa3f66b247f8785be64baa7e23014a3c0426cdd9f3e7444810013",
+      "content": "sha256:d5be97d2e4bb478f7f837be19ca27aad5ee67019d0ea3d017b438872c3ab96fb",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/json",
       "path": "data/pins.json",
       "role": "frontier-data",
       "size": 25421,
-      "supersedes": "sha256:fd2a413bbb07bd84f1ac258ceb9a750903b91ed10878c7e2bae3c879b7190757",
+      "supersedes": "sha256:8003c3589f8aa3f66b247f8785be64baa7e23014a3c0426cdd9f3e7444810013",
       "title": "pins.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:5bff34b2dc3b2c2581d0be15953c99dac7acacded2f275f755bd1c8648353ee7",
+      "content": "sha256:468d13d56f693fae79a3afe10ac675eb9d728a89c035fe4a3f250a063b582deb",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 3800300,
-      "supersedes": "sha256:c8a6fae1e8324c7015b0d2e350120728b5b9ca29ec76174f2cedb88ef4e873e8",
-      "title": "eigenlabs/consensus-fast Semantic Graph (edition-031)",
+      "size": 4346391,
+      "supersedes": "sha256:5bff34b2dc3b2c2581d0be15953c99dac7acacded2f275f755bd1c8648353ee7",
+      "title": "eigenlabs/consensus-fast Semantic Graph (edition-032)",
       "type": "dataset"
     },
     {
-      "content": "sha256:c06f6b404caf4bdbb5a786c08359fdcb47e16c2c9a9dcea13eefb069a3a27307",
+      "content": "sha256:bb1bf26d7989485c8baf89221ea1bc8463224271f3a267c72ef1ec840df38962",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/json",
       "path": "data/submission-triage.json",
       "role": "lineage-data",
-      "size": 129840,
+      "size": 131865,
+      "supersedes": "sha256:c06f6b404caf4bdbb5a786c08359fdcb47e16c2c9a9dcea13eefb069a3a27307",
       "title": "submission-triage.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:baa19a9b384117b20313123fe891e90cdacb0668ec59a987465e2bf9e3f01941",
+      "content": "sha256:7bdcf4c8f40c2ad1875b48f0194aa4a334bca28805047811950866caa5f10b45",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/json",
       "path": "data/submissions.json",
       "role": "lineage-data",
-      "size": 107733,
-      "supersedes": "sha256:c0482dfc27117d5c2684076a9ac450ac12005af3aa9739841a6f1dab7687d323",
+      "size": 107822,
+      "supersedes": "sha256:baa19a9b384117b20313123fe891e90cdacb0668ec59a987465e2bf9e3f01941",
       "title": "submissions.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:10973982693a5ea3a76233e131c0d4fedbf2893244471088dcfd58d373bbf65b",
+      "content": "sha256:b16e0e3aa0994be0ab8706dd5047019721d5226096f8c85f756735f1d02473b1",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/json",
       "path": "data/unaccepted.json",
       "role": "lineage-data",
-      "size": 92179,
-      "supersedes": "sha256:8130e1c74f1c4e4b62535df1e5c11ef387bbdbb12c2039f2f578b1584da1a01b",
+      "size": 93327,
+      "supersedes": "sha256:10973982693a5ea3a76233e131c0d4fedbf2893244471088dcfd58d373bbf65b",
       "title": "unaccepted.json",
       "type": "dataset"
     },
@@ -1408,13 +1402,13 @@
       "type": "report"
     },
     {
-      "content": "sha256:685d01a9fdaf01bdda77270135deab224fb66dcd6bc928a0f1ac6acfeaf24791",
+      "content": "sha256:5569657d232d81784b2e1584df1131f80f8a821dedc91e577baf5f6707044c4b",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "editions.md",
       "role": "report",
-      "size": 35428,
-      "supersedes": "sha256:3e0e817a4f5959ea0f2901caa2fbc70776c0bbfa1d7833d30180a01c3f483e01",
+      "size": 36420,
+      "supersedes": "sha256:685d01a9fdaf01bdda77270135deab224fb66dcd6bc928a0f1ac6acfeaf24791",
       "title": "What changed in the library",
       "type": "report"
     },
@@ -1529,46 +1523,46 @@
       "type": "report"
     },
     {
-      "content": "sha256:408052bd70ad5781f7a1cdcec4ea054963565bf43e83264d40ede2b0c0115205",
+      "content": "sha256:2e7ba4531c48e2a0dac66b2d47a6a41bde417f6d35142eca59386c860a3e9a55",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "index.md",
       "role": "report",
-      "size": 59132,
-      "supersedes": "sha256:6f891cb34db722c93a1a9430f19090846b49f88929bb673d9e0581c57c0df54b",
+      "size": 60259,
+      "supersedes": "sha256:408052bd70ad5781f7a1cdcec4ea054963565bf43e83264d40ede2b0c0115205",
       "title": "Submission index",
       "type": "report"
     },
     {
-      "content": "sha256:4353b92a2f8cc3be906830f49ea528b4124c04d4024f6e07b26aa978e91479ca",
+      "content": "sha256:6ad605bdb0133c46f947ecdf2cddbd19af3975b4d06d929d5e5103ca5c835998",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/json",
       "path": "leads.json",
       "role": "leads-data",
-      "size": 131472,
-      "supersedes": "sha256:1f0588d8e3b042b72a23f192416422ba7ada33b0757931c784b3b2ee95cedcdd",
+      "size": 134545,
+      "supersedes": "sha256:4353b92a2f8cc3be906830f49ea528b4124c04d4024f6e07b26aa978e91479ca",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:7618368346b8617d05d9360f52ddbaa5cbd1d3df519fcd5b65df75aa69403f06",
+      "content": "sha256:b08bda9b42ac3762d0656dd21efdcee2d3f546c455a1fa4e351e5c5763dd0acd",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "leads.md",
       "role": "report",
-      "size": 147437,
-      "supersedes": "sha256:3a1b1d0dffd8189418673e70a705f14813f2e7bfff102ed0ae1d98893c221ce0",
+      "size": 150769,
+      "supersedes": "sha256:7618368346b8617d05d9360f52ddbaa5cbd1d3df519fcd5b65df75aa69403f06",
       "title": "Experiments worth running",
       "type": "report"
     },
     {
-      "content": "sha256:2e68f7a10171f9d5a42e1937ad1568962e25ad93d1148645571a3050d15624e2",
+      "content": "sha256:030a853c62cf9b19265179f185e141710e7d1715ffd27f3f8f5d8548f4a105e1",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "leads/README.md",
       "role": "guide",
-      "size": 7474,
-      "supersedes": "sha256:7e57a96a3a77806b872dc7219d620deb7145f12c9016a1ac071b63e3f47f197c",
+      "size": 7622,
+      "supersedes": "sha256:2e68f7a10171f9d5a42e1937ad1568962e25ad93d1148645571a3050d15624e2",
       "title": "Research questions",
       "type": "synthesis"
     },
@@ -1940,6 +1934,16 @@
       "role": "lead",
       "size": 3232,
       "title": "Can a late vote enable a return after recovery has begun?",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:100953cb39950b328e8722dbb0b009e7bc2f9dad5461f8db759ee555108bd80d",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "leads/late-upgrade.md",
+      "role": "lead",
+      "size": 3589,
+      "title": "What survives an acknowledgment delivered out of order?",
       "type": "synthesis"
     },
     {
@@ -2329,7 +2333,6 @@
       "path": "leads/silent-witness.md",
       "role": "lead",
       "size": 3774,
-      "supersedes": "sha256:c4c67208d4335c1d587b5b86f40ffd4252188b1e44793449ae393eb53c179e11",
       "title": "Can a single target finish after two exchanges if two other parties withhold?",
       "type": "synthesis"
     },
@@ -2444,6 +2447,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:fa00fc3e266083f278135b0861ed47c19777d2545efa6cedb63962f680a54b35",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "leads/two-options.md",
+      "role": "lead",
+      "size": 3132,
+      "title": "Can two recipients clear their options separately?",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:7cebf1db22b6153be3b393899069f58194deab1fd2c2c9047dbeab8b6f7b627f",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
@@ -2504,13 +2517,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:fece8d9a379c10181c9d3f7588670c854a65481507edbd2f51e403c52334b89a",
+      "content": "sha256:f6ab3c7dd80e1ab501aea7dc3006e4ba747e78757bbdbcb25087943dcc2c46f1",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/json",
       "path": "mentions.json",
       "role": "lineage-data",
-      "size": 204394,
-      "supersedes": "sha256:92fba392b53c1d5eb8a5a3ed2f87a300c81e09b224cc45e5bf2d03980a90cdbc",
+      "size": 204962,
+      "supersedes": "sha256:fece8d9a379c10181c9d3f7588670c854a65481507edbd2f51e403c52334b89a",
       "title": "mentions.json",
       "type": "dataset"
     },
@@ -2535,13 +2548,13 @@
       "type": "report"
     },
     {
-      "content": "sha256:3e75dccee5c376e2bbdc0c4c475e34b261395cfccebed4875f5efcdd6fa4116f",
+      "content": "sha256:b2d48ca07c8b0961b63e258728b235616d8dc000f028453b516203270e5864eb",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "negatives/README.md",
       "role": "guide",
-      "size": 4493,
-      "supersedes": "sha256:877fc4ad0ee4c513acb4ba94b4f52b3256cbbd486d3c75361a36638642a6be5d",
+      "size": 4721,
+      "supersedes": "sha256:3e75dccee5c376e2bbdc0c4c475e34b261395cfccebed4875f5efcdd6fa4116f",
       "title": "Counterexamples and measured limits",
       "type": "synthesis"
     },
@@ -2786,6 +2799,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:9489d288711e69c995b84ca63c51cbde3da679532cd3179e748e79eb4c6bba34",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "negatives/one-clearance.md",
+      "role": "negative-result",
+      "size": 2162,
+      "title": "A release for 5 can leave an outstanding reply to 6",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:3721f0cbc08b3f69088ed74e9379a83da932ba19d3b86e71dd03033b52ef847d",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
@@ -2806,13 +2829,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:2ae866dd8a9217119072deb00818c5704c7b8c90576c311941c4e8b20b273c5f",
+      "content": "sha256:eae477a548a77b5d39ac38aac7fefc42fa754d04394bcbe21a6a5a809743b19b",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "negatives/outcome-no-record.md",
       "role": "negative-result",
       "size": 644,
-      "supersedes": "sha256:39113d73dc1d9ceb92b5963175dad64a35f83c7d1fd44f84e80c7d489ea7d3bf",
+      "supersedes": "sha256:2ae866dd8a9217119072deb00818c5704c7b8c90576c311941c4e8b20b273c5f",
       "title": "Official result did not improve the record",
       "type": "synthesis"
     },
@@ -2884,6 +2907,26 @@
       "role": "negative-result",
       "size": 3130,
       "title": "An earlier relay can shift the slowest receiver",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:262399e53ad71ad7d972df5bf67dd942d16045643ab316a29131e5babe014264",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "negatives/restricted-timing.md",
+      "role": "negative-result",
+      "size": 2211,
+      "title": "A faster answer in one trace can leave its entire class unchanged",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:bc4fad8ded9218128b814ba25c3a58332d02bc6ad07bf83aac665fd1aa03c44b",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "negatives/same-signer.md",
+      "role": "negative-result",
+      "size": 2160,
+      "title": "Two packets from 3 fill only one position",
       "type": "synthesis"
     },
     {
@@ -3107,23 +3150,24 @@
       "type": "report"
     },
     {
-      "content": "sha256:7c84ce03be4fb8a65e6b1569210cf1e93fea19260f03e0ba30d31c4166436d3b",
+      "content": "sha256:977e26eb46a355ca41f1fabc6a29a30cd4c1f8ce9f990e995053ba1ff8efc014",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "overview/00-contract-and-thresholds.md",
       "role": "overview",
       "size": 3940,
-      "supersedes": "sha256:cee0e1288c53484b18b63e2e073c26d05770d7cb797fe015098b25815ebc911d",
+      "supersedes": "sha256:7c84ce03be4fb8a65e6b1569210cf1e93fea19260f03e0ba30d31c4166436d3b",
       "title": "Which evidence lets a node decide?",
       "type": "synthesis"
     },
     {
-      "content": "sha256:b5619ae7f1e40b048f6670c58491067507a0088ac8e7b520658067f6e9ccf9fa",
+      "content": "sha256:f9f89448524952fd37ed883b4d2f6a8ea924e878355afdb2afe4872df1f399e4",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
-      "size": 11586,
+      "size": 11842,
+      "supersedes": "sha256:b5619ae7f1e40b048f6670c58491067507a0088ac8e7b520658067f6e9ccf9fa",
       "title": "How the frontier moved",
       "type": "synthesis"
     },
@@ -3148,24 +3192,24 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:ae9f993a86e5008faafa33d155da764e8d5a45a45946036da94b8ff22643bc5b",
+      "content": "sha256:51e9494cd2b68c49eaa56bf7faaa115388ad2e8529dadc44633fbe80c8aed9a1",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "papers.md",
       "role": "report",
-      "size": 729080,
-      "supersedes": "sha256:a3a754f8b4e286b4abaa4afca56ffb134bfe9d0e0fe089029968607a1001545b",
+      "size": 743255,
+      "supersedes": "sha256:ae9f993a86e5008faafa33d155da764e8d5a45a45946036da94b8ff22643bc5b",
       "title": "Annotated bibliography",
       "type": "report"
     },
     {
-      "content": "sha256:e0508f2c50381a7e83ed7fc3921e376c3885641ade5b39718570cbbf56ebc6df",
+      "content": "sha256:b830c889ae2e259a968a67b5ce06997eefd5eb55ae02458d15de294cd325f866",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "papers/README.md",
       "role": "guide",
-      "size": 46312,
-      "supersedes": "sha256:7eb02c6f8998664ac882b8cd7c269d78dec20e5e10220ad46278245fd819766a",
+      "size": 46621,
+      "supersedes": "sha256:e0508f2c50381a7e83ed7fc3921e376c3885641ade5b39718570cbbf56ebc6df",
       "title": "Papers and reading notes",
       "type": "synthesis"
     },
@@ -3177,6 +3221,26 @@
       "role": "paper-note",
       "size": 2769,
       "title": "Asynchronous Byzantine Agreement with Subquadratic Communication",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8c8d47c86e0c4df29127b6332ed8cf793d37bbc6f424e1128f16b7d526c5bcfc",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "papers/basil.md",
+      "role": "paper-note",
+      "size": 2545,
+      "title": "Basil: Breaking up BFT with ACID (transactions)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5142a262b13161ced137d23325e02977f7334c2f901fba701a501c6e7614eeed",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "papers/bchain.md",
+      "role": "paper-note",
+      "size": 2525,
+      "title": "BChain: Byzantine Replication with High Throughput and Embedded Reconfiguration",
       "type": "synthesis"
     },
     {
@@ -3260,6 +3324,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:3efedc3a8263a787ec15d9c655b9f4c699259cf3fb1a87e6fc02aec45130c736",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "papers/sailfish.md",
+      "role": "paper-note",
+      "size": 2532,
+      "title": "Sailfish: Towards Improving the Latency of DAG-Based BFT",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:e1fddad06eff39f8a9b91a138c6036017200c952df860e944f4afba0ed1b5604",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
@@ -3287,6 +3361,16 @@
       "role": "paper-note",
       "size": 2635,
       "title": "Timing Anomalies in Dynamically Scheduled Microprocessors",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:81a98bd6579e12ee82b2dd3a1f8221b8ad3f4fd517eb33d7ba66f2d0f3b7832a",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "papers/vantage.md",
+      "role": "paper-note",
+      "size": 2465,
+      "title": "Vantage: Availability-Graded Broadcast for Signature-Free BFT",
       "type": "synthesis"
     },
     {
@@ -3480,6 +3564,16 @@
       "type": "report"
     },
     {
+      "content": "sha256:47a5a61cf3e60fd5bc21e602563bc03cdc333384de57182ba12437c94ad19f3e",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "restricted-reply.md",
+      "role": "report",
+      "size": 16142,
+      "title": "Can one early confirmation compensate for a late vote?",
+      "type": "report"
+    },
+    {
       "content": "sha256:0be433321f2f931ab17568ef1cf6b748ae06e682fb13350f224c341bddec57b8",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/json",
@@ -3520,13 +3614,13 @@
       "type": "report"
     },
     {
-      "content": "sha256:1ddd098b4316fc88ec6dffd82660440b5502b974815eb2da3ec1f7b0d422b428",
+      "content": "sha256:0c0fe9c0757b2d4fb182e48738cc8af4cd308e86487360d24fc7ff2178bcf562",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/json",
       "path": "scores.json",
       "role": "frontier-data",
-      "size": 90454,
-      "supersedes": "sha256:c58e7fb5944be00b4497cf7ebe7474a4d30d9ae78c18be5a8c3d5c4157391d9a",
+      "size": 92078,
+      "supersedes": "sha256:1ddd098b4316fc88ec6dffd82660440b5502b974815eb2da3ec1f7b0d422b428",
       "title": "scores.json",
       "type": "dataset"
     },
@@ -3541,13 +3635,13 @@
       "type": "report"
     },
     {
-      "content": "sha256:32ade794186edcbb8947ed7e58d78e8995482639381e7e2e5d252c7b804622a3",
+      "content": "sha256:b98cfbab076add1afcc6232784f86f143b7d433b3144c0609dc67efeddd5b1d8",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/ld+json",
       "path": "semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 815395,
-      "supersedes": "sha256:67fe8889a47f6803b31880b50ac91e3f0fd7ed6c2d826aaa4cb1247c675c998e",
+      "size": 829895,
+      "supersedes": "sha256:32ade794186edcbb8947ed7e58d78e8995482639381e7e2e5d252c7b804622a3",
       "title": "semantic-graph.jsonld",
       "type": "dataset"
     },
@@ -3582,35 +3676,35 @@
       "type": "report"
     },
     {
-      "content": "sha256:f4e79a0df45c31c86bcf9e0a9595b40e82851b6240b4edf0e71c15c88499e0ff",
+      "content": "sha256:72dd9be8c1f433c8ec25b57dcfe56432960e9e429a7d1c11067f74e29b4ae036",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "application/json",
       "path": "studies.json",
       "role": "lineage-data",
-      "size": 191489,
-      "supersedes": "sha256:99a8bce3cb05b89d1ee8d8cbe65b4e161b08bd214a311455a0d8c268ac02aa72",
+      "size": 198397,
+      "supersedes": "sha256:f4e79a0df45c31c86bcf9e0a9595b40e82851b6240b4edf0e71c15c88499e0ff",
       "title": "studies.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:7450bf94c54ffcda107faeaba44ea426bbc9cb01581a83e5904b6c066e06b76b",
+      "content": "sha256:dab513b44bf5ef22e238d041ad3f3f486f94d50f5232ee30555f5e77040b875f",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "submissions.md",
       "role": "report",
-      "size": 235474,
-      "supersedes": "sha256:8a512be4c8cf03eebda69427d95c00efb3a46d35a094d65fe4d7f853bbb64431",
+      "size": 244154,
+      "supersedes": "sha256:7450bf94c54ffcda107faeaba44ea426bbc9cb01581a83e5904b6c066e06b76b",
       "title": "From the protocol notebook",
       "type": "report"
     },
     {
-      "content": "sha256:095edf7ef35549c7cc7d7923249400d16009c577bcd80d7cc22a806c995d921d",
+      "content": "sha256:a7be98387f760d42c3dc2526970b1831517c889930756fb0d4796c7f22a6c255",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "submissions/01d52cd0.md",
       "role": "submission-note",
-      "size": 9589,
-      "supersedes": "sha256:e38e6639a771d479caf4fdae2f7bb1e6f94ea1eaad59b490bc92e95c0265c00b",
+      "size": 10121,
+      "supersedes": "sha256:095edf7ef35549c7cc7d7923249400d16009c577bcd80d7cc22a806c995d921d",
       "title": "Relay can stop after three compact acknowledgments · 01d52cd0",
       "type": "synthesis"
     },
@@ -3691,7 +3785,6 @@
       "path": "submissions/0ae156c1.md",
       "role": "submission-note",
       "size": 1666,
-      "supersedes": "sha256:ad69c2c4e03d459ef05e11a70fabecd4502b7028ed207d303d48080a40112704",
       "title": "Submission 0ae156c1",
       "type": "synthesis"
     },
@@ -3722,7 +3815,6 @@
       "path": "submissions/0c7db132.md",
       "role": "submission-note",
       "size": 3597,
-      "supersedes": "sha256:f6e16acb0fedea200d07afa5afc4e99fd0fa3aa38678a346db55f7f78afbe163",
       "title": "Move a late value into an existing broadcast · 0c7db132",
       "type": "synthesis"
     },
@@ -3757,13 +3849,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:8a4f4f42c7cd903ed7cdecef7c60365103a22b835cf7f6dc6f8c247a955b5595",
+      "content": "sha256:d1a8ffd70ee9359f05d161cd70646fa820c9d44540d135886c36b36d7229973b",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "submissions/12d106f3.md",
       "role": "submission-note",
-      "size": 3595,
-      "supersedes": "sha256:48366366c4e9ddd0cc3e044b1616c1a3b7dee73f5f3d4e0f466252f5f23c0d9b",
+      "size": 3691,
+      "supersedes": "sha256:8a4f4f42c7cd903ed7cdecef7c60365103a22b835cf7f6dc6f8c247a955b5595",
       "title": "Move the reserve vote and the checked disclosure forward · 12d106f3",
       "type": "synthesis"
     },
@@ -3798,12 +3890,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:8e8529bed8fc5f5073a9026e101d4b12f1602b67b79e9b11877aa76d6a869691",
+      "content": "sha256:d30bf3ee85125ae48b18bfd7de2bd80ec1aa029116f68d15a1a840586b9d1e8d",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "submissions/188b4c04.md",
       "role": "submission-note",
-      "size": 4347,
+      "size": 4616,
+      "supersedes": "sha256:8e8529bed8fc5f5073a9026e101d4b12f1602b67b79e9b11877aa76d6a869691",
       "title": "Three reversible exchanges and a priority for the sender’s own roster · 188b4c04",
       "type": "synthesis"
     },
@@ -3888,13 +3981,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:0b5ccaff10572f625c2a2643a95f9ba7408e3bbaaeaac860d2a8703df282fc5d",
+      "content": "sha256:58fc3c77ecab6cad7b98dcaad11da192a82d27e0b0a002dbb5840e689f384ed3",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "submissions/1f095b44.md",
       "role": "submission-note",
-      "size": 10036,
-      "supersedes": "sha256:00261e6182f1bbbfc9b00e47f05731483223ee6f05076e19d4687ce85ab55e92",
+      "size": 10299,
+      "supersedes": "sha256:0b5ccaff10572f625c2a2643a95f9ba7408e3bbaaeaac860d2a8703df282fc5d",
       "title": "Two rosters for a hidden vote · 1f095b44",
       "type": "synthesis"
     },
@@ -3929,12 +4022,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:754cc4b9b98d396d83ed027aead537b244d66a38010c5e3becdd2bc491d7494e",
+      "content": "sha256:4940cb987fd69e8b2e0e01ccba8d9244ebf8b2d3b78130594b868786dc1fb729",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "submissions/218e05be.md",
       "role": "submission-note",
-      "size": 3099,
+      "size": 3405,
+      "supersedes": "sha256:754cc4b9b98d396d83ed027aead537b244d66a38010c5e3becdd2bc491d7494e",
       "title": "Start the reserve vote as soon as the backup arrives · 218e05be",
       "type": "synthesis"
     },
@@ -4045,7 +4139,6 @@
       "path": "submissions/36d15460.md",
       "role": "submission-note",
       "size": 9890,
-      "supersedes": "sha256:bc4e0e0cdbac73b2dfebc98279b3c041fe68efdc234017359762524568f2c58c",
       "title": "Count a deferred vote when the group omits the primary · 36d15460",
       "type": "synthesis"
     },
@@ -4160,13 +4253,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:66775271cced03cda1b522384b342802f0438e4dd42941202dcb14252f7e1b9d",
+      "content": "sha256:800924355c581aebf9e536a6f58c4fbc15bdd3a2da8eb5174993e842e6478a31",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "submissions/4629e43b.md",
       "role": "submission-note",
-      "size": 8638,
-      "supersedes": "sha256:9f9b3aef0cd9fe61435ec13c047b7a0bd7a334c3da10fd39cf4bd76ae0214a42",
+      "size": 8907,
+      "supersedes": "sha256:66775271cced03cda1b522384b342802f0438e4dd42941202dcb14252f7e1b9d",
       "title": "Witness lets a designated voter check one report locally · 4629e43b",
       "type": "synthesis"
     },
@@ -4207,7 +4300,6 @@
       "path": "submissions/505094bd.md",
       "role": "submission-note",
       "size": 11889,
-      "supersedes": "sha256:195abd1588fe04b0df86a075a30b31c95db69a2650ac8e62b8c67a2094849e47",
       "title": "Defer a vote’s value and repair a possible disagreement · 505094bd",
       "type": "synthesis"
     },
@@ -4219,6 +4311,16 @@
       "role": "submission-note",
       "size": 3209,
       "title": "Widening the late hint window lost on the hosted score · 506fd9da",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f274c44e0dd02de752ec31b594073b0ab4f4a9aa1a86446ba01384675cf686c3",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "submissions/515e2a05.md",
+      "role": "submission-note",
+      "size": 3587,
+      "title": "Accounting for two tag bytes changes the worst case · 515e2a05",
       "type": "synthesis"
     },
     {
@@ -4298,7 +4400,6 @@
       "path": "submissions/5f1975e5.md",
       "role": "submission-note",
       "size": 5827,
-      "supersedes": "sha256:b0b62d37f888e251b0015dd895ce5e33f8fb4f72428de1f62b086e4f5c6288d3",
       "title": "Decide on unanimous direct votes · 5f1975e5",
       "type": "synthesis"
     },
@@ -4343,6 +4444,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:fbf0852553dcbf51dd839e7f620e7fae94a01a0766e9421f31eab4749192b9d1",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "submissions/648695f7.md",
+      "role": "submission-note",
+      "size": 1223,
+      "title": "Submission 648695f7",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:7f81a6f851fa0633198714a9f738d42a72c4c78e45c9548504fe8541790fa4a2",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
@@ -4353,12 +4464,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:6a718cc4510c712c3c79d0b7cd660079277639d16d6e256084c60584b47c146b",
+      "content": "sha256:221f11210f2baeec6b8e5d3684589f9ef36a978d97084f78b69c2650d9f556ab",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "submissions/661eb2a3.md",
       "role": "submission-note",
-      "size": 2684,
+      "size": 2780,
+      "supersedes": "sha256:6a718cc4510c712c3c79d0b7cd660079277639d16d6e256084c60584b47c146b",
       "title": "Remove the sixth-vote deferral · 661eb2a3",
       "type": "synthesis"
     },
@@ -4409,7 +4521,6 @@
       "path": "submissions/69b6e091.md",
       "role": "submission-note",
       "size": 4328,
-      "supersedes": "sha256:8e47410cb59d6964dde05b1db60d3901f6fb2bd4adcb09ba108f85b4190604e1",
       "title": "Cover five groups with one common omission · 69b6e091",
       "type": "synthesis"
     },
@@ -4420,7 +4531,6 @@
       "path": "submissions/6a1f3ca7.md",
       "role": "submission-note",
       "size": 4679,
-      "supersedes": "sha256:9b425f8059edce42713c5e8ff5aa10b0c07913658a961bbf41cac8b09d213089",
       "title": "Shorten the upper end of the wire-padding curve · 6a1f3ca7",
       "type": "synthesis"
     },
@@ -4431,7 +4541,6 @@
       "path": "submissions/6b369eea.md",
       "role": "submission-note",
       "size": 4485,
-      "supersedes": "sha256:d9cac96ff41a11863dc0f3f2fb4ba01b309e6d927d3bdfd0fd76e44a42000c70",
       "title": "Join two coded halves before choosing the value · 6b369eea",
       "type": "synthesis"
     },
@@ -4522,7 +4631,6 @@
       "path": "submissions/799d28ca.md",
       "role": "submission-note",
       "size": 5422,
-      "supersedes": "sha256:5f4834acb644f29a02fcb97de628fa84f05ef63551ea628ac3bd9a2ef30c8d0b",
       "title": "Encode unfinished rows in one byte and wait for useful hints · 799d28ca",
       "type": "synthesis"
     },
@@ -4534,6 +4642,16 @@
       "role": "submission-note",
       "size": 4196,
       "title": "Name a provisional roster before all five inputs arrive · 7a2ce48d",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:ea1b78a831e0d4224907e433757ddf304aea353904aeaa27b86ac561dc845608",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "submissions/7b296f3c.md",
+      "role": "submission-note",
+      "size": 3770,
+      "title": "An early reply that only the last voter may use · 7b296f3c",
       "type": "synthesis"
     },
     {
@@ -4553,7 +4671,6 @@
       "path": "submissions/82c90169.md",
       "role": "submission-note",
       "size": 5546,
-      "supersedes": "sha256:8f4fd8e630ce70dfa676bfff56860d33e0acf9e9d62a769ad8ff8cc03d774749",
       "title": "Decide inside a group when peers are silent · 82c90169",
       "type": "synthesis"
     },
@@ -4584,7 +4701,6 @@
       "path": "submissions/8fabf5dd.md",
       "role": "submission-note",
       "size": 4711,
-      "supersedes": "sha256:e4fbe0163c308541c10c01e64334ab0ca271804c5ca6465a3a4a4e4e887000e3",
       "title": "Find the minimum shared by candidate rows · 8fabf5dd",
       "type": "synthesis"
     },
@@ -4649,13 +4765,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:ac262ab93fff78de7facbadab08b9bdb039a6e07255c72fcc421b7257db15690",
+      "content": "sha256:a621eed5ca233a5137fac36c82a682cc40c08e83502c1d80adc973dabc409bba",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "submissions/README.md",
       "role": "guide",
-      "size": 23656,
-      "supersedes": "sha256:caee862994f974f4be0d00129b93393d88372e75aa7d34adda7458eca3273bac",
+      "size": 24061,
+      "supersedes": "sha256:ac262ab93fff78de7facbadab08b9bdb039a6e07255c72fcc421b7257db15690",
       "title": "Competition records",
       "type": "synthesis"
     },
@@ -4667,6 +4783,16 @@
       "role": "submission-note",
       "size": 4553,
       "title": "Use one advertised value for both hints and votes · a7704e29",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f6beee42033f31ffe54a46d17206210aeb52aee647e0e0f856bc6633c1fac006",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "submissions/a7915086.md",
+      "role": "submission-note",
+      "size": 3327,
+      "title": "Moving the symbol changes which report waits · a7915086",
       "type": "synthesis"
     },
     {
@@ -4720,13 +4846,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:34daa8c78d273281bef34214a91a6ad80962b89c7d8a65d669063197f6a8f37c",
+      "content": "sha256:53258dd93d9f9a6a00f27a2834fa8f3cf1ac680f8ec30919f43dc41790780818",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "submissions/b3645ab2.md",
       "role": "submission-note",
-      "size": 3788,
-      "supersedes": "sha256:4831ac9182f679a23f1876d397bfdfc5470610148eb8525a3380d405f2d7b130",
+      "size": 3884,
+      "supersedes": "sha256:34daa8c78d273281bef34214a91a6ad80962b89c7d8a65d669063197f6a8f37c",
       "title": "An empty acknowledgment from sender 1 · b3645ab2",
       "type": "synthesis"
     },
@@ -4751,12 +4877,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:5fa88696bca6e8228a800ba37f9696a84d82818fe5ccf7c9f39155ab6a3733b3",
+      "content": "sha256:94dbd8d0e310bf0a5bcae91016031950c34b077220003327f5e6890002c83408",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "submissions/b72b769c.md",
       "role": "submission-note",
-      "size": 2671,
+      "size": 2767,
+      "supersedes": "sha256:5fa88696bca6e8228a800ba37f9696a84d82818fe5ccf7c9f39155ab6a3733b3",
       "title": "Empty acknowledgment and an earlier row · b72b769c",
       "type": "synthesis"
     },
@@ -4767,7 +4894,6 @@
       "path": "submissions/b77fe264.md",
       "role": "submission-note",
       "size": 4604,
-      "supersedes": "sha256:8b00472105646dc98cee5e1181484610c20bf73b28acae61b8e1be0e82cb101b",
       "title": "Keep listening for one last useful hint at sender 3 · b77fe264",
       "type": "synthesis"
     },
@@ -4778,7 +4904,6 @@
       "path": "submissions/b8016cc3.md",
       "role": "submission-note",
       "size": 4283,
-      "supersedes": "sha256:e2f1b8341dcd86f9e408f8b72c2c8818510d7c153db0af302b1c9c17200b1da3",
       "title": "Wait for a useful final hint when a short row still fits · b8016cc3",
       "type": "synthesis"
     },
@@ -4799,7 +4924,6 @@
       "path": "submissions/b94e35c4.md",
       "role": "submission-note",
       "size": 4206,
-      "supersedes": "sha256:fbcd335d4fd6eb1ed05a02b24b7892e21e67b0e22057f0f8bc05a1a0abcbb1fb",
       "title": "Use early-vote evidence and avoid a separate wait · b94e35c4",
       "type": "synthesis"
     },
@@ -4810,7 +4934,6 @@
       "path": "submissions/bbb5a798.md",
       "role": "submission-note",
       "size": 3296,
-      "supersedes": "sha256:2c5e7ca7f8cc9ebf33022710e429afc2577944e76c8a17504eede559347259bd",
       "title": "Keep two honest lists and send shorter rows · bbb5a798",
       "type": "synthesis"
     },
@@ -4852,6 +4975,16 @@
       "role": "submission-note",
       "size": 3497,
       "title": "Deliver after every participant echoes · c1ae53ed",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:1278898923f57f43e0e324b581cc8964909398f9557f99fc4759a3aa56dccf27",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "submissions/c5470785.md",
+      "role": "submission-note",
+      "size": 3997,
+      "title": "Which reserve reports can share a certificate? · c5470785",
       "type": "synthesis"
     },
     {
@@ -4941,7 +5074,6 @@
       "path": "submissions/d22f3555.md",
       "role": "submission-note",
       "size": 4628,
-      "supersedes": "sha256:d74bab69fdba8d94607702a3ca918feef2674ef962235f4bff4ae3fb305be00b",
       "title": "Use a smaller family alongside six-person certificates · d22f3555",
       "type": "synthesis"
     },
@@ -5056,12 +5188,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:48dd6d2babdd578c1a5a8227a52c9c2b6793daf885c4f7d22a56474416fab8f9",
+      "content": "sha256:d68e0be39167d9ccbdfd4ef0c2b5104e9dc700b143878e29e82cc69c26283954",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "submissions/e585fa7a.md",
       "role": "submission-note",
-      "size": 6437,
+      "size": 6700,
+      "supersedes": "sha256:48dd6d2babdd578c1a5a8227a52c9c2b6793daf885c4f7d22a56474416fab8f9",
       "title": "Give 5 and 6 separate domains for a compact report · e585fa7a",
       "type": "synthesis"
     },
@@ -5116,12 +5249,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:0f98e1d8519fdd6a4fa69011336b750144b1da9b9c5cb785c3f9f1c59e61b4e0",
+      "content": "sha256:adb22464f84c593bff2a0789e384e306ab46549bc2ec51f92d696b1287446749",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
       "path": "submissions/f0068157.md",
       "role": "submission-note",
-      "size": 2431,
+      "size": 2527,
+      "supersedes": "sha256:0f98e1d8519fdd6a4fa69011336b750144b1da9b9c5cb785c3f9f1c59e61b4e0",
       "title": "Restore the primary vote after observing competing evidence · f0068157",
       "type": "synthesis"
     },
@@ -5142,7 +5276,6 @@
       "path": "submissions/f65a6a47.md",
       "role": "submission-note",
       "size": 3620,
-      "supersedes": "sha256:674c42ccf2372eec5f87634ed267992e15721062c46892a833910cc15ea8157f",
       "title": "Pace inputs by value to vote one message earlier · f65a6a47",
       "type": "synthesis"
     },
@@ -5163,7 +5296,6 @@
       "path": "submissions/fd274d59.md",
       "role": "submission-note",
       "size": 3593,
-      "supersedes": "sha256:956f6a125c4896af81dfa1330d4bb5e0ca6922914fc47673c0c22ec658fff896",
       "title": "Lock a candidate before reliable broadcast · fd274d59",
       "type": "synthesis"
     },
@@ -5184,7 +5316,6 @@
       "path": "submissions/fe1de47f.md",
       "role": "submission-note",
       "size": 4102,
-      "supersedes": "sha256:5c0f24c642b4d27ec7cf95ee01bd3aa685f2a6368f6908a5687e6212d18c0fe6",
       "title": "Look up a proposal by four bytes and vote for the full value · fe1de47f",
       "type": "synthesis"
     },
@@ -5319,6 +5450,26 @@
       "type": "report"
     },
     {
+      "content": "sha256:ff125fc9768fcbc7daf4cfee573d11b081fea464def5eb99cadaf4a0a7ed9588",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "application/json",
+      "path": "upgrades.json",
+      "role": "report",
+      "size": 526654,
+      "title": "upgrades.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:98f58c97ae8b0ce687968356e68aa787187c8f8942e102163586873b92520694",
+      "licence": "LicenseRef-No-Additional-Grant",
+      "media_type": "text/markdown",
+      "path": "upgrades.md",
+      "role": "report",
+      "size": 11785,
+      "title": "When can 3 count against a value it helped 6 choose?",
+      "type": "report"
+    },
+    {
       "content": "sha256:bd7e288077272df6dd9958e66b38c07b50af53e2a113ce0d1b82022bb8091c8f",
       "licence": "LicenseRef-No-Additional-Grant",
       "media_type": "text/markdown",
@@ -5349,8 +5500,8 @@
       "type": "report"
     }
   ],
-  "prev_edition": "60f0471094646edafe285e332ce9f64ff9f712a635872c1ada05968114270ed5",
+  "prev_edition": "c0d2cffbcf1f8dc56625741a5b89757f03c14844987d33fb33baf65984c9d7e6",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-031"
+  "tag": "edition-032"
 }

@@ -4,7 +4,7 @@ title: "Causal paths"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["reliable-cone", "disjoint-belief", "action-preconditions", "null-messages", "unbeatable", "lamport-bounds", "easy-proofs", "mergeable-executions", "cheap-paxos", "fire", "bythos", "informed-marking", "burst-recovery", "list-schedules", "timing-inversion"]
+cites: ["reliable-cone", "disjoint-belief", "action-preconditions", "null-messages", "unbeatable", "lamport-bounds", "easy-proofs", "mergeable-executions", "cheap-paxos", "fire", "bythos", "informed-marking", "burst-recovery", "list-schedules", "timing-inversion", "sailfish"]
 submissions: []
 report-sections: ["related experiments-latency.md#part-phase"]
 relations:

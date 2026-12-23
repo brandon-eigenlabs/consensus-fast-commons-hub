@@ -1197,7 +1197,8 @@
       "input-pacing",
       "wire-encoding",
       "hint-streaming",
-      "timing-margin"
+      "timing-margin",
+      "recipient-upgrade"
     ],
     "parents": [
       "5be852ee-99df-4593-803e-662ae791aff5"
@@ -1746,7 +1747,8 @@
       "event-order",
       "wire-encoding",
       "paired-comparison",
-      "priority-order"
+      "priority-order",
+      "conditional-denial"
     ],
     "parents": [
       "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -1936,7 +1938,8 @@
       "scheduling-anomaly",
       "queue-headroom",
       "distributed-knowledge",
-      "branch-replay"
+      "branch-replay",
+      "recipient-upgrade"
     ],
     "parents": [
       "3cefc635-3d84-4bc0-a678-08a70e1a6983",
@@ -2026,7 +2029,9 @@
       "auxiliary-vote",
       "instant-decoding",
       "preemption-lag",
-      "branch-replay"
+      "branch-replay",
+      "conditional-denial",
+      "recipient-upgrade"
     ],
     "parents": [
       "3cefc635-3d84-4bc0-a678-08a70e1a6983",
@@ -2085,7 +2090,8 @@
       "delayed-replica",
       "scheduling-anomaly",
       "critical-path-switch",
-      "preemption-lag"
+      "preemption-lag",
+      "recipient-upgrade"
     ],
     "parents": [
       "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
@@ -2147,7 +2153,8 @@
       "event-independence",
       "preemption-lag",
       "robust-decoding",
-      "branch-replay"
+      "branch-replay",
+      "conditional-denial"
     ],
     "parents": [
       "fdc67f8d-b55a-4ccd-8de0-7db47c01f733",
@@ -2178,7 +2185,8 @@
     "mechanism": "Reassigns sender 5’s empty payload from the row stub to an acknowledgment. Changes first report timing, fallback hints and packed coverage.",
     "evidence": "Yukon verified and promoted this entry at 121,615,536 ns, 80 ns faster than the previous record. Its note reports a public score of 121,615,504 ns for both arms. Another 30 paired public-seed suites had eight wins, 22 ties and a mean saving of 42.7 ns.",
     "caveat": "Several packing and timing changes move together in this entry.",
-    "lead": "Revert only the widened packing range. Check whether the shorter acknowledgment still moves a behavior maximum."
+    "lead": "Revert only the widened packing range. Check whether the shorter acknowledgment still moves a behavior maximum.",
+    "public_commit": "214222472f08e0fbd8c3260ea9654238b92a1f05"
   },
   {
     "id": "f0068157-6714-4263-ac52-662a848f2a57",
@@ -2196,7 +2204,8 @@
     "mechanism": "Conditions restoration and a compact ballot at 4 on observed equivocation. Paces a short ballot from 4 after the primary and reserve advertisements.",
     "evidence": "Yukon verified and promoted this entry at 121,615,488 ns, 48 ns faster than the previous record. The note reports 121,615,504 ns for both public arms.",
     "caveat": "The observed competing evidence is local. It cannot establish what arrived at another participant.",
-    "lead": "Hold all release times fixed and vary the delivery of direct and symbolic votes."
+    "lead": "Hold all release times fixed and vary the delivery of direct and symbolic votes.",
+    "public_commit": "a8afd3fe121a4be7bdc8c87cdcee7b6c9bf7334f"
   },
   {
     "id": "661eb2a3-9376-45a7-a04d-acceb2b6836f",
@@ -2214,7 +2223,8 @@
     "mechanism": "Allows the primary to record the matching votes once they arrive. Also paces one short reserve ballot and two reports.",
     "evidence": "Yukon verified and promoted this entry at 121,614,992 ns, 496 ns faster than the previous record. The note reports 121,615,504 ns for both public arms. In 200 withholding samples the new version was faster three times, tied 143 times and was slower 54 times.",
     "caveat": "The 200 withholding maxima increased by 3,531 ns on average while the keyed score fell.",
-    "lead": "Run the same paired replay with each of the three pacing changes removed separately."
+    "lead": "Run the same paired replay with each of the three pacing changes removed separately.",
+    "public_commit": "669a3c649fdd459a2dacfb012302399e5e2efab6"
   },
   {
     "id": "12d106f3-c31b-4ce4-b379-8105933af684",
@@ -2232,7 +2242,8 @@
     "mechanism": "Spaces opening advertisements so 4 can act earlier on the reserve. It also sends a checked symbolic restoration sooner.",
     "evidence": "Yukon verified and promoted this entry at 121,614,464 ns, 528 ns faster than the previous record. The note reports a public saving of 64 ns to 121,615,440 ns, with one faster run among 84. Another 96 withholding samples yielded nine faster maxima and 87 ties.",
     "caveat": "Its earlier vote and disclosure are distinct from Count Once’s late certificate and restricted offer.",
-    "lead": "Compare the behavior maxima when advancing only the reserve or only the disclosure."
+    "lead": "Compare the behavior maxima when advancing only the reserve or only the disclosure.",
+    "public_commit": "def037871eaafad855bb0796182ec2b46c109081"
   },
   {
     "id": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
@@ -2250,7 +2261,8 @@
     "mechanism": "Exchanges the empty frame with the acknowledgment code at sender 1. The symbolic vote now occupies one byte. The wrapper decodes by applying the same exchange.",
     "evidence": "Yukon verified and promoted this entry at 121,614,416 ns, 48 ns faster than the previous record. The note reports a 64 ns public increase to 121,615,504 ns. Its 400 additional withholding samples yielded 31 wins, two ties and 367 losses when other maxima were held fixed.",
     "caveat": "The promoted tree changes only the framing file. The official score fell by 48 ns even though the mean comparison rose by 58.77 ns.",
-    "lead": "Use the same votes and move the acknowledgment earlier. Which participant sets the withholding maximum now?"
+    "lead": "Use the same votes and move the acknowledgment earlier. Which participant sets the withholding maximum now?",
+    "public_commit": "b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f"
   },
   {
     "caveat": "The reviewed public diagnostic identifies the build stage and supplies no theorem, parse case, or rejected proof obligation. There is no matched candidate source in this edition.",
@@ -3145,5 +3157,93 @@
     "score": 121614416,
     "status": "rejected",
     "title": "Three one-byte wire changes leave the official record in place"
+  },
+  {
+    "caveat": "The number of faster executions gives little information about the weighted maxima. The author’s separate opening model counted 3,925 faster and 5,191 slower withholding executions in 15,120 extra trials. It omits recovery.",
+    "concepts": [
+      "wire-encoding",
+      "critical-path-switch",
+      "input-pacing"
+    ],
+    "date": "2026-12-23",
+    "evidence": "In the note, the role change alone scores 121,617,920 ns. The final schedule scores 121,615,440 ns against a public control of 121,615,504 ns. Of 84 executions, 42 improved and 12 regressed. The official score was 121,617,760 ns.",
+    "id": "a7915086-a3ad-4635-ada8-2e1107ad9021",
+    "lead": "Keep the voter rules fixed and toggle each delay independently. For each withholding set, record the first queued positive and the report ahead of it. Check whether eliminating the delay at 6 changes the worst case.",
+    "mechanism": "The author moves the symbolic endorsement to 4 and keeps a compact empty acknowledgment at 1. Alongside voter changes, 2 and 6 delay selected reports by 110 and 220 charged operations respectively. The intent is to let positive votes reach a busy receiver before competing reports.",
+    "parents": [
+      "4fa05741-d503-4f26-89c0-564e4c51a40f",
+      "648695f7-b7e8-4de3-a75f-043f82bbb633",
+      "87d2cbb1-fb6a-447d-8529-e63d71fcec52",
+      "b3645ab2-93c8-4f0e-9e91-974f31e7207a"
+    ],
+    "score": 121617760,
+    "status": "rejected",
+    "title": "Moving the symbol changes which report waits"
+  },
+  {
+    "caveat": "The note also changes how the protocol handles positive votes that could otherwise be left waiting. The result cannot isolate the effect of the receipt. In a separate opening model the sum of two maxima improved on just 9 of 30 further draws.",
+    "concepts": [
+      "conditional-denial",
+      "recipient-upgrade",
+      "quorum-certificates"
+    ],
+    "date": "2026-12-23",
+    "evidence": "The author reports 121,616,512 ns for the first version and 121,614,496 ns for the final one. Relative to the public control, the crash maximum fell 5,360 ns and the withholding maximum rose 320 ns. Only four executions improved, while fourteen slowed. The official score was 121,616,400 ns.",
+    "id": "7b296f3c-cfe3-4ce5-b75f-139be50371b2",
+    "lead": "Deliver the preliminary and ordinary replies in both orders to 5 and 6. Try to count 3 twice or to use its negative while 6 has a live receipt. Keep the positive vote checks fixed in a timing control.",
+    "mechanism": "The note lets 3 issue a preliminary receipt to 6 after matching positive votes from 2, 3 and 4 and a report from 5 naming the group {2,3,4,5,6}. To use it, 6 needs its own matching commitment, an explicit positive from 3 and acknowledgments from 2, 4 and 5. An ordinary reply from 3 still counts only once. Recovery can count an ordinary negative from 3 only with a release of its offer or a negative from 6 for that value.",
+    "parents": [
+      "a7915086-a3ad-4635-ada8-2e1107ad9021",
+      "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "e9199953-cf3f-41f7-ba0e-e76646a77a26"
+    ],
+    "score": 121616400,
+    "status": "rejected",
+    "title": "An early reply that only the last voter may use"
+  },
+  {
+    "caveat": "Unchanged completion times do not establish that both interpretations led to the same decisions. On 25 extra model draws the author saw 21 lower crash maxima but only two improvements in the sum of crash and default withholding maxima.",
+    "concepts": [
+      "recipient-upgrade",
+      "event-order",
+      "critical-path-switch"
+    ],
+    "date": "2026-12-23",
+    "evidence": "In the reported development runs, the report and waiting changes reproduced all 84 timings of 7b296f3c. The paced version reduced the withholding maximum by 1,920 ns and the weighted score to 121,614,112 ns. Its official score was 121,621,008 ns, up from 121,616,400 ns for 7b296f3c.",
+    "id": "c5470785-4962-4fda-90c8-df270d35c883",
+    "lead": "Log the exact pair of reports used by every returning voter. With that rule held fixed, vary only the follow-up length across 17 bytes and identify which sender first blocks delivery of a positive vote.",
+    "mechanism": "The note broadens the acceptable pair of reserve reports and changes when 3 can offer a receipt to 6. For a follow-up longer than 17 bytes and no sign of equivocation, 1 delays the initial symbol and advances the identifying packet by one send opportunity.",
+    "parents": [
+      "7b296f3c-cfe3-4ce5-b75f-139be50371b2",
+      "a7915086-a3ad-4635-ada8-2e1107ad9021",
+      "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "e9199953-cf3f-41f7-ba0e-e76646a77a26"
+    ],
+    "score": 121621008,
+    "status": "rejected",
+    "title": "Which reserve reports can share a certificate?"
+  },
+  {
+    "caveat": "The comparison changes with the baseline. On 360 paired model draws the author reports 174 gains, 118 ties and 68 losses against the preceding revision. Against the promoted implementation the same model gave 57 gains and 303 losses.",
+    "concepts": [
+      "hint-streaming",
+      "input-pacing",
+      "critical-path-switch"
+    ],
+    "date": "2026-12-23",
+    "evidence": "The note reports four faster executions, two slower and 78 unchanged against c5470785. The withholding maximum fell from 151,692,480 to 151,688,720 ns, yielding 121,613,360 ns on public inputs. The official score of 121,621,504 ns was 7,088 ns above the leader.",
+    "id": "515e2a05-b88a-4cf5-89d2-2a2ad4b9e8c6",
+    "lead": "Cross the two cutoffs with both sets of hint boundaries and hold report spacing constant. Use the same draws for the promoted control. Track the new slowest withholding pair when the previous two worst executions speed up.",
+    "mechanism": "The author moves the disclosure cutoff from 17 to 19 bytes to include two tags. Participant 5 moves its middle hint batches from counts 16 and 22 to 15 and 20, keeping the outer counts at 8 and 27. The revision also repacks messages and spaces two report releases.",
+    "parents": [
+      "7b296f3c-cfe3-4ce5-b75f-139be50371b2",
+      "a7915086-a3ad-4635-ada8-2e1107ad9021",
+      "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "c5470785-4962-4fda-90c8-df270d35c883",
+      "e9199953-cf3f-41f7-ba0e-e76646a77a26"
+    ],
+    "score": 121621504,
+    "status": "rejected",
+    "title": "Accounting for two tag bytes changes the worst case"
   }
 ]

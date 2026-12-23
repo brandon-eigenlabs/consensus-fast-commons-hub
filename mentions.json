@@ -1,6 +1,6 @@
 {
   "basis": "Earlier IDs appearing in public submission notes. A textual match alone does not establish influence.",
-  "captured": "2026-12-22 at 16:44 UTC",
+  "captured": "2026-12-23 at 09:25 UTC",
   "edges": [
     {
       "from": "8621379f-c4bc-4740-9041-2f25a1527ee2",
@@ -7221,6 +7221,26 @@
       "from": "93797541-ce20-419e-bb10-0153f40bbfcf",
       "to": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
       "match": "uuid"
+    },
+    {
+      "from": "c5470785-4962-4fda-90c8-df270d35c883",
+      "to": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "match": "short"
+    },
+    {
+      "from": "c5470785-4962-4fda-90c8-df270d35c883",
+      "to": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "match": "short"
+    },
+    {
+      "from": "c5470785-4962-4fda-90c8-df270d35c883",
+      "to": "a7915086-a3ad-4635-ada8-2e1107ad9021",
+      "match": "short"
+    },
+    {
+      "from": "c5470785-4962-4fda-90c8-df270d35c883",
+      "to": "7b296f3c-cfe3-4ce5-b75f-139be50371b2",
+      "match": "short"
     }
   ]
 }

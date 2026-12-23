@@ -6,7 +6,7 @@
   "evaluator_commit": "b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f",
   "toolchain": "leanprover/lean4:v4.35.0",
   "mode": "scalar",
-  "captured_at": "2026-12-22T16:44:39Z",
+  "captured_at": "2026-12-23T09:25:43Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "tracks": [
     {

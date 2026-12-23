@@ -67,6 +67,7 @@ relations:
   - { rel: related, target: submissions/ce8bb71a.md }
   - { rel: related, target: submissions/87d2cbb1.md }
   - { rel: related, target: submissions/93797541.md }
+  - { rel: related, target: submissions/a7915086.md }
   - { rel: related, target: concepts/hint-streaming.md }
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/rank-ordering.md }

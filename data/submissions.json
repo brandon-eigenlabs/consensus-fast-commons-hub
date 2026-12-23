@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/consensus-fast",
-  "captured_at": "2026-12-22T16:44:39Z",
+  "captured_at": "2026-12-23T09:25:43Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "nodes": [
@@ -1088,7 +1088,9 @@
         "auxiliary-vote",
         "instant-decoding",
         "preemption-lag",
-        "branch-replay"
+        "branch-replay",
+        "conditional-denial",
+        "recipient-upgrade"
       ],
       "mechanism": "A voter that changed to x after an unmarked choice still needs four marked votes for x. Three compact acknowledgments from these four can suffice. An honest marked sender uses the short acknowledgment only after seeing a direct positive from 0 and a mark or symbol from 1. Raw support during recovery also needs a full report of no commitment.",
       "evidence": "Yukon verified this entry at 121,618,368 ns, 64 ns faster than Triangle. The relay alone lowered the paired model mean by 41.03 ns in 4,200 synthetic suites. The full entry also incorporates Witness, moves an early group report and changes two hint schedules.",
@@ -1198,7 +1200,8 @@
         "event-independence",
         "preemption-lag",
         "robust-decoding",
-        "branch-replay"
+        "branch-replay",
+        "conditional-denial"
       ],
       "mechanism": "Sender 1 can use a symbol only for a marked primary vote distinct from its frozen advertisement b. Compare two admissible rosters, one with the symbolic endorser and the other with an outside voter for b. An alternative checks all five remaining voters or reports for pairwise exclusions. In recovery, a disagreement between 1 and a different sender with a terminal no-commit report can supplement two backers.",
       "evidence": "Yukon verified the entry at 121,615,616 ns, 2,752 ns faster than Relay. Its public run took 121,615,504 ns, 240 ns faster than Relay. The Lean kernel replay checked 8,665 declarations. A synthetic test of the two evidence rules with a fixed opening saved 162.38 ns on average relative to the older rules in 9,000 paired suites.",

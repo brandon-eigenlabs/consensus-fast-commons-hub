@@ -37,6 +37,7 @@ relations:
   - { rel: related, target: submissions/769be922.md }
   - { rel: related, target: submissions/9ea4970a.md }
   - { rel: related, target: submissions/e9199953.md }
+  - { rel: related, target: submissions/7b296f3c.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/external-validity.md }
   - { rel: related, target: concepts/fast-path.md }

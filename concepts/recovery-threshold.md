@@ -4,7 +4,7 @@ title: "Threshold for recovering a prior decision"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["fast-byzantine-consensus", "fast-paxos", "orcaella"]
+cites: ["fast-byzantine-consensus", "fast-paxos", "orcaella", "basil"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -58,6 +58,7 @@ What does a known fault outside the five reports change about a possible earlier
 - [Revisiting Optimal Resilience of Fast Byzantine Consensus](../papers.md#fast-byzantine-consensus) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-byzantine-consensus.md) (2021)
 - [Fast Paxos](../papers.md#fast-paxos) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/fast-paxos.md) (2006)
 - [Orcaella: Hybrid Fault Tolerance with Client-Selectable Finality Latency](../papers.md#orcaella) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/orcaella.md) (2026)
+- [Basil: Breaking up BFT with ACID (transactions)](../papers/basil.md) (2021)
 
 ## Nearby concepts
 

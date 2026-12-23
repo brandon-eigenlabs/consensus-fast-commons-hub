@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-22T16:44:39Z",
+  "as_of": "2026-12-23T09:25:43Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "rights_notice": "No additional licence is granted for original material. External works retain the terms of their authors.",
   "entries": [
@@ -6285,6 +6285,134 @@
       ],
       "relevance": "Draw the same message-by-message comparison for a proposed split reply or an incomplete relay. Mark each sender who must give two incompatible answers. Check the whole list against the two identities selected at the start of each outside execution.",
       "limitations": "The attack uses adaptive corruption and a binary validity condition. The challenge fixes the faulty pair within an execution and allows a locally validated value proposed by a faulty participant. The paper’s expected message bound gives no lower bound in nanoseconds here.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "vantage",
+      "title": "Vantage: Availability-Graded Broadcast for Signature-Free BFT",
+      "authors": [
+        "Nikita Polyanskii"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint 2608.16504v2",
+      "identifiers": {
+        "url": "https://arxiv.org/pdf/2608.16504v2#page=36",
+        "doi": "10.48550/arXiv.2608.16504",
+        "arxiv": "2608.16504v2"
+      },
+      "locators": [
+        {
+          "location": "Version 2, §5.1, rules R3–R4 on p. 10. See §B.4 on p. 36 for reversed deliveries and Algorithm 3 on p. 39 for the two tallies.",
+          "claim": "A mixed READY for a proposal can be refined once to a definite grade for that proposal. The receiver counts the author once. A definite grade arriving first makes a later mixed reply redundant. A mixed reply counted first still matters for a separate recovery test."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "recipient-upgrade",
+        "tentative-ack",
+        "receipt-evidence",
+        "recovery-evidence"
+      ],
+      "relevance": "Deliver the ordinary acknowledgment from 3 before the preliminary one at 6, then reverse the order. In each case check which evidence is still needed by recovery after the stronger reply arrives.",
+      "limitations": "Vantage broadcasts both versions. The common proposal is fixed and the grade concerns its optional suffix. ConsensusFast would need a separate proof of which recipient can use a preliminary reply, what an upgrade establishes and how to proceed without a timer.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "sailfish",
+      "title": "Sailfish: Towards Improving the Latency of DAG-Based BFT",
+      "authors": [
+        "Nibesh Shrestha",
+        "Rohan Shrothrium",
+        "Aniket Kate",
+        "Kartik Nayak"
+      ],
+      "year": 2025,
+      "venue": "IEEE Symposium on Security and Privacy 2025",
+      "identifiers": {
+        "url": "https://opencryptology.org/2024/472/versions/20260428T172000Z.pdf#page=16",
+        "doi": "10.1109/SP61157.2025.00021"
+      },
+      "locators": [
+        {
+          "location": "Proceedings, pp. 1928–1946. In the linked revision of ePrint 2024/472 see Figure 2, lines 63–69 on PDF p. 6 and Appendix B, Claim 1 on PDF p. 16.",
+          "claim": "A directly committed leader has 2f + 1 references in the next round. If the next leader is outside the honest part of that set, at least f + 1 honest nonleaders reference the earlier leader. They cannot also send a no-vote for that round, so a no-vote quorum cannot justify omitting it."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "conditional-denial",
+        "refusals",
+        "quorum-intersection",
+        "causal-paths"
+      ],
+      "relevance": "Name the action that makes a later negative impossible. At 3 an ordinary refusal alone can coexist with a preliminary reply to 6. Check which additional statement eliminates the possibility that 6 used it.",
+      "limitations": "The argument concerns a path in a reliably broadcast graph. Its no-vote certificate is signed and its rounds use timeouts. A local collection of negatives in ConsensusFast cannot automatically be transferred to a second observer.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "basil",
+      "title": "Basil: Breaking up BFT with ACID (transactions)",
+      "authors": [
+        "Florian Suri-Payer",
+        "Matthew Burke",
+        "Zheng Wang",
+        "Yunhao Zhang",
+        "Lorenzo Alvisi",
+        "Natacha Crooks"
+      ],
+      "year": 2021,
+      "venue": "ACM SOSP 2021",
+      "identifiers": {
+        "url": "https://www.cs.cornell.edu/~fsp/reports/Suri21Basil.pdf#page=6",
+        "doi": "10.1145/3477132.3483552"
+      },
+      "locators": [
+        {
+          "location": "Proceedings, pp. 1–17. See §4.2 on PDF pp. 5–7, particularly the Stage 1 reply and abort cases (2), (4) and (5) on pp. 6–7.",
+          "claim": "In a shard with 5f + 1 replicas, f + 1 abort votes show that at least one correct replica objected. That tally needs a further stage to become durable. A set of 3f + 1 abort votes rules out a competing commit tally. An abort carrying proof of a conflicting committed transaction can also suffice."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "conditional-denial",
+        "refusals",
+        "recovery-threshold",
+        "recovery-evidence"
+      ],
+      "relevance": "Distinguish what one observer can infer from a negative and what must remain impossible for every observer. Test the two reasons 3 might be cleared for x separately, including a run in which 6 stays silent.",
+      "limitations": "These are signed votes on a transaction with dependencies and possible conflicting commits. Neither the thresholds nor a transferable proof of a conflicting transaction are available from a seven-party exchange of ordinary acknowledgments.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "bchain",
+      "title": "BChain: Byzantine Replication with High Throughput and Embedded Reconfiguration",
+      "authors": [
+        "Sisi Duan",
+        "Hein Meling",
+        "Sean Peisert",
+        "Haibin Zhang"
+      ],
+      "year": 2014,
+      "venue": "OPODIS 2014, Lecture Notes in Computer Science",
+      "identifiers": {
+        "url": "https://userpages.cs.umbc.edu/hbzhang/files/bchain.pdf#page=27",
+        "doi": "10.1007/978-3-319-14472-6_7"
+      },
+      "locators": [
+        {
+          "location": "Proceedings, pp. 91–106. In the longer author manuscript see Appendix D, “Replacing most signatures with MACs” on PDF p. 27.",
+          "claim": "A faulty sender can produce a valid authenticator for its successor and an invalid one for the next replica. The first replica accepts and forwards the request. The next one refuses it, which can lead an honest forwarder to suspect the wrong neighbor."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "recipient-upgrade",
+        "local-knowledge",
+        "receipt-evidence",
+        "equivocation"
+      ],
+      "relevance": "Ask whether the proof seen at 6 would still convince 5. To make an ordinary acknowledgment available there, require an authenticated send from 3 to 5 or prove a separate rule for that transfer.",
+      "limitations": "The example concerns a vector of message authentication codes in chain replication. ConsensusFast supplies authenticated direct deliveries. An eligibility rule for the preliminary packet and the receiver’s own commitment still have to be proved separately.",
       "verified_at": "2026-12-15"
     }
   ]
