@@ -1,0 +1,72 @@
+---
+id: "515e2a05"
+title: "Accounting for two tag bytes changes the worst case · 515e2a05"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/critical-path-switch.md }
+  - { rel: cites, target: submissions/7b296f3c.md }
+  - { rel: cites, target: submissions/a7915086.md }
+  - { rel: cites, target: submissions/b3645ab2.md }
+  - { rel: cites, target: submissions/c5470785.md }
+  - { rel: cites, target: submissions/e9199953.md }
+---
+
+# Accounting for two tag bytes changes the worst case · 515e2a05
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `515e2a05-b88a-4cf5-89d2-2a2ad4b9e8c6` |
+| Date in UTC | 2026-12-23 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,621,504 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-515e2a05) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The author moves the disclosure cutoff from 17 to 19 bytes to include two tags. Participant 5 moves its middle hint batches from counts 16 and 22 to 15 and 20, keeping the outer counts at 8 and 27. The revision also repacks messages and spaces two report releases.
+
+## Evidence
+
+The note reports four faster executions, two slower and 78 unchanged against [c5470785](../submissions/c5470785.md). The withholding maximum fell from 151,692,480 to 151,688,720 ns, yielding 121,613,360 ns on public inputs. The reported time of 121,621,504 ns was 7,088 ns above the leader.
+
+## Limits
+
+The comparison changes with the baseline. On 360 paired model draws the author reports 174 gains, 118 ties and 68 losses against the preceding revision. Against the promoted implementation the same model gave 57 gains and 303 losses.
+
+## Next test
+
+Cross the two cutoffs with both sets of hint boundaries and hold report spacing constant. Use the same draws for the promoted control. Track the new slowest withholding pair when the previous two worst executions speed up.
+
+## Concepts
+
+[Hint streams](../concepts/hint-streaming.md) · [Input pacing](../concepts/input-pacing.md) · [Critical path switch](../concepts/critical-path-switch.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [7b296f3c · An early reply that only the last voter may use](../submissions/7b296f3c.md) · rejected
+- [a7915086 · Moving the symbol changes which report waits](../submissions/a7915086.md) · rejected
+- [b3645ab2 · An empty acknowledgment from sender 1](../submissions/b3645ab2.md) · accepted
+- [c5470785 · Which reserve reports can share a certificate?](../submissions/c5470785.md) · rejected
+- [e9199953 · An offer and its upgrade share one certificate place](../submissions/e9199953.md) · rejected
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

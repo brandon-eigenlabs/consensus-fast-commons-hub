@@ -1,0 +1,77 @@
+---
+id: "218e05be"
+title: "Start the reserve vote as soon as the backup arrives · 218e05be"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/recipient-upgrade.md }
+  - { rel: cites, target: submissions/5be852ee.md }
+  - { rel: motivates, target: leads/late-upgrade.md }
+---
+
+# Start the reserve vote as soon as the backup arrives · 218e05be
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `218e05be-8593-4552-bcfc-244eb315b037` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,668,880 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-218e05be) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The reserve can prefer the backup before the first local hint when the backup advertisement arrives before the primary. The design also reserves empty payloads for acknowledgements and brings the final hint earlier for several senders.
+
+## Evidence
+
+The author reports a 400 ns public improvement over [5be852ee](../submissions/5be852ee.md). The crash maximum fell by 560 ns and the split maximum by 1,440 ns. The reported time of 121,668,880 ns was 2,432 ns slower than the same baseline.
+
+## Limits
+
+Two newer promotions already changed the wire format and the last hint budget. Comparing this result to the older parent measures a different question from whether it improved on the leader at validation.
+
+## Next test
+
+Use the same current control for the hint and reserve changes. Replay a late primary advertisement and record which local event commits the reserve to its first choice.
+
+## Concepts
+
+[Input pacing](../concepts/input-pacing.md) · [Wire encoding](../concepts/wire-encoding.md) · [Hint streams](../concepts/hint-streaming.md) · [Timing margin](../concepts/timing-margin.md) · [Who can use an upgraded reply](../concepts/recipient-upgrade.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [5be852ee · Let the backup advertisement mark the voting window](../submissions/5be852ee.md) · accepted
+
+## Questions drawing on this study
+
+- [What survives an acknowledgment delivered out of order?](../leads/late-upgrade.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [5be852ee](../submissions/5be852ee.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

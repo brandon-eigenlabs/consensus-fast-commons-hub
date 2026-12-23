@@ -1,0 +1,3847 @@
+{
+  "archives": {
+    "030b0ad4-70e8-4ff8-88c3-9ffc3ccf3abe": "021",
+    "054999c1-9674-4b8d-be5d-5f6d7933747d": "021",
+    "064e6e1d-8cdc-433a-b056-f75f3e51d8f3": "021",
+    "074f6bef-2755-4b4f-b091-47a274e8814a": "021",
+    "08c24da9-e1d1-40f9-8294-89012368310d": "021",
+    "114821b9-d545-4186-aaf7-516ac24c9a07": "021",
+    "1a6291d8-f5c7-415a-9488-55f545b584a2": "021",
+    "1be45381-1886-4165-a8f7-6114f58c17fc": "021",
+    "1e37d9d5-7275-4856-82a8-fedee5812644": "021",
+    "2b378be4-58d2-44a5-a0ad-5b55cd5f26b8": "021",
+    "336fd5c5-825a-4620-8558-5300e055fdc9": "021",
+    "4143e18a-8919-40cf-8302-3b1dfbc11a08": "021",
+    "41fd8e9a-8b5f-4ae9-850d-8d71afc44d84": "021",
+    "42da6252-6bbf-4eb9-8761-aa50e825b0cf": "021",
+    "42ebc5d8-ee65-44d8-b60d-8772b96996cd": "021",
+    "452a832d-bff6-4f6b-a32c-c8221c0564dc": "021",
+    "45519729-9095-44c3-9d2e-ddff8a6cb338": "021",
+    "4bca9929-a60f-44d8-bfd4-630cde6c1482": "021",
+    "4c07b768-21cd-4340-a0d7-4da65f2f5394": "021",
+    "4c5900eb-619a-4e78-b322-87b9a2654ddf": "021",
+    "5d53ad68-b09c-421a-87b0-1b2a498b90cd": "021",
+    "5f1f4099-5337-46e7-838d-06b81d79c08e": "021",
+    "6067ec6e-ee02-46ba-ae05-cb0ad03fb7e3": "021",
+    "67809a63-928d-47f8-acd4-309559e73f81": "021",
+    "698c259f-37c6-417e-93df-0d7f60937b28": "021",
+    "69f7f6d4-dc81-4cb6-87b0-86cb0c4649fd": "021",
+    "733b233d-7ec7-4847-8547-8d3e0e3a8143": "021",
+    "74b56eb7-f6d2-45e3-9422-7edfa0da683d": "021",
+    "7f7ed7cc-9f1a-4da7-b1c6-df44187b7644": "021",
+    "893e200d-4d2c-45fb-9b0b-10ada4dff9d2": "021",
+    "89ec983d-a29b-420e-a1c8-269e75dfaa2e": "021",
+    "8b20ee7d-3ed1-484f-8169-2cbece2b9d19": "021",
+    "8ef73e52-e895-48cc-bafb-0ce364f1e379": "021",
+    "90900dcc-3c50-4c44-821e-c4fb41fcd7ef": "021",
+    "91b1fcaf-03df-47d0-a415-0b381f65eb72": "021",
+    "958f12bd-ea7c-49a5-ab3e-e0343cf48fed": "021",
+    "9c417458-15a2-4a8b-9694-0136a26b7985": "021",
+    "9dba939f-7c03-435b-986c-d9ec37876543": "021",
+    "9ea4970a-8ae3-4574-93da-2b8928ef9e52": "021",
+    "a1ca5569-1590-4d8a-adea-623795084a8b": "021",
+    "a4511a7b-7add-437a-ac0c-4f386924e257": "021",
+    "b4870223-0e73-4c44-8942-933f02f83244": "021",
+    "b9d025ac-a14b-46b9-ac9a-c2d9f059fabb": "021",
+    "bb87fa51-2e14-4586-869b-4e756847c033": "021",
+    "bc736549-cc5a-4c95-83ef-26fa1298684e": "021",
+    "be231d85-20b2-488d-9ce2-dc5105b61ef9": "021",
+    "c23cf384-7f10-4df2-9e38-e61815890418": "021",
+    "c3c00379-2e2d-4d86-bd3b-4f70ea018b7a": "021",
+    "c86367bb-5657-486f-bce4-67502245ccad": "021",
+    "cde12632-1c15-443c-9dc8-2d8a8665cc79": "021",
+    "d1ba083c-fbba-4080-83ac-00d2f54a4b6f": "021",
+    "d64616c9-c36e-46aa-ad43-4f73ac6594ce": "021",
+    "db339535-a471-44b6-be14-bda46ed260da": "021",
+    "ddf5b2f8-ce4b-429a-9fdd-93b90af8900e": "021",
+    "e59893bc-9373-4672-a2e0-a7f6a8fbd579": "021",
+    "ee6a5a52-b7a7-409e-a1f7-db898b9a36c1": "021",
+    "efad9306-7905-4e49-b95b-6b82fc541e9a": "021",
+    "effc07b5-e81f-4ccf-b8bb-0f9fc068b7b9": "021",
+    "f3806d7f-b5f4-4659-bb67-7141a67c2628": "021",
+    "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60": "021",
+    "f512ca96-730a-4df7-a81c-3bb9fbb0091e": "021",
+    "f6ff342b-43f5-4dab-bdaf-e6bed2ecb37c": "021",
+    "f7899676-9274-48cf-a413-dd810326932f": "021",
+    "fba126dc-6649-44ff-813e-532f3a41a118": "021"
+  },
+  "captured": "2026-12-23 at 09:25 UTC",
+  "dispositions": {
+    "distinct": "Distinct idea",
+    "incremental": "Incremental or repeated change",
+    "infrastructure": "Evaluation infrastructure",
+    "insufficient": "Evidence limited",
+    "negative": "Useful negative result"
+  },
+  "edition": "032",
+  "evidence_labels": {
+    "archive": "Earlier approved page",
+    "declared-parent": "Yukon dependency declaration",
+    "official-outcome": "Official outcome",
+    "public-note": "Public submission note",
+    "run-log": "Reviewed public workflow log",
+    "source-pin": "Digest-matched public source",
+    "text-reference": "Submission note reference"
+  },
+  "rows": [
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": "b2902204-06e0-4058-b090-1cb796845d75",
+      "disposition": "incremental",
+      "id": "4c07b768-21cd-4340-a0d7-4da65f2f5394",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines starting the round's secret deal on activation with issuing sharing requests only while work remains."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": null,
+      "disposition": "negative",
+      "id": "430e5d7e-a722-498f-849c-fd9a0f1f436c",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note describes a compact reliable-broadcast header, while the evaluator log records a proof-build failure and supplies no latency result."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "f6ff342b-43f5-4dab-bdaf-e6bed2ecb37c",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note adds delivery after all participants echo the same value and retains the Ready path, the same shortcut studied in c1ae53ed."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "infrastructure",
+      "id": "d224c003-4f34-4f86-a2e3-334db5c36cc8",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The cancelled run supplied no measurement for the note's proposal to begin the secret deal at round activation."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive",
+        "declared-parent"
+      ],
+      "comparison": "4c07b768-21cd-4340-a0d7-4da65f2f5394",
+      "disposition": "incremental",
+      "id": "efad9306-7905-4e49-b95b-6b82fc541e9a",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note applies outstanding-only sharing requests to a later baseline, without the additional round-activation change in the earlier proposal."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "efad9306-7905-4e49-b95b-6b82fc541e9a",
+      "disposition": "distinct",
+      "id": "e59893bc-9373-4672-a2e0-a7f6a8fbd579",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The public note ports unanimous-Echo delivery onto an outstanding-only sharing baseline while preserving the existing Ready rules."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": "e59893bc-9373-4672-a2e0-a7f6a8fbd579",
+      "disposition": "negative",
+      "id": "3f49a92b-bc7a-482e-9bff-0b00110816e7",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note reports a combination of two earlier techniques, while the service recorded the same 226,517,600 ns as the compared accepted entry."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive",
+        "declared-parent"
+      ],
+      "comparison": "8621379f-c4bc-4740-9041-2f25a1527ee2",
+      "disposition": "distinct",
+      "id": "41fd8e9a-8b5f-4ae9-850d-8d71afc44d84",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The pinned implementation can return after unanimous choices or after the node has sent Ready for a valid value in a quorum of round-zero RBC2 instances."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "ae8fc54a-ee8c-48c2-b37b-e62df58c8475",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note combines unanimous direct commitment and a lock-compatible choice shortcut, and the scored candidate did not improve the frontier."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "41fd8e9a-8b5f-4ae9-850d-8d71afc44d84",
+      "disposition": "incremental",
+      "id": "9dba939f-7c03-435b-986c-d9ec37876543",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note places the earlier unanimous-choice and lock-quorum returns alongside the direct unanimous vote."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "ddf5b2f8-ce4b-429a-9fdd-93b90af8900e",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note postpones the first deal request until the round's proposal arrives, trading less early simulation work for later fallback startup."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "9dba939f-7c03-435b-986c-d9ec37876543",
+      "disposition": "incremental",
+      "id": "893e200d-4d2c-45fb-9b0b-10ada4dff9d2",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note retains the prior return rules and bundles demand-triggered sharing with two other changes."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "b8c5cf7e-3839-4d9a-b147-e773daf2ff91",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note layers a unanimous round-zero candidate return over the existing candidate and mark lock."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "42ebc5d8-ee65-44d8-b60d-8772b96996cd",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note places a one-time deal request after activation events and retains the established round path."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "f3806d7f-b5f4-4659-bb67-7141a67c2628",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note reports a round-zero choice shortcut for a node that already cast a blank vote."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "8e80fec8-37d4-4501-9bd9-dd215d8d742c",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note combines one-time deal requests and smaller reliable-broadcast messages, so the score does not isolate either idea."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "82c90169-1fc0-46fc-9785-6b2e23631461",
+      "disposition": "distinct",
+      "id": "4c5900eb-619a-4e78-b322-87b9a2654ddf",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The pinned source postpones reliable-broadcast and ranking service until the node has cast its ordinary round-zero vote."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "4c5900eb-619a-4e78-b322-87b9a2654ddf",
+      "disposition": "incremental",
+      "id": "b9d025ac-a14b-46b9-ac9a-c2d9f059fabb",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note adds demand-triggered sharing and reduces its repeated requests without changing the inherited decision rules."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "infrastructure",
+      "id": "534542e0-b1aa-44a0-90d4-39ccd4a53aa8",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The entry was cancelled, leaving its proposed identifier-only support announcements without a score."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "8ef73e52-e895-48cc-bafb-0ce364f1e379",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note removes value payloads from support announcements and uses separately received inputs to interpret proposer identifiers."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "74b56eb7-f6d2-45e3-9422-7edfa0da683d",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note combines one support announcement per participant with ballots for a participant group."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "064e6e1d-8cdc-433a-b056-f75f3e51d8f3",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note advances the first support message and shortens its representation."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "7f7ed7cc-9f1a-4da7-b1c6-df44187b7644",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note moves the round-zero ballot to the point where every participant's input has been recorded."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "8b20ee7d-3ed1-484f-8169-2cbece2b9d19",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note delays candidate emission until the sender's own commitment returns, reducing contention in the reported path."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": "b9d025ac-a14b-46b9-ac9a-c2d9f059fabb",
+      "disposition": "negative",
+      "id": "dd15b619-a089-4c80-96e9-d71b8402728f",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note reports faster withholding on a public run, while the evaluator measured 831,809,980 ns for the bundled candidate."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "ea612320-733a-4cae-b36d-fe79cd7a65c4",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note proposes packing support entries into one byte and the evaluated candidate missed the current best score."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "7f7ed7cc-9f1a-4da7-b1c6-df44187b7644",
+      "disposition": "distinct",
+      "id": "bc736549-cc5a-4c95-83ef-26fa1298684e",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The pinned gate waits for a local vote, a vote quorum, and 50 eligible send calls before serving fallback rounds."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "db339535-a471-44b6-be14-bda46ed260da",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note adds an early decision path that reuses information sent on the first support message."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "20c81be8-9ac8-4346-8086-f6af8aa95804",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note narrows fast-path message tags to one byte, while the evaluated score did not improve the current best."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "67809a63-928d-47f8-acd4-309559e73f81",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note stacks early commitment, a fallback window, contextual candidate recovery, and an early proposal, with one official aggregate score."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "054999c1-9674-4b8d-be5d-5f6d7933747d",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note combines early voting with a stable choice rule and a bounded wait before fallback."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "7fe95956-7c18-4bfb-acff-98f4562d4356",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note carries the one-byte tag change to an early-vote baseline and the result did not improve the current best."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "a1ca5569-1590-4d8a-adea-623795084a8b",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note bundles an empty early-vote encoding, compressed framing, and smaller membership ballots."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "4debc0bb-5b0e-4e6b-a050-f739ded90bce",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note replaces eligible round-zero messages with compact references to data the sender has already transmitted."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "e4204aaa-abd6-49a5-9a1e-f635746aec5e",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note sends a single preferred-proposer announcement while continuing to collect the full voting table."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "8cd6ab50-0899-422f-89dd-1082e4410581",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note combines shorter framing, a zero-byte state confirmation, and earlier ballot emission for validated inputs."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "7b99b379-0b47-4176-a7ae-8b04affc3ae2",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note schedules an early vote when the exact input is validated and separates the condition for sending its queue marker."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "a1ca5569-1590-4d8a-adea-623795084a8b",
+      "disposition": "distinct",
+      "id": "5f1f4099-5337-46e7-838d-06b81d79c08e",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The pinned decoder buffers a compact candidate announcement until it can resolve the value from the same sender's full ballot."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "c3c00379-2e2d-4d86-bd3b-4f70ea018b7a",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note shares one byte between two routing layers and the message kind."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "c3c00379-2e2d-4d86-bd3b-4f70ea018b7a",
+      "disposition": "incremental",
+      "id": "336fd5c5-825a-4620-8558-5300e055fdc9",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note stacks multiple wire-size reductions while preserving the inherited quorum and scheduling gates."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "9f652383-2e87-48bb-afd6-45368a08e306",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note proposes using matching endorsements from two voting phases to release a pending choice and the run returned a non-improving score."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "ffd7bbc4-894b-4032-81cc-4ce72fba7e0b",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note proposes shortening the header for a full ballot and packing the participant list, with no improved score."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "c3c00379-2e2d-4d86-bd3b-4f70ea018b7a",
+      "disposition": "distinct",
+      "id": "b94e35c4-e8f5-4d90-a2c5-adb8c146c557",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note combines candidate formation from a quorum of early votes with a separate rule for skipping a wait when the first input is absent."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "acd78049-7863-47ff-9c64-c3b7d51a9650",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note proposes joining an already supported group ballot after the receiver validates it locally."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "6067ec6e-ee02-46ba-ae05-cb0ad03fb7e3",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note prefers the local node's own ballot and combines changes from two preceding record holders."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "d12ca5ad-328a-452f-8360-2772202a13c1",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note packs adjacent dealer identifiers in a broadcast field, with the same official score as the preceding accepted record."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": "6067ec6e-ee02-46ba-ae05-cb0ad03fb7e3",
+      "disposition": "negative",
+      "id": "f131b751-62ab-4adc-8637-e89da5f6580a",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note's fallback gate released within one eligible send in a selected replay, while the official score stayed at 141,785,072 ns."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": "6067ec6e-ee02-46ba-ae05-cb0ad03fb7e3",
+      "disposition": "negative",
+      "id": "05160cc5-6de3-4ce2-94f7-0bfbdaf54b35",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note tests the first validated input before waiting for a group ballot, while the official score stayed at 141,785,072 ns."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "cc7a96fa-e2d9-43d8-ad21-341d6b64b157",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note moves the message kind into the round-zero instance selector, and the official result tied the preceding accepted record."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "6067ec6e-ee02-46ba-ae05-cb0ad03fb7e3",
+      "disposition": "incremental",
+      "id": "4bca9929-a60f-44d8-bfd4-630cde6c1482",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note bundles shorter self-references, ballot tags, and candidate forwarding with the previous incumbent's scheduling rules."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "bb87fa51-2e14-4586-869b-4e756847c033",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note reports locally faster early commitment for supported round-zero ballots."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "e741d8bd-0dcc-4c27-8c07-c38427e8daaa",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note batches proposer acknowledgments in the first-round path and the measured candidate did not meet the current frontier."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "insufficient",
+      "id": "0b0fcca1-7837-4c03-b72b-a2793e50ca1e",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note identifies the outer reliable-broadcast framing and proof modules, but the evidence here does not pin the accepted source revision."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "7200a221-dc37-40dc-9fe7-553c3a1895f9",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note reuses an earlier ballot to interpret a later short commitment, with a non-improving official score."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "distinct",
+      "id": "b8ab603b-b73a-4d30-8720-c8bccc560683",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note describes a separate one-shot construction using one binary agreement instance per validated proposal and the evaluator recorded 742,515,312 ns."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "a4511a7b-7add-437a-ac0c-4f386924e257",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note describes a pinned update to commitment and candidate handling and lists affected proofs for provenance and delivery."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "10cf4c45-0946-47ae-9284-96856c7034e9",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note reports sharing a width across equal-width row entries, while a matching revision for this accepted entry is unavailable."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "a4511a7b-7add-437a-ac0c-4f386924e257",
+      "disposition": "incremental",
+      "id": "b4870223-0e73-4c44-8942-933f02f83244",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note describes a change to the transition into recovery on top of the earlier commitment and candidate revision."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": "a4511a7b-7add-437a-ac0c-4f386924e257",
+      "disposition": "negative",
+      "id": "65002f8b-b003-4f94-9151-130bf41254f4",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note compresses sorted roster gaps, while the evaluator recorded 132,330,688 ns and declined the submitted run for lack of improvement."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": "b4870223-0e73-4c44-8942-933f02f83244",
+      "disposition": "negative",
+      "id": "a91bee44-253a-4290-b657-f4b0db25bba1",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note treats the one remaining row value as the frame suffix, while the evaluator recorded the same 132,173,712 ns as the compared accepted entry."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "archive",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "b4870223-0e73-4c44-8942-933f02f83244",
+      "disposition": "distinct",
+      "id": "08c24da9-e1d1-40f9-8294-89012368310d",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The pinned row codec chooses between individual lengths and a shared width inferred from the frame, with a total-length consistency check on decoding."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": null,
+      "disposition": "infrastructure",
+      "id": "c438ca7f-f7c6-479d-be8e-c7971f10555c",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed before scoring the note's combined framing, roster compression, and startup changes."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": null,
+      "disposition": "infrastructure",
+      "id": "ce98b07a-2534-428c-8e10-33fade512f6f",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed before scoring a version that also reports adding stub-row certification."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "08c24da9-e1d1-40f9-8294-89012368310d",
+      "disposition": "infrastructure",
+      "id": "3a0334e4-923d-47fe-a5e8-6182619cc7f5",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The cancelled run supplied no score for the note's compact roster encoding on top of the referenced row revision."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
+      "disposition": "infrastructure",
+      "id": "0d404b59-cddd-4687-a87b-fb03135733bd",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed before scoring the note's framing relocation and shorter positive votes and roster messages."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "0d404b59-cddd-4687-a87b-fb03135733bd",
+      "disposition": "infrastructure",
+      "id": "be1a8d91-d567-43c0-8afb-f4c8329a7aa5",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed again for a submission carrying the same public note as 0d404b59."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
+      "disposition": "infrastructure",
+      "id": "97da5ef2-0b81-4424-ab40-c49f54ef80be",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed before scoring the note's validated bootstrap advertisements on the earlier pinned lineage."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
+      "disposition": "infrastructure",
+      "id": "54c5de87-b9df-4390-b00f-ecd7c8648918",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed before scoring the note's validated advertisements and row-based recovery path."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
+      "disposition": "infrastructure",
+      "id": "38ce3b37-59ba-4238-a9be-3f963281c0f7",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed before scoring the note's reallocations between tagless votes and compact quorum tags."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "54c5de87-b9df-4390-b00f-ecd7c8648918",
+      "disposition": "infrastructure",
+      "id": "d5730d8b-71b1-46e8-832a-ecf54215f93e",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed again for a submission carrying the same public note as 54c5de87."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
+      "disposition": "infrastructure",
+      "id": "f8596696-8c7f-40ba-9b4b-c179b04e306d",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed before scoring a note that adds a dedicated short message for a sender's own selected proposal."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "54c5de87-b9df-4390-b00f-ecd7c8648918",
+      "disposition": "infrastructure",
+      "id": "96ef8a81-198e-4d10-8603-9218de85dd62",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed again for a submission carrying the same public note as 54c5de87."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "f8596696-8c7f-40ba-9b4b-c179b04e306d",
+      "disposition": "infrastructure",
+      "id": "3ac69984-d150-4466-b3e8-7387eff1cfcd",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed for a related tagless-vote and own-proposal variant reporting the same local aggregate score as f8596696."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "disposition": "negative",
+      "id": "023bf14f-6be6-44a5-b30c-d9c2203933ce",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note combines compact commit acknowledgments with reclaimed tag space for rows, while the service returned the cited baseline's 132,045,760 ns."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "disposition": "infrastructure",
+      "id": "dc034f5e-3dea-4054-a718-76a3dd71f078",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed before scoring a version with empty row acknowledgments and payload-length-dependent decoding."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "dc034f5e-3dea-4054-a718-76a3dd71f078",
+      "disposition": "infrastructure",
+      "id": "abd5576d-ed1b-40d5-913c-bf66b9fb4885",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed again for a submission carrying the same public note as dc034f5e."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "archive",
+        "text-reference"
+      ],
+      "comparison": "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
+      "disposition": "infrastructure",
+      "id": "ee6a5a52-b7a7-409e-a1f7-db898b9a36c1",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed before scoring the note's paired changes to coded half-row entries and acknowledgment-only commitments."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "disposition": "infrastructure",
+      "id": "dc6679ab-a27d-47d8-95a9-71891e4372b4",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed before scoring the note's use of empty acknowledgments and expanded row tag space."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "dc6679ab-a27d-47d8-95a9-71891e4372b4",
+      "disposition": "infrastructure",
+      "id": "ba482d9d-3649-41f4-91be-879f97487cf2",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed again for a submission carrying the same public note as dc6679ab."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "disposition": "infrastructure",
+      "id": "bc8e2592-9e21-45dc-a7f2-c125783693aa",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed before scoring the note's advance transmission of row hints during validation."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "dc6679ab-a27d-47d8-95a9-71891e4372b4",
+      "disposition": "infrastructure",
+      "id": "90423ea9-0b4c-4237-aa62-916a27120a8b",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed again for a submission carrying the same public note as dc6679ab."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "bc8e2592-9e21-45dc-a7f2-c125783693aa",
+      "disposition": "infrastructure",
+      "id": "4a4833a8-f1c8-412d-b631-38fdb5e08b38",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed again for a submission carrying the same public note as bc8e2592."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "bc8e2592-9e21-45dc-a7f2-c125783693aa",
+      "disposition": "infrastructure",
+      "id": "b6e47c69-f162-463e-9c87-cfa04d78f426",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed again for a submission carrying the same public note as bc8e2592."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
+      "disposition": "infrastructure",
+      "id": "6cc97321-2754-456e-b0f3-40b115dc2f3f",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed before scoring the note's independently ordered row chunks and compact headers."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "54c5de87-b9df-4390-b00f-ecd7c8648918",
+      "disposition": "infrastructure",
+      "id": "f7624fc6-e69b-41e3-9761-24fa7585063c",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed for a closely matching note on validated advertisements and row-based recovery."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "dc6679ab-a27d-47d8-95a9-71891e4372b4",
+      "disposition": "infrastructure",
+      "id": "4791fa2f-37c4-4c98-a076-d58e394c64d7",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed again for a submission carrying the same public note as dc6679ab."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "bc8e2592-9e21-45dc-a7f2-c125783693aa",
+      "disposition": "infrastructure",
+      "id": "6f770cdc-cc97-41e6-8c5a-c4b198bf7817",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed again for a submission carrying the same public note as bc8e2592."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "dc6679ab-a27d-47d8-95a9-71891e4372b4",
+      "disposition": "infrastructure",
+      "id": "bacdc907-5e2f-43b3-b98f-9850c04b6aed",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed again for a submission carrying the same public note as dc6679ab."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "dc6679ab-a27d-47d8-95a9-71891e4372b4",
+      "disposition": "infrastructure",
+      "id": "ec8ff76c-e1a4-47bb-b804-03ab54904038",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed again for a submission carrying the same public note as dc6679ab."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "disposition": "infrastructure",
+      "id": "76c4a4c0-28c4-4c2e-b318-a7037b82a411",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed before scoring the note's smaller rows and compact commitment evidence."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "76c4a4c0-28c4-4c2e-b318-a7037b82a411",
+      "disposition": "infrastructure",
+      "id": "57e3d353-a216-465c-9ae4-f1c0c0b93a74",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed for a related compact-row variant with the same stated predecessor."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "disposition": "infrastructure",
+      "id": "e18e6e5a-36c8-4713-a7d5-c695e133a99f",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed before scoring the note's value-based commitment and shorter row and vote encodings."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": "dc6679ab-a27d-47d8-95a9-71891e4372b4",
+      "disposition": "infrastructure",
+      "id": "e417dc47-82e2-4d89-b52c-556656f239a4",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The grader image fetch failed again for a submission carrying the same public note as dc6679ab."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "disposition": "infrastructure",
+      "id": "0467fcab-35c0-4dcb-9100-bf595767d9aa",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "A grader image fetch failed before evaluation on a retry of the reported empty-acknowledgment variant."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log"
+      ],
+      "comparison": null,
+      "disposition": "infrastructure",
+      "id": "ae30dbf4-9519-4bc4-88ab-7bd510926d64",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "A grader image fetch failed before evaluation of the reported proposal-validation and certificate update."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "disposition": "infrastructure",
+      "id": "74526a54-4541-4970-bd77-7cd5f89bd3a6",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "A grader image fetch failed before evaluation on a retry of the reported empty-acknowledgment variant."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "disposition": "infrastructure",
+      "id": "a0548e53-ba6d-460f-83df-8b6f44c10bb2",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "A grader image fetch failed before evaluation on a retry of the reported empty-acknowledgment variant."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "disposition": "infrastructure",
+      "id": "88ea303a-9404-470f-8c38-f985d1a56c3b",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "A grader image fetch failed before evaluation on a retry of the reported empty-acknowledgment variant."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
+      "disposition": "incremental",
+      "id": "d857e9ce-84f9-4167-a295-aa97e3ad9f40",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines locally validated startup advertisements with the cited row-based recovery protocol."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent",
+        "text-reference",
+        "source-pin"
+      ],
+      "comparison": "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
+      "disposition": "distinct",
+      "id": "1a6291d8-f5c7-415a-9488-55f545b584a2",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The public note combines validated startup advertisements with pipelined candidate chunks and changes several vote and row encodings."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "disposition": "negative",
+      "id": "1e8b1e07-16b0-4c04-be33-dca98b916195",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The public note reports halving compact row prefix width from eight bytes to four while the official result remained 132,045,760 ns, equal to its stated baseline."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "a7704e29-d183-46ae-b539-839828315704",
+      "disposition": "incremental",
+      "id": "ebe387e6-2117-4f6a-9901-ebe57b7f39b3",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note shortens speculative hint traffic while retaining the validated-advertisement protocol."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent",
+        "text-reference",
+        "source-pin"
+      ],
+      "comparison": "a7704e29-d183-46ae-b539-839828315704",
+      "disposition": "distinct",
+      "id": "698c259f-37c6-417e-93df-0d7f60937b28",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The public note extends empty acknowledgments to the alternative all-acknowledgment certificate while bounding early candidate hints."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "1a6291d8-f5c7-415a-9488-55f545b584a2",
+      "disposition": "distinct",
+      "id": "030b0ad4-70e8-4ff8-88c3-9ffc3ccf3abe",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The pinned revision lets a one-byte vote reference a sender's earlier candidate chunk and resolves the reference after either arrival order."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "030b0ad4-70e8-4ff8-88c3-9ffc3ccf3abe",
+      "disposition": "incremental",
+      "id": "d64616c9-c36e-46aa-ad43-4f73ac6594ce",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note reduces acknowledgment and stream-row framing overhead on the preceding chunk-reference protocol."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "030b0ad4-70e8-4ff8-88c3-9ffc3ccf3abe",
+      "disposition": "incremental",
+      "id": "0ae156c1-09f1-4d1b-a1ce-c55b5a918b77",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note applies empty commit acknowledgments to the preceding pre-streamed protocol."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "d64616c9-c36e-46aa-ad43-4f73ac6594ce",
+      "disposition": "negative",
+      "id": "2e9e4c60-9607-4ff3-8139-ea01ce275f0e",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note adds a quorum-based validated-minimum vote trigger, and the official comparison tied the cited base at 121,824,912 ns."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "f65a6a47-6c2f-46d3-b3c3-697a0ceb6dad",
+      "disposition": "distinct",
+      "id": "1be45381-1886-4165-a8f7-6114f58c17fc",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The pinned revision adds a local lower-bound check against competing validated values before one-input-missing early voting."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "698c259f-37c6-417e-93df-0d7f60937b28",
+      "disposition": "incremental",
+      "id": "452a832d-bff6-4f6b-a32c-c8221c0564dc",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines a symmetrized early-vote guard with compact full and prefix rows backed by prior hints."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "negative",
+      "id": "d5de282a-19c2-4ffa-92e7-cdd2b2fa79cb",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note isolates a fixed-width singleton-row framing change, and the official listing records 121,824,912 ns with no promotion."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "6bf452f6-4395-43ff-9184-cc17bda9fd44",
+      "disposition": "incremental",
+      "id": "76699c52-0639-4603-aaf0-7e12042735d7",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note applies a known validated-vote lower-bound check to symmetric early voting, with an official tie at 121,799,952 ns."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "6bf452f6-4395-43ff-9184-cc17bda9fd44",
+      "disposition": "incremental",
+      "id": "5dd048cf-b0ee-429e-bb33-bb79a757bfcf",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines cross-slot early voting with selective row deprioritization, with an official tie at 121,799,952 ns."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent",
+        "source-pin"
+      ],
+      "comparison": "452a832d-bff6-4f6b-a32c-c8221c0564dc",
+      "disposition": "distinct",
+      "id": "90900dcc-3c50-4c44-821e-c4fb41fcd7ef",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The public note describes an earlier positive-vote trigger based on authenticated advertisements together with local validation."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "d5de282a-19c2-4ffa-92e7-cdd2b2fa79cb",
+      "disposition": "incremental",
+      "id": "dfa32d5a-7e45-4dea-8f9e-1fde9785eae2",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note adds canonical prefix framing to the cited singleton-row variant, and the official result ties that variant."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "6bf452f6-4395-43ff-9184-cc17bda9fd44",
+      "disposition": "incremental",
+      "id": "7d9b50b5-224c-4b2f-930b-e2b640bf8a22",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines a cap on hint chunks with selective row deprioritization and a widened early-vote condition."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "d64616c9-c36e-46aa-ad43-4f73ac6594ce",
+      "disposition": "incremental",
+      "id": "7cee77ed-2931-4f08-bc38-dd092ec49237",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines value-paced input release, early voting at more participants, and staggered pre-row streaming."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "disposition": "negative",
+      "id": "9962a196-c9c9-40e2-85c6-eecf55eeee43",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note changes compact row and round-zero commit evidence formats, and the official result ties the cited 132,045,760 ns baseline."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "6bf452f6-4395-43ff-9184-cc17bda9fd44",
+      "disposition": "incremental",
+      "id": "0de9404f-6310-41fe-98d5-f90c1e7b60c7",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines packed hint rows, staggered hints, more early-vote cases, and deprioritized empty rows."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "12cc5656-37c5-4255-a139-61376afb9266",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines expanded value pacing with a validated-minimum vote, sorted pre-row streaming, and compact chunk references."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "90900dcc-3c50-4c44-821e-c4fb41fcd7ef",
+      "disposition": "incremental",
+      "id": "733b233d-7ec7-4847-8547-8d3e0e3a8143",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note adds a two-input early-vote case while packing and staggering hints and reordering selected row sends."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "733b233d-7ec7-4847-8547-8d3e0e3a8143",
+      "disposition": "incremental",
+      "id": "b2c2206c-f385-45d5-875c-98f5a6ba5a12",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note restores compact empty rows more broadly and adds an input-count gate to the validated-minimum rule."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "733b233d-7ec7-4847-8547-8d3e0e3a8143",
+      "disposition": "incremental",
+      "id": "d9c49e09-b42a-4f00-b2c5-6645b5d2dd5b",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines value-paced inputs with a compact final row and schedules hint and row sends to reduce preemption."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "733b233d-7ec7-4847-8547-8d3e0e3a8143",
+      "disposition": "incremental",
+      "id": "3512dd91-d7af-46db-9aab-72b8438e0b9c",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note bundles an arrival-order minimax vote guard with input padding and empty hint rows for two leaders."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent",
+        "text-reference",
+        "source-pin"
+      ],
+      "comparison": "733b233d-7ec7-4847-8547-8d3e0e3a8143",
+      "disposition": "distinct",
+      "id": "d1ba083c-fbba-4080-83ac-00d2f54a4b6f",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The public note uses a minimax arrival-order vote check across multiple possible missing-input scenarios."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": "d1ba083c-fbba-4080-83ac-00d2f54a4b6f",
+      "disposition": "negative",
+      "id": "202ff223-20a0-4e08-85a6-c84512e1ceba",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The author reports 121,771,424 ns on the public profile, while the official listing recorded 549,545,536 ns for the authenticated-nomination candidate."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "negative",
+      "id": "34742c35-ba68-41ca-a929-38bc2cbf28f1",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note changes only the final-row condition for the highest-numbered quorum member and records a 121,791,872 ns official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "d1ba083c-fbba-4080-83ac-00d2f54a4b6f",
+      "disposition": "incremental",
+      "id": "e1af5db9-c7bf-4d32-b442-0f07e0944cb9",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note bundles final-row compression, packed hint framing, leading-byte filtering, and a broader input-padding rule."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "d1ba083c-fbba-4080-83ac-00d2f54a4b6f",
+      "disposition": "incremental",
+      "id": "6c4031d8-a1cd-4117-a98d-02f6de9b113f",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note distills final-row compression and adds an explicit sender-ID tie-break to early voting."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "source-pin",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "d1ba083c-fbba-4080-83ac-00d2f54a4b6f",
+      "disposition": "incremental",
+      "id": "f512ca96-730a-4df7-a81c-3bb9fbb0091e",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The pinned revision assigns a short stub to the last quorum member in a selected roster family and adjusts which sender carries prefixes."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "f512ca96-730a-4df7-a81c-3bb9fbb0091e",
+      "disposition": "incremental",
+      "id": "b6d6a5d9-72ac-43a1-8481-96afb5cd992c",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note broadens last-member stub assignment and enlarges one late hint allowance, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "f512ca96-730a-4df7-a81c-3bb9fbb0091e",
+      "disposition": "incremental",
+      "id": "10bbaaa7-c7bd-4fbf-a2a9-eb6659540e4a",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note advances the first input send and combines wider input padding with broader last-member stub assignment."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "f512ca96-730a-4df7-a81c-3bb9fbb0091e",
+      "disposition": "incremental",
+      "id": "ceccb392-a46f-4498-abe2-f6a58e1570e6",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note lengthens selected rows to alter their queue interaction, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "f512ca96-730a-4df7-a81c-3bb9fbb0091e",
+      "disposition": "negative",
+      "id": "506fd9da-1bfa-468a-bee2-e8f85bc6a1c8",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The public note isolates a late-hint cap increase from six to eight, which scored 1,680 ns slower than the cited base in Yukon."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "f512ca96-730a-4df7-a81c-3bb9fbb0091e",
+      "disposition": "incremental",
+      "id": "60bb5eee-dc66-4c03-99ea-0a0894eff54b",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note extends row padding to more quorums and changes the early-hint scheduling condition, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "f512ca96-730a-4df7-a81c-3bb9fbb0091e",
+      "disposition": "incremental",
+      "id": "5d53ad68-b09c-421a-87b0-1b2a498b90cd",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines an empty own-proposal vote with earlier input advertisement and a six-input gate on staggered hints."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "5d53ad68-b09c-421a-87b0-1b2a498b90cd",
+      "disposition": "incremental",
+      "id": "64f4adc9-c664-42d6-b7d7-5b5cdb291697",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note adds a certified early-row gate using bounded participant-0 padding, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "64f4adc9-c664-42d6-b7d7-5b5cdb291697",
+      "disposition": "incremental",
+      "id": "effc07b5-e81f-4ccf-b8bb-0f9fc068b7b9",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note extends the earlier bounded-padding gate to another split-brain case and adjusts the input padding cap."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "effc07b5-e81f-4ccf-b8bb-0f9fc068b7b9",
+      "disposition": "incremental",
+      "id": "f7899676-9274-48cf-a413-dd810326932f",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note shifts the empty pre-nomination role to participant 1 and gives participants 0 and 1 different hint schedules."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "f7899676-9274-48cf-a413-dd810326932f",
+      "disposition": "incremental",
+      "id": "69de32b3-372f-410e-a2ef-5a533c4f59de",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note extends last-member stub coverage and defers a pre-nomination under a bucket collision, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "f7899676-9274-48cf-a413-dd810326932f",
+      "disposition": "incremental",
+      "id": "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note generalizes last-member stubs and reallocates a late hint while retaining collision-based pre-nomination deferral."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60",
+      "disposition": "incremental",
+      "id": "d8b9b984-264a-48a8-a85f-c14f6c6aa4d7",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note leaves middle-sized early rows at the ordinary send gate, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60",
+      "disposition": "incremental",
+      "id": "7b860f00-b854-47ca-bdc9-c8dc214ca205",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note delays selected compact rows by one local step and reports a crash-case cost, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60",
+      "disposition": "incremental",
+      "id": "48565c79-7772-41f3-9c80-9a8160d9bd4f",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note adds certification from the retained row senders and revises hint-backed pre-nomination deferral, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60",
+      "disposition": "negative",
+      "id": "8fd2a15c-9fa9-4a5d-9f74-ee4ba9f48391",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The author reports a 5,520 ns public withhold worst-case gain after delaying selected stub rows, while the official result regressed 416 ns."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60",
+      "disposition": "incremental",
+      "id": "5a307260-063e-4fa8-a8a6-7998103e0021",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines retained-row certification, a wider value-padding rule, and revised late hint schedules, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent",
+        "text-reference",
+        "source-pin"
+      ],
+      "comparison": "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60",
+      "disposition": "distinct",
+      "id": "1e37d9d5-7275-4856-82a8-fedee5812644",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The public note adds a commit path based on the retained row senders and bundles timing and pre-nomination refinements."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "1e37d9d5-7275-4856-82a8-fedee5812644",
+      "disposition": "negative",
+      "id": "ee962d22-78dc-46fd-857c-61222b0487e7",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public workflow reported a Lean proof-build failure before timing on the candidate that limited speculative traffic to validated hints."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "ee962d22-78dc-46fd-857c-61222b0487e7",
+      "disposition": "negative",
+      "id": "bddd5b60-60ac-4744-9482-206c128d4b89",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The bounded-hint retry reached official scoring at 121,824,912 ns after the related proof-build stop, behind the cited 121,789,264 ns leader."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "1e37d9d5-7275-4856-82a8-fedee5812644",
+      "disposition": "incremental",
+      "id": "f5e70bf2-0463-464f-80bc-4bda12e612c0",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note uses two padding cap tiers and a tighter arrival-order gate, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "bddd5b60-60ac-4744-9482-206c128d4b89",
+      "disposition": "incremental",
+      "id": "5c4ffb93-c1f0-4750-b98f-14088edd20b4",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note selects the validated minimum after a complete advertisement set, with an official result equal to its stated control."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "bddd5b60-60ac-4744-9482-206c128d4b89",
+      "disposition": "negative",
+      "id": "c627a099-129a-4c43-a80f-d997a0cd194f",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note suppresses an optimistic-round progress broadcast, with the same 121,824,912 ns official result as the cited control."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "run-log",
+        "text-reference"
+      ],
+      "comparison": "bddd5b60-60ac-4744-9482-206c128d4b89",
+      "disposition": "negative",
+      "id": "14b2f451-f1a0-4277-9711-baf03a3f77cf",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public workflow reported a Lean proof-build failure before timing on the first mixed-acknowledgment candidate."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "c627a099-129a-4c43-a80f-d997a0cd194f",
+      "disposition": "negative",
+      "id": "b59d0699-e5cb-4454-8f37-0ff124516066",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The public note streams only one improving candidate from each validation batch, but the official result regressed relative to its cited comparison."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "f5e70bf2-0463-464f-80bc-4bda12e612c0",
+      "disposition": "incremental",
+      "id": "1935fb22-ffa7-4a93-afa8-c260a663dc26",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note adds another arrival-order case to the two-tier padding gate, with an official tie to the 121,789,264 ns frontier."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "14b2f451-f1a0-4277-9711-baf03a3f77cf",
+      "disposition": "negative",
+      "id": "40fb452a-012f-47ed-9cd8-4b19713bf222",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note attributes the retry to a proof invariant repair, and Yukon recorded 121,824,912 ns, the same as the reported bounded-hint control."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "bddd5b60-60ac-4744-9482-206c128d4b89",
+      "disposition": "negative",
+      "id": "daaccf94-26d1-4c38-8649-825299b1b787",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The public note adds a designated authenticated early proposal, with an official result of 928,285,340 ns against the 121,824,912 ns control."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "bddd5b60-60ac-4744-9482-206c128d4b89",
+      "disposition": "negative",
+      "id": "523e8033-d266-43a4-9fc1-787e97568b33",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The public note replaces a wake-up broadcast with a fair local observation condition, with a slower official result than its stated control."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "1e37d9d5-7275-4856-82a8-fedee5812644",
+      "disposition": "incremental",
+      "id": "2b378be4-58d2-44a5-a0ad-5b55cd5f26b8",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note assigns the highest-ID member the stub role across rosters and bundles a two-tier padding adjustment with a revised early gate."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "2b378be4-58d2-44a5-a0ad-5b55cd5f26b8",
+      "disposition": "incremental",
+      "id": "3d5e020d-815a-4e43-8abb-eb407bbbab38",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note simplifies fast-path framing, changes hint tie behavior and caps final chunks, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "f7899676-9274-48cf-a413-dd810326932f",
+      "disposition": "negative",
+      "id": "e4e7985f-4c88-48bf-93cb-b0c017bf4257",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The public note halves the fallback timer from 40 to 20 local ticks, with a 121,790,352 ns official tie to the cited base."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "2b378be4-58d2-44a5-a0ad-5b55cd5f26b8",
+      "disposition": "incremental",
+      "id": "a83929b2-b53f-412e-8e1c-5b9858fe28fc",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines per-node hint staggering with wider padding and shorter row prefixes, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "2b378be4-58d2-44a5-a0ad-5b55cd5f26b8",
+      "disposition": "incremental",
+      "id": "6adb23f8-a3b6-4aec-b390-e29f169e8f4d",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note adds early voting with multiple missing inputs and bundles new hint and padding settings, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent",
+        "text-reference",
+        "source-pin"
+      ],
+      "comparison": "2b378be4-58d2-44a5-a0ad-5b55cd5f26b8",
+      "disposition": "distinct",
+      "id": "9c417458-15a2-4a8b-9694-0136a26b7985",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The public note extends early voting to several missing inputs and uses empty own-proposal votes on two additional participants."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "9c417458-15a2-4a8b-9694-0136a26b7985",
+      "disposition": "incremental",
+      "id": "f8e3c4a1-272b-4946-aa5c-e475b3959960",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note prunes infeasible missing-input cases and defers pre-nomination on collisions, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent",
+        "text-reference"
+      ],
+      "comparison": "9c417458-15a2-4a8b-9694-0136a26b7985",
+      "disposition": "incremental",
+      "id": "91b1fcaf-03df-47d0-a415-0b381f65eb72",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines simpler message framing with non-preemptive row finalization and a new zero-byte own-vote location."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "1e37d9d5-7275-4856-82a8-fedee5812644",
+      "disposition": "negative",
+      "id": "159ccb35-4047-4cd6-b573-605b64e46f8f",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note shortens a duplicate-vote resend interval from 128 to 120 local ticks, with an official tie to the cited base."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "d64616c9-c36e-46aa-ad43-4f73ac6594ce",
+      "disposition": "negative",
+      "id": "41458044-b241-4d1b-a39c-6cc8075cbd90",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note adds a weak-quorum validated-minimum early vote, with a 121,824,912 ns official tie to the cited base."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "9c417458-15a2-4a8b-9694-0136a26b7985",
+      "disposition": "incremental",
+      "id": "96af82f6-e192-4f4e-a63a-7e8fd20a8456",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note adds a fourth padding tier and wider early-row gate coverage, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "9c417458-15a2-4a8b-9694-0136a26b7985",
+      "disposition": "incremental",
+      "id": "c94e1c33-87b9-49f6-bde7-a4a80d4539bc",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note switches to integer convex input pacing, extends missing-input feasibility pruning and keeps collision deferral, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "41458044-b241-4d1b-a39c-6cc8075cbd90",
+      "disposition": "negative",
+      "id": "d508c248-2d46-4176-aa48-d567ac077fef",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note adds a hybrid vote-and-prefix-row certificate, with a 121,824,912 ns official tie to the cited predecessor."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "91b1fcaf-03df-47d0-a415-0b381f65eb72",
+      "disposition": "incremental",
+      "id": "cde065a3-61d0-4dd5-8ddf-664cb171ead1",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines smaller framing, four padding tiers, earlier hints and missing-input pruning in a single candidate."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "91b1fcaf-03df-47d0-a415-0b381f65eb72",
+      "disposition": "incremental",
+      "id": "c69b8e99-7516-4512-9d0f-b26cade7c80c",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note reworks the preceding framing and missing-input refinements on the newer base and reports a five-tier row gate."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "disposition": "negative",
+      "id": "4bd4604b-c319-46d5-b4ac-067ac220e264",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note changes a single input padding cap from 15 to 11, with an official tie to the cited base."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "disposition": "incremental",
+      "id": "2e213ba3-d28b-4465-a297-fb26e6789cd2",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note tries a steeper integer padding curve and six cap tiers, with an official tie to the cited base."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome"
+      ],
+      "comparison": null,
+      "disposition": "negative",
+      "id": "958f12bd-ea7c-49a5-ab3e-e0343cf48fed",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note replaces full padded input advertisements with compact prefixes, while the official result was 121,789,200 ns and did not improve the record."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "958f12bd-ea7c-49a5-ab3e-e0343cf48fed",
+      "disposition": "incremental",
+      "id": "8cdc5b2b-e77a-4438-909b-f3eeeb55fd3c",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note extends short-stub quorum coverage and combines it with compact prefix-row framing and new hint caps."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "disposition": "incremental",
+      "id": "7f63da6c-8465-484c-a761-1b04eb0c4f75",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note tightens arrival-order pruning and changes the short-stub coverage and empty-vote sender, with an official tie."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "8cdc5b2b-e77a-4438-909b-f3eeeb55fd3c",
+      "disposition": "incremental",
+      "id": "454f806a-2fdb-469b-a144-9179d072e7d9",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note moves the stub-family pivot and adds a late-row gate, with unchanged official timing."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "91b1fcaf-03df-47d0-a415-0b381f65eb72",
+      "disposition": "negative",
+      "id": "bc1d5bcf-d61f-418e-89a6-a4ffdb59e98d",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note reduces the hint framing by one byte, with an official tie to the cited base."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "disposition": "incremental",
+      "id": "82f96f01-c076-4bd3-a7de-01cfd7c8fac4",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note changes a nonmonotone input cap and adds duplicate-input reasoning and broader quorum certification."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "454f806a-2fdb-469b-a144-9179d072e7d9",
+      "disposition": "incremental",
+      "id": "ad44e158-19ff-41bd-a8e0-9f22f55248d6",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note replaces compact input framing with a full input envelope while retaining late-row and short-stub gates."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "disposition": "negative",
+      "id": "02cfb790-e46e-44b1-bc38-e06e2f8ec102",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note adds a six-of-seven certification branch, with an official tie to the cited frontier."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "disposition": "incremental",
+      "id": "39140a80-254c-4b49-b998-d54804599f6e",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines a full-input pacing curve, short-stub and empty-vote changes, and a broader certification guard."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "disposition": "negative",
+      "id": "dced80e6-de13-4169-a4a5-a4c12c987c64",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The public note combines five-of-seven vote-dominant and six-of-seven certification branches, with an official tie to the cited frontier."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "39140a80-254c-4b49-b998-d54804599f6e",
+      "disposition": "incremental",
+      "id": "000ba8b6-442f-466c-8496-4ee378c286a3",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note combines compact-input pacing with bounded pre-nomination, generalized certification and short-stub quorum coverage."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "d508c248-2d46-4176-aa48-d567ac077fef",
+      "disposition": "distinct",
+      "id": "719dabb7-19f0-4aee-adc0-0fa6af36e5b2",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note pairs two-tier nomination pacing with a row wait that ends on delivery of the sender's own outstanding page."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "8b262d90-0098-43eb-8ac8-d9fc156716af",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note retunes capped input padding, fixes first-hint thresholds at two senders and revises the check for a missing peer."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "disposition": "incremental",
+      "id": "e54e5b7f-c7f5-4b6d-ab3a-a9122b022b2b",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note combines three roster families for empty stubs with wider input padding and a revised pre-nomination guard."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "3e7f7e5d-3218-496c-bb7e-31d277234df4",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note distributes empty row acknowledgments across three senders and retunes two hint schedules and the input-padding curve."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "6c890c93-917a-4e73-a84e-17a1591b184b",
+      "disposition": "incremental",
+      "id": "431f2c2b-4896-4150-9f47-ace9773829c5",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note combines a five-evidence voter certificate with an empty row acknowledgment from participant 1."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "a9f60be6-a2a7-4bc0-9fd9-eed806d5a669",
+      "disposition": "incremental",
+      "id": "deb26838-2464-4b6f-85da-3d3bdb7dc43c",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note adds a prefix-row case to the five-evidence certificate and reports better scores in a synthetic comparison."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "declared-parent"
+      ],
+      "comparison": "a9f60be6-a2a7-4bc0-9fd9-eed806d5a669",
+      "disposition": "incremental",
+      "id": "89ec983d-a29b-420e-a1c8-269e75dfaa2e",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note combines two certificate guards with shorter final rows and a validated-minimum advertisement rule."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "89ec983d-a29b-420e-a1c8-269e75dfaa2e",
+      "disposition": "incremental",
+      "id": "3089e5a6-9faf-4c0c-b557-b119df6b30b0",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note chooses which participant keeps or sends a full row based on observed hints and shifts the last hint releases."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "declared-parent"
+      ],
+      "comparison": "89ec983d-a29b-420e-a1c8-269e75dfaa2e",
+      "disposition": "incremental",
+      "id": "be231d85-20b2-488d-9ce2-dc5105b61ef9",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note selects the full-row sender from hints and shortens the final prefix-row encoding by one byte."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "89ec983d-a29b-420e-a1c8-269e75dfaa2e",
+      "disposition": "negative",
+      "id": "4143e18a-8919-40cf-8302-3b1dfbc11a08",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note extends a last-hint validation threshold and reports a better weighted public score alongside 16 slower executions."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "be231d85-20b2-488d-9ce2-dc5105b61ef9",
+      "disposition": "incremental",
+      "id": "80e92727-a583-4a93-a947-0f7f5433a8af",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note combines fallback-input tagging, observed-input pruning and a compact three-way hint encoding."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "0c7db132-6360-41cb-a03d-7518e9abb731",
+      "disposition": "incremental",
+      "id": "0271cedd-9b38-4e18-8ba6-d3ef75534363",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note uses a bounded broadcast schedule to infer when a receiver can issue its report earlier."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "0271cedd-9b38-4e18-8ba6-d3ef75534363",
+      "disposition": "negative",
+      "id": "22cacd0e-155b-4eb3-bff1-079d45d20dfd",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note reports that shortening the release window lowers the public objective while slowing 15 of its 84 executions."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "22cacd0e-155b-4eb3-bff1-079d45d20dfd",
+      "disposition": "incremental",
+      "id": "70374ac0-55c3-4b74-beec-618cde44b5cf",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note changes the spacing of advertisement padding ceilings and tracks downstream ordering effects."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "be231d85-20b2-488d-9ce2-dc5105b61ef9",
+      "disposition": "incremental",
+      "id": "1e8a8ffe-9987-4f54-8f9a-40cab68dac86",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note combines longer row prefixes and sender-role-based hint timing with inherited fallback tagging and hint encoding."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "0c7db132-6360-41cb-a03d-7518e9abb731",
+      "disposition": "incremental",
+      "id": "a976b4a0-7cd4-4258-89c5-95c73e27b0d6",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note retunes the two-dimensional pacing curve and combines it with a shorter prefix row and compact hints."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "70374ac0-55c3-4b74-beec-618cde44b5cf",
+      "disposition": "incremental",
+      "id": "49511d67-a572-40e0-aa81-6f75ec6773d9",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note separates the pacing cost before broadcast from the serialization cost at individual recipient positions."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "22cacd0e-155b-4eb3-bff1-079d45d20dfd",
+      "disposition": "incremental",
+      "id": "ee099146-885a-4c69-88d0-582ad53381cf",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note isolates a shorter middle advertisement as a test of whether a local wire saving translates into earlier commits."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "source-pin",
+        "declared-parent"
+      ],
+      "comparison": "0c7db132-6360-41cb-a03d-7518e9abb731",
+      "disposition": "distinct",
+      "id": "074f6bef-2755-4b4f-b091-47a274e8814a",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note uses self-identifying chunks so all three hint transmissions can use a one-byte header."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "declared-parent"
+      ],
+      "comparison": "074f6bef-2755-4b4f-b091-47a274e8814a",
+      "disposition": "incremental",
+      "id": "cde12632-1c15-443c-9dc8-2d8a8665cc79",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note changes the second hint's send thresholds by participant to stagger arrivals before the final burst."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "cde12632-1c15-443c-9dc8-2d8a8665cc79",
+      "disposition": "incremental",
+      "id": "be9edf0e-14a8-4945-a090-c0d9fd098f0e",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note combines cross-roster third-hop certificates with role-specific vote encoding and final-hint scheduling."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "cde12632-1c15-443c-9dc8-2d8a8665cc79",
+      "disposition": "incremental",
+      "id": "41e5514c-c748-44fb-9cc3-e7dfcdb955b1",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note gives prefix rows their own priority order and retunes last-hint timing for selected participants."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "22cacd0e-155b-4eb3-bff1-079d45d20dfd",
+      "disposition": "incremental",
+      "id": "7772e952-61d7-42e2-858e-3c0855b45808",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note uses advertisement tags to tighten receiver-side timing bounds before selecting the next report."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "be9edf0e-14a8-4945-a090-c0d9fd098f0e",
+      "disposition": "incremental",
+      "id": "569da4b7-95ef-4d93-b95d-a6a2631ae34b",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note adds a compact marker for an empty hint chunk and staggers the last hint on a cross-roster branch."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "41e5514c-c748-44fb-9cc3-e7dfcdb955b1",
+      "disposition": "incremental",
+      "id": "1b8fd1e3-4370-49b4-ac04-bf8bcb79144c",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note rebalances rank caps and hint release times for the same sender-specific scheduling family."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "be9edf0e-14a8-4945-a090-c0d9fd098f0e",
+      "disposition": "incremental",
+      "id": "d3887286-665f-4a78-8d84-31245c9b7924",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note tries larger final-hint packing classes alongside the existing mixed certificate and empty-vote rules."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "declared-parent"
+      ],
+      "comparison": "cde12632-1c15-443c-9dc8-2d8a8665cc79",
+      "disposition": "incremental",
+      "id": "69f7f6d4-dc81-4cb6-87b0-86cb0c4649fd",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note puts participant 6 in the full-row role and redistributes the shorter hint schedules to participants 4 and 5."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "69f7f6d4-dc81-4cb6-87b0-86cb0c4649fd",
+      "disposition": "incremental",
+      "id": "54d6c1b4-b2b9-4ab2-af57-cbde109e30a2",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note retunes a saturating padding curve and aligns the second hint with the current full-row assignment."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "declared-parent"
+      ],
+      "comparison": "69f7f6d4-dc81-4cb6-87b0-86cb0c4649fd",
+      "disposition": "incremental",
+      "id": "c23cf384-7f10-4df2-9e38-e61815890418",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note changes the width of the input-padding ramp and refines the second-hint stagger."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "c23cf384-7f10-4df2-9e38-e61815890418",
+      "disposition": "incremental",
+      "id": "4baf2c7d-8deb-4602-bea9-6636796c0367",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note distinguishes compact hint representations by length and adds sender-relative hint-row packing."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "c23cf384-7f10-4df2-9e38-e61815890418",
+      "disposition": "negative",
+      "id": "769be922-8c1d-4bb3-bc60-e827bfa46f2c",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note removes a redundant ping and a locally queued acknowledgment, reporting lower simulated delay but an official tie."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "declared-parent"
+      ],
+      "comparison": "c23cf384-7f10-4df2-9e38-e61815890418",
+      "disposition": "incremental",
+      "id": "c86367bb-5657-486f-bce4-67502245ccad",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note restores final-hint coverage to the full-row sender while combining packed hints and a cross-roster decision path."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "c23cf384-7f10-4df2-9e38-e61815890418",
+      "disposition": "incremental",
+      "id": "484dc7cc-1631-43df-b191-4f6fb328ebe8",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note layers ping and acknowledgment contention changes with revised short-row alignment and second-hint timing."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "disposition": "incremental",
+      "id": "1be1c8e7-61d9-4fa2-b25a-84107aede35d",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note tunes hint thresholds and final-chunk sizes separately for different sender roles."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "disposition": "incremental",
+      "id": "96377024-bfe4-4324-a5f1-4e49ac7d1115",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note divides seven senders between delay and wire pacing and adjusts the first hint threshold at participant 6."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "disposition": "incremental",
+      "id": "f7a50d30-93ee-485c-9ba6-48a8042bc193",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note partitions the hint opcode space to reclaim short encodings and filters the high-value tail of selected hints."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "f7a50d30-93ee-485c-9ba6-48a8042bc193",
+      "disposition": "incremental",
+      "id": "f18e950d-9be8-43e7-b679-d771a7f61cab",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note packs prefix rows by length and chooses hint limits according to the participant's role."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "disposition": "incremental",
+      "id": "b36dbc9e-f49d-4b43-8add-b396370258b1",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note adds adaptive early nomination for participant 3 and reports a better honest-behaving development result."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "b36dbc9e-f49d-4b43-8add-b396370258b1",
+      "disposition": "incremental",
+      "id": "a521a56c-76ce-485a-95a3-53ab6a2af910",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note combines participant 3's early nomination with the prior hint-coverage settings."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "a521a56c-76ce-485a-95a3-53ab6a2af910",
+      "disposition": "incremental",
+      "id": "8b9cc627-37bb-4a08-99e0-a768fbb0ac70",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note adds a competitiveness gate to participant 3's nomination and shifts two overlapping hint releases."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "8b9cc627-37bb-4a08-99e0-a768fbb0ac70",
+      "disposition": "incremental",
+      "id": "702f917a-5f7c-4ce4-89ed-c223c6631344",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note sets role-specific hint rank limits and widens the final chunk while retaining early nomination."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "702f917a-5f7c-4ce4-89ed-c223c6631344",
+      "disposition": "incremental",
+      "id": "9535cfe2-449d-480f-a4ec-0213eb7757ff",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note restores full hint coverage at participant 0 and expands the last chunk at participant 6."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "disposition": "incremental",
+      "id": "f1b3b569-daf7-428b-b478-e6fb394cf60b",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note tunes the delay and wire-padding curves together while retaining role-specific hint coverage."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "disposition": "incremental",
+      "id": "02c8b7a9-0112-412e-a7ae-ea95b49aedd8",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note widens the wire-padding ramp and tightens caps on delay-paced advertisements."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "disposition": "incremental",
+      "id": "864545ae-34f5-4c76-a63c-bbef4c6f7679",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note assigns three senders to delay pacing and four to wire padding, then widens the wire-padding curve."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "864545ae-34f5-4c76-a63c-bbef4c6f7679",
+      "disposition": "incremental",
+      "id": "38c5fdf9-ecb4-4655-8879-68edec880909",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note retunes the wire-padding curve on the same three-delay and four-wire partition."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "disposition": "incremental",
+      "id": "ab9e48c0-dc4d-48f6-a9ac-ef07825394d2",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note evaluates a four-delay and three-wire partition with jointly adjusted pacing curves."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "ab9e48c0-dc4d-48f6-a9ac-ef07825394d2",
+      "disposition": "incremental",
+      "id": "3e850e64-fbcb-44b6-97bc-efaa13885bfa",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note moves the curve knees on the four-delay partition and reports a lower synthetic mean."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "disposition": "incremental",
+      "id": "8d9a2b91-6219-4d8e-a11e-c6dfbc17b8be",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note expands the upper delay tail and changes the wire ramp without changing the four-delay partition."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "disposition": "distinct",
+      "id": "9ea4970a-8ae3-4574-93da-2b8928ef9e52",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note adds a six-sender certificate with two bound rows and reports that the official score stayed at the baseline."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "disposition": "incremental",
+      "id": "5564a8b6-97ab-4672-8942-ad7f62b99c45",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note tests combined input pacing changes on the promoted Das-derived implementation."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "disposition": "incremental",
+      "id": "ed0de78c-824c-4918-9b24-290a549a7ca8",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note holds the pacing curves fixed while changing participant 5's second hint and the role-specific streaming caps."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "disposition": "incremental",
+      "id": "2f54405a-981b-4bea-825c-d2159afe537f",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note retains two-row six-sender certification and varies role-specific pruning and the final chunk's rank gate."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "ed0de78c-824c-4918-9b24-290a549a7ca8",
+      "disposition": "incremental",
+      "id": "8b8c33b2-a991-48f6-bfc4-06f354994144",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note retunes the three-delay and four-wire split with ascending padding caps and a steeper curve."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "disposition": "incremental",
+      "id": "2a5c404b-0ecc-434e-a34a-8b165606af0b",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note reports another joint input-pacing setting against the same baseline."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "ab9e48c0-dc4d-48f6-a9ac-ef07825394d2",
+      "disposition": "incremental",
+      "id": "dcfe71cc-f19d-4597-8f9f-c58356202728",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note combines four-delay and three-wire pacing settings with the newer role-specific hint stream."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "dcfe71cc-f19d-4597-8f9f-c58356202728",
+      "disposition": "incremental",
+      "id": "2b6f00e5-a3c3-45f0-9ecd-7336d7143aa4",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note shifts delay curve saturation and raises the caps, pairing them with participant 6's empty acknowledgment."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "2b6f00e5-a3c3-45f0-9ecd-7336d7143aa4",
+      "disposition": "incremental",
+      "id": "6e8c9070-b426-466f-8676-f4ba6bef0668",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note adds participant 3's adaptive early nomination to the retuned pacing and acknowledgment combination."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "9ea4970a-8ae3-4574-93da-2b8928ef9e52",
+      "disposition": "incremental",
+      "id": "42da6252-6bbf-4eb9-8761-aa50e825b0cf",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note extends mixed six-sender certification to an additional three-row case alongside shorter role-specific votes."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "2b6f00e5-a3c3-45f0-9ecd-7336d7143aa4",
+      "disposition": "incremental",
+      "id": "8a2a62e9-fef9-48be-9c02-bce6fc0d370f",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note swaps the last two roles in the five-evidence certificate priority order to move a reported bottleneck."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "6e8c9070-b426-466f-8676-f4ba6bef0668",
+      "disposition": "incremental",
+      "id": "af844d96-bd3a-43a3-83a1-856c327a31d4",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note moves early nomination to participant 2 on a three-delay and four-wire split with revised certificate priority."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "disposition": "distinct",
+      "id": "cc2db5e9-00b3-49f4-b7e3-e05e913bab2a",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note uses order evidence to select a five-person roster and send a row before the receiver validates all five inputs."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "cc2db5e9-00b3-49f4-b7e3-e05e913bab2a",
+      "disposition": "incremental",
+      "id": "9d9f96f7-d92e-4820-a082-2d1fcacd1647",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note staggers several second- and third-hint releases around the early-row path to spread handler work."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "cc2db5e9-00b3-49f4-b7e3-e05e913bab2a",
+      "disposition": "incremental",
+      "id": "f2e6c516-8c2d-47db-a039-648fc2b127e4",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note isolates two hint threshold changes to reduce overlap while keeping the early-row rule."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "42da6252-6bbf-4eb9-8761-aa50e825b0cf",
+      "disposition": "incremental",
+      "id": "2e33aed0-71ae-45cc-b2a1-cc0576459c39",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note trims the last hint by rank while protecting participant 0 and retains the mixed-certificate family."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "cc2db5e9-00b3-49f4-b7e3-e05e913bab2a",
+      "disposition": "incremental",
+      "id": "967b6402-a8c1-472c-bb86-a5b2de34fc9f",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note adds short encodings whose lengths distinguish prefix and combinatorial hint representations."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "967b6402-a8c1-472c-bb86-a5b2de34fc9f",
+      "disposition": "incremental",
+      "id": "12bea5be-6491-4c9a-beb9-4ad0e4c12199",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note adapts the hint rank cutoff and final chunk length to the sender's role after reclaiming short encodings."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "42da6252-6bbf-4eb9-8761-aa50e825b0cf",
+      "disposition": "incremental",
+      "id": "3d87644d-a048-487b-8ec5-629e4b1c3a82",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note raises the saturation point for one class of delay-paced senders while retaining the existing certificate variants."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "967b6402-a8c1-472c-bb86-a5b2de34fc9f",
+      "disposition": "incremental",
+      "id": "404e26da-2bc8-4479-83b6-6b3152820b86",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note assigns fallback-proposal senders a dedicated two-chunk hint schedule on the early-row branch."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "cc2db5e9-00b3-49f4-b7e3-e05e913bab2a",
+      "disposition": "incremental",
+      "id": "5694b23b-8165-4f07-9d3b-111409ccb48b",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note integrates early rows, mixed six-sender certificates and distinct fallback hint schedules in one candidate."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "5694b23b-8165-4f07-9d3b-111409ccb48b",
+      "disposition": "incremental",
+      "id": "114821b9-d545-4186-aaf7-516ac24c9a07",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note adds protected early nomination and an own vote while keeping the baseline pacing curves."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "5694b23b-8165-4f07-9d3b-111409ccb48b",
+      "disposition": "incremental",
+      "id": "7f2cc022-ecd9-409d-8d60-3e44bd42ffce",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note tests the integrated fast path while holding both baseline pacing and hint schedules fixed."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "30d31164-2636-4644-8a1f-0498e138d754",
+      "disposition": "incremental",
+      "id": "33f1e7e4-c5b3-41b8-af8f-57ccff880a2d",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note trims early hints and the final chunk differently by sender role in a blind seed comparison."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "3d87644d-a048-487b-8ec5-629e4b1c3a82",
+      "disposition": "incremental",
+      "id": "780caaac-bd4b-46f7-82c2-4cf39dfd5f48",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note changes two pacing ceilings and uses observed candidate coverage to decide when the final hint should close."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "30d31164-2636-4644-8a1f-0498e138d754",
+      "disposition": "incremental",
+      "id": "14317204-e695-4731-ae47-83eb20b091b1",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note widens delay ceilings and permits earlier nomination only when its local liveness check succeeds."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "14317204-e695-4731-ae47-83eb20b091b1",
+      "disposition": "incremental",
+      "id": "fba126dc-6649-44ff-813e-532f3a41a118",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note keeps the role assignment and pairs liveness-gated nomination with a smaller final hint at participant 0."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "14317204-e695-4731-ae47-83eb20b091b1",
+      "disposition": "incremental",
+      "id": "df08c43e-d22e-4a33-9bd9-cdd9ce57477a",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note synchronizes the delay stagger with participant 0's hint timing while keeping gated nomination."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "14317204-e695-4731-ae47-83eb20b091b1",
+      "disposition": "incremental",
+      "id": "5745fa24-eb5c-4fc9-ac17-5dda76a9796e",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note lowers participant 0's delay cap separately to avoid the contention reported under uniform widening."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "780caaac-bd4b-46f7-82c2-4cf39dfd5f48",
+      "disposition": "incremental",
+      "id": "45519729-9095-44c3-9d2e-ddff8a6cb338",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note specializes early hints for two paths and tests compact short representations while retaining the prior pacing ceilings."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "source-pin",
+        "text-reference"
+      ],
+      "comparison": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "disposition": "distinct",
+      "id": "e9199953-cf3f-41f7-ba0e-e76646a77a26",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The pinned case permits an early offer and later upgrade from the same sender while binding both to one certificate place."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "disposition": "incremental",
+      "id": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note combines single-byte hints with checkpoint-gated choices between two sender slots and revised roster priority."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "56bc4efc-a0ff-416a-be9c-d6b65b6d021e",
+      "disposition": "incremental",
+      "id": "8ecd5ada-7981-4659-aafd-1bdfd6cd248a",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note splits pacing for the first two backup phases and changes the checkpoint guard for an empty reserve prefix."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "run-log",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "disposition": "infrastructure",
+      "id": "be2674d0-ddad-43f6-b92e-99d42c4fc7a8",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The reviewed workflow stopped at registry authorization before scoring the candidate."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "run-log",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "disposition": "infrastructure",
+      "id": "8dc7b072-a2f9-440c-bf98-b5c02a2af095",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The reviewed rerun also stopped at registry authorization before producing a score for the same reported variant."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "disposition": "incremental",
+      "id": "0b741e4b-8c6c-4f23-bd17-ea0f486f146e",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note shifts compact hint chunks between participants 1 and 5, with reported real-simulator comparisons."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "disposition": "incremental",
+      "id": "a9e025ae-92b4-45c7-8eb0-297c8e7fd5c0",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note combines short hint packing and a compact backup swap with a gate change on the existing fast path."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "disposition": "incremental",
+      "id": "f61eedd1-8cba-418d-9f43-298541bf1d60",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note advances a reserve vote using a minimum-sender roster rule and reports one improved public execution."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "f0068157-6714-4263-ac52-662a848f2a57",
+      "disposition": "negative",
+      "id": "1b5fb1be-2a50-472f-a0ac-739e3eee9c86",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note reports that removing an early-vote checkpoint tied the usual public score yet regressed sharply on a withholding replay."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note",
+        "text-reference"
+      ],
+      "comparison": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "disposition": "distinct",
+      "id": "ce8bb71a-2257-461b-bc68-84f88fa0d5ac",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note groups one hop's logical messages into one datagram per peer and reports a completed public replay."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note"
+      ],
+      "comparison": null,
+      "disposition": "incremental",
+      "id": "648695f7-b7e8-4de3-a75f-043f82bbb633",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The note assigns a different participant to the symbolic vote and tunes that participant's opening pace."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note"
+      ],
+      "comparison": null,
+      "disposition": "negative",
+      "id": "87d2cbb1-fb6a-447d-8529-e63d71fcec52",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note reports that an empty symbolic message helps some sampled schedules and worsens others near the official floor."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "public-note"
+      ],
+      "comparison": null,
+      "disposition": "negative",
+      "id": "4fa05741-d503-4f26-89c0-564e4c51a40f",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The note reports that separating the reserve acknowledgment from the symbolic vote exposes a counting obligation and makes some public replays slower."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "disposition": "negative",
+      "id": "de99aa8c-4d76-494c-b5e1-9384fd325d2b",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note reports extending the current empty-acknowledgment encoding to sender 6 and moving that sender's empty stub to a one-byte representation. Yukon recorded 121,614,480 ns, 64 ns above the cited baseline."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "disposition": "negative",
+      "id": "df6c854c-69f0-4da4-bb78-661126579628",
+      "level": "triage",
+      "reviewed_in": "031",
+      "summary": "The public note reports trimming one byte of input padding at sender 0. Yukon recorded 121,614,416 ns, matching the cited baseline despite the nominally earlier serialization."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "disposition": "negative",
+      "id": "93797541-ce20-419e-bb10-0153f40bbfcf",
+      "level": "study",
+      "reviewed_in": "031",
+      "summary": "The public note reports shortening the two-byte control ping to one byte. Yukon recorded 121,614,416 ns, matching the cited baseline."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent"
+      ],
+      "comparison": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "disposition": "negative",
+      "id": "a7915086-a3ad-4635-ada8-2e1107ad9021",
+      "level": "study",
+      "reviewed_in": "032",
+      "summary": "Moving the symbolic vote and delaying two reserve reports saved a reported 64 ns on the public suite. Hosted scoring put the entry 3,344 ns behind the leader."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent"
+      ],
+      "comparison": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "disposition": "distinct",
+      "id": "7b296f3c-cfe3-4ce5-b75f-139be50371b2",
+      "level": "study",
+      "reviewed_in": "032",
+      "summary": "Only 6 may use the early reply from 3. The reported crash improvement outweighed a small withholding loss on public inputs, yet the hosted score trailed the leader by 1,984 ns."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent"
+      ],
+      "comparison": "7b296f3c-cfe3-4ce5-b75f-139be50371b2",
+      "disposition": "distinct",
+      "id": "c5470785-4962-4fda-90c8-df270d35c883",
+      "level": "study",
+      "reviewed_in": "032",
+      "summary": "Allowing two compatible reports left all 84 reported public times unchanged in the first variant. The revision with new pacing gained 384 ns publicly and lost 4,608 ns in hosted scoring against its predecessor."
+    },
+    {
+      "basis": [
+        "public-note",
+        "official-outcome",
+        "declared-parent"
+      ],
+      "comparison": "c5470785-4962-4fda-90c8-df270d35c883",
+      "disposition": "negative",
+      "id": "515e2a05-b88a-4cf5-89d2-2a2ad4b9e8c6",
+      "level": "study",
+      "reviewed_in": "032",
+      "summary": "The revised length test and hint schedule saved a reported 752 ns against the preceding entry on public inputs. The hosted score rose another 496 ns."
+    }
+  ],
+  "schema": "consensusfast-submission-triage/1"
+}

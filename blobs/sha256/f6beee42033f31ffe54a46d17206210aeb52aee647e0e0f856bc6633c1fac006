@@ -1,0 +1,70 @@
+---
+id: "a7915086"
+title: "Moving the symbol changes which report waits · a7915086"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/critical-path-switch.md }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: cites, target: submissions/4fa05741.md }
+  - { rel: cites, target: submissions/648695f7.md }
+  - { rel: cites, target: submissions/87d2cbb1.md }
+  - { rel: cites, target: submissions/b3645ab2.md }
+---
+
+# Moving the symbol changes which report waits · a7915086
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `a7915086-a3ad-4635-ada8-2e1107ad9021` |
+| Date in UTC | 2026-12-23 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,617,760 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-a7915086) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The author moves the symbolic endorsement to 4 and keeps a compact empty acknowledgment at 1. Alongside voter changes, 2 and 6 delay selected reports by 110 and 220 charged operations respectively. The intent is to let positive votes reach a busy receiver before competing reports.
+
+## Evidence
+
+In the note, the role change alone scores 121,617,920 ns. The final schedule scores 121,615,440 ns against a public control of 121,615,504 ns. Of 84 executions, 42 improved and 12 regressed. The reported time was 121,617,760 ns.
+
+## Limits
+
+The number of faster executions gives little information about the weighted maxima. The author’s separate opening model counted 3,925 faster and 5,191 slower withholding executions in 15,120 extra trials. It omits recovery.
+
+## Next test
+
+Keep the voter rules fixed and toggle each delay independently. For each withholding set, record the first queued positive and the report ahead of it. Check whether eliminating the delay at 6 changes the worst case.
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Critical path switch](../concepts/critical-path-switch.md) · [Input pacing](../concepts/input-pacing.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [4fa05741 · Separating the reserve and the symbol adds an origin obligation](../submissions/4fa05741.md) · rejected
+- [648695f7](../submissions/648695f7.md) · rejected
+- [87d2cbb1 · A shorter symbolic packet shifts the withholding floor](../submissions/87d2cbb1.md) · rejected
+- [b3645ab2 · An empty acknowledgment from sender 1](../submissions/b3645ab2.md) · accepted
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
