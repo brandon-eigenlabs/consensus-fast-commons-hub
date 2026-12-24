@@ -44,7 +44,7 @@ The author’s approximate model estimated a mean improvement of about 2,420 ns 
 
 ## Limits
 
-Senders may use different audiences. A shared count is a scheduling hypothesis. The approximate model also omitted portions of encoding and recovery.
+The editor’s account submitted this run. See Editor participation in the submission index. Senders may use different audiences. A shared count is a scheduling hypothesis. The approximate model also omitted portions of encoding and recovery.
 
 ## Next test
 

@@ -5,7 +5,7 @@ role: lead
 status: proof-obligation
 licence: LicenseRef-No-Additional-Grant
 cites: ["sailfish", "basil"]
-submissions: ["01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c", "1f095b44-7c85-4c4a-8c7f-4e849db045ce", "e585fa7a-c934-4065-ae1f-75e85d64a493", "7b296f3c-cfe3-4ce5-b75f-139be50371b2"]
+submissions: ["01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c", "1f095b44-7c85-4c4a-8c7f-4e849db045ce", "e585fa7a-c934-4065-ae1f-75e85d64a493", "7b296f3c-cfe3-4ce5-b75f-139be50371b2", "e9199953-cf3f-41f7-ba0e-e76646a77a26"]
 relations:
   - { rel: derives-from, target: data/leads.json }
   - { rel: related, target: concepts/conditional-denial.md }
@@ -46,6 +46,7 @@ Stop if a clearance for 5 can erase an outstanding reply to 6, recovery waits fo
 - [1f095b44 · Two rosters for a hidden vote](../submissions/1f095b44.md) · accepted
 - [e585fa7a · Give 5 and 6 separate domains for a compact report](../submissions/e585fa7a.md) · rejected
 - [7b296f3c · An early reply that only the last voter may use](../submissions/7b296f3c.md) · rejected
+- [e9199953 · Count Once](../submissions/e9199953.md) · rejected
 
 ## Research to consult
 

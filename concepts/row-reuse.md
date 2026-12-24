@@ -28,6 +28,7 @@ relations:
   - { rel: related, target: concepts/johnson-graph.md }
   - { rel: related, target: concepts/required-vote.md }
   - { rel: related, target: concepts/designated-voter.md }
+  - { rel: related, target: concepts/quorum-choice.md }
   - { rel: motivates, target: leads/shared-row-budget.md }
   - { rel: motivates, target: leads/two-receivers.md }
   - { rel: motivates, target: leads/three-groups.md }
@@ -95,4 +96,4 @@ In a pair of different groups, how many common honest senders can avoid fixing a
 
 ## Nearby concepts
 
-[Quorum families](../concepts/quorum-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Intersecting families](../concepts/intersecting-families.md) · [Possible fault sets](../concepts/fault-sets.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Supporting group](../concepts/supporting-group.md) · [Johnson graph](../concepts/johnson-graph.md) · [Required explicit vote](../concepts/required-vote.md) · [Designated local voter](../concepts/designated-voter.md)
+[Quorum families](../concepts/quorum-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Decision evidence](../concepts/quorum-certificates.md) · [Intersecting families](../concepts/intersecting-families.md) · [Possible fault sets](../concepts/fault-sets.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Supporting group](../concepts/supporting-group.md) · [Johnson graph](../concepts/johnson-graph.md) · [Required explicit vote](../concepts/required-vote.md) · [Designated local voter](../concepts/designated-voter.md) · [Choosing among valid quorums](../concepts/quorum-choice.md)

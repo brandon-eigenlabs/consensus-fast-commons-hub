@@ -12,6 +12,7 @@ relations:
   - { rel: related, target: submissions/e585fa7a.md }
   - { rel: related, target: submissions/01d52cd0.md }
   - { rel: related, target: submissions/1f095b44.md }
+  - { rel: related, target: submissions/e9199953.md }
   - { rel: related, target: submissions/7b296f3c.md }
   - { rel: related, target: concepts/refusals.md }
   - { rel: related, target: concepts/tentative-ack.md }
@@ -47,6 +48,7 @@ At recovery, 3 rules out its own commitment and the reply to 5. Can an earlier r
 - [e585fa7a · Give 5 and 6 separate domains for a compact report](../submissions/e585fa7a.md) · rejected
 - [01d52cd0 · Relay can stop after three compact acknowledgments](../submissions/01d52cd0.md) · accepted
 - [1f095b44 · Two rosters for a hidden vote](../submissions/1f095b44.md) · accepted
+- [e9199953 · Count Once](../submissions/e9199953.md) · rejected
 - [7b296f3c · An early reply that only the last voter may use](../submissions/7b296f3c.md) · rejected
 
 ## Papers

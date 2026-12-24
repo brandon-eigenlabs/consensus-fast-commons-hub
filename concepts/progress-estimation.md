@@ -4,7 +4,7 @@ title: "Progress estimation"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["locher-failure", "random-asynchrony", "finite-counter-verification", "chitu", "tail-at-scale", "instant-decode", "budgeted-coverage"]
+cites: ["locher-failure", "random-asynchrony", "finite-counter-verification", "chitu", "tail-at-scale", "instant-decode", "budgeted-coverage", "adaptive-bqs"]
 submissions: []
 report-sections: ["related experiments-recovery.md#part-report-timing"]
 relations:

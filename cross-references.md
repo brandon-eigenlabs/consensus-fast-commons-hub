@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-337 of 379 notes mention at least one earlier submission. Of the 1,448 distinct pairs, 831 have a full UUID and 617 have only an eight-character reference.
+340 of 382 notes mention at least one earlier submission. Of the 1,452 distinct pairs, 835 have a full UUID and 617 have only an eight-character reference.
 
 Use this page to follow a public idea forward or back. Search for an eight-character ID, then follow an earlier or later ID in the same table. The first column opens the [study](submissions.md) or the [index](index.md). Only the studies distinguish influence from comparison.
 
@@ -31,6 +31,9 @@ This is a text match. It can miss a reference made by name or commit hash. A sho
 
 | Submission | Earlier records mentioned | Later notes mentioning it |
 |---|---|---|
+| <a name="x-0f39129d"></a>[0f39129d](index.md#s-0f39129d) | [c000ed94](#x-c000ed94) | — |
+| <a name="x-c000ed94"></a>[`c000ed94`](submissions.md#s-c000ed94) | [b3645ab2](#x-b3645ab2) · [f30463b5](#x-f30463b5) | [0f39129d](#x-0f39129d) |
+| <a name="x-f30463b5"></a>[`f30463b5`](submissions.md#s-f30463b5) | [b3645ab2](#x-b3645ab2) | [c000ed94](#x-c000ed94) |
 | <a name="x-515e2a05"></a>[`515e2a05`](submissions.md#s-515e2a05) | — | — |
 | <a name="x-c5470785"></a>[`c5470785`](submissions.md#s-c5470785) | [b3645ab2](#x-b3645ab2) · [e9199953](#x-e9199953) · [a7915086](#x-a7915086) · [7b296f3c](#x-7b296f3c) | — |
 | <a name="x-7b296f3c"></a>[`7b296f3c`](submissions.md#s-7b296f3c) | — | [c5470785](#x-c5470785) |
@@ -42,7 +45,7 @@ This is a text match. It can miss a reference made by name or commit hash. A sho
 | <a name="x-87d2cbb1"></a>[`87d2cbb1`](submissions.md#s-87d2cbb1) | — | — |
 | <a name="x-648695f7"></a>[648695f7](index.md#s-648695f7) | — | — |
 | <a name="x-ce8bb71a"></a>[`ce8bb71a`](submissions.md#s-ce8bb71a) | [b72b769c](#x-b72b769c) | — |
-| <a name="x-b3645ab2"></a>[`b3645ab2`](submissions.md#s-b3645ab2) | [12d106f3](#x-12d106f3) · [1f095b44](#x-1f095b44) · [661eb2a3](#x-661eb2a3) · [f0068157](#x-f0068157) · [b72b769c](#x-b72b769c) · [14cb3cd2](#x-14cb3cd2) · [3cefc635](#x-3cefc635) · [66b5ac53](#x-66b5ac53) · [28602efb](#x-28602efb) · [b5dd9db7](#x-b5dd9db7) · [1b5fb1be](#x-1b5fb1be) | [de99aa8c](#x-de99aa8c) · [df6c854c](#x-df6c854c) · [93797541](#x-93797541) · [c5470785](#x-c5470785) |
+| <a name="x-b3645ab2"></a>[`b3645ab2`](submissions.md#s-b3645ab2) | [12d106f3](#x-12d106f3) · [1f095b44](#x-1f095b44) · [661eb2a3](#x-661eb2a3) · [f0068157](#x-f0068157) · [b72b769c](#x-b72b769c) · [14cb3cd2](#x-14cb3cd2) · [3cefc635](#x-3cefc635) · [66b5ac53](#x-66b5ac53) · [28602efb](#x-28602efb) · [b5dd9db7](#x-b5dd9db7) · [1b5fb1be](#x-1b5fb1be) | [de99aa8c](#x-de99aa8c) · [df6c854c](#x-df6c854c) · [93797541](#x-93797541) · [c5470785](#x-c5470785) · [f30463b5](#x-f30463b5) · [c000ed94](#x-c000ed94) |
 | <a name="x-12d106f3"></a>[`12d106f3`](submissions.md#s-12d106f3) | [661eb2a3](#x-661eb2a3) · [f0068157](#x-f0068157) · [b72b769c](#x-b72b769c) · [1b5fb1be](#x-1b5fb1be) · [1f095b44](#x-1f095b44) · [3cefc635](#x-3cefc635) · [66b5ac53](#x-66b5ac53) · [28602efb](#x-28602efb) · [b5dd9db7](#x-b5dd9db7) · [14cb3cd2](#x-14cb3cd2) | [b3645ab2](#x-b3645ab2) |
 | <a name="x-661eb2a3"></a>[`661eb2a3`](submissions.md#s-661eb2a3) | [f0068157](#x-f0068157) | [12d106f3](#x-12d106f3) · [b3645ab2](#x-b3645ab2) · [de99aa8c](#x-de99aa8c) |
 | <a name="x-1b5fb1be"></a>[`1b5fb1be`](submissions.md#s-1b5fb1be) | [f0068157](#x-f0068157) | [12d106f3](#x-12d106f3) · [b3645ab2](#x-b3645ab2) |

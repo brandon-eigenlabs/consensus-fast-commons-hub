@@ -4,7 +4,7 @@ title: "Decision evidence"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["vaba", "connected-consensus", "supported-broadcast", "thelma", "byzantine-quorums", "modular-brb", "ociorcool", "hydrangea", "flexible-bft", "pbft-recovery", "sbft", "proof-of-execution", "kudzu", "basic-hotstuff", "minimmit", "accountable-monadbft", "velisarios", "banyan"]
+cites: ["vaba", "connected-consensus", "supported-broadcast", "thelma", "byzantine-quorums", "modular-brb", "ociorcool", "hydrangea", "flexible-bft", "pbft-recovery", "sbft", "proof-of-execution", "kudzu", "basic-hotstuff", "minimmit", "accountable-monadbft", "velisarios", "banyan", "mysticeti"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -36,7 +36,6 @@ relations:
   - { rel: related, target: submissions/dced80e6.md }
   - { rel: related, target: submissions/769be922.md }
   - { rel: related, target: submissions/9ea4970a.md }
-  - { rel: related, target: submissions/e9199953.md }
   - { rel: related, target: submissions/7b296f3c.md }
   - { rel: related, target: concepts/quorum-intersection.md }
   - { rel: related, target: concepts/external-validity.md }
@@ -44,6 +43,7 @@ relations:
   - { rel: related, target: concepts/recovery-evidence.md }
   - { rel: related, target: concepts/intersecting-families.md }
   - { rel: related, target: concepts/row-reuse.md }
+  - { rel: related, target: concepts/indirect-certificate.md }
   - { rel: motivates, target: leads/commit-bridge.md }
   - { rel: motivates, target: leads/sender-mask.md }
   - { rel: motivates, target: leads/binding-prefix.md }
@@ -100,4 +100,4 @@ Can one faulty identity be counted once as a voter and again as a row sender?
 
 ## Nearby concepts
 
-[Quorum intersection](../concepts/quorum-intersection.md) · [External validity](../concepts/external-validity.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Intersecting families](../concepts/intersecting-families.md) · [Reusing a group report](../concepts/row-reuse.md)
+[Quorum intersection](../concepts/quorum-intersection.md) · [External validity](../concepts/external-validity.md) · [Optimistic decisions](../concepts/fast-path.md) · [Evidence carried into recovery](../concepts/recovery-evidence.md) · [Intersecting families](../concepts/intersecting-families.md) · [Reusing a group report](../concepts/row-reuse.md) · [What an earlier certificate proves](../concepts/indirect-certificate.md)

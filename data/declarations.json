@@ -2198,6 +2198,17 @@
       },
       "recorded_edges": 0
     },
+    "c000ed94-edb1-4f41-95cc-04b72e09efe7": {
+      "declaration": "provided",
+      "declared": [
+        "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+        "f30463b5-36cd-4b92-836a-dbf7cc745391"
+      ],
+      "proposals": {
+        "pending": 2
+      },
+      "recorded_edges": 0
+    },
     "c1ae53ed-88a6-4616-b670-f41af5822375": {
       "declaration": "provided",
       "declared": [
@@ -2630,6 +2641,16 @@
       "declaration": "provided",
       "declared": [
         "6067ec6e-ee02-46ba-ae05-cb0ad03fb7e3"
+      ],
+      "proposals": {
+        "pending": 1
+      },
+      "recorded_edges": 0
+    },
+    "f30463b5-36cd-4b92-836a-dbf7cc745391": {
+      "declaration": "provided",
+      "declared": [
+        "b3645ab2-93c8-4f0e-9e91-974f31e7207a"
       ],
       "proposals": {
         "pending": 1

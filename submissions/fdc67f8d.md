@@ -18,11 +18,13 @@ relations:
   - { rel: related, target: concepts/hint-streaming.md }
   - { rel: related, target: concepts/paired-comparison.md }
   - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/quorum-choice.md }
   - { rel: cites, target: submissions/42bb3623.md }
   - { rel: cites, target: submissions/01d52cd0.md }
   - { rel: cites, target: submissions/cec3ed03.md }
   - { rel: motivates, target: leads/hint-coupling.md }
   - { rel: motivates, target: leads/sensitivity-mixture.md }
+  - { rel: motivates, target: leads/last-receiver.md }
   - { rel: related, target: submissions/4629e43b.md }
   - { rel: related, target: submissions/3cefc635.md }
   - { rel: related, target: submissions/36d15460.md }
@@ -64,7 +66,7 @@ relations:
 | Yukon status | rejected |
 | Promotion status | None recorded |
 | Nonqualifying measurement | 121,618,368 ns |
-| Matched candidate commit | `4473400461de0c0113a9bbde9efc47795ee71506` |
+| Public source commit | [4473400461de0c0113a9bbde9efc47795ee71506](https://github.com/Layr-Labs/consensus-fast-public/commit/4473400461de0c0113a9bbde9efc47795ee71506) (off-branch archive, availability may change) |
 
 Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
 
@@ -80,7 +82,7 @@ Yukon verified this entry at 121,618,368 ns, level with Relay. On the public run
 
 ## Limits
 
-A wider checkpoint margin does not protect every queue. A separate stress test finds more misses under one-byte width changes and fewer misses under 500 ns release changes than an earlier timing choice. The stress test has a reporting horizon of 154 ms and omits general recovery.
+The editor’s account submitted this run. See Editor participation in the submission index. A wider checkpoint margin does not protect every queue. A separate stress test finds more misses under one-byte width changes and fewer misses under 500 ns release changes than an earlier timing choice. The stress test has a reporting horizon of 154 ms and omits general recovery.
 
 ## Next test
 
@@ -88,7 +90,7 @@ Hold the release settings fixed, then vary the weight assigned to packet width c
 
 ## Concepts
 
-[Input pacing](../concepts/input-pacing.md) · [Timing margin](../concepts/timing-margin.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md) · [Order of local events](../concepts/event-order.md) · [Queue headroom](../concepts/queue-headroom.md) · [Hint streams](../concepts/hint-streaming.md) · [Paired comparison](../concepts/paired-comparison.md) · [Wire encoding](../concepts/wire-encoding.md)
+[Input pacing](../concepts/input-pacing.md) · [Timing margin](../concepts/timing-margin.md) · [Sensitivity analysis](../concepts/sensitivity-analysis.md) · [Order of local events](../concepts/event-order.md) · [Queue headroom](../concepts/queue-headroom.md) · [Hint streams](../concepts/hint-streaming.md) · [Paired comparison](../concepts/paired-comparison.md) · [Wire encoding](../concepts/wire-encoding.md) · [Choosing among valid quorums](../concepts/quorum-choice.md)
 
 ## Earlier work in the study
 
@@ -102,6 +104,7 @@ These links trace the editorial comparison or influence identified in the study.
 
 - [Can two faster hint schedules slow each other down?](../leads/hint-coupling.md)
 - [When does a different mix of timing errors reverse the ranking?](../leads/sensitivity-mixture.md)
+- [Can changing one byte help a receiver that lacks a vote?](../leads/last-receiver.md)
 
 ## Earlier IDs in the public note
 

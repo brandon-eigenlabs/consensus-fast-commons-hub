@@ -79,6 +79,7 @@ relations:
   - { rel: related, target: concepts/deferred-vote.md }
   - { rel: related, target: concepts/implicit-evidence.md }
   - { rel: related, target: concepts/scheduling-anomaly.md }
+  - { rel: related, target: concepts/quorum-choice.md }
   - { rel: motivates, target: leads/hint-break-even.md }
   - { rel: motivates, target: leads/one-extra-event.md }
   - { rel: motivates, target: leads/collision.md }
@@ -155,4 +156,4 @@ If a compact shape is already occupied, how does its original payload round-trip
 
 ## Nearby concepts
 
-[Hint streams](../concepts/hint-streaming.md) · [External validity](../concepts/external-validity.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Side information](../concepts/side-information.md) · [Document exchange](../concepts/document-exchange.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Deferred votes](../concepts/deferred-vote.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md)
+[Hint streams](../concepts/hint-streaming.md) · [External validity](../concepts/external-validity.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Side information](../concepts/side-information.md) · [Document exchange](../concepts/document-exchange.md) · [Binding a vote](../concepts/binding.md) · [Covering design](../concepts/covering-design.md) · [What an acknowledgment confirms](../concepts/ack-binding.md) · [Deferred votes](../concepts/deferred-vote.md) · [Evidence from a sender’s choice of message](../concepts/implicit-evidence.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Choosing among valid quorums](../concepts/quorum-choice.md)

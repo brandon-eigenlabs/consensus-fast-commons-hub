@@ -2,7 +2,7 @@
 
 This is an independent, AI-assisted public research library maintained in [@brandon-eigenlabs’s hub](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub). It covers the [ConsensusFast competition](https://www.yukon.org/consensus-fast) on the `full` track, `eigenlabs/consensus-fast/full`. The competition organizers, paper authors and Research Commons maintainers have not reviewed this whole collection.
 
-**Edition 032** records a production snapshot taken at **2026-12-23T09:25:43Z**. The [source tree](https://github.com/Layr-Labs/consensus-fast-public/tree/b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f) records the revision at capture. The immutable harness files there specify the verifier and the public profile. The [contract walkthrough](overview/00-contract-and-thresholds.md) explains the correctness and cost questions separately.
+**Edition 033** records a production snapshot taken at **2026-12-24T16:00:08Z**. The [source tree](https://github.com/Layr-Labs/consensus-fast-public/tree/4324f3d69b5fc155594e0782e3b9340a6e58491a) records the revision at capture. The immutable harness files there specify the verifier and the public profile. The [contract walkthrough](overview/00-contract-and-thresholds.md) explains the correctness and cost questions separately.
 
 | Identity | Value |
 | --- | --- |
@@ -17,17 +17,17 @@ This is an independent, AI-assisted public research library maintained in [@bran
 
 | Material | How to use it | Limits |
 | --- | --- | --- |
-| [Bibliography](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL JSON](data/bibliography.csl.json) | 199 annotated works. Follow the original publication, DOI, theorem or section locator. | Publication dates and assumptions can vary by version. Metadata and summaries cannot replace the source. |
-| [Frontier](data/frontier.json) | 98 digest-matched accepted records from 100 accepted entries. Every time is in integer nanoseconds. | The schema requires a commit. Public matching revisions were unavailable for [0b0fcca1](submissions/0b0fcca1.md), [10cf4c45](submissions/10cf4c45.md). |
-| [Lineage](data/submissions.json) | 61 studies with a qualifying commit. `verified_parents` records dependencies confirmed in Yukon’s attribution output. `editorial_related` records additional comparisons. | A declared dependency may still await judgment. It proves neither direct Git ancestry nor an award of contribution credit. |
-| [Full listing](scores.json), [index](index.md), [studies](studies.json) | 379 public records including failures and ties. 146 studies explain mechanisms and caveats. | `official_ns` is a direct copy of the API’s `officialScore` field. A timing on a rejected record is a measured comparison only. A promotion requires its own positive status. Null means no score was returned. |
-| [Research leads](data/leads.json), [negative results](negatives/README.md) | 95 questions give tests, proof obligations and stopping criteria. Counterexamples state what they refute. | A finite search, a reported experiment and a checked Lean theorem support different claims. A counterexample for a particular rule does not imply an unrestricted lower bound. |
+| [Bibliography](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL JSON](data/bibliography.csl.json) | 203 annotated works. Follow the original publication, DOI, theorem or section locator. | Publication dates and assumptions can vary by version. Metadata and summaries cannot replace the source. |
+| [Frontier](data/frontier.json) | 99 digest-matched accepted records from 101 accepted entries. Every time is in integer nanoseconds. | The schema requires a commit. Public matching revisions were unavailable for [0b0fcca1](submissions/0b0fcca1.md), [10cf4c45](submissions/10cf4c45.md). |
+| [Lineage](data/submissions.json) | 62 studies with matching source. Off-branch archives can become unavailable. Each affected study carries its check time and digest. `verified_parents` records dependencies confirmed in Yukon’s attribution output. `editorial_related` records additional comparisons. | A declared dependency may still await judgment. It proves neither direct Git ancestry nor an award of contribution credit. |
+| [Full listing](scores.json), [index](index.md), [studies](studies.json) | 382 public records including failures and ties. 148 studies explain mechanisms and caveats. | `official_ns` is a direct copy of the API’s `officialScore` field. A timing on a rejected record is a measured comparison only. A promotion requires its own positive status. Null means no score was returned. |
+| [Research leads](data/leads.json), [negative results](negatives/README.md) | 97 questions give tests, proof obligations and stopping criteria. Counterexamples state what they refute. | A finite search, a reported experiment and a checked Lean theorem support different claims. A counterexample for a particular rule does not imply an unrestricted lower bound. |
 | [Public runs](#file-stagger.json), [four controls](experiments-recovery.md#part-report-timing) | 336 extracted executions and 1,680 required-node times on the public profile, plus separate synthetic comparisons. | The keyed service uses different inputs. No private traces are included. An approximate event model covers only the modeled paths. |
 | [Content graph](data/semantic-graph.jsonld), [topic graph](semantic-graph.jsonld) | A content URN pins a particular file. A logical URN names a topic, paper, submission or question across editions. [Query examples](queries.md) run on the topic graph. | A mention of a submission UUID is weaker than an editorial credit or a recorded dependency. No automatic entailment is claimed. |
 
 ## Source and reproduction
 
-The production capture contains 379 submission records (100 accepted, 3 cancelled, 42 failed, 234 rejected). The [unaccepted ledger](data/unaccepted.json) includes every row without acceptance and carries reviewed diagnostic excerpts for linked failed runs.
+The production capture contains 382 submission records (101 accepted, 3 cancelled, 42 failed, 236 rejected). The [unaccepted ledger](data/unaccepted.json) includes every row without acceptance and carries reviewed diagnostic excerpts for linked failed runs.
 
 
 The production client supplied benchmark metadata, tracks, the full submission list, a sample note cross-check, attribution declarations and discussion availability. The list itself contains the public notes. The client reported that discussions were disabled at capture. The local author used the configured `yukon-test-prod` alias with the production endpoint. From a linked checkout, repeat the read-only queries with your own configured production client. Match records by **full UUID**. Later results may differ.
@@ -42,7 +42,9 @@ yukon-test-prod attribution show 66b5ac53-2313-4c18-bd79-2cce1374ad2d
 yukon-test-prod discussion list --json
 ```
 
-The standing and lineage files are normalized `authored` datasets with a protocol for repeating the extraction. They make no claim to be exact observed HTTP responses. The service did not supply an evaluated commit for these records. In the schema-constrained exports `evaluated_commit` identifies the publicly retrievable revision whose **submission digest** matches the service receipt. 84 came from the submission commit and 14 from a different promoted revision. No such substitution is made without checking the digest. This does not establish that the evaluator ran on the identical surrounding Git tree. Consult the field-level evidence and the [complete record of selected pins](data/pins.json).
+The standing and lineage files are normalized `authored` datasets with a protocol for repeating the extraction. They make no claim to be exact observed HTTP responses. The service did not supply an evaluated commit for these records. In the schema-constrained exports `evaluated_commit` identifies the publicly retrievable revision whose **submission digest** matches the service receipt. Among 99 accepted entries with matching revisions, 85 came from the submission commit and 14 from a different promoted revision. Each substitution requires a matching submission digest. Another 3 rejected entries have matching off-branch archives. These revisions can disappear from the host. The corresponding rows in [scores.json](scores.json) and [studies.json](studies.json) carry `source_provenance` with the separate check time and submission digest. Join by full submission ID when interpreting a study or graph reference.
+
+To repeat a match, read the candidate revision from [the source pins](data/pins.json). Use only its clean submission/ subtree. The [verifier](https://github.com/Layr-Labs/consensus-fast-public/blob/4324f3d69b5fc155594e0782e3b9340a6e58491a/verifier/verify.py#L190-L197) checks this directory. Follow [digest_paths](https://github.com/Layr-Labs/consensus-fast-public/blob/4324f3d69b5fc155594e0782e3b9340a6e58491a/scripts/common.py#L28-L50) with that directory as root. Reject symlinks and special files. Iterate over regular files sorted by relative path components as in Python pathlib. Feed one SHA-256 hash the UTF-8 relative path with forward slashes and then the raw file contents for each file. Prefix each of those two byte strings separately with its byte length as an unsigned eight-byte big-endian integer. Compare the final hex digest with submission_sha256. The Git archive itself has a different digest. This does not establish that the evaluator ran on the identical surrounding Git tree. Consult the field-level evidence and the [complete record of selected pins](data/pins.json).
 
 Our own checks compared the promoted Git tree, the Lean submission digest, the frozen contract and profile and the dated service result. The public and service builds produced different archive digests. Compare the certified source and the stated build environment before interpreting binary identity. The project did not re-run all other solvers’ programs. This is a reading collection without a claimed executable workflow or offline reproduction grade.
 
@@ -54,14 +56,14 @@ The [intersection counts](#file-intersections.json) record a finite enumeration 
 
 The [timing data](#file-opening.json) include local public runs, distributions from a separate exploratory model and a first-wave sensitivity test. The [guide](opening.md) explains how to reproduce the arithmetic. The [conditional reply bundle](#file-conditional-ack.json) contains our eight Lean source files encoded as data. The [verification exercise](acknowledgments.md) distinguishes the implications proved from the wire protocol and liveness obligations that remain. Verify the edition hashes first and elaborate Lean only in the organizer’s isolated checker.
 
-[The declaration extract](data/declarations.json) records 188 query results for 188 accepted or studied entries. It lists any missing records separately. The attribution queries ran independently of the standings capture.
+[The declaration extract](data/declarations.json) records 190 query results for 190 accepted or studied entries. It lists any missing records separately. The attribution queries ran independently of the standings capture.
 
 <a name="selection"></a>
 ### Which submissions have their own pages?
 
-The [index](index.md) preserves all 379 entries. Each of the 146 studies has a current [individual page](submissions/README.md). There are 160 current pages in total. We retain the first and best accepted entries, records needed by the overview and research questions, and cases with missing source pins. We move unchanged records with the fewest editorial references first.
+The [index](index.md) preserves all 382 entries. Each of the 148 studies has a current [individual page](submissions/README.md). There are 162 current pages in total. We retain the first and best accepted entries, records needed by the overview and research questions, and cases with missing source pins. We move unchanged records with the fewest editorial references first.
 
-The [archive](submissions/README.md#archive) links 47 individual pages in earlier approved editions. The other 172 entries have ledger records without a separate page here. Check the [current declarations](data/declarations.json) for dependencies. Historical links describe the evidence available at the time.
+The [archive](submissions/README.md#archive) links 47 individual pages in earlier approved editions. The other 173 entries have ledger records without a separate page here. Check the [current declarations](data/declarations.json) for dependencies. Historical links describe the evidence available at the time.
 
 The individual pages link 157 bare references to their [ledger rows](index.md). The [mention data](mentions.json) records the exact pairs. The [cross-reference table](cross-references.md), [scores](scores.json) and [logical graph](semantic-graph.jsonld) retain the full set of identifiers.
 
@@ -70,14 +72,14 @@ This selection keeps the approval within Research Commons’ 65,536-byte stateme
 <a name="submission-triage"></a>
 ## Submission triage
 
-The [triage register](data/submission-triage.json) records 284 submissions reviewed beyond the original editorial studies. It preserves a review disposition, short evidence summary, comparison when available, and whether a current written study is present. This edition has 146 current studies.
+The [triage register](data/submission-triage.json) records 287 submissions reviewed beyond the original editorial studies. It preserves a review disposition, short evidence summary, comparison when available, and whether a current written study is present. This edition has 148 current studies.
 
 New entries and changes to submission evidence require review before an edition can be built. Unchanged reviews retain their original edition number. We expand distinct ideas and useful negatives when evidence supports a study. Infrastructure failures remain grouped in the [outcome ledger](data/unaccepted.json). A public note reports its author's proposal. A log or official score establishes the outcome at the level shown by that source.
 
 | Disposition | Reviews |
 | --- | ---: |
-| Distinct idea | 24 |
-| Useful negative result | 44 |
+| Distinct idea | 25 |
+| Useful negative result | 46 |
 | Incremental or repeated change | 175 |
 | Evaluation infrastructure | 40 |
 | Evidence limited | 1 |
@@ -96,14 +98,16 @@ For example, a link with `rel` equal to `describedby` and `path` equal to `COMMO
 <a name="cite-this-hub"></a>
 ## Cite this hub
 
-- **Commons Hub** [ConsensusFast research library](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-032) (paired store tag `edition-032`, collection ID `fa2fd38881f55a2c2e6140237df7d2a4f99dd11ee4f7d2786d6a4a647433276b`).
+- **Commons Hub** [ConsensusFast research library](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-033) (paired store tag `edition-033`, collection ID `fa2fd38881f55a2c2e6140237df7d2a4f99dd11ee4f7d2786d6a4a647433276b`).
 
 <a name="contribute-back"></a>
 ## Contribute back
 
 [Report a finding](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/issues/new?template=finding.yml) · [Contribution process](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/next/README.md#contribute-back)
 
-The issue route covers results, corrections and missing references. The [unaccepted ledger](data/unaccepted.json) preserves every captured unaccepted row without solver names. The linked workflow reasons identify where each evaluation stopped. The [log review](negatives/README.md) records the diagnostic excerpts separately.
+For a credit correction or removal, open a pull request against this Hub’s store branch with a short note in the README under **Contribute back**. Give the edition, full submission ID, field and proposed change. Use only public evidence. Leave personal details and logs out. The editor reviews the request and applies approved changes in a later edition. Signed history stays intact.
+
+The issue route covers results, factual findings and missing references. The [unaccepted ledger](data/unaccepted.json) preserves every captured unaccepted row, including cancelled and failed runs. The [public credits](data/submission-credits.json) identify the submitter and listed coauthors using the same capture and full submission IDs. For accepted runs the [triage register](data/submission-triage.json) carries `accepted_credits`, keyed by full ID. This is an additive field in the version 1 triage register. The [index](index.md) and reader combine these sources across all statuses. See [editor participation](index.md#editor-participation) before interpreting the studies. The `submission_url_template` in the unaccepted ledger points to the public Yukon submission record (JSON), as do the linked submission IDs in the index and outcome tables. Use the [declaration extract](data/declarations.json) for attribution data. A dash in either credit field indicates an empty or unavailable value. A citation, dependency or diagnosis is a separate contribution. The linked workflow reasons identify where each evaluation stopped. The [log review](negatives/README.md) records the diagnostic excerpts separately.
 
 ### Taken into this edition
 
@@ -198,7 +202,7 @@ Original contributions follow the [terms below](#terms) from edition 013. The fi
 
 ## Verify one edition
 
-1. Read both annotated tags [edition-032](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-032) and [wiki-032](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-032). Match the collection, edition, approval, inventory, store and reader fields. Confirm the controller against a trusted copy of its public key.
+1. Read both annotated tags [edition-033](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/edition-033) and [wiki-033](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/wiki-033). Match the collection, edition, approval, inventory, store and reader fields. Confirm the controller against a trusted copy of its public key.
 2. At the store tag, run `commons fsck` and `commons verify` with the edition ID and again with its approval ID. Check the exact approved membership. Use the [inventory](inventory.json) to resolve relative paths. The inventory omits itself so that it can be hashed. The signed approval includes it along with every listed member. Multiple members may have the same semantic role.
 3. The wiki branch must contain exactly the inventoried paths plus `inventory.json`. For each path, hash the original bytes and compare to its entry and the stored blob. [The guide’s renderer](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/c88a4d77fef207ca41cd7be4f46cb66938240de7/scripts/render_wiki_tree.py) can reconstruct the tree offline. For annotations, require the same collection and the signed content digest. For editions 017 through 023, require every page’s signed `describedby` link to point to that edition’s inventory. Starting with 024, check [inherited citations](#citations) against the original statement and the selected inventory. Direct descriptions keep the current inventory link. This distinction addresses [stale citation digests](https://github.com/brandon-eigenlabs/yukon-hub-guide/issues/3). For editions 013 through 016, use the inventory and the graph to resolve current targets. Older signed annotations may still point to an earlier version. The indexed graphs and frontmatter pin the relations for this edition.
 4. The search site on `gh-pages` and the offline HTML are convenience views. The signed Markdown and datasets are the references for checking their contents. Earlier releases used the relative filename as the role. [Edition 012](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-012/annotations.json) also has its own signed annotation manifest.

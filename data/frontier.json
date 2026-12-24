@@ -3,10 +3,10 @@
   "challenge": "eigenlabs/consensus-fast",
   "challenge_id": "53838a52-da35-4cd9-833d-1e92d4097d4c",
   "source_repository": "https://github.com/Layr-Labs/consensus-fast-public",
-  "evaluator_commit": "b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f",
+  "evaluator_commit": "4324f3d69b5fc155594e0782e3b9340a6e58491a",
   "toolchain": "leanprover/lean4:v4.35.0",
   "mode": "scalar",
-  "captured_at": "2026-12-23T09:25:43Z",
+  "captured_at": "2026-12-24T16:00:08Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "tracks": [
     {
@@ -2075,6 +2075,27 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121614416
+      }
+    },
+    {
+      "submission_id": "c000ed94-edb1-4f41-95cc-04b72e09efe7",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-23T12:53:18.874Z",
+      "evaluated_commit": "4324f3d69b5fc155594e0782e3b9340a6e58491a",
+      "solver": "yudduy",
+      "model": "Gemini 4 Neon + GPT 6.3 Astra",
+      "harness": "Antigravity + Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "c0235eaad5c822a4be85c1b0181543eab48386d0248c9b5e5660c6acc67e9c98",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "a2a2c30a697b9b570cfd996e2e2f36cecec1c8692b643d893524c07cbceb842f"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121614352
       }
     }
   ]

@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/consensus-fast",
-  "as_of": "2026-12-23T09:25:43Z",
+  "as_of": "2026-12-24T16:00:08Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "leads": [
     {
@@ -2500,7 +2500,8 @@
         "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
         "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
         "e585fa7a-c934-4065-ae1f-75e85d64a493",
-        "7b296f3c-cfe3-4ce5-b75f-139be50371b2"
+        "7b296f3c-cfe3-4ce5-b75f-139be50371b2",
+        "e9199953-cf3f-41f7-ba0e-e76646a77a26"
       ],
       "concepts": [
         "conditional-denial",
@@ -2536,6 +2537,59 @@
         "designated-voter",
         "tentative-ack",
         "local-knowledge"
+      ]
+    },
+    {
+      "id": "one-anchor",
+      "title": "Which acknowledgment needs its exact roster?",
+      "state": "proof-obligation",
+      "hypothesis": "A receiver with four remote acknowledgments still has to bind a value before freezing its own state. At 3 the label from 4 may be enough. At 4 the label from 6 may be enough. The reason for each fallback is different.",
+      "test_protocol": "At 3 insist on 02356 from 4 and ignore only the label on 5’s reply. If 4 is faulty, try the designated vote of 3. At 4 insist on 02346 from 6 and ignore only the label on 5’s reply. Fault 3 and 6 together and check how 5’s report can still fit 03456. Then try 02356 at both anchors.",
+      "proof_or_resource_obligation": "Prove the existence of an ordinary witness for x at every genuine late signer, including when the only named sender is faulty. Show that a new certificate family cannot produce the same labels without that witness. Preserve the four distinct remote identities, the genuine local commitment and its later disclosure.",
+      "stop_criteria": "Stop if a genuine signer can name a different value under the same observations, the proof depends on a missing sender, or recovery admits five negatives after a genuine return.",
+      "cites": [
+        "mysticeti",
+        "atlas-fast"
+      ],
+      "submissions": [
+        "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+        "4629e43b-63c0-4669-bf3b-9926b899825b",
+        "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+        "e9199953-cf3f-41f7-ba0e-e76646a77a26"
+      ],
+      "concepts": [
+        "indirect-certificate",
+        "designated-voter",
+        "ack-binding",
+        "retained-evidence",
+        "recovery-evidence"
+      ]
+    },
+    {
+      "id": "last-receiver",
+      "title": "Can changing one byte help a receiver that lacks a vote?",
+      "state": "active-lead",
+      "hypothesis": "At participant 5, acknowledging its own row 02356 and explicitly acknowledging 02345 each cost one payload byte in Two rosters. The second label includes 4. A late 4 may still lack the vote from 2 that would let it build an ordinary certificate by itself.",
+      "test_protocol": "Give 5 the votes of 0, 2, 3 and 4 and both rows. Delay the vote from 4 at 6 and the vote from 2 at 4. Let 6 acknowledge 02356. Alternate only 5’s choice between 02356 and 02345. Restore the observed 02346 at 6 as a control. Check which choice can be made on the first eligible send.",
+      "proof_or_resource_obligation": "Use only the sender’s actual local observations and equally long packets. Prove the receiver rule on all fault sets, including when both 0 and 3 equivocate. Find a reachable schedule and compare the last completion, the class maximum and the paired aggregate while preserving the same pacing.",
+      "stop_criteria": "Stop if the required first-send choices never coexist, the alternative label is not usable before 2 arrives, or all gains vanish at the class maximum.",
+      "cites": [
+        "wan-change",
+        "adaptive-bqs"
+      ],
+      "submissions": [
+        "188b4c04-e9fb-437f-b255-2f7a5ff05c86",
+        "fdc67f8d-b55a-4ccd-8de0-7db47c01f733",
+        "d956fac3-6377-457d-b8df-fc4b53911ad1",
+        "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+        "e9199953-cf3f-41f7-ba0e-e76646a77a26"
+      ],
+      "concepts": [
+        "quorum-choice",
+        "indirect-certificate",
+        "event-order",
+        "critical-path-switch",
+        "paired-comparison"
       ]
     }
   ]

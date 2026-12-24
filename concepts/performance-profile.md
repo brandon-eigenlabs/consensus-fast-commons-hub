@@ -14,6 +14,7 @@ relations:
   - { rel: related, target: submissions/42bb3623.md }
   - { rel: related, target: submissions/dd15b619.md }
   - { rel: related, target: submissions/b8ab603b.md }
+  - { rel: related, target: submissions/c000ed94.md }
   - { rel: related, target: concepts/paired-comparison.md }
   - { rel: related, target: concepts/sampling-risk.md }
   - { rel: related, target: concepts/scheduling-anomaly.md }
@@ -50,6 +51,8 @@ Keep exact ties and move the allowed gap from 96 to 112 ns. Which policy covers 
 - [42bb3623 · Packed · Shorten whole references at three backups](../submissions/42bb3623.md) · rejected
 - [dd15b619 · A reported public gain did not carry to the evaluator](../submissions/dd15b619.md) · rejected
 - [b8ab603b · Run a binary agreement instance per proposal](../submissions/b8ab603b.md) · rejected
+
+[All related entries in the concept index](../concepts.md#performance-profile)
 
 ## Papers
 

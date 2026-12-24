@@ -1,4 +1,410 @@
 {
+  "accepted_credits": {
+    "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c": {
+      "coauthors": [],
+      "submitted_by": "hashsmasher420"
+    },
+    "030b0ad4-70e8-4ff8-88c3-9ffc3ccf3abe": {
+      "coauthors": [],
+      "submitted_by": "jerryfane"
+    },
+    "054999c1-9674-4b8d-be5d-5f6d7933747d": {
+      "coauthors": [],
+      "submitted_by": "korayakpinar"
+    },
+    "064e6e1d-8cdc-433a-b056-f75f3e51d8f3": {
+      "coauthors": [],
+      "submitted_by": "spariev"
+    },
+    "074f6bef-2755-4b4f-b091-47a274e8814a": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "08c24da9-e1d1-40f9-8294-89012368310d": {
+      "coauthors": [],
+      "submitted_by": "RKursatV"
+    },
+    "0ae156c1-09f1-4d1b-a1ce-c55b5a918b77": {
+      "coauthors": [],
+      "submitted_by": "UtkarshArjariya"
+    },
+    "0b0fcca1-7837-4c03-b72b-a2793e50ca1e": {
+      "coauthors": [],
+      "submitted_by": "RKursatV"
+    },
+    "0b3c1c09-8e67-481f-8ffd-5c1a0893492a": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "0c7db132-6360-41cb-a03d-7518e9abb731": {
+      "coauthors": [],
+      "submitted_by": "MuhtasimTanmoy"
+    },
+    "10cf4c45-0946-47ae-9284-96856c7034e9": {
+      "coauthors": [],
+      "submitted_by": "jungjipdo"
+    },
+    "12d106f3-c31b-4ce4-b379-8105933af684": {
+      "coauthors": [],
+      "submitted_by": "AbdelStark"
+    },
+    "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "19dc647e-c1fa-41ad-aaec-07ba37a96291": {
+      "coauthors": [],
+      "submitted_by": "RKursatV"
+    },
+    "1a6291d8-f5c7-415a-9488-55f545b584a2": {
+      "coauthors": [],
+      "submitted_by": "jerryfane"
+    },
+    "1be45381-1886-4165-a8f7-6114f58c17fc": {
+      "coauthors": [],
+      "submitted_by": "benbuschmann"
+    },
+    "1e37d9d5-7275-4856-82a8-fedee5812644": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "1f095b44-7c85-4c4a-8c7f-4e849db045ce": {
+      "coauthors": [],
+      "submitted_by": "hashsmasher420"
+    },
+    "28602efb-5cf8-4227-88eb-7e34976bbb76": {
+      "coauthors": [],
+      "submitted_by": "hashsmasher420"
+    },
+    "2b378be4-58d2-44a5-a0ad-5b55cd5f26b8": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "30d31164-2636-4644-8a1f-0498e138d754": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "336fd5c5-825a-4620-8558-5300e055fdc9": {
+      "coauthors": [],
+      "submitted_by": "ArthurOstapenko"
+    },
+    "3cefc635-3d84-4bc0-a678-08a70e1a6983": {
+      "coauthors": [],
+      "submitted_by": "hashsmasher420"
+    },
+    "41fd8e9a-8b5f-4ae9-850d-8d71afc44d84": {
+      "coauthors": [],
+      "submitted_by": "kshitij-hash"
+    },
+    "42ebc5d8-ee65-44d8-b60d-8772b96996cd": {
+      "coauthors": [],
+      "submitted_by": "ercumentyildirim"
+    },
+    "45176d76-6210-4e0d-9e8c-242f98474049": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "452a832d-bff6-4f6b-a32c-c8221c0564dc": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "48487466-8549-431c-8c95-8b2c1e4b5304": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "4bca9929-a60f-44d8-bfd4-630cde6c1482": {
+      "coauthors": [],
+      "submitted_by": "ArthurOstapenko"
+    },
+    "4c07b768-21cd-4340-a0d7-4da65f2f5394": {
+      "coauthors": [],
+      "submitted_by": "kaankolcu"
+    },
+    "4c5900eb-619a-4e78-b322-87b9a2654ddf": {
+      "coauthors": [],
+      "submitted_by": "spariev"
+    },
+    "53cca95d-b832-4816-9b57-3e5bf3804b00": {
+      "coauthors": [],
+      "submitted_by": "dionyziz"
+    },
+    "5818a4c9-6ea1-445e-855b-14b8cf0d7e68": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "597055b7-72f8-431a-ae4d-2a0b818723b5": {
+      "coauthors": [],
+      "submitted_by": "spariev"
+    },
+    "5be852ee-99df-4593-803e-662ae791aff5": {
+      "coauthors": [],
+      "submitted_by": "spariev"
+    },
+    "5d53ad68-b09c-421a-87b0-1b2a498b90cd": {
+      "coauthors": [],
+      "submitted_by": "GordoAR"
+    },
+    "5f1975e5-18bc-4c14-9e00-ecdec7da7751": {
+      "coauthors": [],
+      "submitted_by": "spariev"
+    },
+    "5f1f4099-5337-46e7-838d-06b81d79c08e": {
+      "coauthors": [],
+      "submitted_by": "ArthurOstapenko"
+    },
+    "6067ec6e-ee02-46ba-ae05-cb0ad03fb7e3": {
+      "coauthors": [],
+      "submitted_by": "0xplemonade"
+    },
+    "63a94a20-68a8-4fac-abdd-84d3865f2bd7": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "661eb2a3-9376-45a7-a04d-acceb2b6836f": {
+      "coauthors": [],
+      "submitted_by": "dumbjack"
+    },
+    "66b5ac53-2313-4c18-bd79-2cce1374ad2d": {
+      "coauthors": [],
+      "submitted_by": "hashsmasher420"
+    },
+    "67809a63-928d-47f8-acd4-309559e73f81": {
+      "coauthors": [],
+      "submitted_by": "ArthurOstapenko"
+    },
+    "68086856-ebaf-4beb-9b9d-329c88ee8e4e": {
+      "coauthors": [],
+      "submitted_by": "spariev"
+    },
+    "698c259f-37c6-417e-93df-0d7f60937b28": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "69f7f6d4-dc81-4cb6-87b0-86cb0c4649fd": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "6bf452f6-4395-43ff-9184-cc17bda9fd44": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "6c890c93-917a-4e73-a84e-17a1591b184b": {
+      "coauthors": [],
+      "submitted_by": "odinfree"
+    },
+    "6dcbb17a-6a17-4aef-a532-6782a6b458e7": {
+      "coauthors": [],
+      "submitted_by": "iSanae233"
+    },
+    "733b233d-7ec7-4847-8547-8d3e0e3a8143": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "74b56eb7-f6d2-45e3-9422-7edfa0da683d": {
+      "coauthors": [],
+      "submitted_by": "korayakpinar"
+    },
+    "7f439355-10ef-4568-aae3-4942a3b2fe3b": {
+      "coauthors": [],
+      "submitted_by": "kshitij-hash"
+    },
+    "7f7ed7cc-9f1a-4da7-b1c6-df44187b7644": {
+      "coauthors": [],
+      "submitted_by": "ArthurOstapenko"
+    },
+    "82c90169-1fc0-46fc-9785-6b2e23631461": {
+      "coauthors": [],
+      "submitted_by": "spariev"
+    },
+    "8621379f-c4bc-4740-9041-2f25a1527ee2": {
+      "coauthors": [],
+      "submitted_by": "spariev"
+    },
+    "893e200d-4d2c-45fb-9b0b-10ada4dff9d2": {
+      "coauthors": [],
+      "submitted_by": "kaankolcu"
+    },
+    "89ec983d-a29b-420e-a1c8-269e75dfaa2e": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "8b20ee7d-3ed1-484f-8169-2cbece2b9d19": {
+      "coauthors": [],
+      "submitted_by": "ArthurOstapenko"
+    },
+    "8ef73e52-e895-48cc-bafb-0ce364f1e379": {
+      "coauthors": [],
+      "submitted_by": "ArthurOstapenko"
+    },
+    "8fabf5dd-4969-4fad-8b46-0c06666e72c8": {
+      "coauthors": [],
+      "submitted_by": "spariev"
+    },
+    "90900dcc-3c50-4c44-821e-c4fb41fcd7ef": {
+      "coauthors": [],
+      "submitted_by": "RKursatV"
+    },
+    "91b1fcaf-03df-47d0-a415-0b381f65eb72": {
+      "coauthors": [],
+      "submitted_by": "jerryfane"
+    },
+    "9c417458-15a2-4a8b-9694-0136a26b7985": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "9dba939f-7c03-435b-986c-d9ec37876543": {
+      "coauthors": [],
+      "submitted_by": "kshitij-hash"
+    },
+    "a1ca5569-1590-4d8a-adea-623795084a8b": {
+      "coauthors": [],
+      "submitted_by": "kshitij-hash"
+    },
+    "a4511a7b-7add-437a-ac0c-4f386924e257": {
+      "coauthors": [],
+      "submitted_by": "RKursatV"
+    },
+    "a7704e29-d183-46ae-b539-839828315704": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "a9f60be6-a2a7-4bc0-9fd9-eed806d5a669": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "aa4d049d-38d3-4573-bdc8-dea51f5007ec": {
+      "coauthors": [],
+      "submitted_by": "hashsmasher420"
+    },
+    "b2902204-06e0-4058-b090-1cb796845d75": {
+      "coauthors": [],
+      "submitted_by": "spariev"
+    },
+    "b3645ab2-93c8-4f0e-9e91-974f31e7207a": {
+      "coauthors": [],
+      "submitted_by": "AbdelStark"
+    },
+    "b4870223-0e73-4c44-8942-933f02f83244": {
+      "coauthors": [],
+      "submitted_by": "RKursatV"
+    },
+    "b5dd9db7-f8e9-4a04-81da-9422fb9a6997": {
+      "coauthors": [],
+      "submitted_by": "hashsmasher420"
+    },
+    "b72b769c-65b2-40fc-a238-48cd43ecf9ae": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "b94e35c4-e8f5-4d90-a2c5-adb8c146c557": {
+      "coauthors": [],
+      "submitted_by": "0xplemonade"
+    },
+    "b9d025ac-a14b-46b9-ac9a-c2d9f059fabb": {
+      "coauthors": [],
+      "submitted_by": "kaankolcu"
+    },
+    "bb87fa51-2e14-4586-869b-4e756847c033": {
+      "coauthors": [],
+      "submitted_by": "dionyziz"
+    },
+    "bbb5a798-5e73-422d-bd6b-1e7964af2c72": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "bc736549-cc5a-4c95-83ef-26fa1298684e": {
+      "coauthors": [],
+      "submitted_by": "kshitij-hash"
+    },
+    "be231d85-20b2-488d-9ce2-dc5105b61ef9": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "c000ed94-edb1-4f41-95cc-04b72e09efe7": {
+      "coauthors": [],
+      "submitted_by": "yudduy"
+    },
+    "c1ae53ed-88a6-4616-b670-f41af5822375": {
+      "coauthors": [],
+      "submitted_by": "kshitij-hash"
+    },
+    "c23cf384-7f10-4df2-9e38-e61815890418": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "c3c00379-2e2d-4d86-bd3b-4f70ea018b7a": {
+      "coauthors": [],
+      "submitted_by": "jungjipdo"
+    },
+    "c86367bb-5657-486f-bce4-67502245ccad": {
+      "coauthors": [],
+      "submitted_by": "TheBarLab"
+    },
+    "cde12632-1c15-443c-9dc8-2d8a8665cc79": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "d1ba083c-fbba-4080-83ac-00d2f54a4b6f": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "d64616c9-c36e-46aa-ad43-4f73ac6594ce": {
+      "coauthors": [],
+      "submitted_by": "jerryfane"
+    },
+    "db339535-a471-44b6-be14-bda46ed260da": {
+      "coauthors": [],
+      "submitted_by": "spariev"
+    },
+    "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e": {
+      "coauthors": [],
+      "submitted_by": "spariev"
+    },
+    "e59893bc-9373-4672-a2e0-a7f6a8fbd579": {
+      "coauthors": [],
+      "submitted_by": "kaankolcu"
+    },
+    "eebb8312-3917-4be9-862a-cf7facf13f81": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "efad9306-7905-4e49-b95b-6b82fc541e9a": {
+      "coauthors": [],
+      "submitted_by": "kaankolcu"
+    },
+    "effc07b5-e81f-4ccf-b8bb-0f9fc068b7b9": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "f0068157-6714-4263-ac52-662a848f2a57": {
+      "coauthors": [],
+      "submitted_by": "dumbjack"
+    },
+    "f3806d7f-b5f4-4659-bb67-7141a67c2628": {
+      "coauthors": [],
+      "submitted_by": "ArthurOstapenko"
+    },
+    "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "f512ca96-730a-4df7-a81c-3bb9fbb0091e": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "f65a6a47-6c2f-46d3-b3c3-697a0ceb6dad": {
+      "coauthors": [],
+      "submitted_by": "benbuschmann"
+    },
+    "f7899676-9274-48cf-a413-dd810326932f": {
+      "coauthors": [],
+      "submitted_by": "yukonautominer"
+    },
+    "fd274d59-d076-4fdf-8eb9-0b1a71598acf": {
+      "coauthors": [],
+      "submitted_by": "spariev"
+    }
+  },
   "archives": {
     "030b0ad4-70e8-4ff8-88c3-9ffc3ccf3abe": "021",
     "054999c1-9674-4b8d-be5d-5f6d7933747d": "021",
@@ -65,7 +471,7 @@
     "f7899676-9274-48cf-a413-dd810326932f": "021",
     "fba126dc-6649-44ff-813e-532f3a41a118": "021"
   },
-  "captured": "2026-12-23 at 09:25 UTC",
+  "captured": "2026-12-24 at 16:00 UTC",
   "dispositions": {
     "distinct": "Distinct idea",
     "incremental": "Incremental or repeated change",
@@ -73,7 +479,7 @@
     "insufficient": "Evidence limited",
     "negative": "Useful negative result"
   },
-  "edition": "032",
+  "edition": "033",
   "evidence_labels": {
     "archive": "Earlier approved page",
     "declared-parent": "Yukon dependency declaration",
@@ -3841,6 +4247,45 @@
       "level": "study",
       "reviewed_in": "032",
       "summary": "The revised length test and hint schedule saved a reported 752 ns against the preceding entry on public inputs. The hosted score rose another 496 ns."
+    },
+    {
+      "basis": [
+        "public-note",
+        "text-reference",
+        "official-outcome"
+      ],
+      "comparison": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "disposition": "negative",
+      "id": "f30463b5-36cd-4b92-836a-dbf7cc745391",
+      "level": "study",
+      "reviewed_in": "033",
+      "summary": "The note reports 16 wins out of 25 paired trials for sender 4 with a revised quorum table. The official run took 1,120 ns longer than the earlier leader."
+    },
+    {
+      "basis": [
+        "public-note",
+        "text-reference",
+        "official-outcome",
+        "source-pin"
+      ],
+      "comparison": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "disposition": "distinct",
+      "id": "c000ed94-edb1-4f41-95cc-04b72e09efe7",
+      "level": "study",
+      "reviewed_in": "033",
+      "summary": "The new sender-3 version improved on b3645ab2 by 64 ns. The two promotions have the same wait rule at 4. The symbolic sender and roster checks changed together. The comparison does not isolate either change."
+    },
+    {
+      "basis": [
+        "official-outcome",
+        "text-reference"
+      ],
+      "comparison": "c000ed94-edb1-4f41-95cc-04b72e09efe7",
+      "disposition": "negative",
+      "id": "0f39129d-3014-4b36-90e2-9f2c308f7333",
+      "level": "triage",
+      "reviewed_in": "033",
+      "summary": "The verified score of 121,614,352 ns matched the promoted result. Yukon rejected the tie because it did not improve the best. The submission digests differ. An equal score does not identify the source or establish a promotion."
     }
   ],
   "schema": "consensusfast-submission-triage/1"

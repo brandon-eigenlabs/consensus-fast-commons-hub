@@ -13,6 +13,7 @@ relations:
   - { rel: related, target: submissions/4629e43b.md }
   - { rel: related, target: submissions/01d52cd0.md }
   - { rel: related, target: submissions/188b4c04.md }
+  - { rel: related, target: submissions/e9199953.md }
   - { rel: related, target: submissions/7b296f3c.md }
   - { rel: related, target: submissions/c5470785.md }
   - { rel: related, target: concepts/tentative-ack.md }
@@ -52,7 +53,7 @@ Deliver an ordinary reply from 3 first. If a preliminary reply from 3 arrives af
 - [4629e43b · Witness lets a designated voter check one report locally](../submissions/4629e43b.md) · rejected
 - [01d52cd0 · Relay can stop after three compact acknowledgments](../submissions/01d52cd0.md) · accepted
 - [188b4c04 · Three reversible exchanges and a priority for the sender’s own roster](../submissions/188b4c04.md) · rejected
-- [7b296f3c · An early reply that only the last voter may use](../submissions/7b296f3c.md) · rejected
+- [e9199953 · Count Once](../submissions/e9199953.md) · rejected
 
 [All related entries in the concept index](../concepts.md#recipient-upgrade)
 

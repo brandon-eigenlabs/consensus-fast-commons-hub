@@ -4,7 +4,7 @@ title: "Paired comparison"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["common-random-numbers", "performance-profiles", "delayed-replication", "incast-jitter"]
+cites: ["common-random-numbers", "performance-profiles", "delayed-replication", "incast-jitter", "wan-change"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -54,6 +54,8 @@ relations:
   - { rel: related, target: submissions/523e8033.md }
   - { rel: related, target: submissions/e4e7985f.md }
   - { rel: related, target: submissions/dced80e6.md }
+  - { rel: related, target: submissions/f30463b5.md }
+  - { rel: related, target: submissions/c000ed94.md }
   - { rel: related, target: concepts/event-order.md }
   - { rel: related, target: concepts/timing-margin.md }
   - { rel: related, target: concepts/progress-estimation.md }
@@ -74,6 +76,7 @@ relations:
   - { rel: motivates, target: leads/restoration-residual.md }
   - { rel: motivates, target: leads/ninth-position.md }
   - { rel: motivates, target: leads/callback-crossover.md }
+  - { rel: motivates, target: leads/last-receiver.md }
   - { rel: related, target: negatives/spacing-cost.md }
   - { rel: related, target: negatives/equal-coverage.md }
   - { rel: related, target: negatives/changed-ack.md }
@@ -133,6 +136,7 @@ On identical workloads, how often does the variant reduce the weighted time and 
 - [Benchmarking Optimization Software with Performance Profiles](../papers.md#performance-profiles) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/performance-profiles.md) (2002)
 - [Efficient Straggler Replication in Large-Scale Parallel Computing](../papers.md#delayed-replication) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/delayed-replication.md) (2019)
 - [Data Center TCP (DCTCP)](../papers.md#incast-jitter) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/incast-jitter.md) (2010)
+- [When and How to Change Quorums on Wide Area Networks](../papers/wan-change.md) (2009)
 
 ## Nearby concepts
 

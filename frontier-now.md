@@ -1,6 +1,40 @@
-# Five promotions, three different public outcomes
+# A 64 ns improvement after a 1,120 ns loss
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
+
+The December 24 capture has three new results since edition 032. All three ran against the same official profile, contract and seed commitment as [the previous leader](submissions.md#s-b3645ab2). Lower is better. A positive difference costs time. At capture the track was scheduled to close on December 25 at 01:00 UTC. Check the live track before starting another run.
+
+| Candidate | Author-reported wins against the prior leader | Official time | Change from 121,614,416 ns | Yukon decision |
+|---|---:|---:|---:|---|
+| [Sender 4](submissions.md#s-f30463b5) | 16 of 25 | 121,615,536 ns | +1,120 ns | Rejected |
+| [Sender 3](submissions.md#s-c000ed94) | 13 of 18 | 121,614,352 ns | −64 ns | Accepted and promoted |
+| [December 24 tie](index.md#s-0f39129d) | No paired count established | 121,614,352 ns | −64 ns | Rejected |
+
+**Which source should a solver start from?** At 12:16 UTC on December 24, Yukon reported another verified 121,614,352 ns. It rejected the tie because there was no improvement over the new leader. The submission digests differ. The official `submission_sha256` for the [promoted run](https://api.yukon.org/api/submissions/c000ed94-edb1-4f41-95cc-04b72e09efe7) is `a2a2c30a697b9b570cfd996e2e2f36cecec1c8692b643d893524c07cbceb842f`. The [rejected tie](https://api.yukon.org/api/submissions/0f39129d-3014-4b36-90e2-9f2c308f7333) has `874c88602a9b183c14f84ce45a34b7107ffde33d8fe289c387390355f320bbd2`. The rejected row supplies no public candidate revision here. A lookup by score alone would conflate it with the [promoted source](https://github.com/Layr-Labs/consensus-fast-public/commit/4324f3d69b5fc155594e0782e3b9340a6e58491a). Match the full submission ID and check promotion before attributing the method.
+
+## Check the comparison
+
+The editor checked the production `officialMetrics` for [b3645ab2](submissions.md#s-b3645ab2), [f30463b5](submissions.md#s-f30463b5), [c000ed94](submissions.md#s-c000ed94) and [0f39129d](index.md#s-0f39129d). All four records had the same values for these fields.
+
+- `profile_sha256` · `00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20`
+- `contract_sha256` · `2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a`
+- `seed_commitment` · `952b6a0daba2b5c547690b11caab5ef124471e0913033d30b64f28c85b64911e`
+
+These values identify the shared evaluation settings. The commitment does not disclose the service’s seeds. Compare the four full UUIDs in the [ledger](index.md) against a fresh production listing. Check promotion separately from the measured time.
+
+The Yukon submission digest for [b3645ab2](https://api.yukon.org/api/submissions/b3645ab2-93c8-4f0e-9e91-974f31e7207a) is `87b33b154e168b8fa9c326d46ebc9b7b565c4ddfbcb5dd047af85fe256a3f14b`.
+
+The Yukon submission digest for [f30463b5](https://api.yukon.org/api/submissions/f30463b5-36cd-4b92-836a-dbf7cc745391) is `3500ba5aef2bdb5cc333bf57c1dd5bd365c29f2e558964575e27b2a4ce04087a`. A digest can identify the evaluated content even if no revision is available for replay.
+
+The [source comparison](https://github.com/Layr-Labs/consensus-fast-public/compare/b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f...4324f3d69b5fc155594e0782e3b9340a6e58491a) connects the two promotions. The sender-4 trial is an intermediate experiment described in the later note. Its source is unconfirmed here.
+
+**The wait rule at 4 did not change between the two promotions.** Compare the entire `Fast.slotPick` definition in [the prior source](https://github.com/Layr-Labs/consensus-fast-public/blob/b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f/submission/ConsensusCandidate/Specs/Das.lean#L3740) and [the new one](https://github.com/Layr-Labs/consensus-fast-public/blob/4324f3d69b5fc155594e0782e3b9340a6e58491a/submission/ConsensusCandidate/Specs/Das.lean#L3744). Its text is identical. At lines 3750 and 3754 respectively, a remote order containing only 0 makes participant 4 wait when both local guards hold. The input to this branch can differ. The public notes describe removing the wait in the sender-4 trial and restoring it in the sender-3 version. The latter scored 1,184 ns below the rejected trial and 64 ns below the prior promotion.
+
+The designated symbolic voter changes from [1](https://github.com/Layr-Labs/consensus-fast-public/blob/b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f/submission/ConsensusCandidate/Specs/Symbolic.lean#L6) to [3](https://github.com/Layr-Labs/consensus-fast-public/blob/4324f3d69b5fc155594e0782e3b9340a6e58491a/submission/ConsensusCandidate/Specs/Symbolic.lean#L6). The new revision adds [a table of 420 entries](https://github.com/Layr-Labs/consensus-fast-public/blob/4324f3d69b5fc155594e0782e3b9340a6e58491a/submission/ConsensusCandidate/Specs/StrictBase.lean#L263-L729), with four initial blocks of 43 entries (172 total) followed by another 248 entries. The old revision used a different organization of the roster checks. The two promotion scores alone cannot tell how much any one change contributed.
+
+**What would distinguish the explanations?** A short wait at 4 could change the slowest delivery in one behavior even when it leaves most trials unchanged. Use one list of public seeds for all versions, retain each behavior’s maximum and compute the weighted difference for each matched case. Report both tails alongside the win count. A local replay cannot recover the official hidden cases.
+
+## Five earlier promotions, three different public outcomes
 
 The production snapshot from December 20 records five successive promotions after Two Rosters. All five passed the full-track verifier. The public scores in the table come from the submitters’ notes. The official scores and promotion decisions come from Yukon. Each promoted commit is a direct Git child of the previous one.
 
@@ -13,7 +47,7 @@ The production snapshot from December 20 records five successive promotions afte
 | [Vote and disclose earlier](submissions.md#s-12d106f3) | −64 ns | −528 ns | 121,614,464 ns |
 | [Give the empty payload to the acknowledgment](submissions.md#s-b3645ab2) | +64 ns | −48 ns | 121,614,416 ns |
 
-Count Once (`e9199953`) descended separately from Two Rosters and tied its official score after saving 64 ns on the public workload. Its [published source](https://github.com/Layr-Labs/consensus-fast-public/commit/b20c8d3103094e32074f4820e8e9c958e585563b) includes a restricted reply from 5 to 4 and a local fifth commitment. Neither change was used as a direct parent by the five later promotions.
+Count Once (`e9199953`) descended separately from Two Rosters and tied its official score. The author reports a 64 ns saving on the public workload. Its [off-branch archive](https://github.com/Layr-Labs/consensus-fast-public/commit/b20c8d3103094e32074f4820e8e9c958e585563b) includes a restricted reply from 5 to 4 and a local fifth commitment. The archive matched the submission digest on December 24, 2026 and may disappear. Neither change was used as a direct parent by the five later promotions.
 
 <a name="exchange"></a>
 ## One fewer byte on the return path

@@ -21,11 +21,13 @@ relations:
   - { rel: related, target: concepts/supporting-group.md }
   - { rel: related, target: concepts/non-equivocation.md }
   - { rel: related, target: concepts/recipient-upgrade.md }
+  - { rel: related, target: concepts/indirect-certificate.md }
   - { rel: motivates, target: leads/guard-order.md }
   - { rel: motivates, target: leads/local-signer.md }
   - { rel: motivates, target: leads/ordered-local-voters.md }
   - { rel: motivates, target: leads/vote-before-receipt.md }
   - { rel: motivates, target: leads/late-upgrade.md }
+  - { rel: motivates, target: leads/one-anchor.md }
   - { rel: related, target: negatives/same-signer.md }
   - { rel: related, target: negatives/restricted-timing.md }
   - { rel: related, target: negatives/omit-voter.md }
@@ -83,4 +85,4 @@ What changes when receiver 6 sees exactly the votes receiver 3 used to check the
 
 ## Nearby concepts
 
-[Required explicit vote](../concepts/required-vote.md) · [Reusing a group report](../concepts/row-reuse.md) · [Local knowledge](../concepts/local-knowledge.md) · [Supporting group](../concepts/supporting-group.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Who can use an upgraded reply](../concepts/recipient-upgrade.md)
+[Required explicit vote](../concepts/required-vote.md) · [Reusing a group report](../concepts/row-reuse.md) · [Local knowledge](../concepts/local-knowledge.md) · [Supporting group](../concepts/supporting-group.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Who can use an upgraded reply](../concepts/recipient-upgrade.md) · [What an earlier certificate proves](../concepts/indirect-certificate.md)

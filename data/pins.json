@@ -1,7 +1,7 @@
 {
   "benchmark": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
-  "captured_at": "2026-12-23T09:25:43Z",
-  "scope": "Each source digest matches the submission subtree of a listed candidate revision. Some revisions were available locally for rejected entries. Inclusion here concerns the source only. Consult the frontier for accepted results. A revision used for evaluation may be unavailable.",
+  "captured_at": "2026-12-24T16:00:08Z",
+  "scope": "Each source digest matches the submission subtree of a listed candidate revision. Consult source_provenance in scores.json by full submission ID for off-branch archives, including revisions linked from studies and the semantic graph. These archives may disappear. Inclusion here concerns the source only. Consult the frontier for accepted results. A revision used for evaluation may be unavailable.",
   "pins": {
     "b2902204-06e0-4058-b090-1cb796845d75": {
       "commit": "a85ddab680f6cdf9f30dec538291ccb7d56f0a59",
@@ -507,6 +507,11 @@
       "commit": "b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f",
       "source": "submissionCommitSha",
       "submission_sha256": "87b33b154e168b8fa9c326d46ebc9b7b565c4ddfbcb5dd047af85fe256a3f14b"
+    },
+    "c000ed94-edb1-4f41-95cc-04b72e09efe7": {
+      "commit": "4324f3d69b5fc155594e0782e3b9340a6e58491a",
+      "source": "submissionCommitSha",
+      "submission_sha256": "a2a2c30a697b9b570cfd996e2e2f36cecec1c8692b643d893524c07cbceb842f"
     }
   },
   "excluded_accepted": {

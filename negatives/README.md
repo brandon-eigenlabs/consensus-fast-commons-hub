@@ -60,9 +60,9 @@ These pages separate counterexamples for one proposed rule from conditional limi
 
 - [Submitter cancelled the evaluation](outcome-cancelled.md) · 3
 - [Evaluator reported a failure during verification or simulation](outcome-evaluation-failed.md) · 3
-- [Official result did not improve the record](outcome-no-record.md) · 234
+- [Official result did not improve the record](outcome-no-record.md) · 236
 - [Evaluator reported a failure during setup](outcome-setup-failed.md) · 39
 
-[Read the structured outcomes](../data/unaccepted.json) · [Read the negative-result register](../data/negatives.json)
+[Read the structured outcomes](../data/unaccepted.json) · [Public submission credits](../data/submission-credits.json) · [Read the negative-result register](../data/negatives.json)
 
 [Contribute back](../COMMONS.md#contribute-back)

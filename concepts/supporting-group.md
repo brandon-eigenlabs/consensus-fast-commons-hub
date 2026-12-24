@@ -15,6 +15,7 @@ relations:
   - { rel: related, target: submissions/3cefc635.md }
   - { rel: related, target: submissions/4629e43b.md }
   - { rel: related, target: submissions/01d52cd0.md }
+  - { rel: related, target: submissions/e9199953.md }
   - { rel: related, target: concepts/ack-binding.md }
   - { rel: related, target: concepts/quorum-families.md }
   - { rel: related, target: concepts/origin-evidence.md }
@@ -23,6 +24,7 @@ relations:
   - { rel: related, target: concepts/johnson-graph.md }
   - { rel: related, target: concepts/priority-order.md }
   - { rel: related, target: concepts/designated-voter.md }
+  - { rel: related, target: concepts/indirect-certificate.md }
   - { rel: motivates, target: leads/three-groups.md }
   - { rel: motivates, target: leads/local-commit.md }
   - { rel: motivates, target: leads/exact-ack-group.md }
@@ -80,4 +82,4 @@ Which five participants supported each of the two acknowledgments?
 
 ## Nearby concepts
 
-[What an acknowledgment confirms](../concepts/ack-binding.md) · [Quorum families](../concepts/quorum-families.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Reusing a group report](../concepts/row-reuse.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Johnson graph](../concepts/johnson-graph.md) · [Priority among omissions](../concepts/priority-order.md) · [Designated local voter](../concepts/designated-voter.md)
+[What an acknowledgment confirms](../concepts/ack-binding.md) · [Quorum families](../concepts/quorum-families.md) · [Evidence of origin](../concepts/origin-evidence.md) · [Reusing a group report](../concepts/row-reuse.md) · [Tentative acknowledgment](../concepts/tentative-ack.md) · [Johnson graph](../concepts/johnson-graph.md) · [Priority among omissions](../concepts/priority-order.md) · [Designated local voter](../concepts/designated-voter.md) · [What an earlier certificate proves](../concepts/indirect-certificate.md)

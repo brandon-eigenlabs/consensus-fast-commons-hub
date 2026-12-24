@@ -4,7 +4,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-146 curated case studies from [the 379-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
+148 curated case studies from [the 382-entry index](index.md). Read **mechanism** as our interpretation of public submission notes and linked source. Read **test** as a question for future work. The table gives official values only. Each record separates the submitter’s observations from the official metric. A parent link indicates documented influence, without asserting a specific code diff.
 
 | Study | Proposal | Official ns | Outcome |
 |---|---|---:|---|
@@ -103,6 +103,7 @@
 | [`661eb2a3`](submissions.md#s-661eb2a3) | Remove the sixth-vote deferral | 121,614,992 | accepted |
 | [`12d106f3`](submissions.md#s-12d106f3) | Move the reserve vote and the checked disclosure forward | 121,614,464 | accepted |
 | [`b3645ab2`](submissions.md#s-b3645ab2) | An empty acknowledgment from sender 1 | 121,614,416 | accepted |
+| [`e9199953`](submissions.md#s-e9199953) | Count Once | 121,615,616 | rejected |
 | [`430e5d7e`](submissions.md#s-430e5d7e) | A shorter broadcast header reached the proof gate | — | failed |
 | [`e59893bc`](submissions.md#s-e59893bc) | Port unanimous Echo to the sharing-request baseline | 226,517,600 | accepted |
 | [`3f49a92b`](submissions.md#s-3f49a92b) | A second broadcast-and-sharing combination tied the accepted result | 226,517,600 | rejected |
@@ -144,7 +145,6 @@
 | [`769be922`](submissions.md#s-769be922) | A self-send can delay a unanimous finish | 121,771,632 | rejected |
 | [`9ea4970a`](submissions.md#s-9ea4970a) | Two compact rows can unblock a mixed certificate | 121,770,016 | rejected |
 | [`cc2db5e9`](submissions.md#s-cc2db5e9) | Use arrival order to issue a row before readiness | 121,770,016 | rejected |
-| [`e9199953`](submissions.md#s-e9199953) | An offer and its upgrade share one certificate place | 121,615,616 | rejected |
 | [`1b5fb1be`](submissions.md#s-1b5fb1be) | A checkpoint shortcut ties the public score and loses a withholding replay | 121,615,488 | rejected |
 | [`ce8bb71a`](submissions.md#s-ce8bb71a) | Bundle one hop’s messages by recipient | 121,615,536 | rejected |
 | [`87d2cbb1`](submissions.md#s-87d2cbb1) | A shorter symbolic packet shifts the withholding floor | 121,614,464 | rejected |
@@ -154,6 +154,8 @@
 | [`7b296f3c`](submissions.md#s-7b296f3c) | An early reply that only the last voter may use | 121,616,400 | rejected |
 | [`c5470785`](submissions.md#s-c5470785) | Which reserve reports can share a certificate? | 121,621,008 | rejected |
 | [`515e2a05`](submissions.md#s-515e2a05) | Accounting for two tag bytes changes the worst case | 121,621,504 | rejected |
+| [`f30463b5`](submissions.md#s-f30463b5) | Sender 4 wins most local trials and loses the official comparison | 121,615,536 | rejected |
+| [`c000ed94`](submissions.md#s-c000ed94) | The sender-3 version improves the official score by 64 ns | 121,614,352 | accepted |
 
 <a name="s-b2902204"></a>
 ## Start secret sharing while proposals travel
@@ -860,13 +862,13 @@ Followed by · [`30ffccc4`](submissions.md#s-30ffccc4) · [`663430bd`](submissio
 <a name="s-30ffccc4"></a>
 ## Model a common count of skipped recipients
 
-[30ffccc4-7c2d-427f-bd2f-f6d17605a172](index.md#s-30ffccc4) · 2026-12-15 · rejected · 121,775,456 ns officially · Source not linked
+[30ffccc4-7c2d-427f-bd2f-f6d17605a172](index.md#s-30ffccc4) · 2026-12-15 · rejected · 121,775,456 ns officially · Source not linked · [Editor participation](index.md#editor-participation)
 
 **Mechanism** — For each possible count of skipped recipients before the observer, track how early the observed messages could finish with up to two shortened broadcasts. Permit ties and mark impossible states explicitly. Adjust both release time and per-recipient frame length as a function of priority.
 
 **Evidence** — The author’s approximate model estimated a mean improvement of about 2,420 ns over 3,600 synthetic sets. Yukon recorded 121,775,456 ns, which was 8,208 ns slower than the stated base.
 
-**Caveat** — Senders may use different audiences. A shared count is a scheduling hypothesis. The approximate model also omitted portions of encoding and recovery.
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. Senders may use different audiences. A shared count is a scheduling hypothesis. The approximate model also omitted portions of encoding and recovery.
 
 **Test** — What can a later regular advertisement reveal about progress when the same sender already sent an expedited value?
 
@@ -879,13 +881,13 @@ Followed by · [`663430bd`](submissions.md#s-663430bd) · [`aa4d049d`](submissio
 <a name="s-663430bd"></a>
 ## Use a repeat as a timing sample without counting another vote
 
-[663430bd-31a1-4033-a6dc-c2acbef85c1a](index.md#s-663430bd) · 2026-12-15 · rejected · 121,779,152 ns officially · Source not linked
+[663430bd-31a1-4033-a6dc-c2acbef85c1a](index.md#s-663430bd) · 2026-12-15 · rejected · 121,779,152 ns officially · Source not linked · [Editor participation](index.md#editor-participation)
 
 **Mechanism** — Record how many distinct inputs preceded a repeated advertisement. If a paced copy follows an expedited one, find the earliest feasible completion of the repeat after that prefix. An infeasible sample contributes nothing. The original sender still occupies a single input slot.
 
 **Evidence** — The author reports 121,757,520 ns publicly, a 7,040 ns improvement over the promoted checkout. The official result of 121,779,152 ns was 11,904 ns slower than that checkout.
 
-**Caveat** — Other pacing and acknowledgment changes accompanied the timing sample. The two aggregate scores cannot isolate its effect.
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. Other pacing and acknowledgment changes accompanied the timing sample. The two aggregate scores cannot isolate its effect.
 
 **Test** — Compare one paced message, a late repeat, an early repeat and an inconsistent repeat. Verify that the candidate set and sender count remain unchanged.
 
@@ -917,13 +919,13 @@ Followed by · [`335c70d0`](submissions.md#s-335c70d0) · [`6dcbb17a`](submissio
 <a name="s-aa4d049d"></a>
 ## Rank the whole value and recover its first word
 
-[aa4d049d-38d3-4573-bdc8-dea51f5007ec](index.md#s-aa4d049d) · 2026-12-15 · accepted · 121,766,720 ns officially · [Public commit 3c21fee8](https://github.com/Layr-Labs/consensus-fast-public/commit/3c21fee809757752b5f0a971c4dc64ce6f6a8e44)
+[aa4d049d-38d3-4573-bdc8-dea51f5007ec](index.md#s-aa4d049d) · 2026-12-15 · accepted · 121,766,720 ns officially · [Public commit 3c21fee8](https://github.com/Layr-Labs/consensus-fast-public/commit/3c21fee809757752b5f0a971c4dc64ce6f6a8e44) · [Editor participation](index.md#editor-participation)
 
 **Mechanism** — Fold the suffix into a 16-bit priority and use the original bytes to break ties. In a compact full-value message, transmit the priority in place of the first word and recover that word from the suffix. Use the later paced copy of an expedited advertisement as timing evidence while counting the sender once.
 
 **Evidence** — Yukon recorded 121,766,720 ns. The author reports 121,759,536 ns on public inputs and 23 repeated ranks across the executions examined.
 
-**Caveat** — A priority alone cannot identify a value. The row filter can also collide, so a certificate must retain the checks on full evidence.
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. A priority alone cannot identify a value. The row filter can also collide, so a certificate must retain the checks on full evidence.
 
 **Test** — Test messages with a shared header, a changing suffix and deliberate rank collisions. Does reversing the order of expedited and regular copies change the vote?
 
@@ -1190,13 +1192,13 @@ Followed by · [`7922cfab`](submissions.md#s-7922cfab)
 <a name="s-28602efb"></a>
 ## Calm · Name the group before learning its value
 
-[28602efb-5cf8-4227-88eb-7e34976bbb76](index.md#s-28602efb) · 2026-12-15 · accepted · 121,647,648 ns officially · [Public commit c31b1c28](https://github.com/Layr-Labs/consensus-fast-public/commit/c31b1c28c518dd1fae6c11aec41bf9ffae736441)
+[28602efb-5cf8-4227-88eb-7e34976bbb76](index.md#s-28602efb) · 2026-12-15 · accepted · 121,647,648 ns officially · [Public commit c31b1c28](https://github.com/Layr-Labs/consensus-fast-public/commit/c31b1c28c518dd1fae6c11aec41bf9ffae736441) · [Editor participation](index.md#editor-participation)
 
 **Mechanism** — Move the second proposal to participant 6, often the last recipient. Participant 3 may issue an authenticated row naming a five-member group before the next value is known. Receivers can interpret it within a checked family of five groups sharing a common omission. A second short reporter can use prefixes from all its validated values.
 
 **Evidence** — We ran the frozen verifier and all 84 public simulations. The public score fell by 8,640 ns relative to 597055b7. The keyed score was 121,647,648 ns. Relative to that same parent the signed change was -16,016 ns. The local timing model reproduced all 420 required-node commit times on the public runs.
 
-**Caveat** — This is our submission. The choice of roles, report eligibility, vote encoder, hint batches and acknowledgement guard changed together. The family intersection after deleting the reporter is a set fact. Its use for agreement depends on the rest of the refinement proof.
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. This is our submission. The choice of roles, report eligibility, vote encoder, hint batches and acknowledgement guard changed together. The family intersection after deleting the reporter is a set fact. Its use for agreement depends on the rest of the refinement proof.
 
 **Test** — Use the same sender prefix with and without family recognition. Record whether the second receiver can advance before the next proposal. Compare the actual acknowledgement queue and test the sensitivity to arrival offsets.
 
@@ -1209,13 +1211,13 @@ Followed by · [`66b5ac53`](submissions.md#s-66b5ac53) · [`6e19a967`](submissio
 <a name="s-66b5ac53"></a>
 ## Multi · Let one original report select several safe rosters
 
-[66b5ac53-2313-4c18-bd79-2cce1374ad2d](index.md#s-66b5ac53) · 2026-12-15 · accepted · 121,621,344 ns officially · [Public commit 5f002184](https://github.com/Layr-Labs/consensus-fast-public/commit/5f0021840144520134b22735405a7d0a62d1c3e8)
+[66b5ac53-2313-4c18-bd79-2cce1374ad2d](index.md#s-66b5ac53) · 2026-12-15 · accepted · 121,621,344 ns officially · [Public commit 5f002184](https://github.com/Layr-Labs/consensus-fast-public/commit/5f0021840144520134b22735405a7d0a62d1c3e8) · [Editor participation](index.md#editor-participation)
 
 **Mechanism** — One immutable short row from 6 selects a family by the first nonzero missing identity. The receiver checks the original roster, the new one and all pairwise overlaps after removing 6. An earlier sharing operation and bounded local work shape the order of advertised proposals.
 
 **Evidence** — We developed this entry. All 84 public executions passed at 121,623,392 ns, down 18,560 ns from Calm. The official promotion lowered the record by 26,304 ns. The public repository contains exactly the submission tree we tested.
 
-**Caveat** — The public withholding maximum rose by 22,720 ns. In the first-wave model an offset of 501 ns in opposite directions can invert a pair and cause conflicting initial votes. The Lean argument does not depend on the timing prediction.
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. The public withholding maximum rose by 22,720 ns. In the first-wave model an offset of 501 ns in opposite directions can invert a pair and cause conflicting initial votes. The Lean argument does not depend on the timing prediction.
 
 **Test** — Measure the arrival gap separately from total latency. Keep the same verified quorum condition while varying the release times and the number of recipients reached.
 
@@ -1395,13 +1397,13 @@ Followed by · [`799d28ca`](submissions.md#s-799d28ca)
 <a name="s-6e19a967"></a>
 ## Four prefixes and a vote across two rosters
 
-[6e19a967-1e75-42f9-b3dc-4400a8814054](index.md#s-6e19a967) · 2026-12-15 · rejected · 121,622,480 ns officially · Source not linked
+[6e19a967-1e75-42f9-b3dc-4400a8814054](index.md#s-6e19a967) · 2026-12-15 · rejected · 121,622,480 ns officially · Source not linked · [Editor participation](index.md#editor-participation)
 
 **Mechanism** — Three carriers hold four 48-byte prefixes. A vote supplies the 16-byte suffix of a partially announced value. A new certificate allows three ordinary positives and two eligible reports on different rosters, subject to rank and compatibility tests.
 
 **Evidence** — We developed Bridge. The independent local verifier replayed 7,894 declarations. Public development latency fell by 7,760 ns from Multi. The official result was 1,136 ns slower than Multi. Production verified the submission and rejected it on score.
 
-**Caveat** — Bridge also changes the timing of selected votes. Quad tied Bridge on the public maxima without those changes or the mixed certificate. The two service scores do not say which changes affected the official maxima.
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. Bridge also changes the timing of selected votes. Quad tied Bridge on the public maxima without those changes or the mixed certificate. The two service scores do not say which changes affected the official maxima.
 
 **Test** — Compare the public execution records under the same designated pair. Identify six shorter withholding executions against Quad and check whether the slowest execution changed.
 
@@ -1545,13 +1547,13 @@ Earlier work · [`3f2d46fd`](submissions.md#s-3f2d46fd) · [`531e11b1`](submissi
 <a name="s-b5dd9db7"></a>
 ## Stagger the sharing and shorten two different reports
 
-[b5dd9db7-f8e9-4a04-81da-9422fb9a6997](index.md#s-b5dd9db7) · 2026-12-15 · accepted · 121,621,280 ns officially · [Public commit c18b5c92](https://github.com/Layr-Labs/consensus-fast-public/commit/c18b5c923528d35897b2b046ac40ceb61af9a4e8)
+[b5dd9db7-f8e9-4a04-81da-9422fb9a6997](index.md#s-b5dd9db7) · 2026-12-15 · accepted · 121,621,280 ns officially · [Public commit c18b5c92](https://github.com/Layr-Labs/consensus-fast-public/commit/c18b5c923528d35897b2b046ac40ceb61af9a4e8) · [Editor participation](index.md#editor-participation)
 
 **Mechanism** — Start a value-independent sharing before an ordinary input is ready. Reserve empty messages for different compact reports at 5 and 6. Use four prefix batches at 5, suppress a two-advertisement report at 1, and charge a short pause on a contested pair. Preserve cross-roster support from Bridge.
 
 **Evidence** — The extracted protocol finished all 84 public executions at a weighted 121,615,568 ns. Against Multi, 18 executions finished earlier, 63 tied and three regressed. The estimated mean gain was 2,129.7 ns on 8,800 synthetic suites. The service reported 121,621,280 ns.
 
-**Caveat** — The controls change multiple settings. The public score favors extra packing by 64 ns. That design lost more than three times as often on paired synthetic workloads against their common parent.
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. The controls change multiple settings. The public score favors extra packing by 64 ns. That design lost more than three times as often on paired synthetic workloads against their common parent.
 
 **Test** — Track which member first acquires enough evidence for each acknowledgment. Separate link savings, cheaper decoding and a changed certificate. Keep rank order and payload lengths paired.
 
@@ -1583,13 +1585,13 @@ Followed by · [`418b1908`](submissions.md#s-418b1908) · [`36d15460`](submissio
 <a name="s-505094bd"></a>
 ## Defer a vote’s value and repair a possible disagreement
 
-[505094bd-b3fb-4253-8398-f8b06f015c7c](index.md#s-505094bd) · 2026-12-15 · rejected · 121,622,416 ns officially · Source not linked
+[505094bd-b3fb-4253-8398-f8b06f015c7c](index.md#s-505094bd) · 2026-12-15 · rejected · 121,622,416 ns officially · Source not linked · [Editor participation](index.md#editor-participation)
 
 **Mechanism** — Participant 1 can signal that it voted for the primary’s advertisement and send the actual vote later. A follower also needs a matching primary advertisement and vote plus marked positives from every other follower to decide this way. A dissenting honest 1 proves that 0 was faulty. Terminal reports then constrain which value the voter can keep during recovery.
 
 **Evidence** — The local verifier replayed 8,234 declarations. The 84 public executions gave 121,615,504 ns, 64 ns faster than Stagger. In 12,480 paired model suites the mean change was −1,163.5 ns. Yukon scored this entry 1,136 ns slower than Stagger.
 
-**Caveat** — An observer cannot infer what the primary sent to a different follower. Paired sampling error in a simplified timing model says little about the sign of a single competition comparison.
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. An observer cannot infer what the primary sent to a different follower. Paired sampling error in a simplified timing model says little about the sign of a single competition comparison.
 
 **Test** — Use three cases for a terminal report from another follower. It can be absent, neutral or explicitly marked. Count which pairs still permit recovery of a dissenting value after a shortcut.
 
@@ -1621,13 +1623,13 @@ Followed by · [`62127452`](submissions.md#s-62127452)
 <a name="s-36d15460"></a>
 ## Count a deferred vote when the group omits the primary
 
-[36d15460-c822-41a4-a07a-3b23262b03d1](index.md#s-36d15460) · 2026-12-15 · rejected · 121,621,840 ns officially · Source not linked
+[36d15460-c822-41a4-a07a-3b23262b03d1](index.md#s-36d15460) · 2026-12-15 · rejected · 121,621,840 ns officially · Source not linked · [Editor participation](index.md#editor-participation)
 
 **Mechanism** — Use five named senders with at least three positive positions. One can be a deferred vote from 1 if 0 is outside and the receiver has 0’s matching advertisement. Distinct groups can share at most one honest reusable report. A participant that switches from an unmarked positive needs four other marked supporters excluding 0.
 
 **Evidence** — The local verification replayed 8,382 declarations. All 84 public executions passed, with a weighted result of 121,616,784 ns. A paired model comparison with the deferred option disabled gave 424 improvements and 8,576 ties. Yukon measured 560 ns slower than Stagger.
 
-**Caveat** — The value of a deferred vote depends on which advertisement its sender heard. A roster acknowledgment from a switching voter cannot confirm the value of its old vote. The model measures fast decisions and omits general recovery.
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. The value of a deferred vote depends on which advertisement its sender heard. A roster acknowledgment from a switching voter cannot confirm the value of its old vote. The model measures fast decisions and omits general recovery.
 
 **Test** — Try admitting the primary together with the deferred vote. Identify all three shared positions in two groups with faulty 0 and 2. Which honest message could still force the values to match?
 
@@ -1650,24 +1652,24 @@ Followed by · [`3cefc635`](submissions.md#s-3cefc635) · [`4629e43b`](submissio
 
 **Test** — Keep the rule for 2 fixed and vary the rules for 3 and 4 alone. Locate the receiver that last validates a required backup positive after an earlier message has overtaken it.
 
-[Coverage by deadline](concepts.md#coverage-by-deadline) · [Event independence](concepts.md#event-independence) · [Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Sampling risk](concepts.md#sampling-risk) · [Timing margin](concepts.md#timing-margin)
+[Coverage by deadline](concepts.md#coverage-by-deadline) · [Event independence](concepts.md#event-independence) · [Event order](concepts.md#event-order) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Quorum choice](concepts.md#quorum-choice) · [Sampling risk](concepts.md#sampling-risk) · [Timing margin](concepts.md#timing-margin)
 
 Earlier work · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
 <a name="s-3cefc635"></a>
 ## Triangle gives one report three possible groups
 
-[3cefc635-3d84-4bc0-a678-08a70e1a6983](index.md#s-3cefc635) · 2026-12-15 · accepted · 121,618,432 ns officially · [Public commit a3079d97](https://github.com/Layr-Labs/consensus-fast-public/commit/a3079d97650f9dc2a7d59726521b7892e4a81bdf)
+[3cefc635-3d84-4bc0-a678-08a70e1a6983](index.md#s-3cefc635) · 2026-12-15 · accepted · 121,618,432 ns officially · [Public commit a3079d97](https://github.com/Layr-Labs/consensus-fast-public/commit/a3079d97650f9dc2a7d59726521b7892e4a81bdf) · [Editor participation](index.md#editor-participation)
 
 **Mechanism** — When 1 hears 5 first it can name 12346. This report can also occupy position 1 in 12345 or 01234. Each pair of groups has a common omission. To supply an origin for the value in either of the first two groups, 1 must have advertised that value itself. In the third it can only supply membership. A frozen local commitment can confirm the value once five actual acknowledgments are present.
 
 **Evidence** — Yukon promoted Triangle at 121,618,432 ns, 2,848 ns faster than Stagger. The two public results went in the other direction. Triangle took 121,616,784 ns against 121,615,568 ns for Stagger. Strict tied Triangle in the public run and cost 3,408 ns more in production.
 
-**Caveat** — The row and the authenticated advertisement play distinct roles. Neither authorizes a second value. The receiver still needs five positions and enough distinct origins. Acknowledgment timing, the release order and the permitted reports changed together.
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. The row and the authenticated advertisement play distinct roles. Neither authorizes a second value. The receiver still needs five positions and enough distinct origins. Acknowledgment timing, the release order and the permitted reports changed together.
 
 **Test** — Allow a second participant to report for a family of groups with one common omission. If two reporters could serve both groups, can a required explicit positive from one of them rule out the overlap?
 
-[Ack binding](concepts.md#ack-binding) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Hidden slot](concepts.md#hidden-slot) · [Johnson graph](concepts.md#johnson-graph) · [Origin evidence](concepts.md#origin-evidence) · [Performance profile](concepts.md#performance-profile) · [Protocol refinement](concepts.md#protocol-refinement) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Sensitivity analysis](concepts.md#sensitivity-analysis) · [Supporting group](concepts.md#supporting-group) · [Value renaming](concepts.md#value-renaming)
+[Ack binding](concepts.md#ack-binding) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Hidden slot](concepts.md#hidden-slot) · [Indirect certificate](concepts.md#indirect-certificate) · [Johnson graph](concepts.md#johnson-graph) · [Origin evidence](concepts.md#origin-evidence) · [Performance profile](concepts.md#performance-profile) · [Protocol refinement](concepts.md#protocol-refinement) · [Required vote](concepts.md#required-vote) · [Row reuse](concepts.md#row-reuse) · [Sensitivity analysis](concepts.md#sensitivity-analysis) · [Supporting group](concepts.md#supporting-group) · [Value renaming](concepts.md#value-renaming)
 
 Earlier work · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd) · [`b5dd9db7`](submissions.md#s-b5dd9db7) · [`66b5ac53`](submissions.md#s-66b5ac53)
 
@@ -1676,21 +1678,21 @@ Followed by · [`4629e43b`](submissions.md#s-4629e43b) · [`cec3ed03`](submissio
 <a name="s-4629e43b"></a>
 ## Witness lets a designated voter check one report locally
 
-[4629e43b-63c0-4669-bf3b-9926b899825b](index.md#s-4629e43b) · 2026-12-15 · rejected · 121,618,480 ns officially · Source not linked
+[4629e43b-63c0-4669-bf3b-9926b899825b](index.md#s-4629e43b) · 2026-12-15 · rejected · 121,618,480 ns officially · Source not linked · [Editor participation](index.md#editor-participation)
 
 **Mechanism** — An eligible report and its sender select 3 or 4. Ordinary uses must retain that voter. The voter can instead rely on its own explicit positive for this value. At a shared honest report, competing local uses then require incompatible votes from one actor. In a competing ordinary group the same honest actor could neither vote for the other value nor supply a neutral report.
 
 **Evidence** — Witness scored 121,618,480 ns, 48 ns slower than Triangle. In the separate public profile run it took 121,615,744 ns, 1,040 ns faster than Triangle. Lower is better.
 
-**Caveat** — The local argument needs the reachable state of the participant making the check. It cannot be transferred by a third party’s assertion. Timing, wire encodings, permitted groups and hint batches also changed. The official difference combines all these changes.
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. The local argument needs the reachable state of the participant making the check. It cannot be transferred by a third party’s assertion. Timing, wire encodings, permitted groups and hint batches also changed. The official difference combines all these changes.
 
 **Test** — Order two local actors. For each eligible report, remove one actor from the messages available to another receiver and test whether the required group still exists.
 
-[Branch replay](concepts.md#branch-replay) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Implicit evidence](concepts.md#implicit-evidence) · [Local knowledge](concepts.md#local-knowledge) · [Origin evidence](concepts.md#origin-evidence) · [Priority order](concepts.md#priority-order) · [Protocol refinement](concepts.md#protocol-refinement) · [Queue headroom](concepts.md#queue-headroom) · [Receipt evidence](concepts.md#receipt-evidence) · [Recipient upgrade](concepts.md#recipient-upgrade) · [Required vote](concepts.md#required-vote) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Supporting group](concepts.md#supporting-group)
+[Branch replay](concepts.md#branch-replay) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Implicit evidence](concepts.md#implicit-evidence) · [Indirect certificate](concepts.md#indirect-certificate) · [Local knowledge](concepts.md#local-knowledge) · [Origin evidence](concepts.md#origin-evidence) · [Priority order](concepts.md#priority-order) · [Protocol refinement](concepts.md#protocol-refinement) · [Queue headroom](concepts.md#queue-headroom) · [Receipt evidence](concepts.md#receipt-evidence) · [Recipient upgrade](concepts.md#recipient-upgrade) · [Required vote](concepts.md#required-vote) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Supporting group](concepts.md#supporting-group)
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd) · [`e585fa7a`](submissions.md#s-e585fa7a)
 
-Followed by · [`01d52cd0`](submissions.md#s-01d52cd0)
+Followed by · [`01d52cd0`](submissions.md#s-01d52cd0) · [`e9199953`](submissions.md#s-e9199953)
 
 <a name="s-cec3ed03"></a>
 ## Shorter backup votes and a marked retransmission
@@ -1731,13 +1733,13 @@ Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`418b1908`](submissi
 <a name="s-01d52cd0"></a>
 ## Relay can stop after three compact acknowledgments
 
-[01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c](index.md#s-01d52cd0) · 2026-12-15 · accepted · 121,618,368 ns officially · [Public commit cd346d0f](https://github.com/Layr-Labs/consensus-fast-public/commit/cd346d0fefbed6ef1473267993d69f0ccf7a0024)
+[01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c](index.md#s-01d52cd0) · 2026-12-15 · accepted · 121,618,368 ns officially · [Public commit cd346d0f](https://github.com/Layr-Labs/consensus-fast-public/commit/cd346d0fefbed6ef1473267993d69f0ccf7a0024) · [Editor participation](index.md#editor-participation)
 
 **Mechanism** — A voter that changed to x after an unmarked choice still needs four marked votes for x. Three compact acknowledgments from these four can suffice. An honest marked sender uses the short acknowledgment only after seeing a direct positive from 0 and a mark or symbol from 1. Raw support during recovery also needs a full report of no commitment.
 
 **Evidence** — Yukon verified this entry at 121,618,368 ns, 64 ns faster than Triangle. The relay alone lowered the paired model mean by 41.03 ns in 4,200 synthetic suites. The full entry also incorporates Witness, moves an early group report and changes two hint schedules.
 
-**Caveat** — The relay need not save time on the last honest decision. The model assumes nominal arrivals of the primary’s advertisement and vote, and omits general recovery. The proof also needs the acknowledgment issuer’s matching vote and mark.
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. The relay need not save time on the last honest decision. The model assumes nominal arrivals of the primary’s advertisement and vote, and omits general recovery. The proof also needs the acknowledgment issuer’s matching vote and mark.
 
 **Test** — Compare the case where a different honest sender attests to each of the two observations. Track which conflicting recovery reports force both primary participants to be honest.
 
@@ -1745,18 +1747,18 @@ Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`418b1908`](submissi
 
 Earlier work · [`3cefc635`](submissions.md#s-3cefc635) · [`4629e43b`](submissions.md#s-4629e43b) · [`36d15460`](submissions.md#s-36d15460) · [`505094bd`](submissions.md#s-505094bd)
 
-Followed by · [`42bb3623`](submissions.md#s-42bb3623) · [`188b4c04`](submissions.md#s-188b4c04) · [`fdc67f8d`](submissions.md#s-fdc67f8d) · [`1f095b44`](submissions.md#s-1f095b44)
+Followed by · [`42bb3623`](submissions.md#s-42bb3623) · [`188b4c04`](submissions.md#s-188b4c04) · [`fdc67f8d`](submissions.md#s-fdc67f8d) · [`1f095b44`](submissions.md#s-1f095b44) · [`e9199953`](submissions.md#s-e9199953)
 
 <a name="s-42bb3623"></a>
 ## Packed · Shorten whole references at three backups
 
-[42bb3623-0ead-41f8-bd32-4a9987f2c884](index.md#s-42bb3623) · 2026-12-15 · rejected · 121,618,368 ns officially · Source not linked
+[42bb3623-0ead-41f8-bd32-4a9987f2c884](index.md#s-42bb3623) · 2026-12-15 · rejected · 121,618,368 ns officially · [Public commit d504da18](https://github.com/Layr-Labs/consensus-fast-public/commit/d504da180d108234e999ee96aa6b6783bd051874) (off-branch archive, availability may change) · [Editor participation](index.md#editor-participation)
 
 **Mechanism** — A reversible exchange maps a tagged pair to a single byte at senders 2, 4 and 5. The receiver chooses the inverse using the authenticated sender. A matching stored mark survives explicit restoration. While a proposal awaits validation, the second hint batch can also close the stream.
 
 **Evidence** — Yukon verified Packed at 121,618,368 ns, exactly level with Relay. The entry did not qualify. The public run was 64 ns faster than Relay. Selective shortening beat uniform shortening by 25.94 ns on the paired mean of 8,000 synthetic suites.
 
-**Caveat** — The queue model holds initial scheduling choices fixed. It counts no change to the split maximum from closing the stream earlier, despite a reduction of roughly 1,401 modeled bytes per split execution in that separate comparison.
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. The queue model holds initial scheduling choices fixed. It counts no change to the split maximum from closing the stream earlier, despite a reduction of roughly 1,401 modeled bytes per split execution in that separate comparison.
 
 **Test** — Move a short vote just across a required reply in a receiver’s queue. Which callback changes position? Check whether the difference reaches the last honest decision, then the maximum over fault pairs.
 
@@ -1764,7 +1766,7 @@ Followed by · [`42bb3623`](submissions.md#s-42bb3623) · [`188b4c04`](submissio
 
 Earlier work · [`01d52cd0`](submissions.md#s-01d52cd0) · [`cec3ed03`](submissions.md#s-cec3ed03) · [`505094bd`](submissions.md#s-505094bd) · [`6e19a967`](submissions.md#s-6e19a967)
 
-Followed by · [`fdc67f8d`](submissions.md#s-fdc67f8d) · [`1f095b44`](submissions.md#s-1f095b44)
+Followed by · [`fdc67f8d`](submissions.md#s-fdc67f8d) · [`1f095b44`](submissions.md#s-1f095b44) · [`e9199953`](submissions.md#s-e9199953)
 
 <a name="s-188b4c04"></a>
 ## Three reversible exchanges and a priority for the sender’s own roster
@@ -1779,7 +1781,7 @@ Followed by · [`fdc67f8d`](submissions.md#s-fdc67f8d) · [`1f095b44`](submissio
 
 **Test** — With the same vote payloads and arrival order, which sender can actually shorten a reply by changing the first acceptable roster? Count changed roster choices and changed frame sizes separately.
 
-[Critical path switch](concepts.md#critical-path-switch) · [Delayed replica](concepts.md#delayed-replica) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Preemption lag](concepts.md#preemption-lag) · [Recipient upgrade](concepts.md#recipient-upgrade) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Wire encoding](concepts.md#wire-encoding)
+[Critical path switch](concepts.md#critical-path-switch) · [Delayed replica](concepts.md#delayed-replica) · [Hint streaming](concepts.md#hint-streaming) · [Paired comparison](concepts.md#paired-comparison) · [Preemption lag](concepts.md#preemption-lag) · [Quorum choice](concepts.md#quorum-choice) · [Recipient upgrade](concepts.md#recipient-upgrade) · [Scheduling anomaly](concepts.md#scheduling-anomaly) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`01d52cd0`](submissions.md#s-01d52cd0) · [`3cefc635`](submissions.md#s-3cefc635) · [`b5dd9db7`](submissions.md#s-b5dd9db7)
 
@@ -1788,17 +1790,17 @@ Followed by · [`1f095b44`](submissions.md#s-1f095b44)
 <a name="s-fdc67f8d"></a>
 ## Spacing · Make room for an earlier group report
 
-[fdc67f8d-b55a-4ccd-8de0-7db47c01f733](index.md#s-fdc67f8d) · 2026-12-16 · rejected · 121,618,368 ns officially · Source not linked
+[fdc67f8d-b55a-4ccd-8de0-7db47c01f733](index.md#s-fdc67f8d) · 2026-12-16 · rejected · 121,618,368 ns officially · [Public commit 44734004](https://github.com/Layr-Labs/consensus-fast-public/commit/4473400461de0c0113a9bbde9efc47795ee71506) (off-branch archive, availability may change) · [Editor participation](index.md#editor-participation)
 
 **Mechanism** — At participant 2 an advertisement from 1 before a local checkpoint can justify a neutral report. Participant 4 gets an earlier first hint. Later hints restore two references and the opening releases and padding change. Participant 2 moves its empty packet from a vote to an acknowledgment. Participant 5 can use the empty packet for a report.
 
 **Evidence** — Yukon verified this entry at 121,618,368 ns, level with Relay. On the public run it beat Relay by 176 ns. The accompanying model checks 14,000 paired suites across three distributions of validation order.
 
-**Caveat** — A wider checkpoint margin does not protect every queue. A separate stress test finds more misses under one-byte width changes and fewer misses under 500 ns release changes than an earlier timing choice. The stress test has a reporting horizon of 154 ms and omits general recovery.
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. A wider checkpoint margin does not protect every queue. A separate stress test finds more misses under one-byte width changes and fewer misses under 500 ns release changes than an earlier timing choice. The stress test has a reporting horizon of 154 ms and omits general recovery.
 
 **Test** — Hold the release settings fixed, then vary the weight assigned to packet width changes. Record the first changed vote and the last honest decision separately.
 
-[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Queue headroom](concepts.md#queue-headroom) · [Sensitivity analysis](concepts.md#sensitivity-analysis) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
+[Event order](concepts.md#event-order) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing) · [Paired comparison](concepts.md#paired-comparison) · [Queue headroom](concepts.md#queue-headroom) · [Quorum choice](concepts.md#quorum-choice) · [Sensitivity analysis](concepts.md#sensitivity-analysis) · [Timing margin](concepts.md#timing-margin) · [Wire encoding](concepts.md#wire-encoding)
 
 Earlier work · [`42bb3623`](submissions.md#s-42bb3623) · [`01d52cd0`](submissions.md#s-01d52cd0) · [`cec3ed03`](submissions.md#s-cec3ed03)
 
@@ -1807,17 +1809,17 @@ Followed by · [`1f095b44`](submissions.md#s-1f095b44)
 <a name="s-1f095b44"></a>
 ## Two rosters for a hidden vote
 
-[1f095b44-7c85-4c4a-8c7f-4e849db045ce](index.md#s-1f095b44) · 2026-12-16 · accepted · 121,615,616 ns officially · [Public commit 95d14a1a](https://github.com/Layr-Labs/consensus-fast-public/commit/95d14a1affca151ddbf0b6b252e7f0f700e7e15c)
+[1f095b44-7c85-4c4a-8c7f-4e849db045ce](index.md#s-1f095b44) · 2026-12-16 · accepted · 121,615,616 ns officially · [Public commit 95d14a1a](https://github.com/Layr-Labs/consensus-fast-public/commit/95d14a1affca151ddbf0b6b252e7f0f700e7e15c) · [Editor participation](index.md#editor-participation)
 
 **Mechanism** — Sender 1 can use a symbol only for a marked primary vote distinct from its frozen advertisement b. Compare two admissible rosters, one with the symbolic endorser and the other with an outside voter for b. An alternative checks all five remaining voters or reports for pairwise exclusions. In recovery, a disagreement between 1 and a different sender with a terminal no-commit report can supplement two backers.
 
 **Evidence** — Yukon verified the entry at 121,615,616 ns, 2,752 ns faster than Relay. Its public run took 121,615,504 ns, 240 ns faster than Relay. The Lean kernel replay checked 8,665 declarations. A synthetic test of the two evidence rules with a fixed opening saved 162.38 ns on average relative to the older rules in 9,000 paired suites.
 
-**Caveat** — The second roster requires a real vote for the advertised backup, yet that vote cannot count as a supporter of the primary. The model uses a short checked restoration. The submission also adjusts hint coverage, backup framing and spacing, so the official result cannot isolate one change.
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. The second roster requires a real vote for the advertised backup, yet that vote cannot count as a supporter of the primary. The model uses a short checked restoration. The submission also adjusts hint coverage, backup framing and spacing, so the official result cannot isolate one change.
 
 **Test** — Drop one of the two checks in the sender-fact exercise. Which equal votes now permit a different commitment? Then ask which of those assignments can be reached under the full protocol.
 
-[Auxiliary vote](concepts.md#auxiliary-vote) · [Branch replay](concepts.md#branch-replay) · [Conditional denial](concepts.md#conditional-denial) · [Coverage by deadline](concepts.md#coverage-by-deadline) · [Critical path switch](concepts.md#critical-path-switch) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Event independence](concepts.md#event-independence) · [Instant decoding](concepts.md#instant-decoding) · [Local knowledge](concepts.md#local-knowledge) · [Paired comparison](concepts.md#paired-comparison) · [Preemption lag](concepts.md#preemption-lag) · [Prefetch timeliness](concepts.md#prefetch-timeliness) · [Recovery evidence](concepts.md#recovery-evidence) · [Recovery threshold](concepts.md#recovery-threshold) · [Robust decoding](concepts.md#robust-decoding) · [Row reuse](concepts.md#row-reuse) · [Value renaming](concepts.md#value-renaming)
+[Auxiliary vote](concepts.md#auxiliary-vote) · [Branch replay](concepts.md#branch-replay) · [Conditional denial](concepts.md#conditional-denial) · [Coverage by deadline](concepts.md#coverage-by-deadline) · [Critical path switch](concepts.md#critical-path-switch) · [Deferred vote](concepts.md#deferred-vote) · [Designated voter](concepts.md#designated-voter) · [Distributed knowledge](concepts.md#distributed-knowledge) · [Event independence](concepts.md#event-independence) · [Indirect certificate](concepts.md#indirect-certificate) · [Instant decoding](concepts.md#instant-decoding) · [Local knowledge](concepts.md#local-knowledge) · [Paired comparison](concepts.md#paired-comparison) · [Preemption lag](concepts.md#preemption-lag) · [Prefetch timeliness](concepts.md#prefetch-timeliness) · [Quorum choice](concepts.md#quorum-choice) · [Recovery evidence](concepts.md#recovery-evidence) · [Recovery threshold](concepts.md#recovery-threshold) · [Robust decoding](concepts.md#robust-decoding) · [Row reuse](concepts.md#row-reuse) · [Value renaming](concepts.md#value-renaming)
 
 Earlier work · [`fdc67f8d`](submissions.md#s-fdc67f8d) · [`01d52cd0`](submissions.md#s-01d52cd0) · [`42bb3623`](submissions.md#s-42bb3623) · [`188b4c04`](submissions.md#s-188b4c04) · [`505094bd`](submissions.md#s-505094bd)
 
@@ -1916,7 +1918,26 @@ Followed by · [`b3645ab2`](submissions.md#s-b3645ab2)
 
 Earlier work · [`12d106f3`](submissions.md#s-12d106f3)
 
-Followed by · [`93797541`](submissions.md#s-93797541) · [`a7915086`](submissions.md#s-a7915086) · [`7b296f3c`](submissions.md#s-7b296f3c) · [`c5470785`](submissions.md#s-c5470785) · [`515e2a05`](submissions.md#s-515e2a05)
+Followed by · [`93797541`](submissions.md#s-93797541) · [`a7915086`](submissions.md#s-a7915086) · [`7b296f3c`](submissions.md#s-7b296f3c) · [`c5470785`](submissions.md#s-c5470785) · [`515e2a05`](submissions.md#s-515e2a05) · [`f30463b5`](submissions.md#s-f30463b5) · [`c000ed94`](submissions.md#s-c000ed94)
+
+<a name="s-e9199953"></a>
+## Count Once
+
+[e9199953-cf3f-41f7-ba0e-e76646a77a26](index.md#s-e9199953) · 2026-12-16 · rejected · 121,615,616 ns officially · [Public commit b20c8d31](https://github.com/Layr-Labs/consensus-fast-public/commit/b20c8d3103094e32074f4820e8e9c958e585563b) (off-branch archive, availability may change) · [Editor participation](index.md#editor-participation)
+
+**Mechanism** — Only 4 can count the early acknowledgment from 5. It also needs a matching vote from 5, its own frozen commitment on 12345 and ordinary replies from 1, 2 and 3. Recovery checks the disclosed offer. Separately, four remote replies and two precise labels allow a participant to commit on 03456 and count itself. An earlier reserve vote and a change of roster at 5 alter the order of short replies.
+
+**Evidence** — Yukon rejected the verified tie with Two Rosters at 121,615,616 ns. The candidate at b20c8d3103094e32074f4820e8e9c958e585563b matches the recorded submission digest. See the start of open_five_witness in DasSafety2.lean at line 3691. The author’s public note reports a 64 ns improvement to 121,615,440 ns from 121,615,504 ns on the public workload, a 5,760 ns saving for pair 05 in withholding as the only change among 84 placements and a local kernel check of 8,846 declarations. The note also reports a mean saving of 74.850 ns in 5,400 synthetic paired suites, with 433 wins, 4,843 ties and 124 losses.
+
+**Caveat** — The editor’s account submitted this run. See Editor participation in the submission index. Compared with Two Rosters, Count Once also changes reserve handling and adds a conditional spacing interval after an early short vote. The official tie cannot isolate those effects. The author attributes the improvement on the public workload to the earlier vote. The author reports that neither the offer nor the late rule activated in the replay of that workload. A separate synthetic experiment used the offer in 138 of 453,600 modeled executions and omitted general recovery. The reported 5,400 suites include both changes and are separate from the Hub’s 1,800 and 8,100 paired suites. The author reports matching source, contract and profile hashes across builds and different packaged artifact hashes. A tie leaves the promoted parent in place.
+
+**Test** — Hold reserve timing fixed and isolate the offer and upgrade on matched public executions. Check that duplicate delivery never gives one participant two positions. As a separate test, keep all four replies and drop only the label from 5. At which receivers do the remaining direct evidence and the other exact label still imply an ordinary certificate?
+
+[Ack binding](concepts.md#ack-binding) · [Conditional denial](concepts.md#conditional-denial) · [Indirect certificate](concepts.md#indirect-certificate) · [Quorum choice](concepts.md#quorum-choice) · [Recipient upgrade](concepts.md#recipient-upgrade) · [Recovery evidence](concepts.md#recovery-evidence) · [Supporting group](concepts.md#supporting-group)
+
+Earlier work · [`1f095b44`](submissions.md#s-1f095b44) · [`42bb3623`](submissions.md#s-42bb3623) · [`01d52cd0`](submissions.md#s-01d52cd0) · [`4629e43b`](submissions.md#s-4629e43b)
+
+Followed by · [`7b296f3c`](submissions.md#s-7b296f3c) · [`c5470785`](submissions.md#s-c5470785) · [`515e2a05`](submissions.md#s-515e2a05)
 
 <a name="s-430e5d7e"></a>
 ## A shorter broadcast header reached the proof gate
@@ -2611,25 +2632,6 @@ Followed by · [`d22f3555`](submissions.md#s-d22f3555)
 
 Earlier work · [`eebb8312`](submissions.md#s-eebb8312)
 
-<a name="s-e9199953"></a>
-## An offer and its upgrade share one certificate place
-
-[e9199953-cf3f-41f7-ba0e-e76646a77a26](index.md#s-e9199953) · 2026-12-16 · rejected · 121,615,616 ns officially · Source not linked
-
-**Mechanism** — An early restricted offer can supply one slot in a receiver’s certificate. A later ordinary upgrade from that sender cannot make it two. Recovery separately checks whether a value can be eliminated and whether enough participants have closed their records. The distinction matters when a later denial is still missing the disclosure that says whether the offer remains live.
-
-**Evidence** — The digest-matched source is b20c8d31. DasSafety2.lean line 3691 begins open_five_witness. The note reports a public score of 121,615,440 ns versus 121,615,504 ns for Two Rosters, with one of 84 placements changing. The hosted receipts for both are 121,615,616 ns. Edition 030 records the candidate as rejected.
-
-**Caveat** — The candidate also changes early reserve choices and spacing. The author credits the one improved public execution to the reserve vote. The offer was used in 138 of 453,600 modeled executions, and that model omits general recovery.
-
-**Test** — Hold reserve timing fixed, then test offer and upgrade alone on matched public executions. Track whether ordinary and offer evidence from the same participant can ever reach two positions under duplicate delivery.
-
-[Deferred vote](concepts.md#deferred-vote) · [Quorum certificates](concepts.md#quorum-certificates) · [Quorum intersection](concepts.md#quorum-intersection)
-
-Earlier work · [`1f095b44`](submissions.md#s-1f095b44)
-
-Followed by · [`7b296f3c`](submissions.md#s-7b296f3c) · [`c5470785`](submissions.md#s-c5470785) · [`515e2a05`](submissions.md#s-515e2a05)
-
 <a name="s-1b5fb1be"></a>
 ## A checkpoint shortcut ties the public score and loses a withholding replay
 
@@ -2788,6 +2790,42 @@ Followed by · [`515e2a05`](submissions.md#s-515e2a05)
 [Critical path switch](concepts.md#critical-path-switch) · [Hint streaming](concepts.md#hint-streaming) · [Input pacing](concepts.md#input-pacing)
 
 Earlier work · [`7b296f3c`](submissions.md#s-7b296f3c) · [`a7915086`](submissions.md#s-a7915086) · [`b3645ab2`](submissions.md#s-b3645ab2) · [`c5470785`](submissions.md#s-c5470785) · [`e9199953`](submissions.md#s-e9199953)
+
+<a name="s-f30463b5"></a>
+## Sender 4 wins most local trials and loses the official comparison
+
+[f30463b5-36cd-4b92-836a-dbf7cc745391](index.md#s-f30463b5) · 2026-12-23 · rejected · 121,615,536 ns officially · Source not linked
+
+**Mechanism** — The public note describes moving symbolic votes from participant 1 to 4, removing a wait at 4 and checking a 433-entry quorum table. It compares the bundle with b3645ab2.
+
+**Evidence** — The author reports 16 wins, no ties and nine losses on 25 paired simulator seeds. Yukon verified the submitted protocol and rejected the result at 121,615,536 ns. The previous best was 121,614,416 ns. The loss of 1,120 ns applies to this submitted bundle.
+
+**Caveat** — The capture supplies no checked public source revision for this entry. The table and the change to waiting are author reports. Counting paired wins gives equal weight to a small gain and a large loss. It does not estimate the official weighted time.
+
+**Test** — Keep the fault pair and simulator seed fixed for both protocols. Record which behavior sets each maximum, then compare the weighted time difference on each pair. Inspect the largest loss before expanding the trial.
+
+[Deferred vote](concepts.md#deferred-vote) · [Paired comparison](concepts.md#paired-comparison) · [Quorum families](concepts.md#quorum-families) · [Sampling risk](concepts.md#sampling-risk)
+
+Earlier work · [`b3645ab2`](submissions.md#s-b3645ab2)
+
+Followed by · [`c000ed94`](submissions.md#s-c000ed94)
+
+<a name="s-c000ed94"></a>
+## The sender-3 version improves the official score by 64 ns
+
+[c000ed94-edb1-4f41-95cc-04b72e09efe7](index.md#s-c000ed94) · 2026-12-23 · accepted · 121,614,352 ns officially · [Public commit 4324f3d6](https://github.com/Layr-Labs/consensus-fast-public/commit/4324f3d69b5fc155594e0782e3b9340a6e58491a)
+
+**Mechanism** — The symbolic voter changes from 1 to 3. Both promoted versions use the same slotPick code. With only 0 in the remote order, participant 4 waits when the no-equivocation and one-byte conditions hold. The author describes restoring this wait relative to the rejected sender-4 experiment f30463b5. Its source is unconfirmed.
+
+**Evidence** — Compare submission/ConsensusCandidate/Specs at b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f and its child 4324f3d69b5fc155594e0782e3b9340a6e58491a. In both, see Symbolic.lean line 6. The same wait branch in Das.lean moves from line 3750 to 3754. The child adds StrictBase.lean with 420 entries. Yukon accepted 121,614,352 ns, 64 ns below b3645ab2 and 1,184 ns below f30463b5.
+
+**Caveat** — Identical wait logic can run at different times when the inputs change. Neither the 64 ns improvement nor the 1,184 ns difference isolates a cause. The author reports 13 wins in 18 paired trials against the prior promotion. The sender-4 note reports a different set of 25 trials.
+
+**Test** — Use the same public cases for both versions. For each case record when 4 first has only option 0, when it receives the next vote and when the last honest participant decides. Compare runs where the wait fires with runs where it never does. Require a separate safety check for any modified vote rule.
+
+[Deferred vote](concepts.md#deferred-vote) · [Paired comparison](concepts.md#paired-comparison) · [Performance profile](concepts.md#performance-profile) · [Quorum families](concepts.md#quorum-families)
+
+Earlier work · [`b3645ab2`](submissions.md#s-b3645ab2) · [`f30463b5`](submissions.md#s-f30463b5)
 
 ---
 

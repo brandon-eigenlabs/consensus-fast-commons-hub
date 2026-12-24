@@ -4950,5 +4950,110 @@
     "relevance": "Ask whether the proof seen at 6 would still convince 5. To make an ordinary acknowledgment available there, require an authenticated send from 3 to 5 or prove a separate rule for that transfer.",
     "limitation": "The example concerns a vector of message authentication codes in chain replication. ConsensusFast supplies authenticated direct deliveries. An eligibility rule for the preliminary packet and the receiver’s own commitment still have to be proved separately.",
     "checked": "2026-12-15"
+  },
+  {
+    "id": "mysticeti",
+    "title": "Mysticeti: Reaching the Latency Limits with Uncertified DAGs",
+    "authors": [
+      "Kushal Babel",
+      "Andrey Chursin",
+      "George Danezis",
+      "Anastasios Kichidis",
+      "Lefteris Kokoris-Kogias",
+      "Arun Koshy",
+      "Alberto Sonnino",
+      "Mingwei Tian"
+    ],
+    "year": 2025,
+    "venue": "Network and Distributed System Security Symposium (NDSS) 2025",
+    "doi": "10.14722/ndss.2025.240929",
+    "url": "https://www.ndss-symposium.org/wp-content/uploads/2025-929-paper.pdf#page=7",
+    "locator": "§III-D, Algorithm 1 lines 24–26 and 39–42 and Algorithm 3 lines 21–32 on p. 7. See §V-A, Lemmas 3–5 on p. 11.",
+    "concepts": [
+      "indirect-certificate",
+      "quorum-certificates",
+      "binding",
+      "fast-path"
+    ],
+    "result": "A later committed block can settle an earlier undecided slot. The indirect rule checks whether a block certifying the earlier proposal lies on a path to the chosen anchor. Quorum support and a rule fixing which proposal a validator supports prevent two different proposals for the same slot from both being certified.",
+    "relevance": "For a late commitment, identify the earlier ordinary witness and prove its value. A genuine acknowledgment for 02346 can name a different roster from the one that the receiver freezes. The proof must explain what ties the two values together.",
+    "limitation": "Mysticeti uses a directed acyclic graph, ordered proposer slots and validated links. ConsensusFast gives a receiver authenticated messages. There is no traversable graph behind a bare acknowledgment, and no rule here for skipping a silent sender.",
+    "checked": "2026-12-24"
+  },
+  {
+    "id": "atlas-fast",
+    "title": "State-Machine Replication for Planet-Scale Systems",
+    "authors": [
+      "Vitor Enes",
+      "Carlos Baquero",
+      "Tuanir França Rezende",
+      "Alexey Gotsman",
+      "Matthieu Perrin",
+      "Pierre Sutra"
+    ],
+    "year": 2020,
+    "venue": "ACM EuroSys 2020",
+    "doi": "10.1145/3342195.3387543",
+    "url": "https://vitorenes.org/publication/enes-atlas/enes-atlas.pdf#page=6",
+    "locator": "Proceedings, pp. 1–15. See Figure 2 and Property 2 in §3.2.5 on PDF p. 6, then §3.2.6 and Algorithm 2 lines 44–52 on p. 7.",
+    "concepts": [
+      "indirect-certificate",
+      "retained-evidence",
+      "recovery-evidence",
+      "quorum-intersection"
+    ],
+    "result": "Atlas allows the fast replies to differ if every reported command dependency appears in at least f replies. Each reply also includes the coordinator’s initial dependencies. Property 2 recovers the union from any floor(n/2) other members of that fast quorum. Recovery distinguishes an explicit response from the original coordinator from its absence.",
+    "relevance": "Track which fact any surviving overlap must contain. At seven participants the two quorums of five can overlap in just three places. Remove two of those places and ask whether the survivor supplies an explicit positive, a constrained report or only a name.",
+    "limitation": "Atlas assumes crash failures. With Byzantine behavior a faulty sender may tell two recipients different things. A set union and a count of overlapping names alone cannot identify the value of an acknowledgment.",
+    "checked": "2026-12-24"
+  },
+  {
+    "id": "adaptive-bqs",
+    "title": "Exploring Adaptive Byzantine Quorum Systems to Improve Latency in the WAN",
+    "authors": [
+      "Linus Gnan",
+      "Rüdiger Kapitza",
+      "Christian Berger"
+    ],
+    "year": 2026,
+    "venue": "arXiv preprint 2609.39715v1",
+    "doi": "10.48550/arXiv.2609.39715",
+    "url": "https://arxiv.org/pdf/2609.39715v1#page=8",
+    "locator": "Version 1, §4, Problem 3 on pp. 7–8 and Table 1 on p. 8. See §5.5 and Figure 7 on p. 13.",
+    "concepts": [
+      "quorum-choice",
+      "indirect-certificate",
+      "quorum-families",
+      "retained-evidence",
+      "progress-estimation"
+    ],
+    "result": "The design keeps the quorum rules that governed each past decision. Checking old signers under a new configuration can reject a genuine proof or admit an insufficient one. In a simulation with 16 replicas and three faults tolerated, a two-step pattern reduced latency at the leader relative to the threshold baseline while some clients waited longer.",
+    "relevance": "Keep the label that the signer actually acknowledged when checking an earlier commitment. Then measure when each receiving participant can act. An earlier sender completion may still leave another receiver waiting for an interpretable acknowledgment.",
+    "limitation": "This preprint studies reconfiguration, signed evidence and a simulated wide-area deployment. The seven-member challenge has a fixed committee. Distinct labels there describe different evidence within one execution, without any view change.",
+    "checked": "2026-12-24"
+  },
+  {
+    "id": "wan-change",
+    "title": "When and How to Change Quorums on Wide Area Networks",
+    "authors": [
+      "Michael G. Merideth",
+      "Florian Oprea",
+      "Michael K. Reiter"
+    ],
+    "year": 2009,
+    "venue": "IEEE International Symposium on Reliable Distributed Systems (SRDS) 2009",
+    "doi": "10.1109/SRDS.2009.35",
+    "url": "https://reitermk.github.io/papers/2009/SRDS.pdf#page=4",
+    "locator": "Proceedings, pp. 12–21. See §IV-B–C, Figures 2–3 on p. 15 (PDF p. 4), and Figure 4 with Table I on p. 16 (PDF p. 5).",
+    "concepts": [
+      "quorum-choice",
+      "event-order",
+      "paired-comparison",
+      "sensitivity-analysis"
+    ],
+    "result": "Clients that repeatedly choose the quorum with the lowest estimated response time can shift traffic together. The authors compare this policy with moving only part of the access probability at each step. Their grid experiment shows why both load and the cost of making the choice matter.",
+    "relevance": "Try two locally valid rosters at the same sender. Change only the reply selected there, then measure the packet that blocks the last receiver. Separately vary the timing of a competing short vote.",
+    "limitation": "The clients adapt across requests using response-time histories. A single ConsensusFast instance has no such measurements. Only observed and validated local events can select a protocol action. The grid experiment supplies a comparison method, without predicting the sign of the timing change.",
+    "checked": "2026-12-24"
   }
 ]

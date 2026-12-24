@@ -4,7 +4,7 @@ title: "Sensitivity analysis"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["interference-budget"]
+cites: ["interference-budget", "wan-change"]
 submissions: []
 relations:
   - { rel: derives-from, target: concepts.md }
@@ -58,6 +58,7 @@ Compare equal weight per control with equal weight per family. At what share of 
 ## Papers
 
 - [Robust Priority Assignment for Fixed Priority Real-Time Systems](../papers.md#interference-budget) · [Earlier note](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/9b80fcafcded462e7a1e9a39b786ff2a70704a46/papers/interference-budget.md) (2007)
+- [When and How to Change Quorums on Wide Area Networks](../papers/wan-change.md) (2009)
 
 ## Nearby concepts
 

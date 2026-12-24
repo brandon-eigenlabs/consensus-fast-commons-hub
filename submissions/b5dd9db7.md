@@ -83,7 +83,7 @@ The extracted protocol finished all 84 public executions at a weighted 121,615,5
 
 ## Limits
 
-The controls change multiple settings. The public score favors extra packing by 64 ns. That design lost more than three times as often on paired synthetic workloads against their common parent.
+The editor’s account submitted this run. See Editor participation in the submission index. The controls change multiple settings. The public score favors extra packing by 64 ns. That design lost more than three times as often on paired synthetic workloads against their common parent.
 
 ## Next test
 

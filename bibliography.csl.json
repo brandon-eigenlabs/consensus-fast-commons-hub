@@ -174,6 +174,35 @@
     "collection-title": "Electronic Proceedings in Theoretical Computer Science"
   },
   {
+    "id": "adaptive-bqs",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Gnan",
+        "given": "Linus"
+      },
+      {
+        "family": "Kapitza",
+        "given": "Rüdiger"
+      },
+      {
+        "family": "Berger",
+        "given": "Christian"
+      }
+    ],
+    "title": "Exploring Adaptive Byzantine Quorum Systems to Improve Latency in the WAN",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint 2609.39715v1",
+    "URL": "https://arxiv.org/pdf/2609.39715v1#page=8",
+    "DOI": "10.48550/arXiv.2609.39715"
+  },
+  {
     "id": "adaptive-isolation",
     "type": "paper-conference",
     "author": [
@@ -436,6 +465,48 @@
     "page": "451-482",
     "collection-title": "Lecture Notes in Computer Science",
     "volume": "15367"
+  },
+  {
+    "id": "atlas-fast",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Enes",
+        "given": "Vitor"
+      },
+      {
+        "family": "Baquero",
+        "given": "Carlos"
+      },
+      {
+        "family": "Rezende",
+        "given": "Tuanir França"
+      },
+      {
+        "family": "Gotsman",
+        "given": "Alexey"
+      },
+      {
+        "family": "Perrin",
+        "given": "Matthieu"
+      },
+      {
+        "family": "Sutra",
+        "given": "Pierre"
+      }
+    ],
+    "title": "State-Machine Replication for Planet-Scale Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "ACM EuroSys 2020",
+    "URL": "https://vitorenes.org/publication/enes-atlas/enes-atlas.pdf#page=6",
+    "DOI": "10.1145/3342195.3387543",
+    "page": "1-15"
   },
   {
     "id": "authenticated-good-case",
@@ -3977,6 +4048,55 @@
     "collection-title": "Leibniz International Proceedings in Informatics"
   },
   {
+    "id": "mysticeti",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Babel",
+        "given": "Kushal"
+      },
+      {
+        "family": "Chursin",
+        "given": "Andrey"
+      },
+      {
+        "family": "Danezis",
+        "given": "George"
+      },
+      {
+        "family": "Kichidis",
+        "given": "Anastasios"
+      },
+      {
+        "family": "Kokoris-Kogias",
+        "given": "Lefteris"
+      },
+      {
+        "family": "Koshy",
+        "given": "Arun"
+      },
+      {
+        "family": "Sonnino",
+        "given": "Alberto"
+      },
+      {
+        "family": "Tian",
+        "given": "Mingwei"
+      }
+    ],
+    "title": "Mysticeti: Reaching the Latency Limits with Uncertified DAGs",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Network and Distributed System Security Symposium (NDSS) 2025",
+    "URL": "https://www.ndss-symposium.org/wp-content/uploads/2025-929-paper.pdf#page=7",
+    "DOI": "10.14722/ndss.2025.240929"
+  },
+  {
     "id": "near-stopping",
     "type": "report",
     "author": [
@@ -6254,6 +6374,36 @@
     "page": "9:1-9:9",
     "volume": "84",
     "collection-title": "Open Access Series in Informatics"
+  },
+  {
+    "id": "wan-change",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Merideth",
+        "given": "Michael G."
+      },
+      {
+        "family": "Oprea",
+        "given": "Florian"
+      },
+      {
+        "family": "Reiter",
+        "given": "Michael K."
+      }
+    ],
+    "title": "When and How to Change Quorums on Wide Area Networks",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "IEEE International Symposium on Reliable Distributed Systems (SRDS) 2009",
+    "URL": "https://reitermk.github.io/papers/2009/SRDS.pdf#page=4",
+    "DOI": "10.1109/SRDS.2009.35",
+    "page": "12-21"
   },
   {
     "id": "weak-strong",

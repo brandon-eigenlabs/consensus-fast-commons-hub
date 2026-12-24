@@ -23,7 +23,9 @@ relations:
   - { rel: related, target: concepts/scheduling-anomaly.md }
   - { rel: related, target: concepts/performance-profile.md }
   - { rel: related, target: concepts/queue-headroom.md }
+  - { rel: related, target: concepts/quorum-choice.md }
   - { rel: motivates, target: leads/callback-crossover.md }
+  - { rel: motivates, target: leads/last-receiver.md }
   - { rel: related, target: negatives/spacing-cost.md }
 ---
 
@@ -42,6 +44,7 @@ The first receiver saves 40,000 ns. Why does the last completion move by only 9,
 ## Questions to investigate
 
 - [How much spacing actually reverses a pair of replies?](../leads/callback-crossover.md)
+- [Can changing one byte help a receiver that lacks a vote?](../leads/last-receiver.md)
 
 ## Counterexamples and limits
 
@@ -64,4 +67,4 @@ The first receiver saves 40,000 ns. Why does the last completion move by only 9,
 
 ## Nearby concepts
 
-[Causal paths](../concepts/causal-paths.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Performance profile](../concepts/performance-profile.md) · [Queue headroom](../concepts/queue-headroom.md)
+[Causal paths](../concepts/causal-paths.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Performance profile](../concepts/performance-profile.md) · [Queue headroom](../concepts/queue-headroom.md) · [Choosing among valid quorums](../concepts/quorum-choice.md)

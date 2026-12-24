@@ -4,6 +4,17 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 033 · Which acknowledgment fixes the value?
+
+- [Compare the three new outcomes](frontier-now.md). One took 1,120 ns longer and one took 64 ns less than the same previous best. A third tied the promoted time and was rejected. The dates, baselines and trial counts matter.
+- [Choose the receiver, two roster labels and up to two faults](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/033/#anchors). Why does a receiver sometimes need a particular label from just one of the four senders?
+- [Try to break the inference](anchors.md#cases). Then [change a byte at the sender](anchors.md#order) without changing its packet length. Compare [six earlier notes](anchors.md#notes) and four related papers.
+- The editor checked the four new DOI records against Crossref or DataCite on December 24, comparing the identifier, title, year and author count. The Two Rosters study also names the shared account.
+- The editor queried all 190 [declarations](data/declarations.json) twice on December 24, from 16:04:09 to 16:09:50 UTC and from 19:04:08 to 19:09:41 UTC. In both checks all 190 matched the captured records, including the 188 retained from earlier editions. The query times differ from the standings capture.
+- [Measure when the last participant can count itself](late-clock.md#timing) and [repeat the timing and Lean checks](late-clock.md#repeat).
+- [Count Once](submissions.md#s-e9199953) tied Two Rosters at 121,615,616 ns and was rejected. Both candidates and the four parents linked from the Count Once study are among the [16 submissions from the editor’s account](index.md#editor-participation). The editor rechecked the study formerly titled “An offer and its upgrade share one certificate place” against its public note and revision. The [triage record](data/submission-triage.json) keeps its original disposition from edition 031. The offer saw little use, just 138 of 453,600 modeled executions according to the note. The editor rebuilt the Lean targets and checked all 96 [delivery orders](late-clock.md#audit) for this edition.
+- The [ledger](index.md) covered 382 submissions through 16:00 UTC on 24 December 2026. The leader at capture was [c000ed94](index.md#s-c000ed94) at 121,614,352 ns.
+
 ## Edition 032 · Two replies from one sender
 
 - [Change the recipient and the order of delivery](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/032/#upgrades). A preliminary reply can help 6 before the ordinary acknowledgment reaches 5. How many signers can each count?

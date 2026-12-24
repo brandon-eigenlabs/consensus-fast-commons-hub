@@ -4,7 +4,7 @@ title: "Retaining evidence across stages"
 role: concept
 status: verified
 licence: LicenseRef-No-Additional-Grant
-cites: ["it-hotstuff", "fast-tendermint-repairs", "bolt-dumbo", "holistic-verification", "fast-paxos", "abstract-bft", "aspen", "cheap-paxos", "qpack", "shared-cache"]
+cites: ["it-hotstuff", "fast-tendermint-repairs", "bolt-dumbo", "holistic-verification", "fast-paxos", "abstract-bft", "aspen", "cheap-paxos", "qpack", "shared-cache", "atlas-fast", "adaptive-bqs"]
 submissions: []
 report-sections: ["related experiments-recovery.md#part-witnesses"]
 relations:
@@ -33,6 +33,7 @@ relations:
   - { rel: motivates, target: leads/local-signer.md }
   - { rel: motivates, target: leads/recover-six-from-five.md }
   - { rel: motivates, target: leads/send-after-return.md }
+  - { rel: motivates, target: leads/one-anchor.md }
   - { rel: related, target: negatives/uncorrected-switch.md }
   - { rel: related, target: negatives/five-report-split.md }
   - { rel: related, target: negatives/omit-voter.md }
