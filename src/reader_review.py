@@ -17,7 +17,28 @@ def submission_reviews(get, edition):
     assert archive.keys() <= public.keys()
     assert all(re.fullmatch('[0-9]{3}', tag) and int(tag) < edition for tag in archive.values())
     logs = {}
-    for row in get('data/unaccepted.json')['rows']:
+    outcomes = get('data/unaccepted.json')
+    by_id = {}
+    if edition >= 33:
+        credits = get('data/submission-credits.json')
+        assert credits['schema'] == 'yukon-commons-submission-credits/1'
+        assert all(credits[k] == outcomes[k] for k in ('challenge', 'captured_at', 'licence', 'rights_notice'))
+        ids = {r['submission_id'] for r in outcomes['rows']}
+        assert ids == {k for k, v in public.items() if v['status'] != 'accepted'}
+        assert ids == {r['submission_id'] for r in credits['rows']}
+        assert len(ids) == len(credits['rows']) == len(outcomes['rows'])
+        for row in credits['rows']:
+            key = row['submission_id']
+            assert public[key]['status'] == row['status']
+            by_id[key] = {k: row[k] for k in ('submitted_by', 'coauthors')}
+        accepted = reviews['accepted_credits']
+        assert accepted.keys() == public.keys() - ids
+        by_id.update(accepted)
+        for credit in by_id.values():
+            assert set(credit) == {'submitted_by', 'coauthors'} and isinstance(credit['coauthors'], list)
+            for handle in [credit['submitted_by'], *credit['coauthors']]:
+                assert handle is None or re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9-]{0,38}', handle)
+    for row in outcomes['rows']:
         if 'run_url' not in row:
             continue
         key = row['submission_id']
@@ -25,4 +46,4 @@ def submission_reviews(get, edition):
         url = row['run_url']
         assert re.fullmatch(r'https://github\.com/Layr-Labs/consensus-fast-public/actions/runs/[0-9]+', url)
         logs[key] = dict(url=url, reviewed='failure_excerpt' in row)
-    return dict(rows=summaries, archives=archive, logs=logs, dispositions=reviews['dispositions'])
+    return dict(credits=by_id, rows=summaries, archives=archive, logs=logs, dispositions=reviews['dispositions'])

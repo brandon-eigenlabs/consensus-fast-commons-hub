@@ -1,6 +1,8 @@
 """Create the standalone reader from a pair of already verified tags, without network access."""
 import json,sys,os,re,hashlib,subprocess
 from pathlib import Path
+if not __debug__:
+ raise RuntimeError('Reader validation requires Python assertions')
 here=Path(__file__).resolve().parent
 repo=Path(os.environ.get("HUB",here.parent)).resolve()
 ed=int(sys.argv[1]);code=f'{ed:03}';wiki=f'wiki-{code}';store='edition-'+code
@@ -98,6 +100,33 @@ if ed>=13:
 if ed>=31:
  from reader_review import submission_reviews
  d['submissionReviews']=submission_reviews(get,ed)
+if ed>=33:
+ assert {'mysticeti','atlas-fast','wan-change','adaptive-bqs'}<={p['id'] for p in research}
+ assert {'one-anchor','last-receiver'}<={q['id'] for q in leads}
+ assert {'indirect-certificate','quorum-choice'}<=set(topics)
+ assert {'anchors.md','anchors.json','late-clock.md','late-clock.json'}<=set(members)
+ def anchorsdata(record):
+     f=record['facts']
+     assert len(f['exercise']['profiles'])==75
+     assert all(len(p['rows'])==22 for p in f['exercise']['profiles'])
+     assert f['audit']['counts']['twoLabelGaps']==5 and f['audit']['counts']['maskRows']==1650
+     assert len(f['fifth']['rows'])==396 and f['fifth']['summary']['localGaps']==18
+     assert len(f['labels']['choices'])==6 and sum(r['count']for r in f['labels']['orders'])==120
+     assert set(record['sources'])=={'exercise.py','fifth.py','labels.py','audit.py','reproduce.py'}
+     for item in record['sources'].values():
+         assert hashlib.sha256(item['text'].encode()).hexdigest()==item['sha256']
+     canonical=json.dumps(record,sort_keys=True,separators=(',',':')).encode()
+     assert hashlib.sha256(canonical).hexdigest()=='7da63c9254e617cfadb913aea7e36746125733e6578473fe82fac15d40cbe8cf'
+     return f
+ d['anchors']=anchorsdata(get('anchors.json'))
+ clock=get('late-clock.json')
+ clock_bytes=json.dumps(clock,sort_keys=True,separators=(',',':')).encode()
+ assert hashlib.sha256(clock_bytes).hexdigest()=='6105ba3728473d6181d9aea310715aa1110040beb099e05c950a7ab2ff2fcc2a'
+ for group,required in [('lean',{'run.sh','sources.sha256','AuditDelivery.lean','Axioms35.lean','Axioms.log'}),('timing',{'run.sh','candidate.py','rigidorder.h','test.cpp','verify.py','tables.sha256'})]:
+     assert required<=set(clock[group])
+     for filename,item in clock[group].items():
+         assert re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]*',filename)
+         assert hashlib.sha256(item['text'].encode()).hexdigest()==item['sha256']
 if ed>=32:
  assert {'vantage','sailfish','basil','bchain'}<={p['id'] for p in research}
  assert {'upgrades.md','upgrades.json','restricted-reply.md'}<=set(members)
@@ -408,6 +437,7 @@ def reader_asset(name):
  if ed<29:text=re.sub(r'/[*]cover-wrap-029[*]/.*?/[*]end-cover-wrap-029[*]/\n','',text,flags=re.S)
  if ed<29 and name=='library.js':text=re.sub(r'/[*]earlier-papers[*]/.*?/[*]end-earlier-papers[*]/',lambda m:"data.inventory?link(wiki+'papers/'+r.id+'.md','Wiki entry ↗'):''",text,flags=re.S)
  if ed<26 and name=='library.js':text=re.sub(r'/[*]archived-studies[*]/.*?/[*]end-archived-studies[*]/',lambda m:'const link = (url,label) => /^(https:\\/\\/|#)/.test(url) ? \'<a href="\' + esc(url) + \'">\' + esc(label) + \'</a>\' : esc(label);',text,flags=re.S)
+ if ed<33:text=re.sub(r'/[*]anchors-lab[*]/.*?/[*]end-anchors-lab[*]/','',text,flags=re.S)
  if ed<32:text=re.sub(r'/[*]upgrades-lab[*]/.*?/[*]end-upgrades-lab[*]/','',text,flags=re.S)
  if ed<31:text=re.sub(r'/[*]replay-lab[*]/.*?/[*]end-replay-lab[*]/','',text,flags=re.S)
  if ed<30:text=re.sub(r'/[*]crossover-lab[*]/.*?/[*]end-crossover-lab[*]/','',text,flags=re.S)

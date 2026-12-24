@@ -39,7 +39,7 @@ const record = (kind,id,fields,sub) => {
  rec.search = norm([key,rtype(rec),...Object.values(fields).flat().filter(Boolean),...rec.concepts.map(tname)].join(' '));
  index.set(key,rec);
 };
-const latest = data.submissions.slice().reverse();
+const latest = data.submissions.map(s => ({...s,...(data.submissionReviews?.credits?.[s.id] || {})})).reverse();
 const promotions = data.submissions.filter(s => s.promotion === 'promoted' && s.official_ns != null);
 const best = promotions.reduce((a,b) => a.official_ns <= b.official_ns ? a : b);
 for (const s of latest.filter(s => studies.has(s.id))) record('s',short(s.id),{...s,...studies.get(s.id),study:true},short(s.id));
@@ -213,7 +213,186 @@ function bindLab() {
  both.value=position([0,1]);other.value=position(examples.one);draw();
 }
 // Bits 0 through 6 name voters. The two fault sets are ordered and may overlap.
-/*upgrades-lab*/function upgradesLab(){
+/*anchors-lab*/function anchorsLab(){
+ return '<div class="eyebrow">Interactive · Late commitment</div>'+
+ '<h1>Which reply binds the value?</h1>'+
+ '<p class="lede">Four replies have arrived. Before committing as the fifth member, can the receiver show that an ordinary group already supports x?</p>'+
+ '<section class="bench anbox" aria-labelledby="anheading">'+
+ '<h2 id="anheading">Change the labels on two replies</h2>'+
+ '<p>Each label names five participants. Hide a label to keep the reply and ignore the roster.</p>'+
+ '<div class="anpresets" role="group" aria-label="Examples"><button id="anconflict">Both omit 4</button><button id="anone">Use 6’s label alone</button><button id="andesignated">Let 3 decide</button><button id="anoriginal">Original check</button></div>'+
+ '<div class="aninputs">'+
+ '<label>Receiver<select id="anreceiver"><option>0</option><option>3</option><option>4</option></select></label>'+
+ '<label><span id="anfromA">Label from 5</span><select id="anfirst"></select></label>'+
+ '<label><span id="anfromB">Label from 6</span><select id="ansecond"></select></label>'+
+ '<label>Faulty parties<select id="anbad"></select></label></div>'+
+ '<div id="anmatrix"></div>'+
+ '<p class="annote anlegend"><span><b>V</b> Known vote for x</span><span><b>×</b> Faulty</span><span><b>●</b> Other member</span><span><b>–</b> Outside</span></p>'+
+ '<div id="anresult" class="anout" role="status" aria-live="polite" aria-atomic="true"></div>'+
+ '<div class="anbarhead"><h3>Across all 22 fault sets</h3><button id="anfind">Show a gap</button></div>'+
+ '<div id="anstrip" aria-hidden="true"></div>'+
+ '<p id="anstats" class="annote"></p>'+
+ '<details><summary>Which facts does the receiver have?</summary>'+
+ '<p>The other two acknowledgments remain in place. The receiver has a genuine vote for x, the primary advertisement, matching votes from 0 and 3, and local validation of x. Participant 5 sent a report naming 02356, and 6 sent one naming 03456. Each has a fixed roster even if the sender later acknowledges a different group.</p>'+
+ '<p>A genuine reply with one of these four labels implies an ordinary certificate. Each label contains 0, omits 1 and differs from the late group 03456. That excludes a switch, a double check and another late commitment. A genuine voter for x in the ordinary roster pins its value to x.</p>'+
+ '<p>The fault set is visible only to the reader. The receiver must be able to act in every compatible case. An inconsistent row cannot arise under these assumptions. A gap means this test leaves the value unresolved.</p></details></section>'+
+ '<section class="bench anbox" aria-labelledby="anfifth"><h2 id="anfifth">Does the fifth commitment matter?</h2>'+
+ '<p>For this separate check, assume every genuine signer kept in the group commits to x. A faulty participant or one without that commitment may later deny x. Five denials can rule it out.</p>'+
+ '<div class="ancutinputs"><label>Omit a commitment<select id="anmissing"></select></label><p id="anwith" class="annote"></p></div>'+
+ '<div id="ancut" class="anout" role="status" aria-live="polite" aria-atomic="true"></div>'+
+ '<p class="annote">The receiver and faults follow the example above. Only an actual commitment counts. A local vote alone leaves the same gap as omitting the local state.</p></section>'+
+ '<section class="bench anbox" aria-labelledby="anbyte"><h2 id="anbyte">One byte, three possible replies</h2>'+
+ '<p>Receiver 4 still lacks 2’s vote. At 5, deliver its own report first, then records from 4, 6, 0, 3 and 2. On the last arrival 5 can choose among three valid groups. Each reply costs one payload byte.</p>'+
+ '<div class="anbyteform"><label>What reaches 6 late?<select id="andelayed"><option value="4">Vote from 4</option><option value="5">Report from 5</option></select></label>'+
+ '<div><span class="anlabel" id="anpick">Reply selected by 5</span><div id="ancodes" role="group" aria-labelledby="anpick"></div></div></div>'+
+ '<div id="anbyteout" class="anout" role="status" aria-live="polite" aria-atomic="true"></div>'+
+ '<button id="antry">Test this pair above ↑</button><p id="anorders" class="annote"></p></section>'+
+ '<p>Read '+link(wiki+'anchors.md#labels','why a label matters')+', '+link(wiki+'anchors.md#cases','try the counterexamples')+' or '+link(wiki+'anchors.md#order','trace the one-byte choices')+'. Compare the '+link(wiki+'late-clock.md#timing','timing experiment')+'.</p>'+
+ '<p class="anend">These checks compare evidence in a finite model. Reachable schedules, agreement and termination still need separate proofs. '+link(base+'anchors.json','Download the scripts and tables')+' or '+link(wiki+'anchors.md#repeat','repeat the checks')+'.</p>'+
+ menu([route('#q/one-anchor','Which acknowledgment needs its exact roster?','Test a single label when its sender is faulty.'),
+       route('#q/last-receiver','Can one byte help the last receiver?','Compare replies of equal length.'),
+       route('#c/indirect-certificate','What does an earlier certificate prove?','Separate two rosters with a common value.'),
+       route('#c/quorum-choice','Which valid group should the sender choose?','Trace the effect on a different participant.')]);
+}
+function bindAnchors(){
+ const e=k=>document.getElementById('an'+k);
+ const f=data.anchors,ex=f.exercise,digits=a=>a.join(''),names=a=>a.join(', ')||'none';
+ const options=vals=>vals.map(([v,s])=>'<option value="'+esc(v)+'">'+esc(s)+'</option>').join('');
+ const labelOptions=options([...ex.labels.map(q=>[q,q]),['-','Hidden']]);
+ e('first').innerHTML=e('second').innerHTML=labelOptions;
+ const j=()=>Number(e('receiver').value);
+ const pair=()=>[e('first').value,e('second').value];
+ const profile=()=>ex.profiles.find(p=>p.receiver===j()&&p.labels.join()===pair().join());
+ const current=p=>p.rows.find(r=>digits(r.bad)===e('bad').value);
+ const show=(target,state,title,detail)=>{
+   target.className='anout '+state;
+   target.innerHTML='<strong>'+esc(title)+'</strong><p>'+esc(detail)+'</p>';
+ };
+ function roster(p,r){
+   const sender=ex.slotSenders[j()],people=[0,1,2,3,4,5,6];
+   const lines=[['Local group',ex.late,null],...p.labels.map((q,i)=>['From '+sender[i],q,sender[i]])];
+   const head=people.map(i=>'<th scope="col">'+i+'</th>').join('');
+   const rows=lines.map(([label,q,from])=>{
+     const muted=from!==null&&r.bad.includes(from);
+     const cells=q==='-'||muted?'<td class="anhide" colspan="7">'+(muted?'Faulty sender':'Hidden label')+'</td>':people.map(i=>{
+       const [style,glyph,title]=!q.includes(i)?['anoff','–','Outside this group']:r.bad.includes(i)?['anfail','×','Faulty member']:
+         [0,3,j()].includes(i)?['anx','V','Known genuine vote for x']:['another','●','Other member'];
+       return '<td class="'+style+'"><span aria-hidden="true">'+glyph+'</span><span class="ansr">'+title+'</span></td>';
+     }).join('');
+     return '<tr><th scope="row">'+esc(label)+'</th>'+cells+'</tr>';
+   }).join('');
+   e('matrix').innerHTML='<table class="anrosters"><caption class="ansr">Which participants can establish x in the local group and each acknowledgment</caption><thead><tr><th scope="col">Member</th>'+head+'</tr></thead><tbody>'+rows+'</tbody></table>';
+ }
+ function explain(p,r){
+   const q=r.witness,k=r.anchor,i=r.positive;
+   if(r.inconsistent)return ['animpossible','These observations cannot coexist.',
+     'An honest sender named 02456, which includes 5 and omits 3. Honest 5’s report requires 3 to be present or to have used its own genuine vote. Here 3 is faulty.'];
+   switch(r.proof){
+    case 'self':return ['anok','The receiver’s vote binds '+q+'.',
+      'Sender '+k+' is genuine. Its ordinary group includes '+j()+', whose own vote for x fixes the group’s value.'];
+    case 'shared':return ['anok','Voter '+i+' binds '+q+'.',
+      'Sender '+k+' is genuine. Even though the group omits '+j()+', it contains '+i+', a genuine voter for x.'];
+    case 'vacant':return ['anok','The local group 03456 supports x.',
+      'The known votes cover the genuine members of 0, 3 and 4. Participant 5 is faulty. '+(r.bad.includes(6)?'So is 6.':'Participant 6 has the exact report for 03456.')];
+    case 'designated':return ['anok','Voter 3 still binds '+q+'.',
+      'The group named by '+k+' omits 3 but includes honest 5. Its report designates 3. A use without 3 in the group requires 3’s own genuine vote for x.'];
+    case 'own':return ['anok','Voter 3 supplies the missing link.',
+      'Build a witness on 03456. The known votes cover 0, 3 and 4 wherever genuine. Report 5 names 02356 and designates honest voter 3. That voter’s own vote for x permits this use.'+(r.bad.includes(6)?' Participant 6 is faulty.':' Report 6 matches the local group.')];
+    case 'single':return ['anok','One report completes 03456.',
+      'With 6 faulty, all other genuine positions apart from 5 voted for x. The row from 5 and the local group both omit 1 and retain 3, so the single-report rule applies.'];
+    case 'other':return ['anok','Group 02356 supplies another witness.',
+      'The known votes cover 0 and 3 wherever genuine. Participant 2 is faulty, so its vote is unnecessary. '+
+      (r.bad.includes(5)?'Participant 5 is faulty. No report from 5 is required. ':'The report from 5 matches 02356. ')+
+      (r.bad.includes(6)?'Participant 6 is faulty. No report from 6 is required.':'Participant 6 can use its report for 03456 because 2 is faulty.')];
+    case 'gap':{
+      const other=f.audit.conflicts.find(v=>v.receiver===j()&&v.labels.join()===p.labels.join()&&digits(v.bad)===digits(r.bad));
+      if(other){
+        const voters=Object.entries(other.honestVotes).filter(([,v])=>v==='y').map(([n])=>n);
+        return ['anwarn','A different value can fit '+other.otherWitnesses[0]+'.',
+          (voters.length===1?'Genuine voter '+voters[0]+' can back y':'Genuine voters '+voters.join(' and ')+' can back y')+
+          ' while '+j()+' votes for x. Participants '+r.bad.join(' and ')+' can equivocate. The label misses the receiver.'];
+      }
+      return ['anwarn','The replies leave a gap.',
+       'The visible labels and known votes do not establish an ordinary witness for x. Keeping the identities alone cannot close this gap in the test.'];
+    }
+   }
+ }
+ function cut(){
+   const missing=e('missing').value;
+   const r=f.fifth.rows.find(v=>v.receiver===j()&&digits(v.bad)===e('bad').value&&String(v.missing??'')===missing);
+   const negative=r.cuts[0];
+   e('with').textContent='Receiver '+j()+' · Faulty parties '+names(r.bad);
+   show(e('cut'),negative?'anwarn':'anok',negative?'Five denials can exclude x.':'Five denials cannot form.',
+     'Genuine commitments remain at '+names(r.committed)+'. '+(negative?'The denials can come from '+names(negative)+'.':
+        'At most '+(7-r.committed.length)+' participants can deny x.'));
+ }
+ function draw(){
+   const p=profile(),r=current(p);
+   roster(p,r);
+   show(e('result'),...explain(p,r));
+   const covered=p.rows.length-p.gaps-p.inconsistent;
+   e('stats').textContent=covered+' covered · '+p.gaps+(p.gaps===1?' gap':' gaps')+' · '+p.inconsistent+' inconsistent. '+
+     (p.study?'The timing study uses this pair.':'This is a proposed variation on the study.');
+   e('strip').innerHTML=p.rows.map(v=>'<span class="'+(v===r?'anchosen ':'')+(v.inconsistent?'anvoid':v.proof==='gap'?'anhole':'anbound')+'"></span>').join('');
+   e('find').disabled=p.gaps===0;
+   e('find').textContent=p.gaps===0?'No gaps':r.proof==='gap'?(p.gaps>1?'Next gap':'Try a covered case'):'Show a gap';
+   cut();
+ }
+ function setReceiver(who,a,b,bad,missing){
+   e('receiver').value=String(who);
+   const slots=ex.slotSenders[who];
+   e('fromA').textContent='Label from '+slots[0];e('fromB').textContent='Label from '+slots[1];
+   e('first').value=a;e('second').value=b;
+   const p=profile();
+   e('bad').innerHTML=options(p.rows.map(v=>[digits(v.bad),v.bad.join(' and ')||'None']));
+   e('bad').value=p.rows.some(v=>digits(v.bad)===bad)?bad:'';
+   e('missing').innerHTML=options([['','Keep all five'],[who,who+' · local state'],...[...ex.late].filter(i=>i!=who).map(i=>[i,i+' · remote state'])]);
+   e('missing').value=missing==null?'':String(missing);
+   draw();
+ }
+ e('receiver').onchange=()=>setReceiver(j(),...pair(),e('bad').value,null);
+ e('bad').onchange=e('first').onchange=e('second').onchange=draw;
+ e('missing').onchange=cut;
+ e('conflict').onclick=()=>setReceiver(4,'02356','02356','03',null);
+ e('one').onclick=()=>setReceiver(4,'-','02346','36',null);
+ e('designated').onclick=()=>setReceiver(3,'02356','-','4',null);
+ e('original').onclick=()=>setReceiver(4,'02356','02346','06',null);
+ e('find').onclick=()=>{
+   const p=profile(),i=p.rows.indexOf(current(p));
+   const alternate=p.gaps===1&&p.rows[i].proof==='gap';
+   const r=[...p.rows.slice(i+1),...p.rows.slice(0,i+1)].find(v=>!v.inconsistent&&((v.proof==='gap')!==alternate));
+   if(r){e('bad').value=digits(r.bad);draw();}
+ };
+ e('conflict').click();
+ const variants=f.labels.choices;
+ const at5=[...new Set(variants.map(v=>v.label5))];
+ let selected=at5[0];
+ e('codes').innerHTML=at5.map(q=>'<button data-ancode="'+esc(q)+'">'+esc(q)+'<small>Byte '+esc(variants.find(v=>v.label5===q).byte5)+'</small></button>').join('');
+ const buttons=[...e('codes').children];
+ const choice=()=>variants.find(v=>v.label5===selected&&v.missingAt6===Number(e('delayed').value));
+ function bytes(){
+   const v=choice(),gap=v.uncovered.length>0;
+   buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ancode===selected)));
+   const reason=gap?'Both labels omit 4. Faults at 0 and 3 leave a gap.':
+      v.usesOnlyLabel5&&v.usesOnlyLabel6?'Either exact label suffices here.':
+      'The exact label from '+(v.usesOnlyLabel5?'5':'6')+' suffices here.';
+   show(e('byteout'),gap?'anwarn':'anok','Sender 5 names '+v.label5+'. Sender 6 names '+v.label6+'.',
+        reason+' '+(v.studyGuard?'The study accepts this pair.':'The study requires a different pair.'));
+ }
+ buttons.forEach(b=>b.onclick=()=>{selected=b.dataset.ancode;bytes()});
+ e('delayed').onchange=bytes;
+ e('try').onclick=()=>{
+   const v=choice();
+   setReceiver(4,v.label5,v.label6,'03',null);
+   e('receiver').focus({preventScroll:true});
+   e('heading').scrollIntoView({block:'start'});
+ };
+ const orders=f.labels.orders,all=orders.reduce((n,r)=>n+r.count,0);
+ e('orders').textContent='All three replies are available at the first eligible check in '+orders.find(r=>r.atFirstCheck.length===3).count+' of '+all+' arrival orders. The counts describe possible orders without assigning them probabilities.';
+ bytes();
+}
+
+/*end-anchors-lab*//*upgrades-lab*/function upgradesLab(){
  return '<div class="eyebrow">Interactive · Recovery</div>'+
  '<h1>Can a sender take back its support?</h1>'+
  '<p class="lede">Participant 3 can send 6 a preliminary reply about x before 3 has an ordinary commitment. If 3 later reports that it never committed, how should a reader in recovery count that report?</p>'+
@@ -2703,7 +2882,8 @@ function home() {
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>'+
  '<p class="sidenote">Official scores in milliseconds, ordered by submission. Lower is faster. Select a point for its record. Snapshot from '+esc(data.snapshot)+'.</p>'+
  '<h2>Where to start</h2>'+menu([
-/*upgrades-lab*/ ...(data.upgrades?[route('#upgrades','Can a sender take back its support?','Reorder two packets and check when recovery can rule out a prior return.')]:[]),
+/*anchors-lab*/ ...(data.anchors?[route('#anchors','Which reply binds the value?','Change two roster labels and try to hide a conflicting certificate.')]:[]),
+/*end-anchors-lab*//*upgrades-lab*/ ...(data.upgrades?[route('#upgrades','Can a sender take back its support?','Reorder two packets and check when recovery can rule out a prior return.')]:[]),
 /*end-upgrades-lab*//*replay-lab*/ ...(data.replay?[route('#replay','Can one record fit two answers?','Compare symbolic votes across three possible histories.')]:[]),
 /*end-replay-lab*//*crossover-lab*/ ...(data.crossover?[route('#crossover','Which reply should arrive first?','Change a delay and trace two receiver queues.')]:[]),
 /*end-crossover-lab*//*deadline-lab*/ ...(data.deadline?[route('#deadline','Which hint arrives in time?','Move a deadline and compare three schedules.')]:[]),
@@ -2775,9 +2955,13 @@ function submission(r) {
  const run=data.submissionReviews?.logs[r.id];
 /*end-submission-review-031*/ const status = [r.status,r.promotion].filter(Boolean).join(' · ');
  const stat=(field,value)=>'<div><span>'+field+'</span><b>'+esc(value)+'</b></div>';
- return '<div class="ident">'+esc(r.id)+'</div>'+
+ const credit=Array.isArray(r.coauthors)?'<p><b>Submitted by</b> '+esc(r.submitted_by||'—')+' · <b>Coauthors</b> '+esc(r.coauthors.join(', ')||'—')+'</p>'+
+ '<p class="muted">Yukon listing at capture. Credit is separate from dependencies and any diagnosis of this result.</p>':'';
+ const archive=r.source_provenance;
+ const availability=archive?'<p class="muted">Off-branch archive checked '+esc(archive.checked_at)+'. Availability may change. Submission digest <code>'+esc(archive.submission_sha256)+'</code>.</p>':'';
+ return '<div class="ident">'+esc(r.id)+'</div>'+credit+availability+
  '<div class="stats">'+stat(/*submission-context*/r.official_ns==null?'Timing':r.status!=='accepted'?'Comparison only':/*end-submission-context*/'Official score',duration(r.official_ns))+stat('Submitted, UTC',r.date)+stat('At capture',status)+'</div>'+
- actions([link(challenge,'Competition ↗'),r.source_url?link(r.source_url,'Public source · '+short(r.source_commit)+' ↗'):'',link(wiki+(data.notes?.includes(s)?'submissions/'+s+'.md':(r.study?'submissions.md#s-':'index.md#s-')+s),'Markdown record ↗')/*submission-review-031*/,earlier?link(gh+'/blob/wiki-'+earlier+'/submissions/'+s+'.md','Earlier page · '+earlier):'',run?link(run.url,run.reviewed?'Reviewed run log ↗':'Run record ↗'):''/*end-submission-review-031*/])+
+ actions([link(challenge,'Competition ↗'),Array.isArray(r.coauthors)?link('https://api.yukon.org/api/submissions/'+encodeURIComponent(r.id),'Yukon record (JSON) ↗'):'',r.source_url?link(r.source_url,'Public source · '+short(r.source_commit)+' ↗'):'',link(wiki+(data.notes?.includes(s)?'submissions/'+s+'.md':(r.study?'submissions.md#s-':'index.md#s-')+s),'Markdown record ↗')/*submission-review-031*/,earlier?link(gh+'/blob/wiki-'+earlier+'/submissions/'+s+'.md','Earlier page · '+earlier):'',run?link(run.url,run.reviewed?'Reviewed run log ↗':'Run record ↗'):''/*end-submission-review-031*/])+
  (r.study ? pills(r.concepts)+para('Mechanism',r.mechanism)+para('Evidence',r.evidence)+para('Limitations',r.caveat)+para('Next test',r.lead) :
  /*submission-review-031*/data.submissionReviews ?
  '<p class="muted">No protocol study in this edition.</p>'+(review ?
@@ -2793,13 +2977,14 @@ function show() {
  const key=active(),r=index.get(key);
  browse(false);
  const trail=key==='home'?'':actions([link('#home','← Overview'),r?'<button id="browseType">Browse this category</button>':'']);
- const article=!r ? (key==='home'?home():/*upgrades-lab*/key==='upgrades'&&data.upgrades?upgradesLab():/*end-upgrades-lab*//*replay-lab*/key==='replay'&&data.replay?replayLab():/*end-replay-lab*//*crossover-lab*/key==='crossover'&&data.crossover?crossoverLab():/*end-crossover-lab*//*deadline-lab*/key==='deadline'&&data.deadline?deadlineLab():/*end-deadline-lab*//*hidden-lab*/key==='hidden'&&data.hidden?hiddenLab():/*end-hidden-lab*//*timing-lab*/key==='timing'&&data.timing?timingLab():/*end-timing-lab*//*tolerance-lab*/key==='tolerance'&&data.tolerance?toleranceLab():/*end-tolerance-lab*//*predecessors-lab*/key==='predecessors'&&data.predecessors?predecessorsLab():/*end-predecessors-lab*//*coordinates-lab*/key==='coordinates'&&data.coordinates?coordinatesLab():/*end-coordinates-lab*//*relay-lab*/key==='relay'&&data.relay?relayLab():/*end-relay-lab*//*recover-lab*/key==='recover'&&data.recover?recoverLab():/*end-recover-lab*//*priority-lab*/key==='priority'&&data.priority?priorityLab():/*end-priority-lab*//*voter-lab*/key==='voter'&&data.voter?voterLab():/*end-voter-lab*//*guard-lab*/key==='guard'&&data.guard?guardLab():/*end-guard-lab*//*tentative-lab*/key==='tentative'&&data.tentative?tentativeLab():/*end-tentative-lab*//*deferred-lab*/key==='deferred'&&data.deferred?deferredLab():/*end-deferred-lab*//*refusals-lab*/key==='refusals'&&data.refusals?refusalsLab():/*end-refusals-lab*//*early-lab*/key==='early'&&data.early?earlyLab():/*end-early-lab*/key==='rows'&&data.rows?rowsLab():key==='cover'&&index.has('p/refined-quorums')?coverLab():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
+ const article=!r ? (key==='home'?home():/*anchors-lab*/key==='anchors'&&data.anchors?anchorsLab():/*end-anchors-lab*//*upgrades-lab*/key==='upgrades'&&data.upgrades?upgradesLab():/*end-upgrades-lab*//*replay-lab*/key==='replay'&&data.replay?replayLab():/*end-replay-lab*//*crossover-lab*/key==='crossover'&&data.crossover?crossoverLab():/*end-crossover-lab*//*deadline-lab*/key==='deadline'&&data.deadline?deadlineLab():/*end-deadline-lab*//*hidden-lab*/key==='hidden'&&data.hidden?hiddenLab():/*end-hidden-lab*//*timing-lab*/key==='timing'&&data.timing?timingLab():/*end-timing-lab*//*tolerance-lab*/key==='tolerance'&&data.tolerance?toleranceLab():/*end-tolerance-lab*//*predecessors-lab*/key==='predecessors'&&data.predecessors?predecessorsLab():/*end-predecessors-lab*//*coordinates-lab*/key==='coordinates'&&data.coordinates?coordinatesLab():/*end-coordinates-lab*//*relay-lab*/key==='relay'&&data.relay?relayLab():/*end-relay-lab*//*recover-lab*/key==='recover'&&data.recover?recoverLab():/*end-recover-lab*//*priority-lab*/key==='priority'&&data.priority?priorityLab():/*end-priority-lab*//*voter-lab*/key==='voter'&&data.voter?voterLab():/*end-voter-lab*//*guard-lab*/key==='guard'&&data.guard?guardLab():/*end-guard-lab*//*tentative-lab*/key==='tentative'&&data.tentative?tentativeLab():/*end-tentative-lab*//*deferred-lab*/key==='deferred'&&data.deferred?deferredLab():/*end-deferred-lab*//*refusals-lab*/key==='refusals'&&data.refusals?refusalsLab():/*end-refusals-lab*//*early-lab*/key==='early'&&data.early?earlyLab():/*end-early-lab*/key==='rows'&&data.rows?rowsLab():key==='cover'&&index.has('p/refined-quorums')?coverLab():key==='bounds'&&data.bounds?dictionaryLab():key==='switches'&&data.switches?switchLab():key==='pairs'&&data.pairs?pairedRuns():key==='decode'&&data.decoding?decode():key==='opening'&&data.opening?opening():key==='sets'&&data.sets?sets():key==='waves'&&data.topics.indistinguishability?waves():key==='lab'&&data.lab?lab():'<h1>Record unavailable</h1><p>Try a different identifier or check the edition of the link.</p>'):
  '<div class="eyebrow">'+rtype(r)+' · '+esc(r.state || (r.kind==='s'?short(r.id):'Edition '+code))+'</div><h1>'+esc(r.title)+'</h1>'+({s:submission,p:paper,q:question,c:concept}[r.kind](r));
  const extra=data.rows&&['shared-row-budget','switch-ack-binding','federated-quorums','quorum-subsumption','quorum-families'].includes(r?.id)?menu([route('#rows','Test a shared row','Try two permissions together and restore four different guards.')]):index.has('p/refined-quorums')&&['refined-quorums','finwhale','quorum-intersection'].includes(r?.id)?menu([route('#cover','Explore Property 2','Try two fast sets, one recovery set and two possible fault histories.')]):data.bounds&&['binding','covering-design'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#bounds','Count the bits a short vote needs','Change the number of candidates and the length of the final code.')]):data.pairs&&(r?.id==='paired-comparison'||r?.concepts?.includes('paired-comparison'))?menu([route('#pairs','Test two designs on the same workload','Which gains survive a stricter threshold?')]):data.decoding&&['side-information','confusability'].some(t=>r?.id===t||r?.concepts?.includes(t))?menu([route('#decode','Decode a short vote','Check the bytes behind a partial reference or a prefix collision.')]):data.opening&&(r?.id==='timing-margin'||r?.concepts?.includes('timing-margin'))?menu([route('#opening','Change the first two arrivals','Find the instant when the receiver switches its choice.')]):data.sets&&(r?.id==='quorum-families'||r?.concepts?.includes('quorum-families'))?menu([route('#sets','Test a report against a recovery view','Which witnesses are left after the third group arrives?')]):data.topics.indistinguishability&&(r?.id==='indistinguishability'||r?.concepts?.includes('indistinguishability'))?menu([route('#waves','Replay a two-wave decision','Trace the local histories in three executions.')]):data.lab && r?.concepts?.includes('intersecting-families') ? menu([route('#lab','Compare two groups of five','Try the interactive overlap test.')]) : '';
- el('view').innerHTML=trail+article+extra+/*upgrades-lab*/(data.upgrades&&['p/vantage','p/sailfish','p/basil','p/bchain','q/two-options','q/late-upgrade','c/conditional-denial','c/recipient-upgrade'].includes(key)?menu([route('#upgrades','Can a sender take back its support?','Reorder two packets and check when recovery can rule out a prior return.')]):'')+/*end-upgrades-lab*//*replay-lab*/(data.replay&&['p/sensor-ambiguity','p/byzantine-functions','p/probabilistic-views','p/adaptive-isolation','q/third-symbol','q/middle-branch','c/robust-decoding','c/branch-replay'].includes(key)?menu([route('#replay','Can one record fit two answers?','Compare symbolic votes across three possible histories.')]):'')+/*end-replay-lab*//*crossover-lab*/(data.crossover&&['p/timing-inversion','p/fastpass','p/homa','p/dynamic-por','q/callback-crossover','q/checkpoint-order','c/critical-path-switch','c/preemption-lag','c/event-independence'].includes(key)?menu([route('#crossover','Which reply should arrive first?','Change a delay and trace two receiver queues.')]):'')+/*end-crossover-lab*//*deadline-lab*/(data.deadline&&['p/shared-cache','p/instant-decode','p/feedback-prefetch','p/budgeted-coverage','q/restored-index','q/ninth-position','c/instant-decoding','c/prefetch-timeliness','c/coverage-by-deadline'].includes(key)?menu([route('#deadline','Which hint arrives in time?','Move a deadline and compare three schedules.')]):'')+/*end-deadline-lab*//*hidden-lab*/(data.hidden&&['p/joint-views','p/renaming-violations','p/auxiliary-views','p/paxos-commit','q/two-interpretations','q/one-more-backer','q/pooled-receipts','c/distributed-knowledge','c/value-renaming','c/auxiliary-vote'].includes(key)?menu([route('#hidden','What can a hidden vote prove?','Keep one promise, then try to construct a rival.')]):'')+/*end-hidden-lab*//*timing-lab*/(data.timing&&['p/interference-budget','p/bandwidth-headroom','p/incast-jitter','p/pacing-synchronization','p/delayed-replication','q/sensitivity-mixture','q/restoration-residual','c/sensitivity-analysis','c/delayed-replica','c/queue-headroom','c/incast'].includes(key)?menu([route('#timing','Which schedule handles more delay?','Change the mix of width and release tests.')]):'')+/*end-timing-lab*//*tolerance-lab*/(data.tolerance&&['p/list-schedules','p/common-random-numbers','p/performance-profiles','p/tail-at-scale','q/packet-order','q/rare-losses','c/performance-profile','c/scheduling-anomaly'].includes(key)?menu([route('#tolerance','Which vote saves more time?','Move one vote in the queue and count close finishes.')]):'')+/*end-tolerance-lab*//*predecessors-lab*/(data.predecessors&&['p/rohc-order','p/qpack','p/informed-marking','p/instantaneous-coding','p/burst-recovery','q/context-order','q/usable-vote','c/context-synchronization','c/blocked-decoding','c/hint-streaming','c/side-information','coordinates'].includes(key)?menu([route('#predecessors','Can you read the vote yet?','Delay the hint and see what the receiver can infer.')]):'')+/*end-predecessors-lab*//*coordinates-lab*/(data.coordinates&&['p/statistical-equality','p/matching-set','p/code-core','p/every-bit','p/crusader-extension','q/fragment-agreement','q/fragment-origin','c/joint-binding','c/singleton-preimage','c/origin-evidence','c/binding'].includes(key)?menu([route('#coordinates','Did anyone vote for x?','Edit the two senders’ labels and find a vote that can pass the same check.')]):'')+/*end-coordinates-lab*//*relay-lab*/(data.relay&&['recover','voter','p/sequence','p/knowledge-programs','p/bracha-dolev','p/limited-exchange','q/identify-relay','q/send-after-return','c/implicit-evidence','c/decision-dependent-communication','c/relay-threshold'].includes(key)?menu([route('#relay','What can three relays prove?','See which honest sender could have checked the evidence.')]):'')+/*end-relay-lab*//*recover-lab*/(data.recover&&['refusals','priority','p/fast-smr','p/orcaella','p/ckps','p/dumbo-mvba','q/recover-six-from-five','q/wait-for-validation','c/recovery-threshold','c/validation-spread'].includes(key)?menu([route('#recover','Can five reports recover six votes?','Compare the evidence when the receiver hears the primary and when it hears nothing.')]):'')+/*end-recover-lab*//*priority-lab*/(data.priority&&['early','p/mergeable-executions','voter'].includes(key)?menu([route('#priority','Can a hint replace a reply?','Compare one leader with seven and test the independence assumptions.')]):'')+/*end-priority-lab*//*voter-lab*/(data.voter&&['guard','rows','p/cheap-paxos','s/3cefc635','p/velisarios','p/fire','p/bythos','p/frugal','p/asphalion','c/designated-voter','q/ordered-local-voters','q/vote-before-receipt'].includes(key)?menu([route('#voter','Who can use 3’s vote?','Check a report locally at 3 and remotely at 6.')]):'')+/*end-voter-lab*//*guard-lab*/(data.guard&&['s/3cefc635','rows','deferred'].includes(key)?menu([route('#guard','Which check rules out a second value?','Turn a direct vote requirement or priority rule back on and count the faults.')]):'')+/*end-guard-lab*//*tentative-lab*/(data.tentative&&['p/byz-generals','p/easy-proofs','p/mergeable-executions','s/3cefc635','deferred'].includes(key)?menu([route('#tentative','Can the receiver check later?','Compare the messages at two receivers and follow an observer through three executions.')]):'')+/*end-tentative-lab*//*deferred-lab*/(data.deferred&&['p/threshold-decomposition','p/paxos-epr','s/505094bd','s/36d15460','rows'].includes(key)?menu([route('#deferred','Count a deferred vote','Test how omitting a faulty primary changes the overlap.')]):'')+/*end-deferred-lab*//*refusals-lab*/(data.refusals&&['uniform-adopt-commit','fast-tendermint-repairs','simple-it','signature-free-simplex','neutral-report'].includes(r?.id)?menu([route('#refusals','Compare two receivers','See whether a local split excludes five matching votes elsewhere.')]):'')+/*end-refusals-lab*//*early-lab*/(data.early&&['symbolic-vote','speculative-replies','communication-depth'].includes(r?.id)?menu([route('#early','Time six replies at the leader','Compare a smaller packet with one fewer reply.')]):'')+/*end-early-lab*/foot();
+ el('view').innerHTML=trail+article+extra+/*anchors-lab*/(data.anchors&&['p/mysticeti','p/atlas-fast','p/wan-change','p/adaptive-bqs','q/one-anchor','q/last-receiver','c/indirect-certificate','c/quorum-choice','s/1f095b44','s/3cefc635','s/e9199953'].includes(key)?menu([route('#anchors','Which reply binds the value?','Change two roster labels and try to hide a conflicting certificate.')]):'')+/*end-anchors-lab*//*upgrades-lab*/(data.upgrades&&['p/vantage','p/sailfish','p/basil','p/bchain','q/two-options','q/late-upgrade','c/conditional-denial','c/recipient-upgrade'].includes(key)?menu([route('#upgrades','Can a sender take back its support?','Reorder two packets and check when recovery can rule out a prior return.')]):'')+/*end-upgrades-lab*//*replay-lab*/(data.replay&&['p/sensor-ambiguity','p/byzantine-functions','p/probabilistic-views','p/adaptive-isolation','q/third-symbol','q/middle-branch','c/robust-decoding','c/branch-replay'].includes(key)?menu([route('#replay','Can one record fit two answers?','Compare symbolic votes across three possible histories.')]):'')+/*end-replay-lab*//*crossover-lab*/(data.crossover&&['p/timing-inversion','p/fastpass','p/homa','p/dynamic-por','q/callback-crossover','q/checkpoint-order','c/critical-path-switch','c/preemption-lag','c/event-independence'].includes(key)?menu([route('#crossover','Which reply should arrive first?','Change a delay and trace two receiver queues.')]):'')+/*end-crossover-lab*//*deadline-lab*/(data.deadline&&['p/shared-cache','p/instant-decode','p/feedback-prefetch','p/budgeted-coverage','q/restored-index','q/ninth-position','c/instant-decoding','c/prefetch-timeliness','c/coverage-by-deadline'].includes(key)?menu([route('#deadline','Which hint arrives in time?','Move a deadline and compare three schedules.')]):'')+/*end-deadline-lab*//*hidden-lab*/(data.hidden&&['p/joint-views','p/renaming-violations','p/auxiliary-views','p/paxos-commit','q/two-interpretations','q/one-more-backer','q/pooled-receipts','c/distributed-knowledge','c/value-renaming','c/auxiliary-vote'].includes(key)?menu([route('#hidden','What can a hidden vote prove?','Keep one promise, then try to construct a rival.')]):'')+/*end-hidden-lab*//*timing-lab*/(data.timing&&['p/interference-budget','p/bandwidth-headroom','p/incast-jitter','p/pacing-synchronization','p/delayed-replication','q/sensitivity-mixture','q/restoration-residual','c/sensitivity-analysis','c/delayed-replica','c/queue-headroom','c/incast'].includes(key)?menu([route('#timing','Which schedule handles more delay?','Change the mix of width and release tests.')]):'')+/*end-timing-lab*//*tolerance-lab*/(data.tolerance&&['p/list-schedules','p/common-random-numbers','p/performance-profiles','p/tail-at-scale','q/packet-order','q/rare-losses','c/performance-profile','c/scheduling-anomaly'].includes(key)?menu([route('#tolerance','Which vote saves more time?','Move one vote in the queue and count close finishes.')]):'')+/*end-tolerance-lab*//*predecessors-lab*/(data.predecessors&&['p/rohc-order','p/qpack','p/informed-marking','p/instantaneous-coding','p/burst-recovery','q/context-order','q/usable-vote','c/context-synchronization','c/blocked-decoding','c/hint-streaming','c/side-information','coordinates'].includes(key)?menu([route('#predecessors','Can you read the vote yet?','Delay the hint and see what the receiver can infer.')]):'')+/*end-predecessors-lab*//*coordinates-lab*/(data.coordinates&&['p/statistical-equality','p/matching-set','p/code-core','p/every-bit','p/crusader-extension','q/fragment-agreement','q/fragment-origin','c/joint-binding','c/singleton-preimage','c/origin-evidence','c/binding'].includes(key)?menu([route('#coordinates','Did anyone vote for x?','Edit the two senders’ labels and find a vote that can pass the same check.')]):'')+/*end-coordinates-lab*//*relay-lab*/(data.relay&&['recover','voter','p/sequence','p/knowledge-programs','p/bracha-dolev','p/limited-exchange','q/identify-relay','q/send-after-return','c/implicit-evidence','c/decision-dependent-communication','c/relay-threshold'].includes(key)?menu([route('#relay','What can three relays prove?','See which honest sender could have checked the evidence.')]):'')+/*end-relay-lab*//*recover-lab*/(data.recover&&['refusals','priority','p/fast-smr','p/orcaella','p/ckps','p/dumbo-mvba','q/recover-six-from-five','q/wait-for-validation','c/recovery-threshold','c/validation-spread'].includes(key)?menu([route('#recover','Can five reports recover six votes?','Compare the evidence when the receiver hears the primary and when it hears nothing.')]):'')+/*end-recover-lab*//*priority-lab*/(data.priority&&['early','p/mergeable-executions','voter'].includes(key)?menu([route('#priority','Can a hint replace a reply?','Compare one leader with seven and test the independence assumptions.')]):'')+/*end-priority-lab*//*voter-lab*/(data.voter&&['guard','rows','p/cheap-paxos','s/3cefc635','p/velisarios','p/fire','p/bythos','p/frugal','p/asphalion','c/designated-voter','q/ordered-local-voters','q/vote-before-receipt'].includes(key)?menu([route('#voter','Who can use 3’s vote?','Check a report locally at 3 and remotely at 6.')]):'')+/*end-voter-lab*//*guard-lab*/(data.guard&&['s/3cefc635','rows','deferred'].includes(key)?menu([route('#guard','Which check rules out a second value?','Turn a direct vote requirement or priority rule back on and count the faults.')]):'')+/*end-guard-lab*//*tentative-lab*/(data.tentative&&['p/byz-generals','p/easy-proofs','p/mergeable-executions','s/3cefc635','deferred'].includes(key)?menu([route('#tentative','Can the receiver check later?','Compare the messages at two receivers and follow an observer through three executions.')]):'')+/*end-tentative-lab*//*deferred-lab*/(data.deferred&&['p/threshold-decomposition','p/paxos-epr','s/505094bd','s/36d15460','rows'].includes(key)?menu([route('#deferred','Count a deferred vote','Test how omitting a faulty primary changes the overlap.')]):'')+/*end-deferred-lab*//*refusals-lab*/(data.refusals&&['uniform-adopt-commit','fast-tendermint-repairs','simple-it','signature-free-simplex','neutral-report'].includes(r?.id)?menu([route('#refusals','Compare two receivers','See whether a local split excludes five matching votes elsewhere.')]):'')+/*end-refusals-lab*//*early-lab*/(data.early&&['symbolic-vote','speculative-replies','communication-depth'].includes(r?.id)?menu([route('#early','Time six replies at the leader','Compare a smaller packet with one fewer reply.')]):'')+/*end-early-lab*/foot();
  if(key==='sets' && data.sets) bindSets();
  if(key==='opening' && data.opening) bindOpening();
-/*upgrades-lab*/ if(key==='upgrades' && data.upgrades) bindUpgrades();
+/*anchors-lab*/ if(key==='anchors' && data.anchors) bindAnchors();
+/*end-anchors-lab*//*upgrades-lab*/ if(key==='upgrades' && data.upgrades) bindUpgrades();
 /*end-upgrades-lab*//*replay-lab*/ if(key==='replay' && data.replay) bindReplay();
 /*end-replay-lab*//*crossover-lab*/ if(key==='crossover' && data.crossover) bindCrossover();
 /*end-crossover-lab*//*deadline-lab*/ if(key==='deadline' && data.deadline) bindDeadline();
@@ -2826,7 +3011,7 @@ function show() {
  if(key==='waves' && data.topics.indistinguishability) bindWaves();
  if(key==='lab' && data.lab) bindLab();
  if(el('browseType')) el('browseType').onclick = ()=>reset(r?.study?'review':r?.kind||'');
- document.title=(r?r.title+' · ':/*upgrades-lab*/key==='upgrades'?'Counting replies · ':/*end-upgrades-lab*//*replay-lab*/key==='replay'?'Recovery replay · ':/*end-replay-lab*//*crossover-lab*/key==='crossover'?'Reply order · ':/*end-crossover-lab*//*deadline-lab*/key==='deadline'?'Hint deadlines · ':/*end-deadline-lab*//*hidden-lab*/key==='hidden'?'Hidden votes · ':/*end-hidden-lab*//*timing-lab*/key==='timing'?'Timing sensitivity · ':/*end-timing-lab*//*tolerance-lab*/key==='tolerance'?'Time allowance · ':/*end-tolerance-lab*//*predecessors-lab*/key==='predecessors'?'Reading a vote · ':/*end-predecessors-lab*//*coordinates-lab*/key==='coordinates'?'Vote fragments · ':/*end-coordinates-lab*//*relay-lab*/key==='relay'?'Three relays · ':/*end-relay-lab*//*recover-lab*/key==='recover'?'Recovering votes · ':/*end-recover-lab*//*priority-lab*/key==='priority'?'Early replies · ':/*end-priority-lab*//*voter-lab*/key==='voter'?'Designated voter · ':/*end-voter-lab*//*guard-lab*/key==='guard'?'Reports and votes · ':/*end-guard-lab*//*tentative-lab*/key==='tentative'?'Tentative acknowledgments · ':/*end-tentative-lab*//*deferred-lab*/key==='deferred'?'Deferred votes · ':/*end-deferred-lab*//*refusals-lab*/key==='refusals'?'Votes at two receivers · ':/*end-refusals-lab*//*early-lab*/key==='early'?'An early pledge · ':/*end-early-lab*/key==='rows'?'Reusing a row · ':key==='cover'?'Three quorums · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
+ document.title=(r?r.title+' · ':/*anchors-lab*/key==='anchors'?'Roster labels · ':/*end-anchors-lab*//*upgrades-lab*/key==='upgrades'?'Counting replies · ':/*end-upgrades-lab*//*replay-lab*/key==='replay'?'Recovery replay · ':/*end-replay-lab*//*crossover-lab*/key==='crossover'?'Reply order · ':/*end-crossover-lab*//*deadline-lab*/key==='deadline'?'Hint deadlines · ':/*end-deadline-lab*//*hidden-lab*/key==='hidden'?'Hidden votes · ':/*end-hidden-lab*//*timing-lab*/key==='timing'?'Timing sensitivity · ':/*end-timing-lab*//*tolerance-lab*/key==='tolerance'?'Time allowance · ':/*end-tolerance-lab*//*predecessors-lab*/key==='predecessors'?'Reading a vote · ':/*end-predecessors-lab*//*coordinates-lab*/key==='coordinates'?'Vote fragments · ':/*end-coordinates-lab*//*relay-lab*/key==='relay'?'Three relays · ':/*end-relay-lab*//*recover-lab*/key==='recover'?'Recovering votes · ':/*end-recover-lab*//*priority-lab*/key==='priority'?'Early replies · ':/*end-priority-lab*//*voter-lab*/key==='voter'?'Designated voter · ':/*end-voter-lab*//*guard-lab*/key==='guard'?'Reports and votes · ':/*end-guard-lab*//*tentative-lab*/key==='tentative'?'Tentative acknowledgments · ':/*end-tentative-lab*//*deferred-lab*/key==='deferred'?'Deferred votes · ':/*end-deferred-lab*//*refusals-lab*/key==='refusals'?'Votes at two receivers · ':/*end-refusals-lab*//*early-lab*/key==='early'?'An early pledge · ':/*end-early-lab*/key==='rows'?'Reusing a row · ':key==='cover'?'Three quorums · ':key==='bounds'?'Dictionary size · ':key==='switches'?'Switching voters · ':key==='pairs'?'Paired runs · ':key==='decode'?'Decoding a vote · ':key==='opening'?'Sender timing · ':key==='sets'?'Witnesses at recovery · ':key==='waves'?'Two message delays · ':key==='lab'?'Overlapping groups · ':'')+'ConsensusFast research library · '+code;
  if(key==='home') {
   el('latest').onclick=()=>{all=false;plot();};
   el('all').onclick=()=>{all=true;plot();};

@@ -1351,4 +1351,80 @@ summary{cursor:pointer;font-weight:560;color:var(--green)}
 .upbox .upheld,.upbox .upwarning{background:#fce6d7;color:#753211}
 @media(max-width:900px){.upstrip{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:410px){.upstrip{grid-template-columns:repeat(3,minmax(0,1fr))}.upbox select{padding:9px 4px}}
-/*end-upgrades-lab*/
+/*end-upgrades-lab*//*anchors-lab*/
+.anbox{min-width:0;padding:clamp(12px,2.2vw,24px);background:#fff;color:var(--ink);font-variant-numeric:tabular-nums}
+.anbox h2:first-child{margin-top:0;font-size:clamp(23px,2.2vw,29px);scroll-margin-top:20px}
+.anbox p{line-height:1.5}
+.anbox h3{margin:0;font-size:1.02rem}
+.anbox :focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+.anbox button,.anbox select{min-height:44px;border:1px solid #8ba69f;border-radius:6px;background:#fff}
+.anbox button{padding:8px 12px;font-weight:570;font-size:.93rem;line-height:1.35;color:var(--green)}
+.anbox button:enabled:hover{background:var(--pale);color:var(--deep);border-color:var(--green)}
+.anbox button:disabled{opacity:1;background:#f3f6f4;border-color:var(--line);color:#445753;cursor:default}
+.anbox button[aria-pressed=true],.anbox button[aria-pressed=true]:hover{background:var(--deep);border-color:var(--deep);color:#fff}
+.anbox button small{display:block;font-weight:400;font-size:.83rem;line-height:1.5}
+.anbox label,.anlabel{display:block;min-width:0;font-size:.89rem;line-height:1.35;color:#405954;font-weight:590}
+.anbox select{display:block;margin-top:5px;width:100%;padding:7px 6px;font-size:1rem;color:var(--ink);font-weight:500}
+.anbox .annote{color:#435c59;font-size:.92rem;line-height:1.5;margin:10px 0 0}
+.anpresets,.anbarhead,#ancodes,.anlegend{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.anpresets{margin:16px 0}
+.aninputs,.ancutinputs,.anbyteform{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:end;margin:16px 0}
+.aninputs{grid-template-columns:repeat(4,minmax(0,1fr))}
+.aninputs select{font-family:var(--mono);letter-spacing:.01em}
+.ancutinputs{align-items:center}
+.anbox .ancutinputs p{margin:13px 0 0}
+.anbyteform{grid-template-columns:minmax(148px,.8fr) minmax(243px,1.2fr)}
+#ancodes{margin-top:5px;gap:6px}
+#ancodes button{flex:1;font-family:var(--mono);font-size:1rem;padding:5px}
+#ancodes button small{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.anbox .anlegend{margin-top:7px;gap:4px 15px;font-size:.85rem}
+.anlegend b{display:inline-block;font:600 1rem var(--mono);color:var(--deep);min-width:1ch}
+.anbox .anrosters{table-layout:fixed;border-collapse:separate;border-spacing:3px;width:100%;font:500 1rem/1.22 var(--mono);margin:0;text-align:center}
+.anrosters th,.anrosters td{padding:6px 1px;border-radius:4px;text-align:center;vertical-align:middle}
+.anrosters th[scope=row],.anrosters th:first-child{width:98px;text-align:left;font:.9rem/1.22 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--ink);font-weight:600}
+.anrosters thead th{font-size:.92rem;padding:3px 1px}
+.anrosters td{background:#edf2ef;color:var(--deep)}
+.anrosters .anx{background:#0d6458;color:#fff;font-weight:bold}
+.anrosters .anfail{background:#ffe4cd;color:#87350d;font-weight:bold}
+.anrosters .anoff{color:#5c6f67;background:#f6f7f5}
+.anrosters .anhide{color:#495e58;background:#f5f5f2;font:italic .91rem/1.2 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+.ansr{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+.anout{background:#e0f2eb;color:var(--deep);margin:16px 0 12px;padding:13px 16px;border-radius:6px;border-left:4px solid #167366}
+.anout strong{display:block;line-height:1.3;margin-bottom:4px;font-size:1.07rem}
+.anout p{font-size:.96rem}
+.anwarn{background:#ffebd9;color:#77330e;border-color:#b04a1c}
+.animpossible{background:#ebeeef;color:#364954;border-color:#536a75}
+.anbarhead{margin:15px 0 10px;justify-content:space-between}
+#anstrip{display:grid;grid-template-columns:repeat(22,minmax(0,1fr));gap:3px}
+#anstrip span{height:12px;border-radius:2px}
+.anbound{background:#31806f}
+.anhole{background:#c24a14}
+.anvoid{background:#a7b2b4}
+.anchosen{outline:2px solid var(--ink);outline-offset:1px}
+.anbox details{margin:13px 0 0;padding:10px 0 0;border:0;border-top:1px solid var(--line)}
+.anbox summary{line-height:1.4;padding:5px 0;color:var(--green);font-weight:570}
+.anbox details p,.anend{margin-top:10px}
+@media(max-width:1010px) and (min-width:776px),(max-width:635px){
+ .aninputs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .anbyteform{grid-template-columns:minmax(0,1fr)}
+ .anpresets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+ .anpresets button{padding:7px 4px}
+ .anrosters th[scope=row],.anrosters th:first-child{width:76px}
+}
+@media(max-width:500px){
+ .ancutinputs{grid-template-columns:minmax(0,1fr);gap:0}
+ .anrosters th[scope=row],.anrosters th:first-child{width:64px;font-size:.8rem}
+ .anbox .anrosters{border-spacing:2px}
+ .anbox select{padding:8px 3px}
+ .aninputs{gap:10px 7px}
+ .anout{padding:11px 10px}
+ .anbox label,.anlabel{font-size:.85rem}
+ #anstrip{gap:2px}
+}
+@media(forced-colors:active){
+ .anbox button[aria-pressed=true]{outline:2px solid Highlight;outline-offset:-4px;border-color:Highlight}
+ .anrosters .anx,.anout{border:1px solid CanvasText}
+ .anrosters .anfail{border:1px dashed CanvasText}
+ #anstrip{display:none}
+}
+/*end-anchors-lab*/
