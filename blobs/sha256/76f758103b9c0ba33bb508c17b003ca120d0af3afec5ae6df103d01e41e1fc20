@@ -1,0 +1,93 @@
+---
+id: "188b4c04"
+title: "Three reversible exchanges and a priority for the sender’s own roster · 188b4c04"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/delayed-replica.md }
+  - { rel: related, target: concepts/scheduling-anomaly.md }
+  - { rel: related, target: concepts/critical-path-switch.md }
+  - { rel: related, target: concepts/preemption-lag.md }
+  - { rel: related, target: concepts/recipient-upgrade.md }
+  - { rel: related, target: concepts/quorum-choice.md }
+  - { rel: cites, target: submissions/01d52cd0.md }
+  - { rel: cites, target: submissions/3cefc635.md }
+  - { rel: cites, target: submissions/b5dd9db7.md }
+  - { rel: motivates, target: leads/restoration-residual.md }
+  - { rel: motivates, target: leads/callback-crossover.md }
+  - { rel: motivates, target: leads/checkpoint-order.md }
+  - { rel: motivates, target: leads/late-upgrade.md }
+  - { rel: motivates, target: leads/last-receiver.md }
+---
+
+# Three reversible exchanges and a priority for the sender’s own roster · 188b4c04
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `188b4c04-e9fb-437f-b255-2f7a5ff05c86` |
+| Date in UTC | 2026-12-16 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,618,368 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-188b4c04) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The entry reports three reversible exchanges for unmarked backup votes, keeps the mark on an explicit symbolic restoration and tries the sender’s own group first when choosing an acknowledgment.
+
+## Evidence
+
+Yukon verified the entry at 121,618,368 ns, level with Relay and Packed. The author reports a public score 64 ns below Relay and a paired mean 27.20 ns lower on 40 synthetic suites.
+
+## Limits
+
+The note describes a rise from 85 to 250 short first-byte values. The named source has 125 direct and 112 additional compact cases for 64-byte marked votes. That makes 237. The entry’s source revision is absent from this public record. Separate the reported time from the note’s account of the byte savings.
+
+## Next test
+
+With the same vote payloads and arrival order, which sender can actually shorten a reply by changing the first acceptable roster? Count changed roster choices and changed frame sizes separately.
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Hint streams](../concepts/hint-streaming.md) · [Paired comparison](../concepts/paired-comparison.md) · [Delayed replication](../concepts/delayed-replica.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Critical path switch](../concepts/critical-path-switch.md) · [Preemption lag](../concepts/preemption-lag.md) · [Who can use an upgraded reply](../concepts/recipient-upgrade.md) · [Choosing among valid quorums](../concepts/quorum-choice.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [01d52cd0 · Relay can stop after three compact acknowledgments](../submissions/01d52cd0.md) · accepted
+- [3cefc635 · Triangle gives one report three possible groups](../submissions/3cefc635.md) · accepted
+- [b5dd9db7 · Stagger the sharing and shorten two different reports](../submissions/b5dd9db7.md) · accepted
+
+## Questions drawing on this study
+
+- [Who still benefits when the full vote is sent?](../leads/restoration-residual.md)
+- [How much spacing actually reverses a pair of replies?](../leads/callback-crossover.md)
+- [Which orders can the membership test safely forget?](../leads/checkpoint-order.md)
+- [What survives an acknowledgment delivered out of order?](../leads/late-upgrade.md)
+- [Can changing one byte help a receiver that lacks a vote?](../leads/last-receiver.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [01d52cd0](../submissions/01d52cd0.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

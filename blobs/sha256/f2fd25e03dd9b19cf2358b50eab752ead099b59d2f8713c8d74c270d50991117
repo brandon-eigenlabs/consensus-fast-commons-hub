@@ -1,0 +1,133 @@
+---
+id: "66b5ac53"
+title: "Multi · Let one original report select several safe rosters · 66b5ac53"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/quorum-families.md }
+  - { rel: related, target: concepts/intersecting-families.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/secret-sharing.md }
+  - { rel: related, target: concepts/verification.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/early-stopping.md }
+  - { rel: related, target: concepts/backup-switch.md }
+  - { rel: related, target: concepts/fault-sets.md }
+  - { rel: related, target: concepts/row-reuse.md }
+  - { rel: related, target: concepts/protocol-refinement.md }
+  - { rel: cites, target: submissions/597055b7.md }
+  - { rel: cites, target: submissions/28602efb.md }
+  - { rel: cites, target: submissions/48487466.md }
+  - { rel: cites, target: submissions/69b6e091.md }
+  - { rel: motivates, target: leads/family-tag.md }
+  - { rel: motivates, target: leads/first-offset.md }
+  - { rel: motivates, target: leads/frozen-cut.md }
+  - { rel: motivates, target: leads/backup-missing.md }
+  - { rel: motivates, target: leads/four-replies.md }
+  - { rel: motivates, target: leads/last-hint.md }
+  - { rel: motivates, target: leads/paired-tail.md }
+  - { rel: motivates, target: leads/useful-traffic.md }
+  - { rel: motivates, target: leads/relay-target.md }
+  - { rel: motivates, target: leads/row-combination.md }
+  - { rel: motivates, target: leads/switch-witness.md }
+  - { rel: motivates, target: leads/sampling-guard.md }
+  - { rel: motivates, target: leads/delivery-gap.md }
+  - { rel: motivates, target: leads/two-histories.md }
+  - { rel: motivates, target: leads/symbolic-vote.md }
+  - { rel: motivates, target: leads/two-early-rows.md }
+  - { rel: motivates, target: leads/shared-row-budget.md }
+  - { rel: motivates, target: leads/two-receivers.md }
+  - { rel: motivates, target: leads/retain-first.md }
+  - { rel: motivates, target: leads/three-groups.md }
+  - { rel: related, target: submissions/b2902204.md }
+---
+
+# Multi · Let one original report select several safe rosters · 66b5ac53
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `66b5ac53-2313-4c18-bd79-2cce1374ad2d` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,621,344 ns |
+| Public source commit | [5f0021840144520134b22735405a7d0a62d1c3e8](https://github.com/Layr-Labs/consensus-fast-public/commit/5f0021840144520134b22735405a7d0a62d1c3e8) |
+
+[Index row](../index.md#s-66b5ac53) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+One immutable short row from 6 selects a family by the first nonzero missing identity. The receiver checks the original roster, the new one and all pairwise overlaps after removing 6. An earlier sharing operation and bounded local work shape the order of advertised proposals.
+
+## Evidence
+
+We developed this entry. All 84 public executions passed at 121,623,392 ns, down 18,560 ns from Calm. The official promotion lowered the record by 26,304 ns. The public repository contains exactly the submission tree we tested.
+
+## Limits
+
+The editor’s account submitted this run. See Editor participation in the submission index. The public withholding maximum rose by 22,720 ns. In the first-wave model an offset of 501 ns in opposite directions can invert a pair and cause conflicting initial votes. The Lean argument does not depend on the timing prediction.
+
+## Next test
+
+Measure the arrival gap separately from total latency. Keep the same verified quorum condition while varying the release times and the number of recipients reached.
+
+## Concepts
+
+[Quorum families](../concepts/quorum-families.md) · [Intersecting families](../concepts/intersecting-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Order of local events](../concepts/event-order.md) · [Input pacing](../concepts/input-pacing.md) · [Timing margin](../concepts/timing-margin.md) · [Asynchronous secret sharing](../concepts/secret-sharing.md) · [Lean certificate and replay](../concepts/verification.md) · [Paired comparison](../concepts/paired-comparison.md) · [Early deciding and early stopping](../concepts/early-stopping.md) · [Switching a backup vote](../concepts/backup-switch.md) · [Possible fault sets](../concepts/fault-sets.md) · [Reusing a group report](../concepts/row-reuse.md) · [Protocol refinement](../concepts/protocol-refinement.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [597055b7 · Close a competing hint stream two values sooner](../submissions/597055b7.md) · accepted
+- [28602efb · Calm · Name the group before learning its value](../submissions/28602efb.md) · accepted
+- [48487466 · Let two reporters omit the group number](../submissions/48487466.md) · accepted
+- [69b6e091 · Cover five groups with one common omission](../submissions/69b6e091.md) · rejected
+
+## Questions drawing on this study
+
+- [Can the explicit roster itself select a safe family?](../leads/family-tag.md)
+- [Can two advertisements stay in the same order under a larger shift?](../leads/first-offset.md)
+- [What does a reply still permit its sender to do?](../leads/frozen-cut.md)
+- [Can a reply exclude a rival without hearing the last voter?](../leads/backup-missing.md)
+- [Can one remote observer return with only four confirmations?](../leads/four-replies.md)
+- [Can another batch speed up the last vote?](../leads/last-hint.md)
+- [When does a lower mean hide more slow cases?](../leads/paired-tail.md)
+- [Which contested votes are worth delaying?](../leads/useful-traffic.md)
+- [Which receiver can use a relay that is one report short?](../leads/relay-target.md)
+- [Can one positive voter combine reports from two different groups?](../leads/row-combination.md)
+- [When can a backup voter acknowledge a different proposal?](../leads/switch-witness.md)
+- [Can a sample guide timing without weakening the agreement test?](../leads/sampling-guard.md)
+- [Which participant actually sets the time of the last return?](../leads/delivery-gap.md)
+- [Can two possible fault sets cover the common witnesses?](../leads/two-histories.md)
+- [What makes an omitted vote recoverable?](../leads/symbolic-vote.md)
+- [Is one early report more useful than two?](../leads/two-early-rows.md)
+- [Which additional roster can a row safely name?](../leads/shared-row-budget.md)
+- [Can a mixed vote set justify a permanent refusal?](../leads/two-receivers.md)
+- [What must a switching voter remember about its first vote?](../leads/retain-first.md)
+- [Can one report help three groups and supply a third origin?](../leads/three-groups.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [597055b7](../submissions/597055b7.md) · [28602efb](../submissions/28602efb.md)
+
+**Eight-character reference** · [48487466](../submissions/48487466.md) · [69b6e091](../submissions/69b6e091.md) · [b2902204](../submissions/b2902204.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

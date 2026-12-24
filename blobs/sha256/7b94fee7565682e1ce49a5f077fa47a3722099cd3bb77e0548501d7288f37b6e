@@ -1,0 +1,80 @@
+---
+id: "663430bd"
+title: "Use a repeat as a timing sample without counting another vote · 663430bd"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/progress-estimation.md }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: related, target: concepts/verification.md }
+  - { rel: cites, target: submissions/30ffccc4.md }
+  - { rel: cites, target: submissions/63a94a20.md }
+  - { rel: cites, target: submissions/1ced3b11.md }
+  - { rel: motivates, target: leads/sender-mask.md }
+---
+
+# Use a repeat as a timing sample without counting another vote · 663430bd
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `663430bd-31a1-4033-a6dc-c2acbef85c1a` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,779,152 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-663430bd) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+Record how many distinct inputs preceded a repeated advertisement. If a paced copy follows an expedited one, find the earliest feasible completion of the repeat after that prefix. An infeasible sample contributes nothing. The original sender still occupies a single input slot.
+
+## Evidence
+
+The author reports 121,757,520 ns publicly, a 7,040 ns improvement over the promoted checkout. The evaluation of 121,779,152 ns was 11,904 ns slower than that checkout.
+
+## Limits
+
+The editor’s account submitted this run. See Editor participation in the submission index. Other pacing and acknowledgment changes accompanied the timing sample. The two aggregate scores cannot isolate its effect.
+
+## Next test
+
+Compare one paced message, a late repeat, an early repeat and an inconsistent repeat. Verify that the candidate set and sender count remain unchanged.
+
+## Concepts
+
+[Progress estimation](../concepts/progress-estimation.md) · [Input pacing](../concepts/input-pacing.md) · [Optimistic decisions](../concepts/fast-path.md) · [Lean certificate and replay](../concepts/verification.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [30ffccc4 · Model a common count of skipped recipients](../submissions/30ffccc4.md) · rejected
+- [63a94a20 · Leave room for one frame between release times](../submissions/63a94a20.md) · accepted
+- [1ced3b11 · Restore a wider timing estimate and resolve hinted values exactly](../submissions/1ced3b11.md) · rejected
+
+## Questions drawing on this study
+
+- [Can an incremental sender mask preserve every certificate choice?](../leads/sender-mask.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [30ffccc4](../submissions/30ffccc4.md) · [63a94a20](../submissions/63a94a20.md) · [1ced3b11](../submissions/1ced3b11.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

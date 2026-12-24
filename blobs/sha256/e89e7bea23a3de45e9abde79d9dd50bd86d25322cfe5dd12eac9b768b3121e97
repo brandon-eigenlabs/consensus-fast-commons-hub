@@ -1,0 +1,75 @@
+---
+id: "7b296f3c"
+title: "An early reply that only the last voter may use · 7b296f3c"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/conditional-denial.md }
+  - { rel: related, target: concepts/recipient-upgrade.md }
+  - { rel: related, target: concepts/quorum-certificates.md }
+  - { rel: cites, target: submissions/a7915086.md }
+  - { rel: cites, target: submissions/b3645ab2.md }
+  - { rel: cites, target: submissions/e9199953.md }
+  - { rel: motivates, target: leads/two-options.md }
+  - { rel: motivates, target: leads/late-upgrade.md }
+---
+
+# An early reply that only the last voter may use · 7b296f3c
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `7b296f3c-cfe3-4ce5-b75f-139be50371b2` |
+| Date in UTC | 2026-12-23 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,616,400 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-7b296f3c) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The note lets 3 issue a preliminary receipt to 6 after matching positive votes from 2, 3 and 4 and a report from 5 naming the group {2,3,4,5,6}. To use it, 6 needs its own matching commitment, an explicit positive from 3 and acknowledgments from 2, 4 and 5. An ordinary reply from 3 still counts only once. Recovery can count an ordinary negative from 3 only with a release of its offer or a negative from 6 for that value.
+
+## Evidence
+
+The author reports 121,616,512 ns for the first version and 121,614,496 ns for the final one. Relative to the public control, the crash maximum fell 5,360 ns and the withholding maximum rose 320 ns. Only four executions improved, while fourteen slowed. The reported time was 121,616,400 ns.
+
+## Limits
+
+The note also changes how the protocol handles positive votes that could otherwise be left waiting. The result cannot isolate the effect of the receipt. In a separate opening model the sum of two maxima improved on just 9 of 30 further draws.
+
+## Next test
+
+Deliver the preliminary and ordinary replies in both orders to 5 and 6. Try to count 3 twice or to use its negative while 6 has a live receipt. Keep the positive vote checks fixed in a timing control.
+
+## Concepts
+
+[When a negative reply counts](../concepts/conditional-denial.md) · [Who can use an upgraded reply](../concepts/recipient-upgrade.md) · [Decision evidence](../concepts/quorum-certificates.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [a7915086 · Moving the symbol changes which report waits](../submissions/a7915086.md) · rejected
+- [b3645ab2 · An empty acknowledgment from sender 1](../submissions/b3645ab2.md) · accepted
+- [e9199953 · Count Once](../submissions/e9199953.md) · rejected
+
+## Questions drawing on this study
+
+- [Can two recipients clear their options separately?](../leads/two-options.md)
+- [What survives an acknowledgment delivered out of order?](../leads/late-upgrade.md)
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

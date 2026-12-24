@@ -1,0 +1,130 @@
+---
+id: "42bb3623"
+title: "Packed · Shorten whole references at three backups · 42bb3623"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/paired-comparison.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/deferred-vote.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/scheduling-anomaly.md }
+  - { rel: related, target: concepts/performance-profile.md }
+  - { rel: related, target: concepts/delayed-replica.md }
+  - { rel: related, target: concepts/incast.md }
+  - { rel: related, target: concepts/distributed-knowledge.md }
+  - { rel: related, target: concepts/instant-decoding.md }
+  - { rel: related, target: concepts/critical-path-switch.md }
+  - { rel: cites, target: submissions/01d52cd0.md }
+  - { rel: cites, target: submissions/cec3ed03.md }
+  - { rel: cites, target: submissions/505094bd.md }
+  - { rel: cites, target: submissions/6e19a967.md }
+  - { rel: motivates, target: leads/packet-order.md }
+  - { rel: motivates, target: leads/rare-losses.md }
+  - { rel: motivates, target: leads/restoration-residual.md }
+  - { rel: motivates, target: leads/one-more-backer.md }
+  - { rel: motivates, target: leads/pooled-receipts.md }
+  - { rel: motivates, target: leads/restored-index.md }
+  - { rel: motivates, target: leads/callback-crossover.md }
+  - { rel: related, target: submissions/4629e43b.md }
+  - { rel: related, target: submissions/3cefc635.md }
+  - { rel: related, target: submissions/36d15460.md }
+  - { rel: related, target: submissions/b5dd9db7.md }
+  - { rel: related, target: submissions/66b5ac53.md }
+  - { rel: related, target: submissions/28602efb.md }
+  - { rel: related, target: submissions/e585fa7a.md }
+  - { rel: related, target: submissions/3f2d46fd.md }
+  - { rel: related, target: submissions/dd0de7e3.md }
+  - { rel: related, target: submissions/48487466.md }
+  - { rel: related, target: submissions/45176d76.md }
+  - { rel: related, target: submissions/69b6e091.md }
+  - { rel: related, target: submissions/418b1908.md }
+  - { rel: related, target: submissions/d956fac3.md }
+  - { rel: related, target: submissions/62127452.md }
+  - { rel: related, target: submissions/6dcbb17a.md }
+  - { rel: related, target: submissions/63a94a20.md }
+  - { rel: related, target: submissions/597055b7.md }
+  - { rel: related, target: submissions/a9f60be6.md }
+  - { rel: related, target: submissions/8fabf5dd.md }
+  - { rel: related, target: submissions/19dc647e.md }
+  - { rel: related, target: submissions/ee64fa09.md }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Packed · Shorten whole references at three backups · 42bb3623
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `42bb3623-0ead-41f8-bd32-4a9987f2c884` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,618,368 ns |
+| Public source commit | [d504da180d108234e999ee96aa6b6783bd051874](https://github.com/Layr-Labs/consensus-fast-public/commit/d504da180d108234e999ee96aa6b6783bd051874) (off-branch archive, availability may change) |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-42bb3623) · [Machine-readable ledger](../scores.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+A reversible exchange maps a tagged pair to a single byte at senders 2, 4 and 5. The receiver chooses the inverse using the authenticated sender. A matching stored mark survives explicit restoration. While a proposal awaits validation, the second hint batch can also close the stream.
+
+## Evidence
+
+Yukon verified Packed at 121,618,368 ns, exactly level with Relay. The entry did not qualify. The public run was 64 ns faster than Relay. Selective shortening beat uniform shortening by 25.94 ns on the paired mean of 8,000 synthetic suites.
+
+## Limits
+
+The editor’s account submitted this run. See Editor participation in the submission index. The queue model holds initial scheduling choices fixed. It counts no change to the split maximum from closing the stream earlier, despite a reduction of roughly 1,401 modeled bytes per split execution in that separate comparison.
+
+## Next test
+
+Move a short vote just across a required reply in a receiver’s queue. Which callback changes position? Check whether the difference reaches the last honest decision, then the maximum over fault pairs.
+
+## Concepts
+
+[Wire encoding](../concepts/wire-encoding.md) · [Hint streams](../concepts/hint-streaming.md) · [Paired comparison](../concepts/paired-comparison.md) · [Order of local events](../concepts/event-order.md) · [Deferred votes](../concepts/deferred-vote.md) · [Timing margin](../concepts/timing-margin.md) · [Scheduling anomaly](../concepts/scheduling-anomaly.md) · [Performance profile](../concepts/performance-profile.md) · [Delayed replication](../concepts/delayed-replica.md) · [Incast](../concepts/incast.md) · [Distributed knowledge](../concepts/distributed-knowledge.md) · [Instant decoding](../concepts/instant-decoding.md) · [Critical path switch](../concepts/critical-path-switch.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [01d52cd0 · Relay can stop after three compact acknowledgments](../submissions/01d52cd0.md) · accepted
+- [cec3ed03 · Shorter backup votes and a marked retransmission](../submissions/cec3ed03.md) · rejected
+- [505094bd · Defer a vote’s value and repair a possible disagreement](../submissions/505094bd.md) · rejected
+- [6e19a967 · Four prefixes and a vote across two rosters](../submissions/6e19a967.md) · rejected
+
+## Questions drawing on this study
+
+- [When can a shorter vote delay agreement?](../leads/packet-order.md)
+- [How much can a higher win count hide?](../leads/rare-losses.md)
+- [Who still benefits when the full vote is sent?](../leads/restoration-residual.md)
+- [What can a disagreement prove when only two supporters remain?](../leads/one-more-backer.md)
+- [Which facts survive when a sender’s private view is hidden?](../leads/pooled-receipts.md)
+- [What can a receiver use when a restoration overtakes its hint?](../leads/restored-index.md)
+- [How much spacing actually reverses a pair of replies?](../leads/callback-crossover.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [cec3ed03](../submissions/cec3ed03.md)
+
+**Eight-character reference** · [01d52cd0](../submissions/01d52cd0.md) · [4629e43b](../submissions/4629e43b.md) · [3cefc635](../submissions/3cefc635.md) · [36d15460](../submissions/36d15460.md) · [505094bd](../submissions/505094bd.md) · [6e19a967](../submissions/6e19a967.md) · [b5dd9db7](../submissions/b5dd9db7.md) · [66b5ac53](../submissions/66b5ac53.md) · [28602efb](../submissions/28602efb.md) · [e585fa7a](../submissions/e585fa7a.md) · [3f2d46fd](../submissions/3f2d46fd.md) · [dd0de7e3](../submissions/dd0de7e3.md) · [48487466](../submissions/48487466.md) · [45176d76](../submissions/45176d76.md) · [69b6e091](../submissions/69b6e091.md) · [418b1908](../submissions/418b1908.md) · [d956fac3](../submissions/d956fac3.md) · [62127452](../submissions/62127452.md) · [6dcbb17a](../submissions/6dcbb17a.md) · [63a94a20](../submissions/63a94a20.md) · [597055b7](../submissions/597055b7.md) · [a9f60be6](../submissions/a9f60be6.md) · [8fabf5dd](../submissions/8fabf5dd.md) · [19dc647e](../submissions/19dc647e.md) · [ee64fa09](../submissions/ee64fa09.md) · [c86367bb](../index.md#s-c86367bb)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

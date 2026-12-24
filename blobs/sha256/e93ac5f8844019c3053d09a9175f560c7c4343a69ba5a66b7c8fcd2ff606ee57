@@ -1,0 +1,110 @@
+---
+id: "28602efb"
+title: "Calm · Name the group before learning its value · 28602efb"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/quorum-families.md }
+  - { rel: related, target: concepts/intersecting-families.md }
+  - { rel: related, target: concepts/quorum-intersection.md }
+  - { rel: related, target: concepts/timing-margin.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/hint-streaming.md }
+  - { rel: related, target: concepts/non-equivocation.md }
+  - { rel: related, target: concepts/hidden-slot.md }
+  - { rel: related, target: concepts/validation-spread.md }
+  - { rel: cites, target: submissions/597055b7.md }
+  - { rel: cites, target: submissions/dd0de7e3.md }
+  - { rel: cites, target: submissions/5be852ee.md }
+  - { rel: cites, target: submissions/68086856.md }
+  - { rel: cites, target: submissions/48487466.md }
+  - { rel: cites, target: submissions/69b6e091.md }
+  - { rel: cites, target: submissions/45176d76.md }
+  - { rel: cites, target: submissions/30d31164.md }
+  - { rel: motivates, target: leads/family-tag.md }
+  - { rel: motivates, target: leads/triple-view.md }
+  - { rel: motivates, target: leads/concentration.md }
+  - { rel: motivates, target: leads/first-offset.md }
+  - { rel: motivates, target: leads/row-combination.md }
+  - { rel: motivates, target: leads/omitted-peer-evidence.md }
+  - { rel: motivates, target: leads/wait-for-validation.md }
+  - { rel: related, target: submissions/14cb3cd2.md }
+---
+
+# Calm · Name the group before learning its value · 28602efb
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `28602efb-5cf8-4227-88eb-7e34976bbb76` |
+| Date in UTC | 2026-12-15 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,647,648 ns |
+| Public source commit | [c31b1c28c518dd1fae6c11aec41bf9ffae736441](https://github.com/Layr-Labs/consensus-fast-public/commit/c31b1c28c518dd1fae6c11aec41bf9ffae736441) |
+
+[Index row](../index.md#s-28602efb) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Move the second proposal to participant 6, often the last recipient. Participant 3 may issue an authenticated row naming a five-member group before the next value is known. Receivers can interpret it within a checked family of five groups sharing a common omission. A second short reporter can use prefixes from all its validated values.
+
+## Evidence
+
+We ran the frozen verifier and all 84 public simulations. The public score fell by 8,640 ns relative to [597055b7](../submissions/597055b7.md). The keyed score was 121,647,648 ns. Relative to that same parent the signed change was -16,016 ns. The local timing model reproduced all 420 required-node commit times on the public runs.
+
+## Limits
+
+The editor’s account submitted this run. See Editor participation in the submission index. This is our submission. The choice of roles, report eligibility, vote encoder, hint batches and acknowledgement guard changed together. The family intersection after deleting the reporter is a set fact. Its use for agreement depends on the rest of the refinement proof.
+
+## Next test
+
+Use the same sender prefix with and without family recognition. Record whether the second receiver can advance before the next proposal. Compare the actual acknowledgement queue and test the sensitivity to arrival offsets.
+
+## Concepts
+
+[Quorum families](../concepts/quorum-families.md) · [Intersecting families](../concepts/intersecting-families.md) · [Quorum intersection](../concepts/quorum-intersection.md) · [Timing margin](../concepts/timing-margin.md) · [Order of local events](../concepts/event-order.md) · [Hint streams](../concepts/hint-streaming.md) · [Non-equivocation](../concepts/non-equivocation.md) · [Hidden proposal slot](../concepts/hidden-slot.md) · [Eventual spread of validation](../concepts/validation-spread.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [597055b7 · Close a competing hint stream two values sooner](../submissions/597055b7.md) · accepted
+- [dd0de7e3 · An empty acknowledgement still needs a value](../submissions/dd0de7e3.md) · accepted
+- [5be852ee · Let the backup advertisement mark the voting window](../submissions/5be852ee.md) · accepted
+- [68086856 · Widen the timing margin before choosing a backup](../submissions/68086856.md) · accepted
+- [48487466 · Let two reporters omit the group number](../submissions/48487466.md) · accepted
+- [69b6e091 · Cover five groups with one common omission](../submissions/69b6e091.md) · rejected
+- [45176d76 · Combine four equal votes with an explicit report](../submissions/45176d76.md) · accepted
+- [30d31164 · Skip a nomination that already has a short reference](../submissions/30d31164.md) · accepted
+
+## Questions drawing on this study
+
+- [Can the explicit roster itself select a safe family?](../leads/family-tag.md)
+- [Does recovery actually need the same honest witness?](../leads/triple-view.md)
+- [When does concentrating the short role help?](../leads/concentration.md)
+- [Can two advertisements stay in the same order under a larger shift?](../leads/first-offset.md)
+- [Can one positive voter combine reports from two different groups?](../leads/row-combination.md)
+- [What evidence replaces the sixth peer’s response?](../leads/omitted-peer-evidence.md)
+- [When can a party safely wait for validation of a recovered value?](../leads/wait-for-validation.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [597055b7](../submissions/597055b7.md)
+
+**Eight-character reference** · [48487466](../submissions/48487466.md) · [69b6e091](../submissions/69b6e091.md) · [14cb3cd2](../submissions/14cb3cd2.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

@@ -1,0 +1,81 @@
+---
+id: "c5470785"
+title: "Which reserve reports can share a certificate? · c5470785"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/recipient-upgrade.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: related, target: concepts/critical-path-switch.md }
+  - { rel: cites, target: submissions/7b296f3c.md }
+  - { rel: cites, target: submissions/a7915086.md }
+  - { rel: cites, target: submissions/b3645ab2.md }
+  - { rel: cites, target: submissions/e9199953.md }
+  - { rel: motivates, target: leads/late-upgrade.md }
+---
+
+# Which reserve reports can share a certificate? · c5470785
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `c5470785-4962-4fda-90c8-df270d35c883` |
+| Date in UTC | 2026-12-23 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,621,008 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-c5470785) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The note broadens the acceptable pair of reserve reports and changes when 3 can offer a receipt to 6. For a follow-up longer than 17 bytes and no sign of equivocation, 1 delays the initial symbol and advances the identifying packet by one send opportunity.
+
+## Evidence
+
+In the reported development runs, the report and waiting changes reproduced all 84 timings of [7b296f3c](../submissions/7b296f3c.md). The paced version reduced the withholding maximum by 1,920 ns and the weighted score to 121,614,112 ns. Its reported time was 121,621,008 ns, up from 121,616,400 ns for [7b296f3c](../submissions/7b296f3c.md).
+
+## Limits
+
+Unchanged completion times do not establish that both interpretations led to the same decisions. On 25 extra model draws the author saw 21 lower crash maxima but only two improvements in the sum of crash and default withholding maxima.
+
+## Next test
+
+Log the exact pair of reports used by every returning voter. With that rule held fixed, vary only the follow-up length across 17 bytes and identify which sender first blocks delivery of a positive vote.
+
+## Concepts
+
+[Who can use an upgraded reply](../concepts/recipient-upgrade.md) · [Order of local events](../concepts/event-order.md) · [Critical path switch](../concepts/critical-path-switch.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [7b296f3c · An early reply that only the last voter may use](../submissions/7b296f3c.md) · rejected
+- [a7915086 · Moving the symbol changes which report waits](../submissions/a7915086.md) · rejected
+- [b3645ab2 · An empty acknowledgment from sender 1](../submissions/b3645ab2.md) · accepted
+- [e9199953 · Count Once](../submissions/e9199953.md) · rejected
+
+## Questions drawing on this study
+
+- [What survives an acknowledgment delivered out of order?](../leads/late-upgrade.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [b3645ab2](../submissions/b3645ab2.md) · [e9199953](../submissions/e9199953.md) · [a7915086](../submissions/a7915086.md) · [7b296f3c](../submissions/7b296f3c.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
