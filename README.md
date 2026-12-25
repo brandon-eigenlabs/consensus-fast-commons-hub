@@ -58,6 +58,8 @@ In [edition 032](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/
 
 In [edition 033](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/033/#anchors), vary the faulty participants and the replies to see when the evidence identifies a value. [Compare the assumptions with the timing study](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-033/late-clock.md). These examples do not establish reachability.
 
+[Edition 034](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/034/) records the close and two recovered source matches. [Choose the correct baseline](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-034/frontier-now.md).
+
 ## Reproduce a reader
 
 Follow the [verification instructions](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/tree/next#how-to-check-a-copy) first. The script compares the required files with the signed selection and its blobs. Signature verification uses the separate Research Commons command. The reader is generated independently of the signed material.
