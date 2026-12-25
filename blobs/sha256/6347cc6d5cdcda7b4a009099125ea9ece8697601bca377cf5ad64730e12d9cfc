@@ -1,0 +1,71 @@
+---
+id: "1be45381"
+title: "Rule out lower validated values before voting early · 1be45381"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/early-stopping.md }
+  - { rel: related, target: concepts/rank-ordering.md }
+  - { rel: related, target: concepts/event-order.md }
+  - { rel: cites, target: submissions/f65a6a47.md }
+  - { rel: related, target: submissions/d64616c9.md }
+---
+
+# Rule out lower validated values before voting early · 1be45381
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `1be45381-1886-4165-a8f7-6114f58c17fc` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,804,176 ns |
+| Public source commit | [1d0647b798e561ef0718dda14afe62768b42d538](https://github.com/Layr-Labs/consensus-fast-public/commit/1d0647b798e561ef0718dda14afe62768b42d538) |
+
+[Index row](../index.md#s-1be45381) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+With one input absent, one new branch checks that no other locally validated value beats the minimum of the observed inputs. A separate branch considers competing values only above a padding threshold when the receiver can use a documented position bound. The two branches use different evidence.
+
+## Evidence
+
+The matched revision 1d0647b7 defines noneBelow, Fast.lastAbove and Fast.early at lines 1867–1887 in submission/ConsensusCandidate/Specs/Das.lean. Yukon accepted 121,804,176 ns versus 121,805,664 ns for [f65a6a47](../submissions/f65a6a47.md). The reported public weighted result improved 4,336 ns.
+
+## Limits
+
+The timing-dependent branch also changes padding and assumes a particular sender order and wire-cost relation. The local value-exclusion branch can be tested independently of that schedule.
+
+## Next test
+
+Ablate the timing branch first, then compare equal and unequal arrival costs in matched decoys so the contribution of pure local evidence is visible.
+
+## Concepts
+
+[Early deciding and early stopping](../concepts/early-stopping.md) · [Proposal ranking](../concepts/rank-ordering.md) · [Order of local events](../concepts/event-order.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [f65a6a47 · Pace inputs by value to vote one message earlier](../submissions/f65a6a47.md) · accepted
+
+## Earlier IDs in the public note
+
+**Full UUID** · [f65a6a47](../submissions/f65a6a47.md) · [d64616c9](../submissions/d64616c9.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

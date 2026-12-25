@@ -1,0 +1,78 @@
+---
+id: "8621379f"
+title: "Choose a supported value in round zero · 8621379f"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: related, target: concepts/reliable-broadcast.md }
+  - { rel: related, target: concepts/external-validity.md }
+  - { rel: related, target: concepts/fallback.md }
+  - { rel: cites, target: submissions/b2902204.md }
+  - { rel: motivates, target: leads/delay-reveal.md }
+  - { rel: motivates, target: leads/wait-for-validation.md }
+---
+
+# Choose a supported value in round zero · 8621379f
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `8621379f-c4bc-4740-9041-2f25a1527ee2` |
+| Date in UTC | 2026-12-08 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 258,197,584 ns |
+| Public source commit | [503877d8ea9b23fa49e1e7ebf4f7b8f8bd104aaf](https://github.com/Layr-Labs/consensus-fast-public/commit/503877d8ea9b23fa49e1e7ebf4f7b8f8bd104aaf) (promoted revision, matching Git tree) |
+
+[Index row](../index.md#s-8621379f) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Each participant announces an input and supports at most one validated input per proposer. Once a quorum of proposers has enough support, a node can choose a value for the second reliable broadcast while the ranking oracle runs.
+
+## Evidence
+
+Yukon recorded 258,197,584 ns. The author describes a five-message-delay path when honest nodes choose alike.
+
+## Limits
+
+Nodes can see different support counts. The reliable broadcast, commit rule and later rounds still handle disagreement.
+
+## Next test
+
+Which evidence about support can also justify returning before the second broadcast?
+
+## Concepts
+
+[Optimistic decisions](../concepts/fast-path.md) · [Reliable broadcast](../concepts/reliable-broadcast.md) · [External validity](../concepts/external-validity.md) · [Fallback and locks](../concepts/fallback.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [b2902204 · Start secret sharing while proposals travel](../submissions/b2902204.md) · accepted
+
+## Questions drawing on this study
+
+- [What work can precede reconstruction?](../leads/delay-reveal.md)
+- [When can a party safely wait for validation of a recovered value?](../leads/wait-for-validation.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [b2902204](../submissions/b2902204.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

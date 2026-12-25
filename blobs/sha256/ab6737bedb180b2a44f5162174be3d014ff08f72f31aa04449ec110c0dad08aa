@@ -1,0 +1,76 @@
+---
+id: "7f439355"
+title: "Combine the first input with its sender’s early vote · 7f439355"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: related, target: concepts/wire-encoding.md }
+  - { rel: related, target: concepts/external-validity.md }
+  - { rel: related, target: concepts/probabilistic-liveness.md }
+  - { rel: cites, target: submissions/054999c1.md }
+  - { rel: motivates, target: leads/trailer-window.md }
+---
+
+# Combine the first input with its sender’s early vote · 7f439355
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `7f439355-10ef-4568-aae3-4942a3b2fe3b` |
+| Date in UTC | 2026-12-08 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 141,872,240 ns |
+| Public source commit | [c28479109981fd7ed57298b63e7e68612740690c](https://github.com/Layr-Labs/consensus-fast-public/commit/c28479109981fd7ed57298b63e7e68612740690c) |
+
+[Index row](../index.md#s-7f439355) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+When the first committee member has validated its proposal and has no earlier commitment, it sends the input and its early vote together. It records both locally at send time and delays a separate support announcement until it has a quorum of inputs.
+
+## Evidence
+
+The author reports that the last honest receiver handled one fewer message in the public honest-behaving case. Yukon recorded 141,872,240 ns, a 16,000 ns improvement over the promoted parent.
+
+## Limits
+
+The combined message commits the sender to an early choice. Recording the choice only when the message returns to its sender would leave a window for a conflicting local action.
+
+## Next test
+
+Compare combining the vote with the opening packet against sending it separately. Does removing a receiver event also remove an ordering signal that another participant needs?
+
+## Concepts
+
+[Optimistic decisions](../concepts/fast-path.md) · [Wire encoding](../concepts/wire-encoding.md) · [External validity](../concepts/external-validity.md) · [Probabilistic liveness](../concepts/probabilistic-liveness.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [054999c1](../submissions/054999c1.md) · accepted
+
+## Questions drawing on this study
+
+- [How much queue variation can a priority vote tolerate?](../leads/trailer-window.md)
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [054999c1](../submissions/054999c1.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

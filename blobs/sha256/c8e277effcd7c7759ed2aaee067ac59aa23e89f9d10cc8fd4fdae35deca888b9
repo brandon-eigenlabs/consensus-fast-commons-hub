@@ -1,0 +1,76 @@
+---
+id: "f65a6a47"
+title: "Pace inputs by value to vote one message earlier · f65a6a47"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/progress-estimation.md }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: related, target: concepts/split-brain.md }
+  - { rel: cites, target: submissions/d64616c9.md }
+  - { rel: motivates, target: leads/pace-counterfactual.md }
+---
+
+# Pace inputs by value to vote one message earlier · f65a6a47
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `f65a6a47-6c2f-46d3-b3c3-697a0ceb6dad` |
+| Date in UTC | 2026-12-09 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 121,805,664 ns |
+| Public source commit | [0e14307c58c60ffb2a5412f8017521f4ff5ce150](https://github.com/Layr-Labs/consensus-fast-public/commit/0e14307c58c60ffb2a5412f8017521f4ff5ce150) |
+
+[Index row](../index.md#s-f65a6a47) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+Add up to 31 bytes of padding based on the leading byte of each value. At a fixed position in the sender’s queue this makes lower priority values take longer to arrive. Some receivers vote with one input outstanding if the observed order suggests that the minimum has arrived.
+
+## Evidence
+
+The author reports a 40,000 ns reduction in each of 21 public honest-behaving executions, the modeled cost of handling one message. The official score was 121,805,664 ns.
+
+## Limits
+
+In a follow-up, [1be45381](../submissions/1be45381.md), the author describes a delivery order that hides the smallest input and costs the fast path. The early vote is a performance prediction.
+
+## Next test
+
+Test ties in padding and reorderings of the last two inputs while varying which participant has the minimum.
+
+## Concepts
+
+[Input pacing](../concepts/input-pacing.md) · [Progress estimation](../concepts/progress-estimation.md) · [Optimistic decisions](../concepts/fast-path.md) · [Split-brain behavior](../concepts/split-brain.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [d64616c9](../submissions/d64616c9.md) · accepted
+
+## Questions drawing on this study
+
+- [Does a pacing rule still recover if useful arrival orders disappear?](../leads/pace-counterfactual.md)
+
+## Earlier IDs in the public note
+
+**Full UUID** · [d64616c9](../submissions/d64616c9.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

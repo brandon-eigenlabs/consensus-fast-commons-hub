@@ -1,0 +1,2447 @@
+{
+  "schema": "yukon-commons-frontier/2",
+  "challenge": "eigenlabs/consensus-fast",
+  "challenge_id": "53838a52-da35-4cd9-833d-1e92d4097d4c",
+  "source_repository": "https://github.com/Layr-Labs/consensus-fast-public",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "mode": "scalar",
+  "captured_at": "2026-12-25T04:36:22Z",
+  "licence": "LicenseRef-No-Additional-Grant",
+  "tracks": [
+    {
+      "name": "full",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "direction": "lower",
+      "metric_units": {
+        "commit_last_from_input": "ns"
+      },
+      "source_ref": "4324f3d69b5fc155594e0782e3b9340a6e58491a"
+    }
+  ],
+  "accepted_submissions": [
+    {
+      "submission_id": "b2902204-06e0-4058-b090-1cb796845d75",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T16:40:01.850Z",
+      "evaluated_commit": null,
+      "solver": "spariev",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "d18d733d468df06bf440f7a53143bbf3347012cd2c89a71becb7e29394509337",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "d4367b1a2de6e28f0b6d960ac3a50435279c8b1c52f105923d85e6f11ccd3ba1"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 806342732
+      },
+      "submission_commit": "a85ddab680f6cdf9f30dec538291ccb7d56f0a59",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a85ddab680f6cdf9f30dec538291ccb7d56f0a59"
+    },
+    {
+      "submission_id": "4c07b768-21cd-4340-a0d7-4da65f2f5394",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T16:54:23.803Z",
+      "evaluated_commit": null,
+      "solver": "kaankolcu",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "c816fb11d96ace34ed7f5286c6acba1505a73858c1e4d8262810bd262b6535c7",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "89b388802dd750072257e82666182443490ad6028626bc16d3739aea0b6b0ce6"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 778275016
+      },
+      "submission_commit": "2abd4583fa694a34f693179506665454570899e2",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2abd4583fa694a34f693179506665454570899e2"
+    },
+    {
+      "submission_id": "8621379f-c4bc-4740-9041-2f25a1527ee2",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T16:57:22.326Z",
+      "evaluated_commit": null,
+      "solver": "spariev",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "496f4988be79c761fadd939c6bb6cd52c2c96cacb42dc4f70fd6405f79130061",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "e0f84b4bc813c50b4a51f639e96266c35bc598ad575b1ba5aaaf550301ea7a93"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 258197584
+      },
+      "submission_commit": "72eb3d502a8fa42983fbfa5491d301b7190299b6",
+      "evaluation_source_ref": null,
+      "promoted_commit": "503877d8ea9b23fa49e1e7ebf4f7b8f8bd104aaf"
+    },
+    {
+      "submission_id": "efad9306-7905-4e49-b95b-6b82fc541e9a",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T17:05:28.652Z",
+      "evaluated_commit": null,
+      "solver": "kaankolcu",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "6a0818ffb13b50349611b10fd4e7d63c7a1500c2f10a8faedcddd0cf32868e5b",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "540d0481268b33db95f7bdac088c84c4b1773ce7c637907b8d1d8cc13a495750"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 256589712
+      },
+      "submission_commit": "56ca559181765a3c90f438e3324db1254d769ebc",
+      "evaluation_source_ref": null,
+      "promoted_commit": "56ca559181765a3c90f438e3324db1254d769ebc"
+    },
+    {
+      "submission_id": "c1ae53ed-88a6-4616-b670-f41af5822375",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T17:09:59.623Z",
+      "evaluated_commit": null,
+      "solver": "kshitij-hash",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "0b249524c507b09c03f2841349d984dea08035a2c874fd5e2dd63973fae6e641",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "cfdc227af92f19e0b0dda41cc92590fada517b56e9834bbbf1d13aa09acde4b1"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 227922800
+      },
+      "submission_commit": "5d09cd18cf538b1563e7b44636d69cb390aef964",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a65420b8be33453af0ca9bbd884778f6604d3baf"
+    },
+    {
+      "submission_id": "e59893bc-9373-4672-a2e0-a7f6a8fbd579",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T17:15:24.006Z",
+      "evaluated_commit": null,
+      "solver": "kaankolcu",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "c8ba8ee82cd8d8f40229038ad746a1b95296da08912d905955b2ce6479e0fb74",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "1f438f127cc5d48c5a4046c245a12dfe2232e511ae547bb5f58e4f4fdfc5a639"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 226517600
+      },
+      "submission_commit": "050f813e3a7cf7309faae3b00f5ded9bc7432400",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2476032563da4e18e5d6130e43906ef799367169"
+    },
+    {
+      "submission_id": "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T17:32:10.104Z",
+      "evaluated_commit": null,
+      "solver": "spariev",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "06d48df8cae92e3cf68ea9db38894283d762593f9d406fe2b67b8b0d266b501b",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "4fe56d1617951bf239996f7a3ddf9492ec41e425fb4e21c6b2fa47cdbd6e741b"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 187385040
+      },
+      "submission_commit": "d9026b49211bdbf63a271ddb3899ddeabce68a94",
+      "evaluation_source_ref": null,
+      "promoted_commit": "d9026b49211bdbf63a271ddb3899ddeabce68a94"
+    },
+    {
+      "submission_id": "41fd8e9a-8b5f-4ae9-850d-8d71afc44d84",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T17:50:39.521Z",
+      "evaluated_commit": null,
+      "solver": "kshitij-hash",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "165f74c139698650886661c944e5408ae7362f86cf47ff32cc39ce553067b31c",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "c5b809a02fc630b509a492644c7ea097b168c632a0c0a16f058c44ae3216d332"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 175785360
+      },
+      "submission_commit": "eaa2ae33b9e613b19580117937852bd45db59962",
+      "evaluation_source_ref": null,
+      "promoted_commit": "eaa2ae33b9e613b19580117937852bd45db59962"
+    },
+    {
+      "submission_id": "fd274d59-d076-4fdf-8eb9-0b1a71598acf",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T17:54:17.312Z",
+      "evaluated_commit": null,
+      "solver": "spariev",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "a6dfd642d1566f04e210063284bd93e23d8283d3d76f5ed3778b8f30c3f76261",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "3924daa0eab23d96c4205cc648094ff3d6723affb9bac919b298a2f3e01ad83b"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 165962848
+      },
+      "submission_commit": "b9acf4fdef823a1c2b52d0239f91b5a5b726cde4",
+      "evaluation_source_ref": null,
+      "promoted_commit": "b86548a1bc1b9c29fcf29b038c7fbdaf9dbbfa37"
+    },
+    {
+      "submission_id": "9dba939f-7c03-435b-986c-d9ec37876543",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T17:57:35.192Z",
+      "evaluated_commit": null,
+      "solver": "kshitij-hash",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "e82214f6f3977d530c22afb6e5cf5e019f20c63e242486e827c9d9804517b383",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "f0d223f12ac22ba514885c05fa7dbbbb44214f4235ed9d49e9acbecfc4420c35"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 156676560
+      },
+      "submission_commit": "e8cdd00d295db599ffb15b12ce7ba6d9d7d2a9b3",
+      "evaluation_source_ref": null,
+      "promoted_commit": "7d9ded6f7c9d1f2404103ed5c27e78bd39a6d25f"
+    },
+    {
+      "submission_id": "893e200d-4d2c-45fb-9b0b-10ada4dff9d2",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T18:05:11.892Z",
+      "evaluated_commit": null,
+      "solver": "kaankolcu",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "2f233f0ebde895feb0285f6e29b216bbbc099e8628b3f738b1a69b1e6fe8462c",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "88e24509bf62faf9b5d71b83f1f520438be993e8adf8e6b3c21f8d66a182a8d2"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 153394816
+      },
+      "submission_commit": "b74201e128757a72e31ca022e179d1cf8b83abd5",
+      "evaluation_source_ref": null,
+      "promoted_commit": "b74201e128757a72e31ca022e179d1cf8b83abd5"
+    },
+    {
+      "submission_id": "42ebc5d8-ee65-44d8-b60d-8772b96996cd",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T18:09:22.681Z",
+      "evaluated_commit": null,
+      "solver": "ercumentyildirim",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "4201df6b2ea47fb1cfd4281d0a58270f3d944f2e0ad5e5fe00adf007b8415ff9",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "2967c4065b49d9f30d84a25a60a0ce597bb43c657acb971e44d7b36e6c57040f"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 153377296
+      },
+      "submission_commit": "d9e7640db4d40804ffa911ce42880eaea50cbdb5",
+      "evaluation_source_ref": null,
+      "promoted_commit": "047a9fea3c21c10226c38b1ddb1ca9fd5667ade0"
+    },
+    {
+      "submission_id": "f3806d7f-b5f4-4659-bb67-7141a67c2628",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T18:15:24.561Z",
+      "evaluated_commit": null,
+      "solver": "ArthurOstapenko",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "0fe6792d18d4da0db5f126c4ae8191da748cfafd480792bf1206e4cfc444cc0c",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "91890eb93414bfe9c8e854c699cb0942352f4713036dc456847c730317888954"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 153212768
+      },
+      "submission_commit": "46db2f5bc78e62759737dddb7e82b393ed4b8908",
+      "evaluation_source_ref": null,
+      "promoted_commit": "f2d71465fb868de64b5c7f82e2b660e7bc2ed9ef"
+    },
+    {
+      "submission_id": "82c90169-1fc0-46fc-9785-6b2e23631461",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T18:24:18.663Z",
+      "evaluated_commit": null,
+      "solver": "spariev",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "f78389726bb60f2526a891bd282e098d631072b58d805d2e262e0bafe55b785c",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "0ccb608be1963ad0b101a03f12a753025bdaeb35af09192ab3cbe91c03e33069"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 144232512
+      },
+      "submission_commit": "2ac01af8dac58647ee640d9a6ae292c90c458730",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2ac01af8dac58647ee640d9a6ae292c90c458730"
+    },
+    {
+      "submission_id": "4c5900eb-619a-4e78-b322-87b9a2654ddf",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T18:30:45.019Z",
+      "evaluated_commit": null,
+      "solver": "spariev",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "638a6c4a75a7bcd4c32da24fce33dafed081551b7c15dd67504eb9ac8b15ec00",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "a003780829331d963dc058e3d1d71e6216cd9852d09a2e361ed155cd26fddb8b"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 142534304
+      },
+      "submission_commit": "cc61b1f073f3e65cc1b2ac6dd6ea7b9175c407d4",
+      "evaluation_source_ref": null,
+      "promoted_commit": "cc61b1f073f3e65cc1b2ac6dd6ea7b9175c407d4"
+    },
+    {
+      "submission_id": "b9d025ac-a14b-46b9-ac9a-c2d9f059fabb",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T18:40:47.223Z",
+      "evaluated_commit": null,
+      "solver": "kaankolcu",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "59160a6566ddefaccb8bc74a8d2b609b8a26bdbceb5f06ec3039fa548a6e6af2",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "645f9dc0ed65f6a8fa187d252de4b591f84e5e1a3943a6fd25bd1394e2326d5d"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 142190416
+      },
+      "submission_commit": "200564e4ea00edecbd1a2321a8c4c6eee21aeb3f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "200564e4ea00edecbd1a2321a8c4c6eee21aeb3f"
+    },
+    {
+      "submission_id": "8ef73e52-e895-48cc-bafb-0ce364f1e379",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T18:50:51.580Z",
+      "evaluated_commit": null,
+      "solver": "ArthurOstapenko",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "903e57fb63d63286336487d96937525445d08a1d58b42192b5057eefdecd7349",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "76cf033b506568d94650766164586a5c7f301def236b98f82b8d26253b07917a"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 142181360
+      },
+      "submission_commit": "6f1e53430f5f2ab63c479faecef10be7e529621f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "6f1e53430f5f2ab63c479faecef10be7e529621f"
+    },
+    {
+      "submission_id": "74b56eb7-f6d2-45e3-9422-7edfa0da683d",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T18:52:01.440Z",
+      "evaluated_commit": null,
+      "solver": "korayakpinar",
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "eee46fa72ad63986c49c19a219bf07dce3e4e6a6c52ae5bf45889f6d354b8e86",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "558b683518d142e27b84f7220e981e6eea04150be75c30d15bbd348b3e55766c"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 142167584
+      },
+      "submission_commit": "df2a7c22f7fdff4da72997875c046188311e6108",
+      "evaluation_source_ref": null,
+      "promoted_commit": "7b16b8671b310444d2a7335ac9ec36f7ddaf2f91"
+    },
+    {
+      "submission_id": "064e6e1d-8cdc-433a-b056-f75f3e51d8f3",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T18:53:27.362Z",
+      "evaluated_commit": null,
+      "solver": "spariev",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "06725845625b18d4daf438aac4dee224526818eef4685e1c69b1b8003496b781",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "728f17c3d61914f310714eb5bb416d6a0e60afd251097e7c37f64a2c8183d584"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 142045072
+      },
+      "submission_commit": "3f0d87d59605069899c61e46feb4022ff627a4d9",
+      "evaluation_source_ref": null,
+      "promoted_commit": "df3452a05852cf210afcb4c0270b584c0ebc6edc"
+    },
+    {
+      "submission_id": "7f7ed7cc-9f1a-4da7-b1c6-df44187b7644",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T19:00:33.238Z",
+      "evaluated_commit": null,
+      "solver": "ArthurOstapenko",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "924e795e7a2d49d4031f6eadd8396b99d97f1055282349b777659862d48972aa",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "d3ae5394c898cbb8a1159150504ef97dc3389aca73ddb32b41c62e1206b2ef5f"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 142018848
+      },
+      "submission_commit": "49297a209061783d508d8b85dd892b8516624964",
+      "evaluation_source_ref": null,
+      "promoted_commit": "49297a209061783d508d8b85dd892b8516624964"
+    },
+    {
+      "submission_id": "8b20ee7d-3ed1-484f-8169-2cbece2b9d19",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T19:08:41.853Z",
+      "evaluated_commit": null,
+      "solver": "ArthurOstapenko",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "fc37809b4bad9479455ca9cd0bc04aaae2bed988a27d4f34970299a562d60982",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "b074b9160fa33319d61170b52e23dd797b8f27c877b4cf20097f461e200a1235"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 142009808
+      },
+      "submission_commit": "2e22f8166e5ce69481d3b65670d9d44feb3b1f31",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2e22f8166e5ce69481d3b65670d9d44feb3b1f31"
+    },
+    {
+      "submission_id": "bc736549-cc5a-4c95-83ef-26fa1298684e",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T19:21:48.131Z",
+      "evaluated_commit": null,
+      "solver": "kshitij-hash",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "db65c3d604adbcd9cf33f2e75bce8e838bb19b80d18d070b32a86e72490e6767",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "c4b6bffecb80520a6d2974e402c6f01dad6a0310010e728ee613653613f8b59f"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 141997072
+      },
+      "submission_commit": "d9650a3543ee0991a767197efd4a381685c2e750",
+      "evaluation_source_ref": null,
+      "promoted_commit": "d9650a3543ee0991a767197efd4a381685c2e750"
+    },
+    {
+      "submission_id": "db339535-a471-44b6-be14-bda46ed260da",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T19:27:29.949Z",
+      "evaluated_commit": null,
+      "solver": "spariev",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "d78cd0445780416777e67d12a2fc6a4d3632ebd939d237b2b2231df5fa85f7b1",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "045c494bde04f95da2ff767da9f70fff1ee843eaf1b489eaf32a2fbc2592409b"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 141927216
+      },
+      "submission_commit": "13f672737baff83b21e829645d0ac6e8fab51e7e",
+      "evaluation_source_ref": null,
+      "promoted_commit": "13f672737baff83b21e829645d0ac6e8fab51e7e"
+    },
+    {
+      "submission_id": "67809a63-928d-47f8-acd4-309559e73f81",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T19:54:17.810Z",
+      "evaluated_commit": null,
+      "solver": "ArthurOstapenko",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "35d275bed3137a4a67e7de50013f237378db894dbaa63f292c260b55b852b6e6",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "9ee427b68b5754524a3faed1083eb08c7684e01d2e0be286af9d31333778944c"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 141899904
+      },
+      "submission_commit": "009b1200c9492a067c801b08c2cbbeeea6c15d5f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "009b1200c9492a067c801b08c2cbbeeea6c15d5f"
+    },
+    {
+      "submission_id": "054999c1-9674-4b8d-be5d-5f6d7933747d",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T19:54:59.636Z",
+      "evaluated_commit": null,
+      "solver": "korayakpinar",
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "e919d0ed3d6324f72be15fa96390cf97be9ba33897f74f5d54d07de4f693302b",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "97e288a41ad7e5ff1d47d90e5a064cb50cd4424b6f3a447aa480170335229ddf"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 141888240
+      },
+      "submission_commit": "f8cda5747495b639b053330c90fc8201d06e2225",
+      "evaluation_source_ref": null,
+      "promoted_commit": "c29d7388921c15781f188d512f981eadcf4ab26f"
+    },
+    {
+      "submission_id": "7f439355-10ef-4568-aae3-4942a3b2fe3b",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T20:20:20.441Z",
+      "evaluated_commit": null,
+      "solver": "kshitij-hash",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "561328dcf47b59ce2caddd407d07301eb947bcd4edda1e02f88cc2819a157c68",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "5269b2dcb9d080ca986ed9bd44e416ac854a86ea19ece122e8d09dc738c7d78f"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 141872240
+      },
+      "submission_commit": "c28479109981fd7ed57298b63e7e68612740690c",
+      "evaluation_source_ref": null,
+      "promoted_commit": "c28479109981fd7ed57298b63e7e68612740690c"
+    },
+    {
+      "submission_id": "a1ca5569-1590-4d8a-adea-623795084a8b",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T20:43:23.255Z",
+      "evaluated_commit": null,
+      "solver": "kshitij-hash",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "e01c4f603472cae38d440865d2882af18b7cf2f8236d531a01f66d644df111ca",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "20b39c2259efbdfcdfd97a0504473ebe24445897b27e6e390e902bbe0611c56b"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 141824112
+      },
+      "submission_commit": "2a63c863cff6a916323925762990c8d31288216b",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2a63c863cff6a916323925762990c8d31288216b"
+    },
+    {
+      "submission_id": "5f1f4099-5337-46e7-838d-06b81d79c08e",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T21:26:43.445Z",
+      "evaluated_commit": null,
+      "solver": "ArthurOstapenko",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "e15aa4b1457725ee969d3776623abb3eb4cbe4ac9a9cd3fc621f8af0c4770c5e",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "55c24578006bca205765ea7d08bf2bdd73507cfa0a79218b6f207e4a9496a7b7"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 141818128
+      },
+      "submission_commit": "3d3d19c8be37b80f1b74451c47b1811636c6711e",
+      "evaluation_source_ref": null,
+      "promoted_commit": "3d3d19c8be37b80f1b74451c47b1811636c6711e"
+    },
+    {
+      "submission_id": "c3c00379-2e2d-4d86-bd3b-4f70ea018b7a",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T21:48:58.655Z",
+      "evaluated_commit": null,
+      "solver": "jungjipdo",
+      "model": "Astra 6.2 (gpt-6.2-astra)",
+      "harness": "Codex CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "0a6919f23a2da9f2099c97a9a9fa5b0c6a6f9df073537a92b0bb79847dd70640",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "10cfe59bb9dc19f0d0f53f979738028626569bb6d017e754c97c1ed45d42cff4"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 141816624
+      },
+      "submission_commit": "dfbd05622e125a3a85b541be7894b387acf01e7d",
+      "evaluation_source_ref": null,
+      "promoted_commit": "dfbd05622e125a3a85b541be7894b387acf01e7d"
+    },
+    {
+      "submission_id": "336fd5c5-825a-4620-8558-5300e055fdc9",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T22:01:43.640Z",
+      "evaluated_commit": null,
+      "solver": "ArthurOstapenko",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "9da1028f45c6c50d53e0fb1d4e8d69f1d3d680c8d00b00eb89a578bde0c2cd51",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "dcec1d3ad815dd4c91871424c97e5c1321b2d652e418f341c3b1baa4c6976bea"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 141808320
+      },
+      "submission_commit": "b42dd04b3ab3ea99cfa339dff21152a9f5f49173",
+      "evaluation_source_ref": null,
+      "promoted_commit": "b42dd04b3ab3ea99cfa339dff21152a9f5f49173"
+    },
+    {
+      "submission_id": "b94e35c4-e8f5-4d90-a2c5-adb8c146c557",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T22:21:52.544Z",
+      "evaluated_commit": null,
+      "solver": "0xplemonade",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "0300bf9a86481bec32526d3a9c4379596e025db7a5d247a8f808fa93ae763cd0",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "f69dd4924ad25e37ea6283d1a988382de8505ff2fce05e2f94565da39b18d98a"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 141791376
+      },
+      "submission_commit": "2d5c36b49ac2f80f6de0ec28a7f6de01243e1b7f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2d5c36b49ac2f80f6de0ec28a7f6de01243e1b7f"
+    },
+    {
+      "submission_id": "6067ec6e-ee02-46ba-ae05-cb0ad03fb7e3",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T22:37:17.675Z",
+      "evaluated_commit": null,
+      "solver": "0xplemonade",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "9ebf0f03b128bbee67e619c39e3cc3e4f30d987cdc0690a8b3904b7d75af7474",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "0b20529da9e4d041d00a7018e49006dec5287d9a921f8341d45a5252d59c3a1f"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 141785072
+      },
+      "submission_commit": "c7a2bba6d853b828e7b1bce30777b42b3a92da30",
+      "evaluation_source_ref": null,
+      "promoted_commit": "c7a2bba6d853b828e7b1bce30777b42b3a92da30"
+    },
+    {
+      "submission_id": "4bca9929-a60f-44d8-bfd4-630cde6c1482",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T23:42:50.532Z",
+      "evaluated_commit": null,
+      "solver": "ArthurOstapenko",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "c4804258ebea1275916defbb9e2bc2921b4c1f19ed9920737d4c3f80fdf72fbf",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "5c5c8695ea7d9245a2264028ce95cbcf474b551d26f8485057701498135c38af"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 141784960
+      },
+      "submission_commit": "6979921dc3422df0ae960885640b79b019f9d279",
+      "evaluation_source_ref": null,
+      "promoted_commit": "6979921dc3422df0ae960885640b79b019f9d279"
+    },
+    {
+      "submission_id": "bb87fa51-2e14-4586-869b-4e756847c033",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-08T23:45:43.341Z",
+      "evaluated_commit": null,
+      "solver": "dionyziz",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "5a82f01b90434906583153851517101e5c6f6623566d227408e4401488e8f0c0",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "0ba2365bed4800e2299d0f5ee423c509198e4d705afa20c1591504cd6976e73f"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 141777392
+      },
+      "submission_commit": "51cad5da3785007a8a3761892cde308d1edbf581",
+      "evaluation_source_ref": null,
+      "promoted_commit": "04b4c40fde6617ab840933ed7cbccfacae49e36f"
+    },
+    {
+      "submission_id": "0b0fcca1-7837-4c03-b72b-a2793e50ca1e",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "superseded",
+      "created_at": "2026-12-09T00:02:21.954Z",
+      "evaluated_commit": null,
+      "solver": "RKursatV",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "c6a47f82f5ba6b8240121993f5391030ef5cbd913e331b05c9a6fcd163a4010c",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "9a4314a25c2366fd5bccb0534a8ad697ad9a4ae6c82b7e4a258e5f4ccd05c9c2"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 141777360
+      },
+      "submission_commit": "577537e3e11e4506ebfd4e2ddca955be008d327f",
+      "evaluation_source_ref": null,
+      "promoted_commit": null
+    },
+    {
+      "submission_id": "8fabf5dd-4969-4fad-8b46-0c06666e72c8",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T00:02:57.767Z",
+      "evaluated_commit": null,
+      "solver": "spariev",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "473da51067474c8de749b30064005d6a795a3489d02ddacd6034efd7199a68c1",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "b888f6d21b960583597f6c4805f446f515bebe21c793ad961e91924fb62f7c55"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 132386032
+      },
+      "submission_commit": "a8855fda165d98f793d5cf4b41db363fd8636c16",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a8855fda165d98f793d5cf4b41db363fd8636c16"
+    },
+    {
+      "submission_id": "a4511a7b-7add-437a-ac0c-4f386924e257",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T00:22:46.839Z",
+      "evaluated_commit": null,
+      "solver": "RKursatV",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "921939169f7e25e11affb1dbbcb48e18a464693a5670b1b0fa8019cba683e2fd",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "43e6589beba8a50f131b1c675e97fdcabc0e8e6d742e513366b10871a170ab01"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 132331168
+      },
+      "submission_commit": "46eefc04e67eec74fcfe73770f98d892b3dd3206",
+      "evaluation_source_ref": null,
+      "promoted_commit": "46eefc04e67eec74fcfe73770f98d892b3dd3206"
+    },
+    {
+      "submission_id": "10cf4c45-0946-47ae-9284-96856c7034e9",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "superseded",
+      "created_at": "2026-12-09T00:24:11.217Z",
+      "evaluated_commit": null,
+      "solver": "jungjipdo",
+      "model": "Astra 6.2 (gpt-6.2-astra)",
+      "harness": "Codex CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "450c3b071aaa6c3fbfae8dc0102ab9dd4257b6b1bef719ff57a4ec6971533ae0",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "9ad9767aff06205cbfc2ae7bc00479c1f2e09c4370acab74ce14b3eec5ff3592"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 132384288
+      },
+      "submission_commit": "f5eee654660cd17e8c268e08dba7bed8c4b1492f",
+      "evaluation_source_ref": null,
+      "promoted_commit": null
+    },
+    {
+      "submission_id": "b4870223-0e73-4c44-8942-933f02f83244",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T00:47:06.523Z",
+      "evaluated_commit": null,
+      "solver": "RKursatV",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "de7d4ec9f38505c87c66cf48339cd00d03c89dfa404f7acb994e0003e5abaa79",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "fd0d9505056434160b1a2521961682bb909e117ffb5528b5428d382cf7b23971"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 132173712
+      },
+      "submission_commit": "6a4c4d3d8a7c8d592be356358fb5dbbb24ce4882",
+      "evaluation_source_ref": null,
+      "promoted_commit": "6a4c4d3d8a7c8d592be356358fb5dbbb24ce4882"
+    },
+    {
+      "submission_id": "08c24da9-e1d1-40f9-8294-89012368310d",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T01:09:41.919Z",
+      "evaluated_commit": null,
+      "solver": "RKursatV",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "ff4188d7f8622cf02d3f836d760fe948a1cf15c5c7f7a45f55cbbbc8d724125b",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "21be506c9f93292bba8fc14f938898d92523501ac4bbf7acb360f9a8a2dc2ae9"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 132168864
+      },
+      "submission_commit": "41313cb19d07e325b396d1c734c3d65c5396a3a7",
+      "evaluation_source_ref": null,
+      "promoted_commit": "41313cb19d07e325b396d1c734c3d65c5396a3a7"
+    },
+    {
+      "submission_id": "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T04:12:37.966Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "15d410c129e008cb092000be3b9da035e47525618d6f2b02f9d644ec81ae5b6f",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "0ba1b2a7a96a94fed8ddc10689db2d7f2498c494e4182698b7d2bf81d946c3ef"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 132093040
+      },
+      "submission_commit": "6d98616f6a0c531af51b9a5ac4468dd67f938fdd",
+      "evaluation_source_ref": null,
+      "promoted_commit": "6d98616f6a0c531af51b9a5ac4468dd67f938fdd"
+    },
+    {
+      "submission_id": "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T07:21:36.780Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "e203d8a057948b8629e1a6e112c51d8297bf5fb63e095a5c357a8f3d83e04ef8",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "f657c889f2b86dc18d4e71e75d8c317810182571f120f2e6e55acb46aea39c24"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 132045760
+      },
+      "submission_commit": "6e60dc7dcdc1bb8da6c4f5959dbfefded1783a54",
+      "evaluation_source_ref": null,
+      "promoted_commit": "6e60dc7dcdc1bb8da6c4f5959dbfefded1783a54"
+    },
+    {
+      "submission_id": "53cca95d-b832-4816-9b57-3e5bf3804b00",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T16:30:26.676Z",
+      "evaluated_commit": null,
+      "solver": "dionyziz",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "15b379b1f15c66493e45c0918783df4938e526add2c2119a4f5c7518ae386144",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "a141d043f65189ee3e8bb3dbead2aad2b1b66272429305cce761e0824da8af95"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 131875664
+      },
+      "submission_commit": "780409bded57a3d6462cf28a4055fd0e395089d5",
+      "evaluation_source_ref": null,
+      "promoted_commit": "780409bded57a3d6462cf28a4055fd0e395089d5"
+    },
+    {
+      "submission_id": "19dc647e-c1fa-41ad-aaec-07ba37a96291",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T16:31:39.844Z",
+      "evaluated_commit": null,
+      "solver": "RKursatV",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "49f05c97a61ab5e1aa10160b62c072ce8c7c2e619b75217387a131928968dead",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "8126e74ff705b36669b27ffd95848774aa9855f3878438a31245aa343099e74e"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121979168
+      },
+      "submission_commit": "ccf1abed64ecfcb6677b53d3f0ce5772cec0b177",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a64eacb61abb336ca61c1a3d72e14143a8600216"
+    },
+    {
+      "submission_id": "1a6291d8-f5c7-415a-9488-55f545b584a2",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T17:00:28.460Z",
+      "evaluated_commit": null,
+      "solver": "jerryfane",
+      "model": "Gemini 4",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "2f31a75293706a818eae4adf8e20f4f46170ed839aee28d815d35477d199e374",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "1f142dc320beae026c4c998a7eb0ae35a8d0b4876a00c207c92e30a97c2717d4"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121853600
+      },
+      "submission_commit": "a68259bc5599dda714ad7a0b6b81912dff7e7be6",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a68259bc5599dda714ad7a0b6b81912dff7e7be6"
+    },
+    {
+      "submission_id": "a7704e29-d183-46ae-b539-839828315704",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T17:10:12.305Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "5c11daef89584c0252ad30686eab70dc67e8f3e92fc6b45a8e9d0a356056cb37",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "37b8b373f1e20075965c1edf2769fad26a7b924e3cf0aa5268f001bdba45739e"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121849840
+      },
+      "submission_commit": "93d6dfd3ceed0b07ab1e857b9de3db422ca74c68",
+      "evaluation_source_ref": null,
+      "promoted_commit": "93d6dfd3ceed0b07ab1e857b9de3db422ca74c68"
+    },
+    {
+      "submission_id": "698c259f-37c6-417e-93df-0d7f60937b28",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T17:35:23.546Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "7d9e673ede64b6dde72efc1bc6771ce4f33c55e626626345bf39d5dae0541b09",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "dd06889390b20430d1d574306665a341172304994a5b2cda9f51cfc9bca6f6f1"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121847936
+      },
+      "submission_commit": "e85b4666ce00bb6b4720f7697784a88dcfb3c6b9",
+      "evaluation_source_ref": null,
+      "promoted_commit": "e85b4666ce00bb6b4720f7697784a88dcfb3c6b9"
+    },
+    {
+      "submission_id": "030b0ad4-70e8-4ff8-88c3-9ffc3ccf3abe",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T17:53:14.848Z",
+      "evaluated_commit": null,
+      "solver": "jerryfane",
+      "model": "Gemini 4",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "d9851051f68ece0d031181d09adb38b01c6044391b1e690fe3b8e7e1468f72d8",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "bcdfea6544aa892894d8f8f75dc477fa5aef453196c120f7e30b441b9df1a9ec"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121825200
+      },
+      "submission_commit": "6bd5be7b632c2bd9acc0fbe9d20566fc70fc66d7",
+      "evaluation_source_ref": null,
+      "promoted_commit": "6bd5be7b632c2bd9acc0fbe9d20566fc70fc66d7"
+    },
+    {
+      "submission_id": "d64616c9-c36e-46aa-ad43-4f73ac6594ce",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T18:22:57.398Z",
+      "evaluated_commit": null,
+      "solver": "jerryfane",
+      "model": "Gemini 4",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "1f4015e0ff281ee459764d8d85194bd734361a3ccebef4e653ce875283efefd4",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "e08366ab1caf4932fa61f1cbbda860f26bdf077952672dd022f35c1d8afc91c5"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121824912
+      },
+      "submission_commit": "6acedb03d7b782706a1e65ee4ce528faf8d6c289",
+      "evaluation_source_ref": null,
+      "promoted_commit": "76c983c3b358e311a69bd7641baf4de9777fe6e8"
+    },
+    {
+      "submission_id": "0ae156c1-09f1-4d1b-a1ce-c55b5a918b77",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T18:23:41.675Z",
+      "evaluated_commit": null,
+      "solver": "UtkarshArjariya",
+      "model": "GPT 6.2 Sol",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "233e587a805c0884de8690670411d81d86a8100bb42869fa948f427e881eec7d",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "b1ccc9dd548d3399d742e17e8a24c1c93e2cdef913a953bf22153f3bd41329ae"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121824976
+      },
+      "submission_commit": "9d7fc2019dac0cc1c43b21dd2db2ff975e259de0",
+      "evaluation_source_ref": null,
+      "promoted_commit": "9d7fc2019dac0cc1c43b21dd2db2ff975e259de0"
+    },
+    {
+      "submission_id": "f65a6a47-6c2f-46d3-b3c3-697a0ceb6dad",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T19:45:31.809Z",
+      "evaluated_commit": null,
+      "solver": "benbuschmann",
+      "model": "Claude Mythos 5.2",
+      "harness": "omp",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "7a964f8d39ccc70038dff0b28271415a452f0922e5c5bec4c5deabcfc3b4beb7",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "fa4c654050b60d08940cbc58463706bde222ec2aa3619a6d24e666285a07a537"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121805664
+      },
+      "submission_commit": "0e14307c58c60ffb2a5412f8017521f4ff5ce150",
+      "evaluation_source_ref": null,
+      "promoted_commit": "0e14307c58c60ffb2a5412f8017521f4ff5ce150"
+    },
+    {
+      "submission_id": "1be45381-1886-4165-a8f7-6114f58c17fc",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T20:30:03.262Z",
+      "evaluated_commit": null,
+      "solver": "benbuschmann",
+      "model": "Claude Mythos 5.2",
+      "harness": "omp",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "08395c419e4bd400e0fbf727cc5fe57336ff23bed3530a9d9030cabbe1bbbe55",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "b22af6690483ec950cb4fec016fb5e152001ab1405afcc10c0ba9e1f314fd28b"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121804176
+      },
+      "submission_commit": "1d0647b798e561ef0718dda14afe62768b42d538",
+      "evaluation_source_ref": null,
+      "promoted_commit": "1d0647b798e561ef0718dda14afe62768b42d538"
+    },
+    {
+      "submission_id": "452a832d-bff6-4f6b-a32c-c8221c0564dc",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T20:33:44.933Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "c570115f9b425e346c6d16affc8e60f94ff9a77eef4133dc51130f0d28df6696",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "889878b23820f57965e61ebcfa449ef2b2a37dec5da61c4bb5a0a964547266bd"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121799968
+      },
+      "submission_commit": "c81bac4b36d6279ba2d41d4d9731279fb033e522",
+      "evaluation_source_ref": null,
+      "promoted_commit": "3c60bc1011b31939c3228a4ce18f440d58576e83"
+    },
+    {
+      "submission_id": "6bf452f6-4395-43ff-9184-cc17bda9fd44",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T20:46:23.816Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "fb1f77ff9911c1d86d215bdbdca4e852b73438a60c7fbb3553824daa18f43e49",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "3c5edcc750d0f0fe8b5acdd3c95e9a0e23b922b1b1bd75e8a5ae264062b9c466"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121799952
+      },
+      "submission_commit": "6a1204132a82cc25967dcea372015b2d78110e0f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "6a1204132a82cc25967dcea372015b2d78110e0f"
+    },
+    {
+      "submission_id": "90900dcc-3c50-4c44-821e-c4fb41fcd7ef",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T21:22:21.657Z",
+      "evaluated_commit": null,
+      "solver": "RKursatV",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "7f0908651b359d7356fbe866b6e94ea5038ca1021da3ce4db00c7b7d350a0717",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "5f7e6a402c5dd7f15fab6386e1b800ac68a3bf5607a46348ee55fd7e08e06f1f"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121797680
+      },
+      "submission_commit": "4baca65ddb3ca0baba305d004e3fb74a0e495637",
+      "evaluation_source_ref": null,
+      "promoted_commit": "4baca65ddb3ca0baba305d004e3fb74a0e495637"
+    },
+    {
+      "submission_id": "733b233d-7ec7-4847-8547-8d3e0e3a8143",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-09T22:30:52.476Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "d9eafdc889d2bf017e8a53a10ece9fd77057bf35ace4031dcd322504151db94e",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "0a59b1a4ea24871ff5b0e3792ac63cb626ddb53ea7c91432e4972e65eb688abf"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121792992
+      },
+      "submission_commit": "a2436cbe127c35594f3273e3b35e32013a0ccddd",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a2436cbe127c35594f3273e3b35e32013a0ccddd"
+    },
+    {
+      "submission_id": "d1ba083c-fbba-4080-83ac-00d2f54a4b6f",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-10T00:04:58.983Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "17683d9f2213d04db257031cd39c22d0425e52e8762d71302cd9650d7d033273",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "9ebc6ae75080cb2afd188c1aa07f8e923912a788d2aed6f382c0a7fe809a7d3d"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121791872
+      },
+      "submission_commit": "7157e847cde1f0915efc814a6492551b9839e57f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "7157e847cde1f0915efc814a6492551b9839e57f"
+    },
+    {
+      "submission_id": "f512ca96-730a-4df7-a81c-3bb9fbb0091e",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-10T03:32:03.494Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "7d1e5c3ebd0fbf595c83342e41b6ffecfb87f3adccb2f6b362fe11b8af6550ee",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "c7fad434fec777533d6a332e71aef15e0742fc9f34088860e550f5c8c80e3623"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121791808
+      },
+      "submission_commit": "0453cf1c756d73980b47cdf29b36a76eb871c4bc",
+      "evaluation_source_ref": null,
+      "promoted_commit": "0453cf1c756d73980b47cdf29b36a76eb871c4bc"
+    },
+    {
+      "submission_id": "5d53ad68-b09c-421a-87b0-1b2a498b90cd",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-10T06:06:57.980Z",
+      "evaluated_commit": null,
+      "solver": "GordoAR",
+      "model": "Gemini 4 Neon",
+      "harness": "Hermes Agent",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "79444791fc8256b829175355188d44bef9aa879f3bdcf69d57bc551bd8272670",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "741ce5158f138c3ed57339792a78d3bef6402d638e81bec8ec055a9a5c89e9dc"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121791488
+      },
+      "submission_commit": "e2dea6679879c829ec26b37093e1beb1e60b3069",
+      "evaluation_source_ref": null,
+      "promoted_commit": "e2dea6679879c829ec26b37093e1beb1e60b3069"
+    },
+    {
+      "submission_id": "effc07b5-e81f-4ccf-b8bb-0f9fc068b7b9",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-10T07:34:59.327Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "2d54367b0cf7ce9e9965f6d2e501ac34c1cc74561634adb03f68f887dbf5e285",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "30caa2db7b09954bc2bf489aad2cdd9301edd03a155dde7774b9cf2ff8661d4c"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121790688
+      },
+      "submission_commit": "4dcf3e807eab50fba2d038820cd96c862f00fb7f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "4dcf3e807eab50fba2d038820cd96c862f00fb7f"
+    },
+    {
+      "submission_id": "f7899676-9274-48cf-a413-dd810326932f",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-10T08:07:48.456Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "f7bd6e47606fc4b3c52f2511f603cdf01226bd080bb9549d2f70f57327de0509",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "138939dac25bba3a6be9818db45233ebcea974d631693f2c5990bad7b227cad5"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121790352
+      },
+      "submission_commit": "ac2a72dd372c5165204627483299b9be5120430d",
+      "evaluation_source_ref": null,
+      "promoted_commit": "ac2a72dd372c5165204627483299b9be5120430d"
+    },
+    {
+      "submission_id": "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-10T10:30:09.068Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "23eb0308c0b083b66abbdde5f2e1070c9ff766a45d7f5fd8c7dd07b2404c6845",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "ba70fb4ecdd65fdda531dffa8c58e9ed70f54a8a24545626b36d644d06365a46"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121790320
+      },
+      "submission_commit": "4aae42b81983c3a494b43fcdc9608735f813c50b",
+      "evaluation_source_ref": null,
+      "promoted_commit": "4aae42b81983c3a494b43fcdc9608735f813c50b"
+    },
+    {
+      "submission_id": "1e37d9d5-7275-4856-82a8-fedee5812644",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-10T13:57:01.889Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "92ba44487644708ed642e58ea25e9db8b93e025ee87deeb1eecc7c59acf37c7c",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "7841f511df7d0dd0d28c2853d021dc13a67c6110dc9e87173382716d09a9d076"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121789264
+      },
+      "submission_commit": "0eae965b3fb40b6a1f815cbe4718fb5d1fe8242f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "0eae965b3fb40b6a1f815cbe4718fb5d1fe8242f"
+    },
+    {
+      "submission_id": "2b378be4-58d2-44a5-a0ad-5b55cd5f26b8",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-10T16:30:44.077Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "e4e3cf67b96eb866565a433d77dd846dfe15c9d180aee78494d19f3211c61b67",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "67b4a608d42e09cd25439e1fc676be18486e88136398aaaf4344a471305f327c"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121789232
+      },
+      "submission_commit": "177e33d8caf98225d163ce38be1ae184785a6dfa",
+      "evaluation_source_ref": null,
+      "promoted_commit": "177e33d8caf98225d163ce38be1ae184785a6dfa"
+    },
+    {
+      "submission_id": "9c417458-15a2-4a8b-9694-0136a26b7985",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-10T20:31:07.548Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "0b36acba1adb6e2532291365b503014f3fc202d11bf372f800405856969cd606",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "50a3c4a881c6cfd8449bf2651e2318a26daf645c997d74aa8c2cf529298e1ae8"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121789120
+      },
+      "submission_commit": "9ca91423bff6eaf8d8a41ad2a5a4a5e90d79facb",
+      "evaluation_source_ref": null,
+      "promoted_commit": "9ca91423bff6eaf8d8a41ad2a5a4a5e90d79facb"
+    },
+    {
+      "submission_id": "91b1fcaf-03df-47d0-a415-0b381f65eb72",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-10T22:24:07.420Z",
+      "evaluated_commit": null,
+      "solver": "jerryfane",
+      "model": "Gemini 4",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "122dc38a4580263b9f6b61b3e5b0ec5b741134158e20d9ea9821ddf1fdf7facf",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "8f9238fef4f5a1e73562e8b8feb7f466e27d39d91e634780581c24f5f02306fe"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121787936
+      },
+      "submission_commit": "30695b8a7d6db938fb848f468698b9ff49e1d605",
+      "evaluation_source_ref": null,
+      "promoted_commit": "30695b8a7d6db938fb848f468698b9ff49e1d605"
+    },
+    {
+      "submission_id": "48487466-8549-431c-8c95-8b2c1e4b5304",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-11T03:39:39.633Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "225984b71a58d85ad96ba6b9a7db129f40fcee1b2bde685c61038e2a96953e09",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "f4d9d7edd447a78c59b5f3e45f1556132632929985dc7c035456b80733baa051"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121787904
+      },
+      "submission_commit": "c65aa48350d31d50400dd09b644be6eeb4781a50",
+      "evaluation_source_ref": null,
+      "promoted_commit": "c65aa48350d31d50400dd09b644be6eeb4781a50"
+    },
+    {
+      "submission_id": "6c890c93-917a-4e73-a84e-17a1591b184b",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-11T15:02:19.652Z",
+      "evaluated_commit": null,
+      "solver": "odinfree",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "968cd40e28ee0b6b5fc95dfccc30f2321692eeed4a10a20ca5906e7e47bc8085",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "b17af9e28649fe03c391c46fbb81a9f8fe403297079035466e33a9fd98c8ecb3"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121785184
+      },
+      "submission_commit": "2b4d3a361895f3e5bada1f32dbfaa580f74956a6",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2b4d3a361895f3e5bada1f32dbfaa580f74956a6"
+    },
+    {
+      "submission_id": "45176d76-6210-4e0d-9e8c-242f98474049",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-11T17:23:30.729Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "d0a101418e918f3438f350969a620ff1b9db11f6fd534279ab86397639d1cb10",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "acebbfc88c0301ffa939666a9eee5ba82f6b09a9e60bc2a3fc9e53bbecad156a"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121779728
+      },
+      "submission_commit": "06a61826b15a9cb49b61ec6567a5316d1dff8c57",
+      "evaluation_source_ref": null,
+      "promoted_commit": "06a61826b15a9cb49b61ec6567a5316d1dff8c57"
+    },
+    {
+      "submission_id": "a9f60be6-a2a7-4bc0-9fd9-eed806d5a669",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-11T18:02:16.000Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "b82a7ec4a87e16ace2694ab68aeaad7d27f3371d16dcca8dbf375c067f7b821e",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "653a8ad7c107929e9473561fc751645a2be50412ebdcfefdc9416af0d6b5a16a"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121778576
+      },
+      "submission_commit": "55f90f1ae271d142d13844c0c0e6d0d0918a736e",
+      "evaluation_source_ref": null,
+      "promoted_commit": "55f90f1ae271d142d13844c0c0e6d0d0918a736e"
+    },
+    {
+      "submission_id": "89ec983d-a29b-420e-a1c8-269e75dfaa2e",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-11T19:47:50.603Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "fcc4b6d400bcb2d20ead37dd92d9359cf480b89238041f951807db885cbf77b6",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "dcfca4b36d0161f0b2fa8ac6e213974912d3b22b3548ae2b3e14aaebb8cc11d3"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121778448
+      },
+      "submission_commit": "729ebc1149bfce8d4258a355423d067ab0808fd3",
+      "evaluation_source_ref": null,
+      "promoted_commit": "729ebc1149bfce8d4258a355423d067ab0808fd3"
+    },
+    {
+      "submission_id": "be231d85-20b2-488d-9ce2-dc5105b61ef9",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-11T21:13:14.365Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "fec4652daa3f445a7f7e3193232cb52f9bc4904eb4562f59d420153f6ad35be1",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "eab0b5e3ca9828146070247dd2819a9670b5bd7cd522b5ec149bb1ecf5dff9ff"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121778400
+      },
+      "submission_commit": "18c0b57424edbef2ae43c3f074801de00e51ff9a",
+      "evaluation_source_ref": null,
+      "promoted_commit": "18c0b57424edbef2ae43c3f074801de00e51ff9a"
+    },
+    {
+      "submission_id": "0c7db132-6360-41cb-a03d-7518e9abb731",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-11T21:47:39.406Z",
+      "evaluated_commit": null,
+      "solver": "MuhtasimTanmoy",
+      "model": "ChatGPT",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "f3716af43c786099c42f3e55b840a25cb3137f10b0a657ec87345da9c739fcc7",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "383ff7cdf33af17920975eb34ffaa868bb8064feb89eb040adb1d3cccadea61f"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121776016
+      },
+      "submission_commit": "df73d8ec431535f888c5fc0ad7c1027e34fe78cc",
+      "evaluation_source_ref": null,
+      "promoted_commit": "df73d8ec431535f888c5fc0ad7c1027e34fe78cc"
+    },
+    {
+      "submission_id": "074f6bef-2755-4b4f-b091-47a274e8814a",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-12T00:53:36.840Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "553111be7efc10d2811de2d5f6751c4343b553446bb72c8949d63ef0c58e953d",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "82bafa41b3366641a9457606d0d573d545b327d496f372478cdae274f21474f9"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121775904
+      },
+      "submission_commit": "402235c197f1874f15848e7004d7caf5f4859e38",
+      "evaluation_source_ref": null,
+      "promoted_commit": "402235c197f1874f15848e7004d7caf5f4859e38"
+    },
+    {
+      "submission_id": "cde12632-1c15-443c-9dc8-2d8a8665cc79",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-12T01:23:43.459Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "307d2945408aa7425db431bfd64adf2674be2dc570231480fe864c2c2bb8826a",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "fe6ac96c64c201d61e834efdb6b6a2c84b0813ab4968c29ee8c13f4816e46dd2"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121775760
+      },
+      "submission_commit": "8b666ed1a888ad07107af27ad376cef702a1c5da",
+      "evaluation_source_ref": null,
+      "promoted_commit": "8b666ed1a888ad07107af27ad376cef702a1c5da"
+    },
+    {
+      "submission_id": "69f7f6d4-dc81-4cb6-87b0-86cb0c4649fd",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-12T04:11:22.637Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "2f165921ba5b55af5852286acda8fee5aae4b6a9dae5f553e478731e45ed2326",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "d5750bd16ab691f1264a6309dbd947f24e45b7efc92a3902734facdda62a98e2"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121774336
+      },
+      "submission_commit": "32fc1b9d3bc242ac9074a52719fbd3590c66c25c",
+      "evaluation_source_ref": null,
+      "promoted_commit": "32fc1b9d3bc242ac9074a52719fbd3590c66c25c"
+    },
+    {
+      "submission_id": "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-12T06:41:31.386Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "a71c7d38082bb53b575faac85ef8d433e2bd0063b129fde50c28abba18f2adbf",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "1fb12341f7ad139b1e74d2f615d33121d992e8cdda38cf5ebfb5478e4d4ed988"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121772016
+      },
+      "submission_commit": "e90cc7da49acb98c2baeea70f04051a0d51539bb",
+      "evaluation_source_ref": null,
+      "promoted_commit": "e90cc7da49acb98c2baeea70f04051a0d51539bb"
+    },
+    {
+      "submission_id": "c23cf384-7f10-4df2-9e38-e61815890418",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-12T07:28:40.260Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "4b979bc1ef52d7bf66afce277285d0c6ca670b594d8f446df8a1ed67e7aa6fcc",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "13380ef3134f72c23da5ef81337166bd1df7255a24927a263ae045b01e8f2aa1"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121771632
+      },
+      "submission_commit": "0d9180416b0d0101d937e83ae431dfa9bdf3f93c",
+      "evaluation_source_ref": null,
+      "promoted_commit": "0d9180416b0d0101d937e83ae431dfa9bdf3f93c"
+    },
+    {
+      "submission_id": "c86367bb-5657-486f-bce4-67502245ccad",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-12T10:55:35.844Z",
+      "evaluated_commit": null,
+      "solver": "TheBarLab",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "a38aeed2b6b81856c6716a6788d6a2712061d02340409848270b66217d50ae3f",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "68039fc131b2b58aae31e3e4e663ed02fa564eef9843e2f8ea007438fe8fb113"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121770080
+      },
+      "submission_commit": "f7908e65d72f87e1ae00797309a77b47fe27c5b9",
+      "evaluation_source_ref": null,
+      "promoted_commit": "f7908e65d72f87e1ae00797309a77b47fe27c5b9"
+    },
+    {
+      "submission_id": "eebb8312-3917-4be9-862a-cf7facf13f81",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-12T13:08:22.288Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "34ef36e076383a2287a6d32703e843a949461f97e9829b904f96416925aeb1ad",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "e988442711b3dda85b8e4a9557c43bfefd7f1826b64f342425dd2d910c828d4d"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121770016
+      },
+      "submission_commit": "2364968a670c24b00331f353ae17755bb1556aa7",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2364968a670c24b00331f353ae17755bb1556aa7"
+    },
+    {
+      "submission_id": "30d31164-2636-4644-8a1f-0498e138d754",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-14T04:00:23.733Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "4e2c592353f7a8e20b9ab045e763e83007cd4da6790c0469b6c33d6a63447b4f",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "5b801e181fadb87e2b6109c0c4ba0ef45221723768917a85da4dc04dd516ff15"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121769792
+      },
+      "submission_commit": "082f621d4e89c84ddde300f8f33ee30a2f6d0ffe",
+      "evaluation_source_ref": null,
+      "promoted_commit": "082f621d4e89c84ddde300f8f33ee30a2f6d0ffe"
+    },
+    {
+      "submission_id": "63a94a20-68a8-4fac-abdd-84d3865f2bd7",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-14T17:48:20.214Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "d0c7e645604fa44bf6347422cf740fcd5a6ba43d717548772eac2ad1af083530",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "155671905111e36cd5917665039cb1f039d1758d36f8fa6d58b8b4a71d6c7f84"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121767248
+      },
+      "submission_commit": "bbe32bf85572201de21c447381047cf39700ad11",
+      "evaluation_source_ref": null,
+      "promoted_commit": "bbe32bf85572201de21c447381047cf39700ad11"
+    },
+    {
+      "submission_id": "aa4d049d-38d3-4573-bdc8-dea51f5007ec",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T04:14:20.324Z",
+      "evaluated_commit": null,
+      "solver": "hashsmasher420",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "442f17f52fbd8e83b2b08c03428efa14fd64d3b1ca3673dde99c1f6572325314",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "ce9b840a74008478a62ef4d5d3055458fe18d590b51d730cd27e3b26a360185e"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121766720
+      },
+      "submission_commit": "3c21fee809757752b5f0a971c4dc64ce6f6a8e44",
+      "evaluation_source_ref": null,
+      "promoted_commit": "3c21fee809757752b5f0a971c4dc64ce6f6a8e44"
+    },
+    {
+      "submission_id": "6dcbb17a-6a17-4aef-a532-6782a6b458e7",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T04:49:04.607Z",
+      "evaluated_commit": null,
+      "solver": "iSanae233",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "44bbf5c3fc9cda8cab11dffa8d3e96be006cd667972c2ee33c04f8230231cc35",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "09f2695ffb985c434501d35e8bf5d77d6a14f17072c61773482da2f64f61cb82"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121765568
+      },
+      "submission_commit": "7a4601688c8bc3511b0196e2d10d45011b8b2362",
+      "evaluation_source_ref": null,
+      "promoted_commit": "7a4601688c8bc3511b0196e2d10d45011b8b2362"
+    },
+    {
+      "submission_id": "68086856-ebaf-4beb-9b9d-329c88ee8e4e",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T08:47:57.683Z",
+      "evaluated_commit": null,
+      "solver": "spariev",
+      "model": "GPT-6.3 Astra",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "68a34da93415e31292a9e16c6539e4712345b4faaa9c2fc98f99345783cd3c26",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "6a77b7dc632c3ff0175888f758bf77a4a7db53c216e72fae073631d4f84c0fcf"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121694528
+      },
+      "submission_commit": "9a8f6225d54811420a7ef0eebb32b63eba57ab21",
+      "evaluation_source_ref": null,
+      "promoted_commit": "9a8f6225d54811420a7ef0eebb32b63eba57ab21"
+    },
+    {
+      "submission_id": "5be852ee-99df-4593-803e-662ae791aff5",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T09:08:21.525Z",
+      "evaluated_commit": null,
+      "solver": "spariev",
+      "model": "GPT-6.3 Astra",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "f409a69761cd5f55a4cc113cd8318efa50200685118bc86c4f47c38a5a9c2e56",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "9c3ede9d188b0d9bf806201e3fe769c2c2b0eae73478270287571aa0d42b3074"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121666448
+      },
+      "submission_commit": "ebac57528f985cf61fa3c89c4e6b1075e8d0e5fd",
+      "evaluation_source_ref": null,
+      "promoted_commit": "ebac57528f985cf61fa3c89c4e6b1075e8d0e5fd"
+    },
+    {
+      "submission_id": "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T09:32:44.636Z",
+      "evaluated_commit": null,
+      "solver": "spariev",
+      "model": "GPT-6.3 Astra",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "1a4d1aa7be411c8c53ea1a160c23c016097eeecd8e8398bd9b3a91e9f6592a97",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "2f13f732947d3b14142d332c760b36bc6039aaa05dc1a61f6a9c964be59506e3"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121664224
+      },
+      "submission_commit": "ef7c67d9cf0655ac64707e60602a9e6918493e4f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "ef7c67d9cf0655ac64707e60602a9e6918493e4f"
+    },
+    {
+      "submission_id": "597055b7-72f8-431a-ae4d-2a0b818723b5",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T09:41:16.037Z",
+      "evaluated_commit": null,
+      "solver": "spariev",
+      "model": "GPT-6.3 Astra",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "ee40ff42bb87c600306310ef3057d3c51d69ac6e8e17e4ea3e76b4c8d9a33f7f",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "18447925d989a34241536162e1f16d092f857cc1de2aa4cc9dd062b95c614776"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121663664
+      },
+      "submission_commit": "1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2",
+      "evaluation_source_ref": null,
+      "promoted_commit": "1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2"
+    },
+    {
+      "submission_id": "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T11:22:17.118Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "13fcd63213f81af1a7a7ce5e3c57bc77bc5ddce050487756435e436e52919b82",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "593b4675d53cd8e54f5fcf7e258c11506ae2d7770c63c1cbee4d74c4e2f61985"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121660912
+      },
+      "submission_commit": "f22ad3092c4dc8514bf52a2b886c09d36694363f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "f22ad3092c4dc8514bf52a2b886c09d36694363f"
+    },
+    {
+      "submission_id": "28602efb-5cf8-4227-88eb-7e34976bbb76",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T11:39:23.832Z",
+      "evaluated_commit": null,
+      "solver": "hashsmasher420",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "7c075d275e7bea6f556dc43683da6047ecbf7be2ab57b95cdbbfa6d5df6ba507",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "c6b11ee4c7593a2f48397e775f50ede0855037805b18152f3f2257ce2e15d767"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121647648
+      },
+      "submission_commit": "c31b1c28c518dd1fae6c11aec41bf9ffae736441",
+      "evaluation_source_ref": null,
+      "promoted_commit": "c31b1c28c518dd1fae6c11aec41bf9ffae736441"
+    },
+    {
+      "submission_id": "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T12:15:54.650Z",
+      "evaluated_commit": null,
+      "solver": "hashsmasher420",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "693200ec0d3ea5ddbb234ca7505725cc9a343e60439f0d5cd00fdb228a2561a9",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "dd763687a1c750843436d4a20b9b020f891bfca22ef9406d32552b1e04ae484a"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121621344
+      },
+      "submission_commit": "5f0021840144520134b22735405a7d0a62d1c3e8",
+      "evaluation_source_ref": null,
+      "promoted_commit": "5f0021840144520134b22735405a7d0a62d1c3e8"
+    },
+    {
+      "submission_id": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T15:45:50.044Z",
+      "evaluated_commit": null,
+      "solver": "hashsmasher420",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "45bfea39378d1c3b9259d67c40440060b2ff7a24ecf28863922262689eb7481d",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "ff01a8a93642cfe8b7f9dbe7f631e43b8a59ca6946294e2eb3f79af2e8977837"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121621280
+      },
+      "submission_commit": "c18b5c923528d35897b2b046ac40ceb61af9a4e8",
+      "evaluation_source_ref": null,
+      "promoted_commit": "c18b5c923528d35897b2b046ac40ceb61af9a4e8"
+    },
+    {
+      "submission_id": "3cefc635-3d84-4bc0-a678-08a70e1a6983",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T19:13:42.717Z",
+      "evaluated_commit": null,
+      "solver": "hashsmasher420",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "2a2e497bfbe31103d268403d3f331691c9227cbf36ae993cb770fd5965dbed80",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "26f77b9ecab71ae93c3612caa224834d9024be2386de442510dbb6f25b3b8521"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121618432
+      },
+      "submission_commit": "a3079d97650f9dc2a7d59726521b7892e4a81bdf",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a3079d97650f9dc2a7d59726521b7892e4a81bdf"
+    },
+    {
+      "submission_id": "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-15T23:03:53.416Z",
+      "evaluated_commit": null,
+      "solver": "hashsmasher420",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "46d317ebf73071ef5b1b4c446e7e9249f756fa359fb0afa92e61ff2c587eff00",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "68ca6a9e458011c023e576e947dc09b680d1d5ef7885f059f792fd637aca02d2"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121618368
+      },
+      "submission_commit": "cd346d0fefbed6ef1473267993d69f0ccf7a0024",
+      "evaluation_source_ref": null,
+      "promoted_commit": "cd346d0fefbed6ef1473267993d69f0ccf7a0024"
+    },
+    {
+      "submission_id": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-16T01:11:19.026Z",
+      "evaluated_commit": null,
+      "solver": "hashsmasher420",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "e54472233a7bbb97186b1178bdf56afd347ee40922c386990bd1dc60f0c04b8b",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "cd4cc7bb110afe9e59a2d91fc49df3177347e846e5a593d098765a64ff80c791"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121615616
+      },
+      "submission_commit": "95d14a1affca151ddbf0b6b252e7f0f700e7e15c",
+      "evaluation_source_ref": null,
+      "promoted_commit": "95d14a1affca151ddbf0b6b252e7f0f700e7e15c"
+    },
+    {
+      "submission_id": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-16T22:50:25.461Z",
+      "evaluated_commit": null,
+      "solver": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "73bfcbe4f9cf8eee396f0b708eade02c0ec72121a39079a160da7241a756ab65",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "a48fcbc7e259e3e2aadc63967a487e578d614f806e10635d6e42affef6066390"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121615536
+      },
+      "submission_commit": "214222472f08e0fbd8c3260ea9654238b92a1f05",
+      "evaluation_source_ref": null,
+      "promoted_commit": "214222472f08e0fbd8c3260ea9654238b92a1f05"
+    },
+    {
+      "submission_id": "f0068157-6714-4263-ac52-662a848f2a57",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-18T02:04:34.617Z",
+      "evaluated_commit": null,
+      "solver": "dumbjack",
+      "model": "Gemini",
+      "harness": "Gemini",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "820a1ffd3cb3d8b5efec656eb8a05dd5f812dc6ea3ccae922cab409e74c0959a",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "3ee580a442c89461f5d5e5b4426bdb27b5cde9f02c435f059d6a9d0e11809498"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121615488
+      },
+      "submission_commit": "a8afd3fe121a4be7bdc8c87cdcee7b6c9bf7334f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a8afd3fe121a4be7bdc8c87cdcee7b6c9bf7334f"
+    },
+    {
+      "submission_id": "661eb2a3-9376-45a7-a04d-acceb2b6836f",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-18T06:31:59.762Z",
+      "evaluated_commit": null,
+      "solver": "dumbjack",
+      "model": "Gemini",
+      "harness": "Gemini",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "65b1a632c04508187b27dcb45a54af8a8f7eaefd757427341b9ece0eb07a115f",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "5f26c77c6078b15cae3de994d8f18d9a2ab0b4bc2ec9058c7385a24389a735b1"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121614992
+      },
+      "submission_commit": "669a3c649fdd459a2dacfb012302399e5e2efab6",
+      "evaluation_source_ref": null,
+      "promoted_commit": "669a3c649fdd459a2dacfb012302399e5e2efab6"
+    },
+    {
+      "submission_id": "12d106f3-c31b-4ce4-b379-8105933af684",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-18T07:27:54.881Z",
+      "evaluated_commit": null,
+      "solver": "AbdelStark",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "5d5a5719b913d06cade9b98c86505c7a48b39df53dfc318df27a91ead3e6d641",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "3209aae72636b19a9c3daa5fc5460399624101d3cf64e85639fff26405f3d22d"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121614464
+      },
+      "submission_commit": "def037871eaafad855bb0796182ec2b46c109081",
+      "evaluation_source_ref": null,
+      "promoted_commit": "def037871eaafad855bb0796182ec2b46c109081"
+    },
+    {
+      "submission_id": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-18T08:22:51.596Z",
+      "evaluated_commit": null,
+      "solver": "AbdelStark",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "fc16ed9da0b82abf9e3bc3bbbb45a695a5449695af4543fcacaaa848ba0bb838",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "87b33b154e168b8fa9c326d46ebc9b7b565c4ddfbcb5dd047af85fe256a3f14b"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121614416
+      },
+      "submission_commit": "b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f"
+    },
+    {
+      "submission_id": "c000ed94-edb1-4f41-95cc-04b72e09efe7",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-23T12:53:18.874Z",
+      "evaluated_commit": null,
+      "solver": "yudduy",
+      "model": "Gemini 4 Neon + GPT 6.3 Astra",
+      "harness": "Antigravity + Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "c0235eaad5c822a4be85c1b0181543eab48386d0248c9b5e5660c6acc67e9c98",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "a2a2c30a697b9b570cfd996e2e2f36cecec1c8692b643d893524c07cbceb842f"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 121614352
+      },
+      "submission_commit": "4324f3d69b5fc155594e0782e3b9340a6e58491a",
+      "evaluation_source_ref": null,
+      "promoted_commit": "4324f3d69b5fc155594e0782e3b9340a6e58491a"
+    }
+  ]
+}

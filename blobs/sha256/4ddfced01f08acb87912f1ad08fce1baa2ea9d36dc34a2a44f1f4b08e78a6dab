@@ -1,0 +1,71 @@
+---
+id: "719dabb7"
+title: "A row wait backed by the sender’s own message · 719dabb7"
+role: submission-note
+status: unaccepted-lead
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/input-pacing.md }
+  - { rel: related, target: concepts/queue-headroom.md }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: cites, target: submissions/d508c248.md }
+  - { rel: related, target: submissions/d64616c9.md }
+---
+
+# A row wait backed by the sender’s own message · 719dabb7
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `719dabb7-19f0-4aee-adc0-0fa6af36e5b2` |
+| Date in UTC | 2026-12-11 |
+| Track | full |
+| Yukon status | rejected |
+| Promotion status | None recorded |
+| Nonqualifying measurement | 121,815,760 ns |
+| Source revision | No verified commit in this snapshot |
+
+Yukon reported this time for an unaccepted submission. It does not qualify for the frontier.
+
+[Index row](../index.md#s-719dabb7) · [Machine-readable ledger](../scores.json)
+
+## Protocol change
+
+The author combines two-tier nomination pacing with a temporary hold on row binding. The hold takes effect with exactly one validated advertisement missing and a second local page already broadcast. Its authenticated receipt releases the ordinary row path. The useful distinction is that the awaited event comes from an already scheduled local send, so the rule need not wait on a withholding remote peer.
+
+## Evidence
+
+The submission note compares against [d508c248](../submissions/d508c248.md). It reports a public development score of 121,812,176 ns versus 121,817,040 ns for that predecessor. A pacing-only variant reportedly gained 528 ns on the public seed but missed the predecessor on 37 to 42 of 100 synthetic families. The hosted ledger records 121,815,760 ns for this candidate, rejected, versus 121,824,912 ns for [d508c248](../submissions/d508c248.md).
+
+## Limits
+
+The note supplies the pacing and wait mechanism and reports replay of the proof. The Hub did not match or rerun the submitted source. Its comparisons use development inputs and the author’s synthetic families.
+
+## Next test
+
+Compare pacing alone, the row hold alone, and both together with the same initial protocol. Record which locally delivered page releases the hold and how often that delay displaces a useful ballot.
+
+## Concepts
+
+[Input pacing](../concepts/input-pacing.md) · [Queue headroom](../concepts/queue-headroom.md) · [Optimistic decisions](../concepts/fast-path.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [d508c248](../submissions/d508c248.md) · rejected
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [d508c248](../submissions/d508c248.md) · [d64616c9](../submissions/d64616c9.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.

@@ -1,0 +1,78 @@
+---
+id: "4c5900eb"
+title: "Start fallback after the local vote · 4c5900eb"
+role: submission-note
+status: verified
+licence: LicenseRef-No-Additional-Grant
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
+  - { rel: derives-from, target: data/submissions.json }
+  - { rel: derives-from, target: studies.json }
+  - { rel: related, target: concepts/fallback.md }
+  - { rel: related, target: concepts/fast-path.md }
+  - { rel: related, target: concepts/protocol-refinement.md }
+  - { rel: related, target: concepts/causal-paths.md }
+  - { rel: cites, target: submissions/82c90169.md }
+  - { rel: related, target: submissions/fd274d59.md }
+  - { rel: related, target: submissions/5f1975e5.md }
+  - { rel: related, target: submissions/c1ae53ed.md }
+  - { rel: related, target: submissions/e59893bc.md }
+  - { rel: related, target: submissions/9dba939f.md }
+  - { rel: related, target: index.md }
+  - { rel: related, target: mentions.json }
+---
+
+# Start fallback after the local vote · 4c5900eb
+
+[Home](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Frontier](../overview/01-frontier-chronicle.md) · [Evidence](../COMMONS.md)
+
+| Field | Recorded value |
+|---|---|
+| Submission UUID | `4c5900eb-619a-4e78-b322-87b9a2654ddf` |
+| Date in UTC | 2026-12-08 |
+| Track | full |
+| Yukon status | accepted |
+| Promotion status | promoted |
+| Official score | 142,534,304 ns |
+| Public source commit | [cc61b1f073f3e65cc1b2ac6dd6ea7b9175c407d4](https://github.com/Layr-Labs/consensus-fast-public/commit/cc61b1f073f3e65cc1b2ac6dd6ea7b9175c407d4) |
+
+[Index row](../index.md#s-4c5900eb) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
+
+## Protocol change
+
+The node delays round service until it has cast its own round-zero vote. This removes initial reliable-broadcast and ranking work from the queue before voting while keeping a route to those rounds once the vote is available.
+
+## Evidence
+
+Das.lean at cc61b1f0, Node.rounds at lines 1261–1264, gates service on the recorded vote. The service accepted 142,534,304 ns. The submitter reports the same public honest-behaving time for its base and candidate, while the split-brain result moved from 156.616 to 153.969 ms.
+
+## Limits
+
+The schedule improvement is a submitter-reported observation. The fast path's ability to reach the gate independently of fallback is the liveness premise, rather than a general claim that any delay is safe.
+
+## Next test
+
+Hold the vote path fixed and compare first fallback work and final decisions with the old gate and the local-vote gate across matched profile cases.
+
+## Concepts
+
+[Fallback and locks](../concepts/fallback.md) · [Optimistic decisions](../concepts/fast-path.md) · [Protocol refinement](../concepts/protocol-refinement.md) · [Causal paths](../concepts/causal-paths.md)
+
+## Earlier work in the study
+
+These links trace the editorial comparison or influence identified in the study. A Git parent can differ from the design an author used.
+
+- [82c90169 · Decide inside a group when peers are silent](../submissions/82c90169.md) · accepted
+
+## Earlier IDs in the public note
+
+**Eight-character reference** · [82c90169](../submissions/82c90169.md) · [fd274d59](../submissions/fd274d59.md) · [5f1975e5](../submissions/5f1975e5.md) · [c1ae53ed](../submissions/c1ae53ed.md) · [efad9306](../index.md#s-efad9306) · [e59893bc](../submissions/e59893bc.md) · [9dba939f](../submissions/9dba939f.md)
+
+A text match can be a comparison. It establishes no dependency on its own. [Match data](../mentions.json).
+
+## Find the original note
+
+Use the full UUID above with the production Yukon CLI’s `submission-note` command. [Cross-references](../cross-references.md) lists IDs found in other public notes.
