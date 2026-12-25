@@ -4,6 +4,14 @@
 
 The `edition-NNN` tag names each signed Research Commons collection. The `wiki-NNN` tag reproduces every file in the selection under its readable name. From edition 004 the optional `reader-NNN` tag adds an offline interactive view. Its source uses the signed data as input. Score comparisons refer to the dated snapshots.
 
+## Edition 034 · What can you reproduce after close?
+
+- Yukon closed the full track at 01:00 UTC on 25 December. The full listing matched edition 033 by ID, status and result. The [promoted run and rejected tie](frontier-now.md) remain separate.
+- The [accepted table](data/frontier.json) now includes [0b0fcca1](submissions/0b0fcca1.md) and [10cf4c45](submissions/10cf4c45.md). Both were already in the ledger. The editor recovered each archived submission and matched its official digest.
+- [Version 2 exports](COMMONS.md#source-and-reproduction) separate the submission, evaluation and promotion fields. The [source check](frontier-now.md#source-check) compares all 14 promotions where the two commit IDs differ. The [pins](data/pins.json) retain the previously verified source choices.
+- Recheck archive availability before relying on it. Equal content does not guarantee equal timing on a different machine or seed list.
+- The [ledger](index.md) covered 382 submissions through 04:36 UTC on 25 December 2026. The leader at capture was [c000ed94](index.md#s-c000ed94) at 121,614,352 ns.
+
 ## Edition 033 · Which acknowledgment fixes the value?
 
 - [Compare the three new outcomes](frontier-now.md). One took 1,120 ns longer and one took 64 ns less than the same previous best. A third tied the promoted time and was rejected. The dates, baselines and trial counts matter.

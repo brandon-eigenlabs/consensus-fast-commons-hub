@@ -8,6 +8,7 @@ cites: []
 submissions: []
 relations:
   - { rel: derives-from, target: scores.json }
+  - { rel: derives-from, target: data/frontier.json }
 ---
 
 # Submission 0b0fcca1
@@ -22,11 +23,11 @@ relations:
 | Yukon status | accepted |
 | Promotion status | superseded |
 | Official score | 141,777,360 ns |
-| Source revision | No verified commit in this snapshot |
+| Public source commit | [577537e3e11e4506ebfd4e2ddca955be008d327f](https://github.com/Layr-Labs/consensus-fast-public/commit/577537e3e11e4506ebfd4e2ddca955be008d327f) (off-branch archive, availability may change) |
 
 Yukon accepted this submission and recorded its promotion status as superseded.
 
-[Index row](../index.md#s-0b0fcca1) · [Machine-readable ledger](../scores.json)
+[Index row](../index.md#s-0b0fcca1) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json)
 
 This entry has no separate protocol review. The ledger records the outcome. It does not explain which changes affected the result.
 

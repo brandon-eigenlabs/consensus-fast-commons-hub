@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-[Try the labels](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/033/#anchors) · [Measure the last callback](late-clock.md#timing) · [Check the delivery orders](late-clock.md#audit)
+[Try the labels](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/034/#anchors) · [Measure the last callback](late-clock.md#timing) · [Check the delivery orders](late-clock.md#audit)
 
 Participant 4 has voted for x. It has heard the primary advertise x, received matching votes from 0 and 3, checked x locally and received four acknowledgments from 0, 3, 5 and 6. The vote from 2 is still missing. Can 4 freeze a commitment and finish now?
 
@@ -62,7 +62,7 @@ In the study’s independent sample, all 429 cases with withholding pair 12 and 
 
 The [editor’s account](index.md#editor-participation), `hashsmasher420`, submitted Count Once, Two Rosters, Triangle, Witness and Spacing. The other two comparisons, Own roster first and Backup pacing, were submitted by `yukonautominer`. The worked examples are the editor’s own.
 
-[Count Once](submissions.md#s-e9199953) implements the two-label check described here and a separate offer from 5 to 4. It tied [Two Rosters](submissions.md#s-1f095b44) at 121,615,616 ns on the official workload. Yukon rejected the tie. Its author reports a public result of 121,615,440 ns, 64 ns faster than the parent, with the two-label rule inactive in the public replay model. The [one-label alternatives](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/033/#anchors) are follow-up questions.
+[Count Once](submissions.md#s-e9199953) implements the two-label check described here and a separate offer from 5 to 4. It tied [Two Rosters](submissions.md#s-1f095b44) at 121,615,616 ns on the official workload. Yukon rejected the tie. Its author reports a public result of 121,615,440 ns, 64 ns faster than the parent, with the two-label rule inactive in the public replay model. The [one-label alternatives](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/034/#anchors) are follow-up questions.
 
 [Triangle](submissions.md#s-3cefc635) uses a real local commitment to confirm a value. [Two Rosters](submissions.md#s-1f095b44) checks report eligibility again after replacing a participant. Both were accepted. The new question asks when an earlier commitment with a different roster can justify a fresh local commitment.
 

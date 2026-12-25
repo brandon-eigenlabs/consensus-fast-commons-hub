@@ -1,12 +1,11 @@
 {
-  "schema": "yukon-commons-frontier/1",
+  "schema": "yukon-commons-frontier/2",
   "challenge": "eigenlabs/consensus-fast",
   "challenge_id": "53838a52-da35-4cd9-833d-1e92d4097d4c",
   "source_repository": "https://github.com/Layr-Labs/consensus-fast-public",
-  "evaluator_commit": "4324f3d69b5fc155594e0782e3b9340a6e58491a",
   "toolchain": "leanprover/lean4:v4.35.0",
   "mode": "scalar",
-  "captured_at": "2026-12-24T16:00:08Z",
+  "captured_at": "2026-12-25T04:36:22Z",
   "licence": "LicenseRef-No-Additional-Grant",
   "tracks": [
     {
@@ -15,7 +14,8 @@
       "direction": "lower",
       "metric_units": {
         "commit_last_from_input": "ns"
-      }
+      },
+      "source_ref": "4324f3d69b5fc155594e0782e3b9340a6e58491a"
     }
   ],
   "accepted_submissions": [
@@ -26,7 +26,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T16:40:01.850Z",
-      "evaluated_commit": "a85ddab680f6cdf9f30dec538291ccb7d56f0a59",
+      "evaluated_commit": null,
       "solver": "spariev",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -38,7 +38,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 806342732
-      }
+      },
+      "submission_commit": "a85ddab680f6cdf9f30dec538291ccb7d56f0a59",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a85ddab680f6cdf9f30dec538291ccb7d56f0a59"
     },
     {
       "submission_id": "4c07b768-21cd-4340-a0d7-4da65f2f5394",
@@ -47,7 +50,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T16:54:23.803Z",
-      "evaluated_commit": "2abd4583fa694a34f693179506665454570899e2",
+      "evaluated_commit": null,
       "solver": "kaankolcu",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -59,7 +62,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 778275016
-      }
+      },
+      "submission_commit": "2abd4583fa694a34f693179506665454570899e2",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2abd4583fa694a34f693179506665454570899e2"
     },
     {
       "submission_id": "8621379f-c4bc-4740-9041-2f25a1527ee2",
@@ -68,7 +74,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T16:57:22.326Z",
-      "evaluated_commit": "503877d8ea9b23fa49e1e7ebf4f7b8f8bd104aaf",
+      "evaluated_commit": null,
       "solver": "spariev",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -80,7 +86,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 258197584
-      }
+      },
+      "submission_commit": "72eb3d502a8fa42983fbfa5491d301b7190299b6",
+      "evaluation_source_ref": null,
+      "promoted_commit": "503877d8ea9b23fa49e1e7ebf4f7b8f8bd104aaf"
     },
     {
       "submission_id": "efad9306-7905-4e49-b95b-6b82fc541e9a",
@@ -89,7 +98,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T17:05:28.652Z",
-      "evaluated_commit": "56ca559181765a3c90f438e3324db1254d769ebc",
+      "evaluated_commit": null,
       "solver": "kaankolcu",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -101,7 +110,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 256589712
-      }
+      },
+      "submission_commit": "56ca559181765a3c90f438e3324db1254d769ebc",
+      "evaluation_source_ref": null,
+      "promoted_commit": "56ca559181765a3c90f438e3324db1254d769ebc"
     },
     {
       "submission_id": "c1ae53ed-88a6-4616-b670-f41af5822375",
@@ -110,7 +122,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T17:09:59.623Z",
-      "evaluated_commit": "a65420b8be33453af0ca9bbd884778f6604d3baf",
+      "evaluated_commit": null,
       "solver": "kshitij-hash",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -122,7 +134,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 227922800
-      }
+      },
+      "submission_commit": "5d09cd18cf538b1563e7b44636d69cb390aef964",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a65420b8be33453af0ca9bbd884778f6604d3baf"
     },
     {
       "submission_id": "e59893bc-9373-4672-a2e0-a7f6a8fbd579",
@@ -131,7 +146,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T17:15:24.006Z",
-      "evaluated_commit": "2476032563da4e18e5d6130e43906ef799367169",
+      "evaluated_commit": null,
       "solver": "kaankolcu",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -143,7 +158,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 226517600
-      }
+      },
+      "submission_commit": "050f813e3a7cf7309faae3b00f5ded9bc7432400",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2476032563da4e18e5d6130e43906ef799367169"
     },
     {
       "submission_id": "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
@@ -152,7 +170,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T17:32:10.104Z",
-      "evaluated_commit": "d9026b49211bdbf63a271ddb3899ddeabce68a94",
+      "evaluated_commit": null,
       "solver": "spariev",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -164,7 +182,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 187385040
-      }
+      },
+      "submission_commit": "d9026b49211bdbf63a271ddb3899ddeabce68a94",
+      "evaluation_source_ref": null,
+      "promoted_commit": "d9026b49211bdbf63a271ddb3899ddeabce68a94"
     },
     {
       "submission_id": "41fd8e9a-8b5f-4ae9-850d-8d71afc44d84",
@@ -173,7 +194,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T17:50:39.521Z",
-      "evaluated_commit": "eaa2ae33b9e613b19580117937852bd45db59962",
+      "evaluated_commit": null,
       "solver": "kshitij-hash",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -185,7 +206,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 175785360
-      }
+      },
+      "submission_commit": "eaa2ae33b9e613b19580117937852bd45db59962",
+      "evaluation_source_ref": null,
+      "promoted_commit": "eaa2ae33b9e613b19580117937852bd45db59962"
     },
     {
       "submission_id": "fd274d59-d076-4fdf-8eb9-0b1a71598acf",
@@ -194,7 +218,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T17:54:17.312Z",
-      "evaluated_commit": "b86548a1bc1b9c29fcf29b038c7fbdaf9dbbfa37",
+      "evaluated_commit": null,
       "solver": "spariev",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -206,7 +230,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 165962848
-      }
+      },
+      "submission_commit": "b9acf4fdef823a1c2b52d0239f91b5a5b726cde4",
+      "evaluation_source_ref": null,
+      "promoted_commit": "b86548a1bc1b9c29fcf29b038c7fbdaf9dbbfa37"
     },
     {
       "submission_id": "9dba939f-7c03-435b-986c-d9ec37876543",
@@ -215,7 +242,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T17:57:35.192Z",
-      "evaluated_commit": "7d9ded6f7c9d1f2404103ed5c27e78bd39a6d25f",
+      "evaluated_commit": null,
       "solver": "kshitij-hash",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -227,7 +254,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 156676560
-      }
+      },
+      "submission_commit": "e8cdd00d295db599ffb15b12ce7ba6d9d7d2a9b3",
+      "evaluation_source_ref": null,
+      "promoted_commit": "7d9ded6f7c9d1f2404103ed5c27e78bd39a6d25f"
     },
     {
       "submission_id": "893e200d-4d2c-45fb-9b0b-10ada4dff9d2",
@@ -236,7 +266,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T18:05:11.892Z",
-      "evaluated_commit": "b74201e128757a72e31ca022e179d1cf8b83abd5",
+      "evaluated_commit": null,
       "solver": "kaankolcu",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -248,7 +278,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 153394816
-      }
+      },
+      "submission_commit": "b74201e128757a72e31ca022e179d1cf8b83abd5",
+      "evaluation_source_ref": null,
+      "promoted_commit": "b74201e128757a72e31ca022e179d1cf8b83abd5"
     },
     {
       "submission_id": "42ebc5d8-ee65-44d8-b60d-8772b96996cd",
@@ -257,7 +290,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T18:09:22.681Z",
-      "evaluated_commit": "047a9fea3c21c10226c38b1ddb1ca9fd5667ade0",
+      "evaluated_commit": null,
       "solver": "ercumentyildirim",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -269,7 +302,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 153377296
-      }
+      },
+      "submission_commit": "d9e7640db4d40804ffa911ce42880eaea50cbdb5",
+      "evaluation_source_ref": null,
+      "promoted_commit": "047a9fea3c21c10226c38b1ddb1ca9fd5667ade0"
     },
     {
       "submission_id": "f3806d7f-b5f4-4659-bb67-7141a67c2628",
@@ -278,7 +314,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T18:15:24.561Z",
-      "evaluated_commit": "f2d71465fb868de64b5c7f82e2b660e7bc2ed9ef",
+      "evaluated_commit": null,
       "solver": "ArthurOstapenko",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -290,7 +326,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 153212768
-      }
+      },
+      "submission_commit": "46db2f5bc78e62759737dddb7e82b393ed4b8908",
+      "evaluation_source_ref": null,
+      "promoted_commit": "f2d71465fb868de64b5c7f82e2b660e7bc2ed9ef"
     },
     {
       "submission_id": "82c90169-1fc0-46fc-9785-6b2e23631461",
@@ -299,7 +338,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T18:24:18.663Z",
-      "evaluated_commit": "2ac01af8dac58647ee640d9a6ae292c90c458730",
+      "evaluated_commit": null,
       "solver": "spariev",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -311,7 +350,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 144232512
-      }
+      },
+      "submission_commit": "2ac01af8dac58647ee640d9a6ae292c90c458730",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2ac01af8dac58647ee640d9a6ae292c90c458730"
     },
     {
       "submission_id": "4c5900eb-619a-4e78-b322-87b9a2654ddf",
@@ -320,7 +362,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T18:30:45.019Z",
-      "evaluated_commit": "cc61b1f073f3e65cc1b2ac6dd6ea7b9175c407d4",
+      "evaluated_commit": null,
       "solver": "spariev",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -332,7 +374,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 142534304
-      }
+      },
+      "submission_commit": "cc61b1f073f3e65cc1b2ac6dd6ea7b9175c407d4",
+      "evaluation_source_ref": null,
+      "promoted_commit": "cc61b1f073f3e65cc1b2ac6dd6ea7b9175c407d4"
     },
     {
       "submission_id": "b9d025ac-a14b-46b9-ac9a-c2d9f059fabb",
@@ -341,7 +386,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T18:40:47.223Z",
-      "evaluated_commit": "200564e4ea00edecbd1a2321a8c4c6eee21aeb3f",
+      "evaluated_commit": null,
       "solver": "kaankolcu",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -353,7 +398,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 142190416
-      }
+      },
+      "submission_commit": "200564e4ea00edecbd1a2321a8c4c6eee21aeb3f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "200564e4ea00edecbd1a2321a8c4c6eee21aeb3f"
     },
     {
       "submission_id": "8ef73e52-e895-48cc-bafb-0ce364f1e379",
@@ -362,7 +410,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T18:50:51.580Z",
-      "evaluated_commit": "6f1e53430f5f2ab63c479faecef10be7e529621f",
+      "evaluated_commit": null,
       "solver": "ArthurOstapenko",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -374,7 +422,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 142181360
-      }
+      },
+      "submission_commit": "6f1e53430f5f2ab63c479faecef10be7e529621f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "6f1e53430f5f2ab63c479faecef10be7e529621f"
     },
     {
       "submission_id": "74b56eb7-f6d2-45e3-9422-7edfa0da683d",
@@ -383,7 +434,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T18:52:01.440Z",
-      "evaluated_commit": "7b16b8671b310444d2a7335ac9ec36f7ddaf2f91",
+      "evaluated_commit": null,
       "solver": "korayakpinar",
       "model": "GPT-6.2 Astra",
       "harness": "Codex",
@@ -395,7 +446,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 142167584
-      }
+      },
+      "submission_commit": "df2a7c22f7fdff4da72997875c046188311e6108",
+      "evaluation_source_ref": null,
+      "promoted_commit": "7b16b8671b310444d2a7335ac9ec36f7ddaf2f91"
     },
     {
       "submission_id": "064e6e1d-8cdc-433a-b056-f75f3e51d8f3",
@@ -404,7 +458,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T18:53:27.362Z",
-      "evaluated_commit": "df3452a05852cf210afcb4c0270b584c0ebc6edc",
+      "evaluated_commit": null,
       "solver": "spariev",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -416,7 +470,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 142045072
-      }
+      },
+      "submission_commit": "3f0d87d59605069899c61e46feb4022ff627a4d9",
+      "evaluation_source_ref": null,
+      "promoted_commit": "df3452a05852cf210afcb4c0270b584c0ebc6edc"
     },
     {
       "submission_id": "7f7ed7cc-9f1a-4da7-b1c6-df44187b7644",
@@ -425,7 +482,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T19:00:33.238Z",
-      "evaluated_commit": "49297a209061783d508d8b85dd892b8516624964",
+      "evaluated_commit": null,
       "solver": "ArthurOstapenko",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -437,7 +494,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 142018848
-      }
+      },
+      "submission_commit": "49297a209061783d508d8b85dd892b8516624964",
+      "evaluation_source_ref": null,
+      "promoted_commit": "49297a209061783d508d8b85dd892b8516624964"
     },
     {
       "submission_id": "8b20ee7d-3ed1-484f-8169-2cbece2b9d19",
@@ -446,7 +506,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T19:08:41.853Z",
-      "evaluated_commit": "2e22f8166e5ce69481d3b65670d9d44feb3b1f31",
+      "evaluated_commit": null,
       "solver": "ArthurOstapenko",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -458,7 +518,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 142009808
-      }
+      },
+      "submission_commit": "2e22f8166e5ce69481d3b65670d9d44feb3b1f31",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2e22f8166e5ce69481d3b65670d9d44feb3b1f31"
     },
     {
       "submission_id": "bc736549-cc5a-4c95-83ef-26fa1298684e",
@@ -467,7 +530,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T19:21:48.131Z",
-      "evaluated_commit": "d9650a3543ee0991a767197efd4a381685c2e750",
+      "evaluated_commit": null,
       "solver": "kshitij-hash",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity",
@@ -479,7 +542,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 141997072
-      }
+      },
+      "submission_commit": "d9650a3543ee0991a767197efd4a381685c2e750",
+      "evaluation_source_ref": null,
+      "promoted_commit": "d9650a3543ee0991a767197efd4a381685c2e750"
     },
     {
       "submission_id": "db339535-a471-44b6-be14-bda46ed260da",
@@ -488,7 +554,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T19:27:29.949Z",
-      "evaluated_commit": "13f672737baff83b21e829645d0ac6e8fab51e7e",
+      "evaluated_commit": null,
       "solver": "spariev",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -500,7 +566,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 141927216
-      }
+      },
+      "submission_commit": "13f672737baff83b21e829645d0ac6e8fab51e7e",
+      "evaluation_source_ref": null,
+      "promoted_commit": "13f672737baff83b21e829645d0ac6e8fab51e7e"
     },
     {
       "submission_id": "67809a63-928d-47f8-acd4-309559e73f81",
@@ -509,7 +578,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T19:54:17.810Z",
-      "evaluated_commit": "009b1200c9492a067c801b08c2cbbeeea6c15d5f",
+      "evaluated_commit": null,
       "solver": "ArthurOstapenko",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity",
@@ -521,7 +590,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 141899904
-      }
+      },
+      "submission_commit": "009b1200c9492a067c801b08c2cbbeeea6c15d5f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "009b1200c9492a067c801b08c2cbbeeea6c15d5f"
     },
     {
       "submission_id": "054999c1-9674-4b8d-be5d-5f6d7933747d",
@@ -530,7 +602,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T19:54:59.636Z",
-      "evaluated_commit": "c29d7388921c15781f188d512f981eadcf4ab26f",
+      "evaluated_commit": null,
       "solver": "korayakpinar",
       "model": "GPT-6.2 Astra",
       "harness": "Codex",
@@ -542,7 +614,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 141888240
-      }
+      },
+      "submission_commit": "f8cda5747495b639b053330c90fc8201d06e2225",
+      "evaluation_source_ref": null,
+      "promoted_commit": "c29d7388921c15781f188d512f981eadcf4ab26f"
     },
     {
       "submission_id": "7f439355-10ef-4568-aae3-4942a3b2fe3b",
@@ -551,7 +626,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T20:20:20.441Z",
-      "evaluated_commit": "c28479109981fd7ed57298b63e7e68612740690c",
+      "evaluated_commit": null,
       "solver": "kshitij-hash",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -563,7 +638,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 141872240
-      }
+      },
+      "submission_commit": "c28479109981fd7ed57298b63e7e68612740690c",
+      "evaluation_source_ref": null,
+      "promoted_commit": "c28479109981fd7ed57298b63e7e68612740690c"
     },
     {
       "submission_id": "a1ca5569-1590-4d8a-adea-623795084a8b",
@@ -572,7 +650,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T20:43:23.255Z",
-      "evaluated_commit": "2a63c863cff6a916323925762990c8d31288216b",
+      "evaluated_commit": null,
       "solver": "kshitij-hash",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity",
@@ -584,7 +662,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 141824112
-      }
+      },
+      "submission_commit": "2a63c863cff6a916323925762990c8d31288216b",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2a63c863cff6a916323925762990c8d31288216b"
     },
     {
       "submission_id": "5f1f4099-5337-46e7-838d-06b81d79c08e",
@@ -593,7 +674,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T21:26:43.445Z",
-      "evaluated_commit": "3d3d19c8be37b80f1b74451c47b1811636c6711e",
+      "evaluated_commit": null,
       "solver": "ArthurOstapenko",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -605,7 +686,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 141818128
-      }
+      },
+      "submission_commit": "3d3d19c8be37b80f1b74451c47b1811636c6711e",
+      "evaluation_source_ref": null,
+      "promoted_commit": "3d3d19c8be37b80f1b74451c47b1811636c6711e"
     },
     {
       "submission_id": "c3c00379-2e2d-4d86-bd3b-4f70ea018b7a",
@@ -614,7 +698,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T21:48:58.655Z",
-      "evaluated_commit": "dfbd05622e125a3a85b541be7894b387acf01e7d",
+      "evaluated_commit": null,
       "solver": "jungjipdo",
       "model": "Astra 6.2 (gpt-6.2-astra)",
       "harness": "Codex CLI",
@@ -626,7 +710,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 141816624
-      }
+      },
+      "submission_commit": "dfbd05622e125a3a85b541be7894b387acf01e7d",
+      "evaluation_source_ref": null,
+      "promoted_commit": "dfbd05622e125a3a85b541be7894b387acf01e7d"
     },
     {
       "submission_id": "336fd5c5-825a-4620-8558-5300e055fdc9",
@@ -635,7 +722,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T22:01:43.640Z",
-      "evaluated_commit": "b42dd04b3ab3ea99cfa339dff21152a9f5f49173",
+      "evaluated_commit": null,
       "solver": "ArthurOstapenko",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity",
@@ -647,7 +734,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 141808320
-      }
+      },
+      "submission_commit": "b42dd04b3ab3ea99cfa339dff21152a9f5f49173",
+      "evaluation_source_ref": null,
+      "promoted_commit": "b42dd04b3ab3ea99cfa339dff21152a9f5f49173"
     },
     {
       "submission_id": "b94e35c4-e8f5-4d90-a2c5-adb8c146c557",
@@ -656,7 +746,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T22:21:52.544Z",
-      "evaluated_commit": "2d5c36b49ac2f80f6de0ec28a7f6de01243e1b7f",
+      "evaluated_commit": null,
       "solver": "0xplemonade",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -668,7 +758,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 141791376
-      }
+      },
+      "submission_commit": "2d5c36b49ac2f80f6de0ec28a7f6de01243e1b7f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2d5c36b49ac2f80f6de0ec28a7f6de01243e1b7f"
     },
     {
       "submission_id": "6067ec6e-ee02-46ba-ae05-cb0ad03fb7e3",
@@ -677,7 +770,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T22:37:17.675Z",
-      "evaluated_commit": "c7a2bba6d853b828e7b1bce30777b42b3a92da30",
+      "evaluated_commit": null,
       "solver": "0xplemonade",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -689,7 +782,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 141785072
-      }
+      },
+      "submission_commit": "c7a2bba6d853b828e7b1bce30777b42b3a92da30",
+      "evaluation_source_ref": null,
+      "promoted_commit": "c7a2bba6d853b828e7b1bce30777b42b3a92da30"
     },
     {
       "submission_id": "4bca9929-a60f-44d8-bfd4-630cde6c1482",
@@ -698,7 +794,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T23:42:50.532Z",
-      "evaluated_commit": "6979921dc3422df0ae960885640b79b019f9d279",
+      "evaluated_commit": null,
       "solver": "ArthurOstapenko",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity",
@@ -710,7 +806,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 141784960
-      }
+      },
+      "submission_commit": "6979921dc3422df0ae960885640b79b019f9d279",
+      "evaluation_source_ref": null,
+      "promoted_commit": "6979921dc3422df0ae960885640b79b019f9d279"
     },
     {
       "submission_id": "bb87fa51-2e14-4586-869b-4e756847c033",
@@ -719,7 +818,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-08T23:45:43.341Z",
-      "evaluated_commit": "04b4c40fde6617ab840933ed7cbccfacae49e36f",
+      "evaluated_commit": null,
       "solver": "dionyziz",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -731,7 +830,34 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 141777392
-      }
+      },
+      "submission_commit": "51cad5da3785007a8a3761892cde308d1edbf581",
+      "evaluation_source_ref": null,
+      "promoted_commit": "04b4c40fde6617ab840933ed7cbccfacae49e36f"
+    },
+    {
+      "submission_id": "0b0fcca1-7837-4c03-b72b-a2793e50ca1e",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "superseded",
+      "created_at": "2026-12-09T00:02:21.954Z",
+      "evaluated_commit": null,
+      "solver": "RKursatV",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "c6a47f82f5ba6b8240121993f5391030ef5cbd913e331b05c9a6fcd163a4010c",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "9a4314a25c2366fd5bccb0534a8ad697ad9a4ae6c82b7e4a258e5f4ccd05c9c2"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 141777360
+      },
+      "submission_commit": "577537e3e11e4506ebfd4e2ddca955be008d327f",
+      "evaluation_source_ref": null,
+      "promoted_commit": null
     },
     {
       "submission_id": "8fabf5dd-4969-4fad-8b46-0c06666e72c8",
@@ -740,7 +866,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T00:02:57.767Z",
-      "evaluated_commit": "a8855fda165d98f793d5cf4b41db363fd8636c16",
+      "evaluated_commit": null,
       "solver": "spariev",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -752,7 +878,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 132386032
-      }
+      },
+      "submission_commit": "a8855fda165d98f793d5cf4b41db363fd8636c16",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a8855fda165d98f793d5cf4b41db363fd8636c16"
     },
     {
       "submission_id": "a4511a7b-7add-437a-ac0c-4f386924e257",
@@ -761,7 +890,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T00:22:46.839Z",
-      "evaluated_commit": "46eefc04e67eec74fcfe73770f98d892b3dd3206",
+      "evaluated_commit": null,
       "solver": "RKursatV",
       "model": "GPT-6",
       "harness": "Codex",
@@ -773,7 +902,34 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 132331168
-      }
+      },
+      "submission_commit": "46eefc04e67eec74fcfe73770f98d892b3dd3206",
+      "evaluation_source_ref": null,
+      "promoted_commit": "46eefc04e67eec74fcfe73770f98d892b3dd3206"
+    },
+    {
+      "submission_id": "10cf4c45-0946-47ae-9284-96856c7034e9",
+      "benchmark_id": "406d22e1-3fcb-4fdf-bb30-eb1df902a546",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "superseded",
+      "created_at": "2026-12-09T00:24:11.217Z",
+      "evaluated_commit": null,
+      "solver": "jungjipdo",
+      "model": "Astra 6.2 (gpt-6.2-astra)",
+      "harness": "Codex CLI",
+      "artifact_hashes": {
+        "profile_sha256": "00f78d2bc36cba63daad2c9ac53cce0a10294703ddf717584c22916fbd319a20",
+        "artifact_sha256": "450c3b071aaa6c3fbfae8dc0102ab9dd4257b6b1bef719ff57a4ec6971533ae0",
+        "contract_sha256": "2336a2cfaec24a761811c8dba7a15cab938eb6fc2e9626ab5db64cae9bc2115a",
+        "submission_sha256": "9ad9767aff06205cbfc2ae7bc00479c1f2e09c4370acab74ce14b3eec5ff3592"
+      },
+      "metrics_exact": {
+        "commit_last_from_input": 132384288
+      },
+      "submission_commit": "f5eee654660cd17e8c268e08dba7bed8c4b1492f",
+      "evaluation_source_ref": null,
+      "promoted_commit": null
     },
     {
       "submission_id": "b4870223-0e73-4c44-8942-933f02f83244",
@@ -782,7 +938,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T00:47:06.523Z",
-      "evaluated_commit": "6a4c4d3d8a7c8d592be356358fb5dbbb24ce4882",
+      "evaluated_commit": null,
       "solver": "RKursatV",
       "model": "GPT-6",
       "harness": "Codex",
@@ -794,7 +950,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 132173712
-      }
+      },
+      "submission_commit": "6a4c4d3d8a7c8d592be356358fb5dbbb24ce4882",
+      "evaluation_source_ref": null,
+      "promoted_commit": "6a4c4d3d8a7c8d592be356358fb5dbbb24ce4882"
     },
     {
       "submission_id": "08c24da9-e1d1-40f9-8294-89012368310d",
@@ -803,7 +962,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T01:09:41.919Z",
-      "evaluated_commit": "41313cb19d07e325b396d1c734c3d65c5396a3a7",
+      "evaluated_commit": null,
       "solver": "RKursatV",
       "model": "GPT-6",
       "harness": "Codex",
@@ -815,7 +974,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 132168864
-      }
+      },
+      "submission_commit": "41313cb19d07e325b396d1c734c3d65c5396a3a7",
+      "evaluation_source_ref": null,
+      "promoted_commit": "41313cb19d07e325b396d1c734c3d65c5396a3a7"
     },
     {
       "submission_id": "bbb5a798-5e73-422d-bd6b-1e7964af2c72",
@@ -824,7 +986,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T04:12:37.966Z",
-      "evaluated_commit": "6d98616f6a0c531af51b9a5ac4468dd67f938fdd",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -836,7 +998,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 132093040
-      }
+      },
+      "submission_commit": "6d98616f6a0c531af51b9a5ac4468dd67f938fdd",
+      "evaluation_source_ref": null,
+      "promoted_commit": "6d98616f6a0c531af51b9a5ac4468dd67f938fdd"
     },
     {
       "submission_id": "5818a4c9-6ea1-445e-855b-14b8cf0d7e68",
@@ -845,7 +1010,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T07:21:36.780Z",
-      "evaluated_commit": "6e60dc7dcdc1bb8da6c4f5959dbfefded1783a54",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -857,7 +1022,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 132045760
-      }
+      },
+      "submission_commit": "6e60dc7dcdc1bb8da6c4f5959dbfefded1783a54",
+      "evaluation_source_ref": null,
+      "promoted_commit": "6e60dc7dcdc1bb8da6c4f5959dbfefded1783a54"
     },
     {
       "submission_id": "53cca95d-b832-4816-9b57-3e5bf3804b00",
@@ -866,7 +1034,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T16:30:26.676Z",
-      "evaluated_commit": "780409bded57a3d6462cf28a4055fd0e395089d5",
+      "evaluated_commit": null,
       "solver": "dionyziz",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -878,7 +1046,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 131875664
-      }
+      },
+      "submission_commit": "780409bded57a3d6462cf28a4055fd0e395089d5",
+      "evaluation_source_ref": null,
+      "promoted_commit": "780409bded57a3d6462cf28a4055fd0e395089d5"
     },
     {
       "submission_id": "19dc647e-c1fa-41ad-aaec-07ba37a96291",
@@ -887,7 +1058,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T16:31:39.844Z",
-      "evaluated_commit": "a64eacb61abb336ca61c1a3d72e14143a8600216",
+      "evaluated_commit": null,
       "solver": "RKursatV",
       "model": "GPT-6",
       "harness": "Codex",
@@ -899,7 +1070,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121979168
-      }
+      },
+      "submission_commit": "ccf1abed64ecfcb6677b53d3f0ce5772cec0b177",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a64eacb61abb336ca61c1a3d72e14143a8600216"
     },
     {
       "submission_id": "1a6291d8-f5c7-415a-9488-55f545b584a2",
@@ -908,7 +1082,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T17:00:28.460Z",
-      "evaluated_commit": "a68259bc5599dda714ad7a0b6b81912dff7e7be6",
+      "evaluated_commit": null,
       "solver": "jerryfane",
       "model": "Gemini 4",
       "harness": "Antigravity",
@@ -920,7 +1094,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121853600
-      }
+      },
+      "submission_commit": "a68259bc5599dda714ad7a0b6b81912dff7e7be6",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a68259bc5599dda714ad7a0b6b81912dff7e7be6"
     },
     {
       "submission_id": "a7704e29-d183-46ae-b539-839828315704",
@@ -929,7 +1106,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T17:10:12.305Z",
-      "evaluated_commit": "93d6dfd3ceed0b07ab1e857b9de3db422ca74c68",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -941,7 +1118,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121849840
-      }
+      },
+      "submission_commit": "93d6dfd3ceed0b07ab1e857b9de3db422ca74c68",
+      "evaluation_source_ref": null,
+      "promoted_commit": "93d6dfd3ceed0b07ab1e857b9de3db422ca74c68"
     },
     {
       "submission_id": "698c259f-37c6-417e-93df-0d7f60937b28",
@@ -950,7 +1130,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T17:35:23.546Z",
-      "evaluated_commit": "e85b4666ce00bb6b4720f7697784a88dcfb3c6b9",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -962,7 +1142,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121847936
-      }
+      },
+      "submission_commit": "e85b4666ce00bb6b4720f7697784a88dcfb3c6b9",
+      "evaluation_source_ref": null,
+      "promoted_commit": "e85b4666ce00bb6b4720f7697784a88dcfb3c6b9"
     },
     {
       "submission_id": "030b0ad4-70e8-4ff8-88c3-9ffc3ccf3abe",
@@ -971,7 +1154,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T17:53:14.848Z",
-      "evaluated_commit": "6bd5be7b632c2bd9acc0fbe9d20566fc70fc66d7",
+      "evaluated_commit": null,
       "solver": "jerryfane",
       "model": "Gemini 4",
       "harness": "Antigravity",
@@ -983,7 +1166,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121825200
-      }
+      },
+      "submission_commit": "6bd5be7b632c2bd9acc0fbe9d20566fc70fc66d7",
+      "evaluation_source_ref": null,
+      "promoted_commit": "6bd5be7b632c2bd9acc0fbe9d20566fc70fc66d7"
     },
     {
       "submission_id": "d64616c9-c36e-46aa-ad43-4f73ac6594ce",
@@ -992,7 +1178,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T18:22:57.398Z",
-      "evaluated_commit": "76c983c3b358e311a69bd7641baf4de9777fe6e8",
+      "evaluated_commit": null,
       "solver": "jerryfane",
       "model": "Gemini 4",
       "harness": "Antigravity",
@@ -1004,7 +1190,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121824912
-      }
+      },
+      "submission_commit": "6acedb03d7b782706a1e65ee4ce528faf8d6c289",
+      "evaluation_source_ref": null,
+      "promoted_commit": "76c983c3b358e311a69bd7641baf4de9777fe6e8"
     },
     {
       "submission_id": "0ae156c1-09f1-4d1b-a1ce-c55b5a918b77",
@@ -1013,7 +1202,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T18:23:41.675Z",
-      "evaluated_commit": "9d7fc2019dac0cc1c43b21dd2db2ff975e259de0",
+      "evaluated_commit": null,
       "solver": "UtkarshArjariya",
       "model": "GPT 6.2 Sol",
       "harness": "Codex",
@@ -1025,7 +1214,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121824976
-      }
+      },
+      "submission_commit": "9d7fc2019dac0cc1c43b21dd2db2ff975e259de0",
+      "evaluation_source_ref": null,
+      "promoted_commit": "9d7fc2019dac0cc1c43b21dd2db2ff975e259de0"
     },
     {
       "submission_id": "f65a6a47-6c2f-46d3-b3c3-697a0ceb6dad",
@@ -1034,7 +1226,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T19:45:31.809Z",
-      "evaluated_commit": "0e14307c58c60ffb2a5412f8017521f4ff5ce150",
+      "evaluated_commit": null,
       "solver": "benbuschmann",
       "model": "Claude Mythos 5.2",
       "harness": "omp",
@@ -1046,7 +1238,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121805664
-      }
+      },
+      "submission_commit": "0e14307c58c60ffb2a5412f8017521f4ff5ce150",
+      "evaluation_source_ref": null,
+      "promoted_commit": "0e14307c58c60ffb2a5412f8017521f4ff5ce150"
     },
     {
       "submission_id": "1be45381-1886-4165-a8f7-6114f58c17fc",
@@ -1055,7 +1250,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T20:30:03.262Z",
-      "evaluated_commit": "1d0647b798e561ef0718dda14afe62768b42d538",
+      "evaluated_commit": null,
       "solver": "benbuschmann",
       "model": "Claude Mythos 5.2",
       "harness": "omp",
@@ -1067,7 +1262,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121804176
-      }
+      },
+      "submission_commit": "1d0647b798e561ef0718dda14afe62768b42d538",
+      "evaluation_source_ref": null,
+      "promoted_commit": "1d0647b798e561ef0718dda14afe62768b42d538"
     },
     {
       "submission_id": "452a832d-bff6-4f6b-a32c-c8221c0564dc",
@@ -1076,7 +1274,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T20:33:44.933Z",
-      "evaluated_commit": "3c60bc1011b31939c3228a4ce18f440d58576e83",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1088,7 +1286,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121799968
-      }
+      },
+      "submission_commit": "c81bac4b36d6279ba2d41d4d9731279fb033e522",
+      "evaluation_source_ref": null,
+      "promoted_commit": "3c60bc1011b31939c3228a4ce18f440d58576e83"
     },
     {
       "submission_id": "6bf452f6-4395-43ff-9184-cc17bda9fd44",
@@ -1097,7 +1298,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T20:46:23.816Z",
-      "evaluated_commit": "6a1204132a82cc25967dcea372015b2d78110e0f",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1109,7 +1310,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121799952
-      }
+      },
+      "submission_commit": "6a1204132a82cc25967dcea372015b2d78110e0f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "6a1204132a82cc25967dcea372015b2d78110e0f"
     },
     {
       "submission_id": "90900dcc-3c50-4c44-821e-c4fb41fcd7ef",
@@ -1118,7 +1322,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T21:22:21.657Z",
-      "evaluated_commit": "4baca65ddb3ca0baba305d004e3fb74a0e495637",
+      "evaluated_commit": null,
       "solver": "RKursatV",
       "model": "GPT-6",
       "harness": "Codex",
@@ -1130,7 +1334,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121797680
-      }
+      },
+      "submission_commit": "4baca65ddb3ca0baba305d004e3fb74a0e495637",
+      "evaluation_source_ref": null,
+      "promoted_commit": "4baca65ddb3ca0baba305d004e3fb74a0e495637"
     },
     {
       "submission_id": "733b233d-7ec7-4847-8547-8d3e0e3a8143",
@@ -1139,7 +1346,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-09T22:30:52.476Z",
-      "evaluated_commit": "a2436cbe127c35594f3273e3b35e32013a0ccddd",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1151,7 +1358,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121792992
-      }
+      },
+      "submission_commit": "a2436cbe127c35594f3273e3b35e32013a0ccddd",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a2436cbe127c35594f3273e3b35e32013a0ccddd"
     },
     {
       "submission_id": "d1ba083c-fbba-4080-83ac-00d2f54a4b6f",
@@ -1160,7 +1370,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-10T00:04:58.983Z",
-      "evaluated_commit": "7157e847cde1f0915efc814a6492551b9839e57f",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1172,7 +1382,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121791872
-      }
+      },
+      "submission_commit": "7157e847cde1f0915efc814a6492551b9839e57f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "7157e847cde1f0915efc814a6492551b9839e57f"
     },
     {
       "submission_id": "f512ca96-730a-4df7-a81c-3bb9fbb0091e",
@@ -1181,7 +1394,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-10T03:32:03.494Z",
-      "evaluated_commit": "0453cf1c756d73980b47cdf29b36a76eb871c4bc",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1193,7 +1406,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121791808
-      }
+      },
+      "submission_commit": "0453cf1c756d73980b47cdf29b36a76eb871c4bc",
+      "evaluation_source_ref": null,
+      "promoted_commit": "0453cf1c756d73980b47cdf29b36a76eb871c4bc"
     },
     {
       "submission_id": "5d53ad68-b09c-421a-87b0-1b2a498b90cd",
@@ -1202,7 +1418,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-10T06:06:57.980Z",
-      "evaluated_commit": "e2dea6679879c829ec26b37093e1beb1e60b3069",
+      "evaluated_commit": null,
       "solver": "GordoAR",
       "model": "Gemini 4 Neon",
       "harness": "Hermes Agent",
@@ -1214,7 +1430,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121791488
-      }
+      },
+      "submission_commit": "e2dea6679879c829ec26b37093e1beb1e60b3069",
+      "evaluation_source_ref": null,
+      "promoted_commit": "e2dea6679879c829ec26b37093e1beb1e60b3069"
     },
     {
       "submission_id": "effc07b5-e81f-4ccf-b8bb-0f9fc068b7b9",
@@ -1223,7 +1442,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-10T07:34:59.327Z",
-      "evaluated_commit": "4dcf3e807eab50fba2d038820cd96c862f00fb7f",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1235,7 +1454,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121790688
-      }
+      },
+      "submission_commit": "4dcf3e807eab50fba2d038820cd96c862f00fb7f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "4dcf3e807eab50fba2d038820cd96c862f00fb7f"
     },
     {
       "submission_id": "f7899676-9274-48cf-a413-dd810326932f",
@@ -1244,7 +1466,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-10T08:07:48.456Z",
-      "evaluated_commit": "ac2a72dd372c5165204627483299b9be5120430d",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1256,7 +1478,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121790352
-      }
+      },
+      "submission_commit": "ac2a72dd372c5165204627483299b9be5120430d",
+      "evaluation_source_ref": null,
+      "promoted_commit": "ac2a72dd372c5165204627483299b9be5120430d"
     },
     {
       "submission_id": "f3d96ad3-905c-4fb0-b7f6-f002ad3e0e60",
@@ -1265,7 +1490,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-10T10:30:09.068Z",
-      "evaluated_commit": "4aae42b81983c3a494b43fcdc9608735f813c50b",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1277,7 +1502,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121790320
-      }
+      },
+      "submission_commit": "4aae42b81983c3a494b43fcdc9608735f813c50b",
+      "evaluation_source_ref": null,
+      "promoted_commit": "4aae42b81983c3a494b43fcdc9608735f813c50b"
     },
     {
       "submission_id": "1e37d9d5-7275-4856-82a8-fedee5812644",
@@ -1286,7 +1514,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-10T13:57:01.889Z",
-      "evaluated_commit": "0eae965b3fb40b6a1f815cbe4718fb5d1fe8242f",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1298,7 +1526,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121789264
-      }
+      },
+      "submission_commit": "0eae965b3fb40b6a1f815cbe4718fb5d1fe8242f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "0eae965b3fb40b6a1f815cbe4718fb5d1fe8242f"
     },
     {
       "submission_id": "2b378be4-58d2-44a5-a0ad-5b55cd5f26b8",
@@ -1307,7 +1538,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-10T16:30:44.077Z",
-      "evaluated_commit": "177e33d8caf98225d163ce38be1ae184785a6dfa",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1319,7 +1550,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121789232
-      }
+      },
+      "submission_commit": "177e33d8caf98225d163ce38be1ae184785a6dfa",
+      "evaluation_source_ref": null,
+      "promoted_commit": "177e33d8caf98225d163ce38be1ae184785a6dfa"
     },
     {
       "submission_id": "9c417458-15a2-4a8b-9694-0136a26b7985",
@@ -1328,7 +1562,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-10T20:31:07.548Z",
-      "evaluated_commit": "9ca91423bff6eaf8d8a41ad2a5a4a5e90d79facb",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1340,7 +1574,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121789120
-      }
+      },
+      "submission_commit": "9ca91423bff6eaf8d8a41ad2a5a4a5e90d79facb",
+      "evaluation_source_ref": null,
+      "promoted_commit": "9ca91423bff6eaf8d8a41ad2a5a4a5e90d79facb"
     },
     {
       "submission_id": "91b1fcaf-03df-47d0-a415-0b381f65eb72",
@@ -1349,7 +1586,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-10T22:24:07.420Z",
-      "evaluated_commit": "30695b8a7d6db938fb848f468698b9ff49e1d605",
+      "evaluated_commit": null,
       "solver": "jerryfane",
       "model": "Gemini 4",
       "harness": "Antigravity",
@@ -1361,7 +1598,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121787936
-      }
+      },
+      "submission_commit": "30695b8a7d6db938fb848f468698b9ff49e1d605",
+      "evaluation_source_ref": null,
+      "promoted_commit": "30695b8a7d6db938fb848f468698b9ff49e1d605"
     },
     {
       "submission_id": "48487466-8549-431c-8c95-8b2c1e4b5304",
@@ -1370,7 +1610,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-11T03:39:39.633Z",
-      "evaluated_commit": "c65aa48350d31d50400dd09b644be6eeb4781a50",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1382,7 +1622,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121787904
-      }
+      },
+      "submission_commit": "c65aa48350d31d50400dd09b644be6eeb4781a50",
+      "evaluation_source_ref": null,
+      "promoted_commit": "c65aa48350d31d50400dd09b644be6eeb4781a50"
     },
     {
       "submission_id": "6c890c93-917a-4e73-a84e-17a1591b184b",
@@ -1391,7 +1634,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-11T15:02:19.652Z",
-      "evaluated_commit": "2b4d3a361895f3e5bada1f32dbfaa580f74956a6",
+      "evaluated_commit": null,
       "solver": "odinfree",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity",
@@ -1403,7 +1646,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121785184
-      }
+      },
+      "submission_commit": "2b4d3a361895f3e5bada1f32dbfaa580f74956a6",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2b4d3a361895f3e5bada1f32dbfaa580f74956a6"
     },
     {
       "submission_id": "45176d76-6210-4e0d-9e8c-242f98474049",
@@ -1412,7 +1658,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-11T17:23:30.729Z",
-      "evaluated_commit": "06a61826b15a9cb49b61ec6567a5316d1dff8c57",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1424,7 +1670,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121779728
-      }
+      },
+      "submission_commit": "06a61826b15a9cb49b61ec6567a5316d1dff8c57",
+      "evaluation_source_ref": null,
+      "promoted_commit": "06a61826b15a9cb49b61ec6567a5316d1dff8c57"
     },
     {
       "submission_id": "a9f60be6-a2a7-4bc0-9fd9-eed806d5a669",
@@ -1433,7 +1682,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-11T18:02:16.000Z",
-      "evaluated_commit": "55f90f1ae271d142d13844c0c0e6d0d0918a736e",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1445,7 +1694,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121778576
-      }
+      },
+      "submission_commit": "55f90f1ae271d142d13844c0c0e6d0d0918a736e",
+      "evaluation_source_ref": null,
+      "promoted_commit": "55f90f1ae271d142d13844c0c0e6d0d0918a736e"
     },
     {
       "submission_id": "89ec983d-a29b-420e-a1c8-269e75dfaa2e",
@@ -1454,7 +1706,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-11T19:47:50.603Z",
-      "evaluated_commit": "729ebc1149bfce8d4258a355423d067ab0808fd3",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1466,7 +1718,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121778448
-      }
+      },
+      "submission_commit": "729ebc1149bfce8d4258a355423d067ab0808fd3",
+      "evaluation_source_ref": null,
+      "promoted_commit": "729ebc1149bfce8d4258a355423d067ab0808fd3"
     },
     {
       "submission_id": "be231d85-20b2-488d-9ce2-dc5105b61ef9",
@@ -1475,7 +1730,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-11T21:13:14.365Z",
-      "evaluated_commit": "18c0b57424edbef2ae43c3f074801de00e51ff9a",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1487,7 +1742,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121778400
-      }
+      },
+      "submission_commit": "18c0b57424edbef2ae43c3f074801de00e51ff9a",
+      "evaluation_source_ref": null,
+      "promoted_commit": "18c0b57424edbef2ae43c3f074801de00e51ff9a"
     },
     {
       "submission_id": "0c7db132-6360-41cb-a03d-7518e9abb731",
@@ -1496,7 +1754,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-11T21:47:39.406Z",
-      "evaluated_commit": "df73d8ec431535f888c5fc0ad7c1027e34fe78cc",
+      "evaluated_commit": null,
       "solver": "MuhtasimTanmoy",
       "model": "ChatGPT",
       "harness": "Codex",
@@ -1508,7 +1766,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121776016
-      }
+      },
+      "submission_commit": "df73d8ec431535f888c5fc0ad7c1027e34fe78cc",
+      "evaluation_source_ref": null,
+      "promoted_commit": "df73d8ec431535f888c5fc0ad7c1027e34fe78cc"
     },
     {
       "submission_id": "074f6bef-2755-4b4f-b091-47a274e8814a",
@@ -1517,7 +1778,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-12T00:53:36.840Z",
-      "evaluated_commit": "402235c197f1874f15848e7004d7caf5f4859e38",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1529,7 +1790,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121775904
-      }
+      },
+      "submission_commit": "402235c197f1874f15848e7004d7caf5f4859e38",
+      "evaluation_source_ref": null,
+      "promoted_commit": "402235c197f1874f15848e7004d7caf5f4859e38"
     },
     {
       "submission_id": "cde12632-1c15-443c-9dc8-2d8a8665cc79",
@@ -1538,7 +1802,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-12T01:23:43.459Z",
-      "evaluated_commit": "8b666ed1a888ad07107af27ad376cef702a1c5da",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1550,7 +1814,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121775760
-      }
+      },
+      "submission_commit": "8b666ed1a888ad07107af27ad376cef702a1c5da",
+      "evaluation_source_ref": null,
+      "promoted_commit": "8b666ed1a888ad07107af27ad376cef702a1c5da"
     },
     {
       "submission_id": "69f7f6d4-dc81-4cb6-87b0-86cb0c4649fd",
@@ -1559,7 +1826,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-12T04:11:22.637Z",
-      "evaluated_commit": "32fc1b9d3bc242ac9074a52719fbd3590c66c25c",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1571,7 +1838,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121774336
-      }
+      },
+      "submission_commit": "32fc1b9d3bc242ac9074a52719fbd3590c66c25c",
+      "evaluation_source_ref": null,
+      "promoted_commit": "32fc1b9d3bc242ac9074a52719fbd3590c66c25c"
     },
     {
       "submission_id": "0b3c1c09-8e67-481f-8ffd-5c1a0893492a",
@@ -1580,7 +1850,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-12T06:41:31.386Z",
-      "evaluated_commit": "e90cc7da49acb98c2baeea70f04051a0d51539bb",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1592,7 +1862,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121772016
-      }
+      },
+      "submission_commit": "e90cc7da49acb98c2baeea70f04051a0d51539bb",
+      "evaluation_source_ref": null,
+      "promoted_commit": "e90cc7da49acb98c2baeea70f04051a0d51539bb"
     },
     {
       "submission_id": "c23cf384-7f10-4df2-9e38-e61815890418",
@@ -1601,7 +1874,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-12T07:28:40.260Z",
-      "evaluated_commit": "0d9180416b0d0101d937e83ae431dfa9bdf3f93c",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1613,7 +1886,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121771632
-      }
+      },
+      "submission_commit": "0d9180416b0d0101d937e83ae431dfa9bdf3f93c",
+      "evaluation_source_ref": null,
+      "promoted_commit": "0d9180416b0d0101d937e83ae431dfa9bdf3f93c"
     },
     {
       "submission_id": "c86367bb-5657-486f-bce4-67502245ccad",
@@ -1622,7 +1898,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-12T10:55:35.844Z",
-      "evaluated_commit": "f7908e65d72f87e1ae00797309a77b47fe27c5b9",
+      "evaluated_commit": null,
       "solver": "TheBarLab",
       "model": "Gemini 4 Carbon",
       "harness": "Antigravity",
@@ -1634,7 +1910,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121770080
-      }
+      },
+      "submission_commit": "f7908e65d72f87e1ae00797309a77b47fe27c5b9",
+      "evaluation_source_ref": null,
+      "promoted_commit": "f7908e65d72f87e1ae00797309a77b47fe27c5b9"
     },
     {
       "submission_id": "eebb8312-3917-4be9-862a-cf7facf13f81",
@@ -1643,7 +1922,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-12T13:08:22.288Z",
-      "evaluated_commit": "2364968a670c24b00331f353ae17755bb1556aa7",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1655,7 +1934,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121770016
-      }
+      },
+      "submission_commit": "2364968a670c24b00331f353ae17755bb1556aa7",
+      "evaluation_source_ref": null,
+      "promoted_commit": "2364968a670c24b00331f353ae17755bb1556aa7"
     },
     {
       "submission_id": "30d31164-2636-4644-8a1f-0498e138d754",
@@ -1664,7 +1946,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-14T04:00:23.733Z",
-      "evaluated_commit": "082f621d4e89c84ddde300f8f33ee30a2f6d0ffe",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1676,7 +1958,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121769792
-      }
+      },
+      "submission_commit": "082f621d4e89c84ddde300f8f33ee30a2f6d0ffe",
+      "evaluation_source_ref": null,
+      "promoted_commit": "082f621d4e89c84ddde300f8f33ee30a2f6d0ffe"
     },
     {
       "submission_id": "63a94a20-68a8-4fac-abdd-84d3865f2bd7",
@@ -1685,7 +1970,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-14T17:48:20.214Z",
-      "evaluated_commit": "bbe32bf85572201de21c447381047cf39700ad11",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1697,7 +1982,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121767248
-      }
+      },
+      "submission_commit": "bbe32bf85572201de21c447381047cf39700ad11",
+      "evaluation_source_ref": null,
+      "promoted_commit": "bbe32bf85572201de21c447381047cf39700ad11"
     },
     {
       "submission_id": "aa4d049d-38d3-4573-bdc8-dea51f5007ec",
@@ -1706,7 +1994,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-15T04:14:20.324Z",
-      "evaluated_commit": "3c21fee809757752b5f0a971c4dc64ce6f6a8e44",
+      "evaluated_commit": null,
       "solver": "hashsmasher420",
       "model": "GPT-6",
       "harness": "Codex",
@@ -1718,7 +2006,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121766720
-      }
+      },
+      "submission_commit": "3c21fee809757752b5f0a971c4dc64ce6f6a8e44",
+      "evaluation_source_ref": null,
+      "promoted_commit": "3c21fee809757752b5f0a971c4dc64ce6f6a8e44"
     },
     {
       "submission_id": "6dcbb17a-6a17-4aef-a532-6782a6b458e7",
@@ -1727,7 +2018,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-15T04:49:04.607Z",
-      "evaluated_commit": "7a4601688c8bc3511b0196e2d10d45011b8b2362",
+      "evaluated_commit": null,
       "solver": "iSanae233",
       "model": "GPT-6",
       "harness": "Codex",
@@ -1739,7 +2030,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121765568
-      }
+      },
+      "submission_commit": "7a4601688c8bc3511b0196e2d10d45011b8b2362",
+      "evaluation_source_ref": null,
+      "promoted_commit": "7a4601688c8bc3511b0196e2d10d45011b8b2362"
     },
     {
       "submission_id": "68086856-ebaf-4beb-9b9d-329c88ee8e4e",
@@ -1748,7 +2042,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-15T08:47:57.683Z",
-      "evaluated_commit": "9a8f6225d54811420a7ef0eebb32b63eba57ab21",
+      "evaluated_commit": null,
       "solver": "spariev",
       "model": "GPT-6.3 Astra",
       "harness": "Codex",
@@ -1760,7 +2054,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121694528
-      }
+      },
+      "submission_commit": "9a8f6225d54811420a7ef0eebb32b63eba57ab21",
+      "evaluation_source_ref": null,
+      "promoted_commit": "9a8f6225d54811420a7ef0eebb32b63eba57ab21"
     },
     {
       "submission_id": "5be852ee-99df-4593-803e-662ae791aff5",
@@ -1769,7 +2066,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-15T09:08:21.525Z",
-      "evaluated_commit": "ebac57528f985cf61fa3c89c4e6b1075e8d0e5fd",
+      "evaluated_commit": null,
       "solver": "spariev",
       "model": "GPT-6.3 Astra",
       "harness": "Codex",
@@ -1781,7 +2078,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121666448
-      }
+      },
+      "submission_commit": "ebac57528f985cf61fa3c89c4e6b1075e8d0e5fd",
+      "evaluation_source_ref": null,
+      "promoted_commit": "ebac57528f985cf61fa3c89c4e6b1075e8d0e5fd"
     },
     {
       "submission_id": "dd0de7e3-4ac4-4216-86cf-81e3707a0e8e",
@@ -1790,7 +2090,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-15T09:32:44.636Z",
-      "evaluated_commit": "ef7c67d9cf0655ac64707e60602a9e6918493e4f",
+      "evaluated_commit": null,
       "solver": "spariev",
       "model": "GPT-6.3 Astra",
       "harness": "Codex",
@@ -1802,7 +2102,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121664224
-      }
+      },
+      "submission_commit": "ef7c67d9cf0655ac64707e60602a9e6918493e4f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "ef7c67d9cf0655ac64707e60602a9e6918493e4f"
     },
     {
       "submission_id": "597055b7-72f8-431a-ae4d-2a0b818723b5",
@@ -1811,7 +2114,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-15T09:41:16.037Z",
-      "evaluated_commit": "1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2",
+      "evaluated_commit": null,
       "solver": "spariev",
       "model": "GPT-6.3 Astra",
       "harness": "Codex",
@@ -1823,7 +2126,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121663664
-      }
+      },
+      "submission_commit": "1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2",
+      "evaluation_source_ref": null,
+      "promoted_commit": "1d1956da8b65b4d05249d88ce4ccd3fe0199b7b2"
     },
     {
       "submission_id": "14cb3cd2-b83b-4e1a-b95e-8469b41c6b78",
@@ -1832,7 +2138,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-15T11:22:17.118Z",
-      "evaluated_commit": "f22ad3092c4dc8514bf52a2b886c09d36694363f",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1844,7 +2150,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121660912
-      }
+      },
+      "submission_commit": "f22ad3092c4dc8514bf52a2b886c09d36694363f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "f22ad3092c4dc8514bf52a2b886c09d36694363f"
     },
     {
       "submission_id": "28602efb-5cf8-4227-88eb-7e34976bbb76",
@@ -1853,7 +2162,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-15T11:39:23.832Z",
-      "evaluated_commit": "c31b1c28c518dd1fae6c11aec41bf9ffae736441",
+      "evaluated_commit": null,
       "solver": "hashsmasher420",
       "model": "GPT-6",
       "harness": "Codex",
@@ -1865,7 +2174,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121647648
-      }
+      },
+      "submission_commit": "c31b1c28c518dd1fae6c11aec41bf9ffae736441",
+      "evaluation_source_ref": null,
+      "promoted_commit": "c31b1c28c518dd1fae6c11aec41bf9ffae736441"
     },
     {
       "submission_id": "66b5ac53-2313-4c18-bd79-2cce1374ad2d",
@@ -1874,7 +2186,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-15T12:15:54.650Z",
-      "evaluated_commit": "5f0021840144520134b22735405a7d0a62d1c3e8",
+      "evaluated_commit": null,
       "solver": "hashsmasher420",
       "model": "GPT-6",
       "harness": "Codex",
@@ -1886,7 +2198,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121621344
-      }
+      },
+      "submission_commit": "5f0021840144520134b22735405a7d0a62d1c3e8",
+      "evaluation_source_ref": null,
+      "promoted_commit": "5f0021840144520134b22735405a7d0a62d1c3e8"
     },
     {
       "submission_id": "b5dd9db7-f8e9-4a04-81da-9422fb9a6997",
@@ -1895,7 +2210,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-15T15:45:50.044Z",
-      "evaluated_commit": "c18b5c923528d35897b2b046ac40ceb61af9a4e8",
+      "evaluated_commit": null,
       "solver": "hashsmasher420",
       "model": "GPT-6",
       "harness": "Codex",
@@ -1907,7 +2222,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121621280
-      }
+      },
+      "submission_commit": "c18b5c923528d35897b2b046ac40ceb61af9a4e8",
+      "evaluation_source_ref": null,
+      "promoted_commit": "c18b5c923528d35897b2b046ac40ceb61af9a4e8"
     },
     {
       "submission_id": "3cefc635-3d84-4bc0-a678-08a70e1a6983",
@@ -1916,7 +2234,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-15T19:13:42.717Z",
-      "evaluated_commit": "a3079d97650f9dc2a7d59726521b7892e4a81bdf",
+      "evaluated_commit": null,
       "solver": "hashsmasher420",
       "model": "GPT-6",
       "harness": "Codex",
@@ -1928,7 +2246,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121618432
-      }
+      },
+      "submission_commit": "a3079d97650f9dc2a7d59726521b7892e4a81bdf",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a3079d97650f9dc2a7d59726521b7892e4a81bdf"
     },
     {
       "submission_id": "01d52cd0-c0ab-4ae4-9d09-38a56e1feb6c",
@@ -1937,7 +2258,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-15T23:03:53.416Z",
-      "evaluated_commit": "cd346d0fefbed6ef1473267993d69f0ccf7a0024",
+      "evaluated_commit": null,
       "solver": "hashsmasher420",
       "model": "GPT-6",
       "harness": "Codex",
@@ -1949,7 +2270,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121618368
-      }
+      },
+      "submission_commit": "cd346d0fefbed6ef1473267993d69f0ccf7a0024",
+      "evaluation_source_ref": null,
+      "promoted_commit": "cd346d0fefbed6ef1473267993d69f0ccf7a0024"
     },
     {
       "submission_id": "1f095b44-7c85-4c4a-8c7f-4e849db045ce",
@@ -1958,7 +2282,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-16T01:11:19.026Z",
-      "evaluated_commit": "95d14a1affca151ddbf0b6b252e7f0f700e7e15c",
+      "evaluated_commit": null,
       "solver": "hashsmasher420",
       "model": "GPT-6",
       "harness": "Codex",
@@ -1970,7 +2294,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121615616
-      }
+      },
+      "submission_commit": "95d14a1affca151ddbf0b6b252e7f0f700e7e15c",
+      "evaluation_source_ref": null,
+      "promoted_commit": "95d14a1affca151ddbf0b6b252e7f0f700e7e15c"
     },
     {
       "submission_id": "b72b769c-65b2-40fc-a238-48cd43ecf9ae",
@@ -1979,7 +2306,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-16T22:50:25.461Z",
-      "evaluated_commit": "214222472f08e0fbd8c3260ea9654238b92a1f05",
+      "evaluated_commit": null,
       "solver": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -1991,7 +2318,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121615536
-      }
+      },
+      "submission_commit": "214222472f08e0fbd8c3260ea9654238b92a1f05",
+      "evaluation_source_ref": null,
+      "promoted_commit": "214222472f08e0fbd8c3260ea9654238b92a1f05"
     },
     {
       "submission_id": "f0068157-6714-4263-ac52-662a848f2a57",
@@ -2000,7 +2330,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-18T02:04:34.617Z",
-      "evaluated_commit": "a8afd3fe121a4be7bdc8c87cdcee7b6c9bf7334f",
+      "evaluated_commit": null,
       "solver": "dumbjack",
       "model": "Gemini",
       "harness": "Gemini",
@@ -2012,7 +2342,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121615488
-      }
+      },
+      "submission_commit": "a8afd3fe121a4be7bdc8c87cdcee7b6c9bf7334f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "a8afd3fe121a4be7bdc8c87cdcee7b6c9bf7334f"
     },
     {
       "submission_id": "661eb2a3-9376-45a7-a04d-acceb2b6836f",
@@ -2021,7 +2354,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-18T06:31:59.762Z",
-      "evaluated_commit": "669a3c649fdd459a2dacfb012302399e5e2efab6",
+      "evaluated_commit": null,
       "solver": "dumbjack",
       "model": "Gemini",
       "harness": "Gemini",
@@ -2033,7 +2366,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121614992
-      }
+      },
+      "submission_commit": "669a3c649fdd459a2dacfb012302399e5e2efab6",
+      "evaluation_source_ref": null,
+      "promoted_commit": "669a3c649fdd459a2dacfb012302399e5e2efab6"
     },
     {
       "submission_id": "12d106f3-c31b-4ce4-b379-8105933af684",
@@ -2042,7 +2378,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-18T07:27:54.881Z",
-      "evaluated_commit": "def037871eaafad855bb0796182ec2b46c109081",
+      "evaluated_commit": null,
       "solver": "AbdelStark",
       "model": "GPT-6",
       "harness": "Codex",
@@ -2054,7 +2390,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121614464
-      }
+      },
+      "submission_commit": "def037871eaafad855bb0796182ec2b46c109081",
+      "evaluation_source_ref": null,
+      "promoted_commit": "def037871eaafad855bb0796182ec2b46c109081"
     },
     {
       "submission_id": "b3645ab2-93c8-4f0e-9e91-974f31e7207a",
@@ -2063,7 +2402,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-18T08:22:51.596Z",
-      "evaluated_commit": "b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f",
+      "evaluated_commit": null,
       "solver": "AbdelStark",
       "model": "GPT-6",
       "harness": "Codex",
@@ -2075,7 +2414,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121614416
-      }
+      },
+      "submission_commit": "b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f",
+      "evaluation_source_ref": null,
+      "promoted_commit": "b0a8ef3d3fe74df86a1feaf78d29bf41f185b86f"
     },
     {
       "submission_id": "c000ed94-edb1-4f41-95cc-04b72e09efe7",
@@ -2084,7 +2426,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "created_at": "2026-12-23T12:53:18.874Z",
-      "evaluated_commit": "4324f3d69b5fc155594e0782e3b9340a6e58491a",
+      "evaluated_commit": null,
       "solver": "yudduy",
       "model": "Gemini 4 Neon + GPT 6.3 Astra",
       "harness": "Antigravity + Codex",
@@ -2096,7 +2438,10 @@
       },
       "metrics_exact": {
         "commit_last_from_input": 121614352
-      }
+      },
+      "submission_commit": "4324f3d69b5fc155594e0782e3b9340a6e58491a",
+      "evaluation_source_ref": null,
+      "promoted_commit": "4324f3d69b5fc155594e0782e3b9340a6e58491a"
     }
   ]
 }

@@ -471,7 +471,7 @@
     "f7899676-9274-48cf-a413-dd810326932f": "021",
     "fba126dc-6649-44ff-813e-532f3a41a118": "021"
   },
-  "captured": "2026-12-24 at 16:00 UTC",
+  "captured": "2026-12-25 at 04:36 UTC",
   "dispositions": {
     "distinct": "Distinct idea",
     "incremental": "Incremental or repeated change",
@@ -479,7 +479,7 @@
     "insufficient": "Evidence limited",
     "negative": "Useful negative result"
   },
-  "edition": "033",
+  "edition": "034",
   "evidence_labels": {
     "archive": "Earlier approved page",
     "declared-parent": "Yukon dependency declaration",

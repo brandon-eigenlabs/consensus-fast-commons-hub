@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-[Try the labels](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/033/#anchors) · [Read the argument](anchors.md#labels) · [Download the checks](late-clock.json)
+[Try the labels](https://brandon-eigenlabs.github.io/consensus-fast-commons-hub/editions/034/#anchors) · [Read the argument](anchors.md#labels) · [Download the checks](late-clock.json)
 
 Four remote acknowledgments have arrived. The last receiver can now certify the same value and freeze an ordinary state. Can it count itself immediately? In one queue experiment, charging 40,000 ns for this step turned an average saving of 42 ns into a loss of 472 ns.
 

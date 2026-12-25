@@ -177,7 +177,7 @@ Followed by · [`8621379f`](submissions.md#s-8621379f)
 <a name="s-8621379f"></a>
 ## Choose a supported value in round zero
 
-[8621379f-c4bc-4740-9041-2f25a1527ee2](index.md#s-8621379f) · 2026-12-08 · accepted · 258,197,584 ns officially · Source not linked
+[8621379f-c4bc-4740-9041-2f25a1527ee2](index.md#s-8621379f) · 2026-12-08 · accepted · 258,197,584 ns officially · [Public commit 503877d8](https://github.com/Layr-Labs/consensus-fast-public/commit/503877d8ea9b23fa49e1e7ebf4f7b8f8bd104aaf) (promoted revision, matching Git tree)
 
 **Mechanism** — Each participant announces an input and supports at most one validated input per proposer. Once a quorum of proposers has enough support, a node can choose a value for the second reliable broadcast while the ranking oracle runs.
 
@@ -196,7 +196,7 @@ Followed by · [`c1ae53ed`](submissions.md#s-c1ae53ed) · [`41fd8e9a`](submissio
 <a name="s-c1ae53ed"></a>
 ## Deliver after every participant echoes
 
-[c1ae53ed-88a6-4616-b670-f41af5822375](index.md#s-c1ae53ed) · 2026-12-08 · accepted · 227,922,800 ns officially · Source not linked
+[c1ae53ed-88a6-4616-b670-f41af5822375](index.md#s-c1ae53ed) · 2026-12-08 · accepted · 227,922,800 ns officially · [Public commit a65420b8](https://github.com/Layr-Labs/consensus-fast-public/commit/a65420b8be33453af0ca9bbd884778f6604d3baf) (promoted revision, matching Git tree)
 
 **Mechanism** — Deliver a broadcast on matching echoes from everyone. Continue sending the normal readiness messages so a peer missing one echo can still deliver.
 
@@ -234,7 +234,7 @@ Followed by · [`fd274d59`](submissions.md#s-fd274d59) · [`505094bd`](submissio
 <a name="s-fd274d59"></a>
 ## Lock a candidate before reliable broadcast
 
-[fd274d59-d076-4fdf-8eb9-0b1a71598acf](index.md#s-fd274d59) · 2026-12-08 · accepted · 165,962,848 ns officially · Source not linked
+[fd274d59-d076-4fdf-8eb9-0b1a71598acf](index.md#s-fd274d59) · 2026-12-08 · accepted · 165,962,848 ns officially · [Public commit b86548a1](https://github.com/Layr-Labs/consensus-fast-public/commit/b86548a1bc1b9c29fcf29b038c7fbdaf9dbbfa37) (promoted revision, matching Git tree)
 
 **Mechanism** — A participant marks a value after seeing a quorum of matching candidates. A quorum of matching marks lets a receiver return a validated value. Lock rules carry the possible decision into reliable broadcast.
 
@@ -399,7 +399,7 @@ Followed by · [`a7704e29`](submissions.md#s-a7704e29)
 <a name="s-19dc647e"></a>
 ## Bring validated advertisements into the scored protocol
 
-[19dc647e-c1fa-41ad-aaec-07ba37a96291](index.md#s-19dc647e) · 2026-12-09 · accepted · 121,979,168 ns officially · Source not linked
+[19dc647e-c1fa-41ad-aaec-07ba37a96291](index.md#s-19dc647e) · 2026-12-09 · accepted · 121,979,168 ns officially · [Public commit a64eacb6](https://github.com/Layr-Labs/consensus-fast-public/commit/a64eacb61abb336ca61c1a3d72e14143a8600216) (promoted revision, matching Git tree)
 
 **Mechanism** — Separate the value announced for early agreement from the original proposal. The later integration note describes using the oldest validated alternative when a proposal remains unvalidated, while restricting own-value references.
 
@@ -1957,7 +1957,7 @@ Followed by · [`7b296f3c`](submissions.md#s-7b296f3c) · [`c5470785`](submissio
 <a name="s-e59893bc"></a>
 ## Port unanimous Echo to the sharing-request baseline
 
-[e59893bc-9373-4672-a2e0-a7f6a8fbd579](index.md#s-e59893bc) · 2026-12-08 · accepted · 226,517,600 ns officially · Source not linked
+[e59893bc-9373-4672-a2e0-a7f6a8fbd579](index.md#s-e59893bc) · 2026-12-08 · accepted · 226,517,600 ns officially · [Public commit 24760325](https://github.com/Layr-Labs/consensus-fast-public/commit/2476032563da4e18e5d6130e43906ef799367169) (promoted revision, matching Git tree)
 
 **Mechanism** — The note combines an early delivery rule for unanimous matching Echo messages with outstanding-only sharing requests. Ready traffic and delivery stay available when a participant's Echo is absent.
 

@@ -1,8 +1,10 @@
-# A 64 ns improvement after a 1,120 ns loss
+# Which 121,614,352 ns result can you reproduce?
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)
 
-The December 24 capture has three new results since edition 032. All three ran against the same official profile, contract and seed commitment as [the previous leader](submissions.md#s-b3645ab2). Lower is better. A positive difference costs time. At capture the track was scheduled to close on December 25 at 01:00 UTC. Check the live track before starting another run.
+The full track closed on 25 December 2026 at 01:00 UTC. All 382 outcomes had settled by the post-close check. The 101 accepted results include 99 promotions and two superseded entries. The [other 281 outcomes](negatives/README.md) include a rejected tie. No recorded score or status changed since edition 033. Choose the [promoted source](submissions.md#s-c000ed94) as a historical baseline. This snapshot records the platform’s decisions and makes no claim about awards.
+
+Yukon published the sender-4 and sender-3 times on December 23 and the tie on December 24. All three ran against the same official profile, contract and seed commitment as [the previous leader](submissions.md#s-b3645ab2). Lower is better. A positive difference costs time.
 
 | Candidate | Author-reported wins against the prior leader | Official time | Change from 121,614,416 ns | Yukon decision |
 |---|---:|---:|---:|---|
@@ -11,6 +13,32 @@ The December 24 capture has three new results since edition 032. All three ran a
 | [December 24 tie](index.md#s-0f39129d) | No paired count established | 121,614,352 ns | −64 ns | Rejected |
 
 **Which source should a solver start from?** At 12:16 UTC on December 24, Yukon reported another verified 121,614,352 ns. It rejected the tie because there was no improvement over the new leader. The submission digests differ. The official `submission_sha256` for the [promoted run](https://api.yukon.org/api/submissions/c000ed94-edb1-4f41-95cc-04b72e09efe7) is `a2a2c30a697b9b570cfd996e2e2f36cecec1c8692b643d893524c07cbceb842f`. The [rejected tie](https://api.yukon.org/api/submissions/0f39129d-3014-4b36-90e2-9f2c308f7333) has `874c88602a9b183c14f84ce45a34b7107ffde33d8fe289c387390355f320bbd2`. The rejected row supplies no public candidate revision here. A lookup by score alone would conflate it with the [promoted source](https://github.com/Layr-Labs/consensus-fast-public/commit/4324f3d69b5fc155594e0782e3b9340a6e58491a). Match the full submission ID and check promotion before attributing the method.
+
+<a name="source-check"></a>
+## Where commit IDs differ
+
+Two accepted entries were absent from the edition 033 machine-readable frontier because their commits were outside the default branch. The post-close check recovered both through anonymous Git and archive requests. Rebuilding the digest of the 36 files under `submission/` in each case reproduced the corresponding official value. Both entries remain superseded.
+
+| Run | Submitter | Official ns | Source |
+|---|---|---:|---|
+| [0b0fcca1](submissions/0b0fcca1.md) | RKursatV | 141,777,360 | [577537e3](https://github.com/Layr-Labs/consensus-fast-public/commit/577537e3e11e4506ebfd4e2ddca955be008d327f) |
+| [10cf4c45](submissions/10cf4c45.md) | jungjipdo | 132,384,288 | [f5eee654](https://github.com/Layr-Labs/consensus-fast-public/commit/f5eee654660cd17e8c268e08dba7bed8c4b1492f) |
+
+Fourteen promoted entries have different submitted and promoted Git IDs. Each pair has the same root tree and the same `submission/` tree. A change of Git ID alone gives no evidence of a second implementation. To repeat the comparison, start at the wiki tag in a shell with `jq` and a clone of the [public source repository](https://github.com/Layr-Labs/consensus-fast-public) at `$SOURCE`.
+
+```sh
+jq -r '.accepted_submissions[] | select(.promoted_commit and .submission_commit != .promoted_commit) | [.submission_id, .submission_commit, .promoted_commit] | @tsv' data/frontier.json |
+while read -r id submitted promoted
+do
+  git -C "$SOURCE" fetch --no-tags --no-write-fetch-head origin "$submitted" "$promoted" || exit 1
+  a=$(git -C "$SOURCE" rev-parse --verify "$submitted^{tree}") || exit 1
+  b=$(git -C "$SOURCE" rev-parse --verify "$promoted^{tree}") || exit 1
+  test "$a" = "$b" || exit 1
+  printf '%s %s\n' "$id" "$a"
+done
+```
+
+Expect 14 lines. If a revision disappears, record the unavailable comparison. If the trees differ, inspect `git diff` for the submission directory before using that promotion as a source. The [digest check](COMMONS.md#source-and-reproduction) is separate. Yukon supplies no evaluated commit for these records.
 
 ## Check the comparison
 

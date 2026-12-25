@@ -35,7 +35,8 @@
     "lead": "Which evidence about support can also justify returning before the second broadcast?",
     "parents": [
       "b2902204-06e0-4058-b090-1cb796845d75"
-    ]
+    ],
+    "public_commit": "503877d8ea9b23fa49e1e7ebf4f7b8f8bd104aaf"
   },
   {
     "id": "c1ae53ed-88a6-4616-b670-f41af5822375",
@@ -55,7 +56,8 @@
     "parents": [
       "8621379f-c4bc-4740-9041-2f25a1527ee2",
       "f6ff342b-43f5-4dab-bdaf-e6bed2ecb37c"
-    ]
+    ],
+    "public_commit": "a65420b8be33453af0ca9bbd884778f6604d3baf"
   },
   {
     "id": "5f1975e5-18bc-4c14-9e00-ecdec7da7751",
@@ -102,7 +104,8 @@
     "lead": "How much of the candidate and mark evidence could travel in an earlier vote?",
     "parents": [
       "5f1975e5-18bc-4c14-9e00-ecdec7da7751"
-    ]
+    ],
+    "public_commit": "b86548a1bc1b9c29fcf29b038c7fbdaf9dbbfa37"
   },
   {
     "id": "82c90169-1fc0-46fc-9785-6b2e23631461",
@@ -300,7 +303,8 @@
     "lead": "Can early hints refer to the same advertisement even if the application proposal changes validation status?",
     "parents": [
       "5818a4c9-6ea1-445e-855b-14b8cf0d7e68"
-    ]
+    ],
+    "public_commit": "a64eacb61abb336ca61c1a3d72e14143a8600216"
   },
   {
     "id": "a7704e29-d183-46ae-b539-839828315704",
@@ -2082,7 +2086,7 @@
     "public_commit": "d504da180d108234e999ee96aa6b6783bd051874",
     "source_provenance": {
       "kind": "off-branch-archive",
-      "checked_at": "2026-12-24T18:03:03+00:00",
+      "checked_at": "2026-12-25T04:41:23+00:00",
       "submission_sha256": "b46c603a6175f50a530ab8f73f2d0c3ff6ab04ac0cb19b904be1db635c0b2ed6",
       "may_disappear": true
     }
@@ -2143,7 +2147,7 @@
     "public_commit": "4473400461de0c0113a9bbde9efc47795ee71506",
     "source_provenance": {
       "kind": "off-branch-archive",
-      "checked_at": "2026-12-24T18:03:03+00:00",
+      "checked_at": "2026-12-25T04:41:23+00:00",
       "submission_sha256": "6d6062d82faf35de602c4b9b371fd9c7a0370db919ef6246c7170bfead8cad68",
       "may_disappear": true
     }
@@ -2313,7 +2317,7 @@
     "public_commit": "b20c8d3103094e32074f4820e8e9c958e585563b",
     "source_provenance": {
       "kind": "off-branch-archive",
-      "checked_at": "2026-12-24T18:03:03+00:00",
+      "checked_at": "2026-12-25T04:41:23+00:00",
       "submission_sha256": "5f7309ea5928bcf12c871f3c2bfb87691be687f5573a7c623af6943a49f8fedc",
       "may_disappear": true
     }
@@ -2353,7 +2357,8 @@
     ],
     "score": 226517600,
     "status": "accepted",
-    "title": "Port unanimous Echo to the sharing-request baseline"
+    "title": "Port unanimous Echo to the sharing-request baseline",
+    "public_commit": "2476032563da4e18e5d6130e43906ef799367169"
   },
   {
     "caveat": "Equal aggregates cannot establish identical archives, executions, or strategies. The rejected candidate has no matching public source in this edition.",

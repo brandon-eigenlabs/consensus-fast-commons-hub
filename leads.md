@@ -1,5 +1,7 @@
 # Experiments worth running
 
+**Closed on 25 December 2026 at 01:00 UTC.** Use these results for reproduction and further research. [Check the promoted source and the tied result](frontier-now.md) before choosing a baseline.
+
 [Individual questions](leads/README.md) · [Counterexamples and tests](negatives/README.md)
 
 [Home](README.md) · [Model](model.md) · [Concepts](concepts.md) · [Literature](papers.md) · [Submissions](submissions.md) · [Leads](leads.md) · [Evidence](COMMONS.md)

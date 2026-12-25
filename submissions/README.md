@@ -10,6 +10,8 @@ Every [study](../submissions.md) has a current individual page. [Earlier pages](
 - [02cfb790 · Submission 02cfb790](02cfb790.md)
 - [030b0ad4 · Vote by reference to a pre-streamed chunk · 030b0ad4](030b0ad4.md)
 - [05160cc5 · An earlier ballot tied the official score · 05160cc5](05160cc5.md)
+- [054999c1 · Submission 054999c1](054999c1.md)
+- [064e6e1d · Submission 064e6e1d](064e6e1d.md)
 - [074f6bef · A hint header identifies its own chunk · 074f6bef](074f6bef.md)
 - [08c24da9 · Infer a shared row width from the remaining frame · 08c24da9](08c24da9.md)
 - [0ae156c1 · Submission 0ae156c1](0ae156c1.md)
@@ -57,8 +59,10 @@ Every [study](../submissions.md) has a current individual page. [Earlier pages](
 - [418b1908 · Hold a backup vote when the primary arrives second · 418b1908](418b1908.md)
 - [41fd8e9a · Two early returns from different evidence · 41fd8e9a](41fd8e9a.md)
 - [42bb3623 · Packed · Shorten whole references at three backups · 42bb3623](42bb3623.md)
+- [42ebc5d8 · Submission 42ebc5d8](42ebc5d8.md)
 - [430e5d7e · A shorter broadcast header reached the proof gate · 430e5d7e](430e5d7e.md)
 - [45176d76 · Combine four equal votes with an explicit report · 45176d76](45176d76.md)
+- [452a832d · Submission 452a832d](452a832d.md)
 - [4629e43b · Witness lets a designated voter check one report locally · 4629e43b](4629e43b.md)
 - [48487466 · Let two reporters omit the group number · 48487466](48487466.md)
 - [4c5900eb · Start fallback after the local vote · 4c5900eb](4c5900eb.md)
@@ -94,6 +98,7 @@ Every [study](../submissions.md) has a current individual page. [Earlier pages](
 - [6dcbb17a · Prove the four-case scan and combine it with whole-value ranking · 6dcbb17a](6dcbb17a.md)
 - [6e19a967 · Four prefixes and a vote across two rosters · 6e19a967](6e19a967.md)
 - [719dabb7 · A row wait backed by the sender’s own message · 719dabb7](719dabb7.md)
+- [74b56eb7 · Submission 74b56eb7](74b56eb7.md)
 - [769be922 · A self-send can delay a unanimous finish · 769be922](769be922.md)
 - [7922cfab · Move the reserve to 4 and let 6 send four hint batches · 7922cfab](7922cfab.md)
 - [799d28ca · Encode unfinished rows in one byte and wait for useful hints · 799d28ca](799d28ca.md)
@@ -108,6 +113,7 @@ Every [study](../submissions.md) has a current individual page. [Earlier pages](
 - [90900dcc · Combine a validated minimum with weak-quorum advertisements · 90900dcc](90900dcc.md)
 - [93797541 · Three one-byte wire changes leave the official record in place · 93797541](93797541.md)
 - [9c417458 · Extend earlier voting to several missing inputs · 9c417458](9c417458.md)
+- [9dba939f · Submission 9dba939f](9dba939f.md)
 - [9dbbeab7 · Separate the rank and row filter on structured inputs · 9dbbeab7](9dbbeab7.md)
 - [9ea4970a · Two compact rows can unblock a mixed certificate · 9ea4970a](9ea4970a.md)
 - [a7704e29 · Use one advertised value for both hints and votes · a7704e29](a7704e29.md)
@@ -125,6 +131,7 @@ Every [study](../submissions.md) has a current individual page. [Earlier pages](
 - [b8016cc3 · Wait for a useful final hint when a short row still fits · b8016cc3](b8016cc3.md)
 - [b8ab603b · Run a binary agreement instance per proposal · b8ab603b](b8ab603b.md)
 - [b94e35c4 · Use early-vote evidence and avoid a separate wait · b94e35c4](b94e35c4.md)
+- [bb87fa51 · Submission bb87fa51](bb87fa51.md)
 - [bbb5a798 · Keep two honest lists and send shorter rows · bbb5a798](bbb5a798.md)
 - [bbbde05c · Check row length and roster before waiting · bbbde05c](bbbde05c.md)
 - [bc736549 · Open fallback after a bounded vote-quorum window · bc736549](bc736549.md)
@@ -143,6 +150,7 @@ Every [study](../submissions.md) has a current individual page. [Earlier pages](
 - [d22f3555 · Use a smaller family alongside six-person certificates · d22f3555](d22f3555.md)
 - [d508c248 · Submission d508c248](d508c248.md)
 - [d63ef864 · Send two batches and wait for a quorum · d63ef864](d63ef864.md)
+- [d64616c9 · Submission d64616c9](d64616c9.md)
 - [d956fac3 · Vary backup delays with the first two or three advertisements · d956fac3](d956fac3.md)
 - [daaccf94 · A designated early proposal can cost much more than it saves · daaccf94](daaccf94.md)
 - [dced80e6 · More quorum certificate paths leave the official score tied · dced80e6](dced80e6.md)
@@ -161,6 +169,7 @@ Every [study](../submissions.md) has a current individual page. [Earlier pages](
 - [f0068157 · Restore the primary vote after observing competing evidence · f0068157](f0068157.md)
 - [f131b751 · Earlier local fallback release tied the official score · f131b751](f131b751.md)
 - [f30463b5 · Sender 4 wins most local trials and loses the official comparison · f30463b5](f30463b5.md)
+- [f3806d7f · Submission f3806d7f](f3806d7f.md)
 - [f65a6a47 · Pace inputs by value to vote one message earlier · f65a6a47](f65a6a47.md)
 - [fb797c53 · Give one empty message to a vote and another to a stub · fb797c53](fb797c53.md)
 - [fd274d59 · Lock a candidate before reliable broadcast · fd274d59](fd274d59.md)
@@ -179,31 +188,22 @@ The original inventory identifies each archived file by its digest. See [edition
 | [4c07b768](../index.md#s-4c07b768) | accepted | 778,275,016 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/4c07b768.md) |
 | [f6ff342b](../index.md#s-f6ff342b) | rejected | 728,671,780 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/f6ff342b.md) |
 | [efad9306](../index.md#s-efad9306) | accepted | 256,589,712 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/efad9306.md) |
-| [9dba939f](../index.md#s-9dba939f) | accepted | 156,676,560 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/9dba939f.md) |
 | [ddf5b2f8](../index.md#s-ddf5b2f8) | rejected | 164,354,640 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/ddf5b2f8.md) |
 | [893e200d](../index.md#s-893e200d) | accepted | 153,394,816 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/893e200d.md) |
-| [42ebc5d8](../index.md#s-42ebc5d8) | accepted | 153,377,296 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/42ebc5d8.md) |
-| [f3806d7f](../index.md#s-f3806d7f) | accepted | 153,212,768 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/f3806d7f.md) |
 | [b9d025ac](../index.md#s-b9d025ac) | accepted | 142,190,416 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/b9d025ac.md) |
 | [8ef73e52](../index.md#s-8ef73e52) | accepted | 142,181,360 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/8ef73e52.md) |
-| [74b56eb7](../index.md#s-74b56eb7) | accepted | 142,167,584 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/74b56eb7.md) |
-| [064e6e1d](../index.md#s-064e6e1d) | accepted | 142,045,072 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/064e6e1d.md) |
 | [7f7ed7cc](../index.md#s-7f7ed7cc) | accepted | 142,018,848 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/7f7ed7cc.md) |
 | [8b20ee7d](../index.md#s-8b20ee7d) | accepted | 142,009,808 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/8b20ee7d.md) |
 | [db339535](../index.md#s-db339535) | accepted | 141,927,216 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/db339535.md) |
 | [67809a63](../index.md#s-67809a63) | accepted | 141,899,904 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/67809a63.md) |
-| [054999c1](../index.md#s-054999c1) | accepted | 141,888,240 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/054999c1.md) |
 | [a1ca5569](../index.md#s-a1ca5569) | accepted | 141,824,112 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/a1ca5569.md) |
 | [c3c00379](../index.md#s-c3c00379) | accepted | 141,816,624 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/c3c00379.md) |
 | [336fd5c5](../index.md#s-336fd5c5) | accepted | 141,808,320 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/336fd5c5.md) |
 | [6067ec6e](../index.md#s-6067ec6e) | accepted | 141,785,072 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/6067ec6e.md) |
 | [4bca9929](../index.md#s-4bca9929) | accepted | 141,784,960 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/4bca9929.md) |
-| [bb87fa51](../index.md#s-bb87fa51) | accepted | 141,777,392 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/bb87fa51.md) |
 | [a4511a7b](../index.md#s-a4511a7b) | accepted | 132,331,168 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/a4511a7b.md) |
 | [b4870223](../index.md#s-b4870223) | accepted | 132,173,712 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/b4870223.md) |
 | [ee6a5a52](../index.md#s-ee6a5a52) | failed | — | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/ee6a5a52.md) |
-| [d64616c9](../index.md#s-d64616c9) | accepted | 121,824,912 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/d64616c9.md) |
-| [452a832d](../index.md#s-452a832d) | accepted | 121,799,968 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/452a832d.md) |
 | [733b233d](../index.md#s-733b233d) | accepted | 121,792,992 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/733b233d.md) |
 | [f512ca96](../index.md#s-f512ca96) | accepted | 121,791,808 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/f512ca96.md) |
 | [5d53ad68](../index.md#s-5d53ad68) | accepted | 121,791,488 | [Page in edition 021](https://github.com/brandon-eigenlabs/consensus-fast-commons-hub/blob/wiki-021/submissions/5d53ad68.md) |

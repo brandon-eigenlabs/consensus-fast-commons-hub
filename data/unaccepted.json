@@ -1,9 +1,9 @@
 {
   "schema": "yukon-commons-unaccepted/1",
-  "captured_at": "2026-12-24T16:00:08Z",
+  "captured_at": "2026-12-25T04:36:22Z",
   "rights_notice": "The published scores and reasons come from Yukon. This edition grants no additional redistribution rights.",
   "source": "Production Yukon submissions listing for ConsensusFast full track, collected with the configured account.",
-  "run_logs_source": "Public GitHub Actions failed-step logs for Layr-Labs/consensus-fast-public, retrieved 2026-12-24T16:00:28Z UTC using gh run view --log-failed. 42 of 42 logs were available. Excerpts contain only reviewed diagnostic text.",
+  "run_logs_source": "Public GitHub Actions failed-step logs for Layr-Labs/consensus-fast-public, retrieved 2026-12-25T04:36:42Z UTC using gh run view --log-failed. 42 of 42 logs were available. Excerpts contain only reviewed diagnostic text.",
   "submission_url_template": "https://api.yukon.org/api/submissions/{submission_id}",
   "classes": [
     {

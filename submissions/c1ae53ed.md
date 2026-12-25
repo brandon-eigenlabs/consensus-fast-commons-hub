@@ -37,7 +37,7 @@ relations:
 | Yukon status | accepted |
 | Promotion status | promoted |
 | Official score | 227,922,800 ns |
-| Matched candidate commit | `a65420b8be33453af0ca9bbd884778f6604d3baf` |
+| Public source commit | [a65420b8be33453af0ca9bbd884778f6604d3baf](https://github.com/Layr-Labs/consensus-fast-public/commit/a65420b8be33453af0ca9bbd884778f6604d3baf) (promoted revision, matching Git tree) |
 
 [Index row](../index.md#s-c1ae53ed) · [Machine-readable ledger](../scores.json) · [Frontier record](../data/frontier.json) · [Dependency record](../data/submissions.json)
 
